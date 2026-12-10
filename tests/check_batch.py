@@ -15,7 +15,7 @@ for b in books:
 assert len(c['rows'])==len({r['id'] for r in c['rows']})==63
 assert len(known)==8 and sum(known.values())==c['stats']['scansTotal']==5404
 assert c['stats']['acquired']==5
-assert len(topics)==18 and len({t['id'] for t in topics})==18
+assert len(topics)==33 and len({t['id'] for t in topics})==33
 assert len([t for t in topics if 'botanical' in t])==3
 by_id={b['id']:b for b in books}
 assert by_id['bigelow-1817-v1']['pdfOffset']==6
@@ -35,3 +35,15 @@ for topic in topics:
 assert not list(Path('docs').rglob('*.pdf'))
 assert len(list(Path('docs/_astro').glob('*.js')))==1
 print('Verified:',len(c['rows']),'catalog records;',known,';',len(topics),'reading notes with valid internal citations.')
+index=load('reading-index.json')
+assert set(index)==set(known)
+for key,b in index.items():
+ assert 1<=b['start']<=known[key] and texts[key][b['start']-1].strip()
+ assert [d['page'] for d in b['contents']]==sorted(d['page'] for d in b['contents'])
+ for d1 in b['contents']:assert 1<=d1['page']<=known[key]
+edits=load('corrected-pages.json')
+assert sum(map(len,edits.values()))==23
+for book,parts in edits.items():
+ for page,txt in parts.items():assert 1<=int(page)<=known[book] and len(txt)>200
+assert len([t for t in topics if t.get('reference')])==15
+assert all(set(t.get('reference',{}).get('related',[]))<={x['id'] for x in topics} for t in topics)
