@@ -4,6 +4,7 @@ import csv, gzip, hashlib, json, re, sys, xml.etree.ElementTree as ET
 from pathlib import Path
 import fitz
 from PIL import Image
+from tcp_1652_pages import aligned_text, TCP_SHA, TCP_URL
 
 src=Path(sys.argv[1])
 spec=json.loads(Path(sys.argv[2]).read_text())
@@ -30,9 +31,11 @@ for s in spec:
         with fitz.open(pdf) as doc:
             pages=[page.get_text(sort=True).strip() for page in doc]
     else:
-        assert ocr=='djvu-xml',ocr
+        assert ocr in {'djvu-xml','eebo-tcp-1652'},ocr
         assert digest(xml,'sha1')==s['xmlSha1']==sourcefiles[xml.name]['sha1']
         pages=text_pages(xml)
+        if ocr=='eebo-tcp-1652':
+            pages=aligned_text(src/'A35365.xml',pages)
     start=s['start']; tp=s['titlePage']
     with fitz.open(pdf) as doc:
         assert len(doc)==len(pages)==s['pages'],id
@@ -40,7 +43,10 @@ for s in spec:
         assert s['titleToken'] in flat,(id,flat)
         date=s.get('datePage',tp)
         evidence=re.sub(r'[^A-Z0-9]','',pages[date-1].upper())
-        assert s.get('dateToken',str(s['year'])) in evidence,(id,date,evidence[-100:])
+        if s.get('dateEvidence') in ('title-facsimile','dated-catalog-record'):
+            assert date in s['images'] and s['notes'],(id,date,'date evidence requires a visible facsimile and explanation')
+        else:
+            assert s.get('dateToken',str(s['year'])) in evidence,(id,date,evidence[-100:])
         lo,hi=s.get('textRange',[1,len(pages)])
         assert 1<=lo<=start<=hi<=len(pages),id
         checked=pages[lo-1:hi]
@@ -61,9 +67,11 @@ for s in spec:
         (data/part).write_bytes(gzip.compress(json.dumps(pages[j:j+100],ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
     original=f'https://archive.org/download/{ia}/{pdf.name}'
     new.append({**{key:s[key] for key in ('id','row','title','author','year','titlePage','pages','publisher','contributor','sha256')},
-                'datePage':s.get('datePage',tp),'dateToken':s.get('dateToken',str(s['year'])),'ocrParts':parts,'scans':scans,'source':f'https://archive.org/details/{ia}','original':original,
+                'datePage':s.get('datePage',tp),'dateEvidence':s.get('dateEvidence','source-text'),'dateToken':s.get('dateToken',str(s['year'])),'ocrParts':parts,'scans':scans,'source':f'https://archive.org/details/{ia}','original':original,
                 'notes':s.get('notes',''),'rights':'Historical work: public domain in the United States',
-                'ocrSource':ocr,'transcription':'Page-aligned source OCR, not fully proofread.'})
+                'ocrSource':ocr,'transcription':('Keyed EEBO–TCP transcription, CC0, aligned to the 1652 facsimile.' if ocr=='eebo-tcp-1652' else 'Page-aligned source OCR, not fully proofread.'),
+                **({'transcriptionSource':TCP_URL,'transcriptionSHA256':TCP_SHA} if ocr=='eebo-tcp-1652' else {}),
+                **{key:s[key] for key in ('titleLabel','catalogRecord') if key in s}})
     index[id]=dict(start=start,contents=[dict(label=label,page=p) for p,label in s['contents']])
 ids={x['id'] for x in new}
 eds=[x for x in editions if x['id'] not in ids]+new

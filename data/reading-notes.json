@@ -3,7 +3,7 @@
     "id": "air-ventilation",
     "category": "conditions",
     "title": "Air, ventilation, and illness",
-    "summary": "King’s first chapter puts air and ventilation alongside broader ideas about health. The running heads on later pages show that ventilation was treated as a household subject, not just a medical one.",
+    "summary": "King’s first chapter puts air and ventilation alongside broader ideas about health. The running heads on later pages show that ventilation was treated as a household subject, not just a medical one. Gunn’s 1867 book gives ventilation its own place in domestic and sanitary economy; Stout begins his account of the sick room with the placement and opening of windows. Both are evidence of how household authors turned room design into a health subject.",
     "refs": [
       {
         "book": "king-1858",
@@ -14,6 +14,16 @@
         "book": "king-1858",
         "page": 25,
         "label": "Ventilation section"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 1098,
+        "label": "Ventilation in sanitary economy"
+      },
+      {
+        "book": "stout-1885",
+        "page": 478,
+        "label": "The sick room"
       }
     ]
   },
@@ -1004,7 +1014,7 @@
     "id": "heart-and-circulation",
     "category": "anatomy",
     "title": "Heart and circulation",
-    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed. Howard names the ventricles and auricles, then links arterial pulsation to contraction. That sequence connects the 1832 description of chambers to what a reader can feel as a pulse.",
+    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed. Howard names the ventricles and auricles, then links arterial pulsation to contraction. That sequence connects the 1832 description of chambers to what a reader can feel as a pulse. Gleason’s lecture opens with a woodcut of the heart and the origin of the large vessels, a useful comparison with the labeled outline in Searle.",
     "refs": [
       {
         "book": "king-1858",
@@ -1025,6 +1035,11 @@
         "book": "howard-1832-v1",
         "page": 31,
         "label": "Arterial pulsation"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 93,
+        "label": "Heart and principal vessels"
       }
     ],
     "reference": {
@@ -3519,7 +3534,7 @@
     "id": "ligaments",
     "category": "anatomy",
     "title": "Ligaments",
-    "summary": "King’s account of a sprain describes an injury around a joint without a dislocation. The surgical chapters let readers compare the language of stretched parts to King’s description of a joint that has moved out of position.",
+    "summary": "King’s account of a sprain describes an injury around a joint without a dislocation. The surgical chapters let readers compare the language of stretched parts to King’s description of a joint that has moved out of position. The 1890 Household Physician introduces the skeleton by explaining how dense fibrous bands bind bones at their joints and how cartilage fits into the structure.",
     "refs": [
       {
         "book": "king-1858",
@@ -3530,6 +3545,11 @@
         "book": "king-1858",
         "page": 586,
         "label": "Dislocation of the wrist"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 53,
+        "label": "Skeleton and joints"
       }
     ],
     "reference": {
@@ -4472,7 +4492,7 @@
     "id": "scudder-three-reference-books",
     "category": "physicians",
     "title": "How to read Scudder’s Eclectic books together",
-    "summary": "The 1874 book opens by arguing that diagnosis should be more than naming a disorder. The 1883 volume starts by defining materia medica and therapeutics; the 1891 volume opens with what it takes to study medical practice. This is a map of the sources so readers can start with the part they actually want.",
+    "summary": "The 1874 book opens by arguing that diagnosis should be more than naming a disorder. The 1883 volume starts by defining materia medica and therapeutics; the 1891 volume opens with what it takes to study medical practice. This is a map of the sources so readers can start with the part they actually want. Niederkorn explicitly names Scudder’s publications among the sources for his pocket reference. He keeps the subject headings concrete, grouping material by organ or part of the body.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -4488,6 +4508,11 @@
         "book": "scudder-1891",
         "page": 13,
         "label": "Introduction to medical practice"
+      },
+      {
+        "book": "niederkorn-1892",
+        "page": 10,
+        "label": "Niederkorn’s sources and headings"
       }
     ],
     "reference": {
@@ -5150,6 +5175,406 @@
       "related": [
         "dispensatory-genre",
         "disease-in-the-family-manual"
+      ]
+    }
+  },
+  {
+    "id": "culpeper-two-copies",
+    "category": "physicians",
+    "title": "Culpeper’s first edition: scan and keyed text",
+    "summary": "The original bears the Peter Cole imprint. The facsimile is from Wellcome; the keyed wording is from the Huntington copy transcribed by EEBO–TCP. Both copies can be read against the same printed text, but handwritten notes in the Wellcome copy are separate. Printed numbers repeat or jump in this edition, so the Archive’s links follow the physical order of the leaves.",
+    "refs": [
+      {
+        "book": "culpeper-1652",
+        "page": 19,
+        "label": "Title leaf"
+      },
+      {
+        "book": "culpeper-1652",
+        "page": 33,
+        "label": "First page of the herbal"
+      },
+      {
+        "book": "culpeper-1652",
+        "page": 192,
+        "label": "Index at the back"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Read Culpeper’s 1652 text beside leaves from another surviving copy of the same printing.",
+      "aliases": [
+        "Nicholas Culpeper",
+        "Peter Cole",
+        "1652",
+        "EEBO TCP",
+        "Huntington",
+        "Wellcome",
+        "English Physitian"
+      ],
+      "related": [
+        "bigelow-index",
+        "plant-part-in-reference-books"
+      ]
+    }
+  },
+  {
+    "id": "culpeper-planet-catalog",
+    "category": "botanicals",
+    "title": "Why Culpeper groups herbs by planet",
+    "summary": "Look at the planet catalogue near the front, then compare it with the first botanical entry. Adder’s tongue has physical description, growing places and a stated association with the Moon; the author used both observable details and astrological reasoning. A planet heading belongs to the history of the book, not to modern botanical classification.",
+    "refs": [
+      {
+        "book": "culpeper-1652",
+        "page": 29,
+        "label": "Herbs sorted by planet"
+      },
+      {
+        "book": "culpeper-1652",
+        "page": 33,
+        "label": "Adder’s tongue in the main text"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reading",
+      "meaning": "The original book includes a second way to find herbs: the planets to which Culpeper assigned them.",
+      "aliases": [
+        "planetary herbal",
+        "planet catalogue",
+        "astrology",
+        "Culpeper"
+      ],
+      "related": [
+        "culpeper-two-copies",
+        "plant-part-in-reference-books"
+      ]
+    }
+  },
+  {
+    "id": "catmint-nep",
+    "category": "botanicals",
+    "title": "Nep or catmint in Culpeper",
+    "summary": "The 1652 account describes a common garden plant with square stalks and compares its leaves with mints. The shape and growth details tell you what Culpeper meant by his local name. An old name is a search clue, not enough to assign a modern species to every use of that name in another book.",
+    "refs": [
+      {
+        "book": "culpeper-1652",
+        "page": 121,
+        "label": "Nep or catmint"
+      },
+      {
+        "book": "culpeper-1652",
+        "page": 29,
+        "label": "Historical herb-name catalogue"
+      }
+    ],
+    "reference": {
+      "kind": "Plant names",
+      "meaning": "“Nep” and “catmint” are the two names in Culpeper’s heading.",
+      "aliases": [
+        "catmint",
+        "nep",
+        "catnip",
+        "Nepeta"
+      ],
+      "related": [
+        "peppermint-spearmint",
+        "plant-part-in-reference-books"
+      ]
+    }
+  },
+  {
+    "id": "gunn-three-imprints",
+    "category": "physicians",
+    "title": "Three Gunn books, three ways into the household manual",
+    "summary": "The 1834 Madisonville book opens with an alphabetical index. The 1863 Cincinnati edition expands the same approach into a large household manual with a section of botanical plates. The 1867 edition is titled New Family Physician and has a separately titled section on domestic and sanitary economy. The 1863 digital holding lacks its publisher’s title leaf; the book remains available from its internal opening.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 7,
+        "label": "1834 front index"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 740,
+        "label": "1863 medical flora"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 1098,
+        "label": "1867 domestic and sanitary economy"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The Archive keeps the requested Gunn imprints separate so readers can compare what changed.",
+      "aliases": [
+        "John C Gunn",
+        "Poor Man’s Friend",
+        "Home Book of Health",
+        "Gunn editions",
+        "1834",
+        "1863",
+        "1867"
+      ],
+      "related": [
+        "alexander-and-samuel-thomson",
+        "coffin-family-herbal"
+      ]
+    }
+  },
+  {
+    "id": "household-physician-a-b",
+    "category": "physicians",
+    "title": "McGregor-Robertson’s two-part approach to the body",
+    "summary": "The preface explains the A/B approach. McKendrick’s introduction argues that ordinary language can retain scientific accuracy, and the chapter on the skeleton puts the method into practice. This pairing makes the historical book particularly useful alongside the Archive’s anatomy section.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 10,
+        "label": "The A/B method"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 25,
+        "label": "McKendrick’s general introduction"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 53,
+        "label": "The skeleton"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "McGregor-Robertson organized the organs by pairing healthy structure and function with the disorders of the same parts.",
+      "aliases": [
+        "Household Physician",
+        "McGregor Robertson",
+        "McKendrick",
+        "healthy and diseased organs"
+      ],
+      "related": [
+        "digestive-system",
+        "heart-and-circulation",
+        "spine-and-curvature"
+      ]
+    }
+  },
+  {
+    "id": "gleason-woodcuts",
+    "category": "physicians",
+    "title": "Gleason’s lectures in woodcut",
+    "summary": "The preface describes a book meant for readers who wanted to understand disease without waiting to ask a doctor. The lecture on blood circulation places an engraving of the heart at the opening; the lecture on skin uses a cut to accompany older terms for layers. Look at each picture together with its caption and nearby text.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 11,
+        "label": "Gleason’s preface"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 93,
+        "label": "Heart and vessels woodcut"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 310,
+        "label": "Opening of the skin lecture"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Gleason arranged anatomy and health as lectures illustrated with woodcuts, rather than as an alphabetical dispensatory.",
+      "aliases": [
+        "Everybody’s Own Physician",
+        "C W Gleason",
+        "woodcuts",
+        "anatomical models"
+      ],
+      "related": [
+        "microscope-and-illustrations",
+        "heart-and-circulation"
+      ]
+    }
+  },
+  {
+    "id": "scarf-skin",
+    "category": "anatomy",
+    "title": "Scarf skin, cuticle and true skin",
+    "summary": "Gleason begins by comparing skin to the bark of a tree and then names two layers in his diagram. His terminology helps a reader recognize a nineteenth-century anatomical description. It is a historical aid, not a substitute for a modern description of the multiple cell layers of the epidermis and the structure below it.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 310,
+        "label": "Scarf skin and cutis vera"
+      },
+      {
+        "book": "stout-1885",
+        "page": 23,
+        "label": "Diseases of the skin"
+      }
+    ],
+    "reference": {
+      "kind": "Historical anatomy vocabulary",
+      "meaning": "In Gleason’s lecture, “scarf skin” is the outer layer, contrasted with the inner “true skin.”",
+      "aliases": [
+        "scarf skin",
+        "scarf-skin",
+        "cutis vera",
+        "cuticle",
+        "skin layers"
+      ],
+      "related": [
+        "skin-desquamation",
+        "gleason-woodcuts"
+      ]
+    }
+  },
+  {
+    "id": "niederkorn-organ-index",
+    "category": "physicians",
+    "title": "Finding entries in Niederkorn’s pocket guide",
+    "summary": "His introduction gives examples of searches under bladder and heart, and names Scudder’s books and Eclectic periodicals among his sources. The first entries are grouped under abdominal pain. Read the arrangement as a record of the author’s editorial method, not as a validated diagnostic or treatment tool.",
+    "refs": [
+      {
+        "book": "niederkorn-1892",
+        "page": 10,
+        "label": "How the guide is organized"
+      },
+      {
+        "book": "niederkorn-1892",
+        "page": 11,
+        "label": "Abdominal pain heading"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Niederkorn tells readers to look under the organ or part of the body, not only the name of a disease.",
+      "aliases": [
+        "J S Niederkorn",
+        "Ready Guide",
+        "Eclectic journals",
+        "specific medication"
+      ],
+      "related": [
+        "scudder-three-reference-books",
+        "fyfe-and-scudder"
+      ]
+    }
+  },
+  {
+    "id": "fox-nadin-and-thomson",
+    "category": "physicians",
+    "title": "How Fox and Nadin brought Thomson’s system to Sheffield",
+    "summary": "The preface contrasts the book’s intended language and price with learned medical works. The introduction names Thomson and prints a summary of his theory. The paired records show the system crossing the Atlantic without making the Sheffield book another edition of Thomson’s own guide.",
+    "refs": [
+      {
+        "book": "fox-nadin-1852",
+        "page": 7,
+        "label": "Fox and Nadin’s preface"
+      },
+      {
+        "book": "fox-nadin-1852",
+        "page": 18,
+        "label": "How they introduce Thomson"
+      },
+      {
+        "book": "day-1833",
+        "page": 13,
+        "label": "American introduction by comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "Fox and Nadin presented a British working-family guide that drew explicitly on Samuel Thomson’s American system.",
+      "aliases": [
+        "William Fox",
+        "Joseph Nadin",
+        "Thomsonian practice",
+        "working man",
+        "Sheffield"
+      ],
+      "related": [
+        "thomson-two-parts",
+        "alexander-and-samuel-thomson",
+        "animal-heat"
+      ]
+    }
+  },
+  {
+    "id": "leffler-curative-gymnastics",
+    "category": "physicians",
+    "title": "Leffler and Ling’s curative gymnastics",
+    "summary": "The title calls the book a translation from a German manuscript. The preface identifies Ling’s movements as a central influence, and the later discussion explicitly links the system to Leffler’s reading of anatomy and physiology. Those ambitions are evidence of the author’s method, not proof that the exercises could treat each condition he names.",
+    "refs": [
+      {
+        "book": "leffler-1878",
+        "page": 9,
+        "label": "The English title leaf"
+      },
+      {
+        "book": "leffler-1878",
+        "page": 13,
+        "label": "Leffler’s preface"
+      },
+      {
+        "book": "leffler-1878",
+        "page": 160,
+        "label": "Discussion of curative movements"
+      }
+    ],
+    "reference": {
+      "kind": "Historical movement system",
+      "meaning": "Leffler’s 1878 English Hygiene describes a historical system that applied organized movements to medical aims.",
+      "aliases": [
+        "P H Ling",
+        "Major C Leffler",
+        "curative gymnastics",
+        "Swedish movements",
+        "Hygiene"
+      ],
+      "related": [
+        "mcconnell-and-still",
+        "household-physician-a-b"
+      ]
+    }
+  },
+  {
+    "id": "stout-five-schools",
+    "category": "physicians",
+    "title": "Stout’s five-school family manual",
+    "summary": "The title lists allopathic, homeopathic, hydropathic, Eclectic and herbal approaches. The author’s preface explains why rural readers were a focus and how accounts are organized. A separate symptoms table at the back focuses on early signs and points readers to the general index when it does not cover their subject.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 7,
+        "label": "The five approaches named"
+      },
+      {
+        "book": "stout-1885",
+        "page": 12,
+        "label": "The intended readers"
+      },
+      {
+        "book": "stout-1885",
+        "page": 530,
+        "label": "Scope of the symptoms table"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Stout deliberately brought several competing schools into one household book rather than presenting them as one system.",
+      "aliases": [
+        "H R Stout",
+        "Our Family Physician",
+        "five schools",
+        "table of symptoms",
+        "sick room"
+      ],
+      "related": [
+        "gunn-three-imprints",
+        "household-physician-a-b",
+        "coffin-family-herbal"
       ]
     }
   }

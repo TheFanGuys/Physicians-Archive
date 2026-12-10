@@ -1,7 +1,7 @@
 import { anatomyAtlas } from './anatomy-atlas';
 import {readingBlocks} from './reading-text';
-type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string}
-type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
+type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string;notes?:string}
+type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;titleLabel?:string;catalogRecord?:string;transcriptionSource?:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string;view?:'plate'}
@@ -71,7 +71,7 @@ function row(r:Row){
  const author=ready?matches[0].author:r.requested_author;
  const years=ready?[...new Set(matches.map(b=>b.year))].join('–'):r.requested_year;
  return `<section class="book-shelf-row"><div class="book-spine" aria-hidden="true"></div><div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
- ${ready?`<nav class="edition-actions" aria-label="Available editions">${matches.map((b,i)=>`<a href="${primaryBook(b)}">${matches.length>1?'Volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>`).join('')}</nav>`:'<small>Edition not yet available</small>'}</div></section>`;
+ ${ready?`<nav class="edition-actions" aria-label="Available editions">${matches.map((b,i)=>`<a href="${primaryBook(b)}">${matches.length>1?'Volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>`).join('')}</nav>`:`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
 }
 const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='all'?'':'/'+scope);
 const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-'));
@@ -244,11 +244,11 @@ async function reader(n:number,q='',id=pilotID){
   <button id="bookmark" aria-pressed="${!!bookmark()}">${bookmark()?'Bookmarked':'Bookmark'}</button></div>
   ${contents.length?`<section><h2>In this book</h2><ul class="book-toc">${contents.map(c=>`<li><a href="${go(c.page)}"${c.label===chapter?' aria-current="location"':''}><span>${esc(c.label)}</span><span>${c.page}</span></a></li>`).join('')}</ul></section>`:''}
   ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.title)}</a></li>`).join('')}</ul></section>`:''}
-  <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} Page numbers here follow the digital edition. Some transcriptions still contain errors.</p><div class="reader-menu-row">
-   <a href="${go(book.titlePage)}">Title page</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
+  <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} Page numbers here follow the digital edition. ${book.transcriptionSource?'Read from the keyed transcription.':'Some transcriptions still contain errors.'}</p><div class="reader-menu-row">
+   <a href="${go(book.titlePage)}">${esc(book.titleLabel||"Title page")}</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
    ${hasImage?`<a href="${screen==='scan'?go(p):readLink(id,p,q,'scan')}">${screen==='scan'?'Read text':'Page image'}</a>`:''}
    <button id="choose-pdf">Load a local copy</button><input id="pdf-file" type="file" accept="application/pdf,.pdf" hidden>
-  </div><a href="${esc(book.source)}" target="_blank" rel="noopener noreferrer">Digitization record</a></details>
+  </div><a href="${esc(book.source)}" target="_blank" rel="noopener noreferrer">Digitization record</a>${book.catalogRecord?` · <a href="${esc(book.catalogRecord)}" target="_blank" rel="noopener noreferrer">Catalog record</a>`:""}${book.transcriptionSource?` · <a href="${esc(book.transcriptionSource)}" target="_blank" rel="noopener noreferrer">Transcription source</a>`:""}</details>
  </div>
  <p class="sr" id="reader-status" role="status"></p>
  <section class="book-page" id="reading" aria-label="Book page">

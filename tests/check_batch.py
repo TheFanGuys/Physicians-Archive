@@ -8,7 +8,12 @@ known={'king-1858':len(base)}
 texts={'king-1858':base}
 for b in books:
  pack=[page for f in b['ocrParts'] for page in json.loads(gzip.decompress((d/f).read_bytes()))]
- assert len(pack)==b['pages'] and b.get('dateToken',str(b['year'])) in re.sub(r'[^A-Z0-9]','',pack[b.get('datePage',b['titlePage'])-1].upper())
+ assert len(pack)==b['pages']
+ date=b.get('datePage',b['titlePage'])
+ if b.get('dateEvidence') in ('title-facsimile','dated-catalog-record'):
+  assert str(date) in b['scans'] and len(b['notes'])>50
+ else:
+  assert b.get('dateToken',str(b['year'])) in re.sub(r'[^A-Z0-9]','',pack[date-1].upper())
  assert all((Path('docs')/x).exists() for x in b['scans'].values())
  assert len(b['sha256'])==64
  known[b['id']]=len(pack);texts[b['id']]=pack
@@ -50,3 +55,7 @@ for book,parts in edits.items():
  for page,txt in parts.items():assert 1<=int(page)<=known[book] and len(txt)>200
 assert len([t for t in topics if t.get('reference')])>=23
 assert all(set(t.get('reference',{}).get('related',[]))<={x['id'] for x in topics} for t in topics)
+
+if b:=by_id.get('culpeper-1652'):
+ assert b['ocrSource']=='eebo-tcp-1652' and len(b['transcriptionSHA256'])==64
+ assert 'Adders Tongue' in texts[b['id']][32] and 'ALPHABETICAL CATALOGUE' in texts[b['id']][191]
