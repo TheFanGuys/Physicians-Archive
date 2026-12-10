@@ -1,7 +1,7 @@
 import { anatomyAtlas } from './anatomy-atlas';
 import {readingBlocks} from './reading-text';
 type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string;notes?:string}
-type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;titleLabel?:string;catalogRecord?:string;transcriptionSource?:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
+type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;titleLabel?:string;catalogRecord?:string;transcriptionSource?:string;partialReason?:string;yearLabel?:string;renditionLabel?:string;pageBasis?:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string;view?:'plate'}
@@ -69,9 +69,9 @@ function row(r:Row){
  const matches=editions.filter(b=>b.row===r.id),ready=matches.length>0;
  const title=ready&&matches.length===1?matches[0].title:r.requested_title;
  const author=ready?matches[0].author:r.requested_author;
- const years=ready?[...new Set(matches.map(b=>b.year))].join('–'):r.requested_year;
+ const years=ready?[...new Set(matches.map(b=>b.yearLabel||String(b.year)))].join('–'):r.requested_year;
  return `<section class="book-shelf-row"><div class="book-spine" aria-hidden="true"></div><div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
- ${ready?`<nav class="edition-actions" aria-label="Available editions">${matches.map((b,i)=>`<a href="${primaryBook(b)}">${matches.length>1?'Volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>`).join('')}</nav>`:`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
+ ${ready?`${matches.every(b=>b.partialReason)?`<small>${esc(r.notes)}</small>`:""}<nav class="edition-actions" aria-label="Available editions">${matches.map((b,i)=>`<a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Volume '+(i+1):b.partialReason?'Read available text':'Read book'} <span aria-hidden="true">→</span></a>`).join('')}</nav>`:`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
 }
 const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='all'?'':'/'+scope);
 const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-'));
@@ -127,12 +127,14 @@ function catalog(mode='catalog'){
  if(mode==='az'){category('all',true);return;}
  const sort=(a:Row,b:Row)=>mode==='timeline'?(Number(a.requested_year.slice(0,4))||9999)-(Number(b.requested_year.slice(0,4))||9999)||a.requested_title.localeCompare(b.requested_title):a.requested_title.localeCompare(b.requested_title);
  const rows=[...data.rows].sort(sort);
- const available=rows.filter(r=>editions.some(b=>b.row===r.id));
+ const available=rows.filter(r=>editions.some(b=>b.row===r.id&&!b.partialReason));
+ const incomplete=rows.filter(r=>editions.some(b=>b.row===r.id)&&!available.includes(r));
  const pending=rows.filter(r=>!editions.some(b=>b.row===r.id));
  show(mode==='timeline'?'Publication timeline':'The Original Library',mode==='timeline'?'The archive organized by publication date.':'Search and read original books here, without leaving the Archive.',`
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
  <h2 class="shelf-heading">Ready to read <small>${available.length} titles</small></h2>
  <div class="book-shelf">${available.map(row).join('')}</div>
+ ${incomplete.length?`<h2 class="shelf-heading">Available in part <small>${incomplete.length} titles</small></h2><div class="book-shelf">${incomplete.map(row).join('')}</div>`:""}
  <details class="books-pending"><summary>Full book list · ${pending.length} titles not yet available</summary><div class="book-shelf">${pending.map(row).join('')}</div></details>`);
  const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),'books');};
 }
@@ -237,14 +239,14 @@ async function reader(n:number,q='',id=pilotID){
    ${p<pages.length?`<a href="${go(p+1)}" aria-label="Next page"><span>Next</span> ›</a>`:'<span></span>'}</nav>`;}
  $('#landing').hidden=true;$('#view').hidden=false;
  $('#view').innerHTML=`<article class="paper book-paper">
- <header class="book-heading"><a class="crumb" href="#catalog">‹ Books</a><h1>${esc(book.title)}</h1><p>${esc(book.author)} · ${book.year}</p></header>
+ <header class="book-heading"><a class="crumb" href="#catalog">‹ Books</a><h1>${esc(book.title)}</h1><p>${esc(book.author)} · ${esc(book.yearLabel||String(book.year))}</p></header>
  <div class="book-controls">${pager()}<button class="reader-more" id="reader-tools" aria-expanded="false" aria-controls="reader-menu" type="button" aria-label="Reading tools">•••</button></div>
  <div class="reader-menu" id="reader-menu" hidden>
   <div class="reader-menu-row"><form id="jump-form"><label for="page-number">Go to page</label><input id="page-number" type="number" min="1" max="${pages.length}" inputmode="numeric" value="${p}"><button type="submit">Go</button></form>
   <button id="bookmark" aria-pressed="${!!bookmark()}">${bookmark()?'Bookmarked':'Bookmark'}</button></div>
   ${contents.length?`<section><h2>In this book</h2><ul class="book-toc">${contents.map(c=>`<li><a href="${go(c.page)}"${c.label===chapter?' aria-current="location"':''}><span>${esc(c.label)}</span><span>${c.page}</span></a></li>`).join('')}</ul></section>`:''}
-  ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.title)}</a></li>`).join('')}</ul></section>`:''}
-  <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} Page numbers here follow the digital edition. ${book.transcriptionSource?'Read from the keyed transcription.':'Some transcriptions still contain errors.'}</p><div class="reader-menu-row">
+  ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.renditionLabel||b.title)}</a></li>`).join('')}</ul></section>`:''}
+  <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} ${book.pageBasis?esc(book.pageBasis):'Page numbers here follow the digital edition.'} ${book.transcriptionSource?'Read from the credited transcription.':'Some transcriptions still contain errors.'}</p><div class="reader-menu-row">
    <a href="${go(book.titlePage)}">${esc(book.titleLabel||"Title page")}</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
    ${hasImage?`<a href="${screen==='scan'?go(p):readLink(id,p,q,'scan')}">${screen==='scan'?'Read text':'Page image'}</a>`:''}
    <button id="choose-pdf">Load a local copy</button><input id="pdf-file" type="file" accept="application/pdf,.pdf" hidden>

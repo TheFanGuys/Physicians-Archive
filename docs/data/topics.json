@@ -439,7 +439,7 @@
     "id": "trall-cookbook-guide",
     "category": "nutrition",
     "title": "How to read Trall’s 1854 cookbook",
-    "summary": "Trall wrote a book of arguments about food as well as a cookbook. The preface explains his two aims; the contents show where his discussions of ingredients and preservation give way to breads, cakes, vegetables, and fruit. The index is useful for finding a specific ingredient without reading his dietary arguments first.",
+    "summary": "Trall wrote a book of arguments about food as well as a cookbook. The preface explains his two aims; the contents show where his discussions of ingredients and preservation give way to breads, cakes, vegetables, and fruit. The index is useful for finding a specific ingredient without reading his dietary arguments first. Trall also included a separate dietetics and cookery division in the encyclopedia’s first volume. The 1854 encyclopedia and the separate cookbook now have their own reading records.",
     "refs": [
       {
         "book": "trall-1854",
@@ -460,6 +460,11 @@
         "book": "trall-1854",
         "page": 225,
         "label": "Opening of the index"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 22,
+        "label": "Hydropathic cookery in the encyclopedia contents"
       }
     ]
   },
@@ -4901,7 +4906,7 @@
     "id": "demulcent",
     "category": "preparations",
     "title": "Demulcents",
-    "summary": "Helme’s vocabulary translates the word directly. Gardner and Aylworth apply it to the inner bark of slippery elm but also attach several other terms to the same entry. The two uses show why a general pharmacy label is not the same as evidence for each condition listed.",
+    "summary": "Helme’s vocabulary translates the word directly. Gardner and Aylworth apply it to the inner bark of slippery elm but also attach several other terms to the same entry. The two uses show why a general pharmacy label is not the same as evidence for each condition listed. Cook’s Therapeutics places demulcents next to escharotics in a historical classification; his chapter helps distinguish a traditional category from a specific plant entry.",
     "refs": [
       {
         "book": "helme-1852",
@@ -4912,6 +4917,11 @@
         "book": "gardner-aylworth-1836",
         "page": 37,
         "label": "Slippery elm in the materia medica"
+      },
+      {
+        "book": "cook-1869-therapeutics",
+        "page": 156,
+        "label": "Cook’s classification"
       }
     ],
     "reference": {
@@ -5254,7 +5264,7 @@
     "id": "catmint-nep",
     "category": "botanicals",
     "title": "Nep or catmint in Culpeper",
-    "summary": "The 1652 account describes a common garden plant with square stalks and compares its leaves with mints. The shape and growth details tell you what Culpeper meant by his local name. An old name is a search clue, not enough to assign a modern species to every use of that name in another book.",
+    "summary": "The 1652 account describes a common garden plant with square stalks and compares its leaves with mints. The shape and growth details tell you what Culpeper meant by his local name. An old name is a search clue, not enough to assign a modern species to every use of that name in another book. Goodenough’s herb index cross-references catmint, catnip, and catwort to the same printed number. That index convention in one book is a clue, not authority to identify every old use of any of those words as one species.",
     "refs": [
       {
         "book": "culpeper-1652",
@@ -5265,6 +5275,11 @@
         "book": "culpeper-1652",
         "page": 29,
         "label": "Historical herb-name catalogue"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 846,
+        "label": "Cross-references under catmint"
       }
     ],
     "reference": {
@@ -5575,6 +5590,345 @@
         "gunn-three-imprints",
         "household-physician-a-b",
         "coffin-family-herbal"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-1904-imprint",
+    "category": "physicians",
+    "title": "How Goodenough’s title page dates the book",
+    "summary": "The small red banner at the foot of the illustrated title leaf reads 1904. The facing page records the publisher’s 1902 copyright and a Library of Congress receipt in 1907. The illustrator put the 1904 date in a panel that the machine transcription missed.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 3,
+        "label": "Illustrated title"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 4,
+        "label": "Copyright and receipt stamp"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "Three dates appear in this copy, and they record different events.",
+      "aliases": [
+        "Josephus Goodenough",
+        "1904",
+        "1902 copyright",
+        "1907 receipt",
+        "Favorite Medical Receipt Book"
+      ],
+      "related": [
+        "weaver-numbered-index",
+        "gunn-three-imprints"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-how-compiled",
+    "category": "physicians",
+    "title": "Goodenough’s contributors and household index",
+    "summary": "The preface explains what Goodenough sought from other practitioners. The printed list names many contributors and acknowledges that some did not wish to be named. The final household index is separate from the medical and herb indexes, so a domestic tip and a clinical claim are not the same kind of entry.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 13,
+        "label": "Editor’s preface"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 15,
+        "label": "List of physicians"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 852,
+        "label": "Separate household index"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Goodenough’s book is a compilation of contributors’ entries rather than a single physician’s casebook.",
+      "aliases": [
+        "favorite receipts",
+        "Josephus Goodenough",
+        "contributors",
+        "household receipts"
+      ],
+      "related": [
+        "stout-five-schools",
+        "weaver-numbered-index"
+      ]
+    }
+  },
+  {
+    "id": "culpeper-first-and-complete",
+    "category": "botanicals",
+    "title": "What changed between Culpeper’s herbal editions",
+    "summary": "The first edition’s planetary catalogue groups plants under planets. The later edition makes the groups easier to look up with an alphabetical table that also names the associated planets. It opens with colored botanical engravings; names and printed page numbers cannot be assumed interchangeable across editions.",
+    "refs": [
+      {
+        "book": "culpeper-1652",
+        "page": 29,
+        "label": "Planet-first catalogue"
+      },
+      {
+        "book": "culpeper-1852",
+        "page": 34,
+        "label": "Alphabetical table"
+      },
+      {
+        "book": "culpeper-1852",
+        "page": 6,
+        "label": "Illustrated frontispiece"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The Archive keeps the 1652 English Physitian separate from the illustrated 1852 Complete Herbal.",
+      "aliases": [
+        "Culpeper 1652",
+        "Culpeper 1852",
+        "Complete Herbal",
+        "botanical plates",
+        "Milner Sowerby"
+      ],
+      "related": [
+        "culpeper-planet-catalog",
+        "culpeper-two-copies",
+        "bigelow-from-field-to-plate"
+      ]
+    }
+  },
+  {
+    "id": "trall-encyclopedia-pair",
+    "category": "physicians",
+    "title": "Trall’s 1854 encyclopedia in two volumes",
+    "summary": "Volume I opens with figures and an outline of anatomy, then moves into diet and cookery. Volume II begins with Part V on water-cure theory and practice and ends with the index. A binding can contain volumes printed in different years: you can see why the Archive checked each title leaf separately.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 17,
+        "label": "Volume I title leaf"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 20,
+        "label": "Contents of the encyclopedia"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v2",
+        "page": 8,
+        "label": "Volume II title leaf"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v2",
+        "page": 10,
+        "label": "Part V opening"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The two 1854 volumes are read together, even though the surviving digital copies come from different libraries.",
+      "aliases": [
+        "Russell Trall",
+        "Hydropathic Encyclopedia",
+        "1854 Volume I",
+        "1854 Volume II",
+        "Fowlers and Wells"
+      ],
+      "related": [
+        "trall-cookbook-guide",
+        "kneipp-two-english-books"
+      ]
+    }
+  },
+  {
+    "id": "cook-two-reading-sections",
+    "category": "physicians",
+    "title": "How to read William Cook’s dispensatory",
+    "summary": "In Therapeutics, Cook explains his historical categories and then discusses individual classes. The materia medica provides its own alphabetical table and index, where readers can find records by an old Latin or familiar common name. The editions shown here are reset reading versions, not facsimiles of every original printed page.",
+    "refs": [
+      {
+        "book": "cook-1869-therapeutics",
+        "page": 9,
+        "label": "Opening of Therapeutics"
+      },
+      {
+        "book": "cook-1869-therapeutics",
+        "page": 156,
+        "label": "Demulcents and escharotics"
+      },
+      {
+        "book": "cook-1869-materia-medica",
+        "page": 7,
+        "label": "Materia medica index"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "The accessible reprints separate Cook’s discussion of therapeutic categories from the alphabetical materia medica.",
+      "aliases": [
+        "William Cook",
+        "Physio-Medical Dispensatory",
+        "Therapeutics",
+        "Materia Medica",
+        "1869"
+      ],
+      "related": [
+        "bigelow-two-reference-books",
+        "dispensatory-genre",
+        "demulcent"
+      ]
+    }
+  },
+  {
+    "id": "colby-1848-preface",
+    "category": "physicians",
+    "title": "Colby’s fourth-edition preface and a third-edition title leaf",
+    "summary": "The reproduction’s front image says third edition, but the May 1848 publisher’s preface says that three editions had already appeared and introduces the fourth. The Archive treats that preface as evidence for the later text, not as proof that the reproduced cover or every reading page is from the same printing.",
+    "refs": [
+      {
+        "book": "colby-1848-reader",
+        "page": 8,
+        "label": "May 1848 preface"
+      },
+      {
+        "book": "colby-1848-reader",
+        "page": 9,
+        "label": "Opening of Part I"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "A reproduced book can include evidence from more than one edition.",
+      "aliases": [
+        "Benjamin Colby",
+        "A Guide to Health",
+        "May 1848",
+        "fourth edition",
+        "Thomsonianism"
+      ],
+      "related": [
+        "fox-nadin-and-thomson",
+        "alexander-and-samuel-thomson"
+      ]
+    }
+  },
+  {
+    "id": "thomas-1907-revision",
+    "category": "physicians",
+    "title": "Thomas’s 1907 revision and its organ-system outline",
+    "summary": "The two signed prefaces appear together. The following parts are ordered by infectious diseases and by body systems rather than by remedies. Unlike the shorter pocket guides, the structure lets the reader compare the kind of information Thomas put under definition, cause, symptoms, or diagnosis.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 3,
+        "label": "Two prefaces and dates"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 4,
+        "label": "Introduction"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 262,
+        "label": "Respiratory division opening"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The reproduction includes the author’s prefaces for both the first edition and the dated 1907 revision.",
+      "aliases": [
+        "Rolla Thomas",
+        "Eclectic Practice of Medicine",
+        "second edition",
+        "1906",
+        "1907"
+      ],
+      "related": [
+        "niederkorn-organ-index",
+        "scudder-three-reference-books",
+        "household-physician-a-b"
+      ]
+    }
+  },
+  {
+    "id": "kuhne-dated-preface",
+    "category": "physicians",
+    "title": "Kuhne’s preface and the limits of testimonial evidence",
+    "summary": "Those first-person reports are useful primary evidence of how Kuhne presented his methods and how sympathizers wrote about them. They are not independent evidence that his account of disease was correct. The digitized reading edition does not provide enough imprint information to claim the exact printing.",
+    "refs": [
+      {
+        "book": "kuhne-c1892-reader",
+        "page": 5,
+        "label": "Dated English preface"
+      },
+      {
+        "book": "kuhne-c1892-reader",
+        "page": 6,
+        "label": "Plan of the book"
+      },
+      {
+        "book": "kuhne-c1892-reader",
+        "page": 305,
+        "label": "Closing testimonials"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reading",
+      "meaning": "The English preface describes the publication’s reception in 1892; the volume also includes reader and client testimonials.",
+      "aliases": [
+        "Louis Kuhne",
+        "New Science of Healing",
+        "Leipzig",
+        "English translation",
+        "case testimonials"
+      ],
+      "related": [
+        "leffler-curative-gymnastics",
+        "scudder-evidence-and-observation"
+      ]
+    }
+  },
+  {
+    "id": "guernsey-1905-structure",
+    "category": "physicians",
+    "title": "Guernsey’s life-stage outline",
+    "summary": "The contents move from infancy to childhood, adolescence, and marriage. The 1905 title and older copyright are distinct, and the introductory material states the author’s didactic purpose. Read it as evidence of an early twentieth-century moral and household-health outlook.",
+    "refs": [
+      {
+        "book": "guernsey-1905",
+        "page": 1,
+        "label": "1905 publication information"
+      },
+      {
+        "book": "guernsey-1905",
+        "page": 11,
+        "label": "Ten-chapter outline"
+      },
+      {
+        "book": "guernsey-1905",
+        "page": 27,
+        "label": "Opening of childhood chapter"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Guernsey organized his handbook by life stages and social roles, rather than by symptoms or plants.",
+      "aliases": [
+        "Henry Guernsey",
+        "Plain Talks",
+        "1905",
+        "1882 copyright",
+        "life stages"
+      ],
+      "related": [
+        "gunn-three-imprints",
+        "stout-five-schools"
       ]
     }
   }

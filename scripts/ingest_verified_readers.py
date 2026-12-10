@@ -4,6 +4,7 @@ import csv, gzip, hashlib, json, re, sys, xml.etree.ElementTree as ET
 from pathlib import Path
 import fitz
 from PIL import Image
+from reading_catalog import write_reading_catalog
 from tcp_1652_pages import aligned_text, TCP_SHA, TCP_URL
 
 src=Path(sys.argv[1])
@@ -38,7 +39,10 @@ for s in spec:
             pages=aligned_text(src/'A35365.xml',pages)
     start=s['start']; tp=s['titlePage']
     with fitz.open(pdf) as doc:
-        assert len(doc)==len(pages)==s['pages'],id
+        assert len(doc)==len(pages)==s.get('sourcePages',s['pages']),id
+        if 'sourcePages' in s:
+            assert 1<=s['pages']<=len(doc) and s['notes'],id
+            pages=pages[:s['pages']]
         flat=re.sub(r'[^A-Z0-9]','',pages[tp-1].upper())
         assert s['titleToken'] in flat,(id,flat)
         date=s.get('datePage',tp)
@@ -71,19 +75,8 @@ for s in spec:
                 'notes':s.get('notes',''),'rights':'Historical work: public domain in the United States',
                 'ocrSource':ocr,'transcription':('Keyed EEBO–TCP transcription, CC0, aligned to the 1652 facsimile.' if ocr=='eebo-tcp-1652' else 'Page-aligned source OCR, not fully proofread.'),
                 **({'transcriptionSource':TCP_URL,'transcriptionSHA256':TCP_SHA} if ocr=='eebo-tcp-1652' else {}),
-                **{key:s[key] for key in ('titleLabel','catalogRecord') if key in s}})
+                **{key:s[key] for key in ('titleLabel','catalogRecord','partialReason','yearLabel','renditionLabel','sourcePages') if key in s}})
     index[id]=dict(start=start,contents=[dict(label=label,page=p) for p,label in s['contents']])
 ids={x['id'] for x in new}
 eds=[x for x in editions if x['id'] not in ids]+new
-put(data/'editions.json',eds); put('data/edition-ledger.json',eds); put(data/'reading-index.json',index)
-c=read(data/'catalog.json')
-for row in c['rows']:
-    matches=[b for b in new if b['row']==row['id']]
-    if not matches: continue
-    row.update(status='Searchable in archive',verified_edition='; '.join(f"{b['title']} ({b['year']})" for b in matches),
-               download_url=matches[0]['original'],sha256=matches[0]['sha256'],
-               notes='Exact year verified on the title or publication leaf. See the edition ledger for copy details and every volume.')
-with Path('data/reconciliation.csv').open('w',newline='') as f:
-    wr=csv.DictWriter(f,fieldnames=list(c['rows'][0]),lineterminator='\n');wr.writeheader();wr.writerows(c['rows'])
-c['stats'].update(acquired=len({b['row'] for b in eds}|{'B009'}),scansTotal=c['stats']['pages']+sum(b['pages'] for b in eds))
-put(data/'catalog.json',c); print(c['stats'])
+write_reading_catalog(eds,index,{b['row'] for b in new})

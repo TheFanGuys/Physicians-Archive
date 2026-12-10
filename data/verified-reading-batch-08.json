@@ -1,0 +1,289 @@
+[
+  {
+    "id": "goodenough-1904",
+    "row": "B015",
+    "identifier": "favoritemedicalr00good",
+    "pdf": "favoritemedicalr00good.pdf",
+    "title": "The Favorite Medical Receipt Book and Home Doctor",
+    "author": "Josephus Goodenough, editor",
+    "year": 1904,
+    "titlePage": 3,
+    "datePage": 3,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1904",
+    "start": 19,
+    "titleToken": "J0SEPHU5GOODENOUGH",
+    "pages": 862,
+    "textRange": [
+      3,
+      853
+    ],
+    "notes": "The banner at the foot of the illustrated title leaf reads 1904 and the Library of Congress catalog dates the book 1904. The verso separately lists the 1902 copyright and a 1907 receipt stamp. The final printed index ends at page 771.",
+    "contents": [
+      [
+        3,
+        "Title page"
+      ],
+      [
+        13,
+        "Editor’s preface"
+      ],
+      [
+        15,
+        "Contributors"
+      ],
+      [
+        19,
+        "Department I"
+      ],
+      [
+        852,
+        "Household receipts index"
+      ]
+    ],
+    "anchors": [
+      [
+        13,
+        "compiler and editor"
+      ],
+      [
+        15,
+        "physicians whose favorite remedies"
+      ],
+      [
+        19,
+        "department i."
+      ],
+      [
+        852,
+        "index to miscellaneous household receipts"
+      ]
+    ],
+    "images": [
+      3,
+      4,
+      18,
+      853
+    ],
+    "publisher": "Detroit, Mich., F. B. Dickerson, co.",
+    "contributor": "The Library of Congress",
+    "sha256": "b61d994ef811c9d06c360e2f65e2d0b009648247c66c1b5da6fdec8d4a370c92",
+    "xmlSha1": "a4f7e10d5676e38155d1cdd639b327ff7223bedd",
+    "catalogRecord": "https://www.loc.gov/item/07012281/"
+  },
+  {
+    "id": "culpeper-1852",
+    "row": "B043",
+    "identifier": "53357467.6000.emory.edu",
+    "pdf": "53357467_6000.pdf",
+    "title": "Culpeper’s Complete Herbal",
+    "author": "Nicholas Culpeper",
+    "year": 1852,
+    "titlePage": 32,
+    "datePage": 32,
+    "dateEvidence": "dated-catalog-record",
+    "dateToken": "1852",
+    "start": 34,
+    "titleToken": "COMPLETEHERBAL",
+    "pages": 466,
+    "textRange": [
+      32,
+      462
+    ],
+    "notes": "Emory University’s Calhoun Medical Library holding. The Milner and Sowerby title leaf is undated; Emory and the Biodiversity Heritage Library identify this impression as 1852. Printed text ends at page 431. Includes a color frontispiece and botanical plates.",
+    "contents": [
+      [
+        6,
+        "Illustrated frontispiece"
+      ],
+      [
+        32,
+        "Title page"
+      ],
+      [
+        34,
+        "Herbs and their planets"
+      ],
+      [
+        454,
+        "Historical disease index"
+      ]
+    ],
+    "anchors": [
+      [
+        34,
+        "an alphabetical table"
+      ],
+      [
+        454,
+        "cured by the foregoing herbs"
+      ]
+    ],
+    "images": [
+      5,
+      6,
+      7,
+      9,
+      12,
+      14,
+      16,
+      19,
+      23,
+      28,
+      29,
+      30,
+      32,
+      462
+    ],
+    "publisher": "Milner and Sowerby, London and Halifax",
+    "contributor": "Emory University, Woodruff Health Sciences Center Library",
+    "sha256": "aa467ef3eb7ad0a5957d612d492a559d20656057309325ead74b509594acb1d4",
+    "xmlSha1": "00b019126d63c72a18432c8b856c13a049c3a293",
+    "catalogRecord": "https://www.biodiversitylibrary.org/bibliography/104594"
+  },
+  {
+    "id": "trall-encyclopedia-1854-v1",
+    "row": "B047",
+    "identifier": "63950840R.nlm.nih.gov",
+    "pdf": "63950840R.pdf",
+    "title": "The Hydropathic Encyclopedia, Volume I",
+    "author": "Russell T. Trall",
+    "year": 1854,
+    "titlePage": 17,
+    "datePage": 17,
+    "dateToken": "1854",
+    "pages": 476,
+    "sourcePages": 1010,
+    "textRange": [
+      17,
+      476
+    ],
+    "start": 25,
+    "titleToken": "THEHYDROPATHICENCYCLOPEDIA",
+    "contents": [
+      [
+        17,
+        "Title page"
+      ],
+      [
+        19,
+        "Preface"
+      ],
+      [
+        20,
+        "Analysis of the contents"
+      ],
+      [
+        25,
+        "Introduction"
+      ],
+      [
+        458,
+        "Dietetics (continued)"
+      ]
+    ],
+    "anchors": [
+      [
+        19,
+        "preface"
+      ],
+      [
+        20,
+        "analysis of the contents"
+      ],
+      [
+        25,
+        "introduction"
+      ],
+      [
+        458,
+        "dietetics"
+      ]
+    ],
+    "images": [
+      6,
+      7,
+      14,
+      15,
+      17,
+      476
+    ],
+    "notes": "Volume I title leaf reads 1854, despite the catalog date for this mixed-imprint binding. The same bound copy’s Volume II is dated 1851, so it is not included here. The archive uses the separately digitized 1854 Volume II (Harvard/Countway).",
+    "publisher": "New York: Fowlers and Wells",
+    "contributor": "U.S. National Library of Medicine",
+    "sha256": "07ae0482b7b29dc5e8d2cdf00bb140e9137e6f22730e043379264803e7b34fa7",
+    "xmlSha1": "cac05df51b0def4d58608a6a249cfc109e200ca7",
+    "renditionLabel": "Read Volume I"
+  },
+  {
+    "id": "trall-encyclopedia-1854-v2",
+    "row": "B047",
+    "identifier": "hydropathicency01tralgoog",
+    "pdf": "hydropathicency01tralgoog.pdf",
+    "title": "The Hydropathic Encyclopedia, Volume II",
+    "author": "Russell T. Trall",
+    "year": 1854,
+    "titlePage": 8,
+    "datePage": 8,
+    "dateEvidence": "source-text",
+    "dateToken": "1854",
+    "start": 10,
+    "titleToken": "THEHYDROPATHICENCYCLOPEDIA",
+    "pages": 521,
+    "textRange": [
+      8,
+      511
+    ],
+    "notes": "Harvard/Countway copy. Its title leaf explicitly identifies Volume II, 1854. Volume I is provided separately from the National Library of Medicine’s 1854 title leaf, in a mixed-date binding.",
+    "contents": [
+      [
+        8,
+        "Title page"
+      ],
+      [
+        10,
+        "Part V · Theory and practice"
+      ],
+      [
+        30,
+        "Water-cure processes"
+      ],
+      [
+        83,
+        "Pathology and therapeutics"
+      ],
+      [
+        503,
+        "Combined index (continued)"
+      ]
+    ],
+    "anchors": [
+      [
+        10,
+        "philosophy of water-cure"
+      ],
+      [
+        30,
+        "water-cure processes"
+      ],
+      [
+        83,
+        "pathology and therapeutics"
+      ],
+      [
+        503,
+        "index"
+      ]
+    ],
+    "images": [
+      8,
+      9,
+      511
+    ],
+    "publisher": "New York : Fowlers and Wells",
+    "contributor": "Harvard University",
+    "sha256": "8c24ee7eedd1c9291b0a04cf6158bf1f02c4eca79007f58b124a5020d6eab07c",
+    "xmlSha1": "e5df21e5a56c73c0b1850edc7087116cefd059d2",
+    "renditionLabel": "Read Volume II"
+  }
+]

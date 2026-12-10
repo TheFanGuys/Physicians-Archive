@@ -1,0 +1,595 @@
+[
+  {
+    "id": "guernsey-1905",
+    "row": "B063",
+    "title": "Plain Talks on Avoided Subjects",
+    "author": "Henry N. Guernsey",
+    "year": 1905,
+    "files": [
+      {
+        "filename": "guernsey-1905-gutenberg.html",
+        "url": "https://www.gutenberg.org/cache/epub/31671/pg31671-images.html",
+        "pages": 126,
+        "sha256": "3137a5d41a47d80c0b17353e250f0568eed12eace3121b57f8f6720bf6dbc219"
+      }
+    ],
+    "source": "https://www.gutenberg.org/ebooks/31671",
+    "original": "https://www.gutenberg.org/cache/epub/31671/pg31671-images.html",
+    "publisher": "Philadelphia: F. A. Davis Company",
+    "contributor": "Project Gutenberg transcription based on the 1905 edition",
+    "notes": "The publication line reads 1905, separately from the 1882 copyright. The title and unnumbered front matter are grouped, and numbered pages follow the Gutenberg transcription’s printed-page anchors. Original ten chapters, index, and notes are included.",
+    "start": 13,
+    "titlePage": 1,
+    "titleCheckPage": 1,
+    "titleToken": "PLAINTALKSONAVOIDEDSUBJECTS",
+    "datePage": 1,
+    "dateToken": "1905",
+    "pages": 126,
+    "readingSource": "gutenberg-html",
+    "contents": [
+      [
+        1,
+        "Title and front matter"
+      ],
+      [
+        9,
+        "Preface"
+      ],
+      [
+        11,
+        "Contents"
+      ],
+      [
+        13,
+        "Chapter I · Introductory"
+      ],
+      [
+        24,
+        "Chapter II · The infant"
+      ],
+      [
+        27,
+        "Chapter III · Childhood"
+      ],
+      [
+        84,
+        "Marriage · The husband"
+      ],
+      [
+        90,
+        "Marriage · The wife"
+      ],
+      [
+        100,
+        "Marriage · Husband and wife"
+      ],
+      [
+        121,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        1,
+        "plain talks"
+      ],
+      [
+        9,
+        "preface"
+      ],
+      [
+        11,
+        "contents"
+      ],
+      [
+        13,
+        "chapter i."
+      ],
+      [
+        24,
+        "the infant"
+      ],
+      [
+        27,
+        "childhood"
+      ],
+      [
+        84,
+        "marriage"
+      ],
+      [
+        90,
+        "marriage"
+      ],
+      [
+        100,
+        "marriage"
+      ],
+      [
+        121,
+        "index"
+      ]
+    ],
+    "pageBasis": "From page 9 onward the numbers are the printed page references keyed by the digitizer.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "titleLabel": "Title and front matter"
+  },
+  {
+    "id": "colby-1848-reader",
+    "row": "B041",
+    "title": "A Guide to Health",
+    "author": "Benjamin Colby",
+    "year": 1848,
+    "files": [
+      {
+        "filename": "colby-swsbm-1848.pdf",
+        "url": "https://swsbm.org/wp-content/uploads/2023/08/ColbyAll.pdf",
+        "pages": 133,
+        "sha256": "0eccbf0a88405bc6910231b36bd9d024eea5447980503ff18536afbc52423446",
+        "omitEditorialPages": [
+          3
+        ]
+      }
+    ],
+    "source": "https://swsbm.org/a-guide-to-health-1848-by-benjamin-colby/",
+    "original": "https://swsbm.org/wp-content/uploads/2023/08/ColbyAll.pdf",
+    "publisher": "Milford, New Hampshire",
+    "contributor": "Southwest School of Botanical Medicine historical reading edition",
+    "notes": "The reproduction includes the May 1848 fourth-edition preface, but illustrates it with an 1846 third-edition title leaf. The preface and all six parts are provided as transcribed, not as an independently verified fourth-edition facsimile.",
+    "start": 9,
+    "titlePage": 9,
+    "titleCheckPage": 9,
+    "titleToken": "AGUIDETOHEALTH",
+    "datePage": 8,
+    "dateToken": "MAY1848",
+    "pages": 133,
+    "readingSource": "reformatted-pdf",
+    "contents": [
+      [
+        4,
+        "Preface"
+      ],
+      [
+        8,
+        "1848 fourth-edition preface"
+      ],
+      [
+        9,
+        "Part I · The science of medicine"
+      ],
+      [
+        131,
+        "Final section (continued)"
+      ]
+    ],
+    "anchors": [
+      [
+        4,
+        "preface"
+      ],
+      [
+        8,
+        "preface to the fourth edition"
+      ],
+      [
+        9,
+        "the science of medicine"
+      ],
+      [
+        131,
+        "testimony of regular physicians"
+      ]
+    ],
+    "pageBasis": "Page numbers follow this reading edition, not the original printed pagination.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "partialReason": "The six-part reprint is readable; its 1848 preface and 1846 cover come from different editions.",
+    "renditionLabel": "Read the historical reprint",
+    "titleLabel": "Opening chapter"
+  },
+  {
+    "id": "cook-1869-therapeutics",
+    "row": "B044",
+    "title": "The Physio-Medical Dispensatory: Therapeutics",
+    "author": "William H. Cook",
+    "year": 1869,
+    "files": [
+      {
+        "filename": "cook-therapeutics-1869.pdf",
+        "url": "https://medherb.com/cook/Cook_Therapeutics.pdf",
+        "pages": 157,
+        "sha256": "7d03f9e5064b5c0c8efa69a34b3db5152dae4d3ef98c21c580324b838a0ae42b",
+        "sort": false
+      }
+    ],
+    "source": "https://medherb.com/cook/html/cover.htm",
+    "original": "https://medherb.com/cook/Cook_Therapeutics.pdf",
+    "publisher": "Cincinnati: William H. Cook",
+    "contributor": "Medical Herbalism reprint; Charles Taylor (text), Paul Bergner (index and design)",
+    "notes": "An explicitly public-domain reprint of the therapeutics section. The original 832-page imprint is not reproduced here page for page. The companion materia medica is also available; whole-edition collation is still pending.",
+    "start": 9,
+    "titlePage": 1,
+    "titleCheckPage": 1,
+    "titleToken": "THEPHYSIOMEDICALDISPENSATORY",
+    "datePage": 1,
+    "dateToken": "1869",
+    "pages": 157,
+    "readingSource": "reformatted-pdf",
+    "contents": [
+      [
+        1,
+        "Title and reproduction"
+      ],
+      [
+        3,
+        "Contents"
+      ],
+      [
+        9,
+        "Therapeutics"
+      ],
+      [
+        156,
+        "Classification: demulcents and escharotics"
+      ]
+    ],
+    "anchors": [
+      [
+        1,
+        "the physio-medical dispensatory"
+      ],
+      [
+        3,
+        "table of contents"
+      ],
+      [
+        9,
+        "therapeutics"
+      ],
+      [
+        156,
+        "demulcents"
+      ]
+    ],
+    "pageBasis": "Page numbers follow this reading edition, not the original printed pagination.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "partialReason": "Therapeutics and materia medica are readable. Still checking the full 1869 printing against these reprints.",
+    "renditionLabel": "Read Therapeutics"
+  },
+  {
+    "id": "cook-1869-materia-medica",
+    "row": "B044",
+    "title": "The Physio-Medical Dispensatory: Materia Medica",
+    "author": "William H. Cook",
+    "year": 1869,
+    "files": [
+      {
+        "filename": "cook-soil-1869.pdf",
+        "url": "https://soilandhealth.org/wp-content/uploads/04.medical.library/0401.herbalmedicine/040104.Cook-A_Physio-Medical_Dispensatory.pdf",
+        "pages": 538,
+        "sha256": "64d4143199f3512cb0e59e3def8a563a546e2ee60963e0281e374e36a1e31bdb",
+        "sort": false
+      }
+    ],
+    "source": "https://soilandhealth.org/book/a-physio-medical-dispensatory/",
+    "original": "https://soilandhealth.org/wp-content/uploads/04.medical.library/0401.herbalmedicine/040104.Cook-A_Physio-Medical_Dispensatory.pdf",
+    "publisher": "Cincinnati: William H. Cook",
+    "contributor": "Medical Herbalism reprint; Charles Taylor (text), Paul Bergner and Christine Schubert (edition)",
+    "notes": "The public-domain edition distributed by Medical Herbalism and Soil and Health. A–Z text and vocabulary index are searchable. The companion therapeutics reprint is linked separately.",
+    "start": 22,
+    "titlePage": 1,
+    "titleCheckPage": 1,
+    "titleToken": "THEPHYSIOMEDICALDISPENSATORY",
+    "datePage": 1,
+    "dateToken": "1869",
+    "pages": 538,
+    "readingSource": "reformatted-pdf",
+    "contents": [
+      [
+        1,
+        "Title and reproduction"
+      ],
+      [
+        3,
+        "Contents"
+      ],
+      [
+        7,
+        "Index"
+      ],
+      [
+        22,
+        "Materia medica · A"
+      ],
+      [
+        537,
+        "Materia medica · Z"
+      ]
+    ],
+    "anchors": [
+      [
+        1,
+        "the physio-medical dispensatory"
+      ],
+      [
+        3,
+        "table of contents"
+      ],
+      [
+        7,
+        "index"
+      ],
+      [
+        22,
+        "abelmoschus esculentus"
+      ],
+      [
+        537,
+        "zingiber officinale"
+      ]
+    ],
+    "pageBasis": "Page numbers follow this reading edition, not the original printed pagination.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "partialReason": "Therapeutics and materia medica are readable. Still checking the full 1869 printing against these reprints.",
+    "renditionLabel": "Read Materia Medica"
+  },
+  {
+    "id": "kuhne-c1892-reader",
+    "row": "B053",
+    "title": "The New Science of Healing",
+    "author": "Louis Kuhne",
+    "year": 1892,
+    "files": [
+      {
+        "filename": "kuhne-soil-c1892.pdf",
+        "url": "https://soilandhealth.org/wp-content/uploads/02/0201hyglibcat/020160.khune/kuhne.pdf",
+        "pages": 308,
+        "sha256": "5f6393001595a1a305433c615d743295814dc1d56c00b18d3c3e70a052a69a60"
+      }
+    ],
+    "source": "https://soilandhealth.org/book/the-new-science-of-healing-or-the-doctrine-of-the-oneness-of-all-diseases-forming-the-basis-of-a-uniform-method-of-cure-without-medicines-and-without-operations/",
+    "original": "https://soilandhealth.org/wp-content/uploads/02/0201hyglibcat/020160.khune/kuhne.pdf",
+    "publisher": "Leipzig: Louis Kuhne",
+    "contributor": "Soil and Health Library historical reading edition",
+    "notes": "The title has no clear numeric imprint date in this reproduction. The English preface is signed April 2, 1892, and the library catalogs it circa 1892. Contains the text through the concluding historical testimonials; original textbook pagination differs.",
+    "start": 6,
+    "titlePage": 2,
+    "titleCheckPage": 2,
+    "titleToken": "THENEWSCIENCEOFHEALING",
+    "datePage": 5,
+    "dateToken": "APRIL21892",
+    "pages": 308,
+    "readingSource": "reformatted-pdf",
+    "contents": [
+      [
+        2,
+        "Title"
+      ],
+      [
+        5,
+        "Date of the English preface"
+      ],
+      [
+        6,
+        "Contents"
+      ],
+      [
+        305,
+        "Historical testimonials (final page)"
+      ]
+    ],
+    "anchors": [
+      [
+        2,
+        "the new science of healing"
+      ],
+      [
+        5,
+        "leipzig, april 2, 1892"
+      ],
+      [
+        6,
+        "table of contents"
+      ],
+      [
+        305,
+        "very respectfully yours"
+      ]
+    ],
+    "pageBasis": "Page numbers follow this reading edition, not the original printed pagination.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "partialReason": "The English reading edition is available. Its preface says 1892; the exact original printing is not verified.",
+    "yearLabel": "c. 1892",
+    "renditionLabel": "Read the historical reprint"
+  },
+  {
+    "id": "thomas-1907-reader",
+    "row": "B028",
+    "title": "The Eclectic Practice of Medicine",
+    "author": "Rolla L. Thomas",
+    "year": 1907,
+    "files": [
+      {
+        "filename": "thomas-1907-Part_Ia.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_Ia.pdf",
+        "pages": 124,
+        "sha256": "98297e495b8b315ba468109938da5dc4a0ab73a699865dd10019d2620917738e"
+      },
+      {
+        "filename": "thomas-1907-Part_Ib.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_Ib.pdf",
+        "pages": 137,
+        "sha256": "a8c1208f98d7123736fee8b5a088700567b8fba3d8f3b1f076a6d3de77bacc7a"
+      },
+      {
+        "filename": "thomas-1907-Part_2.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_2.pdf",
+        "pages": 107,
+        "sha256": "bd97d6843135c5941115afb30d2fe319b2ffb2af5630c034fb73a027cfcc50f6"
+      },
+      {
+        "filename": "thomas-1907-Part_3.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_3.pdf",
+        "pages": 121,
+        "sha256": "dc366dea5bfd3405371b1f274892330d229b3bf4b3b57dff8b8e453be5d1e014"
+      },
+      {
+        "filename": "thomas-1907-Part_4a.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_4a.pdf",
+        "pages": 75,
+        "sha256": "56c6daca4d68188bd089ec27c16eec05b358e1213b030d8a42818809f25203d3"
+      },
+      {
+        "filename": "thomas-1907-Part_4b.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_4b.pdf",
+        "pages": 112,
+        "sha256": "33f9fb535ad5088834c2ea24137f5fd5ef2af91fbe0cd2cadb5c2919b7d16777"
+      },
+      {
+        "filename": "thomas-1907-Part_5.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_5.pdf",
+        "pages": 80,
+        "sha256": "b10a21169118614dbd1d8bd241c050ea79c1228425a3935b95366618cbae239b"
+      },
+      {
+        "filename": "thomas-1907-Part_6.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_6.pdf",
+        "pages": 54,
+        "sha256": "5bd17ca592cb2ecc98e28ec03efc1deba2440e5cec5f34c3a1ef8b20a69901e6"
+      },
+      {
+        "filename": "thomas-1907-Part_7.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_7.pdf",
+        "pages": 32,
+        "sha256": "b3d95a9566a61cffcaf1cd8fb5a370c2b04aa25be18135cffb2e9ed80e9847f7"
+      },
+      {
+        "filename": "thomas-1907-Part_8.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_8.pdf",
+        "pages": 121,
+        "sha256": "76bd7d3a1a379b851655755b9effb083470e21ee36d6566c4ab0495851946ce6"
+      },
+      {
+        "filename": "thomas-1907-Part_9.pdf",
+        "url": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_9.pdf",
+        "pages": 76,
+        "sha256": "6e2b5c49153a856d12c2eb543a67ac7b46624b785bf2cbc783e7c8000bd63037"
+      }
+    ],
+    "source": "https://swsbm.org/swsbm-archive/EclecticMed/EclecticPractice.html",
+    "original": "https://swsbm.org/swsbm-archive/EclecticMed/Eclectic%20Medicine_Part_Ia.pdf",
+    "publisher": "Cincinnati: the 1907 revision",
+    "contributor": "Southwest School of Botanical Medicine historical reading edition",
+    "notes": "The second-edition preface is signed September 1, 1907. This reading edition joins all eleven parts in the order of the reproduction (the first and fourth parts each span two source files). The opening title is the reproduction’s running title, not an image of the original title leaf.",
+    "start": 4,
+    "titlePage": 1,
+    "titleCheckPage": 1,
+    "titleToken": "THEECLECTICPRACTICEOFMEDICINE",
+    "datePage": 3,
+    "dateToken": "SEPTEMBER11907",
+    "pages": 1039,
+    "readingSource": "reformatted-pdf",
+    "contents": [
+      [
+        3,
+        "Second-edition preface"
+      ],
+      [
+        4,
+        "Introduction"
+      ],
+      [
+        125,
+        "Scarlet fever"
+      ],
+      [
+        262,
+        "Respiratory system"
+      ],
+      [
+        369,
+        "Circulatory system"
+      ],
+      [
+        490,
+        "Digestive system"
+      ],
+      [
+        565,
+        "Intestines"
+      ],
+      [
+        677,
+        "Urinary system"
+      ],
+      [
+        757,
+        "Constitutional diseases"
+      ],
+      [
+        811,
+        "Blood and ductless glands"
+      ],
+      [
+        843,
+        "Nervous system"
+      ],
+      [
+        964,
+        "Muscles and other topics"
+      ]
+    ],
+    "anchors": [
+      [
+        3,
+        "preface to second edition"
+      ],
+      [
+        4,
+        "introduction"
+      ],
+      [
+        125,
+        "scarlet fever"
+      ],
+      [
+        262,
+        "diseases of the respiratory system"
+      ],
+      [
+        369,
+        "diseases of the circulatory system"
+      ],
+      [
+        490,
+        "diseases of the digestive system"
+      ],
+      [
+        565,
+        "diseases of the intestines"
+      ],
+      [
+        677,
+        "diseases of the urinary system"
+      ],
+      [
+        757,
+        "constitutional diseases"
+      ],
+      [
+        811,
+        "diseases of the blood"
+      ],
+      [
+        843,
+        "diseases of the nervous system"
+      ],
+      [
+        964,
+        "diseases of the muscles"
+      ]
+    ],
+    "pageBasis": "Page numbers follow this reading edition, not the original printed pagination.",
+    "transcription": "Historical text in a credited reading edition, not an original scan.",
+    "titleLabel": "Reprint opening"
+  }
+]
