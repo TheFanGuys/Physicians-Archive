@@ -1,0 +1,4425 @@
+[
+  {
+    "latin": "Abies Canadensis",
+    "title": "Hemlock Spruce",
+    "book": "king-1905-v1",
+    "page": 17,
+    "printed": 1,
+    "letter": "A",
+    "aliases": "Eastern hemlock; hemlock spruce",
+    "entryId": "hemlock-spruce"
+  },
+  {
+    "latin": "Abies Nigra",
+    "title": "Black Spruce",
+    "book": "king-1905-v1",
+    "page": 18,
+    "printed": 2,
+    "letter": "A"
+  },
+  {
+    "latin": "Absinthium",
+    "title": "Absinthium",
+    "book": "king-1905-v1",
+    "page": 20,
+    "printed": 4,
+    "letter": "A"
+  },
+  {
+    "latin": "Acacia",
+    "title": "Acacia",
+    "book": "king-1905-v1",
+    "page": 23,
+    "printed": 7,
+    "letter": "A"
+  },
+  {
+    "latin": "Achillea",
+    "title": "Yarrow",
+    "book": "king-1905-v1",
+    "page": 35,
+    "printed": 19,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Aceticum",
+    "title": "Acetic Acid",
+    "book": "king-1905-v1",
+    "page": 36,
+    "printed": 20,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Benzoicum",
+    "title": "Benzoic Acid",
+    "book": "king-1905-v1",
+    "page": 46,
+    "printed": 30,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Boricum",
+    "title": "Boric Acid",
+    "book": "king-1905-v1",
+    "page": 49,
+    "printed": 33,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 62,
+    "latin": "Acidum Chrysophanicum",
+    "title": "Chrysophanic acid",
+    "letter": "A",
+    "printed": 46
+  },
+  {
+    "latin": "Acidum Citricum",
+    "title": "Citric Acid",
+    "book": "king-1905-v1",
+    "page": 63,
+    "printed": 47,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Formicum",
+    "title": "Formic Acid",
+    "book": "king-1905-v1",
+    "page": 65,
+    "printed": 49,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Lacticum",
+    "title": "Lactic Acid",
+    "book": "king-1905-v1",
+    "page": 80,
+    "printed": 64,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Oleicum",
+    "title": "Oleic Acid",
+    "book": "king-1905-v1",
+    "page": 88,
+    "printed": 72,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Oxalicum",
+    "title": "Oxalic Acid",
+    "book": "king-1905-v1",
+    "page": 90,
+    "printed": 74,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 97,
+    "latin": "Acidum Salicylicum",
+    "title": "Salicylic acid",
+    "letter": "A",
+    "printed": 81
+  },
+  {
+    "latin": "Acidum Tannicum",
+    "title": "Tannic Acid",
+    "book": "king-1905-v1",
+    "page": 110,
+    "printed": 94,
+    "letter": "A"
+  },
+  {
+    "latin": "Acidum Valerianicum",
+    "title": "Valerianic Acid",
+    "book": "king-1905-v1",
+    "page": 115,
+    "printed": 99,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 124,
+    "latin": "Actaea Alba",
+    "title": "White cohosh",
+    "letter": "A",
+    "printed": 108
+  },
+  {
+    "latin": "Adansonia",
+    "title": "Baobab",
+    "book": "king-1905-v1",
+    "page": 126,
+    "printed": 110,
+    "letter": "A"
+  },
+  {
+    "latin": "Adiantum",
+    "title": "Maidenhair",
+    "book": "king-1905-v1",
+    "page": 130,
+    "printed": 114,
+    "letter": "A"
+  },
+  {
+    "latin": "Adonis",
+    "title": "Pheasant's Eye",
+    "book": "king-1905-v1",
+    "page": 131,
+    "printed": 115,
+    "letter": "A"
+  },
+  {
+    "latin": "Agave Virginica",
+    "title": "False Aloe",
+    "book": "king-1905-v1",
+    "page": 144,
+    "printed": 128,
+    "letter": "A"
+  },
+  {
+    "latin": "Aletris",
+    "title": "Aletris",
+    "book": "king-1905-v1",
+    "page": 157,
+    "printed": 141,
+    "letter": "A"
+  },
+  {
+    "latin": "Alkanna",
+    "title": "Dyer's Bugloss",
+    "book": "king-1905-v1",
+    "page": 159,
+    "printed": 143,
+    "letter": "A"
+  },
+  {
+    "latin": "Allium",
+    "title": "Garlic",
+    "book": "king-1905-v1",
+    "page": 161,
+    "printed": 145,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 162,
+    "latin": "Allium Cepa",
+    "title": "Onion",
+    "letter": "A",
+    "printed": 146,
+    "note": "The 1905 edition gives onion its own heading, next to Allium, which it labels garlic.",
+    "entryId": "king-onion"
+  },
+  {
+    "latin": "Alnus",
+    "title": "Tag Alder",
+    "book": "king-1905-v1",
+    "page": 162,
+    "printed": 146,
+    "letter": "A"
+  },
+  {
+    "latin": "Aloinum",
+    "title": "Aloin",
+    "book": "king-1905-v1",
+    "page": 168,
+    "printed": 152,
+    "letter": "A"
+  },
+  {
+    "latin": "Alstonia scholaris",
+    "title": "Dita Bark",
+    "book": "king-1905-v1",
+    "page": 172,
+    "printed": 156,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 173,
+    "latin": "Althaea",
+    "title": "Marsh mallow",
+    "letter": "A",
+    "printed": 157
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 183,
+    "latin": "Amaranthus",
+    "title": "Amaranth",
+    "letter": "A",
+    "printed": 167
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 183,
+    "latin": "Ambra Grisea",
+    "title": "Ambergris",
+    "letter": "A",
+    "printed": 167
+  },
+  {
+    "latin": "Ambrosia Trifida",
+    "title": "Tall Ambrosia",
+    "book": "king-1905-v1",
+    "page": 184,
+    "printed": 168,
+    "letter": "A"
+  },
+  {
+    "latin": "Ammoniacum",
+    "title": "Ammoniac",
+    "book": "king-1905-v1",
+    "page": 186,
+    "printed": 170,
+    "letter": "A"
+  },
+  {
+    "latin": "Ampelopsis",
+    "title": "American Ivy",
+    "book": "king-1905-v1",
+    "page": 200,
+    "printed": 184,
+    "letter": "A"
+  },
+  {
+    "latin": "Amygdala",
+    "title": "Almond",
+    "book": "king-1905-v1",
+    "page": 200,
+    "printed": 184,
+    "letter": "A"
+  },
+  {
+    "latin": "Amygdalus Persica",
+    "title": "Peach Tree",
+    "book": "king-1905-v1",
+    "page": 203,
+    "printed": 187,
+    "letter": "A"
+  },
+  {
+    "latin": "Amylum",
+    "title": "Starch",
+    "book": "king-1905-v1",
+    "page": 208,
+    "printed": 192,
+    "letter": "A"
+  },
+  {
+    "latin": "Anagallis Arvensis",
+    "title": "Red Chickweed",
+    "book": "king-1905-v1",
+    "page": 213,
+    "printed": 197,
+    "letter": "A"
+  },
+  {
+    "latin": "Andira",
+    "title": "Cabbage Tree Bark",
+    "book": "king-1905-v1",
+    "page": 213,
+    "printed": 197,
+    "letter": "A"
+  },
+  {
+    "latin": "Anemone Nemorosa",
+    "title": "Wind Flower",
+    "book": "king-1905-v1",
+    "page": 214,
+    "printed": 198,
+    "letter": "A"
+  },
+  {
+    "latin": "Anethi Fructus",
+    "title": "Dill-Fruit",
+    "book": "king-1905-v1",
+    "page": 219,
+    "printed": 203,
+    "letter": "A"
+  },
+  {
+    "latin": "Angustura",
+    "title": "Angustura Bark",
+    "book": "king-1905-v1",
+    "page": 219,
+    "printed": 203,
+    "letter": "A"
+  },
+  {
+    "latin": "Antennaria",
+    "title": "Pearly Everlasting",
+    "book": "king-1905-v1",
+    "page": 226,
+    "printed": 210,
+    "letter": "A"
+  },
+  {
+    "latin": "Anthemis",
+    "title": "Anthemis",
+    "book": "king-1905-v1",
+    "page": 227,
+    "printed": 211,
+    "letter": "A"
+  },
+  {
+    "latin": "Apis",
+    "title": "Apis",
+    "book": "king-1905-v1",
+    "page": 240,
+    "printed": 224,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 241,
+    "latin": "Apocynum",
+    "title": "Apocynum",
+    "letter": "A",
+    "printed": 225
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 244,
+    "latin": "Apocynum Androsaemifolium",
+    "title": "Spreading dogbane",
+    "letter": "A",
+    "printed": 228,
+    "aliases": "Spreading dogbane",
+    "entryId": "bigelow-plate-36"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 270,
+    "latin": "Aquae Minerales",
+    "title": "Mineral waters",
+    "letter": "A",
+    "printed": 254
+  },
+  {
+    "latin": "Aralia Hispida",
+    "title": "Dwarf Elder",
+    "book": "king-1905-v1",
+    "page": 277,
+    "printed": 261,
+    "letter": "A"
+  },
+  {
+    "latin": "Aralia Nudicaulis",
+    "title": "False Sarsaparilla",
+    "book": "king-1905-v1",
+    "page": 277,
+    "printed": 261,
+    "letter": "A"
+  },
+  {
+    "latin": "Aralia Racemosa",
+    "title": "Spikenard",
+    "book": "king-1905-v1",
+    "page": 278,
+    "printed": 262,
+    "letter": "A"
+  },
+  {
+    "latin": "Aralia Spinosa",
+    "title": "Prickly Elder",
+    "book": "king-1905-v1",
+    "page": 278,
+    "printed": 262,
+    "letter": "A"
+  },
+  {
+    "latin": "Aranea Diadema",
+    "title": "Diadem Spider",
+    "book": "king-1905-v1",
+    "page": 280,
+    "printed": 264,
+    "letter": "A"
+  },
+  {
+    "latin": "Araroba",
+    "title": "Goa Powder",
+    "book": "king-1905-v1",
+    "page": 280,
+    "printed": 264,
+    "letter": "A"
+  },
+  {
+    "latin": "Archangelica Atropurpurea",
+    "title": "Purple Angelica",
+    "book": "king-1905-v1",
+    "page": 281,
+    "printed": 265,
+    "letter": "A"
+  },
+  {
+    "latin": "Archangelica Officinalis",
+    "title": "Garden Angelica",
+    "book": "king-1905-v1",
+    "page": 282,
+    "printed": 266,
+    "letter": "A"
+  },
+  {
+    "latin": "Areca",
+    "title": "Betel Nut",
+    "book": "king-1905-v1",
+    "page": 284,
+    "printed": 268,
+    "letter": "A"
+  },
+  {
+    "latin": "Argemone",
+    "title": "Prickly Poppy",
+    "book": "king-1905-v1",
+    "page": 285,
+    "printed": 269,
+    "letter": "A"
+  },
+  {
+    "latin": "Armoracia",
+    "title": "Horseradish",
+    "book": "king-1905-v1",
+    "page": 293,
+    "printed": 277,
+    "letter": "A"
+  },
+  {
+    "latin": "Arnica",
+    "title": "Arnica",
+    "book": "king-1905-v1",
+    "page": 294,
+    "printed": 278,
+    "letter": "A"
+  },
+  {
+    "latin": "Arum",
+    "title": "Indian Turnip",
+    "book": "king-1905-v1",
+    "page": 299,
+    "printed": 283,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 303,
+    "latin": "Asarum",
+    "title": "Wild ginger",
+    "letter": "A",
+    "printed": 287,
+    "aliases": "Canadian wild ginger",
+    "entryId": "canada-wild-ginger"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 304,
+    "latin": "Asarum Europaeum",
+    "title": "Asarabacca",
+    "letter": "A",
+    "printed": 288
+  },
+  {
+    "latin": "Asclepias",
+    "title": "Asclepias",
+    "book": "king-1905-v1",
+    "page": 304,
+    "printed": 288,
+    "letter": "A"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 307,
+    "latin": "Asclepias Cornuti",
+    "title": "Milkweed",
+    "letter": "A",
+    "printed": 291
+  },
+  {
+    "latin": "Asclepias Incarnata",
+    "title": "Flesh-Colored Asclepias",
+    "book": "king-1905-v1",
+    "page": 308,
+    "printed": 292,
+    "letter": "A"
+  },
+  {
+    "latin": "Asimina",
+    "title": "Papaw",
+    "book": "king-1905-v1",
+    "page": 313,
+    "printed": 297,
+    "letter": "A"
+  },
+  {
+    "latin": "Asparagus",
+    "title": "Asparagus",
+    "book": "king-1905-v1",
+    "page": 315,
+    "printed": 299,
+    "letter": "A"
+  },
+  {
+    "latin": "Aspidium",
+    "title": "Aspidium",
+    "book": "king-1905-v1",
+    "page": 315,
+    "printed": 299,
+    "letter": "A"
+  },
+  {
+    "latin": "Aspidosperma",
+    "title": "Aspidosperma",
+    "book": "king-1905-v1",
+    "page": 317,
+    "printed": 301,
+    "letter": "A"
+  },
+  {
+    "latin": "Aster Puniceus",
+    "title": "Red-Stalked Aster",
+    "book": "king-1905-v1",
+    "page": 319,
+    "printed": 303,
+    "letter": "A"
+  },
+  {
+    "latin": "Aurantii Amari Cortex",
+    "title": "Bitter Orange Peel",
+    "book": "king-1905-v1",
+    "page": 325,
+    "printed": 309,
+    "letter": "A"
+  },
+  {
+    "latin": "Aurantii Dulcis Cortex",
+    "title": "Sweet Orange Peel",
+    "book": "king-1905-v1",
+    "page": 326,
+    "printed": 310,
+    "letter": "A"
+  },
+  {
+    "latin": "Aurantii Flores",
+    "title": "Orange Flowers",
+    "book": "king-1905-v1",
+    "page": 327,
+    "printed": 311,
+    "letter": "A"
+  },
+  {
+    "latin": "Avena Sativa",
+    "title": "Oat",
+    "book": "king-1905-v1",
+    "page": 331,
+    "printed": 315,
+    "letter": "A",
+    "note": "The editors identify the common oat and distinguish the seed from farina made from it.",
+    "entryId": "king-oats"
+  },
+  {
+    "latin": "Azedarach",
+    "title": "Azedarach",
+    "book": "king-1905-v1",
+    "page": 333,
+    "printed": 317,
+    "letter": "A"
+  },
+  {
+    "latin": "Balsamum Peruvianum",
+    "title": "Balsam of Peru",
+    "book": "king-1905-v1",
+    "page": 334,
+    "printed": 318,
+    "letter": "B"
+  },
+  {
+    "latin": "Balsamum Tolutanum",
+    "title": "Balsam of Tolu",
+    "book": "king-1905-v1",
+    "page": 338,
+    "printed": 322,
+    "letter": "B"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 339,
+    "latin": "Baptisia",
+    "title": "Wild indigo",
+    "letter": "B",
+    "printed": 323
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 345,
+    "latin": "Beberinae Sulphas",
+    "title": "Beberine sulphate",
+    "letter": "B",
+    "printed": 329
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 346,
+    "latin": "Belae Fructus",
+    "title": "Bael fruit",
+    "letter": "B",
+    "printed": 330
+  },
+  {
+    "latin": "Belladonna",
+    "title": "Belladonna",
+    "book": "king-1905-v1",
+    "page": 347,
+    "printed": 331,
+    "letter": "B"
+  },
+  {
+    "latin": "Benzoinum",
+    "title": "Benzoin",
+    "book": "king-1905-v1",
+    "page": 358,
+    "printed": 342,
+    "letter": "B"
+  },
+  {
+    "latin": "Berberis",
+    "title": "Barberry",
+    "book": "king-1905-v1",
+    "page": 361,
+    "printed": 345,
+    "letter": "B"
+  },
+  {
+    "latin": "Berberis Aquifolium",
+    "title": "Oregon Grape",
+    "book": "king-1905-v1",
+    "page": 362,
+    "printed": 346,
+    "letter": "B"
+  },
+  {
+    "latin": "Betula Lenta",
+    "title": "Black Birch",
+    "book": "king-1905-v1",
+    "page": 365,
+    "printed": 349,
+    "letter": "B"
+  },
+  {
+    "latin": "Bidens",
+    "title": "Spanish Needles",
+    "book": "king-1905-v1",
+    "page": 366,
+    "printed": 350,
+    "letter": "B"
+  },
+  {
+    "latin": "Boldus",
+    "title": "Boldo",
+    "book": "king-1905-v1",
+    "page": 375,
+    "printed": 359,
+    "letter": "B"
+  },
+  {
+    "latin": "Boletus",
+    "title": "White Agaric",
+    "book": "king-1905-v1",
+    "page": 377,
+    "printed": 361,
+    "letter": "B"
+  },
+  {
+    "latin": "Buchu",
+    "title": "Buchu",
+    "book": "king-1905-v1",
+    "page": 387,
+    "printed": 371,
+    "letter": "B"
+  },
+  {
+    "latin": "Buxus",
+    "title": "Box",
+    "book": "king-1905-v1",
+    "page": 389,
+    "printed": 373,
+    "letter": "B"
+  },
+  {
+    "latin": "Cactus",
+    "title": "Cactus",
+    "book": "king-1905-v1",
+    "page": 390,
+    "printed": 374,
+    "letter": "C"
+  },
+  {
+    "latin": "Caffea",
+    "title": "Coffee",
+    "book": "king-1905-v1",
+    "page": 394,
+    "printed": 378,
+    "letter": "C"
+  },
+  {
+    "latin": "Caffeina",
+    "title": "Caffeine",
+    "book": "king-1905-v1",
+    "page": 401,
+    "printed": 385,
+    "letter": "C"
+  },
+  {
+    "latin": "Caffeina Citrata",
+    "title": "Citrated Caffeine",
+    "book": "king-1905-v1",
+    "page": 404,
+    "printed": 388,
+    "letter": "C"
+  },
+  {
+    "latin": "Caffeina Citrata Effervescens",
+    "title": "Effervescent Citrated Caffeine",
+    "book": "king-1905-v1",
+    "page": 405,
+    "printed": 389,
+    "letter": "C"
+  },
+  {
+    "latin": "Cahinca",
+    "title": "Cahinca-Root",
+    "book": "king-1905-v1",
+    "page": 405,
+    "printed": 389,
+    "letter": "C"
+  },
+  {
+    "latin": "Calamus",
+    "title": "Sweet Flag",
+    "book": "king-1905-v1",
+    "page": 406,
+    "printed": 390,
+    "letter": "C"
+  },
+  {
+    "latin": "Calendula",
+    "title": "Garden marigold",
+    "book": "king-1905-v1",
+    "page": 417,
+    "printed": 401,
+    "letter": "C",
+    "note": "The source names Calendula officinalis and specifies florets and leaves.",
+    "entryId": "king-calendula"
+  },
+  {
+    "latin": "Callitriche",
+    "title": "Water-Starwort",
+    "book": "king-1905-v1",
+    "page": 419,
+    "printed": 403,
+    "letter": "C"
+  },
+  {
+    "latin": "Calumba",
+    "title": "Calumba",
+    "book": "king-1905-v1",
+    "page": 419,
+    "printed": 403,
+    "letter": "C"
+  },
+  {
+    "latin": "Camphora",
+    "title": "Camphor",
+    "book": "king-1905-v1",
+    "page": 430,
+    "printed": 414,
+    "letter": "C"
+  },
+  {
+    "latin": "Canella",
+    "title": "Canella Bark",
+    "book": "king-1905-v1",
+    "page": 437,
+    "printed": 421,
+    "letter": "C"
+  },
+  {
+    "latin": "Cannabis Indica",
+    "title": "Indian Cannabis",
+    "book": "king-1905-v1",
+    "page": 438,
+    "printed": 422,
+    "letter": "C"
+  },
+  {
+    "latin": "Cantharis",
+    "title": "Cantharides",
+    "book": "king-1905-v1",
+    "page": 443,
+    "printed": 427,
+    "letter": "C"
+  },
+  {
+    "latin": "Capsella",
+    "title": "Shepherd's Purse",
+    "book": "king-1905-v1",
+    "page": 447,
+    "printed": 431,
+    "letter": "C"
+  },
+  {
+    "latin": "Capsicum",
+    "title": "Capsicum",
+    "book": "king-1905-v1",
+    "page": 450,
+    "printed": 434,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 453,
+    "latin": "Carbo Animalis",
+    "title": "Animal charcoal",
+    "letter": "C",
+    "printed": 437
+  },
+  {
+    "latin": "Carbo Ligni",
+    "title": "Charcoal",
+    "book": "king-1905-v1",
+    "page": 454,
+    "printed": 438,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 461,
+    "latin": "Cardamomum",
+    "title": "Cardamom",
+    "letter": "C",
+    "printed": 445,
+    "note": "The specimen is indexed under the Latin heading Cardamomum.",
+    "entryId": "king-cardamom"
+  },
+  {
+    "latin": "Carduus Marianus",
+    "title": "St. Mary's Thistle",
+    "book": "king-1905-v1",
+    "page": 463,
+    "printed": 447,
+    "letter": "C"
+  },
+  {
+    "latin": "Carica Papaya",
+    "title": "Papaw",
+    "book": "king-1905-v1",
+    "page": 464,
+    "printed": 448,
+    "letter": "C"
+  },
+  {
+    "latin": "Carota",
+    "title": "Wild Carrot",
+    "book": "king-1905-v1",
+    "page": 466,
+    "printed": 450,
+    "letter": "C"
+  },
+  {
+    "latin": "Carthamus",
+    "title": "Dyer's Saffron",
+    "book": "king-1905-v1",
+    "page": 468,
+    "printed": 452,
+    "letter": "C"
+  },
+  {
+    "latin": "Caryophyllus",
+    "title": "Cloves",
+    "book": "king-1905-v1",
+    "page": 469,
+    "printed": 453,
+    "letter": "C"
+  },
+  {
+    "latin": "Cascarilla",
+    "title": "Cascarilla",
+    "book": "king-1905-v1",
+    "page": 471,
+    "printed": 455,
+    "letter": "C"
+  },
+  {
+    "latin": "Cassia Fistula",
+    "title": "Cassia Fistula",
+    "book": "king-1905-v1",
+    "page": 472,
+    "printed": 456,
+    "letter": "C"
+  },
+  {
+    "latin": "Cassia Marilandica",
+    "title": "American Senna",
+    "book": "king-1905-v1",
+    "page": 473,
+    "printed": 457,
+    "letter": "C",
+    "aliases": "American senna",
+    "entryId": "american-senna"
+  },
+  {
+    "latin": "Castanea",
+    "title": "Castanea",
+    "book": "king-1905-v1",
+    "page": 474,
+    "printed": 458,
+    "letter": "C"
+  },
+  {
+    "latin": "Catalpa",
+    "title": "Cigar Tree",
+    "book": "king-1905-v1",
+    "page": 476,
+    "printed": 460,
+    "letter": "C"
+  },
+  {
+    "latin": "Cataria",
+    "title": "Catnip",
+    "book": "king-1905-v1",
+    "page": 481,
+    "printed": 465,
+    "letter": "C"
+  },
+  {
+    "latin": "Catechu",
+    "title": "Catechu",
+    "book": "king-1905-v1",
+    "page": 482,
+    "printed": 466,
+    "letter": "C"
+  },
+  {
+    "latin": "Caulophyllum",
+    "title": "Caulophyllum",
+    "book": "king-1905-v1",
+    "page": 484,
+    "printed": 468,
+    "letter": "C"
+  },
+  {
+    "latin": "Ceanothus",
+    "title": "Red-Root",
+    "book": "king-1905-v1",
+    "page": 488,
+    "printed": 472,
+    "letter": "C"
+  },
+  {
+    "latin": "Celastrus",
+    "title": "False Bittersweet",
+    "book": "king-1905-v1",
+    "page": 489,
+    "printed": 473,
+    "letter": "C"
+  },
+  {
+    "latin": "Cephalanthus",
+    "title": "Buttonbush",
+    "book": "king-1905-v1",
+    "page": 490,
+    "printed": 474,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 498,
+    "latin": "Cerevisiae Fermentum",
+    "title": "Beer yeast",
+    "letter": "C",
+    "printed": 482,
+    "note": "Beer yeast appears under a Latin trade and pharmacy heading instead of under the modern word yeast.",
+    "entryId": "king-beer-yeast"
+  },
+  {
+    "latin": "Cetaceum",
+    "title": "Spermaceti",
+    "book": "king-1905-v1",
+    "page": 500,
+    "printed": 484,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 502,
+    "latin": "Cetraria",
+    "title": "Iceland moss",
+    "letter": "C",
+    "printed": 486
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 503,
+    "latin": "Chamaelirium",
+    "title": "Blazing star",
+    "letter": "C",
+    "printed": 487
+  },
+  {
+    "latin": "Chelidonium",
+    "title": "Chelidonium",
+    "book": "king-1905-v1",
+    "page": 507,
+    "printed": 491,
+    "letter": "C"
+  },
+  {
+    "latin": "Chelone",
+    "title": "Balmony",
+    "book": "king-1905-v1",
+    "page": 509,
+    "printed": 493,
+    "letter": "C"
+  },
+  {
+    "latin": "Chenopodium",
+    "title": "Chenopodium",
+    "book": "king-1905-v1",
+    "page": 510,
+    "printed": 494,
+    "letter": "C"
+  },
+  {
+    "latin": "Chimaphila",
+    "title": "Chimaphila",
+    "book": "king-1905-v1",
+    "page": 511,
+    "printed": 495,
+    "letter": "C"
+  },
+  {
+    "latin": "Chionanthus",
+    "title": "Fringe-Tree",
+    "book": "king-1905-v1",
+    "page": 516,
+    "printed": 500,
+    "letter": "C"
+  },
+  {
+    "latin": "Chirata",
+    "title": "Chirata",
+    "book": "king-1905-v1",
+    "page": 518,
+    "printed": 502,
+    "letter": "C"
+  },
+  {
+    "latin": "Chondrus",
+    "title": "Chondrus",
+    "book": "king-1905-v1",
+    "page": 540,
+    "printed": 524,
+    "letter": "C"
+  },
+  {
+    "latin": "Chrysarobinum",
+    "title": "Chrysarobin",
+    "book": "king-1905-v1",
+    "page": 542,
+    "printed": 526,
+    "letter": "C"
+  },
+  {
+    "latin": "Cichorium",
+    "title": "Chicory",
+    "book": "king-1905-v1",
+    "page": 544,
+    "printed": 528,
+    "letter": "C"
+  },
+  {
+    "latin": "Cimicifuga",
+    "title": "Cimicifuga",
+    "book": "king-1905-v1",
+    "page": 544,
+    "printed": 528,
+    "letter": "C"
+  },
+  {
+    "latin": "Cinnamomum",
+    "title": "Cinnamon",
+    "book": "king-1905-v1",
+    "page": 573,
+    "printed": 557,
+    "letter": "C",
+    "note": "The heading treats cinnamon as bark from more than one species of Cinnamomum.",
+    "entryId": "king-cinnamon"
+  },
+  {
+    "latin": "Cirsium",
+    "title": "Canada Thistle",
+    "book": "king-1905-v1",
+    "page": 576,
+    "printed": 560,
+    "letter": "C"
+  },
+  {
+    "latin": "Clematis",
+    "title": "Virgin's Bower",
+    "book": "king-1905-v1",
+    "page": 577,
+    "printed": 561,
+    "letter": "C"
+  },
+  {
+    "latin": "Cnicus Benedictus",
+    "title": "Blessed Thistle",
+    "book": "king-1905-v1",
+    "page": 579,
+    "printed": 563,
+    "letter": "C"
+  },
+  {
+    "latin": "Coca",
+    "title": "Coca",
+    "book": "king-1905-v1",
+    "page": 580,
+    "printed": 564,
+    "letter": "C"
+  },
+  {
+    "latin": "Coccus",
+    "title": "Cochineal",
+    "book": "king-1905-v1",
+    "page": 589,
+    "printed": 573,
+    "letter": "C"
+  },
+  {
+    "latin": "Colchicum",
+    "title": "Colchicum",
+    "book": "king-1905-v1",
+    "page": 593,
+    "printed": 577,
+    "letter": "C"
+  },
+  {
+    "latin": "Collinsonia",
+    "title": "Stone-Root",
+    "book": "king-1905-v1",
+    "page": 596,
+    "printed": 580,
+    "letter": "C"
+  },
+  {
+    "latin": "Colocynthis",
+    "title": "Colocynth",
+    "book": "king-1905-v1",
+    "page": 601,
+    "printed": 585,
+    "letter": "C"
+  },
+  {
+    "latin": "Comptonia",
+    "title": "Sweet Fern",
+    "book": "king-1905-v1",
+    "page": 604,
+    "printed": 588,
+    "letter": "C"
+  },
+  {
+    "latin": "Condurango",
+    "title": "Cundurango",
+    "book": "king-1905-v1",
+    "page": 604,
+    "printed": 588,
+    "letter": "C"
+  },
+  {
+    "latin": "Conium",
+    "title": "Conium",
+    "book": "king-1905-v1",
+    "page": 607,
+    "printed": 591,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 611,
+    "latin": "Contrayerva",
+    "title": "Contrayerva",
+    "letter": "C",
+    "printed": 595
+  },
+  {
+    "latin": "Convallaria",
+    "title": "Convallaria",
+    "book": "king-1905-v1",
+    "page": 612,
+    "printed": 596,
+    "letter": "C"
+  },
+  {
+    "latin": "Coptis",
+    "title": "Gold-Thread",
+    "book": "king-1905-v1",
+    "page": 618,
+    "printed": 602,
+    "letter": "C",
+    "aliases": "Goldthread; mouth-root",
+    "entryId": "goldthread"
+  },
+  {
+    "latin": "Corallorhiza",
+    "title": "Coral-Root",
+    "book": "king-1905-v1",
+    "page": 620,
+    "printed": 604,
+    "letter": "C"
+  },
+  {
+    "latin": "Coriandrum",
+    "title": "Coriander",
+    "book": "king-1905-v1",
+    "page": 622,
+    "printed": 606,
+    "letter": "C"
+  },
+  {
+    "latin": "Coriaria",
+    "title": "Currier's Sumach",
+    "book": "king-1905-v1",
+    "page": 623,
+    "printed": 607,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 624,
+    "latin": "Cornu Cervinae Ustum",
+    "title": "Burned deer’s horn",
+    "letter": "C",
+    "printed": 608
+  },
+  {
+    "latin": "Cornus",
+    "title": "Dogwood",
+    "book": "king-1905-v1",
+    "page": 624,
+    "printed": 608,
+    "letter": "C"
+  },
+  {
+    "latin": "Corydalis",
+    "title": "Turkey-Corn",
+    "book": "king-1905-v1",
+    "page": 626,
+    "printed": 610,
+    "letter": "C"
+  },
+  {
+    "latin": "Coto",
+    "title": "Coto Bark",
+    "book": "king-1905-v1",
+    "page": 627,
+    "printed": 611,
+    "letter": "C"
+  },
+  {
+    "latin": "Cotula",
+    "title": "May-Weed",
+    "book": "king-1905-v1",
+    "page": 629,
+    "printed": 613,
+    "letter": "C"
+  },
+  {
+    "latin": "Cotyledon",
+    "title": "Navelwort",
+    "book": "king-1905-v1",
+    "page": 630,
+    "printed": 614,
+    "letter": "C"
+  },
+  {
+    "latin": "Crocus",
+    "title": "Saffron",
+    "book": "king-1905-v1",
+    "page": 635,
+    "printed": 619,
+    "letter": "C"
+  },
+  {
+    "latin": "Cubeba",
+    "title": "Cubeb",
+    "book": "king-1905-v1",
+    "page": 638,
+    "printed": 622,
+    "letter": "C"
+  },
+  {
+    "latin": "Cuminum",
+    "title": "Cumin",
+    "book": "king-1905-v1",
+    "page": 640,
+    "printed": 624,
+    "letter": "C"
+  },
+  {
+    "latin": "Cunila",
+    "title": "Dittany",
+    "book": "king-1905-v1",
+    "page": 641,
+    "printed": 625,
+    "letter": "C"
+  },
+  {
+    "latin": "Curcas Purgans",
+    "title": "Purging-Nut",
+    "book": "king-1905-v1",
+    "page": 650,
+    "printed": 634,
+    "letter": "C"
+  },
+  {
+    "latin": "Curcuma",
+    "title": "Turmeric",
+    "book": "king-1905-v1",
+    "page": 651,
+    "printed": 635,
+    "letter": "C"
+  },
+  {
+    "latin": "Cusso",
+    "title": "Kousso",
+    "book": "king-1905-v1",
+    "page": 653,
+    "printed": 637,
+    "letter": "C"
+  },
+  {
+    "latin": "Cyclamen",
+    "title": "Cyclamen",
+    "book": "king-1905-v1",
+    "page": 654,
+    "printed": 638,
+    "letter": "C"
+  },
+  {
+    "latin": "Cydonium",
+    "title": "Quince-Seed",
+    "book": "king-1905-v1",
+    "page": 656,
+    "printed": 640,
+    "letter": "C"
+  },
+  {
+    "latin": "Cynara",
+    "title": "Garden Artichoke",
+    "book": "king-1905-v1",
+    "page": 657,
+    "printed": 641,
+    "letter": "C"
+  },
+  {
+    "latin": "Cynoglossum",
+    "title": "Hound's Tongue",
+    "book": "king-1905-v1",
+    "page": 657,
+    "printed": 641,
+    "letter": "C"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 659,
+    "latin": "Cypripedium",
+    "title": "Cypripedium",
+    "letter": "C",
+    "printed": 643
+  },
+  {
+    "latin": "Damiana",
+    "title": "Damiana",
+    "book": "king-1905-v1",
+    "page": 661,
+    "printed": 645,
+    "letter": "D"
+  },
+  {
+    "latin": "Diervilla",
+    "title": "Bush Honeysuckle",
+    "book": "king-1905-v1",
+    "page": 667,
+    "printed": 651,
+    "letter": "D"
+  },
+  {
+    "latin": "Digitalis",
+    "title": "Digitalis",
+    "book": "king-1905-v1",
+    "page": 668,
+    "printed": 652,
+    "letter": "D"
+  },
+  {
+    "latin": "Dioscorea",
+    "title": "Wild Yam",
+    "book": "king-1905-v1",
+    "page": 674,
+    "printed": 658,
+    "letter": "D"
+  },
+  {
+    "latin": "Diospyros",
+    "title": "Persimmon",
+    "book": "king-1905-v1",
+    "page": 677,
+    "printed": 661,
+    "letter": "D"
+  },
+  {
+    "latin": "Dirca",
+    "title": "Leatherwood",
+    "book": "king-1905-v1",
+    "page": 678,
+    "printed": 662,
+    "letter": "D"
+  },
+  {
+    "latin": "Dracontium",
+    "title": "Skunk-Cabbage",
+    "book": "king-1905-v1",
+    "page": 679,
+    "printed": 663,
+    "letter": "D"
+  },
+  {
+    "latin": "Drosera",
+    "title": "Sundew",
+    "book": "king-1905-v1",
+    "page": 680,
+    "printed": 664,
+    "letter": "D"
+  },
+  {
+    "latin": "Duboisia",
+    "title": "Duboisia",
+    "book": "king-1905-v1",
+    "page": 681,
+    "printed": 665,
+    "letter": "D"
+  },
+  {
+    "latin": "Dulcamara",
+    "title": "Dulcamara",
+    "book": "king-1905-v1",
+    "page": 683,
+    "printed": 667,
+    "letter": "D"
+  },
+  {
+    "latin": "Echinacea",
+    "title": "Echinacea",
+    "book": "king-1905-v1",
+    "page": 687,
+    "printed": 671,
+    "letter": "E",
+    "aliases": "Purple coneflower",
+    "entryId": "echinacea"
+  },
+  {
+    "latin": "Elaterinum",
+    "title": "Elaterin",
+    "book": "king-1905-v1",
+    "page": 697,
+    "printed": 681,
+    "letter": "E"
+  },
+  {
+    "latin": "Elaterium",
+    "title": "Elaterium",
+    "book": "king-1905-v1",
+    "page": 697,
+    "printed": 681,
+    "letter": "E"
+  },
+  {
+    "latin": "Elemi",
+    "title": "Elemi",
+    "book": "king-1905-v1",
+    "page": 700,
+    "printed": 684,
+    "letter": "E"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 725,
+    "latin": "Epigaea",
+    "title": "Trailing arbutus",
+    "letter": "E",
+    "printed": 709
+  },
+  {
+    "latin": "Epilobium",
+    "title": "Willow Herb",
+    "book": "king-1905-v1",
+    "page": 727,
+    "printed": 711,
+    "letter": "E"
+  },
+  {
+    "latin": "Epiphegus",
+    "title": "Beech Drops",
+    "book": "king-1905-v1",
+    "page": 726,
+    "printed": 710,
+    "letter": "E"
+  },
+  {
+    "latin": "Equisetum",
+    "title": "Scouring Rush",
+    "book": "king-1905-v1",
+    "page": 729,
+    "printed": 713,
+    "letter": "E"
+  },
+  {
+    "latin": "Erechtites",
+    "title": "Fireweed",
+    "book": "king-1905-v1",
+    "page": 729,
+    "printed": 713,
+    "letter": "E"
+  },
+  {
+    "latin": "Erigeron",
+    "title": "Canada Fleabane",
+    "book": "king-1905-v1",
+    "page": 742,
+    "printed": 726,
+    "letter": "E"
+  },
+  {
+    "latin": "Eriodictyon",
+    "title": "Eriodictyon",
+    "book": "king-1905-v1",
+    "page": 743,
+    "printed": 727,
+    "letter": "E"
+  },
+  {
+    "latin": "Eryngium",
+    "title": "Water Eryngo",
+    "book": "king-1905-v1",
+    "page": 745,
+    "printed": 729,
+    "letter": "E"
+  },
+  {
+    "latin": "Erythronium",
+    "title": "Adder's Tongue",
+    "book": "king-1905-v1",
+    "page": 746,
+    "printed": 730,
+    "letter": "E"
+  },
+  {
+    "latin": "Erythrophleum",
+    "title": "Sassy Bark",
+    "book": "king-1905-v1",
+    "page": 747,
+    "printed": 731,
+    "letter": "E"
+  },
+  {
+    "latin": "Eucalyptol",
+    "title": "Eucalyptol",
+    "book": "king-1905-v1",
+    "page": 748,
+    "printed": 732,
+    "letter": "E"
+  },
+  {
+    "latin": "Eucalyptus ",
+    "title": "Eucalyptus",
+    "book": "king-1905-v1",
+    "page": 749,
+    "printed": 733,
+    "letter": "E"
+  },
+  {
+    "latin": "Euonymus",
+    "title": "Euonymus",
+    "book": "king-1905-v1",
+    "page": 752,
+    "printed": 736,
+    "letter": "E"
+  },
+  {
+    "latin": "Eupatorium",
+    "title": "Eupatorium",
+    "book": "king-1905-v1",
+    "page": 754,
+    "printed": 738,
+    "letter": "E",
+    "aliases": "Boneset; thoroughwort",
+    "entryId": "boneset"
+  },
+  {
+    "latin": "Eupatorium Purpureum",
+    "title": "Queen of the Meadow",
+    "book": "king-1905-v1",
+    "page": 756,
+    "printed": 740,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphorbia Corollata",
+    "title": "Large Flowering Spurge",
+    "book": "king-1905-v1",
+    "page": 760,
+    "printed": 744,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphorbia Hypericifolia",
+    "title": "Large Spotted Spurge",
+    "book": "king-1905-v1",
+    "page": 763,
+    "printed": 747,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphorbia Ipecacuanha",
+    "title": "American Ipecac",
+    "book": "king-1905-v1",
+    "page": 765,
+    "printed": 749,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphorbia Pilulifera",
+    "title": "Pill-Bearing Spurge",
+    "book": "king-1905-v1",
+    "page": 766,
+    "printed": 750,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphorbium",
+    "title": "Euphorbium",
+    "book": "king-1905-v1",
+    "page": 759,
+    "printed": 743,
+    "letter": "E"
+  },
+  {
+    "latin": "Euphrasia",
+    "title": "Eyebright",
+    "book": "king-1905-v1",
+    "page": 767,
+    "printed": 751,
+    "letter": "E"
+  },
+  {
+    "latin": "Fabiana",
+    "title": "Fabiana",
+    "book": "king-1905-v1",
+    "page": 862,
+    "printed": 846,
+    "letter": "F"
+  },
+  {
+    "latin": "Farina Tritici",
+    "title": "Wheaten Flour",
+    "book": "king-1905-v1",
+    "page": 863,
+    "printed": 847,
+    "letter": "F"
+  },
+  {
+    "latin": "Ficus",
+    "title": "Fig",
+    "book": "king-1905-v1",
+    "page": 906,
+    "printed": 890,
+    "letter": "F"
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 907,
+    "latin": "Foeniculum",
+    "title": "Fennel",
+    "letter": "F",
+    "printed": 891
+  },
+  {
+    "book": "king-1905-v1",
+    "page": 908,
+    "latin": "Foenum Graecum",
+    "title": "Fenugreek",
+    "letter": "F",
+    "printed": 892
+  },
+  {
+    "latin": "Fragaria",
+    "title": "Wood Strawberry",
+    "book": "king-1905-v1",
+    "page": 914,
+    "printed": 898,
+    "letter": "F"
+  },
+  {
+    "latin": "Franciscea",
+    "title": "Manaca",
+    "book": "king-1905-v1",
+    "page": 913,
+    "printed": 897,
+    "letter": "F"
+  },
+  {
+    "latin": "Frangula",
+    "title": "Frangula",
+    "book": "king-1905-v1",
+    "page": 914,
+    "printed": 898,
+    "letter": "F"
+  },
+  {
+    "latin": "Frankenia",
+    "title": "Yerba Reuma",
+    "book": "king-1905-v1",
+    "page": 915,
+    "printed": 899,
+    "letter": "F"
+  },
+  {
+    "latin": "Frasera",
+    "title": "American Columbo",
+    "book": "king-1905-v1",
+    "page": 916,
+    "printed": 900,
+    "letter": "F"
+  },
+  {
+    "latin": "Fraxinus",
+    "title": "Ash",
+    "book": "king-1905-v1",
+    "page": 917,
+    "printed": 901,
+    "letter": "F"
+  },
+  {
+    "latin": "Fucus Vesiculosus",
+    "title": "Bladder-Wrack",
+    "book": "king-1905-v1",
+    "page": 918,
+    "printed": 902,
+    "letter": "F"
+  },
+  {
+    "latin": "Fumaria",
+    "title": "Fumitory",
+    "book": "king-1905-v1",
+    "page": 919,
+    "printed": 903,
+    "letter": "F"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 15,
+    "latin": "Galanga",
+    "title": "Galangal",
+    "letter": "G",
+    "printed": 905
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 16,
+    "latin": "Galbanum",
+    "title": "Galbanum",
+    "letter": "G",
+    "printed": 906
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 18,
+    "latin": "Galega",
+    "title": "Goat’s rue",
+    "letter": "G",
+    "printed": 908
+  },
+  {
+    "latin": "Galium",
+    "title": "Cleavers",
+    "book": "king-1905-v2",
+    "page": 19,
+    "printed": 909,
+    "letter": "G"
+  },
+  {
+    "latin": "Galla",
+    "title": "Nutgall",
+    "book": "king-1905-v2",
+    "page": 20,
+    "printed": 910,
+    "letter": "G"
+  },
+  {
+    "latin": "Garcinia",
+    "title": "Mangosteen",
+    "book": "king-1905-v2",
+    "page": 22,
+    "printed": 912,
+    "letter": "G"
+  },
+  {
+    "latin": "Gaultheria",
+    "title": "Wintergreen",
+    "book": "king-1905-v2",
+    "page": 23,
+    "printed": 913,
+    "letter": "G"
+  },
+  {
+    "latin": "Gelsemium",
+    "title": "Gelsemium",
+    "book": "king-1905-v2",
+    "page": 26,
+    "printed": 916,
+    "letter": "G"
+  },
+  {
+    "latin": "Genista",
+    "title": "Genista",
+    "book": "king-1905-v2",
+    "page": 33,
+    "printed": 923,
+    "letter": "G"
+  },
+  {
+    "latin": "Gentiana",
+    "title": "Gentian",
+    "book": "king-1905-v2",
+    "page": 34,
+    "printed": 924,
+    "letter": "G"
+  },
+  {
+    "latin": "Gentiana Ochroleuca",
+    "title": "Ochroleucous Gentian",
+    "book": "king-1905-v2",
+    "page": 36,
+    "printed": 926,
+    "letter": "G"
+  },
+  {
+    "latin": "Gentiana Quinqueflora",
+    "title": "Five-Flowered Gentian",
+    "book": "king-1905-v2",
+    "page": 37,
+    "printed": 927,
+    "letter": "G"
+  },
+  {
+    "latin": "Gerardia",
+    "title": "Bushy Gerardia",
+    "book": "king-1905-v2",
+    "page": 39,
+    "printed": 929,
+    "letter": "G"
+  },
+  {
+    "latin": "Geum",
+    "title": "Geum",
+    "book": "king-1905-v2",
+    "page": 40,
+    "printed": 930,
+    "letter": "G"
+  },
+  {
+    "latin": "Gillenia",
+    "title": "Indian Physic",
+    "book": "king-1905-v2",
+    "page": 41,
+    "printed": 931,
+    "letter": "G"
+  },
+  {
+    "latin": "Glechoma",
+    "title": "Ground Ivy",
+    "book": "king-1905-v2",
+    "page": 43,
+    "printed": 933,
+    "letter": "G"
+  },
+  {
+    "latin": "Glycyrrhiza",
+    "title": "Licorice root",
+    "book": "king-1905-v2",
+    "page": 56,
+    "printed": 946,
+    "letter": "G",
+    "note": "The entry names Glycyrrhiza glabra and a listed variety, and identifies the root as the part described.",
+    "entryId": "king-licorice",
+    "aliases": "Licorice; liquorice"
+  },
+  {
+    "latin": "Glycyrrhizinum Ammoniatum",
+    "title": "Ammoniated Glycyrrhizin",
+    "book": "king-1905-v2",
+    "page": 58,
+    "printed": 948,
+    "letter": "G"
+  },
+  {
+    "latin": "Gnaphalium",
+    "title": "White Balsam",
+    "book": "king-1905-v2",
+    "page": 58,
+    "printed": 948,
+    "letter": "G"
+  },
+  {
+    "latin": "Goodyera",
+    "title": "Net-Leaf Plantain",
+    "book": "king-1905-v2",
+    "page": 59,
+    "printed": 949,
+    "letter": "G"
+  },
+  {
+    "latin": "Gossypii Radicis Cortex",
+    "title": "Cotton Root Bark",
+    "book": "king-1905-v2",
+    "page": 61,
+    "printed": 951,
+    "letter": "G"
+  },
+  {
+    "latin": "Gossypium Purificatum",
+    "title": "Purified Cotton",
+    "book": "king-1905-v2",
+    "page": 59,
+    "printed": 949,
+    "letter": "G"
+  },
+  {
+    "latin": "Granatum",
+    "title": "Pomegranate",
+    "book": "king-1905-v2",
+    "page": 62,
+    "printed": 952,
+    "letter": "G"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 65,
+    "latin": "Gratiola",
+    "title": "Hedge-hyssop",
+    "letter": "G",
+    "printed": 955
+  },
+  {
+    "latin": "Guaiaci Lignum",
+    "title": "Guaiacum Wood",
+    "book": "king-1905-v2",
+    "page": 69,
+    "printed": 959,
+    "letter": "G"
+  },
+  {
+    "latin": "Guaiaci Resina",
+    "title": "Guaiac",
+    "book": "king-1905-v2",
+    "page": 70,
+    "printed": 960,
+    "letter": "G"
+  },
+  {
+    "latin": "Guarana",
+    "title": "Guarana",
+    "book": "king-1905-v2",
+    "page": 74,
+    "printed": 964,
+    "letter": "G"
+  },
+  {
+    "latin": "Gutta-Percha",
+    "title": "Gutta-Percha",
+    "book": "king-1905-v2",
+    "page": 76,
+    "printed": 966,
+    "letter": "G"
+  },
+  {
+    "latin": "Gymnocladus",
+    "title": "American Coffee-Nut",
+    "book": "king-1905-v2",
+    "page": 79,
+    "printed": 969,
+    "letter": "G"
+  },
+  {
+    "latin": "Gynocardia",
+    "title": "Chaulmoogra",
+    "book": "king-1905-v2",
+    "page": 81,
+    "printed": 971,
+    "letter": "G"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 82,
+    "latin": "Haematoxylon",
+    "title": "Logwood",
+    "letter": "H",
+    "printed": 972
+  },
+  {
+    "latin": "Hamamelis",
+    "title": "Witch hazel",
+    "book": "king-1905-v2",
+    "page": 84,
+    "printed": 974,
+    "letter": "H",
+    "note": "The source names Hamamelis virginiana, a branching native shrub, and distinguishes the leaves from bark and twigs.",
+    "entryId": "king-witch-hazel",
+    "aliases": "Witch-hazel; winterbloom"
+  },
+  {
+    "latin": "Hedeoma",
+    "title": "Hedeoma",
+    "book": "king-1905-v2",
+    "page": 86,
+    "printed": 976,
+    "letter": "H"
+  },
+  {
+    "latin": "Hedera",
+    "title": "Ivy",
+    "book": "king-1905-v2",
+    "page": 88,
+    "printed": 978,
+    "letter": "H"
+  },
+  {
+    "latin": "Helenium",
+    "title": "Sneezewort",
+    "book": "king-1905-v2",
+    "page": 89,
+    "printed": 979,
+    "letter": "H"
+  },
+  {
+    "latin": "Helianthemum",
+    "title": "Frostwort",
+    "book": "king-1905-v2",
+    "page": 89,
+    "printed": 979,
+    "letter": "H"
+  },
+  {
+    "latin": "Helianthus",
+    "title": "Sunflower",
+    "book": "king-1905-v2",
+    "page": 91,
+    "printed": 981,
+    "letter": "H"
+  },
+  {
+    "latin": "Helleborus",
+    "title": "Black Hellebore",
+    "book": "king-1905-v2",
+    "page": 92,
+    "printed": 982,
+    "letter": "H"
+  },
+  {
+    "latin": "Hemidesmus",
+    "title": "Indian Sarsaparilla",
+    "book": "king-1905-v2",
+    "page": 94,
+    "printed": 984,
+    "letter": "H"
+  },
+  {
+    "latin": "Hepatica",
+    "title": "Liverleaf",
+    "book": "king-1905-v2",
+    "page": 95,
+    "printed": 985,
+    "letter": "H"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 96,
+    "latin": "Heracleum",
+    "title": "Masterwort",
+    "letter": "H",
+    "printed": 986
+  },
+  {
+    "latin": "Heuchera",
+    "title": "Alum-Root",
+    "book": "king-1905-v2",
+    "page": 98,
+    "printed": 988,
+    "letter": "H"
+  },
+  {
+    "latin": "Hibiscus Esculentus",
+    "title": "Okra",
+    "book": "king-1905-v2",
+    "page": 99,
+    "printed": 989,
+    "letter": "H"
+  },
+  {
+    "latin": "Hieracium",
+    "title": "Hawkweed",
+    "book": "king-1905-v2",
+    "page": 99,
+    "printed": 989,
+    "letter": "H"
+  },
+  {
+    "latin": "Hippocastanum",
+    "title": "Horse-Chestnut",
+    "book": "king-1905-v2",
+    "page": 100,
+    "printed": 990,
+    "letter": "H"
+  },
+  {
+    "latin": "Hordeum",
+    "title": "Barley",
+    "book": "king-1905-v2",
+    "page": 106,
+    "printed": 996,
+    "letter": "H"
+  },
+  {
+    "latin": "Humulus",
+    "title": "Hops",
+    "book": "king-1905-v2",
+    "page": 108,
+    "printed": 998,
+    "letter": "H"
+  },
+  {
+    "latin": "Hydrangea",
+    "title": "Hydrangea",
+    "book": "king-1905-v2",
+    "page": 110,
+    "printed": 1000,
+    "letter": "H"
+  },
+  {
+    "latin": "Hydrastis",
+    "title": "Hydrastis",
+    "book": "king-1905-v2",
+    "page": 130,
+    "printed": 1020,
+    "letter": "H",
+    "aliases": "Goldenseal; golden seal",
+    "entryId": "goldenseal"
+  },
+  {
+    "latin": "Hydrocotyle",
+    "title": "Water Pennywort",
+    "book": "king-1905-v2",
+    "page": 140,
+    "printed": 1030,
+    "letter": "H"
+  },
+  {
+    "latin": "Hyoscyamus",
+    "title": "Hyoscyamus",
+    "book": "king-1905-v2",
+    "page": 142,
+    "printed": 1032,
+    "letter": "H"
+  },
+  {
+    "latin": "Hypericum",
+    "title": "St. John's Wort",
+    "book": "king-1905-v2",
+    "page": 148,
+    "printed": 1038,
+    "letter": "H"
+  },
+  {
+    "latin": "Hyssopus",
+    "title": "Hyssop",
+    "book": "king-1905-v2",
+    "page": 149,
+    "printed": 1039,
+    "letter": "H"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 149,
+    "latin": "Ichthyocolla",
+    "title": "Isinglass",
+    "letter": "I",
+    "printed": 1039,
+    "note": "The editors index the material under Ichthyocolla rather than under the common name isinglass.",
+    "entryId": "king-isinglass"
+  },
+  {
+    "latin": "Ignatia",
+    "title": "Ignatia",
+    "book": "king-1905-v2",
+    "page": 153,
+    "printed": 1043,
+    "letter": "I"
+  },
+  {
+    "latin": "Ilex Opaca",
+    "title": "American Holly",
+    "book": "king-1905-v2",
+    "page": 154,
+    "printed": 1044,
+    "letter": "I"
+  },
+  {
+    "latin": "Illicium",
+    "title": "Illicium",
+    "book": "king-1905-v2",
+    "page": 156,
+    "printed": 1046,
+    "letter": "I"
+  },
+  {
+    "latin": "Impatiens",
+    "title": "Jewelweed",
+    "book": "king-1905-v2",
+    "page": 157,
+    "printed": 1047,
+    "letter": "I"
+  },
+  {
+    "latin": "Indigo",
+    "title": "Indigo",
+    "book": "king-1905-v2",
+    "page": 158,
+    "printed": 1048,
+    "letter": "I"
+  },
+  {
+    "latin": "Iris",
+    "title": "Iris",
+    "book": "king-1905-v2",
+    "page": 187,
+    "printed": 1077,
+    "letter": "I"
+  },
+  {
+    "latin": "Iris Florentina",
+    "title": "Florentine Orris",
+    "book": "king-1905-v2",
+    "page": 191,
+    "printed": 1081,
+    "letter": "I"
+  },
+  {
+    "latin": "Jacaranda",
+    "title": "Jacaranda",
+    "book": "king-1905-v2",
+    "page": 192,
+    "printed": 1082,
+    "letter": "J"
+  },
+  {
+    "latin": "Jeffersonia",
+    "title": "Twinleaf",
+    "book": "king-1905-v2",
+    "page": 197,
+    "printed": 1087,
+    "letter": "J"
+  },
+  {
+    "latin": "Juglans",
+    "title": "Juglans",
+    "book": "king-1905-v2",
+    "page": 198,
+    "printed": 1088,
+    "letter": "J"
+  },
+  {
+    "latin": "Jujuba",
+    "title": "Jujube-Berries",
+    "book": "king-1905-v2",
+    "page": 201,
+    "printed": 1091,
+    "letter": "J"
+  },
+  {
+    "latin": "Juniperus",
+    "title": "Juniper",
+    "book": "king-1905-v2",
+    "page": 201,
+    "printed": 1091,
+    "letter": "J"
+  },
+  {
+    "latin": "Kalmia",
+    "title": "Mountain Laurel",
+    "book": "king-1905-v2",
+    "page": 203,
+    "printed": 1093,
+    "letter": "K"
+  },
+  {
+    "latin": "Kino",
+    "title": "Kino",
+    "book": "king-1905-v2",
+    "page": 207,
+    "printed": 1097,
+    "letter": "K"
+  },
+  {
+    "latin": "Kola",
+    "title": "Kola",
+    "book": "king-1905-v2",
+    "page": 209,
+    "printed": 1099,
+    "letter": "K"
+  },
+  {
+    "latin": "Krameria",
+    "title": "Krameria",
+    "book": "king-1905-v2",
+    "page": 213,
+    "printed": 1103,
+    "letter": "K"
+  },
+  {
+    "latin": "Laburnum",
+    "title": "Laburnum",
+    "book": "king-1905-v2",
+    "page": 215,
+    "printed": 1105,
+    "letter": "L"
+  },
+  {
+    "latin": "Lachnanthes",
+    "title": "Lachnanthes",
+    "book": "king-1905-v2",
+    "page": 222,
+    "printed": 1112,
+    "letter": "L"
+  },
+  {
+    "latin": "Lacmus",
+    "title": "Litmus",
+    "book": "king-1905-v2",
+    "page": 222,
+    "printed": 1112,
+    "letter": "L"
+  },
+  {
+    "latin": "Lactuca",
+    "title": "Lettuce",
+    "book": "king-1905-v2",
+    "page": 224,
+    "printed": 1114,
+    "letter": "L"
+  },
+  {
+    "latin": "Lactucarium",
+    "title": "Lactucarium",
+    "book": "king-1905-v2",
+    "page": 225,
+    "printed": 1115,
+    "letter": "L"
+  },
+  {
+    "latin": "Laminaria",
+    "title": "Laminaria",
+    "book": "king-1905-v2",
+    "page": 227,
+    "printed": 1117,
+    "letter": "L"
+  },
+  {
+    "latin": "Lappa",
+    "title": "Burdock",
+    "book": "king-1905-v2",
+    "page": 228,
+    "printed": 1118,
+    "letter": "L",
+    "note": "The editors supply the names Arctium lappa and Lappa officinalis, describing a biennial with a tapering brown root.",
+    "entryId": "king-burdock",
+    "platePage": 228
+  },
+  {
+    "latin": "Laricis Cortex",
+    "title": "Larch-Bark",
+    "book": "king-1905-v2",
+    "page": 230,
+    "printed": 1120,
+    "letter": "L"
+  },
+  {
+    "latin": "Larix Americana",
+    "title": "Tamarac",
+    "book": "king-1905-v2",
+    "page": 230,
+    "printed": 1120,
+    "letter": "L"
+  },
+  {
+    "latin": "Laurocerasi Folia",
+    "title": "Cherry-Laurel Leaves",
+    "book": "king-1905-v2",
+    "page": 231,
+    "printed": 1121,
+    "letter": "L"
+  },
+  {
+    "latin": "Laurus",
+    "title": "Laurel",
+    "book": "king-1905-v2",
+    "page": 232,
+    "printed": 1122,
+    "letter": "L"
+  },
+  {
+    "latin": "Lavandula",
+    "title": "Lavandula",
+    "book": "king-1905-v2",
+    "page": 233,
+    "printed": 1123,
+    "letter": "L"
+  },
+  {
+    "latin": "Ledum",
+    "title": "Labrador Tea",
+    "book": "king-1905-v2",
+    "page": 234,
+    "printed": 1124,
+    "letter": "L"
+  },
+  {
+    "latin": "Leonurus",
+    "title": "Motherwort",
+    "book": "king-1905-v2",
+    "page": 235,
+    "printed": 1125,
+    "letter": "L"
+  },
+  {
+    "latin": "Leptandra",
+    "title": "Leptandra",
+    "book": "king-1905-v2",
+    "page": 236,
+    "printed": 1126,
+    "letter": "L"
+  },
+  {
+    "latin": "Leucanthemum",
+    "title": "Ox-Eye Daisy",
+    "book": "king-1905-v2",
+    "page": 240,
+    "printed": 1130,
+    "letter": "L"
+  },
+  {
+    "latin": "Liatris",
+    "title": "Liatris",
+    "book": "king-1905-v2",
+    "page": 240,
+    "printed": 1130,
+    "letter": "L"
+  },
+  {
+    "latin": "Ligustrum",
+    "title": "Privet",
+    "book": "king-1905-v2",
+    "page": 241,
+    "printed": 1131,
+    "letter": "L"
+  },
+  {
+    "latin": "Lilium Candidum",
+    "title": "Meadow Lily",
+    "book": "king-1905-v2",
+    "page": 242,
+    "printed": 1132,
+    "letter": "L"
+  },
+  {
+    "latin": "Limon",
+    "title": "Lemon",
+    "book": "king-1905-v2",
+    "page": 243,
+    "printed": 1133,
+    "letter": "L",
+    "note": "The editors separate lemon rind from the expressed juice under the main lemon heading.",
+    "entryId": "king-lemon"
+  },
+  {
+    "latin": "Linaria",
+    "title": "Toad Flax",
+    "book": "king-1905-v2",
+    "page": 245,
+    "printed": 1135,
+    "letter": "L"
+  },
+  {
+    "latin": "Lindera",
+    "title": "Spice-Bush",
+    "book": "king-1905-v2",
+    "page": 245,
+    "printed": 1135,
+    "letter": "L"
+  },
+  {
+    "latin": "Linum",
+    "title": "Flax and linseed",
+    "book": "king-1905-v2",
+    "page": 256,
+    "printed": 1146,
+    "letter": "L",
+    "note": "The Latin heading Linum indexes flaxseed and linseed as names of the seed of Linum usitatissimum.",
+    "entryId": "king-flax",
+    "aliases": "Linseed; flaxseed"
+  },
+  {
+    "latin": "Liquidambar",
+    "title": "Sweet-Gum",
+    "book": "king-1905-v2",
+    "page": 258,
+    "printed": 1148,
+    "letter": "L"
+  },
+  {
+    "latin": "Liriodendron",
+    "title": "Tulip Tree",
+    "book": "king-1905-v2",
+    "page": 300,
+    "printed": 1190,
+    "letter": "L"
+  },
+  {
+    "latin": "Lithospermum",
+    "title": "Lithospermum",
+    "book": "king-1905-v2",
+    "page": 308,
+    "printed": 1198,
+    "letter": "L"
+  },
+  {
+    "latin": "Lobelia",
+    "title": "Lobelia",
+    "book": "king-1905-v2",
+    "page": 309,
+    "printed": 1199,
+    "letter": "L"
+  },
+  {
+    "latin": "Lupinus",
+    "title": "Lupin",
+    "book": "king-1905-v2",
+    "page": 319,
+    "printed": 1209,
+    "letter": "L"
+  },
+  {
+    "latin": "Lupulinum",
+    "title": "Lupulin",
+    "book": "king-1905-v2",
+    "page": 320,
+    "printed": 1210,
+    "letter": "L"
+  },
+  {
+    "latin": "Lycopodium",
+    "title": "Lycopodium",
+    "book": "king-1905-v2",
+    "page": 321,
+    "printed": 1211,
+    "letter": "L"
+  },
+  {
+    "latin": "Lycopus",
+    "title": "Bugleweed",
+    "book": "king-1905-v2",
+    "page": 323,
+    "printed": 1213,
+    "letter": "L"
+  },
+  {
+    "latin": "Lythrum",
+    "title": "Loosestrife",
+    "book": "king-1905-v2",
+    "page": 326,
+    "printed": 1216,
+    "letter": "L"
+  },
+  {
+    "latin": "Macis",
+    "title": "Mace",
+    "book": "king-1905-v2",
+    "page": 326,
+    "printed": 1216,
+    "letter": "M"
+  },
+  {
+    "latin": "Magnolia",
+    "title": "Magnolia",
+    "book": "king-1905-v2",
+    "page": 336,
+    "printed": 1226,
+    "letter": "M"
+  },
+  {
+    "latin": "Maltum",
+    "title": "Malt",
+    "book": "king-1905-v2",
+    "page": 338,
+    "printed": 1228,
+    "letter": "M"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 343,
+    "latin": "Mangifera",
+    "title": "Mango",
+    "letter": "M",
+    "printed": 1233
+  },
+  {
+    "latin": "Manihot",
+    "title": "Tapioca",
+    "book": "king-1905-v2",
+    "page": 345,
+    "printed": 1235,
+    "letter": "M"
+  },
+  {
+    "latin": "Manna",
+    "title": "Manna",
+    "book": "king-1905-v2",
+    "page": 346,
+    "printed": 1236,
+    "letter": "M"
+  },
+  {
+    "latin": "Maranta",
+    "title": "Arrow-Root",
+    "book": "king-1905-v2",
+    "page": 348,
+    "printed": 1238,
+    "letter": "M"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 350,
+    "latin": "Marrubium",
+    "title": "White horehound",
+    "letter": "M",
+    "printed": 1240,
+    "aliases": "Horehound; hoarhound",
+    "entryId": "horehound"
+  },
+  {
+    "latin": "Matico",
+    "title": "Matico",
+    "book": "king-1905-v2",
+    "page": 354,
+    "printed": 1244,
+    "letter": "M"
+  },
+  {
+    "latin": "Matricaria",
+    "title": "Matricaria",
+    "book": "king-1905-v2",
+    "page": 356,
+    "printed": 1246,
+    "letter": "M"
+  },
+  {
+    "latin": "Melilotus",
+    "title": "Melilot",
+    "book": "king-1905-v2",
+    "page": 360,
+    "printed": 1250,
+    "letter": "M"
+  },
+  {
+    "latin": "Melissa",
+    "title": "Melissa",
+    "book": "king-1905-v2",
+    "page": 362,
+    "printed": 1252,
+    "letter": "M"
+  },
+  {
+    "latin": "Menispermum",
+    "title": "Menispermum",
+    "book": "king-1905-v2",
+    "page": 363,
+    "printed": 1253,
+    "letter": "M"
+  },
+  {
+    "latin": "Mentha Piperita",
+    "title": "Peppermint",
+    "book": "king-1905-v2",
+    "page": 364,
+    "printed": 1254,
+    "letter": "M",
+    "aliases": "Peppermint",
+    "entryId": "peppermint"
+  },
+  {
+    "latin": "Mentha Viridis",
+    "title": "Spearmint",
+    "book": "king-1905-v2",
+    "page": 365,
+    "printed": 1255,
+    "letter": "M",
+    "aliases": "Spearmint; garden mint",
+    "entryId": "peppermint-spearmint"
+  },
+  {
+    "latin": "Menthol",
+    "title": "Menthol",
+    "book": "king-1905-v2",
+    "page": 366,
+    "printed": 1256,
+    "letter": "M"
+  },
+  {
+    "latin": "Menyanthes",
+    "title": "Buckbean",
+    "book": "king-1905-v2",
+    "page": 367,
+    "printed": 1257,
+    "letter": "M"
+  },
+  {
+    "latin": "Methyl Salicylas",
+    "title": "Methyl Salicylate",
+    "book": "king-1905-v2",
+    "page": 370,
+    "printed": 1260,
+    "letter": "M"
+  },
+  {
+    "latin": "Mezereum",
+    "title": "Mezereum",
+    "book": "king-1905-v2",
+    "page": 371,
+    "printed": 1261,
+    "letter": "M"
+  },
+  {
+    "latin": "Mimulus",
+    "title": "Hairy Monkey-Flower",
+    "book": "king-1905-v2",
+    "page": 372,
+    "printed": 1262,
+    "letter": "M"
+  },
+  {
+    "latin": "Mitchella",
+    "title": "Partridgeberry",
+    "book": "king-1905-v2",
+    "page": 383,
+    "printed": 1273,
+    "letter": "M"
+  },
+  {
+    "latin": "Monarda",
+    "title": "Horsemint",
+    "book": "king-1905-v2",
+    "page": 384,
+    "printed": 1274,
+    "letter": "M"
+  },
+  {
+    "latin": "Monesia",
+    "title": "Monesia-Bark",
+    "book": "king-1905-v2",
+    "page": 385,
+    "printed": 1275,
+    "letter": "M"
+  },
+  {
+    "latin": "Monotropa",
+    "title": "Indian Pipe",
+    "book": "king-1905-v2",
+    "page": 387,
+    "printed": 1277,
+    "letter": "M"
+  },
+  {
+    "latin": "Morus Rubra",
+    "title": "Red Mulberry",
+    "book": "king-1905-v2",
+    "page": 387,
+    "printed": 1277,
+    "letter": "M"
+  },
+  {
+    "latin": "Moschus",
+    "title": "Musk",
+    "book": "king-1905-v2",
+    "page": 395,
+    "printed": 1285,
+    "letter": "M"
+  },
+  {
+    "latin": "Mucuna",
+    "title": "Cowhage",
+    "book": "king-1905-v2",
+    "page": 401,
+    "printed": 1291,
+    "letter": "M"
+  },
+  {
+    "latin": "Myrica",
+    "title": "Bayberry",
+    "book": "king-1905-v2",
+    "page": 403,
+    "printed": 1293,
+    "letter": "M",
+    "aliases": "Wax myrtle; bayberry; candleberry",
+    "entryId": "wax-myrtle"
+  },
+  {
+    "latin": "Myristica",
+    "title": "Nutmeg",
+    "book": "king-1905-v2",
+    "page": 405,
+    "printed": 1295,
+    "letter": "M",
+    "note": "The dispensatory describes nutmeg as the seed of Myristica fragrans and names the Moluccas in its account of the tree.",
+    "entryId": "king-nutmeg"
+  },
+  {
+    "latin": "Myrobalanus",
+    "title": "Myrobalan",
+    "book": "king-1905-v2",
+    "page": 407,
+    "printed": 1297,
+    "letter": "M"
+  },
+  {
+    "latin": "Myrrha",
+    "title": "Myrrh",
+    "book": "king-1905-v2",
+    "page": 408,
+    "printed": 1298,
+    "letter": "M"
+  },
+  {
+    "latin": "Myrtus",
+    "title": "Myrtle",
+    "book": "king-1905-v2",
+    "page": 411,
+    "printed": 1301,
+    "letter": "M"
+  },
+  {
+    "latin": "Nabalus",
+    "title": "Lion's Foot",
+    "book": "king-1905-v2",
+    "page": 413,
+    "printed": 1303,
+    "letter": "N"
+  },
+  {
+    "latin": "Narcissus",
+    "title": "Daffodil",
+    "book": "king-1905-v2",
+    "page": 417,
+    "printed": 1307,
+    "letter": "N"
+  },
+  {
+    "latin": "Nectandra",
+    "title": "Bebeeru-Bark",
+    "book": "king-1905-v2",
+    "page": 418,
+    "printed": 1308,
+    "letter": "N"
+  },
+  {
+    "latin": "Nux Vomica",
+    "title": "Nux Vomica",
+    "book": "king-1905-v2",
+    "page": 423,
+    "printed": 1313,
+    "letter": "N"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 428,
+    "latin": "Nymphaea",
+    "title": "Water lily",
+    "letter": "N",
+    "printed": 1318,
+    "aliases": "Fragrant water lily; sweet-scented water lily",
+    "entryId": "bigelow-plate-55"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 429,
+    "latin": "Oenothera",
+    "title": "Evening primrose",
+    "letter": "O",
+    "printed": 1319
+  },
+  {
+    "latin": "Oleander",
+    "title": "Oleander",
+    "book": "king-1905-v2",
+    "page": 436,
+    "printed": 1326,
+    "letter": "O"
+  },
+  {
+    "latin": "Olibanum",
+    "title": "Frankincense",
+    "book": "king-1905-v2",
+    "page": 513,
+    "printed": 1403,
+    "letter": "O"
+  },
+  {
+    "latin": "Onosmodium",
+    "title": "False Gromwell",
+    "book": "king-1905-v2",
+    "page": 514,
+    "printed": 1404,
+    "letter": "O"
+  },
+  {
+    "latin": "Origanum",
+    "title": "Origanum",
+    "book": "king-1905-v2",
+    "page": 530,
+    "printed": 1420,
+    "letter": "O"
+  },
+  {
+    "latin": "Oryza",
+    "title": "Rice",
+    "book": "king-1905-v2",
+    "page": 531,
+    "printed": 1421,
+    "letter": "O"
+  },
+  {
+    "latin": "Osmorrhiza",
+    "title": "Sweet Cicely",
+    "book": "king-1905-v2",
+    "page": 531,
+    "printed": 1421,
+    "letter": "O"
+  },
+  {
+    "latin": "Osmunda",
+    "title": "Buckhorn Brake",
+    "book": "king-1905-v2",
+    "page": 532,
+    "printed": 1422,
+    "letter": "O"
+  },
+  {
+    "latin": "Ostrya",
+    "title": "Iron-Wood",
+    "book": "king-1905-v2",
+    "page": 533,
+    "printed": 1423,
+    "letter": "O"
+  },
+  {
+    "latin": "Oxalis",
+    "title": "Wood-Sorrel",
+    "book": "king-1905-v2",
+    "page": 533,
+    "printed": 1423,
+    "letter": "O"
+  },
+  {
+    "latin": "Oxydendron",
+    "title": "Sourwood Tree",
+    "book": "king-1905-v2",
+    "page": 534,
+    "printed": 1424,
+    "letter": "O"
+  },
+  {
+    "latin": "Panax",
+    "title": "Ginseng",
+    "book": "king-1905-v2",
+    "page": 539,
+    "printed": 1429,
+    "letter": "P"
+  },
+  {
+    "latin": "Parthenium",
+    "title": "Feverfew",
+    "book": "king-1905-v2",
+    "page": 548,
+    "printed": 1438,
+    "letter": "P"
+  },
+  {
+    "latin": "Passiflora",
+    "title": "Passion Flower",
+    "book": "king-1905-v2",
+    "page": 549,
+    "printed": 1439,
+    "letter": "P"
+  },
+  {
+    "latin": "Penthorum",
+    "title": "Penthorum",
+    "book": "king-1905-v2",
+    "page": 551,
+    "printed": 1441,
+    "letter": "P"
+  },
+  {
+    "latin": "Petroselinum",
+    "title": "Parsley",
+    "book": "king-1905-v2",
+    "page": 563,
+    "printed": 1453,
+    "letter": "P"
+  },
+  {
+    "latin": "Phellandrium",
+    "title": "Water Fennel",
+    "book": "king-1905-v2",
+    "page": 564,
+    "printed": 1454,
+    "letter": "P"
+  },
+  {
+    "latin": "Physalis",
+    "title": "Ground Cherry",
+    "book": "king-1905-v2",
+    "page": 574,
+    "printed": 1464,
+    "letter": "P"
+  },
+  {
+    "latin": "Physostigma",
+    "title": "Physostigma",
+    "book": "king-1905-v2",
+    "page": 575,
+    "printed": 1465,
+    "letter": "P"
+  },
+  {
+    "latin": "Phytolacca",
+    "title": "Phytolacca",
+    "book": "king-1905-v2",
+    "page": 581,
+    "printed": 1471,
+    "letter": "P"
+  },
+  {
+    "latin": "Pilocarpus",
+    "title": "Pilocarpus",
+    "book": "king-1905-v2",
+    "page": 588,
+    "printed": 1478,
+    "letter": "P"
+  },
+  {
+    "latin": "Pimenta",
+    "title": "Pimenta",
+    "book": "king-1905-v2",
+    "page": 612,
+    "printed": 1502,
+    "letter": "P"
+  },
+  {
+    "latin": "Piper",
+    "title": "Piper",
+    "book": "king-1905-v2",
+    "page": 613,
+    "printed": 1503,
+    "letter": "P"
+  },
+  {
+    "latin": "Piper Methysticum",
+    "title": "Kava-Kava",
+    "book": "king-1905-v2",
+    "page": 615,
+    "printed": 1505,
+    "letter": "P"
+  },
+  {
+    "latin": "Piperinum",
+    "title": "Piperin",
+    "book": "king-1905-v2",
+    "page": 618,
+    "printed": 1508,
+    "letter": "P"
+  },
+  {
+    "latin": "Piscidia",
+    "title": "Jamaica Dogwood",
+    "book": "king-1905-v2",
+    "page": 619,
+    "printed": 1509,
+    "letter": "P"
+  },
+  {
+    "latin": "Pix Burgundica",
+    "title": "Burgundy Pitch",
+    "book": "king-1905-v2",
+    "page": 621,
+    "printed": 1511,
+    "letter": "P"
+  },
+  {
+    "latin": "Pix Canadensis",
+    "title": "Canada Pitch",
+    "book": "king-1905-v2",
+    "page": 622,
+    "printed": 1512,
+    "letter": "P"
+  },
+  {
+    "latin": "Plantago",
+    "title": "Broadleaf plantain",
+    "book": "king-1905-v2",
+    "page": 624,
+    "printed": 1514,
+    "letter": "P",
+    "note": "Bigelow’s era used many common names; here the editors identify Plantago major, with broad leaves crossed by strong ribs.",
+    "entryId": "king-plantain",
+    "aliases": "Rib grass; broadleaf plantain"
+  },
+  {
+    "latin": "Podophyllum",
+    "title": "Podophyllum",
+    "book": "king-1905-v2",
+    "page": 638,
+    "printed": 1528,
+    "letter": "P"
+  },
+  {
+    "latin": "Polemonium",
+    "title": "American Greek Valerian",
+    "book": "king-1905-v2",
+    "page": 642,
+    "printed": 1532,
+    "letter": "P"
+  },
+  {
+    "latin": "Polygonum",
+    "title": "Water Pepper",
+    "book": "king-1905-v2",
+    "page": 643,
+    "printed": 1533,
+    "letter": "P"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 644,
+    "latin": "Polymnia",
+    "title": "Uvedalia",
+    "letter": "P",
+    "printed": 1534
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 646,
+    "latin": "Polypodium",
+    "title": "Common polypody",
+    "letter": "P",
+    "printed": 1536
+  },
+  {
+    "latin": "Polytrichum",
+    "title": "Hair-Cap Moss",
+    "book": "king-1905-v2",
+    "page": 647,
+    "printed": 1537,
+    "letter": "P"
+  },
+  {
+    "latin": "Populus",
+    "title": "American Poplar",
+    "book": "king-1905-v2",
+    "page": 647,
+    "printed": 1537,
+    "letter": "P"
+  },
+  {
+    "latin": "Potassii Bicarbonas",
+    "title": "Potassium Bicarbonate",
+    "book": "king-1905-v2",
+    "page": 657,
+    "printed": 1547,
+    "letter": "P"
+  },
+  {
+    "latin": "Primula",
+    "title": "Primrose",
+    "book": "king-1905-v2",
+    "page": 691,
+    "printed": 1581,
+    "letter": "P"
+  },
+  {
+    "latin": "Prinos",
+    "title": "Black Alder",
+    "book": "king-1905-v2",
+    "page": 692,
+    "printed": 1582,
+    "letter": "P"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 693,
+    "latin": "Prunus Virginiana",
+    "title": "Wild cherry",
+    "letter": "P",
+    "printed": 1583
+  },
+  {
+    "latin": "Psoralea",
+    "title": "Psoralea",
+    "book": "king-1905-v2",
+    "page": 695,
+    "printed": 1585,
+    "letter": "P"
+  },
+  {
+    "latin": "Ptelea",
+    "title": "Wafer Ash",
+    "book": "king-1905-v2",
+    "page": 696,
+    "printed": 1586,
+    "letter": "P"
+  },
+  {
+    "latin": "Pteris",
+    "title": "Pteris",
+    "book": "king-1905-v2",
+    "page": 697,
+    "printed": 1587,
+    "letter": "P"
+  },
+  {
+    "latin": "Pulsatilla",
+    "title": "Pulsatilla",
+    "book": "king-1905-v2",
+    "page": 698,
+    "printed": 1588,
+    "letter": "P"
+  },
+  {
+    "latin": "Pycnanthemum",
+    "title": "Pycnanthemum",
+    "book": "king-1905-v2",
+    "page": 716,
+    "printed": 1606,
+    "letter": "P"
+  },
+  {
+    "latin": "Pyrethrum",
+    "title": "Pyrethrum",
+    "book": "king-1905-v2",
+    "page": 717,
+    "printed": 1607,
+    "letter": "P"
+  },
+  {
+    "latin": "Pyrola",
+    "title": "Pyrola",
+    "book": "king-1905-v2",
+    "page": 720,
+    "printed": 1610,
+    "letter": "P"
+  },
+  {
+    "latin": "Pyrus",
+    "title": "Apple Tree",
+    "book": "king-1905-v2",
+    "page": 722,
+    "printed": 1612,
+    "letter": "P"
+  },
+  {
+    "latin": "Quassia",
+    "title": "Quassia",
+    "book": "king-1905-v2",
+    "page": 724,
+    "printed": 1614,
+    "letter": "Q"
+  },
+  {
+    "latin": "Quercus Alba",
+    "title": "White Oak",
+    "book": "king-1905-v2",
+    "page": 727,
+    "printed": 1617,
+    "letter": "Q"
+  },
+  {
+    "latin": "Quillaja",
+    "title": "Quillaja",
+    "book": "king-1905-v2",
+    "page": 729,
+    "printed": 1619,
+    "letter": "Q"
+  },
+  {
+    "latin": "Ranunculus",
+    "title": "Crowfoot",
+    "book": "king-1905-v2",
+    "page": 748,
+    "printed": 1638,
+    "letter": "R"
+  },
+  {
+    "latin": "Rhamnus cathartica",
+    "title": "Buckthorn",
+    "book": "king-1905-v2",
+    "page": 763,
+    "printed": 1653,
+    "letter": "R"
+  },
+  {
+    "latin": "Rhamnus Purshiana",
+    "title": "Cascara Sagrada",
+    "book": "king-1905-v2",
+    "page": 764,
+    "printed": 1654,
+    "letter": "R"
+  },
+  {
+    "latin": "Rheum",
+    "title": "Rhubarb",
+    "book": "king-1905-v2",
+    "page": 767,
+    "printed": 1657,
+    "letter": "R"
+  },
+  {
+    "latin": "Rhododendron",
+    "title": "Rosebay",
+    "book": "king-1905-v2",
+    "page": 772,
+    "printed": 1662,
+    "letter": "R"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 773,
+    "latin": "Rhoeados Petala",
+    "title": "Red-poppy petals",
+    "letter": "R",
+    "printed": 1663
+  },
+  {
+    "latin": "Rhus Aromatica",
+    "title": "Fragrant Sumach",
+    "book": "king-1905-v2",
+    "page": 773,
+    "printed": 1663,
+    "letter": "R"
+  },
+  {
+    "latin": "Rhus Glabra",
+    "title": "Rhus Glabra",
+    "book": "king-1905-v2",
+    "page": 775,
+    "printed": 1665,
+    "letter": "R"
+  },
+  {
+    "latin": "Ribes",
+    "title": "Currant",
+    "book": "king-1905-v2",
+    "page": 785,
+    "printed": 1675,
+    "letter": "R"
+  },
+  {
+    "latin": "Robinia",
+    "title": "Locust Tree",
+    "book": "king-1905-v2",
+    "page": 786,
+    "printed": 1676,
+    "letter": "R"
+  },
+  {
+    "latin": "Rosa Canina",
+    "title": "Dog Rose",
+    "book": "king-1905-v2",
+    "page": 787,
+    "printed": 1677,
+    "letter": "R"
+  },
+  {
+    "latin": "Rosa Centifolia",
+    "title": "Pale Rose",
+    "book": "king-1905-v2",
+    "page": 787,
+    "printed": 1677,
+    "letter": "R"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 788,
+    "latin": "Rosa Gallica",
+    "title": "Red rose",
+    "letter": "R",
+    "printed": 1678
+  },
+  {
+    "latin": "Rosmarinus",
+    "title": "Rosemary",
+    "book": "king-1905-v2",
+    "page": 789,
+    "printed": 1679,
+    "letter": "R"
+  },
+  {
+    "latin": "Rubia",
+    "title": "Madder",
+    "book": "king-1905-v2",
+    "page": 789,
+    "printed": 1679,
+    "letter": "R"
+  },
+  {
+    "latin": "Rubus",
+    "title": "Rubus",
+    "book": "king-1905-v2",
+    "page": 790,
+    "printed": 1680,
+    "letter": "R"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 792,
+    "latin": "Rubus Idaeus",
+    "title": "Raspberry",
+    "letter": "R",
+    "printed": 1682
+  },
+  {
+    "latin": "Rumex",
+    "title": "Rumex",
+    "book": "king-1905-v2",
+    "page": 793,
+    "printed": 1683,
+    "letter": "R"
+  },
+  {
+    "latin": "Rumex Acetosa",
+    "title": "Sorrel",
+    "book": "king-1905-v2",
+    "page": 795,
+    "printed": 1685,
+    "letter": "R"
+  },
+  {
+    "latin": "Ruta",
+    "title": "Rue",
+    "book": "king-1905-v2",
+    "page": 796,
+    "printed": 1686,
+    "letter": "R"
+  },
+  {
+    "latin": "Sabadilla",
+    "title": "Cevadilla",
+    "book": "king-1905-v2",
+    "page": 797,
+    "printed": 1687,
+    "letter": "S"
+  },
+  {
+    "latin": "Sabbatia",
+    "title": "American Centaury",
+    "book": "king-1905-v2",
+    "page": 799,
+    "printed": 1689,
+    "letter": "S"
+  },
+  {
+    "latin": "Sabina",
+    "title": "Savine",
+    "book": "king-1905-v2",
+    "page": 800,
+    "printed": 1690,
+    "letter": "S"
+  },
+  {
+    "latin": "Saccharum",
+    "title": "Sugar",
+    "book": "king-1905-v2",
+    "page": 803,
+    "printed": 1693,
+    "letter": "S"
+  },
+  {
+    "latin": "Saccharum Lactis",
+    "title": "Sugar of Milk",
+    "book": "king-1905-v2",
+    "page": 807,
+    "printed": 1697,
+    "letter": "S"
+  },
+  {
+    "latin": "Sago",
+    "title": "Sago",
+    "book": "king-1905-v2",
+    "page": 808,
+    "printed": 1698,
+    "letter": "S"
+  },
+  {
+    "latin": "Salep",
+    "title": "Salep",
+    "book": "king-1905-v2",
+    "page": 809,
+    "printed": 1699,
+    "letter": "S"
+  },
+  {
+    "latin": "Salix",
+    "title": "Willow",
+    "book": "king-1905-v2",
+    "page": 811,
+    "printed": 1701,
+    "letter": "S"
+  },
+  {
+    "latin": "Salix Nigra",
+    "title": "Black Willow",
+    "book": "king-1905-v2",
+    "page": 812,
+    "printed": 1702,
+    "letter": "S"
+  },
+  {
+    "latin": "Salvia",
+    "title": "Salvia",
+    "book": "king-1905-v2",
+    "page": 815,
+    "printed": 1705,
+    "letter": "S"
+  },
+  {
+    "latin": "Sambucus",
+    "title": "American elder",
+    "book": "king-1905-v2",
+    "page": 816,
+    "printed": 1706,
+    "letter": "S",
+    "note": "Under American elder, the authors distinguish flowers named by the pharmacopoeia from the inner bark mentioned in Eclectic practice.",
+    "entryId": "king-elder",
+    "aliases": "Elderflower; elder"
+  },
+  {
+    "latin": "Sanguinaria",
+    "title": "Sanguinaria",
+    "book": "king-1905-v2",
+    "page": 818,
+    "printed": 1708,
+    "letter": "S"
+  },
+  {
+    "latin": "Sanicula",
+    "title": "Sanicle",
+    "book": "king-1905-v2",
+    "page": 825,
+    "printed": 1715,
+    "letter": "S"
+  },
+  {
+    "latin": "Santalum Rubrum",
+    "title": "Red Saunders",
+    "book": "king-1905-v2",
+    "page": 825,
+    "printed": 1715,
+    "letter": "S"
+  },
+  {
+    "latin": "Santonica",
+    "title": "Santonica",
+    "book": "king-1905-v2",
+    "page": 826,
+    "printed": 1716,
+    "letter": "S"
+  },
+  {
+    "latin": "Santoninum",
+    "title": "Santonin",
+    "book": "king-1905-v2",
+    "page": 827,
+    "printed": 1717,
+    "letter": "S"
+  },
+  {
+    "latin": "Sapo",
+    "title": "Soap",
+    "book": "king-1905-v2",
+    "page": 829,
+    "printed": 1719,
+    "letter": "S"
+  },
+  {
+    "latin": "Saponaria",
+    "title": "Soapwort",
+    "book": "king-1905-v2",
+    "page": 833,
+    "printed": 1723,
+    "letter": "S"
+  },
+  {
+    "latin": "Sarracenia",
+    "title": "Pitcher Plant",
+    "book": "king-1905-v2",
+    "page": 835,
+    "printed": 1725,
+    "letter": "S"
+  },
+  {
+    "latin": "Sarsaparilla",
+    "title": "Sarsaparilla",
+    "book": "king-1905-v2",
+    "page": 836,
+    "printed": 1726,
+    "letter": "S"
+  },
+  {
+    "latin": "Sassafras",
+    "title": "Sassafras",
+    "book": "king-1905-v2",
+    "page": 840,
+    "printed": 1730,
+    "letter": "S",
+    "aliases": "Sassafras",
+    "entryId": "sassafras"
+  },
+  {
+    "latin": "Satureja",
+    "title": "Summer Savory",
+    "book": "king-1905-v2",
+    "page": 842,
+    "printed": 1732,
+    "letter": "S"
+  },
+  {
+    "latin": "Scammonium",
+    "title": "Scammony",
+    "book": "king-1905-v2",
+    "page": 842,
+    "printed": 1732,
+    "letter": "S"
+  },
+  {
+    "latin": "Scilla",
+    "title": "Squill",
+    "book": "king-1905-v2",
+    "page": 844,
+    "printed": 1734,
+    "letter": "S"
+  },
+  {
+    "latin": "Scoparius",
+    "title": "Scoparius",
+    "book": "king-1905-v2",
+    "page": 846,
+    "printed": 1736,
+    "letter": "S"
+  },
+  {
+    "latin": "Scrophularia",
+    "title": "Carpenter's Square",
+    "book": "king-1905-v2",
+    "page": 847,
+    "printed": 1737,
+    "letter": "S"
+  },
+  {
+    "latin": "Scutellaria",
+    "title": "Scutellaria",
+    "book": "king-1905-v2",
+    "page": 849,
+    "printed": 1739,
+    "letter": "S",
+    "aliases": "Skullcap; scullcap"
+  },
+  {
+    "latin": "Sedum",
+    "title": "Mossy Stonecrop",
+    "book": "king-1905-v2",
+    "page": 851,
+    "printed": 1741,
+    "letter": "S"
+  },
+  {
+    "latin": "Selinum",
+    "title": "Marsh Parsley",
+    "book": "king-1905-v2",
+    "page": 852,
+    "printed": 1742,
+    "letter": "S"
+  },
+  {
+    "latin": "Senecio",
+    "title": "Life Root",
+    "book": "king-1905-v2",
+    "page": 853,
+    "printed": 1743,
+    "letter": "S"
+  },
+  {
+    "latin": "Senega",
+    "title": "Senega",
+    "book": "king-1905-v2",
+    "page": 854,
+    "printed": 1744,
+    "letter": "S"
+  },
+  {
+    "latin": "Senna",
+    "title": "Senna",
+    "book": "king-1905-v2",
+    "page": 857,
+    "printed": 1747,
+    "letter": "S"
+  },
+  {
+    "latin": "Serenoa",
+    "title": "Saw Palmetto",
+    "book": "king-1905-v2",
+    "page": 860,
+    "printed": 1750,
+    "letter": "S"
+  },
+  {
+    "latin": "Sesamum",
+    "title": "Benne",
+    "book": "king-1905-v2",
+    "page": 864,
+    "printed": 1754,
+    "letter": "S"
+  },
+  {
+    "latin": "Silphium",
+    "title": "Indian Cup-Plant",
+    "book": "king-1905-v2",
+    "page": 865,
+    "printed": 1755,
+    "letter": "S"
+  },
+  {
+    "latin": "Sinapis Alba",
+    "title": "White Mustard",
+    "book": "king-1905-v2",
+    "page": 866,
+    "printed": 1756,
+    "letter": "S"
+  },
+  {
+    "latin": "Sisymbrium",
+    "title": "Hedge Mustard",
+    "book": "king-1905-v2",
+    "page": 871,
+    "printed": 1761,
+    "letter": "S"
+  },
+  {
+    "latin": "Solanum Carolinense",
+    "title": "Horse-nettle",
+    "book": "king-1905-v2",
+    "page": 909,
+    "printed": 1799,
+    "letter": "S"
+  },
+  {
+    "latin": "Solidago",
+    "title": "Sweet-Scented Goldenrod",
+    "book": "king-1905-v2",
+    "page": 911,
+    "printed": 1801,
+    "letter": "S"
+  },
+  {
+    "latin": "Sophora",
+    "title": "Sophora",
+    "book": "king-1905-v2",
+    "page": 912,
+    "printed": 1802,
+    "letter": "S"
+  },
+  {
+    "latin": "Sorbus",
+    "title": "Mountain Ash",
+    "book": "king-1905-v2",
+    "page": 913,
+    "printed": 1803,
+    "letter": "S"
+  },
+  {
+    "latin": "Spergularia",
+    "title": "Sand-Spurrey",
+    "book": "king-1905-v2",
+    "page": 915,
+    "printed": 1805,
+    "letter": "S"
+  },
+  {
+    "latin": "Spigelia",
+    "title": "Spigelia",
+    "book": "king-1905-v2",
+    "page": 916,
+    "printed": 1806,
+    "letter": "S"
+  },
+  {
+    "latin": "Spilanthes",
+    "title": "Para Cress",
+    "book": "king-1905-v2",
+    "page": 918,
+    "printed": 1808,
+    "letter": "S"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 919,
+    "latin": "Spiraea",
+    "title": "Hardhack",
+    "letter": "S",
+    "printed": 1809
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 936,
+    "latin": "Spongia",
+    "title": "Sponge",
+    "letter": "S",
+    "printed": 1826
+  },
+  {
+    "latin": "Staphisagria",
+    "title": "Staphisagria",
+    "book": "king-1905-v2",
+    "page": 940,
+    "printed": 1830,
+    "letter": "S"
+  },
+  {
+    "latin": "Statice",
+    "title": "Marsh Rosemary",
+    "book": "king-1905-v2",
+    "page": 943,
+    "printed": 1833,
+    "letter": "S"
+  },
+  {
+    "latin": "Stellaria",
+    "title": "Chickweed",
+    "book": "king-1905-v2",
+    "page": 944,
+    "printed": 1834,
+    "letter": "S"
+  },
+  {
+    "latin": "Sticta",
+    "title": "Sticta",
+    "book": "king-1905-v2",
+    "page": 945,
+    "printed": 1835,
+    "letter": "S"
+  },
+  {
+    "latin": "Stillingia",
+    "title": "Stillingia",
+    "book": "king-1905-v2",
+    "page": 946,
+    "printed": 1836,
+    "letter": "S"
+  },
+  {
+    "latin": "Stramonium",
+    "title": "Stramonium",
+    "book": "king-1905-v2",
+    "page": 948,
+    "printed": 1838,
+    "letter": "S"
+  },
+  {
+    "latin": "Styrax",
+    "title": "Storax",
+    "book": "king-1905-v2",
+    "page": 964,
+    "printed": 1854,
+    "letter": "S"
+  },
+  {
+    "latin": "Sumbul",
+    "title": "Sumbul",
+    "book": "king-1905-v2",
+    "page": 976,
+    "printed": 1866,
+    "letter": "S"
+  },
+  {
+    "latin": "Symphytum",
+    "title": "Comfrey",
+    "book": "king-1905-v2",
+    "page": 980,
+    "printed": 1870,
+    "letter": "S",
+    "aliases": "Comfrey"
+  },
+  {
+    "latin": "Tamarindus",
+    "title": "Tamarind",
+    "book": "king-1905-v2",
+    "page": 1021,
+    "printed": 1911,
+    "letter": "T"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 1022,
+    "latin": "Tanacetum",
+    "title": "Tansy",
+    "letter": "T",
+    "printed": 1912
+  },
+  {
+    "latin": "Taraxacum",
+    "title": "Dandelion",
+    "book": "king-1905-v2",
+    "page": 1024,
+    "printed": 1914,
+    "letter": "T",
+    "note": "The opening names Taraxacum officinale and lists dandelion-root as a common term.",
+    "entryId": "king-dandelion",
+    "aliases": "Dandelion"
+  },
+  {
+    "latin": "Taxus",
+    "title": "Yew",
+    "book": "king-1905-v2",
+    "page": 1025,
+    "printed": 1915,
+    "letter": "T"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 1026,
+    "latin": "Tela Araneae",
+    "title": "Spider’s web",
+    "letter": "T",
+    "printed": 1916
+  },
+  {
+    "latin": "Tephrosia",
+    "title": "Hoary Pea",
+    "book": "king-1905-v2",
+    "page": 1027,
+    "printed": 1917,
+    "letter": "T"
+  },
+  {
+    "latin": "Terebinthina",
+    "title": "Turpentine",
+    "book": "king-1905-v2",
+    "page": 1029,
+    "printed": 1919,
+    "letter": "T"
+  },
+  {
+    "latin": "Terebinthina Canadensis",
+    "title": "Canada Turpentine",
+    "book": "king-1905-v2",
+    "page": 1031,
+    "printed": 1921,
+    "letter": "T"
+  },
+  {
+    "latin": "Teucrium",
+    "title": "Germander",
+    "book": "king-1905-v2",
+    "page": 1034,
+    "printed": 1924,
+    "letter": "T"
+  },
+  {
+    "latin": "Thalictrum",
+    "title": "Rue Anemone",
+    "book": "king-1905-v2",
+    "page": 1035,
+    "printed": 1925,
+    "letter": "T"
+  },
+  {
+    "latin": "Thapsia",
+    "title": "Thapsia",
+    "book": "king-1905-v2",
+    "page": 1036,
+    "printed": 1926,
+    "letter": "T"
+  },
+  {
+    "latin": "Thea",
+    "title": "Tea",
+    "book": "king-1905-v2",
+    "page": 1037,
+    "printed": 1927,
+    "letter": "T"
+  },
+  {
+    "latin": "Theobroma",
+    "title": "Cacao",
+    "book": "king-1905-v2",
+    "page": 1041,
+    "printed": 1931,
+    "letter": "T"
+  },
+  {
+    "latin": "Thuja",
+    "title": "Arbor Vitae",
+    "book": "king-1905-v2",
+    "page": 1043,
+    "printed": 1933,
+    "letter": "T"
+  },
+  {
+    "latin": "Thymol",
+    "title": "Thymol",
+    "book": "king-1905-v2",
+    "page": 1046,
+    "printed": 1936,
+    "letter": "T"
+  },
+  {
+    "latin": "Thymus",
+    "title": "Thyme",
+    "book": "king-1905-v2",
+    "page": 1049,
+    "printed": 1939,
+    "letter": "T"
+  },
+  {
+    "latin": "Tilia",
+    "title": "Linden flowers",
+    "book": "king-1905-v2",
+    "page": 1050,
+    "printed": 1940,
+    "letter": "T",
+    "note": "The entry concerns the flowering clusters of several Tilia species, not a single species.",
+    "entryId": "king-linden",
+    "aliases": "Basswood; lime tree"
+  },
+  {
+    "latin": "Tormentilla",
+    "title": "Tormentil",
+    "book": "king-1905-v2",
+    "page": 1101,
+    "printed": 1991,
+    "letter": "T"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 1102,
+    "latin": "Tragacantha",
+    "title": "Tragacanth",
+    "letter": "T",
+    "printed": 1992
+  },
+  {
+    "latin": "Trifolium",
+    "title": "Red Clover",
+    "book": "king-1905-v2",
+    "page": 1105,
+    "printed": 1995,
+    "letter": "T"
+  },
+  {
+    "latin": "Triglochin",
+    "title": "Arrow-Grass",
+    "book": "king-1905-v2",
+    "page": 1106,
+    "printed": 1996,
+    "letter": "T"
+  },
+  {
+    "latin": "Trillium",
+    "title": "Bethroot",
+    "book": "king-1905-v2",
+    "page": 1106,
+    "printed": 1996,
+    "letter": "T"
+  },
+  {
+    "latin": "Triosteum",
+    "title": "Fever-Root",
+    "book": "king-1905-v2",
+    "page": 1109,
+    "printed": 1999,
+    "letter": "T"
+  },
+  {
+    "latin": "Triticum",
+    "title": "Triticum",
+    "book": "king-1905-v2",
+    "page": 1110,
+    "printed": 2000,
+    "letter": "T"
+  },
+  {
+    "latin": "Tussilago",
+    "title": "Coltsfoot",
+    "book": "king-1905-v2",
+    "page": 1120,
+    "printed": 2010,
+    "letter": "T"
+  },
+  {
+    "latin": "Typha",
+    "title": "Cattail Flag",
+    "book": "king-1905-v2",
+    "page": 1121,
+    "printed": 2011,
+    "letter": "T"
+  },
+  {
+    "latin": "Ulmus",
+    "title": "Elm",
+    "book": "king-1905-v2",
+    "page": 1122,
+    "printed": 2012,
+    "letter": "U",
+    "aliases": "Slippery elm; red elm",
+    "entryId": "slippery-elm"
+  },
+  {
+    "latin": "Urtica",
+    "title": "Nettle",
+    "book": "king-1905-v2",
+    "page": 1142,
+    "printed": 2032,
+    "letter": "U"
+  },
+  {
+    "latin": "Ustilago",
+    "title": "Corn-Smut",
+    "book": "king-1905-v2",
+    "page": 1144,
+    "printed": 2034,
+    "letter": "U"
+  },
+  {
+    "latin": "Uva Ursi",
+    "title": "Uva Ursi",
+    "book": "king-1905-v2",
+    "page": 1148,
+    "printed": 2038,
+    "letter": "U",
+    "aliases": "Bearberry",
+    "entryId": "bearberry"
+  },
+  {
+    "latin": "Uvularia",
+    "title": "Bellwort",
+    "book": "king-1905-v2",
+    "page": 1150,
+    "printed": 2040,
+    "letter": "U"
+  },
+  {
+    "latin": "Vaccinium",
+    "title": "Blue Whortleberry",
+    "book": "king-1905-v2",
+    "page": 1150,
+    "printed": 2040,
+    "letter": "V"
+  },
+  {
+    "latin": "Valeriana",
+    "title": "Valerian",
+    "book": "king-1905-v2",
+    "page": 1151,
+    "printed": 2041,
+    "letter": "V"
+  },
+  {
+    "latin": "Vanilla",
+    "title": "Vanilla",
+    "book": "king-1905-v2",
+    "page": 1153,
+    "printed": 2043,
+    "letter": "V"
+  },
+  {
+    "latin": "Veratrina",
+    "title": "Veratrine",
+    "book": "king-1905-v2",
+    "page": 1157,
+    "printed": 2047,
+    "letter": "V"
+  },
+  {
+    "latin": "Veratrum Album",
+    "title": "White Hellebore",
+    "book": "king-1905-v2",
+    "page": 1158,
+    "printed": 2048,
+    "letter": "V"
+  },
+  {
+    "latin": "Veratrum Viride",
+    "title": "Veratrum Viride",
+    "book": "king-1905-v2",
+    "page": 1160,
+    "printed": 2050,
+    "letter": "V"
+  },
+  {
+    "latin": "Verbascum",
+    "title": "Mullein",
+    "book": "king-1905-v2",
+    "page": 1164,
+    "printed": 2054,
+    "letter": "V"
+  },
+  {
+    "latin": "Verbena",
+    "title": "Vervain",
+    "book": "king-1905-v2",
+    "page": 1165,
+    "printed": 2055,
+    "letter": "V"
+  },
+  {
+    "latin": "Verbesina",
+    "title": "Verbesina",
+    "book": "king-1905-v2",
+    "page": 1166,
+    "printed": 2056,
+    "letter": "V"
+  },
+  {
+    "latin": "Vernonia",
+    "title": "Iron Weed",
+    "book": "king-1905-v2",
+    "page": 1167,
+    "printed": 2057,
+    "letter": "V"
+  },
+  {
+    "latin": "Veronica",
+    "title": "Speedwell",
+    "book": "king-1905-v2",
+    "page": 1167,
+    "printed": 2057,
+    "letter": "V"
+  },
+  {
+    "latin": "Viburnum Opulus",
+    "title": "Viburnum Opulus",
+    "book": "king-1905-v2",
+    "page": 1168,
+    "printed": 2058,
+    "letter": "V"
+  },
+  {
+    "latin": "Viburnum Prunifolium",
+    "title": "Black Haw",
+    "book": "king-1905-v2",
+    "page": 1169,
+    "printed": 2059,
+    "letter": "V"
+  },
+  {
+    "latin": "Viola",
+    "title": "Violet",
+    "book": "king-1905-v2",
+    "page": 1188,
+    "printed": 2078,
+    "letter": "V"
+  },
+  {
+    "latin": "Viscum",
+    "title": "Mistletoe",
+    "book": "king-1905-v2",
+    "page": 1190,
+    "printed": 2080,
+    "letter": "V"
+  },
+  {
+    "latin": "Vitellus",
+    "title": "Yolk of Egg",
+    "book": "king-1905-v2",
+    "page": 1191,
+    "printed": 2081,
+    "letter": "V"
+  },
+  {
+    "latin": "Wintera",
+    "title": "Winter's Bark",
+    "book": "king-1905-v2",
+    "page": 1194,
+    "printed": 2084,
+    "letter": "W"
+  },
+  {
+    "latin": "Xanthium",
+    "title": "Spiny Clot-Bur",
+    "book": "king-1905-v2",
+    "page": 1195,
+    "printed": 2085,
+    "letter": "X"
+  },
+  {
+    "latin": "Xanthorrhiza",
+    "title": "Shrub Yellow Root",
+    "book": "king-1905-v2",
+    "page": 1196,
+    "printed": 2086,
+    "letter": "X"
+  },
+  {
+    "latin": "Xanthoxylum",
+    "title": "Xanthoxylum",
+    "book": "king-1905-v2",
+    "page": 1197,
+    "printed": 2087,
+    "letter": "X"
+  },
+  {
+    "latin": "Zea",
+    "title": "Zea",
+    "book": "king-1905-v2",
+    "page": 1202,
+    "printed": 2092,
+    "letter": "Z"
+  },
+  {
+    "book": "king-1905-v2",
+    "page": 1219,
+    "latin": "Zingiber",
+    "title": "Ginger",
+    "letter": "Z",
+    "printed": 2109,
+    "note": "The opening identifies the familiar material as the rhizome of Zingiber officinale, an underground stem.",
+    "entryId": "king-ginger",
+    "platePage": 1219
+  }
+]

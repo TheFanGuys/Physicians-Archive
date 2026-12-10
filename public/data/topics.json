@@ -9593,5 +9593,520 @@
         "Xanthoxylum fraxineum"
       ]
     }
+  },
+  {
+    "id": "king-onion",
+    "category": "botanicals",
+    "title": "Onion",
+    "summary": "This is a useful example of how a common food gets a separate place in the dispensatory rather than being lumped under a genus.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 162,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The 1905 edition gives onion its own heading, next to Allium, which it labels garlic.",
+      "aliases": [
+        "Allium Cepa"
+      ]
+    }
+  },
+  {
+    "id": "king-oats",
+    "category": "botanicals",
+    "title": "Oat",
+    "summary": "The botanical description gives the stem and leaf characters; the opening also tells the reader which commercial forms the book is discussing.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 331,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 332,
+        "label": "Oatmeal as food and a soothing preparation"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The editors identify the common oat and distinguish the seed from farina made from it.",
+      "aliases": [
+        "Avena Sativa"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v1",
+        "page": 332,
+        "subject": "Oatmeal as food and a soothing preparation",
+        "text": "The editors describe oatmeal as nourishing and demulcent. They mention it in habitual constipation and distinguish that from indigestion with an acidic stomach."
+      }
+    ]
+  },
+  {
+    "id": "king-calendula",
+    "category": "botanicals",
+    "title": "Garden marigold",
+    "summary": "It uses garden marigold as a common name. The shared word marigold is not enough to identify other plants sold by that name.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 417,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 418,
+        "label": "Claims recorded for garden marigold"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The source names Calendula officinalis and specifies florets and leaves.",
+      "aliases": [
+        "Calendula"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v1",
+        "page": 418,
+        "subject": "Claims recorded for garden marigold",
+        "text": "The editors classify calendula as a mild stimulant and something used to induce perspiration. They list various reputed uses and signal that these were claims rather than firmly established effects."
+      }
+    ]
+  },
+  {
+    "id": "king-cardamom",
+    "category": "botanicals",
+    "title": "Cardamom",
+    "summary": "Cardamom’s place alongside other imported aromatics shows where a familiar pantry name appears in a professional reference.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 461,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The specimen is indexed under the Latin heading Cardamomum.",
+      "aliases": [
+        "Cardamomum"
+      ]
+    }
+  },
+  {
+    "id": "king-beer-yeast",
+    "category": "preparations",
+    "title": "Beer yeast",
+    "summary": "This source lets the reader compare Trall’s kitchen discussion of fermentation with a contemporary dispensatory entry.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 498,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "Beer yeast appears under a Latin trade and pharmacy heading instead of under the modern word yeast.",
+      "aliases": [
+        "Cerevisiae Fermentum"
+      ]
+    }
+  },
+  {
+    "id": "king-cinnamon",
+    "category": "botanicals",
+    "title": "Cinnamon",
+    "summary": "The editors distinguish three kinds recognized by the pharmacopoeia of their day, rather than treating all barks sold as cinnamon as identical.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 573,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The heading treats cinnamon as bark from more than one species of Cinnamomum.",
+      "aliases": [
+        "Cinnamomum"
+      ]
+    }
+  },
+  {
+    "id": "king-licorice",
+    "category": "botanicals",
+    "title": "Licorice root",
+    "summary": "The editors list liquorice-root and Spanish licorice-root as commercial names and distinguish the plant from other goods sold as liquorice.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 56,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 57,
+        "label": "Cough and irritation"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The entry names Glycyrrhiza glabra and a listed variety, and identifies the root as the part described.",
+      "aliases": [
+        "Glycyrrhiza"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 57,
+        "subject": "Cough and irritation",
+        "text": "The dispensatory describes licorice root as a demulcent and records its use in cough and catarrh and on irritated mucous surfaces."
+      }
+    ]
+  },
+  {
+    "id": "king-witch-hazel",
+    "category": "botanicals",
+    "title": "Witch hazel",
+    "summary": "Winterbloom, snapping hazelnut, and spotted alder appear as vernacular names. They are not interchangeable botanical names for hazelnut or alder.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 84,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 85,
+        "label": "Astringent use and bowel complaints"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The source names Hamamelis virginiana, a branching native shrub, and distinguishes the leaves from bark and twigs.",
+      "aliases": [
+        "Hamamelis"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 85,
+        "subject": "Astringent use and bowel complaints",
+        "text": "The editors present witch hazel as an astringent and record historical use for diarrhea and dysentery and in reports involving bleeding."
+      }
+    ]
+  },
+  {
+    "id": "king-isinglass",
+    "category": "preparations",
+    "title": "Isinglass",
+    "summary": "This entry is a reminder that the dispensatory is not just an herbal: it also describes materials used in pharmacy and household trades.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 149,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The editors index the material under Ichthyocolla rather than under the common name isinglass.",
+      "aliases": [
+        "Ichthyocolla"
+      ]
+    }
+  },
+  {
+    "id": "king-burdock",
+    "category": "botanicals",
+    "title": "Burdock",
+    "summary": "The older heading Lappa and the familiar word burdock are both useful search terms. Figure 156 accompanies the botanical description.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 228,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 229,
+        "label": "Burdock in rheumatism and gout accounts"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The editors supply the names Arctium lappa and Lappa officinalis, describing a biennial with a tapering brown root.",
+      "aliases": [
+        "Lappa"
+      ]
+    },
+    "plate": {
+      "book": "king-1905-v2",
+      "page": 228,
+      "label": "Original dispensatory illustration",
+      "view": "plate"
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 229,
+        "subject": "Burdock in rheumatism and gout accounts",
+        "text": "The editors record historical reports in rheumatic and gouty conditions and say that some practitioners preferred the root to sarsaparilla."
+      }
+    ]
+  },
+  {
+    "id": "king-lemon",
+    "category": "botanicals",
+    "title": "Lemon",
+    "summary": "Readers can see why a dispensatory might have more than one name or index entry for materials derived from the same fruit.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 243,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The editors separate lemon rind from the expressed juice under the main lemon heading.",
+      "aliases": [
+        "Limon"
+      ]
+    }
+  },
+  {
+    "id": "king-flax",
+    "category": "botanicals",
+    "title": "Flax and linseed",
+    "summary": "The plant description begins with the slender stems and small alternating leaves, distinguishing the crop itself from its commercial seed.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 256,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 257,
+        "label": "Flaxseed as a demulcent"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The Latin heading Linum indexes flaxseed and linseed as names of the seed of Linum usitatissimum.",
+      "aliases": [
+        "Linum"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 257,
+        "subject": "Flaxseed as a demulcent",
+        "text": "The dispensatory describes flaxseed as a demulcent and emollient and records its historical use in complaints involving irritation."
+      }
+    ]
+  },
+  {
+    "id": "king-nutmeg",
+    "category": "botanicals",
+    "title": "Nutmeg",
+    "summary": "The editors list historical botanical synonyms. Those spellings are useful when comparing other herbals and trade accounts.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 405,
+        "label": "King’s 1905 entry"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The dispensatory describes nutmeg as the seed of Myristica fragrans and names the Moluccas in its account of the tree.",
+      "aliases": [
+        "Myristica"
+      ]
+    }
+  },
+  {
+    "id": "king-plantain",
+    "category": "botanicals",
+    "title": "Broadleaf plantain",
+    "summary": "The book’s rib-grass is not the cooking banana called plantain. The Latin name and the leaf description distinguish them.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 624,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 625,
+        "label": "Traditional wound use"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "Bigelow’s era used many common names; here the editors identify Plantago major, with broad leaves crossed by strong ribs.",
+      "aliases": [
+        "Plantago"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 625,
+        "subject": "Traditional wound use",
+        "text": "The editors mention plantain’s older reputation as a vulnerary, the period term for a substance used on wounds. The entry distinguishes this tradition from later medicinal claims."
+      }
+    ]
+  },
+  {
+    "id": "king-elder",
+    "category": "botanicals",
+    "title": "American elder",
+    "summary": "It is a clear example of why the exact plant part matters when reading two apparently different historical accounts.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 816,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 817,
+        "label": "Elder flowers and perspiration"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "Under American elder, the authors distinguish flowers named by the pharmacopoeia from the inner bark mentioned in Eclectic practice.",
+      "aliases": [
+        "Sambucus"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 817,
+        "subject": "Elder flowers and perspiration",
+        "text": "The editors distinguish elder flowers from the bark and record period use of the flowers to encourage perspiration and, in other accounts, urination."
+      }
+    ]
+  },
+  {
+    "id": "king-dandelion",
+    "category": "botanicals",
+    "title": "Dandelion",
+    "summary": "The editors’ entry concerns the root, not automatically every part of the plant. Older taxonomic names appear alongside the headword.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 1024,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 1025,
+        "label": "Dandelion root as a digestive tonic"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The opening names Taraxacum officinale and lists dandelion-root as a common term.",
+      "aliases": [
+        "Taraxacum"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 1025,
+        "subject": "Dandelion root as a digestive tonic",
+        "text": "The editors describe the root as a stomachic and tonic and report the much older claim that it influenced the liver."
+      }
+    ]
+  },
+  {
+    "id": "king-linden",
+    "category": "botanicals",
+    "title": "Linden flowers",
+    "summary": "Basswood, lime tree, and whitewood appear among the common names. Here lime tree means a linden, not a citrus tree.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 1050,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 1051,
+        "label": "Linden in household accounts of catarrh"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The entry concerns the flowering clusters of several Tilia species, not a single species.",
+      "aliases": [
+        "Tilia"
+      ]
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 1051,
+        "subject": "Linden in household accounts of catarrh",
+        "text": "The entry records the European tradition of using linden for nervous and catarrhal complaints, noting leaves, flowers, and buds."
+      }
+    ]
+  },
+  {
+    "id": "king-ginger",
+    "category": "botanicals",
+    "title": "Ginger",
+    "summary": "The Latin entry begins with the plant characters and includes Figure 260. Older headings may call the material a root even where the chapter specifies a rhizome.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 1219,
+        "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 1221,
+        "label": "Ginger in digestive complaints"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory reading note",
+      "meaning": "The opening identifies the familiar material as the rhizome of Zingiber officinale, an underground stem.",
+      "aliases": [
+        "Zingiber"
+      ]
+    },
+    "plate": {
+      "book": "king-1905-v2",
+      "page": 1219,
+      "label": "Original dispensatory illustration",
+      "view": "plate"
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 1221,
+        "subject": "Ginger in digestive complaints",
+        "text": "The authors classify ginger as a stomachic and carminative, terms then used for digestive stimulation and remedies for intestinal gas."
+      }
+    ]
   }
 ]

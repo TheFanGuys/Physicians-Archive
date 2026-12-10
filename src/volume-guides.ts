@@ -1,15 +1,18 @@
+import {kingGuide} from './king-guide';
 import './volume-guides.css';
 type Item={book:string;page:number;title:string;plateNumber?:number;platePage?:number;latin?:string;note?:string;group?:string;entryId?:string;number?:number};
 type GuideData={bigelow:Item[];trall:Item[];recipes?:Item[]};
 type Bindings={show:(title:string,details:string,html:string)=>void;read:(id:string,p:number,q?:string,mode?:'scan')=>string;asset:(p:string)=>string;esc:(v:unknown)=>string;fetch:(p:string)=>Promise<any>;label:(id:string)=>string;scan:(id:string,p:number)=>string|undefined;exists:(id:string)=>boolean};
 const info={
+ king:{title:'King’s American Dispensatory',date:'1905 · Two volumes',desc:'A searchable register of historical plant, pharmacy, and trade names, linked to the original entry pages.',art:'assets/books/king-1905-v1/7.jpg',books:['king-1905-v1','king-1905-v2'],pages:2312},
  bigelow:{title:'Bigelow’s American Medical Botany',date:'1817–1820 · Three volumes',desc:'The complete illustrated plant series. Compare the engravings, read the original chapters, and follow the encyclopedia cards.',art:'assets/books/bigelow-1817-v1/74.webp',books:['bigelow-1817-v1','bigelow-1818-v2','bigelow-1820-v3'],pages:632},
  trall:{title:'Trall’s New Hydropathic Cook-Book',date:'1854 · One volume',desc:'From food theory and illustrated digestion to breads, puddings, market produce, and tools of the nineteenth-century kitchen.',art:'assets/books/trall-1854/42.webp',books:['trall-1854'],pages:248}
 };
-export const guideForBook=(id:string)=>info.bigelow.books.includes(id)?'bigelow':info.trall.books.includes(id)?'trall':'';
+export const guideForBook=(id:string)=>info.bigelow.books.includes(id)?'bigelow':info.trall.books.includes(id)?'trall':info.king.books.includes(id)?'king':'';
 let cache:Promise<GuideData>|undefined;
 const simple=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 export async function volumeGuide(route:string,filter:string,query:string,a:Bindings){
+ if(route==='king')return kingGuide(filter,query,a);
  const name=route==='bigelow'||route==='trall'?route:null,current=location.hash;
  const {show,read,esc,asset}=a;
  if(!name){

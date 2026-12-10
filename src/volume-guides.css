@@ -26,3 +26,8 @@
 .volume-audit p,.volume-audit .tools{margin:.6rem}
 @media(max-width:760px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.volume-banner{grid-template-columns:70px minmax(0,1fr);gap:.55rem;padding:.65rem}.volume-banner img{height:105px}.guide-grid{gap:.45rem}.guide-plate{padding:.45rem}.guide-plate .guide-image{height:138px}}
+.king-contents{border-block:1px solid #a58458;background:#fff7e5}
+.king-contents li small{font:650 .67rem system-ui;text-transform:uppercase;letter-spacing:.10em;color:#674e30}
+.king-figure-link{margin-inline-start:.65rem}
+.king-seeds{display:flex;flex-wrap:wrap;gap:.45rem .8rem;margin:.55rem 0;color:#2d432d}
+.king-seeds a{color:#254638}

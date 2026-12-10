@@ -1,0 +1,7 @@
+# King's American Dispensatory: 1905 subject register
+
+The guide covers both digitized volumes already in the Archive (964 and 1,348 digital leaves). It lists 543 matched article openings: 225 in the first volume, 318 in the second. The third revised edition is named on the source title pages. Numbered routes use digital leaf positions: those are not the printed page numbers.
+
+A prior edition's [typed list of names](https://www.henriettes-herb.com/eclectic/kings/index.html) supplied candidates for OCR matching, not reader links or edition evidence. The accepted automatically matched items preserve their corresponding 1905 OCR heading in `king-headwords-matched.json`. The `king-headwords-reviewed.psv` files list additional headings that were located and corrected using the actual page wording. Every shipped entry uses the Archive's existing [Volume I](https://archive.org/details/kingsamericandis01kinguoft) or [Volume II](https://archive.org/details/kingsamericandis02kinguoft) image-aligned text.
+
+The original printed indexes remain linked separately; the matched guide is not a transcription of every index entry. Bibliographic notes and plant identification point to the opening leaf. The subset of historical-use records points separately to the actual text discussing those uses. The burdock and ginger illustration leaves were rendered from the matching Volume II facsimile, whose digest was checked against the edition record.
