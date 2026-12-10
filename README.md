@@ -1,1 +1,28 @@
-# Physicians-Archive
+# The Physician’s Archive · 1909
+An offline-first historical medical reference. This is the verified first-book pilot, not a finished encyclopedia.
+
+## Open
+- **Single-file preview:** open `Physicians-Archive-Preview.html` in a desktop browser. It includes the full raw OCR, catalog, selected page images, bookmarks and notebook. If an iPhone file preview does not run local JavaScript, use the desktop launcher.
+- **Full desktop pilot:** unzip the complete pilot package, then run `python3 launch.py` from its folder (on Windows: `py launch.py`). Python listens only on your machine. This opens the full reader, with all 808 original scan pages and the entire OCR. The archive does not require internet at runtime. Selecting “Source record” is the only deliberate outbound reader action.
+- **Source-only copy:** run `npm ci && npm run build` to rebuild the shell. Run `sh scripts/fetch_pilot.sh` and `python3 -m pip install PyMuPDF` to restore the original locally and rebuild data via `npm run ingest` (also needs Poppler’s pdftotext). Copy `collection/king-1858/original.pdf` to `dist/collection/king-1858/original.pdf` before starting the launcher. Do **not** copy the master PDF into a future GitHub Pages build by default.
+- Run `npm run build && npm test` for integrity checks. `scripts/portable.py` builds the standalone desktop preview from the static build.
+
+## What is real
+- John King, *The American Family Physician; or, Domestic Guide to Health* (Cincinnati: Longley Brothers, 1858). Internet Archive identifier `americanfamilyph00king`; University of Connecticut Libraries. The original scan is preserved byte for byte. Its title leaf is scan 5, and the index is present near the end.
+- 808 PDF pages accounted for; existing OCR extracted page by page without correction. Scan position is the citation key. Printed-page mapping and OCR proofing are not complete.
+- All 63 requested titles are preserved in the intake CSV. B009 is acquired; 62 need reconciliation. Catalog leads and OCR are not reviewed subject articles. No clinical claims have been extracted into the article layer.
+- Category images display only illustration regions of the supplied design reference as a temporary asset sheet. The hero is separate, without baked-in text. Navigation and all visible copy are real HTML.
+
+## Work order
+1. **Archivist:** reconcile each requested work and edition, including year, title leaf, volumes, source and reuse status. The original request is never overwritten. Begin in `data/reconciliation.csv`; keep an edition-level checkpoint for each verified acquisition.
+2. **Digitization/data:** retain originals and hashes, import page-level OCR and index positions, manually confirm printed-page correspondence and special leaves. SQLite is the master; the browser receives exported static JSON. Preserve the uncorrected OCR and record corrections separately.
+3. **Historical indexing/citation QA:** add subject, botanicals and preparation indexes only after passages have source-page IDs and have been checked. Keep conflicting accounts separately attributed. Begin with a short verified batch before wider extraction.
+4. **Art/app:** replace provisional art regions with independently sourced plates; retain the approved green, gold and parchment styling. Add chapter/printed-page navigation and reviewed reference entries. Finish PWA pack installation, persistence and export tests before calling it full-library offline.
+5. **Release:** test browser accessibility, iPhone Safari and real offline operation. Keep master scans and packs separate from any future compact Pages shell. The repository tracks the app, source ledger, and starter text shards; original PDFs and generated SQLite stay in offline bundles.
+
+## GitHub Pages
+
+The compiled starter site lives under `docs/`. In Settings → Pages choose “Deploy from a branch”, `main`, and `/docs`. Rebuild it with `PAGES_BASE=/Physicians-Archive/ npm run build -- --outDir docs`, then restore `docs/.nojekyll` if needed.
+
+## Provenance and license
+The 1858 work is public domain in the U.S. The scan is credited to University of Connecticut Libraries / Internet Archive. See the [scan record](https://archive.org/details/americanfamilyph00king) and [facsimile rights record](https://commons.wikimedia.org/wiki/File:The_American_family_physician_-_or,_Domestic_guide_to_health_-_for_the_use_of_physicians,_families,_plantations,_ships,_travelers,_etc._(IA_americanfamilyph00king).pdf). PDF.js ships locally under Apache 2.0; license in `public/vendor`. Preserve the supplied reference art’s provenance before any public release.

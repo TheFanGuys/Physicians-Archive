@@ -1,0 +1,35 @@
+---
+const base=import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#12251b"/><title>The Physician’s Archive · 1909</title><link rel="icon" href={base + 'assets/seal.svg'}/></head><body>
+<a class="skip" href="#main">Skip to archive</a>
+<header class="mast"><nav aria-label="Main navigation">
+<a href="#home">Home</a><a href="#catalog">Library</a>
+<a class="brand" href="#home"><span aria-hidden="true">⚕</span><b>The Physician’s Archive</b><small>The Medical Library of 1909</small></a>
+<a href="#timeline">Timeline</a><a href="#notebook">Notebook</a>
+</nav></header>
+<main id="main">
+<section id="landing">
+  <div class="hero"><div class="hero-content"><h1>Centuries of medical knowledge.</h1><div class="flourish" aria-hidden="true">◇</div><p>One interconnected library.</p></div></div>
+  <div class="search-wrap">
+    <form id="search" role="search"><label class="sr" for="q">Search the archive</label><input id="q" type="search" placeholder="Search a physician, subject, or book…" autocomplete="off"/><button>Search</button></form>
+    <nav id="filters" aria-label="Search collections"></nav>
+  </div>
+  <div class="shelves" id="shelves"></div>
+  <nav class="lower" aria-label="Research tools">
+  <a href="#category/anatomy"><span>♧</span><b>Human Anatomy</b><small>Find period references</small></a>
+  <a href="#az"><span>ℒ</span><b>A–Z Index</b><small>Browse collection headings</small></a>
+  <a href="#category/preparations"><span>⚗</span><b>Preparations</b><small>Explore the source catalog</small></a>
+  <a href="#notebook"><span>✧</span><b>Notebook</b><small>Save pages and research notes</small></a>
+  <a href="#timeline"><span>◷</span><b>Medical Timeline</b><small>Trace publication dates</small></a>
+  </nav>
+</section>
+<section id="view" hidden tabindex="-1"></section>
+</main>
+<footer><strong>The Physician’s Archive</strong><span>Historical medical literature through 1909. Sources are presented in their original context, not as medical advice.</span></footer>
+<script src="../archive.ts"></script>
+</body></html>
+<style is:global>
+@import '../archive.css';
+</style>
