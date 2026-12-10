@@ -22,3 +22,27 @@ footer{margin:20px auto 0;max-width:1300px;border-top:1px solid #7f6039;display:
 .source-plate img{display:block;width:100%;height:auto;border:1px solid #8f5e36;border-radius:3px}
 .source-plate figcaption{margin:.55rem .25rem 0;font-size:.92rem}
 .chapter-jump .tools{margin-top:.6rem}
+
+/* Original illustration spread. The botanical artwork is content, not UI chrome. */
+.paper.paper-botanical{background:radial-gradient(ellipse at 30% 0%,#233e30,#142f26 62%,#10251e);color:#f9e9c8;border:4px double #a57b43;box-shadow:0 14px 34px #0005}
+.paper-botanical :is(h1,h2,a){color:#f6e2b6}
+.paper-botanical header h1{margin-bottom:.25rem}
+.botanical-name{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem;color:#e1c894}
+.botanical-name a{font-size:.85rem;letter-spacing:.05em}
+.botanical-spread{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(.8rem,2.4vw,1.65rem);align-items:start}
+.botanical-plate{margin:0;background:#f4e6c9;color:#392e1f;border:3px double #a17746;border-radius:4px;overflow:hidden}
+.botanical-plate img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain}
+.botanical-plate figcaption{border-top:1px solid #a1774666;text-align:center;font-size:.81rem;letter-spacing:.05em;padding:.5rem .4rem;font-variant:small-caps}
+.botanical-matter{display:grid;gap:.7rem}
+.botanical-matter section,.botanical-accounts{background:#f4e6c9;color:#251d13;border:3px double #a17746;border-radius:4px;padding:clamp(.65rem,2.2vw,1.05rem)}
+.botanical-matter h2,.botanical-accounts h2{color:#17382a;font-size:1.2rem;margin:0 0 .35rem}
+.botanical-matter p{margin:.25rem 0;line-height:1.6}
+.botanical-matter a{color:#174334;text-decoration:underline}
+.botanical-accounts{margin:1.05rem 0 0}
+.botanical-accounts ul{list-style:none;padding:0;margin:0}
+.botanical-accounts li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0;border-top:1px solid #ac885660}
+.botanical-accounts small{display:block;margin-top:.15rem;color:#53452f;font-size:.86rem;line-height:1.35}
+.botanical-accounts a{display:inline-block;flex:none;color:#fff3d9!important;background:#214334;border:1px solid #4c684f;border-radius:4px;padding:.48rem .7rem;text-decoration:none}
+.botanical-related h2{font-size:1.1rem;margin:1.15rem 0 .4rem}
+.botanical-related .tools a{background:transparent;border-color:#b8985d;color:#f5e2b9}
+@media(max-width:600px){.botanical-spread{grid-template-columns:1fr}.botanical-plate{width:min(100%,340px);justify-self:center}.botanical-accounts li{gap:.5rem}.botanical-name{font-size:.98rem}.botanical-accounts small{font-size:.8rem}}

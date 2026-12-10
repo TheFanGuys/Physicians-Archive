@@ -3,7 +3,7 @@ type Edition={id:string;row:string;title:string;author:string;year:number;publis
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string}
-type Topic={id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation}
+type Topic={id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const esc=(v:unknown)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]||m));
 const root=new URL('.',location.href), asset=(s:string)=>new URL(s,root).href;
@@ -92,13 +92,33 @@ function catalog(mode='catalog'){
  }
  show(mode==='timeline'?'The publication timeline':'The Original Library: All '+data.stats.intake+' Titles',mode==='timeline'?'Requested publication dates. Only verified editions are presented as confirmed.':`${data.stats.intake} titles from the project list · ${data.stats.acquired} ready to read · ${data.stats.intake-data.stats.acquired} awaiting source verification`,editionLink+rows.map(row).join(''));
 }
-function topicSummary(t:Topic){return `<section class="result"><span class="badge">READING NOTE</span><h2><a href="#entry/${esc(t.id)}">${esc(t.title)}</a></h2><p>${esc(t.summary)}</p></section>`;}
+function topicSummary(t:Topic){return `<section class="result"><span class="badge">${t.botanical?'ILLUSTRATED PLANT':'READING NOTE'}</span><h2><a href="#entry/${esc(t.id)}">${esc(t.title)}</a></h2><p>${esc(t.summary)}</p></section>`;}
 function category(key:string){
  const articles=key==='all'?topics:topics.filter(t=>t.category===key);
  show(key==='all'?'Encyclopedia':(catName[key]||'Collections'),'Reading notes with citations that open directly to the source pages.',`${articles.map(topicSummary).join('')}${articles.length?'':'<p>This shelf has no reviewed reading notes yet.</p>'}<div class="tools"><a href="#catalog">Browse all books</a></div>`);
 }
+function botanicalEntry(t:Topic){
+ const b=t.botanical!;
+ const accounts=t.refs.map(r=>{
+  const book=bookOf(r.book);
+  return `<li><div><strong>${esc(r.label)}</strong><small>${esc(book?.title)} · ${esc(book?.year)} · Scan ${r.page}</small></div><a href="${readLink(r.book,r.page)}" aria-label="Read ${esc(r.label)}">Open page</a></li>`;
+ }).join('');
+ const related=b.related.map(id=>topics.find(x=>x.id===id)).filter((x):x is Topic=>!!x);
+ show(b.name,'',`<div class="botanical">
+   <div class="botanical-name"><em>${esc(b.latin)}</em><a href="#category/botanicals">Botanical Library</a></div>
+   <div class="botanical-spread">
+     <figure class="botanical-plate"><img src="${esc(asset(b.art))}" width="1024" height="1536" alt="${esc(b.alt)}"><figcaption>Original Archive illustration</figcaption></figure>
+     <div class="botanical-matter"><section><h2>Identification</h2><p>${esc(b.identification)}</p></section><section><h2>In the historical record</h2><p>${esc(t.summary)}</p></section>
+     ${t.plate?`<section><h2>Historical illustration</h2><a href="${readLink(t.plate.book,t.plate.page,'','scan')}">View Bigelow’s original plate</a></section>`:''}</div>
+   </div>
+   <section class="botanical-accounts"><h2>Source accounts</h2><ul>${accounts}</ul></section>
+   <section class="botanical-related"><h2>Related entries</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.botanical?.name||x.title)}</a>`).join('')}</div></section>
+ </div>`);
+ $('#view').querySelector('article')?.classList.add('paper-botanical');
+}
 function entry(id:string){
  const t=topics.find(t=>t.id===id);if(!t){category('all');return;}
+ if(t.botanical){botanicalEntry(t);return;}
  const plate=t.plate, picture=plate&&bookOf(plate.book)?.scans[plate.page];
  show(t.title,t.summary,`${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Scan ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
 }
