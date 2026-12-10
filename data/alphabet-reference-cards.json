@@ -1,0 +1,886 @@
+[
+  {
+    "id": "quartan-fever",
+    "category": "conditions",
+    "title": "Quartan fever",
+    "summary": "Thomas’s medical text places it alongside the 24-hour quotidian and 48-hour tertian types. Inclusive counting explains the old phrase “every fourth day”: it measures from the day of one attack through the day of the next, not four full days between them.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 48,
+        "label": "Thomas places quartan beside quotidian and tertian fever"
+      },
+      {
+        "book": "paine-1859",
+        "page": 58,
+        "label": "Paine compares the three intervals"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A historical pattern in which fever attacks were described as returning about every 72 hours.",
+      "aliases": [
+        "quartan ague",
+        "intermittent fever"
+      ],
+      "related": [
+        "ague-intermittent-fever",
+        "quotidian-fever"
+      ]
+    }
+  },
+  {
+    "id": "quotidian-fever",
+    "category": "conditions",
+    "title": "Quotidian fever",
+    "summary": "The textbooks sort intermittent fevers by when attacks returned rather than by a single cause. Thomas’s 1907 edition names the daily, two-day, and three-day cycles in one paragraph; Paine distinguishes the interval between attacks from the longer cycle in his account.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 48,
+        "label": "Thomas defines the quotidian type"
+      },
+      {
+        "book": "paine-1859",
+        "page": 58,
+        "label": "Paine’s table of fever intervals"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A historical fever pattern marked by an attack each day.",
+      "aliases": [
+        "quotidian ague",
+        "daily fever"
+      ],
+      "related": [
+        "quartan-fever",
+        "ague-intermittent-fever"
+      ]
+    }
+  },
+  {
+    "id": "quinsy-historical",
+    "category": "conditions",
+    "title": "Quinsy",
+    "summary": "Ewell gives quinsy and inflammatory sore throat as the same chapter heading, describing painful swallowing. Beard likewise uses the label broadly for throat inflammation. The wording and descriptions are useful for reading the books, not for assigning a modern diagnosis to those reports.",
+    "refs": [
+      {
+        "book": "ewell-1847",
+        "page": 238,
+        "label": "Ewell’s heading and opening description"
+      },
+      {
+        "book": "beard-1869",
+        "page": 790,
+        "label": "Beard’s quinsy entry"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A term that older English-language manuals used for inflammatory sore throat.",
+      "aliases": [
+        "inflammatory sore throat",
+        "fauces"
+      ],
+      "related": [
+        "hoarseness",
+        "scarlet-fever"
+      ]
+    }
+  },
+  {
+    "id": "quarantine-of-ships",
+    "category": "physicians",
+    "title": "Quarantine at the seaport",
+    "summary": "Buchan considers what officials could do when disease had been reported on a ship. Gunn includes rules for ships arriving from ports where yellow fever occurred, but explains the concern through his period’s idea of foul air. The passages show that similar policies could be argued for on different grounds.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 131,
+        "label": "Buchan on inspecting arriving ships"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 242,
+        "label": "Gunn on quarantine and yellow fever"
+      }
+    ],
+    "reference": {
+      "kind": "History of medicine",
+      "meaning": "Historical medical writers discussed detaining arriving vessels when illness was reported aboard.",
+      "aliases": [
+        "maritime quarantine",
+        "seaports"
+      ],
+      "related": [
+        "yellow-fever-period-accounts",
+        "air-ventilation"
+      ]
+    }
+  },
+  {
+    "id": "quadriceps",
+    "category": "anatomy",
+    "title": "Quadriceps and the kneecap",
+    "summary": "Trall calls the muscle the quadriceps extensor and places the patella in its tendon. In his drawing of the front of the knee, the tendon and patella are separately numbered.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 91,
+        "label": "Trall describes the patella and its tendon"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 106,
+        "label": "Figure 36 labels the tendon and patella"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The large group at the front of the thigh that straightens the knee. The kneecap lies within its tendon apparatus.",
+      "aliases": [
+        "quadriceps extensor",
+        "patella"
+      ],
+      "related": [
+        "knee-joint",
+        "femur",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "xiphoid-process",
+    "category": "anatomy",
+    "title": "Xiphoid process",
+    "summary": "Trall splits the breastbone into its upper part, body and lower tip, labeling the tip in his front view of the chest. Robertson uses the junction of this tip and the breastbone as a surface landmark in a diagram placing the heart and lungs.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 86,
+        "label": "Figure 14 labels ensiform cartilage"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 255,
+        "label": "The sternum and xiphoid as a landmark"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The small lower tip of the sternum, also called the ensiform cartilage in older books.",
+      "aliases": [
+        "xiphoid cartilage",
+        "ensiform cartilage",
+        "breastbone"
+      ],
+      "related": [
+        "ribs",
+        "heart-and-circulation",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "x-rays-early-medicine",
+    "category": "physicians",
+    "title": "X-rays in early medical books",
+    "summary": "Still’s 1899 volume ends with an institutional announcement of a Roentgen machine. McConnell reports its use at the American School of Osteopathy, attaching interpretations that belong to that school’s practice. The later Thomas text discusses X-rays for locating some kidney stones, showing how authors began linking the images to clinical questions.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 284,
+        "label": "Infirmary notice announcing the apparatus"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 50,
+        "label": "McConnell describes equipment at the school"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 738,
+        "label": "Thomas discusses imaging and urinary stones"
+      }
+    ],
+    "reference": {
+      "kind": "History of medicine",
+      "meaning": "In these books, X-ray and Roentgen apparatus name the recently introduced imaging technology.",
+      "aliases": [
+        "Roentgen apparatus",
+        "Röntgen",
+        "radiography"
+      ],
+      "related": [
+        "clinical-thermometer",
+        "microscope-and-illustrations",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "zygomatic-arch",
+    "category": "anatomy",
+    "title": "Zygomatic arch",
+    "summary": "Trall labels the zygomatic arch in an outside view of the lower jaw joint. The drawing places it above the upper part of the mandible, near the temporal region, and distinguishes it from the ligaments supporting the joint.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 98,
+        "label": "Figure 26 labels the zygomatic arch and lower jaw"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The bony bridge along the side of the face, behind the cheekbone.",
+      "aliases": [
+        "cheekbone",
+        "zygoma"
+      ],
+      "related": [
+        "mouth-and-salivary-glands",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "zymotic-disease",
+    "category": "conditions",
+    "title": "Zymotic disease",
+    "summary": "Scudder says the supposed causes were poorly understood. In his writing on epidemics, he explicitly distinguishes the word from contagious: he calls contagious illnesses one group within a broader category. Do not read that broad category as the name of a specific modern disease.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 53,
+        "label": "Scudder acknowledges uncertainty about zymotic causes"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 230,
+        "label": "Scudder distinguishes zymotic from contagious"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An older disease category that writers used for illnesses they associated with a process likened to fermentation.",
+      "aliases": [
+        "zymotic fever",
+        "disease classification"
+      ],
+      "related": [
+        "quarantine-of-ships",
+        "scarlet-fever"
+      ]
+    }
+  },
+  {
+    "id": "zinc-dispensatory-names",
+    "category": "preparations",
+    "title": "Zinc in older dispensatories",
+    "summary": "Bigelow dates from an era when zinc could be filed under its Latin heading, Zincum. King’s catalog separates a compound ointment containing zinc oxide from the metal itself. The old headings are ingredients and formulation names, not interchangeable labels.",
+    "refs": [
+      {
+        "book": "bigelow-1822",
+        "page": 405,
+        "label": "Bigelow’s Zincum entry begins with the metal"
+      },
+      {
+        "book": "king-1854",
+        "page": 1299,
+        "label": "King’s compound zinc oxide ointment heading"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory vocabulary",
+      "meaning": "One substance name could lead to several different compounds in a dispensatory.",
+      "aliases": [
+        "zincum",
+        "zinc oxide",
+        "white vitriol"
+      ],
+      "related": [
+        "dispensatory-genre",
+        "pharmacy-cerates",
+        "medical-glossaries"
+      ]
+    }
+  },
+  {
+    "id": "yellow-fever-period-accounts",
+    "category": "conditions",
+    "title": "Yellow fever in period accounts",
+    "summary": "The Thomas edition groups the names under one heading. The older Gunn account discusses yellow fever in connection with port quarantine and puts weight on the prevailing explanation of foul air. Read the two as different historical accounts, not current advice about transmission.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 76,
+        "label": "Thomas lists the alternate names"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 242,
+        "label": "Gunn discusses ports and quarantine"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "Yellow Jack, Black Vomit, and Febris Flava appear as alternate names in a historical medical text.",
+      "aliases": [
+        "yellow jack",
+        "black vomit",
+        "febris flava"
+      ],
+      "related": [
+        "quarantine-of-ships",
+        "jaundice",
+        "ague-intermittent-fever"
+      ]
+    }
+  },
+  {
+    "id": "yeast-historical",
+    "category": "nutrition",
+    "title": "Yeast in the kitchen and dispensatory",
+    "summary": "Trall describes yeast as something a household baker judges by whether the batter rises. King files it under a Latin heading and describes the material separated from fermenting brewer’s wort. Taken together, the passages show how one material was described differently for two audiences.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 160,
+        "label": "Trall on judging yeast in bread making"
+      },
+      {
+        "book": "king-1854",
+        "page": 335,
+        "label": "King’s Cerevisiae fermentum entry"
+      }
+    ],
+    "reference": {
+      "kind": "Food and fermentation",
+      "meaning": "The same word appears in books on making bread, brewing, and pharmacy.",
+      "aliases": [
+        "fermentation",
+        "cerevisiae fermentum",
+        "brewer’s yeast",
+        "bread"
+      ],
+      "related": [
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "yaws-historical",
+    "category": "conditions",
+    "title": "Yaws in historical manuals",
+    "summary": "Trall lists additional names and notes that authors classified the disease differently. King discusses contact and situates his account in plantation settings. The period books’ racialized language reflects their historical assumptions; it does not define who can have the disease.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v2",
+        "page": 210,
+        "label": "Trall compares names and classifications"
+      },
+      {
+        "book": "king-1858",
+        "page": 492,
+        "label": "King uses the name Framboesia"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 670,
+        "label": "Gunn explains the name with a raspberry comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "Yaws also appears as framboesia, a name associated in these books with the raspberry-like appearance of some lesions.",
+      "aliases": [
+        "framboesia",
+        "frambasia",
+        "rubula"
+      ],
+      "related": [
+        "skin-desquamation",
+        "zymotic-disease"
+      ]
+    }
+  },
+  {
+    "id": "ulna",
+    "category": "anatomy",
+    "title": "Ulna and radius",
+    "summary": "Robertson draws the bones separated to show their relative shapes. Trall describes how both meet the humerus at the elbow and uses the drawing to distinguish the bony joint from its supporting ligaments.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 56,
+        "label": "Figure 19 compares the ulna and radius"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 101,
+        "label": "Trall describes the bones at the elbow"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The two long bones of the forearm. The upper ulna forms the point of the elbow.",
+      "aliases": [
+        "forearm bones",
+        "radius",
+        "olecranon"
+      ],
+      "related": [
+        "ligaments",
+        "clavicle"
+      ]
+    }
+  },
+  {
+    "id": "uvula",
+    "category": "anatomy",
+    "title": "Uvula",
+    "summary": "McConnell lists it beside the soft palate, tonsils, and pharynx when describing the region involved in sore throat. The distinction matters for reading the old texts: the uvula is one structure, not a name for the whole back of the mouth.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 292,
+        "label": "McConnell distinguishes neighboring throat structures"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 293,
+        "label": "Uvula named separately in the throat examination"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The small projection hanging from the middle of the soft palate.",
+      "aliases": [
+        "soft palate",
+        "pharynx"
+      ],
+      "related": [
+        "mouth-and-salivary-glands",
+        "epiglottis",
+        "quinsy-historical"
+      ]
+    }
+  },
+  {
+    "id": "umbilicus-landmark",
+    "category": "anatomy",
+    "title": "Umbilicus",
+    "summary": "King uses it to locate sensations reported in the abdomen. In a different context, Thomas uses it to place the visible veins described in a liver-disease entry. These are examples of the same location word used for very different observations.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 311,
+        "label": "King uses the navel to locate abdominal pain"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 627,
+        "label": "Thomas uses the navel as a central landmark"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The navel, used as a landmark when the older books describe where something is felt or seen.",
+      "aliases": [
+        "navel",
+        "belly button"
+      ],
+      "related": [
+        "liver-and-bile",
+        "colic"
+      ]
+    }
+  },
+  {
+    "id": "vertigo-historical",
+    "category": "conditions",
+    "title": "Vertigo",
+    "summary": "King sets off vertigo as a separate topic in the family manual. Other books list it alongside symptoms such as nausea or headache rather than giving it its own chapter, showing how the word can function as a complaint or as a detail within another entry.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "King’s vertigo heading"
+      },
+      {
+        "book": "douglas-1853",
+        "page": 68,
+        "label": "Vertigo recorded alongside other symptoms"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A sensation of movement or turning, often called giddiness in older books.",
+      "aliases": [
+        "giddiness",
+        "dizziness"
+      ],
+      "related": [
+        "fainting",
+        "nausea",
+        "headache"
+      ]
+    }
+  },
+  {
+    "id": "vermiform-appendix",
+    "category": "anatomy",
+    "title": "Vermiform appendix",
+    "summary": "Still gives the appendix a section within his chapter on reasoning and discusses surgery and possible functions. His text asks whether the structure contracts in particular ways; those questions illustrate the historical debate and should not be confused with settled anatomy.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 234,
+        "label": "Still opens his discussion of the appendix"
+      },
+      {
+        "book": "still-1899",
+        "page": 237,
+        "label": "Still compares possible appendix function with other structures"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The narrow, tube-like structure attached to the cecum at the start of the large intestine. Vermiform means worm-shaped.",
+      "aliases": [
+        "appendix",
+        "vermiform",
+        "cecum"
+      ],
+      "related": [
+        "large-intestine",
+        "digestive-system"
+      ]
+    }
+  },
+  {
+    "id": "valves-of-the-heart",
+    "category": "anatomy",
+    "title": "Valves of the heart",
+    "summary": "Thomas classifies valve problems partly by what happens mechanically: a valve may fail to close completely, or the opening may become too narrow. The two passages make the period terms incompetency and stenosis easier to distinguish.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 419,
+        "label": "Tricuspid incompetency described as imperfect closure"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 422,
+        "label": "Narrowing and thickening discussed under stenosis"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "Valves open for forward flow and close to limit backward flow.",
+      "aliases": [
+        "heart valves",
+        "stenosis",
+        "incompetency",
+        "tricuspid"
+      ],
+      "related": [
+        "heart-and-circulation",
+        "pericardium",
+        "palpitations"
+      ]
+    }
+  },
+  {
+    "id": "knee-joint",
+    "category": "anatomy",
+    "title": "Knee joint",
+    "summary": "Trall separates the bones, ligaments, and folds of the joint lining in his written account. The following page offers two views, which can be used together to orient the older labels.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 105,
+        "label": "Trall’s knee joint section"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 106,
+        "label": "Front and other views of the knee’s ligaments"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The thigh bone and shin bone meet at the knee; the patella sits at the front.",
+      "aliases": [
+        "knee",
+        "knee pan",
+        "patella"
+      ],
+      "related": [
+        "quadriceps",
+        "femur",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "keratitis-historical",
+    "category": "conditions",
+    "title": "Keratitis",
+    "summary": "Webster’s chapter on the eye uses modifiers to distinguish several kinds of keratitis and discusses them apart from conjunctivitis and iritis. The passage is useful for decoding the vocabulary in the manual’s eye chapter.",
+    "refs": [
+      {
+        "book": "webster-1893",
+        "page": 755,
+        "label": "Webster lists distinct terms for corneal, iris, and conjunctival conditions"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An inflammation of the cornea, the transparent front surface of the eye.",
+      "aliases": [
+        "cornea",
+        "eye inflammation"
+      ],
+      "related": [
+        "medical-glossaries"
+      ]
+    }
+  },
+  {
+    "id": "kyphosis-historical",
+    "category": "anatomy",
+    "title": "Kyphosis in early osteopathic writing",
+    "summary": "McConnell describes a range under this heading and then discusses kyphosis, lordosis, and scoliosis separately. The historical passages show how terms about the direction of a curve were kept distinct from claims about its cause.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 706,
+        "label": "McConnell describes a range of posterior curve"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 708,
+        "label": "McConnell separates three curve terms"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "A word for the spine’s backward convex curve, often used clinically for a pronounced rounding.",
+      "aliases": [
+        "spinal curvature",
+        "round shoulders",
+        "posterior curve"
+      ],
+      "related": [
+        "spine-and-curvature",
+        "ribs"
+      ]
+    }
+  },
+  {
+    "id": "ossification",
+    "category": "anatomy",
+    "title": "Ossification",
+    "summary": "McConnell names that line while describing alterations of a growing shaft. Scudder also uses the word for a very different observation involving the aorta in reports of older patients. Look for the tissue and context before interpreting an occurrence of the term.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 263,
+        "label": "Line of ossification in a growing bone"
+      },
+      {
+        "book": "scudder-1891",
+        "page": 358,
+        "label": "Scudder reports a different use of ossification"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "Bone formation. In period descriptions, the “line of ossification” marks where a growing bone’s tissue is changing.",
+      "aliases": [
+        "bone formation"
+      ],
+      "related": [
+        "rickets",
+        "femur",
+        "knee-joint"
+      ]
+    }
+  },
+  {
+    "id": "olecranon",
+    "category": "anatomy",
+    "title": "Olecranon",
+    "summary": "Robertson describes how the projection reaches behind the upper arm bone. Gunn’s labeled figure locates the insertion of the triceps beside it. Read the figure labels together to distinguish a bone landmark from the muscle that attaches there.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 78,
+        "label": "Robertson locates the point of the elbow"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1029,
+        "label": "Gunn labels the olecranon and the triceps insertion"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The bony projection at the upper end of the ulna that forms the point of the elbow.",
+      "aliases": [
+        "point of the elbow",
+        "triceps"
+      ],
+      "related": [
+        "ulna",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "osteology",
+    "category": "anatomy",
+    "title": "Osteology",
+    "summary": "Trall presents the bones of the pelvis and lower limb as a set, then breaks down the femur into parts and distinguishes the hollow of the hip joint from the head of the thigh bone. The organization is an example of how the older anatomy books moved from a regional map to individual parts.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 91,
+        "label": "Trall’s osteology section lists bones of the lower limb"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The study of bones, used as a heading for descriptions of the skeleton.",
+      "aliases": [
+        "study of bones",
+        "skeleton"
+      ],
+      "related": [
+        "femur",
+        "knee-joint",
+        "ulna"
+      ]
+    }
+  },
+  {
+    "id": "ileum",
+    "category": "anatomy",
+    "title": "Ileum",
+    "summary": "Trall lists those three in order before separately dividing the large bowel into cecum, colon, and rectum. Gunn likewise groups the ileum and jejunum while describing how they sit within the surrounding large bowel. In anatomy, ileum and ilium are different words: the latter names part of the pelvis.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 142,
+        "label": "Trall classifies the small and large intestines"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 1048,
+        "label": "Gunn describes the position of the ileum"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The last of the three parts of the small intestine, after the duodenum and jejunum.",
+      "aliases": [
+        "small bowel",
+        "jejunum"
+      ],
+      "related": [
+        "small-intestine",
+        "large-intestine",
+        "digestive-system"
+      ]
+    }
+  },
+  {
+    "id": "intercostal",
+    "category": "anatomy",
+    "title": "Intercostal spaces",
+    "summary": "McConnell uses the phrase as a chest landmark in a discussion of the position of the ribs. Elsewhere he uses the same adjective for the nerves running through the region. The word identifies a location, not a diagnosis.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 42,
+        "label": "Intercostal space used as a landmark"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 531,
+        "label": "Intercostal nerves named in a chest discussion"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The spaces between adjacent ribs; intercostal means between the ribs.",
+      "aliases": [
+        "between the ribs",
+        "intercostal nerves"
+      ],
+      "related": [
+        "ribs",
+        "pleura",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "nephritis-historical",
+    "category": "conditions",
+    "title": "Nephritis",
+    "summary": "Gleason places an entry under diseases of the urinary organs and distinguishes inflammation from what she calls congestion. Thomas also discusses that distinction when organizing his kidney chapters. The older labels and interpretations should be read in the context of the book and edition.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 372,
+        "label": "Gleason’s nephritis section"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 682,
+        "label": "Thomas separates nephritis from congestion"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An older and still recognizable term for inflammation of the kidneys.",
+      "aliases": [
+        "kidney inflammation",
+        "renal inflammation"
+      ],
+      "related": [
+        "kidneys",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "radial-pulse",
+    "category": "anatomy",
+    "title": "Radial pulse",
+    "summary": "Scudder uses the radial artery as an example of the place where a physician feels the regular wave of the circulation. He contrasts such direct observations with how other visible features are described in his approach to diagnosis.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 27,
+        "label": "Scudder describes the pulse wave at the radial artery"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The pulse felt at an artery near the thumb side of the wrist.",
+      "aliases": [
+        "radial artery",
+        "wrist pulse"
+      ],
+      "related": [
+        "scudder-reading-the-pulse",
+        "heart-and-circulation",
+        "ulna"
+      ]
+    }
+  }
+]

@@ -36,3 +36,19 @@
 .source-related-link{display:inline-block;color:#284636;font-size:.8rem;margin:.25rem 0}
 .source-volume-list li{padding:.28rem 0;border-bottom:1px solid #bbb098}
 .source-volume-list small{color:#604d33}
+.plant-uses{border-top:1px solid #b18a52;padding-top:.5rem;margin-top:1.15rem}
+.plant-uses li p{color:#f5e6c6;line-height:1.55;margin:.28rem 0 .45rem;max-width:62ch}
+.plant-uses li a{white-space:normal;text-align:center}
+.text-coverage{background:#f9efd9;border:1px solid #b59b6e;border-radius:3px;padding:.6rem .75rem;margin:.6rem 0}
+.text-coverage summary{font-weight:bold;color:#244437;cursor:pointer}
+.text-coverage p{margin:.4rem 0}
+.reading-trails{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:.8rem}
+.reading-trail{display:grid;grid-template-columns:68px minmax(0,1fr);gap:.75rem;padding:.75rem;border:1px solid #9c7d4e;background:#fff5da}
+.reading-trail h2{font-size:1.18rem;margin:0;color:#284537}
+.reading-trail p{font-size:.9rem;line-height:1.4;margin:.35rem 0}
+.reading-trail ol{margin:.4rem 0 0;padding-inline-start:1.3rem;font-size:.85rem}
+.reading-trail li{margin:.3rem 0}
+.reading-trail a{color:#223e32}
+.trail-illustration img{display:block;width:68px;height:90px;object-fit:cover;border:1px solid #ab9061}
+.trail-illustration span{display:block;font:650 .62rem system-ui;letter-spacing:.1em;text-transform:uppercase;margin-top:.4rem}
+@media(max-width:700px){.reading-trails{grid-template-columns:1fr}}

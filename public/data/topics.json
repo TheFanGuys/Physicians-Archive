@@ -68,7 +68,15 @@
         "buckbean-plate"
       ],
       "alt": "Dark green serrated leaves in opposite pairs with lavender flower spikes."
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 365,
+        "subject": "Colic, stomach cramps, nausea",
+        "text": "The dispensatory records peppermint for colic, stomach spasms or cramps, and nausea and vomiting. The editors also describe its use to disguise the taste of other medicines."
+      }
+    ]
   },
   {
     "id": "echinacea",
@@ -80,6 +88,11 @@
         "book": "king-1905-v1",
         "page": 688,
         "label": "Felter and Lloyd on Echinacea"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 689,
+        "label": "Chronic catarrh and ulcers"
       }
     ],
     "botanical": {
@@ -93,7 +106,21 @@
         "buckbean-plate"
       ],
       "alt": "A rose-colored coneflower with a dark spiny center and narrow leaves."
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "king-1905-v1",
+        "page": 688,
+        "subject": "Meyer’s “blood purifier”",
+        "text": "The editors recount Meyer’s claims about a proprietary mixture containing echinacea, introducing them as claims rather than results established by the dispensatory."
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 689,
+        "subject": "Chronic catarrh and ulcers",
+        "text": "The editors report that E. Goss praised the plant for chronic catarrh and ulcers; the passage surveys reports from different practitioners."
+      }
+    ]
   },
   {
     "id": "hemlock-spruce",
@@ -122,7 +149,15 @@
         "bigelow-bloodroot"
       ],
       "alt": "Eastern hemlock branch with flat needles and small hanging cones."
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 60,
+        "subject": "Astringent bark and diuretic foliage",
+        "text": "Scudder distinguishes the bark, which he describes as astringent, from the foliage, which had been used to promote urination and sweating. He is discussing eastern hemlock, not poison hemlock."
+      }
+    ]
   },
   {
     "id": "peppermint-spearmint",
@@ -139,6 +174,25 @@
         "book": "king-1905-v2",
         "page": 365,
         "label": "Spearmint heading"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 366,
+        "label": "Spearmint in fever and urinary complaints"
+      }
+    ],
+    "historicalUses": [
+      {
+        "book": "king-1905-v2",
+        "page": 365,
+        "subject": "Colic and upset stomach",
+        "text": "The editors’ Actions and Uses entry for peppermint lists colic, stomach cramps, nausea and vomiting. This is the peppermint passage, not a claim that the two mints were interchangeable."
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 366,
+        "subject": "Spearmint in fever and urinary complaints",
+        "text": "The spearmint entry gives greater emphasis to fever and urinary complaints than to colic. These are separate passages for the two mints."
       }
     ]
   },
@@ -308,6 +362,11 @@
         "book": "gardner-aylworth-1836",
         "page": 38,
         "label": "Blood root entry"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 80,
+        "label": "Historical claims in lung and liver complaints"
       }
     ],
     "botanical": {
@@ -325,7 +384,15 @@
       "book": "rafinesque-1828",
       "page": 643,
       "label": "Rafinesque’s bloodroot plate (No. 83)"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 80,
+        "subject": "Historical claims in lung and liver complaints",
+        "text": "Bigelow quotes Professor Ives’s account of bloodroot in lung and liver complaints, including an account of its use in pneumonia. Bigelow also records strong irritation elsewhere in the entry."
+      }
+    ]
   },
   {
     "id": "bigelow-winter-green",
@@ -352,6 +419,16 @@
         "book": "rafinesque-1828",
         "page": 407,
         "label": "Rafinesque’s subdivision of Pyrola"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 19,
+        "label": "Urinary complaints and dropsy"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 108,
+        "label": "Urinary tract irritation"
       }
     ],
     "botanical": {
@@ -364,7 +441,21 @@
         "hemlock-spruce"
       ],
       "alt": "Pipsissewa with tiered rings of leathery leaves and small pink blossoms."
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 19,
+        "subject": "Urinary complaints and dropsy",
+        "text": "Bigelow reviews the use of pipsissewa for painful or difficult urination and as a diuretic in dropsy, the old term for abnormal fluid swelling."
+      },
+      {
+        "book": "scudder-1870",
+        "page": 108,
+        "subject": "Urinary tract irritation",
+        "text": "Scudder describes pipsissewa as a tonic diuretic and compares its historical use for urinary irritation with buchu and bearberry."
+      }
+    ]
   },
   {
     "id": "buckbean-plate",
@@ -397,6 +488,16 @@
         "page": 623,
         "label": "Rafinesque’s buckbean plate (No. 63)",
         "view": "plate"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 61,
+        "label": "Intermittent and remittent fevers"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 371,
+        "label": "Fevers, gout, and rheumatism"
       }
     ],
     "plate": {
@@ -415,7 +516,21 @@
         "echinacea"
       ],
       "alt": "A buckbean with three-part marsh leaves and white fringed flowers."
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 61,
+        "subject": "Intermittent and remittent fevers",
+        "text": "Bigelow reports other writers’ use of this bitter plant for fevers that returned in attacks or fluctuated, while noting that its unpleasant taste limited its use."
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 371,
+        "subject": "Fevers, gout, and rheumatism",
+        "text": "Rafinesque lists buckbean in his discussion of intermittent fevers and reports earlier claims in gout and rheumatism."
+      }
+    ]
   },
   {
     "id": "bigelow-index",
@@ -2379,6 +2494,11 @@
         "book": "bigelow-1818-v2",
         "page": 102,
         "label": "Plate XXIX and its labeled parts"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 91,
+        "label": "Historical reputation as a general remedy"
       }
     ],
     "reference": {
@@ -2391,7 +2511,15 @@
       "related": [
         "bigelow-from-field-to-plate"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 91,
+        "subject": "Historical reputation as a general remedy",
+        "text": "Bigelow describes ginseng’s much broader reputation in Chinese medicine and its place in compound remedies. In this passage he is reporting a tradition, not identifying a single disease it treats."
+      }
+    ]
   },
   {
     "id": "mayapple",
@@ -2408,6 +2536,16 @@
         "book": "scudder-1870",
         "page": 183,
         "label": "Podophyllum in Scudder"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 36,
+        "label": "Cathartic use"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 38,
+        "label": "Shaker dispensary practice"
       }
     ],
     "reference": {
@@ -2423,7 +2561,21 @@
         "american-ginseng",
         "cranesbill"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 36,
+        "subject": "Cathartic use",
+        "text": "Bigelow classifies the mayapple as a strong cathartic, the period term for a medicine used to empty the bowels."
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 38,
+        "subject": "Shaker dispensary practice",
+        "text": "Bigelow reports an Albany physician’s account of the Lebanon Shakers’ extract and its reputation among practitioners as a cathartic."
+      }
+    ]
   },
   {
     "id": "cranesbill",
@@ -2440,6 +2592,11 @@
         "book": "scudder-1870",
         "page": 136,
         "label": "Scudder’s discussion of cranesbill"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 88,
+        "label": "Persistent discharges"
       }
     ],
     "reference": {
@@ -2452,7 +2609,21 @@
       "related": [
         "red-oak"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 88,
+        "subject": "Persistent discharges",
+        "text": "Bigelow describes wild geranium as an astringent, used by him and other practitioners for persistent discharges. This records the scope of his account, not a recommendation for an unexplained symptom."
+      },
+      {
+        "book": "scudder-1870",
+        "page": 136,
+        "subject": "Stomach and bowel astringent",
+        "text": "Scudder names tannic and gallic acids, discusses effects attributed to preparations on mucous surfaces, and says he believes the remedy had been overrated."
+      }
+    ]
   },
   {
     "id": "blue-flag",
@@ -2469,6 +2640,11 @@
         "book": "scudder-1870",
         "page": 152,
         "label": "Scudder on commercial material"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 165,
+        "label": "Cathartic use"
       }
     ],
     "reference": {
@@ -2482,7 +2658,15 @@
       "related": [
         "butternut"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 165,
+        "subject": "Cathartic use",
+        "text": "Bigelow describes the root’s strong action on the bowels, but also records distressing nausea and weakness and doubts the remedy’s convenience."
+      }
+    ]
   },
   {
     "id": "butternut",
@@ -2499,6 +2683,11 @@
         "book": "scudder-1870",
         "page": 154,
         "label": "Scudder’s recollection of older practice"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 126,
+        "label": "Constipation and earlier dysentery claims"
       }
     ],
     "reference": {
@@ -2513,7 +2702,21 @@
         "wax-myrtle",
         "sassafras"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 126,
+        "subject": "Constipation and earlier dysentery claims",
+        "text": "Bigelow emphasizes the bark extract’s historical use as a laxative for habitual constipation. He distinguishes that from an earlier reputation in dysentery."
+      },
+      {
+        "book": "scudder-1870",
+        "page": 154,
+        "subject": "Constipation",
+        "text": "Scudder discusses butternut’s place among the historical cathartics used for constipation."
+      }
+    ]
   },
   {
     "id": "sassafras",
@@ -2530,6 +2733,11 @@
         "book": "scudder-1870",
         "page": 155,
         "label": "Scudder under Laurus Sassafras"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 155,
+        "label": "Rheumatism, dropsy, and syphilis claims"
       }
     ],
     "reference": {
@@ -2543,7 +2751,15 @@
         "tulip-tree",
         "sweetbay-magnolia"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 155,
+        "subject": "Rheumatism, dropsy, and syphilis claims",
+        "text": "Bigelow lists ailments once claimed for sassafras bark and wood, including rheumatism, dropsy, and syphilis. He explicitly dismisses the earlier reputation as a specific cure, particularly for syphilis."
+      }
+    ]
   },
   {
     "id": "seneca-snakeroot",
@@ -2560,6 +2776,11 @@
         "book": "scudder-1870",
         "page": 186,
         "label": "Scudder’s Senega entry"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 108,
+        "label": "Asthma and airway complaints"
       }
     ],
     "reference": {
@@ -2573,7 +2794,21 @@
       "related": [
         "virginia-snakeroot"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 108,
+        "subject": "Asthma and airway complaints",
+        "text": "Bigelow quotes Dr. Bree on the plant’s historical use in some cases of asthma and notes his concern that it was too irritating in others."
+      },
+      {
+        "book": "scudder-1870",
+        "page": 186,
+        "subject": "Throat and bronchial complaints",
+        "text": "Scudder identifies the plant’s historical stimulant use on the throat and bronchial lining as its most important application."
+      }
+    ]
   },
   {
     "id": "virginia-snakeroot",
@@ -2590,6 +2825,11 @@
         "book": "bigelow-1818-v2",
         "page": 104,
         "label": "Separate Seneca snakeroot monograph"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 92,
+        "label": "Fevers"
       }
     ],
     "reference": {
@@ -2602,7 +2842,15 @@
       "related": [
         "seneca-snakeroot"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 92,
+        "subject": "Fevers",
+        "text": "Bigelow records the historic use of Virginia snakeroot in several kinds of fever and notes that physicians sometimes used it injudiciously."
+      }
+    ]
   },
   {
     "id": "skunk-cabbage",
@@ -2624,6 +2872,11 @@
         "book": "scudder-1870",
         "page": 236,
         "label": "Scudder’s reservations about reports"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 48,
+        "label": "Asthma and spasmodic complaints"
       }
     ],
     "reference": {
@@ -2637,7 +2890,15 @@
       "related": [
         "goldthread"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 48,
+        "subject": "Asthma and spasmodic complaints",
+        "text": "Bigelow recounts Manasseh Cutler’s recommendation in asthma and explains why some practitioners grouped skunk cabbage with their antispasmodics."
+      }
+    ]
   },
   {
     "id": "wax-myrtle",
@@ -2659,6 +2920,11 @@
         "book": "scudder-1870",
         "page": 169,
         "label": "Bayberry in Scudder"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 41,
+        "label": "Pharmacy rather than treatment"
       }
     ],
     "reference": {
@@ -2674,7 +2940,21 @@
         "butternut",
         "sweetgum"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 169,
+        "subject": "Sore throat, bronchitis, and digestive complaints",
+        "text": "Scudder records bayberry’s use in complaints involving mucous membranes and discusses his use in chronic gastritis."
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 41,
+        "subject": "Pharmacy rather than treatment",
+        "text": "Bigelow is much less enthusiastic than Scudder about its medical uses, emphasizing the berry aroma and the wax’s usefulness in pharmacy."
+      }
+    ]
   },
   {
     "id": "goldthread",
@@ -2691,6 +2971,11 @@
         "book": "scudder-1870",
         "page": 145,
         "label": "Contrast with Scudder’s Golden Seal"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 61,
+        "label": "Digestive complaints and convalescence"
       }
     ],
     "reference": {
@@ -2704,7 +2989,15 @@
         "goldenseal",
         "skunk-cabbage"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 61,
+        "subject": "Digestive complaints and convalescence",
+        "text": "Bigelow ranks goldthread with simple bitter tonics and recounts giving it to people with dyspepsia and to convalescents."
+      }
+    ]
   },
   {
     "id": "goldenseal",
@@ -2734,7 +3027,15 @@
       "related": [
         "goldthread"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 146,
+        "subject": "Digestive and mucous-membrane complaints",
+        "text": "Scudder describes goldenseal as a stomachic, meaning a digestive tonic. He also records contemporary use in complaints involving mucous membranes, skin, and eyes."
+      }
+    ]
   },
   {
     "id": "tulip-tree",
@@ -2751,6 +3052,11 @@
         "book": "bigelow-1820-v3",
         "page": 208,
         "label": "English index redirects poplar"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 118,
+        "label": "Intermittent fever and chronic rheumatism"
       }
     ],
     "reference": {
@@ -2765,7 +3071,15 @@
         "sweetbay-magnolia",
         "sassafras"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 118,
+        "subject": "Intermittent fever and chronic rheumatism",
+        "text": "Bigelow recounts the bark’s use in intermittent fever and reports that several American practitioners used it in chronic rheumatism."
+      }
+    ]
   },
   {
     "id": "sweetbay-magnolia",
@@ -2782,6 +3096,11 @@
         "book": "scudder-1870",
         "page": 165,
         "label": "Magnolia in Scudder"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 75,
+        "label": "Chronic rheumatism and intermittent fevers"
       }
     ],
     "reference": {
@@ -2796,7 +3115,15 @@
         "tulip-tree",
         "horehound"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 75,
+        "subject": "Chronic rheumatism and intermittent fevers",
+        "text": "Bigelow records the use of sweetbay in chronic rheumatism and its place among many tonics used in communities where intermittent fevers prevailed."
+      }
+    ]
   },
   {
     "id": "eastern-redcedar",
@@ -2818,6 +3145,11 @@
         "book": "bigelow-1820-v3",
         "page": 208,
         "label": "Savin cross-reference"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 54,
+        "label": "Historical substitution for savin"
       }
     ],
     "reference": {
@@ -2831,7 +3163,15 @@
       "related": [
         "common-juniper"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 54,
+        "subject": "Historical substitution for savin",
+        "text": "Bigelow explains that apothecaries sometimes treated American redcedar and European savin as the same drug because of their resemblance and shared name. His discussion is evidence of a historical substitution, not interchangeability."
+      }
+    ]
   },
   {
     "id": "common-juniper",
@@ -2848,6 +3188,11 @@
         "book": "bigelow-1820-v3",
         "page": 49,
         "label": "Key to the fruiting and flowering branches"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 47,
+        "label": "Dropsy and diuretic use"
       }
     ],
     "reference": {
@@ -2860,7 +3205,15 @@
       "related": [
         "eastern-redcedar"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 47,
+        "subject": "Dropsy and diuretic use",
+        "text": "Bigelow describes the historic use of common juniper berries to promote urination in dropsy, citing older writers."
+      }
+    ]
   },
   {
     "id": "flowering-dogwood",
@@ -2877,6 +3230,11 @@
         "book": "bigelow-1820-v3",
         "page": 208,
         "label": "Poison dogwood in the index"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 84,
+        "label": "An alternative to cinchona"
       }
     ],
     "reference": {
@@ -2890,7 +3248,15 @@
       "related": [
         "poison-sumac"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 84,
+        "subject": "An alternative to cinchona",
+        "text": "Bigelow compares dogwood bark with Peruvian bark and records its historical use for similar complaints. He distinguishes observations in healthy subjects from accounts of use in disease."
+      }
+    ]
   },
   {
     "id": "poison-sumac",
@@ -2907,6 +3273,11 @@
         "book": "bigelow-1820-v3",
         "page": 208,
         "label": "Historical common-name cross-references"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 105,
+        "label": "A historical account of contact poisoning"
       }
     ],
     "reference": {
@@ -2921,7 +3292,15 @@
       "related": [
         "flowering-dogwood"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 105,
+        "subject": "A historical account of contact poisoning",
+        "text": "Bigelow describes itching and swelling after exposure to poison sumac. This page is a record of symptoms, not of a medicinal use."
+      }
+    ]
   },
   {
     "id": "poison-hemlock-names",
@@ -2943,6 +3322,11 @@
         "book": "king-1905-v1",
         "page": 17,
         "label": "The hemlock tree in the dispensatory"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 128,
+        "label": "Fatal water-hemlock poisonings"
       }
     ],
     "reference": {
@@ -2956,7 +3340,15 @@
       "related": [
         "hemlock-spruce"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 128,
+        "subject": "Fatal water-hemlock poisonings",
+        "text": "Bigelow recounts deaths after children ate the plant he calls American hemlock. The entry concerns water hemlock, not eastern hemlock or the European poison-hemlock species."
+      }
+    ]
   },
   {
     "id": "boneset",
@@ -2973,6 +3365,11 @@
         "book": "bigelow-1820-v3",
         "page": 206,
         "label": "Boneset cross-reference"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 31,
+        "label": "Intermittent fevers"
       }
     ],
     "reference": {
@@ -2986,7 +3383,15 @@
       "related": [
         "goldthread"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 31,
+        "subject": "Intermittent fevers",
+        "text": "Bigelow summarizes a report of six cases of recurring fever, noting the different intervals between attacks. His account tells you what practitioners reported, rather than establishing a cure."
+      }
+    ]
   },
   {
     "id": "horehound",
@@ -3015,7 +3420,15 @@
       "related": [
         "sweetgum"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 165,
+        "subject": "Respiratory complaints",
+        "text": "In his horehound entry, Scudder emphasizes respiratory use and discusses its effects as understood by practitioners of his era."
+      }
+    ]
   },
   {
     "id": "sweetgum",
@@ -3045,7 +3458,15 @@
         "horehound",
         "wax-myrtle"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 160,
+        "subject": "Bark and resin as subjects for study",
+        "text": "Scudder discusses both the bark and resin in his sweetgum entry. His proposed effect on mucous membranes is tentative, not a report of an established treatment."
+      }
+    ]
   },
   {
     "id": "red-oak",
@@ -3074,7 +3495,15 @@
       "related": [
         "cranesbill"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "scudder-1870",
+        "page": 197,
+        "subject": "Eczema and astringent uses",
+        "text": "Scudder describes red oak as a tannin-rich astringent and recounts using it with other plants in chronic eczema. The reported experience was with a combination, not red oak alone."
+      }
+    ]
   },
   {
     "id": "eastern-teaberry",
@@ -3096,6 +3525,11 @@
         "book": "bigelow-1818-v2",
         "page": 13,
         "label": "Separate chapter on pipsissewa"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 31,
+        "label": "Toothache and historical aromatic use"
       }
     ],
     "reference": {
@@ -3109,7 +3543,15 @@
       "related": [
         "bigelow-winter-green"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 31,
+        "subject": "Toothache and historical aromatic use",
+        "text": "Bigelow discusses period use of the volatile oil on exposed nerves in decayed teeth and describes the plant as an aromatic stimulant in the vocabulary of his time."
+      }
+    ]
   },
   {
     "id": "kidneys",
@@ -4971,7 +5413,15 @@
         "plant-part-in-reference-books",
         "hemlock-spruce"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 37,
+        "subject": "Sore throat and digestive irritation",
+        "text": "The manual describes the mucilaginous elm as a demulcent, a term for a soothing substance, and lists sore throat, stomach and bowel complaints, and external applications."
+      }
+    ]
   },
   {
     "id": "sleep-in-family-books",
@@ -5295,7 +5745,15 @@
         "peppermint-spearmint",
         "plant-part-in-reference-books"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "culpeper-1652",
+        "page": 121,
+        "subject": "Coughs and digestive gas",
+        "text": "Culpeper’s entry on Nep lists coughs, colds and “windiness” of the stomach and belly among the uses attributed to the plant."
+      }
+    ]
   },
   {
     "id": "gunn-three-imprints",
@@ -6252,6 +6710,11 @@
         "book": "bigelow-1817-v1",
         "page": 49,
         "label": "Description of spathe and leaves"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 53,
+        "label": "Historical use for flatulence and stomach cramps"
       }
     ],
     "reference": {
@@ -6274,7 +6737,15 @@
       "book": "bigelow-1817-v1",
       "page": 48,
       "label": "Plate IV · Arum triphyllum"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 53,
+        "subject": "Historical use for flatulence and stomach cramps",
+        "text": "Bigelow records that some country practitioners used dragon root for digestive gas and stomach cramps. On the same page he calls the fresh root too acrid for safe internal use."
+      }
+    ]
   },
   {
     "id": "bearberry",
@@ -6291,6 +6762,16 @@
         "book": "bigelow-1817-v1",
         "page": 65,
         "label": "Trailing stems and evergreen leaves"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 70,
+        "label": "Urinary symptoms and disputed stone claims"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 71,
+        "label": "An earlier claim for pulmonary consumption"
       }
     ],
     "reference": {
@@ -6311,7 +6792,21 @@
       "book": "bigelow-1817-v1",
       "page": 64,
       "label": "Plate VI · Arbutus uva ursi"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 70,
+        "subject": "Urinary symptoms and disputed stone claims",
+        "text": "Bigelow reviews reports of eased urinary symptoms but doubts that apparent recoveries established the removal of actual stones."
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 71,
+        "subject": "An earlier claim for pulmonary consumption",
+        "text": "Bigelow recounts writers’ recommendation in consumption and says that subsequent experience did not justify the expectations it had raised."
+      }
+    ]
   },
   {
     "id": "mountain-laurel",
@@ -6328,6 +6823,11 @@
         "book": "bigelow-1817-v1",
         "page": 138,
         "label": "Anther pockets and release"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 140,
+        "label": "Livestock poisoning reports"
       }
     ],
     "reference": {
@@ -6349,7 +6849,15 @@
       "book": "bigelow-1817-v1",
       "page": 135,
       "label": "Plate XIII · Kalmia latifolia"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 140,
+        "subject": "Livestock poisoning reports",
+        "text": "Bigelow quotes early accounts of sheep and cattle becoming ill or dying after eating mountain laurel. This passage documents harm rather than a treatment."
+      }
+    ]
   },
   {
     "id": "canada-wild-ginger",
@@ -6371,6 +6879,11 @@
         "book": "thornton-1810-incomplete",
         "page": 19,
         "label": "Thornton’s culinary ginger illustration"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 158,
+        "label": "A warming stimulant in country practice"
       }
     ],
     "reference": {
@@ -6390,7 +6903,15 @@
       "book": "bigelow-1817-v1",
       "page": 153,
       "label": "Plate XV · Asarum canadense"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 158,
+        "subject": "A warming stimulant in country practice",
+        "text": "Bigelow reports some country practitioners’ use of the plant as a warming stimulant and to induce perspiration. He disputes treating it like the European species."
+      }
+    ]
   },
   {
     "id": "sweet-goldenrod",
@@ -6412,6 +6933,11 @@
         "book": "bigelow-1817-v1",
         "page": 201,
         "label": "Plate key"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 200,
+        "label": "Digestive gas and aromatic tonic use"
       }
     ],
     "reference": {
@@ -6432,7 +6958,15 @@
       "book": "bigelow-1817-v1",
       "page": 196,
       "label": "Plate XX · Solidago odora"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 200,
+        "subject": "Digestive gas and aromatic tonic use",
+        "text": "Bigelow places the plant among mild aromatics and describes it as carminative, the term for substances traditionally used for digestive gas."
+      }
+    ]
   },
   {
     "id": "butterfly-weed",
@@ -6454,6 +6988,11 @@
         "book": "bigelow-1818-v2",
         "page": 64,
         "label": "Paired pollen masses"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 68,
+        "label": "Historical expectorant use"
       }
     ],
     "reference": {
@@ -6475,7 +7014,15 @@
       "book": "bigelow-1818-v2",
       "page": 61,
       "label": "Plate XXVI · Asclepias tuberosa"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 68,
+        "subject": "Historical expectorant use",
+        "text": "Bigelow recounts use for cough and as a palliative in phthisis, generally the period term for pulmonary consumption. He presents this as an account of symptom relief, not a cure."
+      }
+    ]
   },
   {
     "id": "american-senna",
@@ -6492,6 +7039,11 @@
         "book": "bigelow-1818-v2",
         "page": 181,
         "label": "Leaflets and the petiole gland"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 183,
+        "label": "Cathartic use"
       }
     ],
     "reference": {
@@ -6512,7 +7064,15 @@
       "book": "bigelow-1818-v2",
       "page": 180,
       "label": "Plate XXXIX · Cassia marilandica"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 183,
+        "subject": "Cathartic use",
+        "text": "Bigelow compares American senna with imported senna and puts both among the cathartics, while distinguishing them from stronger historical purgatives."
+      }
+    ]
   },
   {
     "id": "common-gillenia",
@@ -6534,6 +7094,11 @@
         "book": "bigelow-1820-v3",
         "page": 12,
         "label": "Flower and capsule details"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 13,
+        "label": "Use to induce vomiting"
       }
     ],
     "reference": {
@@ -6555,7 +7120,15 @@
       "book": "bigelow-1820-v3",
       "page": 8,
       "label": "Plate XLI · Gillenia trifoliata"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 13,
+        "subject": "Use to induce vomiting",
+        "text": "Bigelow compares this plant with ipecacuanha as an emetic but says that he did not find its effects reliable."
+      }
+    ]
   },
   {
     "id": "great-rhododendron",
@@ -6577,6 +7150,11 @@
         "book": "bigelow-1820-v3",
         "page": 109,
         "label": "Leaves and compound bud"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 111,
+        "label": "Astringency, not an established use"
       }
     ],
     "reference": {
@@ -6596,7 +7174,15 @@
       "book": "bigelow-1820-v3",
       "page": 106,
       "label": "Plate LI · Rhododendron maximum"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 111,
+        "subject": "Astringency, not an established use",
+        "text": "Bigelow describes the leaf’s astringency in this passage. He does not establish a specific treatment for the plant."
+      }
+    ]
   },
   {
     "id": "bitter-polygala",
@@ -6618,6 +7204,11 @@
         "book": "bigelow-1820-v3",
         "page": 140,
         "label": "Close description of flowers and capsules"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 141,
+        "label": "Bitter digestive tonic"
       }
     ],
     "reference": {
@@ -6637,7 +7228,15 @@
       "book": "bigelow-1820-v3",
       "page": 137,
       "label": "Plate LIV · Polygala rubella"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 141,
+        "subject": "Bitter digestive tonic",
+        "text": "Bigelow describes this plant as a bitter tonic and digestive stimulant in the vocabulary of the period, comparing it with related European species."
+      }
+    ]
   },
   {
     "id": "yellow-trout-lily",
@@ -6659,6 +7258,11 @@
         "book": "bigelow-1820-v3",
         "page": 166,
         "label": "Opening and closing of the flower"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 167,
+        "label": "Vomiting after mistaken identification"
       }
     ],
     "reference": {
@@ -6679,7 +7283,15 @@
       "book": "bigelow-1820-v3",
       "page": 163,
       "label": "Plate LVIII · Erythronium americanum"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 167,
+        "subject": "Vomiting after mistaken identification",
+        "text": "Bigelow recounts a family’s poisoning after the roots were mistaken for artichokes. This passage records an adverse effect, not a treatment use."
+      }
+    ]
   },
   {
     "id": "common-hop",
@@ -6701,6 +7313,16 @@
         "book": "bigelow-1820-v3",
         "page": 180,
         "label": "Formation of the strobile"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 185,
+        "label": "Restlessness and sleep"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 186,
+        "label": "Disputed sedative claims"
       }
     ],
     "reference": {
@@ -6722,7 +7344,21 @@
       "book": "bigelow-1820-v3",
       "page": 177,
       "label": "Plate LX · Humulus lupulus"
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 185,
+        "subject": "Restlessness and sleep",
+        "text": "Bigelow recounts the use of hops for their reputed calming effects in people who had difficulty sleeping."
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 186,
+        "subject": "Disputed sedative claims",
+        "text": "Bigelow also notes that other experiments did not confirm all the claims and that early advocates probably exaggerated the effects."
+      }
+    ]
   },
   {
     "id": "apothecary-weight",
@@ -7280,6 +7916,890 @@
     "reference": {
       "kind": "Reading the historical books",
       "meaning": "Some health reform books put the reader’s responsibilities to other people alongside personal habits."
+    }
+  },
+  {
+    "id": "quartan-fever",
+    "category": "conditions",
+    "title": "Quartan fever",
+    "summary": "Thomas’s medical text places it alongside the 24-hour quotidian and 48-hour tertian types. Inclusive counting explains the old phrase “every fourth day”: it measures from the day of one attack through the day of the next, not four full days between them.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 48,
+        "label": "Thomas places quartan beside quotidian and tertian fever"
+      },
+      {
+        "book": "paine-1859",
+        "page": 58,
+        "label": "Paine compares the three intervals"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A historical pattern in which fever attacks were described as returning about every 72 hours.",
+      "aliases": [
+        "quartan ague",
+        "intermittent fever"
+      ],
+      "related": [
+        "ague-intermittent-fever",
+        "quotidian-fever"
+      ]
+    }
+  },
+  {
+    "id": "quotidian-fever",
+    "category": "conditions",
+    "title": "Quotidian fever",
+    "summary": "The textbooks sort intermittent fevers by when attacks returned rather than by a single cause. Thomas’s 1907 edition names the daily, two-day, and three-day cycles in one paragraph; Paine distinguishes the interval between attacks from the longer cycle in his account.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 48,
+        "label": "Thomas defines the quotidian type"
+      },
+      {
+        "book": "paine-1859",
+        "page": 58,
+        "label": "Paine’s table of fever intervals"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A historical fever pattern marked by an attack each day.",
+      "aliases": [
+        "quotidian ague",
+        "daily fever"
+      ],
+      "related": [
+        "quartan-fever",
+        "ague-intermittent-fever"
+      ]
+    }
+  },
+  {
+    "id": "quinsy-historical",
+    "category": "conditions",
+    "title": "Quinsy",
+    "summary": "Ewell gives quinsy and inflammatory sore throat as the same chapter heading, describing painful swallowing. Beard likewise uses the label broadly for throat inflammation. The wording and descriptions are useful for reading the books, not for assigning a modern diagnosis to those reports.",
+    "refs": [
+      {
+        "book": "ewell-1847",
+        "page": 238,
+        "label": "Ewell’s heading and opening description"
+      },
+      {
+        "book": "beard-1869",
+        "page": 790,
+        "label": "Beard’s quinsy entry"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A term that older English-language manuals used for inflammatory sore throat.",
+      "aliases": [
+        "inflammatory sore throat",
+        "fauces"
+      ],
+      "related": [
+        "hoarseness",
+        "scarlet-fever"
+      ]
+    }
+  },
+  {
+    "id": "quarantine-of-ships",
+    "category": "physicians",
+    "title": "Quarantine at the seaport",
+    "summary": "Buchan considers what officials could do when disease had been reported on a ship. Gunn includes rules for ships arriving from ports where yellow fever occurred, but explains the concern through his period’s idea of foul air. The passages show that similar policies could be argued for on different grounds.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 131,
+        "label": "Buchan on inspecting arriving ships"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 242,
+        "label": "Gunn on quarantine and yellow fever"
+      }
+    ],
+    "reference": {
+      "kind": "History of medicine",
+      "meaning": "Historical medical writers discussed detaining arriving vessels when illness was reported aboard.",
+      "aliases": [
+        "maritime quarantine",
+        "seaports"
+      ],
+      "related": [
+        "yellow-fever-period-accounts",
+        "air-ventilation"
+      ]
+    }
+  },
+  {
+    "id": "quadriceps",
+    "category": "anatomy",
+    "title": "Quadriceps and the kneecap",
+    "summary": "Trall calls the muscle the quadriceps extensor and places the patella in its tendon. In his drawing of the front of the knee, the tendon and patella are separately numbered.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 91,
+        "label": "Trall describes the patella and its tendon"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 106,
+        "label": "Figure 36 labels the tendon and patella"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The large group at the front of the thigh that straightens the knee. The kneecap lies within its tendon apparatus.",
+      "aliases": [
+        "quadriceps extensor",
+        "patella"
+      ],
+      "related": [
+        "knee-joint",
+        "femur",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "xiphoid-process",
+    "category": "anatomy",
+    "title": "Xiphoid process",
+    "summary": "Trall splits the breastbone into its upper part, body and lower tip, labeling the tip in his front view of the chest. Robertson uses the junction of this tip and the breastbone as a surface landmark in a diagram placing the heart and lungs.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 86,
+        "label": "Figure 14 labels ensiform cartilage"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 255,
+        "label": "The sternum and xiphoid as a landmark"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The small lower tip of the sternum, also called the ensiform cartilage in older books.",
+      "aliases": [
+        "xiphoid cartilage",
+        "ensiform cartilage",
+        "breastbone"
+      ],
+      "related": [
+        "ribs",
+        "heart-and-circulation",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "x-rays-early-medicine",
+    "category": "physicians",
+    "title": "X-rays in early medical books",
+    "summary": "Still’s 1899 volume ends with an institutional announcement of a Roentgen machine. McConnell reports its use at the American School of Osteopathy, attaching interpretations that belong to that school’s practice. The later Thomas text discusses X-rays for locating some kidney stones, showing how authors began linking the images to clinical questions.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 284,
+        "label": "Infirmary notice announcing the apparatus"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 50,
+        "label": "McConnell describes equipment at the school"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 738,
+        "label": "Thomas discusses imaging and urinary stones"
+      }
+    ],
+    "reference": {
+      "kind": "History of medicine",
+      "meaning": "In these books, X-ray and Roentgen apparatus name the recently introduced imaging technology.",
+      "aliases": [
+        "Roentgen apparatus",
+        "Röntgen",
+        "radiography"
+      ],
+      "related": [
+        "clinical-thermometer",
+        "microscope-and-illustrations",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "zygomatic-arch",
+    "category": "anatomy",
+    "title": "Zygomatic arch",
+    "summary": "Trall labels the zygomatic arch in an outside view of the lower jaw joint. The drawing places it above the upper part of the mandible, near the temporal region, and distinguishes it from the ligaments supporting the joint.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 98,
+        "label": "Figure 26 labels the zygomatic arch and lower jaw"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The bony bridge along the side of the face, behind the cheekbone.",
+      "aliases": [
+        "cheekbone",
+        "zygoma"
+      ],
+      "related": [
+        "mouth-and-salivary-glands",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "zymotic-disease",
+    "category": "conditions",
+    "title": "Zymotic disease",
+    "summary": "Scudder says the supposed causes were poorly understood. In his writing on epidemics, he explicitly distinguishes the word from contagious: he calls contagious illnesses one group within a broader category. Do not read that broad category as the name of a specific modern disease.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 53,
+        "label": "Scudder acknowledges uncertainty about zymotic causes"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 230,
+        "label": "Scudder distinguishes zymotic from contagious"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An older disease category that writers used for illnesses they associated with a process likened to fermentation.",
+      "aliases": [
+        "zymotic fever",
+        "disease classification"
+      ],
+      "related": [
+        "quarantine-of-ships",
+        "scarlet-fever"
+      ]
+    }
+  },
+  {
+    "id": "zinc-dispensatory-names",
+    "category": "preparations",
+    "title": "Zinc in older dispensatories",
+    "summary": "Bigelow dates from an era when zinc could be filed under its Latin heading, Zincum. King’s catalog separates a compound ointment containing zinc oxide from the metal itself. The old headings are ingredients and formulation names, not interchangeable labels.",
+    "refs": [
+      {
+        "book": "bigelow-1822",
+        "page": 405,
+        "label": "Bigelow’s Zincum entry begins with the metal"
+      },
+      {
+        "book": "king-1854",
+        "page": 1299,
+        "label": "King’s compound zinc oxide ointment heading"
+      }
+    ],
+    "reference": {
+      "kind": "Dispensatory vocabulary",
+      "meaning": "One substance name could lead to several different compounds in a dispensatory.",
+      "aliases": [
+        "zincum",
+        "zinc oxide",
+        "white vitriol"
+      ],
+      "related": [
+        "dispensatory-genre",
+        "pharmacy-cerates",
+        "medical-glossaries"
+      ]
+    }
+  },
+  {
+    "id": "yellow-fever-period-accounts",
+    "category": "conditions",
+    "title": "Yellow fever in period accounts",
+    "summary": "The Thomas edition groups the names under one heading. The older Gunn account discusses yellow fever in connection with port quarantine and puts weight on the prevailing explanation of foul air. Read the two as different historical accounts, not current advice about transmission.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 76,
+        "label": "Thomas lists the alternate names"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 242,
+        "label": "Gunn discusses ports and quarantine"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "Yellow Jack, Black Vomit, and Febris Flava appear as alternate names in a historical medical text.",
+      "aliases": [
+        "yellow jack",
+        "black vomit",
+        "febris flava"
+      ],
+      "related": [
+        "quarantine-of-ships",
+        "jaundice",
+        "ague-intermittent-fever"
+      ]
+    }
+  },
+  {
+    "id": "yeast-historical",
+    "category": "nutrition",
+    "title": "Yeast in the kitchen and dispensatory",
+    "summary": "Trall describes yeast as something a household baker judges by whether the batter rises. King files it under a Latin heading and describes the material separated from fermenting brewer’s wort. Taken together, the passages show how one material was described differently for two audiences.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 160,
+        "label": "Trall on judging yeast in bread making"
+      },
+      {
+        "book": "king-1854",
+        "page": 335,
+        "label": "King’s Cerevisiae fermentum entry"
+      }
+    ],
+    "reference": {
+      "kind": "Food and fermentation",
+      "meaning": "The same word appears in books on making bread, brewing, and pharmacy.",
+      "aliases": [
+        "fermentation",
+        "cerevisiae fermentum",
+        "brewer’s yeast",
+        "bread"
+      ],
+      "related": [
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "yaws-historical",
+    "category": "conditions",
+    "title": "Yaws in historical manuals",
+    "summary": "Trall lists additional names and notes that authors classified the disease differently. King discusses contact and situates his account in plantation settings. The period books’ racialized language reflects their historical assumptions; it does not define who can have the disease.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v2",
+        "page": 210,
+        "label": "Trall compares names and classifications"
+      },
+      {
+        "book": "king-1858",
+        "page": 492,
+        "label": "King uses the name Framboesia"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 670,
+        "label": "Gunn explains the name with a raspberry comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "Yaws also appears as framboesia, a name associated in these books with the raspberry-like appearance of some lesions.",
+      "aliases": [
+        "framboesia",
+        "frambasia",
+        "rubula"
+      ],
+      "related": [
+        "skin-desquamation",
+        "zymotic-disease"
+      ]
+    }
+  },
+  {
+    "id": "ulna",
+    "category": "anatomy",
+    "title": "Ulna and radius",
+    "summary": "Robertson draws the bones separated to show their relative shapes. Trall describes how both meet the humerus at the elbow and uses the drawing to distinguish the bony joint from its supporting ligaments.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 56,
+        "label": "Figure 19 compares the ulna and radius"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 101,
+        "label": "Trall describes the bones at the elbow"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The two long bones of the forearm. The upper ulna forms the point of the elbow.",
+      "aliases": [
+        "forearm bones",
+        "radius",
+        "olecranon"
+      ],
+      "related": [
+        "ligaments",
+        "clavicle"
+      ]
+    }
+  },
+  {
+    "id": "uvula",
+    "category": "anatomy",
+    "title": "Uvula",
+    "summary": "McConnell lists it beside the soft palate, tonsils, and pharynx when describing the region involved in sore throat. The distinction matters for reading the old texts: the uvula is one structure, not a name for the whole back of the mouth.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 292,
+        "label": "McConnell distinguishes neighboring throat structures"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 293,
+        "label": "Uvula named separately in the throat examination"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The small projection hanging from the middle of the soft palate.",
+      "aliases": [
+        "soft palate",
+        "pharynx"
+      ],
+      "related": [
+        "mouth-and-salivary-glands",
+        "epiglottis",
+        "quinsy-historical"
+      ]
+    }
+  },
+  {
+    "id": "umbilicus-landmark",
+    "category": "anatomy",
+    "title": "Umbilicus",
+    "summary": "King uses it to locate sensations reported in the abdomen. In a different context, Thomas uses it to place the visible veins described in a liver-disease entry. These are examples of the same location word used for very different observations.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 311,
+        "label": "King uses the navel to locate abdominal pain"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 627,
+        "label": "Thomas uses the navel as a central landmark"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The navel, used as a landmark when the older books describe where something is felt or seen.",
+      "aliases": [
+        "navel",
+        "belly button"
+      ],
+      "related": [
+        "liver-and-bile",
+        "colic"
+      ]
+    }
+  },
+  {
+    "id": "vertigo-historical",
+    "category": "conditions",
+    "title": "Vertigo",
+    "summary": "King sets off vertigo as a separate topic in the family manual. Other books list it alongside symptoms such as nausea or headache rather than giving it its own chapter, showing how the word can function as a complaint or as a detail within another entry.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "King’s vertigo heading"
+      },
+      {
+        "book": "douglas-1853",
+        "page": 68,
+        "label": "Vertigo recorded alongside other symptoms"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "A sensation of movement or turning, often called giddiness in older books.",
+      "aliases": [
+        "giddiness",
+        "dizziness"
+      ],
+      "related": [
+        "fainting",
+        "nausea",
+        "headache"
+      ]
+    }
+  },
+  {
+    "id": "vermiform-appendix",
+    "category": "anatomy",
+    "title": "Vermiform appendix",
+    "summary": "Still gives the appendix a section within his chapter on reasoning and discusses surgery and possible functions. His text asks whether the structure contracts in particular ways; those questions illustrate the historical debate and should not be confused with settled anatomy.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 234,
+        "label": "Still opens his discussion of the appendix"
+      },
+      {
+        "book": "still-1899",
+        "page": 237,
+        "label": "Still compares possible appendix function with other structures"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The narrow, tube-like structure attached to the cecum at the start of the large intestine. Vermiform means worm-shaped.",
+      "aliases": [
+        "appendix",
+        "vermiform",
+        "cecum"
+      ],
+      "related": [
+        "large-intestine",
+        "digestive-system"
+      ]
+    }
+  },
+  {
+    "id": "valves-of-the-heart",
+    "category": "anatomy",
+    "title": "Valves of the heart",
+    "summary": "Thomas classifies valve problems partly by what happens mechanically: a valve may fail to close completely, or the opening may become too narrow. The two passages make the period terms incompetency and stenosis easier to distinguish.",
+    "refs": [
+      {
+        "book": "thomas-1907-reader",
+        "page": 419,
+        "label": "Tricuspid incompetency described as imperfect closure"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 422,
+        "label": "Narrowing and thickening discussed under stenosis"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "Valves open for forward flow and close to limit backward flow.",
+      "aliases": [
+        "heart valves",
+        "stenosis",
+        "incompetency",
+        "tricuspid"
+      ],
+      "related": [
+        "heart-and-circulation",
+        "pericardium",
+        "palpitations"
+      ]
+    }
+  },
+  {
+    "id": "knee-joint",
+    "category": "anatomy",
+    "title": "Knee joint",
+    "summary": "Trall separates the bones, ligaments, and folds of the joint lining in his written account. The following page offers two views, which can be used together to orient the older labels.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 105,
+        "label": "Trall’s knee joint section"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 106,
+        "label": "Front and other views of the knee’s ligaments"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The thigh bone and shin bone meet at the knee; the patella sits at the front.",
+      "aliases": [
+        "knee",
+        "knee pan",
+        "patella"
+      ],
+      "related": [
+        "quadriceps",
+        "femur",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "keratitis-historical",
+    "category": "conditions",
+    "title": "Keratitis",
+    "summary": "Webster’s chapter on the eye uses modifiers to distinguish several kinds of keratitis and discusses them apart from conjunctivitis and iritis. The passage is useful for decoding the vocabulary in the manual’s eye chapter.",
+    "refs": [
+      {
+        "book": "webster-1893",
+        "page": 755,
+        "label": "Webster lists distinct terms for corneal, iris, and conjunctival conditions"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An inflammation of the cornea, the transparent front surface of the eye.",
+      "aliases": [
+        "cornea",
+        "eye inflammation"
+      ],
+      "related": [
+        "medical-glossaries"
+      ]
+    }
+  },
+  {
+    "id": "kyphosis-historical",
+    "category": "anatomy",
+    "title": "Kyphosis in early osteopathic writing",
+    "summary": "McConnell describes a range under this heading and then discusses kyphosis, lordosis, and scoliosis separately. The historical passages show how terms about the direction of a curve were kept distinct from claims about its cause.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 706,
+        "label": "McConnell describes a range of posterior curve"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 708,
+        "label": "McConnell separates three curve terms"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "A word for the spine’s backward convex curve, often used clinically for a pronounced rounding.",
+      "aliases": [
+        "spinal curvature",
+        "round shoulders",
+        "posterior curve"
+      ],
+      "related": [
+        "spine-and-curvature",
+        "ribs"
+      ]
+    }
+  },
+  {
+    "id": "ossification",
+    "category": "anatomy",
+    "title": "Ossification",
+    "summary": "McConnell names that line while describing alterations of a growing shaft. Scudder also uses the word for a very different observation involving the aorta in reports of older patients. Look for the tissue and context before interpreting an occurrence of the term.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 263,
+        "label": "Line of ossification in a growing bone"
+      },
+      {
+        "book": "scudder-1891",
+        "page": 358,
+        "label": "Scudder reports a different use of ossification"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "Bone formation. In period descriptions, the “line of ossification” marks where a growing bone’s tissue is changing.",
+      "aliases": [
+        "bone formation"
+      ],
+      "related": [
+        "rickets",
+        "femur",
+        "knee-joint"
+      ]
+    }
+  },
+  {
+    "id": "olecranon",
+    "category": "anatomy",
+    "title": "Olecranon",
+    "summary": "Robertson describes how the projection reaches behind the upper arm bone. Gunn’s labeled figure locates the insertion of the triceps beside it. Read the figure labels together to distinguish a bone landmark from the muscle that attaches there.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 78,
+        "label": "Robertson locates the point of the elbow"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1029,
+        "label": "Gunn labels the olecranon and the triceps insertion"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The bony projection at the upper end of the ulna that forms the point of the elbow.",
+      "aliases": [
+        "point of the elbow",
+        "triceps"
+      ],
+      "related": [
+        "ulna",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "osteology",
+    "category": "anatomy",
+    "title": "Osteology",
+    "summary": "Trall presents the bones of the pelvis and lower limb as a set, then breaks down the femur into parts and distinguishes the hollow of the hip joint from the head of the thigh bone. The organization is an example of how the older anatomy books moved from a regional map to individual parts.",
+    "refs": [
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 91,
+        "label": "Trall’s osteology section lists bones of the lower limb"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The study of bones, used as a heading for descriptions of the skeleton.",
+      "aliases": [
+        "study of bones",
+        "skeleton"
+      ],
+      "related": [
+        "femur",
+        "knee-joint",
+        "ulna"
+      ]
+    }
+  },
+  {
+    "id": "ileum",
+    "category": "anatomy",
+    "title": "Ileum",
+    "summary": "Trall lists those three in order before separately dividing the large bowel into cecum, colon, and rectum. Gunn likewise groups the ileum and jejunum while describing how they sit within the surrounding large bowel. In anatomy, ileum and ilium are different words: the latter names part of the pelvis.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 142,
+        "label": "Trall classifies the small and large intestines"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 1048,
+        "label": "Gunn describes the position of the ileum"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The last of the three parts of the small intestine, after the duodenum and jejunum.",
+      "aliases": [
+        "small bowel",
+        "jejunum"
+      ],
+      "related": [
+        "small-intestine",
+        "large-intestine",
+        "digestive-system"
+      ]
+    }
+  },
+  {
+    "id": "intercostal",
+    "category": "anatomy",
+    "title": "Intercostal spaces",
+    "summary": "McConnell uses the phrase as a chest landmark in a discussion of the position of the ribs. Elsewhere he uses the same adjective for the nerves running through the region. The word identifies a location, not a diagnosis.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 42,
+        "label": "Intercostal space used as a landmark"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 531,
+        "label": "Intercostal nerves named in a chest discussion"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The spaces between adjacent ribs; intercostal means between the ribs.",
+      "aliases": [
+        "between the ribs",
+        "intercostal nerves"
+      ],
+      "related": [
+        "ribs",
+        "pleura",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "nephritis-historical",
+    "category": "conditions",
+    "title": "Nephritis",
+    "summary": "Gleason places an entry under diseases of the urinary organs and distinguishes inflammation from what she calls congestion. Thomas also discusses that distinction when organizing his kidney chapters. The older labels and interpretations should be read in the context of the book and edition.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 372,
+        "label": "Gleason’s nephritis section"
+      },
+      {
+        "book": "thomas-1907-reader",
+        "page": 682,
+        "label": "Thomas separates nephritis from congestion"
+      }
+    ],
+    "reference": {
+      "kind": "Historical medical term",
+      "meaning": "An older and still recognizable term for inflammation of the kidneys.",
+      "aliases": [
+        "kidney inflammation",
+        "renal inflammation"
+      ],
+      "related": [
+        "kidneys",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "radial-pulse",
+    "category": "anatomy",
+    "title": "Radial pulse",
+    "summary": "Scudder uses the radial artery as an example of the place where a physician feels the regular wave of the circulation. He contrasts such direct observations with how other visible features are described in his approach to diagnosis.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 27,
+        "label": "Scudder describes the pulse wave at the radial artery"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical structure",
+      "meaning": "The pulse felt at an artery near the thumb side of the wrist.",
+      "aliases": [
+        "radial artery",
+        "wrist pulse"
+      ],
+      "related": [
+        "scudder-reading-the-pulse",
+        "heart-and-circulation",
+        "ulna"
+      ]
     }
   }
 ]

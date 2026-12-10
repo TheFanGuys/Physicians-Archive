@@ -8,7 +8,8 @@ type Edition={id:string;row:string;title:string;author:string;year:number;publis
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string;view?:'plate'}
-type Topic={id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
+type HistoricalUse={book:string;page:number;subject:string;text:string};
+type Topic={historicalUses?:HistoricalUse[];id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const esc=(v:unknown)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]||m));
 const root=new URL('.',location.href), asset=(s:string)=>new URL(s,root).href;
@@ -44,6 +45,7 @@ const pilotID='king-1858';
 let editions:Edition[]=[];
 let topics:Topic[]=[];
 let readingIndex:Record<string,{start:number;contents:{label:string;page:number}[]}>={};
+let textCoverage:Record<string,{pagePositions:number;nonemptyPages:number;ocrTokens:number;noText:number[]}>={};
 let corrections:Record<string,Record<number,string>>={};
 const loaded=new Map<string,Promise<string[]>>();
 const bookOf=(id:string)=>editions.find(b=>b.id===id);
@@ -113,7 +115,7 @@ async function search(q:string,requestedScope='all'){
  const scope=scoped.some(c=>c[0]===requestedScope)?requestedScope:'all';
  const current=location.hash;
  const books=scope==='all'||scope==='books'?data.rows.filter(r=>comparable([r.requested_author,r.requested_title,r.requested_year,...editions.filter(b=>b.row===r.id).map(b=>b.title)].join(' ')).includes(needle)):[];
- const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.reference?.meaning,t.botanical?.name,t.botanical?.latin].filter(Boolean).join(' ')).includes(needle)):[];
+ const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.reference?.meaning,t.botanical?.name,t.botanical?.latin,t.historicalUses?.map(u=>u.subject+' '+u.text).join(' ')].filter(Boolean).join(' ')).includes(needle)):[];
  show('Search the Archive','',`<p role="status">Looking up ${esc(q)}…</p>`);
  function searchVolume(b:Edition,pages:string[]){
   return pages.flatMap((raw,i)=>{
@@ -199,13 +201,38 @@ function category(key:string,az=false,letter='',pageArg=''){
  const currentList=(l:string,p=1)=>az?`#az/${l||'all'}/${p}`:`#category/${key}/${l||'all'}/${p}`;
  const list=filtered.slice((page-1)*pageSize,page*pageSize);
  const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
- const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a></nav>`;
- const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a></div>`;
+ const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a><a href="#reading-trails">Reading trails</a></nav>`;
+ const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a><a href="#reading-trails">Follow a thread →</a></div>`;
  const alphabet=`<nav class="index-alphabet" aria-label="Filter by first letter"><a href="${currentList('')}"${!letter?' aria-current="page"':''}>All</a>${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>letters.has(l)?`<a href="${currentList(l)}"${l===letter?' aria-current="page"':''}>${l}</a>`:`<span>${l}</span>`).join('')}</nav>`;
  const numbers=[...new Set([1,page-2,page-1,page,page+1,page+2,last])].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
  const pages=last>1?`<nav class="index-pagination" aria-label="Result pages">${page>1?`<a href="${currentList(letter,page-1)}">‹ Previous</a>`:''}${numbers.map((n,i)=>`${i&&n-numbers[i-1]>1?'<span>…</span>':''}<a href="${currentList(letter,n)}"${page===n?' aria-current="page"':''}>${n}</a>`).join('')}${page<last?`<a href="${currentList(letter,page+1)}">Next ›</a>`:''}</nav>`:'';
- show(title,bookView?'Browse by subject or go straight to an entry.':referenceDescriptions[key]||'Browse the Archive’s cards alphabetically.',`<form id="reference-search" class="archive-query" role="search"><input type="search" aria-label="Search reference cards and books" placeholder="Find a term, plant, or passage"><button name="scope" value="reference">Cards</button><button name="scope" value="text">Book text</button></form>${sectionTabs}${bookView?dept:alphabet+`<p class="shelf-count">${filtered.length?((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,filtered.length)+' of ':''}${filtered.length} entries</p><div class="reference-grid">${list.map(topicSummary).join('')}</div>${!list.length?'<p>No entries for this letter.</p>':''}`+pages}`);
+ show(title,bookView?'Browse by subject or go straight to an entry.':referenceDescriptions[key]||'Browse the Archive’s cards alphabetically.',`<form id="reference-search" class="archive-query" role="search"><input type="search" aria-label="Search reference cards and books" placeholder="Find a term, plant, or passage"><button name="scope" value="reference">Cards</button><button name="scope" value="text">Book text</button></form>${sectionTabs}${key==='botanicals'?'<a class="stack-back" href="#plant-uses">Browse by historical use →</a>':''}${bookView?dept:alphabet+`<p class="shelf-count">${filtered.length?((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,filtered.length)+' of ':''}${filtered.length} entries</p><div class="reference-grid">${list.map(topicSummary).join('')}</div>${!list.length?'<p>No entries for this letter.</p>':''}`+pages}`);
  const form=$<HTMLFormElement>('#reference-search');form.onsubmit=e=>{e.preventDefault();const q=form.querySelector('input')!.value.trim();if(q)location.hash=seek(q,(e.submitter as HTMLButtonElement|null)?.value||'reference');};
+}
+const trails=[
+ ['From field sketch to printed plate','See how illustrators identified a plant, what they chose to draw, and what the publishers kept.','botanicals',['bigelow-from-field-to-plate','buckbean-plate','bigelow-index','thornton-index-and-engravers']],
+ ['Inside the nineteenth-century kitchen','Follow the science and equipment behind the old pantry, before household refrigeration.','nutrition',['trall-starch-microscope','trall-ice-house','trall-drying-equipment','trall-maple-cane']],
+ ['When the names for illness changed','Read what old terms meant before trying to compare them with a modern diagnosis.','conditions',['edema','consumption','dyspepsia','gravel']],
+ ['From anatomy lesson to home reference','Trace how household writers used anatomical images to teach people outside medical school.','anatomy',['gleason-woodcuts','household-physician-a-b','still-anatomy-and-art','medicine-for-the-general-reader']]
+] as const;
+function readingTrails(){
+ const html=trails.map(([title,desc,photo,ids],i)=>`<section class="reading-trail"><div class="trail-illustration"><img src="${esc(asset(referenceVisuals[photo]))}" alt="" loading="lazy"><span>Trail ${String(i+1).padStart(2,'0')}</span></div><div><h2>${esc(title)}</h2><p>${esc(desc)}</p><ol>${ids.map(id=>topics.find(t=>t.id===id)).filter((t):t is Topic=>!!t).map(t=>`<li><a href="#entry/${esc(t.id)}">${esc(t.botanical?.name||t.title)} →</a></li>`).join('')}</ol></div></section>`).join('');
+ show('Follow a thread','Start with a subject. Follow it through illustrations, reference cards, and original book pages.',`<a class="stack-back" href="#category/all">‹ Encyclopedia</a><div class="reading-trails">${html}</div>`);
+}
+function useIndex(filter=''){
+ const q=comparable(filter);
+ const matches=topics.filter(t=>t.historicalUses?.some(u=>!q||comparable(t.title+' '+u.subject+' '+u.text).includes(q)));
+ const seeds=['Cough','Digestive','Fever','Urinary','Rheumatism','Sleep'];
+ show('Historical Plant Uses','Find what named authors recorded, which plant they meant, and the exact page.',`
+ <a class="stack-back" href="#category/botanicals">‹ Botanical Library</a>
+ <form id="plant-use-filter" class="archive-query" role="search"><input type="search" aria-label="Find a plant or historical use" placeholder="Try a plant, condition, or historical term" value="${esc(filter)}"><button>Find</button></form>
+ <nav class="reference-tabs" aria-label="Example searches">${seeds.map(label=>`<a href="#plant-uses/${encodeURIComponent(label.toLowerCase())}">${label}</a>`).join('')}${filter?'<a href="#plant-uses">Clear</a>':''}</nav>
+ <p class="shelf-count">${matches.length} plants and entries</p>
+ ${matches.length?`<div class="reference-grid">${matches.sort((a,b)=>a.title.localeCompare(b.title)).map(t=>{
+  const matched=t.historicalUses!.filter(u=>!q||comparable(t.title+' '+u.subject+' '+u.text).includes(q));
+  return `<article class="reference-card"><a href="#entry/${esc(t.id)}"><div><small>${matched.length} source accounts</small><h2>${esc(t.botanical?.name||t.title)}</h2><p>${matched.map(u=>esc(u.subject)).join(' · ')}</p></div><span class="card-arrow" aria-hidden="true">→</span></a></article>`;
+ }).join('')}</div>`:'<p>No reviewed use matches that term. Try another spelling or search the book text.</p>'}`);
+ const form=$<HTMLFormElement>('#plant-use-filter');form.onsubmit=e=>{e.preventDefault();location.hash='#plant-uses/'+encodeURIComponent(form.querySelector('input')!.value.trim());};
 }
 function sourceIndex(filter=''){
  const books=editions.slice().sort((a,b)=>a.title.localeCompare(b.title)||a.year-b.year);
@@ -233,14 +260,27 @@ function bookCards(id=''){
  const selected=bookOf(id), noCards=editions.filter(b=>!byBook.has(b.id)).length;
  const books=editions.slice().sort((a,b)=>a.author.localeCompare(b.author)||a.year-b.year||a.title.localeCompare(b.title));
  const cards=selected?byBook.get(id)||[]:[];
+ const coverage=selected?textCoverage[selected.id]:undefined;
+ const tally=Object.values(textCoverage);
+ const texts=tally.reduce((acc,b)=>({text:acc.text+b.nonemptyPages,total:acc.total+b.pagePositions,words:acc.words+b.ocrTokens}),{text:0,total:0,words:0});
+ const stats=coverage&&selected?`<details class="text-coverage"><summary>Text coverage</summary><p>${coverage.nonemptyPages.toLocaleString()} of ${coverage.pagePositions.toLocaleString()} digital pages have text; ${coverage.ocrTokens.toLocaleString()} word and number occurrences in the original transcription. This counts transcribed text, not editorial review.</p>${coverage.noText.length?`<p>Open digital pages without transcribed text:</p><div class="tools">${coverage.noText.map(n=>`<a href="${readLink(selected.id,n)}">Page ${n}</a>`).join('')}</div>`:''}</details>`:'';
+
  const byTitle=books.map(b=>`<li><a href="#book-cards/${esc(b.id)}"><span><strong>${esc(b.title)}</strong><br><small>${esc(b.author)} · ${esc(b.renditionLabel||b.yearLabel||b.year)}</small></span><span>${byBook.get(b.id)?.length||0} cards</span></a></li>`).join('');
  show(selected?'Cards from this book':'Cards by book',selected?selected.title:'See what’s been turned into reference cards and follow those cards back to their books.',selected?
  `<nav class="reference-tabs" aria-label="Book links"><a href="#book-cards">‹ All volumes</a><a href="${primaryBook(selected)}">Read book</a></nav>
  <p class="shelf-count">${cards.length} source-linked ${cards.length===1?'card':'cards'} · ${selected.pages.toLocaleString()} digital pages</p>
- ${cards.length?`<div class="reference-grid">${cards.map(topicSummary).join('')}</div>`:'<p>The text is available, but no reference cards cite this volume yet.</p>'}`:
+ ${stats}${cards.length?`<div class="reference-grid">${cards.map(topicSummary).join('')}</div>`:'<p>The text is available, but no reference cards cite this volume yet.</p>'}`:
  `<nav class="reference-tabs" aria-label="Archive links"><a href="#category/all">‹ Encyclopedia</a><a href="#catalog">Library</a><a href="#source-index">Book contents</a></nav>
- <p class="shelf-count">${topics.length} cards cite ${sourcePages.size.toLocaleString()} distinct book pages across ${editions.length-noCards} of ${editions.length} volumes. A citation count isn’t a measure of pages read or proofread.</p>
+ <p class="shelf-count">${topics.length} cards cite ${sourcePages.size.toLocaleString()} distinct book pages across ${editions.length-noCards} of ${editions.length} volumes. Citation counts and editorial review are separate.</p>
+ ${texts.total?`<p class="shelf-count">${texts.text.toLocaleString()} of ${texts.total.toLocaleString()} digital pages have searchable text. Open any volume below for its text coverage and the cards drawn from it.</p>`:''}
  <ul class="book-toc source-volume-list">${byTitle}</ul>`);
+}
+function historicalUses(t:Topic){
+ if(!t.historicalUses?.length)return '';
+ return `<section class="botanical-accounts plant-uses"><h2>What the books say it was used for</h2><ul>${t.historicalUses.map(u=>{
+  const b=bookOf(u.book);
+  return `<li><div><strong>${esc(u.subject)}</strong><p>${esc(u.text)}</p><small>${esc(b?.author)} · <em>${esc(b?.title)}</em> · ${esc(b?.yearLabel||b?.year)} · Archive page ${u.page}</small></div><a href="${readLink(u.book,u.page)}">Read the passage →</a></li>`;
+ }).join('')}</ul></section>`;
 }
 function botanicalEntry(t:Topic){
  const b=t.botanical!;
@@ -256,7 +296,7 @@ function botanicalEntry(t:Topic){
      <div class="botanical-matter"><section><h2>Identification</h2><p>${esc(b.identification)}</p></section><section><h2>In the historical record</h2><p>${esc(t.summary)}</p></section>
      ${t.plate?`<section><h2>Historical illustration</h2><a href="${readLink(t.plate.book,t.plate.page,'','scan')}">${esc(t.plate.label)}</a></section>`:''}</div>
    </div>
-   <section class="botanical-accounts"><h2>Source accounts</h2><ul>${accounts}</ul></section>
+   ${historicalUses(t)}<section class="botanical-accounts"><h2>Source accounts</h2><ul>${accounts}</ul></section>
    <section class="botanical-related"><h2>Related entries</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.botanical?.name||x.title)}</a>`).join('')}</div></section>
  </div>`);
  $('#view').querySelector('article')?.classList.add('paper-botanical');
@@ -272,7 +312,7 @@ function referenceEntry(t:Topic){
   <div class="${picture?'botanical-spread':'reference-spread'}">
   ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book page</figcaption></figure>`:''}
   <div class="botanical-matter"><section><h2>What it means</h2><p>${esc(r.meaning)}</p></section><section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section></div>
-  </div><section class="botanical-accounts"><h2>From the books</h2><ul>${accounts}</ul></section>
+  </div>${historicalUses(t)}<section class="botanical-accounts"><h2>From the books</h2><ul>${accounts}</ul></section>
   ${related.length?`<section class="botanical-related"><h2>Read next</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.title)}</a>`).join('')}</div></section>`:''}
  </div>`);
  $('#view').querySelector('article')?.classList.add('paper-botanical');
@@ -404,6 +444,8 @@ function route(){
  else if(section==='catalog'||section==='timeline')catalog(section,arg);
  else if(section==='az')category('all',true,arg,arg2);
  else if(section==='source-index')sourceIndex(decode(arg));
+ else if(section==='plant-uses')useIndex(decode(arg));
+ else if(section==='reading-trails')readingTrails();
  else if(section==='book-cards')bookCards(arg);
  else if(section==='category'&&arg==='anatomy'){
  show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
@@ -424,7 +466,7 @@ function route(){
   const core=await readJSON('catalog.json');
   if(core.editionIndex)starter=await readJSON(core.editionIndex);
   if(core.topicIndex)topics=await readJSON(core.topicIndex);
-  [readingIndex,corrections]=await Promise.all([readJSON('reading-index.json').catch(()=>({})),readJSON('corrected-pages.json').catch(()=>({}))]);
+  [readingIndex,corrections,textCoverage]=await Promise.all([readJSON('reading-index.json').catch(()=>({})),readJSON('corrected-pages.json').catch(()=>({})),readJSON('text-coverage.json').catch(()=>({}))]);
   data={...core,pages:[]};
   data.pilot.ocrParts=core.ocrParts;
  }
