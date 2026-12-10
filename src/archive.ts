@@ -1,4 +1,7 @@
-import { anatomyAtlas } from './anatomy-atlas';
+import {shelves as libraryShelves} from './archive-shelves';
+import {offlineBook} from './offline-book';
+import './archive-shelves.css';
+import { anatomyAtlas, anatomyReferencePlate } from './anatomy-atlas';
 import {readingBlocks} from './reading-text';
 type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string;notes?:string}
 type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;titleLabel?:string;catalogRecord?:string;transcriptionSource?:string;partialReason?:string;yearLabel?:string;renditionLabel?:string;pageBasis?:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
@@ -27,6 +30,7 @@ $('#search').addEventListener('submit',e=>{e.preventDefault();const q=$<HTMLInpu
 const embedded=document.querySelector('#archive-data');
 function installAsset(name:string,fallback:string){if(!getComputedStyle(document.documentElement).getPropertyValue(name).trim())document.documentElement.style.setProperty(name,'url("'+asset(fallback)+'")');}
 installAsset('--plates','assets/approved-art-reference.jpeg');installAsset('--hero','assets/hero.webp');
+installAsset('--library-art','assets/shelves/library.webp');
 let data:Data;
 let notes:Note[]=[];
 try{const value=JSON.parse(localStorage.getItem('phys-archive-notes-v1')||'[]');if(Array.isArray(value))notes=value;}catch{}
@@ -54,10 +58,16 @@ async function readJSON(name:string){
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
  return new Response(stream).json();
 }
-function getPages(b:Edition){
- if(!loaded.has(b.id))loaded.set(b.id,Promise.all((b.ocrParts||[]).map(readJSON)).then(parts=>{
+function fetchPages(b:Edition){
+ return Promise.all((b.ocrParts||[]).map(readJSON)).then(parts=>{
   const pages=parts.flat() as string[];if(pages.length!==b.pages)throw Error('Incomplete OCR pack');return pages;
- }).catch(e=>{loaded.delete(b.id);throw e}));
+ });
+}
+function getPages(b:Edition){
+ if(!loaded.has(b.id)){
+  if(loaded.size>=6){const oldest=[...loaded.keys()].find(id=>!embedded||id!==pilotID);if(oldest)loaded.delete(oldest);}
+  loaded.set(b.id,fetchPages(b).catch(e=>{loaded.delete(b.id);throw e}));
+ }
  return loaded.get(b.id)!;
 }
 const show=(title:string,description:string,inner:string)=>{
@@ -65,25 +75,38 @@ const show=(title:string,description:string,inner:string)=>{
  $('#view').innerHTML=`<article class="paper"><header><a class="crumb" href="#home">← Archive home</a><h1>${esc(title)}</h1>${description?'<p>'+esc(description)+'</p>':''}</header>${inner}</article>`;
 };
 const primaryBook=(b:Edition)=>readLink(b.id,readingIndex[b.id]?.start??b.contents?.[0]?.page??b.titlePage);
+const bookArt=(b?:Edition)=>b&&(b.scans[b.titlePage]||b.scans['1']||Object.values(b.scans)[0]);
+const downloadButtons=(b:Edition)=>`<div class="book-downloads"><button type="button" data-book-download="${esc(b.id)}" data-format="epub">Download EPUB</button><button type="button" data-book-download="${esc(b.id)}" data-format="txt" title="Download plain text">Text</button></div>`;
+document.addEventListener('click',async e=>{
+ const button=(e.target as Element)?.closest<HTMLButtonElement>('[data-book-download]');if(!button)return;
+ const b=bookOf(button.dataset.bookDownload||'');if(!b)return;
+ const format=button.dataset.format==='txt'?'txt':'epub',label=button.textContent||'Download';
+ button.disabled=true; button.textContent='Preparing…';
+ const live=$('#download-status');
+ if(live)live.textContent='Preparing '+b.title+'…';
+ try{
+  const pages=(await getPages(b)).map((p,i)=>readable(b,i+1,p));
+  const blob=offlineBook(b,pages,readingIndex[b.id]?.contents||b.contents||[],format);
+  const url=URL.createObjectURL(blob), a=document.createElement('a');
+  a.href=url;a.download=b.id+'.'+format;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  if(live)live.textContent=b.title+' is ready to save.';
+ }catch{if(live)live.textContent='Could not prepare this download. Try again on a connection.';button.textContent='Try again';}
+ finally{button.disabled=false;if(button.textContent==='Preparing…')button.textContent=label;}
+});
 function row(r:Row){
  const matches=editions.filter(b=>b.row===r.id),ready=matches.length>0;
  const title=ready&&matches.length===1?matches[0].title:r.requested_title;
  const author=ready?matches[0].author:r.requested_author;
  const years=ready?[...new Set(matches.map(b=>b.yearLabel||String(b.year)))].join('–'):r.requested_year;
- return `<section class="book-shelf-row"><div class="book-spine" aria-hidden="true"></div><div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
- ${ready?`${matches.every(b=>b.partialReason)?`<small>${esc(r.notes)}</small>`:""}<nav class="edition-actions" aria-label="Available editions">${matches.map((b,i)=>`<a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Volume '+(i+1):b.partialReason?'Read available text':'Read book'} <span aria-hidden="true">→</span></a>`).join('')}</nav>`:`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
+ const art=bookArt(matches[0]);
+ return `<section class="book-shelf-row ${art?'book-with-art':''}">${art?`<img class="book-jacket" src="${esc(asset(art))}" alt="" width="62" height="88" loading="lazy">`:'<div class="book-spine" aria-hidden="true"></div>'}<div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
+ ${ready?matches.map((b,i)=>`<div class="shelf-edition"><nav class="edition-actions" aria-label="Available edition"><a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Read volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>${b.partialReason?'<small class="variant-tag">Alternate or incomplete copy</small>':''}</nav>${downloadButtons(b)}${b.partialReason?`<details><summary>Edition note</summary><small>${esc(b.partialReason)}</small></details>`:''}</div>`).join(''):`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
 }
 const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='all'?'':'/'+scope);
-const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-'));
+const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-').replace(/[\u00ad\u200b]/g,'').replace(/ﬁ/g,'fi').replace(/ﬂ/g,'fl'));
 const readable=(b:Edition,p:number,raw:string)=>corrections[b.id]?.[p]||raw;
 const searchText=(raw:string)=>raw.replace(/([a-z]{2})-\s*\n\s*([a-z])/g,'$1$2').replace(/\s+/g,' ').trim();
-const searchCache=new Map<string,{text:string;flat:string}[]>();
-function bookSearchPages(b:Edition,pages:string[]){
- if(!searchCache.has(b.id))searchCache.set(b.id,pages.map((raw,i)=>{
-  const flat=searchText(readable(b,i+1,raw));return {text:comparable(flat),flat};
- }));
- return searchCache.get(b.id)!;
-}
 const scoped=[['all','Everything'],['reference','Reference cards'],['books','Book titles'],['text','In the books']];
 async function search(q:string,requestedScope='all'){
  const needle=comparable(q);if(!needle){location.hash='catalog';return;}
@@ -92,29 +115,39 @@ async function search(q:string,requestedScope='all'){
  const books=scope==='all'||scope==='books'?data.rows.filter(r=>comparable([r.requested_author,r.requested_title,r.requested_year,...editions.filter(b=>b.row===r.id).map(b=>b.title)].join(' ')).includes(needle)):[];
  const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.reference?.meaning,t.botanical?.name,t.botanical?.latin].filter(Boolean).join(' ')).includes(needle)):[];
  show('Search the Archive','',`<p role="status">Looking up ${esc(q)}…</p>`);
- const results=scope==='all'||scope==='text'?await Promise.allSettled(editions.map(async b=>({b,pages:await getPages(b)}))):[];
- if(location.hash!==current)return;
- const groups=results.flatMap(s=>{
-  if(s.status!=='fulfilled')return [];
-  const {b,pages}=s.value;
-  const hits=bookSearchPages(b,pages).flatMap(({text,flat},i)=>{
-   const pos=text.indexOf(needle);
+ function searchVolume(b:Edition,pages:string[]){
+  return pages.flatMap((raw,i)=>{
+   const edited=corrections[b.id]?.[i+1];
+   let flat=searchText(edited||raw), text=comparable(flat),pos=text.indexOf(needle);
+   if(pos<0&&edited){flat=searchText(raw);text=comparable(flat);pos=text.indexOf(needle);}
    if(pos<0)return [];
-   let line=flat; if(text.length!==flat.length) line=text;
+   const line=text.length!==flat.length?text:flat;
    return [{page:i+1,snippet:(pos>68?'…':'')+line.slice(Math.max(pos-68,0),pos+needle.length+112)+(line.length>pos+needle.length+112?'…':'')}];
   });
-  return hits.length?[{b,hits}]:[];
- });
+ }
+ const groups:{b:Edition;hits:ReturnType<typeof searchVolume>}[]=[];
+ let failed=0;
+ if(scope==='all'||scope==='text'){
+  for(let i=0;i<editions.length;i+=4){
+   const batch=await Promise.all(editions.slice(i,i+4).map(async b=>{
+    try {return {b,hits:searchVolume(b,await (loaded.get(b.id)||fetchPages(b)))};}catch{return null;}
+   }));
+   if(location.hash!==current)return;
+   for(const result of batch){if(!result)failed++;else if(result.hits.length)groups.push(result);}
+   const el=$('#view [role="status"]');if(el)el.textContent='Searched '+Math.min(i+4,editions.length)+' of '+editions.length+' volumes…';
+  }
+ }
  const total=groups.reduce((sum,g)=>sum+g.hits.length,0);
  const listHTML=(g:typeof groups[number],from:number,to:number)=>g.hits.slice(from,to).map(h=>`<li><a href="${readLink(g.b.id,h.page,q)}">Page ${h.page}</a><p>${textMarkup(h.snippet,q)}</p></li>`).join('');
  const tabs=`<nav class="reference-tabs" aria-label="Search filters">${scoped.map(([v,label])=>`<a href="${seek(q,v)}"${scope===v?' aria-current="page"':''}>${label}</a>`).join('')}</nav>`;
  show('Search the Archive','',`
- <form class="archive-query" id="results-search" role="search"><input type="search" aria-label="Search terms" value="${esc(q)}"><button>Search</button></form>${tabs}
+ <p id="download-status" class="sr" role="status"></p><form class="archive-query" id="results-search" role="search"><input type="search" aria-label="Search terms" value="${esc(q)}"><button>Search</button></form>${tabs}
+ ${scope==='text'?'<p class="shelf-count">Searches the available transcription of every volume, not just indexed headings. Exact text in historical scans can differ.</p>':''}
  ${articles.length?`<section class="search-part"><h2>Reference cards <small>${articles.length}</small></h2><div class="reference-grid">${articles.map(topicSummary).join('')}</div></section>`:''}
  ${books.length?`<section class="search-part"><h2>Books <small>${books.length}</small></h2><div class="book-shelf">${books.map(row).join('')}</div></section>`:''}
  ${total?`<section class="search-part"><h2>In the books <small>${total} matching pages</small></h2>${groups.map(g=>`<section class="passage-group"><h3>${esc(g.b.title)} <small>${g.hits.length}</small></h3><ul class="passage-hits">${listHTML(g,0,scope==='text'?8:3)}</ul>${g.hits.length>(scope==='text'?8:3)?`<details data-more="${esc(g.b.id)}"><summary>More from this book</summary><ul class="passage-hits"></ul><button class="more-matches" type="button">More results</button></details>`:''}</section>`).join('')}</section>`:''}
  ${!articles.length&&!books.length&&!total?'<p class="empty">No matches. Try another spelling or a shorter phrase.</p>':''}
- ${results.some(x=>x.status==='rejected')?'<p>Some books could not load. Only the books that loaded are shown.</p>':''}`);
+ ${failed?'<p>Some books could not load. Only the books that loaded are shown.</p>':''}`);
  const form=$<HTMLFormElement>('#results-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),scope);};
  document.querySelectorAll<HTMLDetailsElement>('[data-more]').forEach(el=>{
   const g=groups.find(x=>x.b.id===el.dataset.more)!;let from=scope==='text'?8:3;const target=el.querySelector('ul')!,more=el.querySelector('button')!;
@@ -123,33 +156,72 @@ async function search(q:string,requestedScope='all'){
  });
  $('#view').focus({preventScroll:true});
 }
-function catalog(mode='catalog'){
- if(mode==='az'){category('all',true);return;}
+function catalog(mode='catalog',shelfID=''){
+ if(mode==='az'){category('all',true,shelfID);return;}
  const sort=(a:Row,b:Row)=>mode==='timeline'?(Number(a.requested_year.slice(0,4))||9999)-(Number(b.requested_year.slice(0,4))||9999)||a.requested_title.localeCompare(b.requested_title):a.requested_title.localeCompare(b.requested_title);
  const rows=[...data.rows].sort(sort);
- const available=rows.filter(r=>editions.some(b=>b.row===r.id&&!b.partialReason));
- const incomplete=rows.filter(r=>editions.some(b=>b.row===r.id)&&!available.includes(r));
- const pending=rows.filter(r=>!editions.some(b=>b.row===r.id));
- show(mode==='timeline'?'Publication timeline':'The Original Library',mode==='timeline'?'The archive organized by publication date.':'Search and read original books here, without leaving the Archive.',`
+ const section=libraryShelves.find(s=>s.id===shelfID);
+ const entries=section?rows.filter(r=>(section.rows as readonly string[]).includes(r.id.slice(2))):rows;
+ const byDecade=Object.entries(entries.reduce<Record<string,Row[]>>((a,r)=>{const yy=parseInt(r.requested_year,10);(a[Number.isFinite(yy)?Math.floor(yy/10)*10+'s':'Other dates']??=[]).push(r);return a;},{}));
+ const libraryIndex=`<div class="shelf-hero"><span>The stacks</span><strong>${rows.length} titles</strong><p>Choose a room, pull a book off the shelf.</p></div>
+ <div class="archive-room-grid">${libraryShelves.map((s,i)=>{const books=rows.filter(r=>(s.rows as readonly string[]).includes(r.id.slice(2)));const image={household:'conditions',herbarium:'botanicals',dispensary:'preparations',clinical:'physicians',schools:'schools',domestic:'nutrition',anatomical:'anatomy'}[s.id];const art='assets/shelves/'+image+'.webp';return `<a class="archive-room" href="#catalog/${s.id}">${art?`<img src="${esc(asset(art))}" alt="" width="80" height="104" loading="lazy">`:''}<div><small>ROOM ${String(i+1).padStart(2,'0')} · ${books.length} titles</small><h2>${esc(s.name)}</h2><p>${esc(s.summary)}</p></div><span aria-hidden="true">→</span></a>`;}).join('')}</div>`;
+ show(mode==='timeline'?'Publication timeline':section?section.name:'The Original Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Read here or take a copy with you in EPUB or plain text.',`
+ ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':''}
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
- <h2 class="shelf-heading">Ready to read <small>${available.length} titles</small></h2>
- <div class="book-shelf">${available.map(row).join('')}</div>
- ${incomplete.length?`<h2 class="shelf-heading">Other editions and incomplete copies <small>${incomplete.length} titles</small></h2><div class="book-shelf">${incomplete.map(row).join('')}</div>`:""}
- ${pending.length?`<details class="books-pending"><summary>Full book list · ${pending.length} titles not yet available</summary><div class="book-shelf">${pending.map(row).join('')}</div></details>`:""}`);
- const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),'books');};
+ <p id="download-status" class="sr" role="status"></p>
+ ${mode==='timeline'?byDecade.map(([decade,list])=>`<h2 class="shelf-heading">${esc(decade)}</h2><div class="book-shelf">${list.map(row).join('')}</div>`).join(''):section?`<p class="shelf-count">${entries.length} titles · Author and year on every book</p><div class="book-shelf">${entries.map(row).join('')}</div>`:libraryIndex}`);
+ const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();const q=form.querySelector('input')!.value.trim();if(q)location.hash=seek(q,'books');};
 }
-const referenceSections=[['all','All cards'],['conditions','Symptoms & conditions'],['botanicals','Botanical Library'],['anatomy','Human Anatomy'],['preparations','Preparations'],['physicians','Physicians'],['nutrition','Food & nutrition']];
+const referenceSections=[['all','Departments'],['conditions','Symptoms & Conditions'],['botanicals','Botanical Library'],['anatomy','Human Anatomy'],['preparations','Preparations'],['physicians','Physicians & Books'],['nutrition','Food & Nutrition']];
 const topicKind=(t:Topic)=>t.reference?.kind||(t.botanical?'Botanical plate':t.category==='botanicals'?'Botanical notes':'Reading notes');
-function topicSummary(t:Topic){return `<article class="reference-card"><a href="#entry/${esc(t.id)}">${t.botanical?`<img loading="lazy" src="${esc(asset(t.botanical.art))}" alt="">`:''}<div><small>${esc(topicKind(t))}</small><h2>${esc(t.botanical?.name||t.title)}</h2><p>${esc(t.reference?.meaning||t.summary)}</p></div><span class="card-arrow" aria-hidden="true">→</span></a></article>`;}
-function category(key:string,az=false){
- const tag=referenceSections.find(v=>v[0]===key); if(!tag){key='all';}
- const articles=(key==='all'?topics:topics.filter(t=>t.category===key)).slice().sort((a,b)=>az?a.title.localeCompare(b.title):Number(!!(b.reference||b.botanical))-Number(!!(a.reference||a.botanical)));
- const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':tag?.[1]||'The Encyclopedia';
- const sectionTabs=`<nav class="reference-tabs" aria-label="Reference sections">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a></nav>`;
- const intro:Record<string,string>={conditions:'Look up the terms used to describe symptoms and illnesses in the original books.',botanicals:'Identify the plants in the old books and follow their entries back to the original pages.',anatomy:'Browse by organ system, with historical illustrations and original descriptions.',preparations:'Learn what the old dispensatories meant by their preparation terms.'};
- const groups=az?Object.entries(articles.reduce<Record<string,Topic[]>>((obj,t)=>{(obj[t.title.charAt(0).toUpperCase()]??=[]).push(t);return obj;},{})).map(([letter,ts])=>`<h2 class="shelf-heading">${esc(letter)}</h2><div class="reference-grid">${ts.map(topicSummary).join('')}</div>`).join(''):`<div class="reference-grid">${articles.map(topicSummary).join('')}</div>`;
- show(title,intro[key]||'Symptoms, plants, anatomy, and preparations, all connected to the books.',`<form id="reference-search" class="archive-query" role="search"><input type="search" aria-label="Search reference cards" placeholder="Search symptoms, plant names, or anatomy"><button>Search cards</button></form>${sectionTabs}${groups}${articles.length?'':'<p class="empty">No entries have been added to this section yet.</p>'}`);
- const form=$<HTMLFormElement>('#reference-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),'reference');};
+function topicSummary(t:Topic){
+ const art=t.botanical?.art||(t.plate?bookOf(t.plate.book)?.scans[t.plate.page]:null);
+ return `<article class="reference-card ${art?'reference-illustrated':''}"><a href="#entry/${esc(t.id)}">${art?`<img loading="lazy" src="${esc(asset(art))}" alt="">`:''}<div><small>${esc(topicKind(t))}</small><h2>${esc(t.botanical?.name||t.title)}</h2><p>${esc(t.reference?.meaning||t.summary)}</p></div><span class="card-arrow" aria-hidden="true">→</span></a></article>`;
+}
+const referenceDescriptions:Record<string,string>={
+ conditions:'The historical names for symptoms and illnesses, with the pages that describe them.',
+ botanicals:'Illustrated plant identification, names used by different authors, and source accounts.',
+ anatomy:'An illustrated atlas organized by body system.',
+ preparations:'The vocabulary of old dispensatories, apothecaries, and their collections.',
+ physicians:'The people, editions, and threads connecting the books.',
+ nutrition:'Historical cookery, nourishment, and household habits.'
+};
+const referenceVisuals:Record<string,string>={conditions:'assets/shelves/conditions.webp',botanicals:'assets/shelves/botanicals.webp',anatomy:'assets/shelves/anatomy.webp',preparations:'assets/shelves/preparations.webp',physicians:'assets/shelves/physicians.webp',nutrition:'assets/shelves/nutrition.webp'};
+function category(key:string,az=false,letter='',pageArg=''){
+ if(!referenceSections.some(x=>x[0]===key))key='all';
+ letter=/^[A-Z]$/.test(letter)?letter:'';
+ const initial=(t:Topic)=>normalize(t.botanical?.name||t.title).charAt(0).toUpperCase();
+ const articles=(key==='all'?topics:topics.filter(t=>t.category===key)).slice().sort((a,b)=>(a.botanical?.name||a.title).localeCompare(b.botanical?.name||b.title));
+ const bookView=key==='all'&&!az;
+ const letters=new Set(articles.map(initial));
+ const filtered=letter?articles.filter(t=>initial(t)===letter):articles;
+ const pageSize=18,last=Math.max(1,Math.ceil(filtered.length/pageSize)),page=Math.min(last,Math.max(1,parseInt(pageArg,10)||1));
+ const currentList=(l:string,p=1)=>az?`#az/${l||'all'}/${p}`:`#category/${key}/${l||'all'}/${p}`;
+ const list=filtered.slice((page-1)*pageSize,page*pageSize);
+ const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
+ const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a></nav>`;
+ const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a></div>`;
+ const alphabet=`<nav class="index-alphabet" aria-label="Filter by first letter"><a href="${currentList('')}"${!letter?' aria-current="page"':''}>All</a>${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>letters.has(l)?`<a href="${currentList(l)}"${l===letter?' aria-current="page"':''}>${l}</a>`:`<span>${l}</span>`).join('')}</nav>`;
+ const numbers=[...new Set([1,page-2,page-1,page,page+1,page+2,last])].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
+ const pages=last>1?`<nav class="index-pagination" aria-label="Result pages">${page>1?`<a href="${currentList(letter,page-1)}">‹ Previous</a>`:''}${numbers.map((n,i)=>`${i&&n-numbers[i-1]>1?'<span>…</span>':''}<a href="${currentList(letter,n)}"${page===n?' aria-current="page"':''}>${n}</a>`).join('')}${page<last?`<a href="${currentList(letter,page+1)}">Next ›</a>`:''}</nav>`:'';
+ show(title,bookView?'Browse by subject or go straight to an entry.':referenceDescriptions[key]||'Browse the Archive’s cards alphabetically.',`<form id="reference-search" class="archive-query" role="search"><input type="search" aria-label="Search reference cards and books" placeholder="Find a term, plant, or passage"><button name="scope" value="reference">Cards</button><button name="scope" value="text">Book text</button></form>${sectionTabs}${bookView?dept:alphabet+`<p class="shelf-count">${filtered.length?((page-1)*pageSize+1)+'–'+Math.min(page*pageSize,filtered.length)+' of ':''}${filtered.length} entries</p><div class="reference-grid">${list.map(topicSummary).join('')}</div>${!list.length?'<p>No entries for this letter.</p>':''}`+pages}`);
+ const form=$<HTMLFormElement>('#reference-search');form.onsubmit=e=>{e.preventDefault();const q=form.querySelector('input')!.value.trim();if(q)location.hash=seek(q,(e.submitter as HTMLButtonElement|null)?.value||'reference');};
+}
+function sourceIndex(filter=''){
+ const books=editions.slice().sort((a,b)=>a.title.localeCompare(b.title)||a.year-b.year);
+ const items=books.flatMap(b=>{
+  const contents=(readingIndex[b.id]?.contents||b.contents||[]).filter(c=>c.page>0&&c.page<=b.pages);
+  const q=comparable(filter);
+  const matches=!q||comparable(b.title+' '+b.author).includes(q)?contents:contents.filter(c=>comparable(c.label).includes(q));
+  return matches.length?[{b,contents:matches}]:[];
+ });
+ const count=items.reduce((n,item)=>n+item.contents.length,0);
+ show('Book Contents Index','Jump to an indexed chapter, illustration, or named section. To find words inside a page, use full-book search.',`
+ <a class="stack-back" href="#category/all">‹ Encyclopedia departments</a>
+ <form id="source-index-filter" class="archive-query" role="search"><input type="search" value="${esc(filter)}" placeholder="Find a book, author, or section heading" aria-label="Filter book contents"><button>Find heading</button></form>
+ <p class="shelf-count">${count} headings in ${items.length} volumes</p>
+ <div class="source-index">${items.map(({b,contents})=>`<details ${filter?'open':''}><summary><strong>${esc(b.renditionLabel?b.title+' · '+b.renditionLabel:b.title)}</strong><small>${esc(b.author)} · ${esc(b.yearLabel||String(b.year))} · ${contents.length} headings</small></summary><ul class="book-toc">${contents.map(c=>`<li><a href="${readLink(b.id,c.page)}"><span>${esc(c.label)}</span><span>Page ${c.page}</span></a></li>`).join('')}</ul></details>`).join('')}</div>`);
+ const form=$<HTMLFormElement>('#source-index-filter');form.onsubmit=e=>{e.preventDefault();location.hash='#source-index/'+encodeURIComponent(form.querySelector('input')!.value.trim());};
 }
 function botanicalEntry(t:Topic){
  const b=t.botanical!;
@@ -177,6 +249,7 @@ function referenceEntry(t:Topic){
  const related=(r.related||[]).map(x=>topics.find(k=>k.id===x)).filter((x):x is Topic=>!!x);
  show(t.title,'',`<div class="botanical">
   <div class="botanical-name"><span>${esc(r.kind)}</span><a href="#category/${esc(t.category)}">${esc(referenceSections.find(c=>c[0]===t.category)?.[1]||'Encyclopedia')}</a></div>
+  ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
   <div class="${picture?'botanical-spread':'reference-spread'}">
   ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book illustration</figcaption></figure>`:''}
   <div class="botanical-matter"><section><h2>What it means</h2><p>${esc(r.meaning)}</p></section><section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section></div>
@@ -190,7 +263,7 @@ function entry(id:string){
  if(t.botanical){botanicalEntry(t);return;}
  if(t.reference){referenceEntry(t);return;}
  const plate=t.plate, picture=plate&&bookOf(plate.book)?.scans[plate.page];
- show(t.title,t.summary,`${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Page ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
+ show(t.title,t.summary,`${t.category==='anatomy'?anatomyReferencePlate(t.id):''}${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Page ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
 }
 function textMarkup(t:string,q:string){
  if(!q)return esc(t);
@@ -245,6 +318,7 @@ async function reader(n:number,q='',id=pilotID){
   <div class="reader-menu-row"><form id="jump-form"><label for="page-number">Go to page</label><input id="page-number" type="number" min="1" max="${pages.length}" inputmode="numeric" value="${p}"><button type="submit">Go</button></form>
   <button id="bookmark" aria-pressed="${!!bookmark()}">${bookmark()?'Bookmarked':'Bookmark'}</button></div>
   ${contents.length?`<section><h2>In this book</h2><ul class="book-toc">${contents.map(c=>`<li><a href="${go(c.page)}"${c.label===chapter?' aria-current="location"':''}><span>${esc(c.label)}</span><span>${c.page}</span></a></li>`).join('')}</ul></section>`:''}
+  <section><h2>Take this book with you</h2>${downloadButtons(book)}</section>
   ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.renditionLabel||b.title)}</a></li>`).join('')}</ul></section>`:''}
   <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} ${book.pageBasis?esc(book.pageBasis):'Page numbers here follow the digital edition.'} ${book.transcriptionSource?'Read from the credited transcription.':'Some transcriptions still contain errors.'}</p><div class="reader-menu-row">
    <a href="${go(book.titlePage)}">${esc(book.titleLabel||"Title page")}</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
@@ -252,7 +326,7 @@ async function reader(n:number,q='',id=pilotID){
    <button id="choose-pdf">Load a local copy</button><input id="pdf-file" type="file" accept="application/pdf,.pdf" hidden>
   </div><a href="${esc(book.source)}" target="_blank" rel="noopener noreferrer">Digitization record</a>${book.catalogRecord?` · <a href="${esc(book.catalogRecord)}" target="_blank" rel="noopener noreferrer">Catalog record</a>`:""}${book.transcriptionSource?` · <a href="${esc(book.transcriptionSource)}" target="_blank" rel="noopener noreferrer">Transcription source</a>`:""}</details>
  </div>
- <p class="sr" id="reader-status" role="status"></p>
+ <p class="sr" id="reader-status" role="status"></p><p class="sr" id="download-status" role="status"></p>
  <section class="book-page" id="reading" aria-label="Book page">
   ${screen==='scan'?`<div class="page-image-tools"><a href="${go(p)}">‹ Read text</a><button aria-label="Zoom out" id="scan-smaller">−</button><button aria-label="Zoom in" id="scan-larger">+</button></div><div id="scan-area"></div>`:`
    ${chapter?`<p class="book-section-name">${esc(chapter)}</p>`:''}
@@ -308,12 +382,14 @@ function route(){
  const decode=(value:string)=>{try{return decodeURIComponent(value||'')}catch{return ''}};
  if(!section||section==='home'){ $('#landing').hidden=false;$('#view').hidden=true;window.scrollTo(0,0);return; }
  if(section==='search')search(decode(arg),arg2);
- else if(section==='catalog'||section==='timeline'||section==='az')catalog(section);
+ else if(section==='catalog'||section==='timeline')catalog(section,arg);
+ else if(section==='az')category('all',true,arg,arg2);
+ else if(section==='source-index')sourceIndex(decode(arg));
  else if(section==='category'&&arg==='anatomy'){
  show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
  $('#view').querySelector('article')?.classList.add('paper-anatomy');
  }
- else if(section==='category')category(arg);
+ else if(section==='category')category(arg,false,arg2,arg3);
  else if(section==='read'){screen=arg3==='scan'?'scan':'text';reader(Number(arg),decode(arg2));}
  else if(section==='book'){screen=mode==='scan'?'scan':'text';reader(Number(arg2),decode(arg3),arg);}
  else if(section==='entry')entry(arg);

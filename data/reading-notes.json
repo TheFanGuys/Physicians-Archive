@@ -6236,5 +6236,856 @@
         "locke-lecture-to-book"
       ]
     }
+  },
+  {
+    "id": "jack-in-the-pulpit",
+    "category": "botanicals",
+    "title": "Jack-in-the-pulpit (dragon root)",
+    "summary": "Bigelow describes the plant in damp, shady woods. Its leaf stalks carry three leaflets, while a separate stalk bears the curved hood (spathe). The upright structure beneath it is the spadix, which bears the small flowers. Plate IV shows the hood and dissects several structures below it. “Dragon root” is the book’s common name, not a name for a culinary ingredient.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 47,
+        "label": "Opening of the dragon root entry"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 49,
+        "label": "Description of spathe and leaves"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Bigelow’s dragon root has a hood wrapped around a club-shaped flower stalk.",
+      "aliases": [
+        "Arum triphyllum",
+        "Arisaema triphyllum",
+        "Indian turnip",
+        "three-leaved arum",
+        "spathe",
+        "spadix"
+      ],
+      "related": [
+        "skunk-cabbage",
+        "bigelow-index"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 48,
+      "label": "Plate IV · Arum triphyllum"
+    }
+  },
+  {
+    "id": "bearberry",
+    "category": "botanicals",
+    "title": "Bearberry",
+    "summary": "Bigelow placed bearberry in Arbutus, the name printed on this plate. He describes established stems rooting as they trail and young shoots turning upward. The leaves are leathery, widest toward the tip, and not toothed. He compares the historical Arbutus group with Vaccinium by the position of the fruit relative to the calyx. Compare this plant’s low growth with the upright evergreen shrub in the pipsissewa card.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 63,
+        "label": "Range and early name"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 65,
+        "label": "Trailing stems and evergreen leaves"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Bearberry is a trailing evergreen, not a tall relative of blueberries.",
+      "aliases": [
+        "Arbutus uva ursi",
+        "Arctostaphylos uva-ursi",
+        "kinnikinnick",
+        "bear's grape"
+      ],
+      "related": [
+        "bigelow-winter-green",
+        "eastern-teaberry"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 64,
+      "label": "Plate VI · Arbutus uva ursi"
+    }
+  },
+  {
+    "id": "mountain-laurel",
+    "category": "botanicals",
+    "title": "Mountain laurel",
+    "summary": "The genus name commemorates Peter Kalm, the Swedish botanist who traveled in North America in 1748–49. Bigelow describes the pockets around the flower face and the bent stamens that fit into them. As a flower matures, the anthers spring free of their pockets. The color plate shows the clustered pale flowers as well as enlarged details. Mountain laurel is not the spice known as bay laurel.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 136,
+        "label": "Kalm and the mountain laurel"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 138,
+        "label": "Anther pockets and release"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "The flowers have ten small pockets that briefly hold the ends of the stamens.",
+      "aliases": [
+        "Kalmia latifolia",
+        "calico bush",
+        "spoonwood",
+        "Peter Kalm",
+        "anthers"
+      ],
+      "related": [
+        "great-rhododendron",
+        "bigelow-from-field-to-plate"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 135,
+      "label": "Plate XIII · Kalmia latifolia"
+    }
+  },
+  {
+    "id": "canada-wild-ginger",
+    "category": "botanicals",
+    "title": "Canada wild ginger",
+    "summary": "Bigelow explains that the pair of leaves can look like the whole plant. Between their stalks a small flower rests on the ground or beneath leaf litter. The plate lifts the plant out of that setting so the flower and branching underground stem can be seen together. “Wild ginger” here means Asarum, not the culinary ginger shown in Thornton’s herbal.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 154,
+        "label": "Names and woodland habit"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 155,
+        "label": "Position of the flower"
+      },
+      {
+        "book": "thornton-1810-incomplete",
+        "page": 19,
+        "label": "Thornton’s culinary ginger illustration"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Two broad leaves hide a flower that sits almost at soil level.",
+      "aliases": [
+        "Asarum canadense",
+        "Canada snakeroot",
+        "Canadian wild ginger"
+      ],
+      "related": [
+        "thornton-index-and-engravers",
+        "virginia-snakeroot"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 153,
+      "label": "Plate XV · Asarum canadense"
+    }
+  },
+  {
+    "id": "sweet-goldenrod",
+    "category": "botanicals",
+    "title": "Sweet-scented goldenrod",
+    "summary": "A yellow goldenrod head contains several individual flowers. The plate key distinguishes the outer ray floret from a central disc floret. Bigelow describes the stem as nearly smooth, the leaves as narrow and dotted, and the flower-bearing branches as one-sided. He also cautions that other authors had published different plants under the same Latin name, an early example of why an illustration and description matter together.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 198,
+        "label": "Leaves and branching structure"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 199,
+        "label": "Scent and disagreement over names"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 201,
+        "label": "Plate key"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Bigelow used both the leaf’s translucent dots and its scent to distinguish this goldenrod.",
+      "aliases": [
+        "Solidago odora",
+        "anise-scented goldenrod",
+        "ray floret",
+        "disc floret"
+      ],
+      "related": [
+        "bigelow-index",
+        "buckbean-plate"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 196,
+      "label": "Plate XX · Solidago odora"
+    }
+  },
+  {
+    "id": "butterfly-weed",
+    "category": "botanicals",
+    "title": "Butterfly weed",
+    "summary": "Bigelow depicts a hairy milkweed with alternate, lance-shaped leaves. The enlarged figures show a flower’s hood-like parts and its central structure. The text explains how pollen is carried in packets joined in pairs rather than scattered as loose grains. The historical common name “pleurisy root” records a use associated with the plant, not a diagnosis or recommendation.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 62,
+        "label": "Opening of butterfly weed entry"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 63,
+        "label": "Leaf arrangement and floral structure"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 64,
+        "label": "Paired pollen masses"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "The intricate flowers are easier to understand in the magnified drawings at the foot of the plate.",
+      "aliases": [
+        "Asclepias tuberosa",
+        "butterfly milkweed",
+        "pleurisy root",
+        "pollinia",
+        "staminal crown"
+      ],
+      "related": [
+        "pleurisy",
+        "sweet-goldenrod"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 61,
+      "label": "Plate XXVI · Asclepias tuberosa"
+    }
+  },
+  {
+    "id": "american-senna",
+    "category": "botanicals",
+    "title": "American senna and its leaf gland",
+    "summary": "This tall plant was recorded by Bigelow from rich soils near water. Each leaf has rows of opposite leaflets; the description points out the raised gland near the base of the common stalk. Plate XXXIX pictures yellow flowers and a separate long pod. This is Bigelow’s American species, not an interchangeable name for every plant sold as senna.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 179,
+        "label": "Habitat and name"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 181,
+        "label": "Leaflets and the petiole gland"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "A small gland at the base of the leaf stalk is one clue in Bigelow’s description.",
+      "aliases": [
+        "Cassia marilandica",
+        "Senna marilandica",
+        "wild senna",
+        "gland"
+      ],
+      "related": [
+        "plant-part-in-reference-books",
+        "bigelow-index"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 180,
+      "label": "Plate XXXIX · Cassia marilandica"
+    }
+  },
+  {
+    "id": "common-gillenia",
+    "category": "botanicals",
+    "title": "Common gillenia",
+    "summary": "Bigelow describes narrow, toothed leaflets in groups of three, nodding blooms, and five narrow white petals sometimes tinged reddish on the outer edges. He also corrects other descriptions that counted one capsule where he observed five. The plate shows the slender petals at full scale and separates details at the bottom, allowing the naming argument to be checked against the illustration.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 9,
+        "label": "Opening argument on genera"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 11,
+        "label": "Leaflets and distinction from Spiraea"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 12,
+        "label": "Flower and capsule details"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Bigelow separated gillenia from the spireas by its flower and capsule structure.",
+      "aliases": [
+        "Gillenia trifoliata",
+        "Bowman’s root",
+        "Bowmans root",
+        "Indian physic",
+        "Spiraea trifoliata"
+      ],
+      "related": [
+        "bigelow-from-field-to-plate",
+        "bitter-polygala"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 8,
+      "label": "Plate XLI · Gillenia trifoliata"
+    }
+  },
+  {
+    "id": "great-rhododendron",
+    "category": "botanicals",
+    "title": "Great rhododendron (American rosebay)",
+    "summary": "Bigelow evokes dense stands along streams and ravines and describes leathery, evergreen leaves gathered toward the ends of the branches. Before the flower cluster opens it looks like a large cone, with individual flower buds covered by protective bracts. Compare the unopened bud and mature cluster in Plate LI. The book’s common name “American rose bay” does not mean this is a rose or a culinary bay.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 107,
+        "label": "Opening landscape description"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 108,
+        "label": "Ravines and thickets"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 109,
+        "label": "Leaves and compound bud"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "An evergreen thicket shrub with clustered leaves and a large compound flower bud.",
+      "aliases": [
+        "Rhododendron maximum",
+        "American rosebay",
+        "rosebay rhododendron"
+      ],
+      "related": [
+        "mountain-laurel",
+        "bigelow-index"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 106,
+      "label": "Plate LI · Rhododendron maximum"
+    }
+  },
+  {
+    "id": "bitter-polygala",
+    "category": "botanicals",
+    "title": "Bitter polygala",
+    "summary": "Bigelow describes upper flower clusters and basal shoots with reduced flowers which can also set fruit. Plate LIV makes the basal shoots easy to locate: they extend to either side near the root. He compared the appearance of seeds produced by the two kinds of flower, but wrote that comparing their ability to grow would require a further test.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 138,
+        "label": "Observation of flowers near ground level"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 139,
+        "label": "Question about seed growth"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 140,
+        "label": "Close description of flowers and capsules"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "The plate shows conspicuous upper flowers and much smaller flowering shoots along the ground.",
+      "aliases": [
+        "Polygala rubella",
+        "ground flowers",
+        "fruiting shoots"
+      ],
+      "related": [
+        "seneca-snakeroot",
+        "common-gillenia"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 137,
+      "label": "Plate LIV · Polygala rubella"
+    }
+  },
+  {
+    "id": "yellow-trout-lily",
+    "category": "botanicals",
+    "title": "Yellow trout lily",
+    "summary": "The yellow flower in the plate nods over two long leaves. Bigelow compares this North American species with the Eurasian Erythronium once considered the same plant. In his account, the flower segments bend back on clear days and draw together at night or in cloudy weather. The plate also shows the underground parts separately rather than placing them at the same scale as the entire plant.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 164,
+        "label": "American and Eurasian names"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 165,
+        "label": "Lily comparisons"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 166,
+        "label": "Opening and closing of the flower"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "Despite its old “violet” nickname, Bigelow describes it with lilies and tulips.",
+      "aliases": [
+        "Erythronium americanum",
+        "common erythronium",
+        "dog’s-tooth violet",
+        "dogtooth violet"
+      ],
+      "related": [
+        "common-gillenia",
+        "bigelow-index"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 163,
+      "label": "Plate LVIII · Erythronium americanum"
+    }
+  },
+  {
+    "id": "common-hop",
+    "category": "botanicals",
+    "title": "Common hop and the hop cone",
+    "summary": "Bigelow describes separate fertile and barren flowers in his description of the hop vine. The fertile flower scales enlarge and persist to form the cone-like strobile. With the full plate and the close views below, you can trace this difference without relying on the old terms “male hop” and “female hop” alone.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 178,
+        "label": "Historical range and names"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 179,
+        "label": "Two kinds of flower"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 180,
+        "label": "Formation of the strobile"
+      }
+    ],
+    "reference": {
+      "kind": "Plant identification",
+      "meaning": "The familiar cone is a group of overlapping scales, not a single flower.",
+      "aliases": [
+        "Humulus lupulus",
+        "hops",
+        "strobile",
+        "strobilus",
+        "hop vine"
+      ],
+      "related": [
+        "great-rhododendron",
+        "sweet-goldenrod"
+      ]
+    },
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 177,
+      "label": "Plate LX · Humulus lupulus"
+    }
+  },
+  {
+    "id": "apothecary-weight",
+    "category": "preparations",
+    "title": "Apothecary weight and fluid measure",
+    "summary": "King prints the apothecaries’ weight scale separately from fluid measure. An ounce expressed as weight is not interchangeable with a fluidounce, and the appendix even compares differing historical volume systems. The symbols are easily confused in machine transcription; use the original table when reading the historical notation. These tables explain the book’s units, not doses to reproduce.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1326,
+        "label": "Apothecaries’ weight table"
+      },
+      {
+        "book": "king-1854",
+        "page": 1327,
+        "label": "Apothecary and imperial measures"
+      }
+    ],
+    "reference": {
+      "kind": "Workshop vocabulary",
+      "meaning": "A drachm and a fluidrachm describe different kinds of measurement in the old books.",
+      "aliases": [
+        "grain",
+        "scruple",
+        "drachm",
+        "dram",
+        "minim",
+        "troy",
+        "avoirdupois",
+        "apothecary"
+      ],
+      "related": [
+        "scudder-office-pharmacy",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-cerates",
+    "category": "preparations",
+    "title": "Cerates and ointments",
+    "summary": "King organizes Cerata and Unguenta under separate headings. The distinction is about the physical form of the preparation: in his historical account the softer ointment spreads more readily than the firmer cerate. The paired Latin and English headings give two ways to locate these entries in the appendix and index.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1037,
+        "label": "Cerata heading"
+      },
+      {
+        "book": "king-1854",
+        "page": 1289,
+        "label": "Unguenta and the comparison with cerates"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation vocabulary",
+      "meaning": "In King’s pharmacy, a cerate is a firmer semisolid than an ointment.",
+      "aliases": [
+        "Cerata",
+        "Unguenta",
+        "salve",
+        "ointment"
+      ],
+      "related": [
+        "pharmacy-liniments",
+        "pharmacy-plasters"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-plasters",
+    "category": "preparations",
+    "title": "Apothecary plasters",
+    "summary": "King describes the pharmacy sense under Emplastra. These preparations were expected to soften for spreading and adhere at the body’s usual temperature. His description of rolls and sticks explains why period catalogues list “plaster” as a material sold by an apothecary, rather than necessarily the finished dressing or a rigid cast.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1042,
+        "label": "Emplastra and the physical form of plasters"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation vocabulary",
+      "meaning": "The historical plaster was a solid or firm adhesive external preparation.",
+      "aliases": [
+        "Emplastra",
+        "plaster",
+        "adhesive plaster"
+      ],
+      "related": [
+        "pharmacy-cerates",
+        "pharmacy-liniments"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-extracts",
+    "category": "preparations",
+    "title": "Extracts and the word menstruum",
+    "summary": "In King’s Extracta chapter the word “extract” refers to a concentrated preparation distinct from the starting infusion, tincture, or juice. He notes that materials called extracts can differ depending on the source and the liquid chosen. This is why the exact full name in a historic index matters more than the bare word “extract.”",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1054,
+        "label": "Extracta and definition of menstruum"
+      },
+      {
+        "book": "king-1854",
+        "page": 1378,
+        "label": "Index of extract names"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation vocabulary",
+      "meaning": "In a dispensatory, a menstruum is the liquid used to dissolve selected constituents.",
+      "aliases": [
+        "Extracta",
+        "menstruum",
+        "solvent",
+        "plant extract"
+      ],
+      "related": [
+        "tincture",
+        "pharmacy-digestion",
+        "percolation"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-liniments",
+    "category": "preparations",
+    "title": "Liniments",
+    "summary": "The historical chapter identifies a liniment by its consistency and intended external application. King describes it as thinner than an ointment and still liquid at body temperature. Reading his liniments, cerates, and plasters side by side shows how the dispensatory organized formats even when their ingredients varied.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1122,
+        "label": "Linimenta definition"
+      },
+      {
+        "book": "king-1854",
+        "page": 1289,
+        "label": "Ointment definition for comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation vocabulary",
+      "meaning": "King describes a liniment as a fluid external preparation distinct from an ointment.",
+      "aliases": [
+        "Linimenta",
+        "liniment",
+        "external rub"
+      ],
+      "related": [
+        "pharmacy-cerates",
+        "pharmacy-plasters"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-powders",
+    "category": "preparations",
+    "title": "Powders, trituration, and storage",
+    "summary": "King’s historical discussion links the small particles in a powder to the amount of material exposed to air and light. He describes stoppered bottles and light-blocking coatings as ways nineteenth-century druggists thought about storage. The section is useful for understanding why a historical writer distinguished a crude substance from its powdered form.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1209,
+        "label": "Pulveres and storage discussion"
+      }
+    ],
+    "reference": {
+      "kind": "Workshop vocabulary",
+      "meaning": "Pulveres identifies a prepared powder; trituration is the grinding or rubbing operation.",
+      "aliases": [
+        "Pulveres",
+        "trituration",
+        "pulverization",
+        "stoppered bottle"
+      ],
+      "related": [
+        "scudder-office-pharmacy",
+        "pharmacy-extracts"
+      ]
+    }
+  },
+  {
+    "id": "trall-starch-microscope",
+    "category": "nutrition",
+    "title": "Starch under a nineteenth-century microscope",
+    "summary": "The chapter lists sago, tapioca, arrowroot, and grain or potato starches before turning to the appearance of granules under magnification. The figure shows why food analysis belonged in a book that also offered household recipes. Trall uses the distinction between isolated starch and whole foods to advance his own dietary argument; the drawing is evidence of how he explained that argument.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 42,
+        "label": "Starch discussion and magnified figures"
+      },
+      {
+        "book": "trall-1854",
+        "page": 45,
+        "label": "Trall’s distinction between starch and whole foods"
+      }
+    ],
+    "reference": {
+      "kind": "Food history",
+      "meaning": "Trall’s cookbook pairs everyday starches with drawings of their microscopic forms.",
+      "aliases": [
+        "starch grains",
+        "tapioca",
+        "sago",
+        "corn starch",
+        "arrowroot",
+        "microscopic food illustration"
+      ],
+      "related": [
+        "trall-cookbook-guide",
+        "microscope-and-illustrations"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 42,
+      "label": "Trall’s starch discussion and illustration"
+    }
+  },
+  {
+    "id": "trall-ice-house",
+    "category": "nutrition",
+    "title": "The ice-house before household refrigeration",
+    "summary": "Trall’s illustration cuts through an ice-house to show the ice well, access, and drainage. His description treats meltwater and warm outside air as problems that the building itself had to solve. The figure explains why storage appears next to recipes in an 1854 cookbook; it is an artifact of food history, not present-day food preservation guidance.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 120,
+        "label": "Ice-house section drawing"
+      },
+      {
+        "book": "trall-1854",
+        "page": 121,
+        "label": "What the labeled parts were meant to do"
+      }
+    ],
+    "reference": {
+      "kind": "Food history",
+      "meaning": "A section drawing in Trall shows how stored ice cooled a separate food-storage space.",
+      "aliases": [
+        "ice well",
+        "ice house",
+        "food storage",
+        "refrigeration",
+        "figure 81"
+      ],
+      "related": [
+        "trall-drying-equipment",
+        "trall-fruit-table"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 120,
+      "label": "Figure 81 · plan of an ice-house"
+    }
+  },
+  {
+    "id": "trall-drying-equipment",
+    "category": "nutrition",
+    "title": "Drying equipment in Trall’s cookbook",
+    "summary": "The first figure presents a small apparatus with a heated surface and the material laid above it. Later Trall describes tall racks of sliding trays used by the North American Phalanx. The two examples show the scale of the nineteenth-century demand for foods that could be held year-round. Historical preservation passages are not modern processing instructions.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 114,
+        "label": "Small drying apparatus"
+      },
+      {
+        "book": "trall-1854",
+        "page": 116,
+        "label": "Reports of larger tray equipment"
+      }
+    ],
+    "reference": {
+      "kind": "Food history",
+      "meaning": "Trall discusses food drying on the scale of both a household and a commercial enterprise.",
+      "aliases": [
+        "vegetable dryer",
+        "drying trays",
+        "North American Phalanx",
+        "figure 80"
+      ],
+      "related": [
+        "trall-ice-house",
+        "trall-fruit-table"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 114,
+      "label": "Figure 80 · historical vegetable-drying apparatus"
+    }
+  },
+  {
+    "id": "trall-hominy-samp",
+    "category": "nutrition",
+    "title": "Hominy, samp, and hasty pudding",
+    "summary": "The 1854 cookbook describes white-corn hominy of several particle sizes and treats samp as the coarsest. Nearby he calls fine cornmeal mush “hasty pudding.” These are Trall’s regional and historical names: modern use of “hominy” often specifies a different milling or processing tradition. The neighboring headings show how the book sorted rough and fine grinds at the table.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 178,
+        "label": "Hominy, samp, and hasty pudding headings"
+      },
+      {
+        "book": "trall-1854",
+        "page": 180,
+        "label": "Hominy and other porridges"
+      }
+    ],
+    "reference": {
+      "kind": "Food history",
+      "meaning": "Trall distinguished these corn dishes by the coarseness of the ground grain.",
+      "aliases": [
+        "corn grits",
+        "white corn",
+        "maize",
+        "Indian meal",
+        "mush"
+      ],
+      "related": [
+        "trall-bread-kitchen",
+        "trall-starch-microscope"
+      ]
+    }
+  },
+  {
+    "id": "trall-maple-cane",
+    "category": "nutrition",
+    "title": "Maple sap, sugar cane, and the 1854 pantry",
+    "summary": "The text sets the American maple alongside sugar cane. The plant drawing identifies cane rather than maple; the surrounding prose goes on to discuss confectionery and refining. Read it as an example of how a household cookbook introduced food origins before it ever gave a recipe.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 40,
+        "label": "Sugar cane image and maple-sap discussion"
+      }
+    ],
+    "reference": {
+      "kind": "Food history",
+      "meaning": "Trall describes spring maple sap and cane as different sources of sugar.",
+      "aliases": [
+        "sugar maple",
+        "sugar cane",
+        "maple sugar",
+        "confectionery"
+      ],
+      "related": [
+        "trall-starch-microscope",
+        "trall-cookbook-guide"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 40,
+      "label": "Figure 11 · sugar cane"
+    }
   }
 ]

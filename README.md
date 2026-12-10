@@ -75,3 +75,10 @@ All 63 requested catalog rows now open text in the Archive. Of those, 52 are in 
 This batch includes the surviving pages of Thornton's 1810 herbal; Culpeper's 1826 Manchester edition (not the separate Taunton edition); the General and Special Therapeutics portion of Jones and Scudder's 1874 edition; the 1889 Goss; Ellingwood's 1905 fifth edition; Locke and Felter's 1895 Syllabus; Kneipp's 1896 English translation of My Will; and Purinton's 1906 printing. The scanned title and copyright leaves are available in the appropriate reader entries. Transcriptions are searchable, not fully proofread.
 
 To reproduce the batch with the original public-domain PDFs, matching DjVu OCR XML files, and Internet Archive metadata, run `python scripts/ingest_verified_readers.py <directory> data/verified-reading-batch-09.json`, `python scripts/merge_batch_09_notes.py`, and `sh scripts/build_pages.sh`.
+
+### Browsing and taking books offline
+
+- **Library** opens seven subject rooms. Each catalog title has one home; publication date remains available under **Timeline**.
+- Each readable volume has **Download EPUB** (an offline, reflowable book with page anchors and contents) and **Text**. Downloads are produced directly in the browser from the Archive's existing edition text, with source and edition information. Neither export is a scan or a substitute for a missing leaf.
+- The **Encyclopedia** opens to subject departments; the A–Z index supports letter filtering and pagination. **Book contents** searches the verified headings and opens the exact digital page.
+- **Book text** searches every available transcribed page across all volumes, independently of the cards and headings. It also searches the original transcription where a corrected page is supplied. Blank and illustration-only leaves remain in their original positions. An incomplete copy or imperfect OCR cannot supply text that is not available.
