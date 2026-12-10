@@ -8,7 +8,7 @@ known={'king-1858':len(base)}
 texts={'king-1858':base}
 for b in books:
  pack=[page for f in b['ocrParts'] for page in json.loads(gzip.decompress((d/f).read_bytes()))]
- assert len(pack)==b['pages'] and str(b['year']) in re.sub(r'\s+','',pack[b.get('datePage',b['titlePage'])-1])
+ assert len(pack)==b['pages'] and b.get('dateToken',str(b['year'])) in re.sub(r'[^A-Z0-9]','',pack[b.get('datePage',b['titlePage'])-1].upper())
  assert all((Path('docs')/x).exists() for x in b['scans'].values())
  assert len(b['sha256'])==64
  known[b['id']]=len(pack);texts[b['id']]=pack

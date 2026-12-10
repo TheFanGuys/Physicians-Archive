@@ -59,3 +59,11 @@ Six more requested titles are readable in the Archive (seven holdings, counting 
 The editorial batch adds 16 cards and deepens 12 existing cards with comparisons to the new sources. The reference index now has 134 entries. Sections in the reader’s menu provide direct links to the Narrative and main Guide in Thomson and between Howard’s two volumes. The transcriptions are searchable, not uniformly proofread. The nerve cell card embeds a verified historical plate from Thurston.
 
 To reproduce this batch, pass the downloaded IA PDF, DjVu XML, and metadata JSON files to `scripts/ingest_verified_readers.py <directory> data/verified-reading-batch-04.json`; then run `python scripts/merge_batch_04_notes.py` and `sh scripts/build_pages.sh`.
+
+## Reading batch 05
+
+Ten more requested titles are readable: Beard (1869), Scudder (1883 and 1891), Webster (1893), Fyfe (1909), Coxe (1831), Munde (1857), Peebles (1884), and both distinct Kneipp works (1893 and 1894). This adds 6,230 searchable digital pages and brings the Library to 24 of 63 requested titles and 15,875 pages. Selected source leaves, edition notes, content jumps, and the edition ledger distinguish each printing. Original scans were checked for dates where the OCR misread Roman numerals or the imprint.
+
+Ten editorial cards were added and seven existing cards extended. The 144-entry reference collection links within the reader. The brief definition in the scarlet fever entry was checked against the CDC's clinical guidance: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html. Historical books and claims are indexed separately from editorial explanations.
+
+Rebuild with `python scripts/ingest_verified_readers.py <directory> data/verified-reading-batch-05.json`, `python scripts/merge_batch_05_notes.py`, and `sh scripts/build_pages.sh`.

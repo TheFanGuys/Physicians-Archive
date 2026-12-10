@@ -33,7 +33,8 @@ for s in spec:
         flat=re.sub(r'[^A-Z0-9]','',pages[tp-1].upper())
         assert s['titleToken'] in flat,(id,flat)
         date=s.get('datePage',tp)
-        assert str(s['year']) in re.sub(r'[^0-9]','',pages[date-1]),(id,date)
+        evidence=re.sub(r'[^A-Z0-9]','',pages[date-1].upper())
+        assert s.get('dateToken',str(s['year'])) in evidence,(id,date,evidence[-100:])
         assert pages[start-1].strip() and sum(bool(x.strip()) for x in pages)/len(pages)>.85,id
         for p,n in s['anchors']:
             assert n.lower() in ' '.join(pages[p-1].lower().split()), (id,p,n)
@@ -51,7 +52,7 @@ for s in spec:
         (data/part).write_bytes(gzip.compress(json.dumps(pages[j:j+100],ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
     original=f'https://archive.org/download/{ia}/{pdf.name}'
     new.append({**{key:s[key] for key in ('id','row','title','author','year','titlePage','pages','publisher','contributor','sha256')},
-                'datePage':s.get('datePage',tp),'ocrParts':parts,'scans':scans,'source':f'https://archive.org/details/{ia}','original':original,
+                'datePage':s.get('datePage',tp),'dateToken':s.get('dateToken',str(s['year'])),'ocrParts':parts,'scans':scans,'source':f'https://archive.org/details/{ia}','original':original,
                 'notes':s.get('notes',''),'rights':'Historical work: public domain in the United States',
                 'transcription':'Page-aligned source OCR, not fully proofread.'})
     index[id]=dict(start=start,contents=[dict(label=label,page=p) for p,label in s['contents']])

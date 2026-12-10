@@ -136,7 +136,7 @@
     "id": "dispensatory-genre",
     "category": "preparations",
     "title": "What a dispensatory was for",
-    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised.",
+    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised. Coxe’s preface shows another purpose of a dispensatory: explaining where named standards disagreed before readers reached the alphabetical entries.",
     "refs": [
       {
         "book": "king-1854",
@@ -147,6 +147,16 @@
         "book": "king-1905-v1",
         "page": 9,
         "label": "Revision preface"
+      },
+      {
+        "book": "coxe-1831",
+        "page": 11,
+        "label": "Competing published standards"
+      },
+      {
+        "book": "coxe-1831",
+        "page": 17,
+        "label": "Opening of the reference proper"
       }
     ]
   },
@@ -1513,7 +1523,7 @@
     "id": "jaundice",
     "category": "conditions",
     "title": "Jaundice",
-    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable. Howard discusses the shape of concretions alongside the discoloration. Reading his account next to King’s list of possible causes shows that neither author intended all yellowing to mean gallstones.",
+    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable. Howard discusses the shape of concretions alongside the discoloration. Reading his account next to King’s list of possible causes shows that neither author intended all yellowing to mean gallstones. Scudder’s 1891 account adds observations of urine, stool, and the order in which yellowing appears. Those descriptions can be compared with King’s and Howard’s without adopting their proposed causes or remedies.",
     "refs": [
       {
         "book": "king-1858",
@@ -1529,6 +1539,11 @@
         "book": "howard-1832-v2",
         "page": 127,
         "label": "Howard on concretions and jaundice"
+      },
+      {
+        "book": "scudder-1891",
+        "page": 455,
+        "label": "Scudder’s observations of color and other signs"
       }
     ],
     "reference": {
@@ -3687,7 +3702,7 @@
     "id": "scudder-diagnosis-and-medication",
     "category": "physicians",
     "title": "Scudder: Diagnosis before medication",
-    "summary": "The 1874 preface states that the book is a companion to Specific Medication. In the opening chapter, Scudder distinguishes naming a disease from observing what is happening in an individual case. Reading the openings together shows the logic of the Eclectic system, not proof that its drug assignments worked.",
+    "summary": "The 1874 preface states that the book is a companion to Specific Medication. In the opening chapter, Scudder distinguishes naming a disease from observing what is happening in an individual case. Reading the openings together shows the logic of the Eclectic system, not proof that its drug assignments worked. Fyfe’s later attempt to combine the two titles resulted in a different work. His preface explains why the changes could not be confined to a simple revision.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -3703,6 +3718,11 @@
         "book": "scudder-1870",
         "page": 15,
         "label": "The earlier theory of medication"
+      },
+      {
+        "book": "fyfe-1909",
+        "page": 7,
+        "label": "Fyfe explains what he did with the two books"
       }
     ],
     "reference": {
@@ -3762,7 +3782,7 @@
     "id": "clinical-thermometer",
     "category": "conditions",
     "title": "Temperature and the clinical thermometer",
-    "summary": "Scudder contrasts the older practice of feeling the surface by hand with use of the thermometer. A few pages earlier he compares temperature and pulse and records that the numbers do not change in lockstep, an example of separating two observations rather than treating them as the same sign.",
+    "summary": "Scudder contrasts the older practice of feeling the surface by hand with use of the thermometer. A few pages earlier he compares temperature and pulse and records that the numbers do not change in lockstep, an example of separating two observations rather than treating them as the same sign. Munde’s earlier description pairs a sensation of heat with a rapid pulse, before the numerical emphasis in the later Scudder text. The two passages show the difference between recording impressions and measuring them.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -3773,6 +3793,11 @@
         "book": "scudder-1874",
         "page": 148,
         "label": "Comparison of temperature and pulse"
+      },
+      {
+        "book": "munde-1857",
+        "page": 22,
+        "label": "Heat and pulse in Munde’s description"
       }
     ],
     "reference": {
@@ -3793,7 +3818,7 @@
     "id": "scudder-evidence-and-observation",
     "category": "physicians",
     "title": "What counted as an observation in Scudder’s clinic",
-    "summary": "The chapter on methods asks where expressions of illness can be found. In the following pages, Scudder worries about reports that cannot be confirmed and stresses examination. The useful comparison is between his method of collecting evidence and the confidence with which he later interpreted some signs.",
+    "summary": "The chapter on methods asks where expressions of illness can be found. In the following pages, Scudder worries about reports that cannot be confirmed and stresses examination. The useful comparison is between his method of collecting evidence and the confidence with which he later interpreted some signs. Fyfe echoes the call for direct observation in his later account. Scudder’s general practice book frames the same issue as establishing a standard for what healthy structure and function look like.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -3809,6 +3834,16 @@
         "book": "scudder-1874",
         "page": 30,
         "label": "His own example of checking reports"
+      },
+      {
+        "book": "fyfe-1909",
+        "page": 14,
+        "label": "Fyfe on observing the living person"
+      },
+      {
+        "book": "scudder-1891",
+        "page": 18,
+        "label": "Scudder on the standard of normal function"
       }
     ],
     "reference": {
@@ -3864,7 +3899,7 @@
     "id": "howard-materia-medica",
     "category": "preparations",
     "title": "Materia medica in Howard’s Volume II",
-    "summary": "Howard’s section combines observation of the materials with practical knowledge taken from many writers. His atlas pages are later in the volume, so a printed note under a plate can point backward to the entry it depicts. The plate caption is not the full monograph.",
+    "summary": "Howard’s section combines observation of the materials with practical knowledge taken from many writers. His atlas pages are later in the volume, so a printed note under a plate can point backward to the entry it depicts. The plate caption is not the full monograph. Compare Howard’s botanical chapter organization to Coxe’s broader separation of materia medica, preparations, and official standards. The label does not determine which kinds of information a section includes.",
     "refs": [
       {
         "book": "howard-1832-v2",
@@ -3880,6 +3915,16 @@
         "book": "howard-1832-v2",
         "page": 470,
         "label": "Plate caption with a backward page reference"
+      },
+      {
+        "book": "coxe-1831",
+        "page": 17,
+        "label": "Coxe defines the scope of materia medica"
+      },
+      {
+        "book": "scudder-1883",
+        "page": 13,
+        "label": "Scudder distinguishes materia medica from therapeutics"
       }
     ],
     "reference": {
@@ -4200,7 +4245,7 @@
     "id": "just-and-lust",
     "category": "physicians",
     "title": "Just, Lust, and the English Return to Nature",
-    "summary": "Lust’s preface presents the book to English-speaking readers; Just’s preface places his original in the context of opening the Jungborn. The publisher’s notice at the back talks about a second English volume as a future possibility, so it should not be treated as part of this 1903 copy.",
+    "summary": "Lust’s preface presents the book to English-speaking readers; Just’s preface places his original in the context of opening the Jungborn. The publisher’s notice at the back talks about a second English volume as a future possibility, so it should not be treated as part of this 1903 copy. The portrait of Kneipp in Just’s translation gives a recognizable connection to another part of the collection. The 1893 preface to Kneipp’s own book addresses a different publisher and translation history.",
     "refs": [
       {
         "book": "just-1903",
@@ -4221,6 +4266,16 @@
         "book": "just-1903",
         "page": 357,
         "label": "The publisher’s notice"
+      },
+      {
+        "book": "just-1903",
+        "page": 35,
+        "label": "Portrait and identification of Kneipp"
+      },
+      {
+        "book": "kneipp-1893",
+        "page": 15,
+        "label": "Introduction to the Blackwood translation"
       }
     ],
     "reference": {
@@ -4271,6 +4326,364 @@
       "related": [
         "just-and-lust",
         "trall-fruit-table"
+      ]
+    }
+  },
+  {
+    "id": "scarlet-fever",
+    "category": "conditions",
+    "title": "Scarlet fever (scarlatina)",
+    "summary": "Munde says explicitly that the two words name the same illness. He divides his description into stages and pays attention to the rash and later peeling. Compare that account with King’s chapter; both describe recognizable signs, but their books predate modern testing and treatment.",
+    "refs": [
+      {
+        "book": "munde-1857",
+        "page": 22,
+        "label": "Munde defines scarlet fever and scarlatina"
+      },
+      {
+        "book": "munde-1857",
+        "page": 25,
+        "label": "Description of peeling"
+      },
+      {
+        "book": "king-1858",
+        "page": 225,
+        "label": "King’s separate chapter on scarlet fever"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Scarlet fever is caused by group A streptococcal bacteria. Scarlatina is another name for the same illness, not a distinct mild form.",
+      "aliases": [
+        "scarlatina",
+        "scarlet rash",
+        "group A strep"
+      ],
+      "related": [
+        "skin-desquamation",
+        "clinical-thermometer"
+      ]
+    }
+  },
+  {
+    "id": "skin-desquamation",
+    "category": "conditions",
+    "title": "Desquamation (skin peeling)",
+    "summary": "Munde gives a separate heading to peeling after the rash of scarlet fever. He describes small scales over some parts of the body and larger pieces where the skin was thicker. The examples are observations from his chapter, not a way to diagnose a rash from peeling alone.",
+    "refs": [
+      {
+        "book": "munde-1857",
+        "page": 25,
+        "label": "Munde’s heading and observations"
+      },
+      {
+        "book": "munde-1857",
+        "page": 22,
+        "label": "The preceding course of the rash"
+      }
+    ],
+    "reference": {
+      "kind": "Clinical observation",
+      "meaning": "Desquamation means shedding of outer skin. The word describes what the skin is doing, not what caused it.",
+      "aliases": [
+        "peeling",
+        "desquamation",
+        "epidermis",
+        "cuticle"
+      ],
+      "related": [
+        "scarlet-fever"
+      ]
+    }
+  },
+  {
+    "id": "beard-family-medical-education",
+    "category": "physicians",
+    "title": "Beard’s case for a home medical library",
+    "summary": "The introduction explains why readers outside the professions should know basic medical science. Beard begins his anatomy by asking readers to imagine what structures a human body would need. That approach is different from Howard’s concise accounting of organs and their functions.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 19,
+        "label": "Why Beard thought families should learn medical science"
+      },
+      {
+        "book": "beard-1869",
+        "page": 43,
+        "label": "The opening anatomy lesson"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 25,
+        "label": "Howard’s opening on anatomy and physiology"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Beard wrote for households and treats access to medical knowledge as part of a wider movement to teach science to the public.",
+      "aliases": [
+        "George Beard",
+        "home physician",
+        "medical literacy",
+        "public science"
+      ],
+      "related": [
+        "howard-two-volume-guide",
+        "spine-and-curvature"
+      ]
+    }
+  },
+  {
+    "id": "scudder-three-reference-books",
+    "category": "physicians",
+    "title": "How to read Scudder’s Eclectic books together",
+    "summary": "The 1874 book opens by arguing that diagnosis should be more than naming a disorder. The 1883 volume starts by defining materia medica and therapeutics; the 1891 volume opens with what it takes to study medical practice. This is a map of the sources so readers can start with the part they actually want.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 9,
+        "label": "Diagnosis and the naming of disease"
+      },
+      {
+        "book": "scudder-1883",
+        "page": 13,
+        "label": "Definitions of materia medica and therapeutics"
+      },
+      {
+        "book": "scudder-1891",
+        "page": 13,
+        "label": "Introduction to medical practice"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Scudder’s books overlap, but a bedside observation, a drug reference, and a general book on practice are distinct types of material.",
+      "aliases": [
+        "Eclectic medicine",
+        "Scudder series",
+        "materia medica",
+        "clinical manual"
+      ],
+      "related": [
+        "scudder-diagnosis-and-medication",
+        "fyfe-and-scudder"
+      ]
+    }
+  },
+  {
+    "id": "fyfe-and-scudder",
+    "category": "physicians",
+    "title": "Fyfe’s 1909 revision of specific diagnosis",
+    "summary": "The preface distinguishes his starting plan from the resulting book. He keeps separate parts on diagnosis and medication, draws on earlier authors, and adds other material. An Archive citation to Fyfe should not be read as a verbatim citation to Scudder.",
+    "refs": [
+      {
+        "book": "fyfe-1909",
+        "page": 7,
+        "label": "Why Fyfe expanded the project"
+      },
+      {
+        "book": "fyfe-1909",
+        "page": 303,
+        "label": "Opening of part two"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 7,
+        "label": "Scudder describes his own companion volume"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Fyfe intended to combine two Scudder books but wrote a broader edition because he thought Eclectic practice had changed substantially.",
+      "aliases": [
+        "John William Fyfe",
+        "specific medication",
+        "revision of Scudder"
+      ],
+      "related": [
+        "scudder-three-reference-books"
+      ]
+    }
+  },
+  {
+    "id": "webster-clinical-index",
+    "category": "physicians",
+    "title": "Webster’s clinical index",
+    "summary": "Webster explains his decision to publish his principles and specific therapeutics together. The later clinical index points readers back into the book by topic. Printed index numbers belong to the book’s pagination, not the reader’s digital page number.",
+    "refs": [
+      {
+        "book": "webster-1893",
+        "page": 9,
+        "label": "Webster on how he organized the book"
+      },
+      {
+        "book": "webster-1893",
+        "page": 179,
+        "label": "Separate part heading"
+      },
+      {
+        "book": "webster-1893",
+        "page": 826,
+        "label": "A sample clinical index page"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "A clinical index is an index that starts from symptoms or conditions instead of a list of authors or drug names. It is a finding aid, not evidence that a listed treatment worked.",
+      "aliases": [
+        "Herbert Webster",
+        "Dynamical Therapeutics",
+        "clinical index",
+        "historical finding aid"
+      ],
+      "related": [
+        "scudder-three-reference-books",
+        "fyfe-and-scudder"
+      ]
+    }
+  },
+  {
+    "id": "coxe-pharmacopoeia-dispute",
+    "category": "preparations",
+    "title": "Coxe and the competing pharmacopoeias of 1830",
+    "summary": "Coxe describes separate New York and Philadelphia works claiming continuity with the 1820 United States Pharmacopoeia. He then explains why the dispute mattered to the profession and how he would handle the sources. His preface tells readers why an edition might name competing standards instead of speaking with a single voice.",
+    "refs": [
+      {
+        "book": "coxe-1831",
+        "page": 11,
+        "label": "The two 1830 publications"
+      },
+      {
+        "book": "coxe-1831",
+        "page": 16,
+        "label": "Coxe’s assessment of the controversy"
+      },
+      {
+        "book": "coxe-1831",
+        "page": 17,
+        "label": "The start of materia medica proper"
+      }
+    ],
+    "reference": {
+      "kind": "History of pharmacy",
+      "meaning": "A pharmacopoeia sets out recognized drugs, preparations, and standards; a dispensatory such as Coxe’s discusses them in a broader narrative reference.",
+      "aliases": [
+        "John Redman Coxe",
+        "American Dispensatory",
+        "United States Pharmacopoeia"
+      ],
+      "related": [
+        "dispensatory-genre",
+        "howard-materia-medica"
+      ]
+    }
+  },
+  {
+    "id": "kneipp-two-english-books",
+    "category": "physicians",
+    "title": "Kneipp’s two English books",
+    "summary": "The preface in the 1893 book discusses the confusion around translations. The 1894 work starts from a much wider discussion of daily life, health, and environment. Looking at both title leaves and introductions prevents treating these works as alternate names for the same book.",
+    "refs": [
+      {
+        "book": "kneipp-1893",
+        "page": 15,
+        "label": "The preface on English translations"
+      },
+      {
+        "book": "kneipp-1894",
+        "page": 9,
+        "label": "The title page names its German edition"
+      },
+      {
+        "book": "kneipp-1894",
+        "page": 19,
+        "label": "Its different organization"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "The Archive holds two different works: My Water-Cure in a British English edition and Thus Shalt Thou Live in the authorized English translation from the nineteenth German edition.",
+      "aliases": [
+        "Sebastian Kneipp",
+        "Meine Wasserkur",
+        "So sollt ihr leben"
+      ],
+      "related": [
+        "just-and-lust",
+        "kneipp-books-light"
+      ]
+    }
+  },
+  {
+    "id": "kneipp-books-light",
+    "category": "nutrition",
+    "title": "Light and daily life in Kneipp",
+    "summary": "The 1894 book puts light near the start of its section on the conditions of health. He explains his subject in everyday terms by contrasting a bright midday and a dark room. Compare that framing with Peebles’s separate treatment of air, sleep, and other routines.",
+    "refs": [
+      {
+        "book": "kneipp-1894",
+        "page": 27,
+        "label": "Chapter on the influence of light"
+      },
+      {
+        "book": "kneipp-1894",
+        "page": 19,
+        "label": "Where the chapter sits in the book"
+      },
+      {
+        "book": "peebles-1884",
+        "page": 15,
+        "label": "Other daily routines in Peebles’s contents"
+      }
+    ],
+    "reference": {
+      "kind": "Historical health writing",
+      "meaning": "Kneipp’s discussion of light is part of a larger nineteenth-century program of household health, not a modern light-therapy protocol.",
+      "aliases": [
+        "daylight",
+        "domestic routine",
+        "health reform"
+      ],
+      "related": [
+        "kneipp-two-english-books",
+        "peebles-on-aging"
+      ]
+    }
+  },
+  {
+    "id": "peebles-on-aging",
+    "category": "nutrition",
+    "title": "Peebles on aging and daily life",
+    "summary": "Peebles opens with a portrait of his mother at age eighty-seven, then says he is writing for practical readers without technical language. His table of contents ranges across breathing, sleep, food, clothing, and care of children. The dedication shows the kind of active old age the book takes as its ideal.",
+    "refs": [
+      {
+        "book": "peebles-1884",
+        "page": 11,
+        "label": "Dedication to his mother"
+      },
+      {
+        "book": "peebles-1884",
+        "page": 13,
+        "label": "What the book aims to do"
+      },
+      {
+        "book": "peebles-1884",
+        "page": 15,
+        "label": "Daily habits in the contents"
+      }
+    ],
+    "reference": {
+      "kind": "Historical health writing",
+      "meaning": "The book’s title argues for a long and active life. Its domestic examples are observations and ideals, not measurements of what extends lifespan.",
+      "aliases": [
+        "longevity",
+        "J. M. Peebles",
+        "aging",
+        "home health"
+      ],
+      "related": [
+        "kneipp-books-light",
+        "trall-cookbook-guide"
       ]
     }
   }

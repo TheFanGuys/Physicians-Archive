@@ -1,0 +1,635 @@
+[
+  {
+    "id": "beard-1869",
+    "row": "B012",
+    "identifier": "ourhomephysician00bear",
+    "pdf": "ourhomephysician00bear.pdf",
+    "title": "Our Home Physician",
+    "author": "George Miller Beard",
+    "year": 1869,
+    "titlePage": 11,
+    "start": 19,
+    "titleToken": "OURHOMEPHYSICIAN",
+    "pages": 1084,
+    "notes": "First edition in the Library of Congress holding. The copyright leaf dates it to 1869; see the in-book links to the separately indexed material.",
+    "contents": [
+      [
+        11,
+        "Title page"
+      ],
+      [
+        12,
+        "Copyright leaf"
+      ],
+      [
+        15,
+        "Preface"
+      ],
+      [
+        19,
+        "Why study medical science?"
+      ],
+      [
+        43,
+        "Anatomy"
+      ],
+      [
+        1057,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        19,
+        "knowledge of medical science"
+      ],
+      [
+        43,
+        "anatomy"
+      ],
+      [
+        1057,
+        "index"
+      ]
+    ],
+    "images": [
+      11,
+      12
+    ],
+    "publisher": "New York, E. B. Treat & co.; Chicago, Ill., C. W. Lilley; [etc., etc.]",
+    "contributor": "The Library of Congress",
+    "sha256": "80db9a2de9e758487de0298a4818b3c367763558f14a2e3281b53f45bb93de79",
+    "xmlSha1": "b170f61e5a3041da043150e4f2abbd3202ff63f5",
+    "datePage": 12
+  },
+  {
+    "id": "scudder-1883",
+    "row": "B022",
+    "identifier": "americaneclectic00scud",
+    "pdf": "americaneclectic00scud.pdf",
+    "title": "The American Eclectic Materia Medica and Therapeutics",
+    "author": "John M. Scudder",
+    "year": 1883,
+    "titlePage": 7,
+    "start": 9,
+    "titleToken": "AMERICANECLECTICMATERIAMEDICA",
+    "pages": 758,
+    "notes": "Tenth edition, revised and rewritten. Not the same text as the 1870 Specific Medication or the 1891 Eclectic Practice.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        9,
+        "Preface to the tenth edition"
+      ],
+      [
+        11,
+        "Contents"
+      ],
+      [
+        13,
+        "General therapeutics"
+      ],
+      [
+        79,
+        "Art of prescribing"
+      ],
+      [
+        741,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        9,
+        "tenth and revised edition"
+      ],
+      [
+        13,
+        "the term materia medica"
+      ],
+      [
+        741,
+        "index"
+      ]
+    ],
+    "images": [
+      7
+    ],
+    "publisher": "Cincinnati : Published by the author",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "22b629379d70933af158ba077b1b0ad6bfef4a485420900a90988ea870a3b1ff",
+    "xmlSha1": "3549ab81c5b3c1886fb38b5f31c5a611f376f19c"
+  },
+  {
+    "id": "scudder-1891",
+    "row": "B023",
+    "identifier": "eclecticpractice00scud",
+    "pdf": "eclecticpractice00scud.pdf",
+    "title": "The Eclectic Practice of Medicine",
+    "author": "John M. Scudder",
+    "year": 1891,
+    "titlePage": 7,
+    "start": 11,
+    "titleToken": "THEECLECTICPRACTICEOFMEDICINE",
+    "pages": 832,
+    "notes": "Thirteenth edition, third revision, dated 1891 on the title leaf.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        9,
+        "First-edition preface"
+      ],
+      [
+        11,
+        "Preface to the thirteenth edition"
+      ],
+      [
+        13,
+        "Introduction"
+      ],
+      [
+        18,
+        "Elements of diagnosis"
+      ],
+      [
+        455,
+        "Jaundice"
+      ],
+      [
+        813,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        11,
+        "thirteenth edition"
+      ],
+      [
+        455,
+        "jaundice"
+      ],
+      [
+        813,
+        "index"
+      ]
+    ],
+    "images": [
+      7
+    ],
+    "publisher": "Cincinnati : J.M. Scudder",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "a59d5fabca2e45313529b8d6a00acd328beae076a38823dce37765bf1a6315c8",
+    "xmlSha1": "2c1d0bad3b435194569b0d576700b6b7e405613f"
+  },
+  {
+    "id": "webster-1893",
+    "row": "B025",
+    "identifier": "dynamicaltherape00webs",
+    "pdf": "dynamicaltherape00webs.pdf",
+    "title": "Dynamical Therapeutics",
+    "author": "Herbert T. Webster",
+    "year": 1893,
+    "titlePage": 7,
+    "start": 9,
+    "titleToken": "DYNAMICALTHERAPEUTICS",
+    "pages": 866,
+    "notes": "The 1893 date is on the copyright leaf. The independently paginated sections and clinical index are part of the same holding.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        8,
+        "Copyright leaf"
+      ],
+      [
+        9,
+        "Preface"
+      ],
+      [
+        13,
+        "Principles of medicine"
+      ],
+      [
+        179,
+        "Part II"
+      ],
+      [
+        826,
+        "Clinical index"
+      ]
+    ],
+    "anchors": [
+      [
+        9,
+        "eclectic therapeutics"
+      ],
+      [
+        179,
+        "part ii."
+      ],
+      [
+        826,
+        "clinical index"
+      ]
+    ],
+    "images": [
+      7,
+      8
+    ],
+    "publisher": "Oakland, Cal. : Published and for sale by the author",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "c7914efb0e04312265d5125bfbadda33bbd777b1d47d6c43bd0ffc8f4237cb0b",
+    "xmlSha1": "a54f295d64ab31ca88f06bfb0bfbed46d0e6f16a",
+    "datePage": 8
+  },
+  {
+    "id": "fyfe-1909",
+    "row": "B030",
+    "identifier": "specificdiagnosi00fyfe",
+    "pdf": "specificdiagnosi00fyfe.pdf",
+    "title": "Specific Diagnosis and Specific Medication",
+    "author": "John William Fyfe",
+    "year": 1909,
+    "titlePage": 5,
+    "start": 7,
+    "titleToken": "SPECIFICDIAGNOSISANDSPECIFICMEDICATION",
+    "pages": 800,
+    "notes": "Includes extracts from Scudder and other authors; not a reprint of Scudder’s 1874 book.",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Preface"
+      ],
+      [
+        9,
+        "Introduction"
+      ],
+      [
+        14,
+        "Specific diagnosis"
+      ],
+      [
+        303,
+        "Specific medication"
+      ],
+      [
+        773,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        7,
+        "revise and combine"
+      ],
+      [
+        303,
+        "specific medication"
+      ],
+      [
+        773,
+        "index"
+      ]
+    ],
+    "images": [
+      5
+    ],
+    "publisher": "Cincinnati : Scudder brothers",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "217e256c64f5043d1b1e2c2a436e61f8d1eeeeb300f05d227520b9b4db5ca1ea",
+    "xmlSha1": "fc0021b58261467aa29fbf7dc2e70cae3fe527f5"
+  },
+  {
+    "id": "coxe-1831",
+    "row": "B038",
+    "identifier": "bub_gb_WhXrAAAAMAAJ",
+    "pdf": "bub_gb_WhXrAAAAMAAJ.pdf",
+    "title": "The American Dispensatory",
+    "author": "John Redman Coxe",
+    "year": 1831,
+    "titlePage": 9,
+    "start": 11,
+    "titleToken": "AMJBRICANDISPENSATORY",
+    "pages": 859,
+    "notes": "Ninth edition, Philadelphia, Carey & Lea. The 1831 imprint and copyright leaf were checked against page images; the title OCR is degraded.",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        10,
+        "Copyright leaf"
+      ],
+      [
+        11,
+        "Preface"
+      ],
+      [
+        17,
+        "Materia medica and preparations"
+      ],
+      [
+        826,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        11,
+        "pharmacopoeiu"
+      ],
+      [
+        17,
+        "materia medica"
+      ],
+      [
+        826,
+        "index"
+      ]
+    ],
+    "images": [
+      9,
+      10
+    ],
+    "publisher": "Philadalphia, Carey & Lea",
+    "contributor": "University of Wisconsin - Madison",
+    "sha256": "576dfc994539c12cc993409d3da18406f1f12c6b9990e51a7913e01c6d4600cd",
+    "xmlSha1": "9e4b8ae010f55c491e6862b554165e0ab3c97c2c",
+    "datePage": 10,
+    "dateToken": "THLRTJONE"
+  },
+  {
+    "id": "peebles-1884",
+    "row": "B052",
+    "identifier": "howtolivecentury00peeb",
+    "pdf": "howtolivecentury00peeb.pdf",
+    "title": "How to Live a Century and Grow Old Gracefully",
+    "author": "J. M. Peebles",
+    "year": 1884,
+    "titlePage": 9,
+    "start": 13,
+    "titleToken": "HOWTOLIVEACENTURYANDGROWOLDGRACEFULLY",
+    "pages": 134,
+    "notes": "The date appears on the copyright leaf. The original binding includes a publisher’s catalogue at the end.",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        10,
+        "Copyright leaf"
+      ],
+      [
+        11,
+        "Dedication"
+      ],
+      [
+        13,
+        "Preface"
+      ],
+      [
+        15,
+        "Contents"
+      ],
+      [
+        17,
+        "The Five Forces"
+      ],
+      [
+        110,
+        "Publisher’s catalogue"
+      ]
+    ],
+    "anchors": [
+      [
+        13,
+        "the gift of god"
+      ],
+      [
+        15,
+        "longevity"
+      ],
+      [
+        110,
+        "catalogue of books"
+      ]
+    ],
+    "images": [
+      9,
+      10
+    ],
+    "publisher": "New York : M. L. Holbrook & Co.",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "880b29cc9a5153f1535646d244f34e0f78355a64ea8a43d7ee1424287552b80e",
+    "xmlSha1": "c6034c7709d6f82cb0e01f1f2aa1201d263e16e1",
+    "datePage": 10
+  },
+  {
+    "id": "kneipp-1893",
+    "row": "B054",
+    "identifier": "b20420353",
+    "pdf": "b20420353.pdf",
+    "title": "My Water-Cure",
+    "author": "Sebastian Kneipp",
+    "year": 1893,
+    "titlePage": 11,
+    "start": 15,
+    "titleToken": "MYWATERCUKE",
+    "pages": 360,
+    "notes": "Second edition of the William Blackwood English translation. The title leaf is dated MDCCCXCIII (1893).",
+    "contents": [
+      [
+        11,
+        "Title page"
+      ],
+      [
+        13,
+        "Contents"
+      ],
+      [
+        15,
+        "Preface to the second English edition"
+      ],
+      [
+        23,
+        "Translator’s preface"
+      ],
+      [
+        43,
+        "Introduction"
+      ],
+      [
+        53,
+        "Part I"
+      ],
+      [
+        109,
+        "Part II"
+      ],
+      [
+        163,
+        "Part III"
+      ],
+      [
+        311,
+        "Appendix"
+      ],
+      [
+        319,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        15,
+        "the english translation"
+      ],
+      [
+        53,
+        "cold-water applications"
+      ],
+      [
+        319,
+        "index"
+      ]
+    ],
+    "images": [
+      11
+    ],
+    "publisher": "Edinburgh : William Blackwood",
+    "contributor": "Wellcome Library",
+    "sha256": "c1fba3faad300b11219ee708a09d271f84fdff521988b739034378d3bc69b03a",
+    "xmlSha1": "ed1e4e3b03fc9e9c2905a9c4cce9e4b40d1e6f6a",
+    "dateToken": "MDCCCXC1II"
+  },
+  {
+    "id": "kneipp-1894",
+    "row": "B055",
+    "identifier": "thusshaltthouliv00knei",
+    "pdf": "thusshaltthouliv00knei.pdf",
+    "title": "Thus Shalt Thou Live",
+    "author": "Sebastian Kneipp",
+    "year": 1894,
+    "titlePage": 9,
+    "start": 11,
+    "titleToken": "THUSSHALTTHOULIVE",
+    "pages": 428,
+    "notes": "Authorized English translation from the nineteenth German edition; MDCCCXCIV (1894) on the title leaf.",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        11,
+        "Introduction"
+      ],
+      [
+        19,
+        "Contents"
+      ],
+      [
+        27,
+        "Influence of light"
+      ],
+      [
+        409,
+        "Alphabetical index"
+      ]
+    ],
+    "anchors": [
+      [
+        19,
+        "conditions of health"
+      ],
+      [
+        27,
+        "influence of light"
+      ],
+      [
+        409,
+        "index"
+      ]
+    ],
+    "images": [
+      9
+    ],
+    "publisher": "Kempten (Bavaria) : Jos. Koesel",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "7e8a55db5ec756559c998ddcefc3b0a10550db35ed31f60893e79b3d9f68f124",
+    "xmlSha1": "2255d6a7490c6f39cbb060745b7bd42ac61bd568",
+    "dateToken": "MDCCCXCIV"
+  },
+  {
+    "id": "munde-1857",
+    "row": "B049",
+    "identifier": "hydriatictreatm01mundgoog",
+    "pdf": "hydriatictreatm01mundgoog.pdf",
+    "title": "Hydriatic Treatment of Scarlet Fever",
+    "author": "Charles Munde",
+    "year": 1857,
+    "titlePage": 10,
+    "start": 12,
+    "titleToken": "HYDRIATICTREATMENTORSCARLETFEVER",
+    "pages": 109,
+    "notes": "The intact Lane Library title leaf is dated 1857. The copy includes the final printed page 92; it is a historical water-cure text.",
+    "contents": [
+      [
+        10,
+        "Title page"
+      ],
+      [
+        12,
+        "Preface"
+      ],
+      [
+        16,
+        "Contents"
+      ],
+      [
+        22,
+        "Description of scarlet fever"
+      ],
+      [
+        101,
+        "Closing page"
+      ]
+    ],
+    "anchors": [
+      [
+        12,
+        "offering this pamphlet"
+      ],
+      [
+        22,
+        "eruptive fever"
+      ],
+      [
+        101,
+        "treatment of other eruptive fevers"
+      ]
+    ],
+    "images": [
+      10
+    ],
+    "publisher": "William Radde, New York",
+    "contributor": "Lane Medical Library copy / Google Books",
+    "sha256": "826fbe1aa5d7dd379b9c0b48c3471f12e139ef83f1fddfe0e15fe60b3e657cd9",
+    "xmlSha1": "151e2ac809ae138c2dbf560d395a91ba5a120303"
+  }
+]
