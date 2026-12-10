@@ -220,6 +220,7 @@ function scanControl(page:number,book:Edition){
 }
 async function reader(n:number,q='',id=pilotID){
  const current=location.hash,book=bookOf(id);if(!book){catalog();return;}
+ const companionVolumes=editions.filter(other=>other.row===book.row&&other.id!==book.id);
  let pages:string[];try{pages=await getPages(book);}catch{if(location.hash===current)show(book.title,'Could not open this book.','<a href="#catalog">Back to books</a>');return;}if(location.hash!==current)return;
  const p=Math.max(1,Math.min(pages.length,Math.floor(n)||book.titlePage));
  const go=(v:number)=>readLink(id,v,q);
@@ -242,6 +243,7 @@ async function reader(n:number,q='',id=pilotID){
   <div class="reader-menu-row"><form id="jump-form"><label for="page-number">Go to page</label><input id="page-number" type="number" min="1" max="${pages.length}" inputmode="numeric" value="${p}"><button type="submit">Go</button></form>
   <button id="bookmark" aria-pressed="${!!bookmark()}">${bookmark()?'Bookmarked':'Bookmark'}</button></div>
   ${contents.length?`<section><h2>In this book</h2><ul class="book-toc">${contents.map(c=>`<li><a href="${go(c.page)}"${c.label===chapter?' aria-current="location"':''}><span>${esc(c.label)}</span><span>${c.page}</span></a></li>`).join('')}</ul></section>`:''}
+  ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.title)}</a></li>`).join('')}</ul></section>`:''}
   <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} Page numbers here follow the digital edition. Some transcriptions still contain errors.</p><div class="reader-menu-row">
    <a href="${go(book.titlePage)}">Title page</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
    ${hasImage?`<a href="${screen==='scan'?go(p):readLink(id,p,q,'scan')}">${screen==='scan'?'Read text':'Page image'}</a>`:''}

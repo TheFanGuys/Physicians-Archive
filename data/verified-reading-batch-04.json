@@ -1,0 +1,508 @@
+[
+  {
+    "id": "thomson-1835",
+    "row": "B005",
+    "identifier": "newguidetohealt00thom",
+    "pdf": "newguidetohealt00thom.pdf",
+    "title": "New Guide to Health; or, Botanic Family Physician",
+    "author": "Samuel Thomson",
+    "year": 1835,
+    "titlePage": 5,
+    "start": 237,
+    "titleToken": "CONTAININGACOMPLETESYSTEM",
+    "pages": 404,
+    "notes": "Includes the independently paginated Narrative (pp. 1–228) and main Guide (pp. 1–168) in one copy.",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Advertisement"
+      ],
+      [
+        17,
+        "Narrative of Samuel Thomson"
+      ],
+      [
+        226,
+        "Index to the Narrative"
+      ],
+      [
+        233,
+        "Main Guide title page"
+      ],
+      [
+        237,
+        "Introduction to the Guide"
+      ],
+      [
+        399,
+        "Index to the Guide"
+      ]
+    ],
+    "anchors": [
+      [
+        237,
+        "introduction"
+      ],
+      [
+        399,
+        "barberry"
+      ]
+    ],
+    "images": [
+      5,
+      233
+    ],
+    "publisher": "Boston, Printed for the author, J. Q. Adams, printer",
+    "contributor": "The Library of Congress",
+    "sha256": "28bc2a68d30e3d6dc1990fb7659d68803af08c328c3f93cd8ef4b8f1b349ffc7",
+    "xmlSha1": "2cf8993aa06f20df8425cc0232efa46ab4b045a3"
+  },
+  {
+    "id": "howard-1832-v1",
+    "row": "B039",
+    "identifier": "improvedsystemof01howa",
+    "pdf": "improvedsystemof01howa.pdf",
+    "title": "An Improved System of Botanic Medicine · Volume I",
+    "author": "Horton Howard",
+    "year": 1832,
+    "titlePage": 7,
+    "start": 9,
+    "titleToken": "SYSTEMOFBOTANICMEDICINE",
+    "pages": 176,
+    "notes": "Volume I contains the preface, anatomy, general theory and glossary. Volume II is in the Library separately.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        9,
+        "Preface"
+      ],
+      [
+        15,
+        "Introduction"
+      ],
+      [
+        25,
+        "Anatomy and physiology"
+      ],
+      [
+        30,
+        "Heart and vessels"
+      ],
+      [
+        33,
+        "Liver and bile"
+      ],
+      [
+        45,
+        "Animal heat"
+      ],
+      [
+        169,
+        "Volume I contents"
+      ]
+    ],
+    "anchors": [
+      [
+        30,
+        "ventricles"
+      ],
+      [
+        45,
+        "production of animal heat"
+      ],
+      [
+        169,
+        "contents"
+      ]
+    ],
+    "images": [
+      7
+    ],
+    "publisher": "Columbus O.: The author",
+    "contributor": "Univ. of Mass Medical School, Lamar Soutter Library",
+    "sha256": "80f61836dde2cb6335c52954eba058cfbfe608f17c9a01386f59aa11e344c79d",
+    "xmlSha1": "90cc510c40e20c54db7915d04fa1ac7c759849f9"
+  },
+  {
+    "id": "howard-1832-v2",
+    "row": "B039",
+    "identifier": "improvedsystemof02howa",
+    "pdf": "improvedsystemof02howa.pdf",
+    "title": "An Improved System of Botanic Medicine · Volume II",
+    "author": "Horton Howard",
+    "year": 1832,
+    "titlePage": 7,
+    "start": 9,
+    "titleToken": "SYSTEMOFBOTANICMEDICINE",
+    "pages": 480,
+    "notes": "Volume II continues with diseases, materia medica, a glossary and botanical plates. Use the volume selector to open Volume I.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        9,
+        "Diseases and symptoms"
+      ],
+      [
+        22,
+        "Asthma"
+      ],
+      [
+        125,
+        "Jaundice"
+      ],
+      [
+        165,
+        "Rheumatism"
+      ],
+      [
+        288,
+        "Materia medica"
+      ],
+      [
+        431,
+        "Glossary"
+      ],
+      [
+        442,
+        "Index"
+      ],
+      [
+        470,
+        "Botanical plates"
+      ]
+    ],
+    "anchors": [
+      [
+        9,
+        "symptoms"
+      ],
+      [
+        288,
+        "materia medica"
+      ],
+      [
+        470,
+        "snake-root"
+      ]
+    ],
+    "images": [
+      7,
+      470
+    ],
+    "publisher": "Columbus O.: The author",
+    "contributor": "Univ. of Mass Medical School, Lamar Soutter Library",
+    "sha256": "7ad1f3c7a22ad9e123fe139c6a61915120f4a5bcdffcdd1e84a1a77b0f6d6788",
+    "xmlSha1": "518106ff7f7e8809cf17d3a28d898a2f4c4f5152"
+  },
+  {
+    "id": "scudder-1874",
+    "row": "B021",
+    "identifier": "specificdiagnosi00scud",
+    "pdf": "specificdiagnosi00scud.pdf",
+    "title": "Specific Diagnosis: A Study of Disease",
+    "author": "John M. Scudder",
+    "year": 1874,
+    "titlePage": 5,
+    "start": 7,
+    "titleToken": "SPECIFICDIAGNOSIS",
+    "pages": 394,
+    "notes": "Companion to Specific Medication and Specific Medicines (1870).",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Preface"
+      ],
+      [
+        9,
+        "On the study of diagnosis"
+      ],
+      [
+        28,
+        "Methods of diagnosis"
+      ],
+      [
+        112,
+        "Observations on vomiting"
+      ],
+      [
+        149,
+        "Pulse"
+      ],
+      [
+        156,
+        "Temperature and the thermometer"
+      ],
+      [
+        172,
+        "The voice"
+      ],
+      [
+        383,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        28,
+        "methods of diagnosis"
+      ],
+      [
+        156,
+        "temperature"
+      ],
+      [
+        383,
+        "index"
+      ]
+    ],
+    "images": [
+      5,
+      156
+    ],
+    "publisher": "Cincinnati, Wilstach, Baldwin & co., printers",
+    "contributor": "The Library of Congress",
+    "sha256": "27abdd5a561e04254a7a225422917985b0dff2898aa120e65893129b7bc5af6f",
+    "xmlSha1": "5337c17f46011db060c36ea209657d97228117db"
+  },
+  {
+    "id": "mcconnell-1899",
+    "row": "B058",
+    "identifier": "practiceofosteop00mcco",
+    "pdf": "practiceofosteop00mcco.pdf",
+    "title": "The Practice of Osteopathy",
+    "author": "Carl Philip McConnell",
+    "year": 1899,
+    "titlePage": 5,
+    "start": 11,
+    "titleToken": "THEPRACTICEOFOSTEOPATHY",
+    "pages": 776,
+    "notes": "Original 1899 edition, written for practitioners and students. Its clinical theories and methods are part of the historical record.",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Table of contents"
+      ],
+      [
+        11,
+        "Preface"
+      ],
+      [
+        14,
+        "Introduction"
+      ],
+      [
+        29,
+        "Osteopathic diagnosis"
+      ],
+      [
+        53,
+        "Regional treatment"
+      ],
+      [
+        83,
+        "Infectious diseases"
+      ],
+      [
+        391,
+        "Respiratory system"
+      ],
+      [
+        559,
+        "Nervous system"
+      ],
+      [
+        705,
+        "Spinal curvatures"
+      ],
+      [
+        769,
+        "Index"
+      ]
+    ],
+    "anchors": [
+      [
+        29,
+        "osteopathic diagnosis"
+      ],
+      [
+        559,
+        "nervous system"
+      ],
+      [
+        705,
+        "spinal curvatures"
+      ]
+    ],
+    "images": [
+      5
+    ],
+    "publisher": "[Chicago : W. B. Conkey]",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "c55214c93941d278e41b3a411bc68042998438367fa3630cb721815f50c9bf52",
+    "xmlSha1": "506953c632a52e430662d8ae230c1147b7b4275e"
+  },
+  {
+    "id": "thurston-1900",
+    "row": "B045",
+    "identifier": "philosophyofphys00thur",
+    "pdf": "philosophyofphys00thur.pdf",
+    "title": "The Philosophy of Physiomedicalism",
+    "author": "J. M. Thurston",
+    "year": 1900,
+    "titlePage": 7,
+    "start": 11,
+    "titleToken": "PHILOSOPHYPHYSIOMEDICALISM",
+    "pages": 436,
+    "notes": "Original 1900 edition. Selected plates are shown with their original captions.",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        11,
+        "Preface"
+      ],
+      [
+        13,
+        "Introductory chapter"
+      ],
+      [
+        21,
+        "Theorem and principles"
+      ],
+      [
+        31,
+        "Health, disease and inflammation"
+      ],
+      [
+        259,
+        "Nerve cell illustration"
+      ],
+      [
+        419,
+        "Index to contents"
+      ],
+      [
+        429,
+        "List of illustrations"
+      ]
+    ],
+    "anchors": [
+      [
+        21,
+        "the theorem"
+      ],
+      [
+        259,
+        "nerve cell"
+      ],
+      [
+        429,
+        "list of illustrations"
+      ]
+    ],
+    "images": [
+      7,
+      259
+    ],
+    "publisher": "Richmond, Ind. : Nicholson Printing & Mfg. Co.",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "aba098f7cd89da8e80f4e230de8721059dcffede79484f2d01ae1045d3d9e580",
+    "xmlSha1": "958a7ef8ff7ff890503b284e45940c04a870ce90"
+  },
+  {
+    "id": "just-1903",
+    "row": "B059",
+    "identifier": "returntonaturetr00just",
+    "pdf": "returntonaturetr00just.pdf",
+    "title": "Return to Nature! · Volume I",
+    "author": "Adolf Just; translated by Benedict Lust",
+    "year": 1903,
+    "titlePage": 9,
+    "start": 13,
+    "titleToken": "RETURNTONATURE",
+    "pages": 362,
+    "notes": "First English translation, Volume I, from the fourth enlarged German edition. The 1903 date appears on the following copyright leaf. The publisher announces the hoped-for English Volume II in the back matter; it is not part of this holding.",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        10,
+        "1903 copyright leaf"
+      ],
+      [
+        13,
+        "Translator’s preface"
+      ],
+      [
+        15,
+        "Author’s first-edition preface"
+      ],
+      [
+        17,
+        "Table of contents"
+      ],
+      [
+        23,
+        "The Voices of Nature"
+      ],
+      [
+        35,
+        "Portrait of Sebastian Kneipp"
+      ],
+      [
+        285,
+        "Fruit culture"
+      ],
+      [
+        357,
+        "Publisher’s notice on Volume II"
+      ]
+    ],
+    "anchors": [
+      [
+        13,
+        "translator"
+      ],
+      [
+        23,
+        "the voices of nature"
+      ],
+      [
+        357,
+        "1904"
+      ]
+    ],
+    "images": [
+      9,
+      10,
+      35
+    ],
+    "publisher": "New York, B. Lust",
+    "contributor": "The Library of Congress",
+    "sha256": "8e185ce6022e853b8603d7a5713d2ee9a509e5eca90acedc96eabaaedd46a732",
+    "xmlSha1": "67ec4aa2dfbca7464d1a75c66999a6b0cce57259",
+    "datePage": 10
+  }
+]

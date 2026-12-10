@@ -635,12 +635,22 @@
     "id": "palpitations",
     "category": "conditions",
     "title": "Palpitations",
-    "summary": "King describes rapid beating or fluttering and treats palpitation as a symptom deserving its own entry.",
+    "summary": "King describes rapid beating or fluttering and treats palpitation as a symptom deserving its own entry. Scudder’s observations distinguish how often the pulse beats from the wave an examiner feels. That distinction is worth keeping beside King’s description of what the patient notices.",
     "refs": [
       {
         "book": "king-1858",
         "page": 402,
         "label": "Palpitation of the Heart in King"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 149,
+        "label": "Rate and volume of the pulse"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 150,
+        "label": "Character of the pulse wave"
       }
     ],
     "reference": {
@@ -969,7 +979,7 @@
     "id": "heart-and-circulation",
     "category": "anatomy",
     "title": "Heart and circulation",
-    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed.",
+    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed. Howard names the ventricles and auricles, then links arterial pulsation to contraction. That sequence connects the 1832 description of chambers to what a reader can feel as a pulse.",
     "refs": [
       {
         "book": "king-1858",
@@ -980,6 +990,16 @@
         "book": "king-1858",
         "page": 21,
         "label": "King follows blood to and from the lungs"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 30,
+        "label": "Ventricles and auricles"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 31,
+        "label": "Arterial pulsation"
       }
     ],
     "reference": {
@@ -1044,7 +1064,7 @@
     "id": "diaphragm",
     "category": "anatomy",
     "title": "Diaphragm",
-    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs.",
+    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs. Howard introduces the division of the trunk before he takes up what individual structures do. Compare this description of the body cavity to King’s use of the term in a symptom chapter.",
     "refs": [
       {
         "book": "king-1858",
@@ -1055,6 +1075,11 @@
         "book": "king-1858",
         "page": 573,
         "label": "King distinguishes rib movement from the action of the diaphragm"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 28,
+        "label": "Howard’s description of the thorax"
       }
     ],
     "reference": {
@@ -1160,7 +1185,7 @@
     "id": "liver-and-bile",
     "category": "anatomy",
     "title": "Liver and bile",
-    "summary": "Trall’s print labels the underside of the liver and the gallbladder attached to it. In a later passage he weighs competing explanations of bile, treating it mainly as waste. That view differs from today’s understanding of bile’s role in digestion.",
+    "summary": "Trall’s print labels the underside of the liver and the gallbladder attached to it. In a later passage he weighs competing explanations of bile, treating it mainly as waste. That view differs from today’s understanding of bile’s role in digestion. Howard connects secretion of bile to digestion and the bowel. Trall supplies a fuller anatomical picture, even though the two writers do not use modern physiology to explain every function.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1171,6 +1196,11 @@
         "book": "trall-1854",
         "page": 141,
         "label": "Trall’s historical debate over the function of bile"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 33,
+        "label": "Howard on bile and digestion"
       }
     ],
     "reference": {
@@ -1338,7 +1368,7 @@
     "id": "still-fascia-in-history",
     "title": "Fascia in Still’s 1899 book",
     "category": "anatomy",
-    "summary": "Still gave the connective tissues that surround and divide structures their own chapter. The historical value of this chapter is in how prominently he placed fascia in his system. His broader claims about disease are not established anatomical findings.",
+    "summary": "Still gave the connective tissues that surround and divide structures their own chapter. The historical value of this chapter is in how prominently he placed fascia in his system. His broader claims about disease are not established anatomical findings. McConnell’s introduction is a useful companion for identifying which ideas about tissue structure and disorder were shared with Still’s school at the time.",
     "refs": [
       {
         "book": "still-1899",
@@ -1349,6 +1379,11 @@
         "book": "still-1899",
         "page": 174,
         "label": "Continuation of the chapter"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 18,
+        "label": "Anatomy and disorder in McConnell’s introduction"
       }
     ]
   },
@@ -1414,7 +1449,7 @@
     "id": "vomiting",
     "category": "conditions",
     "title": "Vomiting",
-    "summary": "King gives vomiting its own short heading but also records it in accounts of other disorders. The jaundice section follows it on the same leaf: a reminder that a book’s order is not a claim that the two signs have a single cause.",
+    "summary": "King gives vomiting its own short heading but also records it in accounts of other disorders. The jaundice section follows it on the same leaf: a reminder that a book’s order is not a claim that the two signs have a single cause. Scudder organizes the sign around what is ejected from the stomach, where King uses a compact standalone heading. The two approaches show how a symptom becomes either a topic in its own right or an observation within a longer diagnostic chapter.",
     "refs": [
       {
         "book": "king-1858",
@@ -1425,6 +1460,11 @@
         "book": "king-1858",
         "page": 791,
         "label": "Glossary of technical terms"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 112,
+        "label": "Scudder’s observations on ejections from the stomach"
       }
     ],
     "reference": {
@@ -1473,7 +1513,7 @@
     "id": "jaundice",
     "category": "conditions",
     "title": "Jaundice",
-    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable.",
+    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable. Howard discusses the shape of concretions alongside the discoloration. Reading his account next to King’s list of possible causes shows that neither author intended all yellowing to mean gallstones.",
     "refs": [
       {
         "book": "king-1858",
@@ -1484,6 +1524,11 @@
         "book": "king-1858",
         "page": 419,
         "label": "King on jaundice and gallstones"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 127,
+        "label": "Howard on concretions and jaundice"
       }
     ],
     "reference": {
@@ -1595,7 +1640,7 @@
     "id": "hoarseness",
     "category": "conditions",
     "title": "Hoarseness",
-    "summary": "King records a husky voice in his account of chronic inflammation of the larynx. Reading the separate throat sections shows why a title-based search for hoarseness alone misses some relevant observations.",
+    "summary": "King records a husky voice in his account of chronic inflammation of the larynx. Reading the separate throat sections shows why a title-based search for hoarseness alone misses some relevant observations. Scudder treats the sound and strength of the voice as observations to consider when entering a sickroom. His account is broader than King’s passage on a husky voice in laryngeal illness.",
     "refs": [
       {
         "book": "king-1858",
@@ -1606,6 +1651,11 @@
         "book": "king-1858",
         "page": 263,
         "label": "Acute inflammation of the larynx"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 173,
+        "label": "Scudder on listening to the voice"
       }
     ],
     "reference": {
@@ -1778,7 +1828,7 @@
     "id": "asthma",
     "category": "conditions",
     "title": "Asthma",
-    "summary": "King pays close attention to when attacks begin and how long they last. He records hay and smoke among reported triggers, alongside other explanations common in his period.",
+    "summary": "King pays close attention to when attacks begin and how long they last. He records hay and smoke among reported triggers, alongside other explanations common in his period. Howard uses the same heading a generation earlier. His description of cough, difficult breathing, and difficulty lying down gives a useful comparison with King’s emphasis on timing and triggers. Their treatment theories should not be inferred from that descriptive overlap.",
     "refs": [
       {
         "book": "king-1858",
@@ -1789,6 +1839,11 @@
         "book": "king-1858",
         "page": 394,
         "label": "Reported triggers and interval between attacks"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 23,
+        "label": "Howard’s description of an attack"
       }
     ],
     "reference": {
@@ -1927,7 +1982,7 @@
     "id": "rheumatism",
     "category": "conditions",
     "title": "Rheumatism",
-    "summary": "King’s inflammatory account emphasizes joints that become swollen and tender and pain that shifts between them. His own comparison with gout makes the boundaries of the old categories easier to see.",
+    "summary": "King’s inflammatory account emphasizes joints that become swollen and tender and pain that shifts between them. His own comparison with gout makes the boundaries of the old categories easier to see. Howard also notes tenderness and swelling. The similarity of the symptoms does not guarantee an identical disease category: King marks distinctions from gout that depend on the pattern and distribution of the pain.",
     "refs": [
       {
         "book": "king-1858",
@@ -1938,6 +1993,11 @@
         "book": "king-1858",
         "page": 329,
         "label": "Distinction from gout"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 165,
+        "label": "Joint swelling and tenderness in Howard"
       }
     ],
     "reference": {
@@ -2048,7 +2108,7 @@
     "id": "gallstones",
     "category": "conditions",
     "title": "Gallstones",
-    "summary": "King introduces gallstones in his chapter on the liver and jaundice. Compare that clinical placement with Trall’s diagram of the gallbladder and the ducts that carry bile.",
+    "summary": "King introduces gallstones in his chapter on the liver and jaundice. Compare that clinical placement with Trall’s diagram of the gallbladder and the ducts that carry bile. Howard describes varying shapes of the concretions, while King places stones among several possible explanations for jaundice. Trall’s plate supplies the anatomical context missing from a bare symptom description.",
     "refs": [
       {
         "book": "king-1858",
@@ -2064,6 +2124,11 @@
         "book": "trall-1854",
         "page": 148,
         "label": "Gallbladder and ducts in Figure 98"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 127,
+        "label": "Shapes and descriptions of the concretions"
       }
     ],
     "reference": {
@@ -3235,7 +3300,7 @@
     "id": "lacteals",
     "category": "anatomy",
     "title": "Lacteals",
-    "summary": "Trall follows the path from the mucosal vessels to the mesentery and thoracic duct. The plate sequence makes that route clearer than the older phrase absorbent system on its own.",
+    "summary": "Trall follows the path from the mucosal vessels to the mesentery and thoracic duct. The plate sequence makes that route clearer than the older phrase absorbent system on its own. In Howard, lacteals appear in the older language of absorbents. Trall’s later drawings make the route easier to follow and help resolve what that word meant in this particular passage.",
     "refs": [
       {
         "book": "trall-1854",
@@ -3251,6 +3316,11 @@
         "book": "trall-1854",
         "page": 147,
         "label": "Thoracic duct and the wider pathway"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 28,
+        "label": "Lacteal absorbents and their route"
       }
     ],
     "reference": {
@@ -3610,6 +3680,597 @@
       "related": [
         "butternut",
         "constipation"
+      ]
+    }
+  },
+  {
+    "id": "scudder-diagnosis-and-medication",
+    "category": "physicians",
+    "title": "Scudder: Diagnosis before medication",
+    "summary": "The 1874 preface states that the book is a companion to Specific Medication. In the opening chapter, Scudder distinguishes naming a disease from observing what is happening in an individual case. Reading the openings together shows the logic of the Eclectic system, not proof that its drug assignments worked.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 7,
+        "label": "The author explains why he wrote the companion"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 9,
+        "label": "Diagnosis versus naming a disease"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 15,
+        "label": "The earlier theory of medication"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Scudder published two companion volumes: one on the drugs his school used and one on the signs he thought should guide their use.",
+      "aliases": [
+        "specific diagnosis",
+        "Eclectic diagnosis",
+        "nosology"
+      ],
+      "related": [
+        "scudder-specific-medication",
+        "scudder-reading-the-pulse",
+        "clinical-thermometer"
+      ]
+    }
+  },
+  {
+    "id": "scudder-reading-the-pulse",
+    "category": "conditions",
+    "title": "Pulse, rate, and strength",
+    "summary": "Howard connects the arterial pulse to the heart’s contraction in his anatomy chapter. Scudder adds the felt character of the pulse, distinguishing rate from features such as its size and sharpness. His proposed links between these impressions and particular drugs are historical interpretations.",
+    "refs": [
+      {
+        "book": "howard-1832-v1",
+        "page": 31,
+        "label": "Howard on pulsation of the arteries"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 149,
+        "label": "Rate and volume of the pulse"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 150,
+        "label": "How the pulse wave felt to the examiner"
+      }
+    ],
+    "reference": {
+      "kind": "Clinical observation",
+      "meaning": "The pulse is the pressure wave felt in an artery. Rate measures how often it arrives; rhythm and strength describe other properties.",
+      "aliases": [
+        "pulse wave",
+        "rapid pulse",
+        "weak pulse",
+        "beat"
+      ],
+      "related": [
+        "heart-and-circulation",
+        "palpitations",
+        "clinical-thermometer"
+      ]
+    }
+  },
+  {
+    "id": "clinical-thermometer",
+    "category": "conditions",
+    "title": "Temperature and the clinical thermometer",
+    "summary": "Scudder contrasts the older practice of feeling the surface by hand with use of the thermometer. A few pages earlier he compares temperature and pulse and records that the numbers do not change in lockstep, an example of separating two observations rather than treating them as the same sign.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 156,
+        "label": "Hand observation and the thermometer"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 148,
+        "label": "Comparison of temperature and pulse"
+      }
+    ],
+    "reference": {
+      "kind": "Clinical observation",
+      "meaning": "A thermometer gives a numerical temperature. It adds a measurement to what someone reports feeling or what an observer judges by touch.",
+      "aliases": [
+        "fever reading",
+        "body temperature",
+        "thermometry"
+      ],
+      "related": [
+        "scudder-reading-the-pulse",
+        "scudder-diagnosis-and-medication"
+      ]
+    }
+  },
+  {
+    "id": "scudder-evidence-and-observation",
+    "category": "physicians",
+    "title": "What counted as an observation in Scudder’s clinic",
+    "summary": "The chapter on methods asks where expressions of illness can be found. In the following pages, Scudder worries about reports that cannot be confirmed and stresses examination. The useful comparison is between his method of collecting evidence and the confidence with which he later interpreted some signs.",
+    "refs": [
+      {
+        "book": "scudder-1874",
+        "page": 28,
+        "label": "Methods of diagnosis"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 29,
+        "label": "Limits of reports"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 30,
+        "label": "His own example of checking reports"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Scudder separates what a person reports feeling from what the examiner can observe. Modern clinicians also use those two kinds of information, but test explanations differently.",
+      "aliases": [
+        "methods of diagnosis",
+        "bedside observation"
+      ],
+      "related": [
+        "scudder-diagnosis-and-medication",
+        "scudder-reading-the-pulse"
+      ]
+    }
+  },
+  {
+    "id": "howard-two-volume-guide",
+    "category": "physicians",
+    "title": "Horton Howard’s two-volume manual",
+    "summary": "The introduction to Volume II tells readers that the principles were set out in the first volume. The change from Part I to Part II makes it possible to read Howard’s observations on the body separately from his proposed remedies. Compare the title leaves before relying on a citation that says only Howard, 1832.",
+    "refs": [
+      {
+        "book": "howard-1832-v1",
+        "page": 25,
+        "label": "Anatomy at the start of Part I"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 169,
+        "label": "Volume I contents"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 9,
+        "label": "Volume II explains the division"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Howard’s first volume gives anatomy and his general theory; the second presents diseases, medicinal materials, and plates.",
+      "aliases": [
+        "Horton Howard",
+        "improved system of botanic medicine",
+        "botanic medicine"
+      ],
+      "related": [
+        "animal-heat",
+        "howard-materia-medica"
+      ]
+    }
+  },
+  {
+    "id": "howard-materia-medica",
+    "category": "preparations",
+    "title": "Materia medica in Howard’s Volume II",
+    "summary": "Howard’s section combines observation of the materials with practical knowledge taken from many writers. His atlas pages are later in the volume, so a printed note under a plate can point backward to the entry it depicts. The plate caption is not the full monograph.",
+    "refs": [
+      {
+        "book": "howard-1832-v2",
+        "page": 288,
+        "label": "Opening of the materia medica"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 292,
+        "label": "Example of a plant heading"
+      },
+      {
+        "book": "howard-1832-v2",
+        "page": 470,
+        "label": "Plate caption with a backward page reference"
+      }
+    ],
+    "reference": {
+      "kind": "Reference term",
+      "meaning": "Materia medica was a body of knowledge about substances used in medicine. A chapter under that name is not necessarily a single formula book.",
+      "aliases": [
+        "materia medica",
+        "botanical materia medica",
+        "medicinal substances"
+      ],
+      "related": [
+        "howard-two-volume-guide",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "animal-heat",
+    "category": "anatomy",
+    "title": "Animal heat",
+    "summary": "Howard frames the subject as a question about the origin of heat and discusses the blood in his explanation. Thomson gives heat a larger role in his theory of disease. Scudder, later, focuses on measuring temperature at the bedside. The same word leads to three different discussions.",
+    "refs": [
+      {
+        "book": "howard-1832-v1",
+        "page": 45,
+        "label": "How Howard frames the production of heat"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 245,
+        "label": "Thomson’s disease theory"
+      },
+      {
+        "book": "scudder-1874",
+        "page": 156,
+        "label": "Scudder on measuring temperature"
+      }
+    ],
+    "reference": {
+      "kind": "History of physiology",
+      "meaning": "Animal heat was a term for heat produced and maintained by a living body. Today, heat production and regulation are discussed separately.",
+      "aliases": [
+        "body heat",
+        "heat of the blood",
+        "thermoregulation"
+      ],
+      "related": [
+        "clinical-thermometer",
+        "thomson-two-parts",
+        "heart-and-circulation"
+      ]
+    }
+  },
+  {
+    "id": "thomson-two-parts",
+    "category": "physicians",
+    "title": "Thomson’s Narrative and Guide",
+    "summary": "The Narrative opens with a first-person account. After its index, a new title page starts the Guide, which has its own introduction and index. Citations to the original printed page numbers can only be understood if the part is also named.",
+    "refs": [
+      {
+        "book": "thomson-1835",
+        "page": 17,
+        "label": "Beginning of the Narrative"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 226,
+        "label": "Index to the Narrative"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 233,
+        "label": "Separate title leaf for the Guide"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 399,
+        "label": "Index to the Guide"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "The 1835 printing contains two separately paginated works: the account of Thomson’s life and the practical Guide.",
+      "aliases": [
+        "Samuel Thomson",
+        "Botanic Family Physician",
+        "New Guide to Health"
+      ],
+      "related": [
+        "animal-heat",
+        "thomson-patent-accounts",
+        "howard-two-volume-guide"
+      ]
+    }
+  },
+  {
+    "id": "thomson-patent-accounts",
+    "category": "physicians",
+    "title": "Thomson on his patent and practice",
+    "summary": "The additions to the Narrative discuss disputes over Thomson’s patent and the value of the information conveyed to buyers. The Guide’s closing pages return to claims about whether he had profited from it. These passages show how selling access and publishing the method became part of the authorship story.",
+    "refs": [
+      {
+        "book": "thomson-1835",
+        "page": 169,
+        "label": "Additions to the Narrative"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 171,
+        "label": "Thomson’s argument about the patent"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 398,
+        "label": "Claim about the proceeds"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "The Narrative is an autobiographical and polemical source. Thomson’s story about his practice is not the same kind of evidence as a clinical study.",
+      "aliases": [
+        "botanic patent",
+        "early American medical publishing"
+      ],
+      "related": [
+        "thomson-two-parts"
+      ]
+    }
+  },
+  {
+    "id": "mcconnell-and-still",
+    "category": "physicians",
+    "title": "Still and McConnell: two books from 1899",
+    "summary": "McConnell identifies his intended audience and acknowledges Still at the start of his book. Later section titles divide the material by diagnosis, regional methods, and diseases across different organ systems. Still’s introduction makes a natural book-length contrast, not a duplicate holding.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 11,
+        "label": "McConnell’s intended audience"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 14,
+        "label": "His introduction credits Still"
+      },
+      {
+        "book": "mcconnell-1899",
+        "page": 29,
+        "label": "A separate section on diagnosis"
+      },
+      {
+        "book": "still-1899",
+        "page": 14,
+        "label": "Still’s preface"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Both books date to 1899, but Still presents the philosophy of a system while McConnell addresses practitioners and students.",
+      "aliases": [
+        "Still",
+        "McConnell",
+        "Kirksville",
+        "osteopathic history"
+      ],
+      "related": [
+        "still-anatomy-and-art",
+        "spine-and-curvature"
+      ]
+    }
+  },
+  {
+    "id": "spine-and-curvature",
+    "category": "anatomy",
+    "title": "Spine and spinal curvature",
+    "summary": "McConnell distinguishes expected curves from deviations at the start of his chapter. Howard introduces the spine from a different direction, describing how the spinal cord runs in the column. Use the references as two period explanations of structure, not a guide to correcting alignment.",
+    "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 705,
+        "label": "Normal and pathological curves"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 32,
+        "label": "Brain and spinal passage"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The vertebral column supports the trunk and protects the spinal cord. A spine normally curves; the word curvature alone does not identify a disorder.",
+      "aliases": [
+        "vertebral column",
+        "spinal alignment",
+        "vertebrae"
+      ],
+      "related": [
+        "ribs",
+        "mcconnell-and-still"
+      ]
+    }
+  },
+  {
+    "id": "thoracic-duct",
+    "category": "anatomy",
+    "title": "Thoracic duct",
+    "summary": "Howard uses the word absorbents when describing collecting vessels from the intestines. Trall’s series follows the same route in greater visual detail, through the mesenteric vessels to the thoracic duct. Their older naming makes the two descriptions harder to match without a cross-reference.",
+    "refs": [
+      {
+        "book": "howard-1832-v1",
+        "page": 28,
+        "label": "Howard on intestinal absorbents"
+      },
+      {
+        "book": "trall-1854",
+        "page": 146,
+        "label": "Trall on the collection pathway"
+      },
+      {
+        "book": "trall-1854",
+        "page": 147,
+        "label": "Diagram of the entire course"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The thoracic duct is the main channel carrying lymph from much of the body back to the venous circulation.",
+      "aliases": [
+        "chyle duct",
+        "lymphatic duct",
+        "absorbents"
+      ],
+      "related": [
+        "lacteals",
+        "mesentery"
+      ]
+    }
+  },
+  {
+    "id": "physiomedicalism-vital-force",
+    "category": "physicians",
+    "title": "Thurston’s physiomedical theory",
+    "summary": "In his preface he explains his aim of systematizing the school’s principles. The first part states the theorem; the next part derives his definitions of disease, inflammation, and other concepts from it. Read in that order to see which ideas are assumptions and which are conclusions within the system.",
+    "refs": [
+      {
+        "book": "thurston-1900",
+        "page": 11,
+        "label": "What Thurston set out to systematize"
+      },
+      {
+        "book": "thurston-1900",
+        "page": 21,
+        "label": "The stated theorem"
+      },
+      {
+        "book": "thurston-1900",
+        "page": 31,
+        "label": "Definitions derived from it"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "Thurston organized his medical philosophy around an assumed vital force. That historical theory is not a structure or mechanism in modern physiology.",
+      "aliases": [
+        "physio-medical",
+        "physiomedicalism",
+        "vital force",
+        "vitalism"
+      ],
+      "related": [
+        "howard-two-volume-guide",
+        "animal-heat"
+      ]
+    }
+  },
+  {
+    "id": "nerve-cell-plate",
+    "category": "anatomy",
+    "title": "A nerve cell in a 1900 medical plate",
+    "summary": "The caption credits L. F. Barker and depicts nerve cells in the context of a historical experiment. Compare it with Thurston’s illustrated index and with Howard’s earlier account, which works mainly at the level of visible brain and spinal structures. The plates show what different scales of observation meant to each writer.",
+    "refs": [
+      {
+        "book": "thurston-1900",
+        "page": 259,
+        "label": "Figure 5 and its original caption"
+      },
+      {
+        "book": "thurston-1900",
+        "page": 429,
+        "label": "List of illustrations"
+      },
+      {
+        "book": "howard-1832-v1",
+        "page": 32,
+        "label": "Earlier description of the brain and cord"
+      }
+    ],
+    "reference": {
+      "kind": "Historical anatomy",
+      "meaning": "A neuron is a specialized cell that receives and transmits signals. The labeled picture in Thurston is a historical illustration, not a measurement of all neurons.",
+      "aliases": [
+        "neuron",
+        "nerve cell",
+        "early microscopy"
+      ],
+      "related": [
+        "spine-and-curvature",
+        "physiomedicalism-vital-force"
+      ]
+    },
+    "plate": {
+      "book": "thurston-1900",
+      "page": 259,
+      "label": "Figure 5 · 1900 edition"
+    }
+  },
+  {
+    "id": "just-and-lust",
+    "category": "physicians",
+    "title": "Just, Lust, and the English Return to Nature",
+    "summary": "Lust’s preface presents the book to English-speaking readers; Just’s preface places his original in the context of opening the Jungborn. The publisher’s notice at the back talks about a second English volume as a future possibility, so it should not be treated as part of this 1903 copy.",
+    "refs": [
+      {
+        "book": "just-1903",
+        "page": 9,
+        "label": "Title page names the translator and volume"
+      },
+      {
+        "book": "just-1903",
+        "page": 13,
+        "label": "Lust’s preface"
+      },
+      {
+        "book": "just-1903",
+        "page": 15,
+        "label": "Just’s preface"
+      },
+      {
+        "book": "just-1903",
+        "page": 357,
+        "label": "The publisher’s notice"
+      }
+    ],
+    "reference": {
+      "kind": "Reading guide",
+      "meaning": "The English volume is Benedict Lust’s translation from an enlarged German edition. The translator and the author speak in separate voices.",
+      "aliases": [
+        "Adolf Just",
+        "Benedict Lust",
+        "Jungborn",
+        "nature cure"
+      ],
+      "related": [
+        "fruit-culture-in-just",
+        "howard-two-volume-guide"
+      ]
+    }
+  },
+  {
+    "id": "fruit-culture-in-just",
+    "category": "nutrition",
+    "title": "Fruit culture in Just’s nature-cure book",
+    "summary": "Near the end of the English volume, Just turns from bodily practices to acquiring and working a piece of land. Compare that discussion with the separate chapters on what to drink and the effect he attributed to diet. The contents page helps keep growing food, eating it, and his philosophical claims distinct.",
+    "refs": [
+      {
+        "book": "just-1903",
+        "page": 19,
+        "label": "Food and drink in the contents"
+      },
+      {
+        "book": "just-1903",
+        "page": 21,
+        "label": "Fruit culture in the contents"
+      },
+      {
+        "book": "just-1903",
+        "page": 285,
+        "label": "Land and fruit-growing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical diet",
+      "meaning": "In this book, fruit culture means growing fruit as well as eating it. The subject joins household land use to a theory about diet.",
+      "aliases": [
+        "fruit culture",
+        "orchard",
+        "diet reform"
+      ],
+      "related": [
+        "just-and-lust",
+        "trall-fruit-table"
       ]
     }
   }
