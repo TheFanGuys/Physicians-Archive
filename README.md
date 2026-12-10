@@ -26,3 +26,8 @@ The compiled starter site lives under `docs/`. In Settings → Pages choose “D
 
 ## Provenance and license
 The 1858 work is public domain in the U.S. The scan is credited to University of Connecticut Libraries / Internet Archive. See the [scan record](https://archive.org/details/americanfamilyph00king) and [facsimile rights record](https://commons.wikimedia.org/wiki/File:The_American_family_physician_-_or,_Domestic_guide_to_health_-_for_the_use_of_physicians,_families,_plantations,_ships,_travelers,_etc._(IA_americanfamilyph00king).pdf). PDF.js ships locally under Apache 2.0; license in `public/vendor`. Preserve the supplied reference art’s provenance before any public release.
+
+## Reading batch 01
+The Library retains all 63 requested titles, without sending readers to external search pages. Three titles are readable: King's *Family Physician* (1858), *American Eclectic Dispensatory* (1854), and both volumes of Felter and Lloyd's 1905 *King's American Dispensatory*. The 1854 holding is missing its last printed leaf (p. 1391), as documented by the contributing library. Its available pages remain readable; acquisition is not complete for that copy. See `data/edition-ledger.json` for provenance and hashes, and `data/reading-notes.json` for the first nine indexed topics. Compiled OCR packs retain original scan indices, not inferred printed-page numbers.
+
+To rebuild the public test site, run `npm ci` then `sh scripts/build_pages.sh`. For future ingestion, supply the verified originals and their matching OCR files to `scripts/ingest_dispensatories.py`. The full originals are kept out of the Pages tree; source scans included in the app are labeled separately from full OCR.
