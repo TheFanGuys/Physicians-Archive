@@ -101,7 +101,7 @@ function row(r:Row){
  const years=ready?[...new Set(matches.map(b=>b.yearLabel||String(b.year)))].join('–'):r.requested_year;
  const art=bookArt(matches[0]);
  return `<section class="book-shelf-row ${art?'book-with-art':''}">${art?`<img class="book-jacket" src="${esc(asset(art))}" alt="" width="62" height="88" loading="lazy">`:'<div class="book-spine" aria-hidden="true"></div>'}<div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
- ${ready?matches.map((b,i)=>`<div class="shelf-edition"><nav class="edition-actions" aria-label="Available edition"><a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Read volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>${b.partialReason?'<small class="variant-tag">Alternate or incomplete copy</small>':''}</nav>${downloadButtons(b)}${b.partialReason?`<details><summary>Edition note</summary><small>${esc(b.partialReason)}</small></details>`:''}</div>`).join(''):`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
+ ${ready?matches.map((b,i)=>`<div class="shelf-edition"><nav class="edition-actions" aria-label="Available edition"><a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Read volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>${b.partialReason?'<small class="variant-tag">Alternate or incomplete copy</small>':''}</nav>${downloadButtons(b)}<a class="source-related-link" href="#book-cards/${esc(b.id)}">Cards from this book</a>${b.partialReason?`<details><summary>Edition note</summary><small>${esc(b.partialReason)}</small></details>`:''}</div>`).join(''):`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
 }
 const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='all'?'':'/'+scope);
 const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-').replace(/[\u00ad\u200b]/g,'').replace(/ﬁ/g,'fi').replace(/ﬂ/g,'fl'));
@@ -166,7 +166,7 @@ function catalog(mode='catalog',shelfID=''){
  const libraryIndex=`<div class="shelf-hero"><span>The stacks</span><strong>${rows.length} titles</strong><p>Choose a room, pull a book off the shelf.</p></div>
  <div class="archive-room-grid">${libraryShelves.map((s,i)=>{const books=rows.filter(r=>(s.rows as readonly string[]).includes(r.id.slice(2)));const image={household:'conditions',herbarium:'botanicals',dispensary:'preparations',clinical:'physicians',schools:'schools',domestic:'nutrition',anatomical:'anatomy'}[s.id];const art='assets/shelves/'+image+'.webp';return `<a class="archive-room" href="#catalog/${s.id}">${art?`<img src="${esc(asset(art))}" alt="" width="80" height="104" loading="lazy">`:''}<div><small>ROOM ${String(i+1).padStart(2,'0')} · ${books.length} titles</small><h2>${esc(s.name)}</h2><p>${esc(s.summary)}</p></div><span aria-hidden="true">→</span></a>`;}).join('')}</div>`;
  show(mode==='timeline'?'Publication timeline':section?section.name:'The Original Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Read here or take a copy with you in EPUB or plain text.',`
- ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':''}
+ ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':'<a class="stack-back" href="#book-cards">Find reference cards by book →</a>'}
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
  <p id="download-status" class="sr" role="status"></p>
  ${mode==='timeline'?byDecade.map(([decade,list])=>`<h2 class="shelf-heading">${esc(decade)}</h2><div class="book-shelf">${list.map(row).join('')}</div>`).join(''):section?`<p class="shelf-count">${entries.length} titles · Author and year on every book</p><div class="book-shelf">${entries.map(row).join('')}</div>`:libraryIndex}`);
@@ -199,7 +199,7 @@ function category(key:string,az=false,letter='',pageArg=''){
  const currentList=(l:string,p=1)=>az?`#az/${l||'all'}/${p}`:`#category/${key}/${l||'all'}/${p}`;
  const list=filtered.slice((page-1)*pageSize,page*pageSize);
  const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
- const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a></nav>`;
+ const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a></nav>`;
  const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a></div>`;
  const alphabet=`<nav class="index-alphabet" aria-label="Filter by first letter"><a href="${currentList('')}"${!letter?' aria-current="page"':''}>All</a>${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>letters.has(l)?`<a href="${currentList(l)}"${l===letter?' aria-current="page"':''}>${l}</a>`:`<span>${l}</span>`).join('')}</nav>`;
  const numbers=[...new Set([1,page-2,page-1,page,page+1,page+2,last])].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
@@ -222,6 +222,25 @@ function sourceIndex(filter=''){
  <p class="shelf-count">${count} headings in ${items.length} volumes</p>
  <div class="source-index">${items.map(({b,contents})=>`<details ${filter?'open':''}><summary><strong>${esc(b.renditionLabel?b.title+' · '+b.renditionLabel:b.title)}</strong><small>${esc(b.author)} · ${esc(b.yearLabel||String(b.year))} · ${contents.length} headings</small></summary><ul class="book-toc">${contents.map(c=>`<li><a href="${readLink(b.id,c.page)}"><span>${esc(c.label)}</span><span>Page ${c.page}</span></a></li>`).join('')}</ul></details>`).join('')}</div>`);
  const form=$<HTMLFormElement>('#source-index-filter');form.onsubmit=e=>{e.preventDefault();location.hash='#source-index/'+encodeURIComponent(form.querySelector('input')!.value.trim());};
+}
+function bookCards(id=''){
+ const byBook=new Map<string,Topic[]>();
+ const sourcePages=new Set<string>();
+ for(const t of topics)for(const r of t.refs){
+  sourcePages.add(r.book+':'+r.page);
+  const found=byBook.get(r.book)||[];if(!found.includes(t))found.push(t);byBook.set(r.book,found);
+ }
+ const selected=bookOf(id), noCards=editions.filter(b=>!byBook.has(b.id)).length;
+ const books=editions.slice().sort((a,b)=>a.author.localeCompare(b.author)||a.year-b.year||a.title.localeCompare(b.title));
+ const cards=selected?byBook.get(id)||[]:[];
+ const byTitle=books.map(b=>`<li><a href="#book-cards/${esc(b.id)}"><span><strong>${esc(b.title)}</strong><br><small>${esc(b.author)} · ${esc(b.renditionLabel||b.yearLabel||b.year)}</small></span><span>${byBook.get(b.id)?.length||0} cards</span></a></li>`).join('');
+ show(selected?'Cards from this book':'Cards by book',selected?selected.title:'See what’s been turned into reference cards and follow those cards back to their books.',selected?
+ `<nav class="reference-tabs" aria-label="Book links"><a href="#book-cards">‹ All volumes</a><a href="${primaryBook(selected)}">Read book</a></nav>
+ <p class="shelf-count">${cards.length} source-linked ${cards.length===1?'card':'cards'} · ${selected.pages.toLocaleString()} digital pages</p>
+ ${cards.length?`<div class="reference-grid">${cards.map(topicSummary).join('')}</div>`:'<p>The text is available, but no reference cards cite this volume yet.</p>'}`:
+ `<nav class="reference-tabs" aria-label="Archive links"><a href="#category/all">‹ Encyclopedia</a><a href="#catalog">Library</a><a href="#source-index">Book contents</a></nav>
+ <p class="shelf-count">${topics.length} cards cite ${sourcePages.size.toLocaleString()} distinct book pages across ${editions.length-noCards} of ${editions.length} volumes. A citation count isn’t a measure of pages read or proofread.</p>
+ <ul class="book-toc source-volume-list">${byTitle}</ul>`);
 }
 function botanicalEntry(t:Topic){
  const b=t.botanical!;
@@ -251,7 +270,7 @@ function referenceEntry(t:Topic){
   <div class="botanical-name"><span>${esc(r.kind)}</span><a href="#category/${esc(t.category)}">${esc(referenceSections.find(c=>c[0]===t.category)?.[1]||'Encyclopedia')}</a></div>
   ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
   <div class="${picture?'botanical-spread':'reference-spread'}">
-  ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book illustration</figcaption></figure>`:''}
+  ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book page</figcaption></figure>`:''}
   <div class="botanical-matter"><section><h2>What it means</h2><p>${esc(r.meaning)}</p></section><section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section></div>
   </div><section class="botanical-accounts"><h2>From the books</h2><ul>${accounts}</ul></section>
   ${related.length?`<section class="botanical-related"><h2>Read next</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.title)}</a>`).join('')}</div></section>`:''}
@@ -385,6 +404,7 @@ function route(){
  else if(section==='catalog'||section==='timeline')catalog(section,arg);
  else if(section==='az')category('all',true,arg,arg2);
  else if(section==='source-index')sourceIndex(decode(arg));
+ else if(section==='book-cards')bookCards(arg);
  else if(section==='category'&&arg==='anatomy'){
  show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
  $('#view').querySelector('article')?.classList.add('paper-anatomy');

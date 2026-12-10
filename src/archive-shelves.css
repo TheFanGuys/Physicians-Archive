@@ -33,3 +33,6 @@
 .reference-illustrated a img{width:64px;height:88px;object-fit:contain;background:#f1dfba;flex:none}
 #reference-search button+button{border-inline-start:1px solid #a78656}
 @media(max-width:640px){.archive-room-grid{grid-template-columns:1fr}.archive-room{min-height:112px}.archive-room img{height:88px}.index-alphabet{gap:.22rem}.index-alphabet :is(a,span){min-width:1.95rem;min-height:2.12rem}.shelf-hero{min-height:165px}.archive-room p{font-size:.91rem}}
+.source-related-link{display:inline-block;color:#284636;font-size:.8rem;margin:.25rem 0}
+.source-volume-list li{padding:.28rem 0;border-bottom:1px solid #bbb098}
+.source-volume-list small{color:#604d33}

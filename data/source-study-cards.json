@@ -1,0 +1,196 @@
+[
+  {
+    "id": "ewell-tenth-edition-biography",
+    "category": "physicians",
+    "title": "James Ewell in the tenth edition",
+    "summary": "The 1847 printing opens a biographical sketch of James Ewell before the main book starts. The sketch identifies Belle Air in Prince William County as his birthplace and gives his birth date as February 16, 1773. Read this as the edition’s account of its author, rather than a first-person memoir.",
+    "refs": [
+      {
+        "book": "ewell-1847",
+        "page": 23,
+        "label": "Biographical sketch in the tenth edition"
+      }
+    ],
+    "plate": {
+      "book": "ewell-1847",
+      "page": 9,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "An edition introduction can tell you whose voice you are reading before you reach the author’s own text."
+    }
+  },
+  {
+    "id": "medicine-for-the-general-reader",
+    "category": "physicians",
+    "title": "Who were the household doctors writing for?",
+    "summary": "George Beard opens with examples of astronomy, geology, and chemistry reaching ordinary readers, including through newspapers. William Paine contrasts books written only for educated physicians with books written only for lay readers. His surgery section explicitly names students and nonmedical readers. Their prefaces make the intended audience visible.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 19,
+        "label": "Beard’s case for general knowledge of medical science"
+      },
+      {
+        "book": "paine-1859",
+        "page": 13,
+        "label": "Paine compares medical books for professionals and the public"
+      },
+      {
+        "book": "paine-1859",
+        "page": 479,
+        "label": "Audience named in the introduction to surgery"
+      }
+    ],
+    "plate": {
+      "book": "beard-1869",
+      "page": 11,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "Nineteenth-century medical books argued over how much technical material a reader without medical training could use."
+    }
+  },
+  {
+    "id": "publisher-testimonials",
+    "category": "physicians",
+    "title": "Testimonials in the first American Thomson edition",
+    "summary": "The American publisher thanks the subscribers and introduces certificates from American medical men. One of the letters on the same leaf is attributed to John R. B. Rodgers. These endorsements are part of how the publisher introduced the book to a new market, not evidence for the efficacy of its treatments.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 7,
+        "label": "American publisher’s advertisement and certificates"
+      }
+    ],
+    "plate": {
+      "book": "thomson-1802",
+      "page": 5,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "A subscriber helped support publication; a certificate in this context is a printed endorsement."
+    }
+  },
+  {
+    "id": "medical-glossaries",
+    "category": "preparations",
+    "title": "How a household medical glossary worked",
+    "summary": "Alexander Thomson puts his glossary near the back and describes it as an explanation of technical words he could not always avoid. The A entries mix names for parts of the body with period terms about disease and preparations. Definitions such as “acrimony” preserve the language of the author’s time.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 498,
+        "label": "Opening of the glossary"
+      }
+    ],
+    "plate": {
+      "book": "thomson-1802",
+      "page": 5,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "A historical glossary explains what the author meant, not what a word must mean in a modern clinical setting."
+    }
+  },
+  {
+    "id": "ewell-insensible-perspiration",
+    "category": "anatomy",
+    "title": "Insensible perspiration in Ewell’s description of skin",
+    "summary": "Ewell’s text describes moisture leaving the skin without obvious drops of sweat. It puts the image of minute funnels or “cutaneous chimneys” alongside observations of the outer skin and blistering. The literal pore counts and furnace-like comparisons belong to the printed account, not a modern anatomical measurement.",
+    "refs": [
+      {
+        "book": "ewell-1847",
+        "page": 49,
+        "label": "Skin and insensible perspiration"
+      }
+    ],
+    "plate": {
+      "book": "ewell-1847",
+      "page": 9,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "“Insensible” meant unnoticed: the moisture was not visible as beads of sweat."
+    }
+  },
+  {
+    "id": "passions-in-gunn",
+    "category": "physicians",
+    "title": "What Gunn called “the passions”",
+    "summary": "Gunn moves from personal conduct to political examples in the opening of this section. He describes the passions as having a purpose, but argues that their unchecked extremes can harm nations as well as individuals. It reads as moral philosophy within a family medical book.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 21,
+        "label": "Opening of “Of the Passions”"
+      }
+    ],
+    "plate": {
+      "book": "gunn-1834",
+      "page": 5,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "“Passions” here refers to strong emotions and impulses, not a particular diagnosis."
+    }
+  },
+  {
+    "id": "gunn-medical-flora-1863",
+    "category": "botanicals",
+    "title": "Why Gunn opened a separate medical flora",
+    "summary": "The 1863 volume changes from its medical discussions to a section explicitly titled “Introduction to Medical Flora.” Gunn uses that transition to set out his preference for plant-derived remedies and names roots, barks, and herbs. His argument explains the design of the book, not the safety of any plant.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 740,
+        "label": "Introduction to Medical Flora"
+      }
+    ],
+    "plate": {
+      "book": "gunn-1863",
+      "page": 739,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "In this book, “medical flora” names an organized section about plants discussed for medicinal use."
+    }
+  },
+  {
+    "id": "coles-social-obligations",
+    "category": "physicians",
+    "title": "Why a health book ends with social obligations",
+    "summary": "Coles closes this section by contrasting an isolated concern for oneself with contributing to the well-being of others. His image of a small part in the much larger work of human improvement ends on the same page. This belongs to the book’s moral argument, rather than its digestive or sleep chapters.",
+    "refs": [
+      {
+        "book": "coles-1848",
+        "page": 105,
+        "label": "Conclusion of “Social Obligations”"
+      }
+    ],
+    "plate": {
+      "book": "coles-1848",
+      "page": 7,
+      "label": "From the original edition",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Reading the historical books",
+      "meaning": "Some health reform books put the reader’s responsibilities to other people alongside personal habits."
+    }
+  }
+]
