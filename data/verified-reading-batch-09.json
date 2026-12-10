@@ -1,0 +1,473 @@
+[
+  {
+    "id": "goss-1889",
+    "row": "B026",
+    "identifier": "61631070R.nlm.nih.gov",
+    "pdf": "61631070R.pdf",
+    "title": "A Text Book of Materia Medica, Pharmacology, and Special Therapeutics",
+    "author": "I. J. M. Goss",
+    "year": 1889,
+    "titlePage": 7,
+    "datePage": 7,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1889",
+    "start": 11,
+    "titleToken": "MATERIAMEDICAPHARMACOLOGYANDSPECIALTHERAPEUTICS",
+    "pages": 648,
+    "textRange": [
+      7,
+      640
+    ],
+    "notes": "This revised second edition is dated 1889 on the title leaf and 1888 on the copyright leaf. The requested 1897 printing remains unverified.",
+    "partialReason": "This revised second edition is dated 1889 on the title leaf and 1888 on the copyright leaf. The requested 1897 printing remains unverified.",
+    "renditionLabel": "Read the 1889 edition",
+    "contents": [
+      [
+        7,
+        "Title page"
+      ],
+      [
+        11,
+        "Preface to second edition"
+      ],
+      [
+        13,
+        "Preface to first edition"
+      ],
+      [
+        640,
+        "Index (end)"
+      ]
+    ],
+    "anchors": [
+      [
+        11,
+        "preface to second edition"
+      ]
+    ],
+    "images": [
+      7,
+      8,
+      11,
+      640
+    ],
+    "publisher": "Chicago : W.T. Keener",
+    "contributor": "U.S. National Library of Medicine",
+    "sha256": "8787acf6a5ffd2fafd3dff17dd782506063a92140960a10362ccbb5f4e8b78be",
+    "xmlSha1": "551df84fc7043c3956a6d7d89e19869a4bfb3bcf"
+  },
+  {
+    "id": "ellingwood-1905",
+    "row": "B029",
+    "identifier": "asystematictrea01lloygoog",
+    "pdf": "asystematictrea01lloygoog.pdf",
+    "title": "A Systematic Treatise on Materia Medica and Therapeutics",
+    "author": "Finley Ellingwood, with John Uri Lloyd",
+    "year": 1905,
+    "titlePage": 6,
+    "datePage": 7,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1905",
+    "start": 10,
+    "titleToken": "TREATISEONMATERIAMEDIGAANDTHERAPEUTICS",
+    "pages": 829,
+    "textRange": [
+      6,
+      824
+    ],
+    "notes": "The Harvard copy identifies itself as the fifth edition, dated 1905. It is a related earlier work, not the requested 1907 revision.",
+    "partialReason": "The Harvard copy identifies itself as the fifth edition, dated 1905. It is a related earlier work, not the requested 1907 revision.",
+    "renditionLabel": "Read Ellingwood’s 1905 treatise",
+    "contents": [
+      [
+        6,
+        "Title page"
+      ],
+      [
+        10,
+        "Preface"
+      ],
+      [
+        12,
+        "First-edition preface"
+      ],
+      [
+        16,
+        "Contents"
+      ],
+      [
+        824,
+        "Disease index (end)"
+      ]
+    ],
+    "anchors": [
+      [
+        12,
+        "preface to the first edition"
+      ]
+    ],
+    "images": [
+      6,
+      7,
+      12,
+      824
+    ],
+    "publisher": "Chicgo, Chicago Medical Times Publishing Co., it 1",
+    "contributor": "Harvard University",
+    "sha256": "b957908b4a3050f529ef5220fc16ec05bf456c97e6834eaeee1052499b0e8ef2",
+    "xmlSha1": "fe896c568b01d1734c425bc73fcdc7235f9b210a"
+  },
+  {
+    "id": "locke-felter-1895",
+    "row": "B031",
+    "identifier": "syllabusofeclect00lock",
+    "pdf": "syllabusofeclect00lock.pdf",
+    "title": "Syllabus of Eclectic Materia Medica and Therapeutics",
+    "author": "Frederick J. Locke, edited by Harvey W. Felter",
+    "year": 1895,
+    "titlePage": 5,
+    "datePage": 5,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1895",
+    "start": 9,
+    "titleToken": "ECLECTICMATERIAMEDICAANDTHERAPEUTICS",
+    "pages": 480,
+    "textRange": [
+      5,
+      474
+    ],
+    "notes": "The title and copyright leaves of this Library of Congress copy both read 1895. The requested 1909 printing remains unverified.",
+    "partialReason": "The title and copyright leaves of this Library of Congress copy both read 1895. The requested 1909 printing remains unverified.",
+    "renditionLabel": "Read the 1895 edition",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Preface"
+      ],
+      [
+        9,
+        "Introduction"
+      ],
+      [
+        23,
+        "Classification of remedies"
+      ]
+    ],
+    "anchors": [
+      [
+        9,
+        "materia medica treats"
+      ]
+    ],
+    "images": [
+      5,
+      6,
+      7
+    ],
+    "publisher": "Cincinnati, Scudder",
+    "contributor": "The Library of Congress",
+    "sha256": "3d13a4817f09c4311e5bed91400b5f7d4077b7cbbdf32d58c216fd3e65bc1187",
+    "xmlSha1": "a3d67d8b4d3497b00a78bdcc72fa3a1b55e87cf9"
+  },
+  {
+    "id": "thornton-1810-incomplete",
+    "row": "B033",
+    "identifier": "anewfamilyherba00bewigoog",
+    "pdf": "anewfamilyherba00bewigoog.pdf",
+    "title": "A New Family Herbal",
+    "author": "Robert John Thornton",
+    "year": 1810,
+    "titlePage": 5,
+    "datePage": 5,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1810",
+    "start": 19,
+    "titleToken": "ANEWFAMILYHERBAL",
+    "pages": 896,
+    "textRange": [
+      5,
+      891
+    ],
+    "notes": "The Harvard title leaf reads 1810. This scan has 896 images including front matter and ads; the original is cataloged as xvi plus 901 printed pages. The general index is present, but the scanned body has gaps.",
+    "partialReason": "The Harvard title leaf reads 1810. This scan has 896 images including front matter and ads; the original is cataloged as xvi plus 901 printed pages. The general index is present, but the scanned body has gaps.",
+    "renditionLabel": "Read the surviving 1810 pages",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Dedication"
+      ],
+      [
+        11,
+        "Alphabetical plant index"
+      ],
+      [
+        19,
+        "First plant entry"
+      ],
+      [
+        31,
+        "European olive"
+      ],
+      [
+        891,
+        "General index (end)"
+      ]
+    ],
+    "anchors": [
+      [
+        11,
+        "alphabetical table of contents"
+      ]
+    ],
+    "images": [
+      5,
+      11,
+      19,
+      31,
+      891
+    ],
+    "publisher": "London, Printed for R. Phillips [by R. Taylor]",
+    "contributor": "Harvard University",
+    "sha256": "ad1d37cb12ab15d6b2c1507bac0079c40f039fc758a6ce9b8bacd31d253be43d",
+    "xmlSha1": "bc511bf84564bb621105f77a8c356f83e348314c"
+  },
+  {
+    "id": "culpeper-1826-manchester",
+    "row": "B036",
+    "identifier": "b22007027",
+    "pdf": "b22007027.pdf",
+    "title": "Culpeper’s Complete Herbal and English Physician",
+    "author": "Nicholas Culpeper",
+    "year": 1826,
+    "titlePage": 5,
+    "datePage": 5,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1826",
+    "start": 11,
+    "titleToken": "COMPLETEHERBALANDENGLISHPHYSICIAN",
+    "pages": 362,
+    "textRange": [
+      5,
+      360
+    ],
+    "notes": "This Manchester herbal is dated 1826 and includes the British Florist. It is not the separately published 1826 Taunton English Physician Enlarged cataloged by the Huntington.",
+    "partialReason": "This Manchester herbal is dated 1826 and includes the British Florist. It is not the separately published 1826 Taunton English Physician Enlarged cataloged by the Huntington.",
+    "renditionLabel": "Read the 1826 Manchester edition",
+    "contents": [
+      [
+        5,
+        "Title page"
+      ],
+      [
+        7,
+        "Preface"
+      ],
+      [
+        11,
+        "Herbal opens with agrimony"
+      ],
+      [
+        318,
+        "The British Florist"
+      ],
+      [
+        360,
+        "Florist index"
+      ]
+    ],
+    "anchors": [
+      [
+        360,
+        "index to the british florist"
+      ]
+    ],
+    "images": [
+      5,
+      11,
+      27,
+      360
+    ],
+    "publisher": "Manchester : J. Gleave",
+    "contributor": "Wellcome Library",
+    "sha256": "014cbd65cc1dd4e6be6877dfe63e7faea7bb5862e5170278b5c19a5d5e349824",
+    "xmlSha1": "b442d60f9c651cc4484c8320d868dcb31f579a92"
+  },
+  {
+    "id": "kneipp-my-will-1896",
+    "row": "B056",
+    "identifier": "mywilllegacytohe00knei",
+    "pdf": "mywilllegacytohe00knei.pdf",
+    "title": "My Will: A Legacy to the Healthy and the Sick",
+    "author": "Sebastian Kneipp",
+    "year": 1896,
+    "titlePage": 9,
+    "datePage": 9,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1896",
+    "start": 21,
+    "titleToken": "MYWILLALEGACYTO",
+    "pages": 462,
+    "textRange": [
+      9,
+      449
+    ],
+    "notes": "The Countway copy has an 1896 London title leaf and describes itself as translated from the ninth German edition. The requested 1895 printing is not verified.",
+    "partialReason": "The Countway copy has an 1896 London title leaf and describes itself as translated from the ninth German edition. The requested 1895 printing is not verified.",
+    "renditionLabel": "Read the 1896 translation",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        11,
+        "Preface"
+      ],
+      [
+        21,
+        "Part I, General Remarks"
+      ],
+      [
+        449,
+        "Contents"
+      ]
+    ],
+    "anchors": [
+      [
+        21,
+        "general remarks"
+      ]
+    ],
+    "images": [
+      8,
+      9,
+      21,
+      449
+    ],
+    "publisher": "London : H. Grevel",
+    "contributor": "Francis A. Countway Library of Medicine",
+    "sha256": "8448df93af91a3af8bc8ec6cc3794a3d940ecac5a71b2adedd227dad84a388d9",
+    "xmlSha1": "5cb0d087043cfd3f29c3c3b6c80335e8a4bab9eb"
+  },
+  {
+    "id": "purinton-1906",
+    "row": "B060",
+    "identifier": "philosophyoffast00puri",
+    "pdf": "philosophyoffast00puri.pdf",
+    "title": "The Philosophy of Fasting",
+    "author": "Edward Earle Purinton",
+    "year": 1906,
+    "titlePage": 9,
+    "datePage": 10,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1906",
+    "start": 13,
+    "titleToken": "THEPHILOSOPHYOFFASTING",
+    "pages": 144,
+    "textRange": [
+      9,
+      138
+    ],
+    "notes": "Both the title and copyright leaves of this New York Public Library copy read 1906. This is an alternate to the requested 1905 entry.",
+    "partialReason": "Both the title and copyright leaves of this New York Public Library copy read 1906. This is an alternate to the requested 1905 entry.",
+    "renditionLabel": "Read the 1906 edition",
+    "contents": [
+      [
+        9,
+        "Title page"
+      ],
+      [
+        11,
+        "Contents"
+      ],
+      [
+        13,
+        "Opening address"
+      ],
+      [
+        15,
+        "A personal prologue"
+      ],
+      [
+        138,
+        "Closing printed page"
+      ]
+    ],
+    "anchors": [
+      [
+        15,
+        "a personal prologue"
+      ]
+    ],
+    "images": [
+      9,
+      10,
+      11,
+      138
+    ],
+    "publisher": "New York, B. Lust",
+    "contributor": "New York Public Library",
+    "sha256": "a8b781471fe9bd5193733ad36695cafa28c81e8c4cdeb64a0220241a40e83cbe",
+    "xmlSha1": "d357b3110cc5f1129e4a6d378e76b5e7a1b0720f"
+  },
+  {
+    "id": "jones-scudder-1874",
+    "row": "B018",
+    "identifier": "americaneclecti02jonegoog",
+    "pdf": "americaneclecti02jonegoog.pdf",
+    "title": "The American Eclectic Materia Medica and Therapeutics: General and Special Therapeutics",
+    "author": "Lorenzo E. Jones and John M. Scudder",
+    "year": 1874,
+    "titlePage": 8,
+    "datePage": 8,
+    "dateEvidence": "title-facsimile",
+    "dateToken": "1874",
+    "start": 14,
+    "titleToken": "AMERICANECLECTIC",
+    "pages": 324,
+    "textRange": [
+      8,
+      314
+    ],
+    "notes": "The title leaf names both authors and reads 1874. It announces two volumes, but this digital copy is the General and Special Therapeutics portion only. It does not establish a complete set or the requested 1858 printing.",
+    "partialReason": "Only the General and Special Therapeutics portion of this 1874 printing is available here. The requested 1858 printing is not verified.",
+    "renditionLabel": "Read the 1874 Therapeutics portion",
+    "contents": [
+      [
+        8,
+        "Title page"
+      ],
+      [
+        12,
+        "Preface"
+      ],
+      [
+        14,
+        "Part I: General Therapeutics"
+      ]
+    ],
+    "anchors": [
+      [
+        14,
+        "general therapeutics"
+      ]
+    ],
+    "images": [
+      8,
+      9,
+      14
+    ],
+    "publisher": "Cincinnati: Medical Publishing Company",
+    "contributor": "Library stamp: Lane Medical Library; Internet Archive record lists contributor as unknown",
+    "sha256": "85054f1e220d0626230723456834a96922d8a7abaaf91f885f82ee89064a2a15",
+    "xmlSha1": "2be9afec55518f9e4857e6c9125a17e3c1bea48e"
+  }
+]

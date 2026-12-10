@@ -5931,5 +5931,310 @@
         "stout-five-schools"
       ]
     }
+  },
+  {
+    "id": "goss-two-prefaces",
+    "category": "physicians",
+    "title": "Goss’s two prefaces and two dates",
+    "summary": "The title leaf identifies the revised second edition. The separate copyright leaf reads 1888. You can compare the two prefaces inside the reader rather than treating either date as proof of the requested 1897 printing.",
+    "refs": [
+      {
+        "book": "goss-1889",
+        "page": 7,
+        "label": "Second-edition title leaf"
+      },
+      {
+        "book": "goss-1889",
+        "page": 8,
+        "label": "Copyright leaf"
+      },
+      {
+        "book": "goss-1889",
+        "page": 11,
+        "label": "Second-edition preface"
+      },
+      {
+        "book": "goss-1889",
+        "page": 13,
+        "label": "First-edition preface"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The 1889 volume keeps the preface from the first edition next to a new one.",
+      "aliases": [
+        "I. J. M. Goss",
+        "1889",
+        "1888",
+        "second edition"
+      ],
+      "related": [
+        "goodenough-1904-imprint",
+        "scudder-three-reference-books"
+      ]
+    }
+  },
+  {
+    "id": "ellingwood-and-lloyd",
+    "category": "physicians",
+    "title": "Ellingwood and Lloyd in the 1905 treatise",
+    "summary": "Ellingwood’s first-edition preface is retained alongside the later preface. The contents group entries by the systems or processes they were historically thought to affect. This is the 1905 fifth edition, not a reproduction of the 1907 revision.",
+    "refs": [
+      {
+        "book": "ellingwood-1905",
+        "page": 6,
+        "label": "Fifth-edition title leaf"
+      },
+      {
+        "book": "ellingwood-1905",
+        "page": 12,
+        "label": "First-edition preface"
+      },
+      {
+        "book": "ellingwood-1905",
+        "page": 16,
+        "label": "Opening of contents"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "This fifth edition credits Lloyd with a separate contribution on pharmacy and pharmacognosy.",
+      "aliases": [
+        "Finley Ellingwood",
+        "John Uri Lloyd",
+        "fifth edition",
+        "1905"
+      ],
+      "related": [
+        "scudder-three-reference-books",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "locke-lecture-to-book",
+    "category": "physicians",
+    "title": "How Locke’s lectures became the Syllabus",
+    "summary": "The title leaf names Locke’s lectures, Felter’s pharmacological additions and Lloyd’s notes. The preface describes why the editors assembled the book. The 1895 copyright and imprint identify the edition in this reader.",
+    "refs": [
+      {
+        "book": "locke-felter-1895",
+        "page": 5,
+        "label": "Title and editorial credits"
+      },
+      {
+        "book": "locke-felter-1895",
+        "page": 7,
+        "label": "Preface"
+      },
+      {
+        "book": "locke-felter-1895",
+        "page": 9,
+        "label": "Introductory definitions"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "The Syllabus combines lecture notes with later editorial additions.",
+      "aliases": [
+        "Frederick J. Locke",
+        "Harvey W. Felter",
+        "John Uri Lloyd",
+        "1895",
+        "lecture notes"
+      ],
+      "related": [
+        "goodenough-how-compiled",
+        "scudder-office-pharmacy"
+      ]
+    }
+  },
+  {
+    "id": "thornton-index-and-engravers",
+    "category": "botanicals",
+    "title": "Thornton’s plant index and wood engravings",
+    "summary": "The title leaf credits Henderson with the drawings and Thomas Bewick with the wood engravings. The table pairs plant names with historical classes and orders. The single surviving digital copy in this reader has gaps, so a printed index number may not correspond to an available page.",
+    "refs": [
+      {
+        "book": "thornton-1810-incomplete",
+        "page": 5,
+        "label": "Artists credited on title page"
+      },
+      {
+        "book": "thornton-1810-incomplete",
+        "page": 11,
+        "label": "Alphabetical table"
+      },
+      {
+        "book": "thornton-1810-incomplete",
+        "page": 19,
+        "label": "Ginger engraving and entry"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Thornton gives readers English names and Latin names in a separate alphabetical table.",
+      "aliases": [
+        "Robert John Thornton",
+        "Thomas Bewick",
+        "Henderson",
+        "1810",
+        "new family herbal"
+      ],
+      "related": [
+        "bigelow-from-field-to-plate",
+        "culpeper-first-and-complete"
+      ]
+    }
+  },
+  {
+    "id": "culpeper-manchester-florist",
+    "category": "botanicals",
+    "title": "Culpeper’s 1826 Manchester herbal and its separate florist",
+    "summary": "The imprint identifies J. Gleave and Son. The opening herbal article is agrimony; the florist has its own page sequence and index. A separate 1826 Taunton printing is not represented by these pages.",
+    "refs": [
+      {
+        "book": "culpeper-1826-manchester",
+        "page": 5,
+        "label": "Manchester imprint"
+      },
+      {
+        "book": "culpeper-1826-manchester",
+        "page": 11,
+        "label": "Herbal opening"
+      },
+      {
+        "book": "culpeper-1826-manchester",
+        "page": 360,
+        "label": "Separate florist index"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The Manchester volume combines an herbal with a separately paginated florist.",
+      "aliases": [
+        "Nicholas Culpeper",
+        "J. Gleave",
+        "Manchester",
+        "1826",
+        "British Florist"
+      ],
+      "related": [
+        "culpeper-first-and-complete",
+        "culpeper-two-copies"
+      ]
+    }
+  },
+  {
+    "id": "kneipp-my-will-imprint",
+    "category": "physicians",
+    "title": "Kneipp’s My Will in English",
+    "summary": "This copy is distinct from Kneipp’s My Water-Cure and Thus Shalt Thou Live, which are also in the library. Its title leaf reads 1896 and its contents appear near the back, after the main text.",
+    "refs": [
+      {
+        "book": "kneipp-my-will-1896",
+        "page": 9,
+        "label": "London title leaf"
+      },
+      {
+        "book": "kneipp-my-will-1896",
+        "page": 21,
+        "label": "Opening part"
+      },
+      {
+        "book": "kneipp-my-will-1896",
+        "page": 449,
+        "label": "Contents near the back"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The London title leaf identifies this as a translation from the ninth German edition.",
+      "aliases": [
+        "Sebastian Kneipp",
+        "My Will",
+        "1896",
+        "H. Grevel",
+        "ninth German edition"
+      ],
+      "related": [
+        "kneipp-two-english-books",
+        "kneipp-books-light"
+      ]
+    }
+  },
+  {
+    "id": "purinton-publication-leaves",
+    "category": "physicians",
+    "title": "Dating Purinton’s Philosophy of Fasting",
+    "summary": "The New York Public Library copy begins with contents and a personal prologue. It is an early twentieth-century author’s personal argument, not a handbook of established dietary guidance.",
+    "refs": [
+      {
+        "book": "purinton-1906",
+        "page": 9,
+        "label": "Title page"
+      },
+      {
+        "book": "purinton-1906",
+        "page": 10,
+        "label": "Copyright"
+      },
+      {
+        "book": "purinton-1906",
+        "page": 15,
+        "label": "Personal prologue"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The title and copyright leaves give the same 1906 date.",
+      "aliases": [
+        "Edward Earle Purinton",
+        "Benedict Lust",
+        "1906",
+        "The Philosophy of Fasting"
+      ],
+      "related": [
+        "kuhne-dated-preface",
+        "guernsey-1905-structure"
+      ]
+    }
+  },
+  {
+    "id": "jones-scudder-joint-title",
+    "category": "physicians",
+    "title": "The joint Jones and Scudder title",
+    "summary": "The title announces two volumes, but this scan contains the General and Special Therapeutics portion. Later single-author Scudder books with similar names remain separate archive records. The 1874 witness does not establish the requested 1858 printing.",
+    "refs": [
+      {
+        "book": "jones-scudder-1874",
+        "page": 8,
+        "label": "Joint title leaf"
+      },
+      {
+        "book": "jones-scudder-1874",
+        "page": 12,
+        "label": "Preface"
+      },
+      {
+        "book": "jones-scudder-1874",
+        "page": 14,
+        "label": "General Therapeutics opening"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "The 1874 title leaf confirms the joint attribution to Jones and Scudder.",
+      "aliases": [
+        "Lorenzo E. Jones",
+        "John M. Scudder",
+        "American Eclectic Materia Medica",
+        "1874"
+      ],
+      "related": [
+        "scudder-three-reference-books",
+        "locke-lecture-to-book"
+      ]
+    }
   }
 ]

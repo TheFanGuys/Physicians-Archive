@@ -134,8 +134,8 @@ function catalog(mode='catalog'){
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
  <h2 class="shelf-heading">Ready to read <small>${available.length} titles</small></h2>
  <div class="book-shelf">${available.map(row).join('')}</div>
- ${incomplete.length?`<h2 class="shelf-heading">Available in part <small>${incomplete.length} titles</small></h2><div class="book-shelf">${incomplete.map(row).join('')}</div>`:""}
- <details class="books-pending"><summary>Full book list · ${pending.length} titles not yet available</summary><div class="book-shelf">${pending.map(row).join('')}</div></details>`);
+ ${incomplete.length?`<h2 class="shelf-heading">Other editions and incomplete copies <small>${incomplete.length} titles</small></h2><div class="book-shelf">${incomplete.map(row).join('')}</div>`:""}
+ ${pending.length?`<details class="books-pending"><summary>Full book list · ${pending.length} titles not yet available</summary><div class="book-shelf">${pending.map(row).join('')}</div></details>`:""}`);
  const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),'books');};
 }
 const referenceSections=[['all','All cards'],['conditions','Symptoms & conditions'],['botanicals','Botanical Library'],['anatomy','Human Anatomy'],['preparations','Preparations'],['physicians','Physicians'],['nutrition','Food & nutrition']];

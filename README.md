@@ -67,3 +67,11 @@ Ten more requested titles are readable: Beard (1869), Scudder (1883 and 1891), W
 Ten editorial cards were added and seven existing cards extended. The 144-entry reference collection links within the reader. The brief definition in the scarlet fever entry was checked against the CDC's clinical guidance: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html. Historical books and claims are indexed separately from editorial explanations.
 
 Rebuild with `python scripts/ingest_verified_readers.py <directory> data/verified-reading-batch-05.json`, `python scripts/merge_batch_05_notes.py`, and `sh scripts/build_pages.sh`.
+
+## Reading batch 09
+
+All 63 requested catalog rows now open text in the Archive. Of those, 52 are in the verified reading collection and 11 have incomplete copies or different editions. The archive has 35,239 digitized pages and 184 source-linked reference cards. Eight new holdings add 4,145 pages. The requested bibliography stays unchanged; the alternate imprints are labeled in the catalog and reader.
+
+This batch includes the surviving pages of Thornton's 1810 herbal; Culpeper's 1826 Manchester edition (not the separate Taunton edition); the General and Special Therapeutics portion of Jones and Scudder's 1874 edition; the 1889 Goss; Ellingwood's 1905 fifth edition; Locke and Felter's 1895 Syllabus; Kneipp's 1896 English translation of My Will; and Purinton's 1906 printing. The scanned title and copyright leaves are available in the appropriate reader entries. Transcriptions are searchable, not fully proofread.
+
+To reproduce the batch with the original public-domain PDFs, matching DjVu OCR XML files, and Internet Archive metadata, run `python scripts/ingest_verified_readers.py <directory> data/verified-reading-batch-09.json`, `python scripts/merge_batch_09_notes.py`, and `sh scripts/build_pages.sh`.

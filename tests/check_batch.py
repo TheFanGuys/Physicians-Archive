@@ -61,3 +61,16 @@ if b:=by_id.get('culpeper-1652'):
  assert 'Adders Tongue' in texts[b['id']][32] and 'ALPHABETICAL CATALOGUE' in texts[b['id']][191]
 
 assert c['stats'].get('partial',0)==len({b['row'] for b in books}-{b['row'] for b in books if not b.get('partialReason')})
+
+# Batch 09: substitutes and incomplete scans must not silently satisfy exact edition requests.
+batch9 = json.loads(Path('data/verified-reading-batch-09.json').read_text())
+rows = {r['id']:r for r in c['rows']}
+for expected in batch9:
+ b = by_id[expected['id']]
+ assert b['year'] == expected['year'] and b['pages'] == expected['pages']
+ assert b['partialReason'] and rows[b['row']]['status'] == 'Partially readable'
+ assert str(b['datePage']) in b['scans']
+ assert b['renditionLabel'] and len(index[b['id']]['contents']) >= 3
+ for page, token in expected['anchors']:
+  assert token in ' '.join(texts[b['id']][page-1].lower().split())
+assert len({b['row'] for b in books} | {'B009'}) == len(c['rows'])
