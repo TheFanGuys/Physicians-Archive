@@ -23,10 +23,16 @@ for s in spec:
     id,ia=s['id'],s['identifier']
     meta=read(src/(ia+'.meta.json'))
     sourcefiles={f['name']:f for f in meta['files']}
-    pdf=src/s['pdf']; xml=src/(ia+'_djvu.xml')
+    pdf=src/s['pdf']; xml=pdf.with_name(pdf.stem+'_djvu.xml')
     assert digest(pdf,'sha256')==s['sha256'] and digest(pdf,'sha1')==sourcefiles[pdf.name]['sha1']
-    assert digest(xml,'sha1')==s['xmlSha1']==sourcefiles[xml.name]['sha1']
-    pages=text_pages(xml)
+    ocr=s.get('ocrSource','djvu-xml')
+    if ocr=='pdf-text-layer':
+        with fitz.open(pdf) as doc:
+            pages=[page.get_text(sort=True).strip() for page in doc]
+    else:
+        assert ocr=='djvu-xml',ocr
+        assert digest(xml,'sha1')==s['xmlSha1']==sourcefiles[xml.name]['sha1']
+        pages=text_pages(xml)
     start=s['start']; tp=s['titlePage']
     with fitz.open(pdf) as doc:
         assert len(doc)==len(pages)==s['pages'],id
@@ -35,7 +41,10 @@ for s in spec:
         date=s.get('datePage',tp)
         evidence=re.sub(r'[^A-Z0-9]','',pages[date-1].upper())
         assert s.get('dateToken',str(s['year'])) in evidence,(id,date,evidence[-100:])
-        assert pages[start-1].strip() and sum(bool(x.strip()) for x in pages)/len(pages)>.85,id
+        lo,hi=s.get('textRange',[1,len(pages)])
+        assert 1<=lo<=start<=hi<=len(pages),id
+        checked=pages[lo-1:hi]
+        assert pages[start-1].strip() and sum(bool(x.strip()) for x in checked)/len(checked)>.85,id
         for p,n in s['anchors']:
             assert n.lower() in ' '.join(pages[p-1].lower().split()), (id,p,n)
         scans={}
@@ -54,7 +63,7 @@ for s in spec:
     new.append({**{key:s[key] for key in ('id','row','title','author','year','titlePage','pages','publisher','contributor','sha256')},
                 'datePage':s.get('datePage',tp),'dateToken':s.get('dateToken',str(s['year'])),'ocrParts':parts,'scans':scans,'source':f'https://archive.org/details/{ia}','original':original,
                 'notes':s.get('notes',''),'rights':'Historical work: public domain in the United States',
-                'transcription':'Page-aligned source OCR, not fully proofread.'})
+                'ocrSource':ocr,'transcription':'Page-aligned source OCR, not fully proofread.'})
     index[id]=dict(start=start,contents=[dict(label=label,page=p) for p,label in s['contents']])
 ids={x['id'] for x in new}
 eds=[x for x in editions if x['id'] not in ids]+new

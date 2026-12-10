@@ -136,7 +136,7 @@
     "id": "dispensatory-genre",
     "category": "preparations",
     "title": "What a dispensatory was for",
-    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised. Coxe’s preface shows another purpose of a dispensatory: explaining where named standards disagreed before readers reached the alphabetical entries.",
+    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised. Coxe’s preface shows another purpose of a dispensatory: explaining where named standards disagreed before readers reached the alphabetical entries. In the 1836 Domestic Physician, the authors separate materia medica (properties of substances) from pharmacy (preparation). The two headings give a practical way to find different kinds of evidence in a single volume.",
     "refs": [
       {
         "book": "king-1854",
@@ -157,6 +157,16 @@
         "book": "coxe-1831",
         "page": 17,
         "label": "Opening of the reference proper"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 25,
+        "label": "Part II · Materia medica"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 50,
+        "label": "Part III · Pharmacy"
       }
     ]
   },
@@ -256,7 +266,7 @@
     "id": "bigelow-bloodroot",
     "category": "botanicals",
     "title": "Bloodroot: A spring flower with several names",
-    "summary": "Bigelow records bloodroot, puccoon, and red root for Sanguinaria canadensis. He distinguishes the white spring flowers from the orange juice he observed in a cut root. The later English index sends “red root” back to the bloodroot entry, a useful example of a historical name cross-reference. Rafinesque gives the names and distinguishing botanical characters in Volume II and illustrates bloodroot in plate 83.",
+    "summary": "Bigelow records bloodroot, puccoon, and red root for Sanguinaria canadensis. He distinguishes the white spring flowers from the orange juice he observed in a cut root. The later English index sends “red root” back to the bloodroot entry, a useful example of a historical name cross-reference. Rafinesque gives the names and distinguishing botanical characters in Volume II and illustrates bloodroot in plate 83. The 1836 Gardner and Aylworth entry also uses the Latin name and singles out the reddish-orange juice. Their attributed effects belong to historical pharmacy, not to safe uses of the plant today.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -283,6 +293,11 @@
         "page": 643,
         "label": "Rafinesque’s bloodroot plate (No. 83)",
         "view": "plate"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 38,
+        "label": "Blood root entry"
       }
     ],
     "botanical": {
@@ -1033,7 +1048,7 @@
     "id": "trachea-and-bronchi",
     "category": "anatomy",
     "title": "Trachea and bronchi",
-    "summary": "In Trall’s side view of the throat, the trachea is No. 9 and the esophagus is No. 12. King discusses the bronchial tubes under bronchitis, sometimes using windpipe more broadly than we do today.",
+    "summary": "In Trall’s side view of the throat, the trachea is No. 9 and the esophagus is No. 12. King discusses the bronchial tubes under bronchitis, sometimes using windpipe more broadly than we do today. Searle’s second plate explanation traces the windpipe into its dividing air tubes, separately from the main veins that carry blood back to the heart.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1044,6 +1059,11 @@
         "book": "king-1858",
         "page": 270,
         "label": "King’s entry on the bronchial tubes"
+      },
+      {
+        "book": "searle-1860",
+        "page": 19,
+        "label": "Explanation of plate II"
       }
     ],
     "reference": {
@@ -1074,7 +1094,7 @@
     "id": "diaphragm",
     "category": "anatomy",
     "title": "Diaphragm",
-    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs. Howard introduces the division of the trunk before he takes up what individual structures do. Compare this description of the body cavity to King’s use of the term in a symptom chapter.",
+    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs. Howard introduces the division of the trunk before he takes up what individual structures do. Compare this description of the body cavity to King’s use of the term in a symptom chapter. Gardner and Aylworth use “midriff” for the diaphragm and describe it as the partition between the chest and abdomen. Searle makes it a labeled landmark below the heart in his first plate.",
     "refs": [
       {
         "book": "king-1858",
@@ -1090,6 +1110,16 @@
         "book": "howard-1832-v1",
         "page": 28,
         "label": "Howard’s description of the thorax"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 18,
+        "label": "The midriff"
+      },
+      {
+        "book": "searle-1860",
+        "page": 18,
+        "label": "Plate I explanation"
       }
     ],
     "reference": {
@@ -1937,7 +1967,7 @@
     "id": "pertussis",
     "category": "conditions",
     "title": "Whooping cough",
-    "summary": "King spells it hooping-cough. He describes successive stages, first resembling an ordinary respiratory illness and later distinguished by the pattern of the cough.",
+    "summary": "King spells it hooping-cough. He describes successive stages, first resembling an ordinary respiratory illness and later distinguished by the pattern of the cough. North puts “hooping or chin cough” alongside cough and cold in a single chapter. That heading helps locate older spellings without treating those illnesses as interchangeable.",
     "refs": [
       {
         "book": "king-1858",
@@ -1948,6 +1978,11 @@
         "book": "king-1858",
         "page": 400,
         "label": "End of the chapter"
+      },
+      {
+        "book": "north-1830",
+        "page": 172,
+        "label": "The hooping or chin cough chapter"
       }
     ],
     "reference": {
@@ -4684,6 +4719,437 @@
       "related": [
         "kneipp-books-light",
         "trall-cookbook-guide"
+      ]
+    }
+  },
+  {
+    "id": "alexander-and-samuel-thomson",
+    "category": "physicians",
+    "title": "Alexander Thomson and Samuel Thomson: Two different writers",
+    "summary": "Alexander Thomson’s New York edition opens with publisher James Oram’s advertisement and a chapter on the structure of the human body. Day’s later New York manual explicitly credits Samuel Thomson in its introduction, and Samuel’s separate 1835 volume includes a personal narrative and a guide. Check the author’s given name rather than relying on “Thomson” on an index card.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 7,
+        "label": "Oram’s advertisement"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 17,
+        "label": "Alexander Thomson on the body"
+      },
+      {
+        "book": "day-1833",
+        "page": 13,
+        "label": "Day names Samuel Thomson"
+      }
+    ],
+    "reference": {
+      "kind": "People and books",
+      "meaning": "These similar author names refer to two different medical writers, not two editions of one book.",
+      "aliases": [
+        "Alexander Thomson",
+        "Samuel Thomson",
+        "Thomson domestic medical friend"
+      ],
+      "related": [
+        "thomson-two-parts",
+        "thomson-patent-accounts"
+      ]
+    }
+  },
+  {
+    "id": "coffin-family-herbal",
+    "category": "physicians",
+    "title": "The Family Herbal added to Buchan",
+    "summary": "The American editor explains that his base was the twenty-first London edition and that some of his additions are marked C. The herbal uses a consistent sequence: part used, sensory properties, attributed effects, and form of administration. Its layout makes the old entries easy to compare, but historical claims are not evidence of efficacy.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 9,
+        "label": "American editor’s account of the edition"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 10,
+        "label": "What was added"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 606,
+        "label": "Opening of the Family Herbal"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "The 1825 Boston Domestic Medicine is a revised edition with an herbal and a glossary, not an unchanged reproduction of the original text.",
+      "aliases": [
+        "John G Coffin",
+        "William Buchan",
+        "Family Herbal",
+        "Boston Domestic Medicine"
+      ],
+      "related": [
+        "dispensatory-genre",
+        "bigelow-index"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-two-reference-books",
+    "category": "physicians",
+    "title": "Bigelow’s Materia Medica is not his Medical Botany",
+    "summary": "In the 1822 preface Bigelow explains that a standard name helps readers agree on the substance under discussion. The entries are organized by Latin title; an English index gives the other route into the text. Compare the prefatory account with an actual plant page in the earlier illustrated work.",
+    "refs": [
+      {
+        "book": "bigelow-1822",
+        "page": 9,
+        "label": "Why standard names matter"
+      },
+      {
+        "book": "bigelow-1822",
+        "page": 21,
+        "label": "How the entries are ordered"
+      },
+      {
+        "book": "bigelow-1822",
+        "page": 419,
+        "label": "English index"
+      }
+    ],
+    "reference": {
+      "kind": "Books and editions",
+      "meaning": "Bigelow’s 1822 manual follows the United States Pharmacopoeia; his three-volume botany is an illustrated account of individual plants.",
+      "aliases": [
+        "Jacob Bigelow",
+        "American Medical Botany",
+        "1822 Materia Medica",
+        "United States Pharmacopoeia"
+      ],
+      "related": [
+        "bigelow-from-field-to-plate",
+        "bigelow-index",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "plant-part-in-reference-books",
+    "category": "botanicals",
+    "title": "Why the old books name a plant part",
+    "summary": "Coffin’s Family Herbal names the part before describing its properties. Bigelow’s gum Arabic entry describes a material traded under a familiar name from more than one source. Gardner and Aylworth specify the inside bark for slippery elm. Read those labels as information about the historical specimen or ingredient, not as permission to substitute or use it.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 606,
+        "label": "Part used in the Family Herbal"
+      },
+      {
+        "book": "bigelow-1822",
+        "page": 35,
+        "label": "Origins of gum Arabic"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 37,
+        "label": "Slippery elm and its inner bark"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reading",
+      "meaning": "A reference to bark, root, leaf, seed, or gum is more specific than a reference to the plant alone.",
+      "aliases": [
+        "part used",
+        "botanical materia medica",
+        "root",
+        "bark",
+        "leaf",
+        "plant part"
+      ],
+      "related": [
+        "bigelow-two-reference-books",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "demulcent",
+    "category": "preparations",
+    "title": "Demulcents",
+    "summary": "Helme’s vocabulary translates the word directly. Gardner and Aylworth apply it to the inner bark of slippery elm but also attach several other terms to the same entry. The two uses show why a general pharmacy label is not the same as evidence for each condition listed.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 103,
+        "label": "Medical vocabulary, “softening”"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 37,
+        "label": "Slippery elm in the materia medica"
+      }
+    ],
+    "reference": {
+      "kind": "Historical pharmacy term",
+      "meaning": "Old authors used “demulcent” for a preparation they regarded as softening or soothing.",
+      "aliases": [
+        "demulcent",
+        "soothing preparation",
+        "mucilaginous"
+      ],
+      "related": [
+        "infusion",
+        "decoction",
+        "astringent"
+      ]
+    }
+  },
+  {
+    "id": "slippery-elm",
+    "category": "botanicals",
+    "title": "Slippery elm and the name “fulva”",
+    "summary": "The old page pairs the common name with a historical scientific spelling and lists attributed properties, including “demulcent.” Bigelow’s English index offers another spelling and a route into his Latin-alphabetical work. The spelling variations are useful search clues, not a way to identify an unknown tree from its bark alone.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 37,
+        "label": "Slippery elm entry"
+      },
+      {
+        "book": "bigelow-1822",
+        "page": 424,
+        "label": "English index listing for slippery elm"
+      }
+    ],
+    "reference": {
+      "kind": "Plant names",
+      "meaning": "Gardner and Aylworth’s entry describes slippery elm by its inner bark, not by the bark of any elm interchangeably.",
+      "aliases": [
+        "slippery elm",
+        "red elm",
+        "Elmus fulva",
+        "Ulmus fulva",
+        "inner bark"
+      ],
+      "related": [
+        "demulcent",
+        "plant-part-in-reference-books",
+        "hemlock-spruce"
+      ]
+    }
+  },
+  {
+    "id": "sleep-in-family-books",
+    "category": "conditions",
+    "title": "Sleep in nineteenth-century household manuals",
+    "summary": "Buchan says the right amount is difficult to fix and distinguishes children’s sleep from that of adults. Coles is more prescriptive about hours and addresses people who stay at work late into the evening. The contrast shows how differently two household books could talk about the same habit.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 114,
+        "label": "Sleep and clothing"
+      },
+      {
+        "book": "coles-1848",
+        "page": 85,
+        "label": "On sleeping"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Family health books treated sleep as part of daily habits, not just as a complaint in the disease index.",
+      "aliases": [
+        "sleep habits",
+        "sleeping",
+        "rest",
+        "insomnia",
+        "sleep schedules"
+      ],
+      "related": [
+        "food-and-household",
+        "peebles-on-aging"
+      ]
+    }
+  },
+  {
+    "id": "ague-intermittent-fever",
+    "category": "conditions",
+    "title": "Ague and intermittent fever",
+    "summary": "North opens with agues and associates them with marshy country using a period explanation. Douglas describes symptoms during and between attacks, then arranges them under chills, heat, sweating, and other headings. The books preserve historical observations and theories, not reliable treatment instructions.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 11,
+        "label": "Agues and the marsh explanation"
+      },
+      {
+        "book": "douglas-1853",
+        "page": 10,
+        "label": "During and between attacks"
+      },
+      {
+        "book": "douglas-1853",
+        "page": 111,
+        "label": "Contents keyed to the stages"
+      }
+    ],
+    "reference": {
+      "kind": "Historical symptom label",
+      "meaning": "“Ague” and “intermittent fever” describe a recurring pattern of fever and chills in these books. The old label alone does not establish a modern diagnosis.",
+      "aliases": [
+        "ague",
+        "intermitting fever",
+        "intermittent fevers",
+        "paroxysm",
+        "apyrexia",
+        "chills"
+      ],
+      "related": [
+        "scarlet-fever",
+        "clinical-thermometer"
+      ]
+    }
+  },
+  {
+    "id": "pericardium",
+    "category": "anatomy",
+    "title": "Pericardium",
+    "summary": "Searle labels the heart’s covering separately from the muscle and points to where it sits above the diaphragm. Gardner and Aylworth start their anatomy with other structures, then describe the diaphragm as the partition between chest and abdomen. Read the two pages together to orient yourself from the chest wall inward.",
+    "refs": [
+      {
+        "book": "searle-1860",
+        "page": 18,
+        "label": "Plate I explanation, heart and its covering"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 18,
+        "label": "Diaphragm and the two cavities"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The pericardium is the sac around the heart.",
+      "aliases": [
+        "pericardium",
+        "heart sac",
+        "heart covering"
+      ],
+      "related": [
+        "heart-and-circulation",
+        "diaphragm",
+        "pleura"
+      ]
+    }
+  },
+  {
+    "id": "anemia-impoverished-blood",
+    "category": "conditions",
+    "title": "Anemia and the phrase “impoverished blood”",
+    "summary": "The chart points from the alphabetical disease index to entry 134. A historical index can help recover the vocabulary of its time, but it is not an examination or a lab result, and the prescription printed under that number is not current guidance.",
+    "refs": [
+      {
+        "book": "weaver-1907",
+        "page": 45,
+        "label": "The index entry"
+      },
+      {
+        "book": "weaver-1907",
+        "page": 14,
+        "label": "Entry 134"
+      }
+    ],
+    "reference": {
+      "kind": "Historical symptom label",
+      "meaning": "“Impoverished blood” is the phrase Weaver pairs with anemia in his 1907 chart.",
+      "aliases": [
+        "anemia",
+        "anaemia",
+        "impoverished blood"
+      ],
+      "related": [
+        "fainting",
+        "breathlessness",
+        "heart-and-circulation"
+      ]
+    }
+  },
+  {
+    "id": "weaver-numbered-index",
+    "category": "physicians",
+    "title": "How to read Weaver’s numbered index",
+    "summary": "Look up “Anemia” in the index, find number 134, and compare the result with entry 134 in the main text. The opening also explains prescription abbreviations. This is a useful example of why archive page numbers, printed pages, and an author’s reference numbers have to stay separate.",
+    "refs": [
+      {
+        "book": "weaver-1907",
+        "page": 9,
+        "label": "How the chart is written"
+      },
+      {
+        "book": "weaver-1907",
+        "page": 45,
+        "label": "Alphabetical index"
+      },
+      {
+        "book": "weaver-1907",
+        "page": 14,
+        "label": "Example of a numbered entry"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "The numbers next to conditions in Weaver’s index refer to numbered entries, not to page numbers.",
+      "aliases": [
+        "Benjamin Franklin Weaver",
+        "Physical Chart",
+        "numbered index",
+        "1907"
+      ],
+      "related": [
+        "anemia-impoverished-blood",
+        "webster-clinical-index"
+      ]
+    }
+  },
+  {
+    "id": "helme-reading-farrier",
+    "category": "physicians",
+    "title": "Where farriery ends and family medicine begins",
+    "summary": "The Cleveland title leaf reads 1852, and the copyright leaf reads 1853. The book opens with livestock under “Farriery”; the later index and vocabulary identify the second part. Keep the sections distinct when reading or citing this manual, especially when a disease name appears in both.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 7,
+        "label": "Title leaf"
+      },
+      {
+        "book": "helme-1852",
+        "page": 11,
+        "label": "Farriery heading"
+      },
+      {
+        "book": "helme-1852",
+        "page": 104,
+        "label": "Farriery index"
+      },
+      {
+        "book": "helme-1852",
+        "page": 105,
+        "label": "Family medicine index"
+      }
+    ],
+    "reference": {
+      "kind": "Book guide",
+      "meaning": "Helme bound animal and household medicine into one small volume but indexed them separately.",
+      "aliases": [
+        "W C Helme",
+        "American Farrier",
+        "1852 title",
+        "1853 copyright"
+      ],
+      "related": [
+        "dispensatory-genre",
+        "disease-in-the-family-manual"
       ]
     }
   }
