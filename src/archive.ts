@@ -1,3 +1,4 @@
+import './archive-clarity.css';
 import {guideForBook,volumeGuide} from './volume-guides';
 import {shelves as libraryShelves} from './archive-shelves';
 import {offlineBook} from './offline-book';
@@ -25,9 +26,6 @@ const categories=[
 const catName:Record<string,string>=Object.fromEntries(categories.map(c=>[c[0],c[1]]));
 catName.anatomy='Human Anatomy';
 const catTerms:Record<string,string[]>={conditions:['disease','symptom','pathology'],botanicals:['herbal','botanic','plant','materia medica'],preparations:['dispensatory','pharmac','preparation','formul'],physicians:[],nutrition:['food','diet','nutrition','cook','hygiene'],anatomy:['anatom','physiology','surgery']};
-const pills=[['Books','catalog'],['Symptoms','category/conditions'],['Botanicals','category/botanicals'],['Anatomy','category/anatomy'],['Preparations','category/preparations']];
-$('#filters').innerHTML=pills.map(([label,url])=>`<a href="#${url}">${label}</a>`).join('');
-$('#shelves').innerHTML=categories.map(([key,label,desc,x,y,w,h])=>`<a class="shelf" href="#${key==='catalog'?'catalog':'category/'+key}"><span aria-hidden="true" class="plate" style="aspect-ratio:${w}/${h};--sheet-size:${132000/w}% ${90300/h}%;--plate-x:${100*x/(1320-w)}%;--plate-y:${100*y/(903-h)}%"></span><div><h2>${label}</h2><span class="divider" aria-hidden="true"><i>◇</i></span><p>${desc}</p></div></a>`).join('');
 $('#search').addEventListener('submit',e=>{e.preventDefault();const q=$<HTMLInputElement>('#q').value.trim();location.hash=q?'search/'+encodeURIComponent(q):'catalog';});
 const embedded=document.querySelector('#archive-data');
 function installAsset(name:string,fallback:string){if(!getComputedStyle(document.documentElement).getPropertyValue(name).trim())document.documentElement.style.setProperty(name,'url("'+asset(fallback)+'")');}
@@ -110,14 +108,39 @@ const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='al
 const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-').replace(/[\u00ad\u200b]/g,'').replace(/ﬁ/g,'fi').replace(/ﬂ/g,'fl'));
 const readable=(b:Edition,p:number,raw:string)=>corrections[b.id]?.[p]||raw;
 const searchText=(raw:string)=>raw.replace(/([a-z]{2})-\s*\n\s*([a-z])/g,'$1$2').replace(/\s+/g,' ').trim();
-const scoped=[['all','Everything'],['reference','Reference cards'],['books','Book titles'],['text','In the books']];
+const scoped=[['all','Quick answers'],['reference','Topics'],['books','Book titles'],['text','Full book text']];
+const plainQuery=(s:string)=>s.trim().replace(/^(?:what (?:was|were|is|are)|what does|what did (?:the old books|they) say about|tell me about|look up|find)\s+/i,'').replace(/\s+(?:used for|mean|mean in these books|in the old books)\??$/i,'').replace(/[?]+$/,'').trim();
+function rankedTopics(q:string){
+ const needle=comparable(plainQuery(q)),terms=needle.split(/\s+/).filter(Boolean);
+ const whole=(s:string)=>(' '+s.replace(/[^a-z0-9]+/gi,' ')+' ').includes(' '+needle.replace(/[^a-z0-9]+/gi,' ').trim()+' ');
+ return topics.flatMap(t=>{
+   const title=comparable(t.botanical?.name||t.title);
+   const names=[title,comparable(t.title),comparable(t.botanical?.latin||''),...(t.reference?.aliases||[]).map(comparable)];
+   const uses=t.historicalUses||[];
+   const exact=names.some(n=>n===needle), name=names.some(whole), nameWords=names.some(n=>terms.every(w=>n.includes(w)));
+   const matchingUse=uses.find(u=>whole(comparable(u.subject)))||uses.find(u=>terms.every(w=>comparable(u.subject).includes(w)));
+   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary);
+   const score=exact?110:name?87:nameWords?73:matchingUse?51:whole(meaning)?42:terms.every(w=>meaning.includes(w)||context.includes(w))?23:0;
+   return score?[{t,score,matchingUse,named:score>=73}]:[];
+ }).sort((a,b)=>b.score-a.score+(a.score===b.score?Number(!!b.t.historicalUses?.length)-Number(!!a.t.historicalUses?.length):0)||a.t.title.localeCompare(b.t.title));
+}
+function quickResult(hit:ReturnType<typeof rankedTopics>[number]){
+ const {t,matchingUse,named}=hit;
+ const use=matchingUse|| (named?t.historicalUses?.[0]:undefined);
+ const ref=use||t.refs[0],b=ref&&bookOf(ref.book);
+ const title=t.botanical?.name||t.title;
+ const heading=use?use.subject:'';
+ const intro=use?.text||t.reference?.meaning||t.summary;
+ return `<article class="quick-result"><small>${esc(catName[t.category]||'Archive topic')}</small><h2><a href="#entry/${esc(t.id)}">${esc(title)}</a></h2>${heading?`<strong>${esc(heading)}</strong>`:''}<p>${esc(intro)}</p><nav aria-label="Read more about ${esc(title)}"><a href="#entry/${esc(t.id)}">Open topic →</a>${ref&&b?`<a href="${readLink(ref.book,ref.page)}">Read source · ${esc(b.author)} · p. ${ref.page}</a>`:''}</nav></article>`;
+}
 async function search(q:string,requestedScope='all'){
- const needle=comparable(q);if(!needle){location.hash='catalog';return;}
+ const needle=comparable(requestedScope==='text'?q:plainQuery(q));if(!needle){location.hash='catalog';return;}
  const scope=scoped.some(c=>c[0]===requestedScope)?requestedScope:'all';
  const current=location.hash;
  const books=scope==='all'||scope==='books'?data.rows.filter(r=>comparable([r.requested_author,r.requested_title,r.requested_year,...editions.filter(b=>b.row===r.id).map(b=>b.title)].join(' ')).includes(needle)):[];
- const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.reference?.meaning,t.botanical?.name,t.botanical?.latin,t.historicalUses?.map(u=>u.subject+' '+u.text).join(' ')].filter(Boolean).join(' ')).includes(needle)):[];
- show('Search the Archive','',`<p role="status">Looking up ${esc(q)}…</p>`);
+ const matches=scope==='all'||scope==='reference'?rankedTopics(q):[];
+ const articles=scope==='all'?matches.slice(0,5):matches;
+ if(scope==='text')show('Search the Archive','',`<p role="status">Searching the book text for ${esc(q)}…</p>`);
  function searchVolume(b:Edition,pages:string[]){
   return pages.flatMap((raw,i)=>{
    const edited=corrections[b.id]?.[i+1];
@@ -130,7 +153,7 @@ async function search(q:string,requestedScope='all'){
  }
  const groups:{b:Edition;hits:ReturnType<typeof searchVolume>}[]=[];
  let failed=0;
- if(scope==='all'||scope==='text'){
+ if(scope==='text'){
   for(let i=0;i<editions.length;i+=4){
    const batch=await Promise.all(editions.slice(i,i+4).map(async b=>{
     try {return {b,hits:searchVolume(b,await (loaded.get(b.id)||fetchPages(b)))};}catch{return null;}
@@ -146,10 +169,12 @@ async function search(q:string,requestedScope='all'){
  show('Search the Archive','',`
  <p id="download-status" class="sr" role="status"></p><form class="archive-query" id="results-search" role="search"><input type="search" aria-label="Search terms" value="${esc(q)}"><button>Search</button></form>${tabs}
  ${scope==='text'?'<p class="shelf-count">Searches the available transcription of every volume, not just indexed headings. Exact text in historical scans can differ.</p>':''}
- ${articles.length?`<section class="search-part"><h2>Reference cards <small>${articles.length}</small></h2><div class="reference-grid">${articles.map(topicSummary).join('')}</div></section>`:''}
- ${books.length?`<section class="search-part"><h2>Books <small>${books.length}</small></h2><div class="book-shelf">${books.map(row).join('')}</div></section>`:''}
+ ${articles.length?`<section class="search-part"><h2>${scope==='all'?'Best topic matches':'Topic results'} <small>${matches.length}</small></h2><div class="quick-results">${articles.map(quickResult).join('')}</div>${scope==='all'&&matches.length>articles.length?`<p><a href="${seek(q,'reference')}">See all ${matches.length} topic matches →</a></p>`:''}</section>`:''}
+ ${books.length?`<section class="search-part"><h2>Books <small>${books.length}</small></h2><div class="book-shelf">${(scope==='all'?books.slice(0,4):books).map(row).join('')}</div>${scope==='all'&&books.length>4?`<p><a href="${seek(q,'books')}">See all ${books.length} books →</a></p>`:''}</section>`:''}
+ ${!articles.length&&!books.length&&!total?`<p class="empty">${scope==='all'?'No topic or title matches yet. Try the full-book search below or a shorter phrase.':'No matches in this view. Try another spelling or a shorter phrase.'}</p>`:''}
+ ${scope==='all'||scope==='reference'?`<aside class="quick-fulltext"><div><b>Need the exact wording?</b><p>Search the full text of the books, not just topics and titles.</p></div><a href="${seek(plainQuery(q),'text')}">Search full book text →</a></aside>`:''}
  ${total?`<section class="search-part"><h2>In the books <small>${total} matching pages</small></h2>${groups.map(g=>`<section class="passage-group"><h3>${esc(g.b.title)} <small>${g.hits.length}</small></h3><ul class="passage-hits">${listHTML(g,0,scope==='text'?8:3)}</ul>${g.hits.length>(scope==='text'?8:3)?`<details data-more="${esc(g.b.id)}"><summary>More from this book</summary><ul class="passage-hits"></ul><button class="more-matches" type="button">More results</button></details>`:''}</section>`).join('')}</section>`:''}
- ${!articles.length&&!books.length&&!total?'<p class="empty">No matches. Try another spelling or a shorter phrase.</p>':''}
+
  ${failed?'<p>Some books could not load. Only the books that loaded are shown.</p>':''}`);
  const form=$<HTMLFormElement>('#results-search');form.onsubmit=e=>{e.preventDefault();location.hash=seek(form.querySelector('input')!.value.trim(),scope);};
  document.querySelectorAll<HTMLDetailsElement>('[data-more]').forEach(el=>{
@@ -168,9 +193,10 @@ function catalog(mode='catalog',shelfID=''){
  const byDecade=Object.entries(entries.reduce<Record<string,Row[]>>((a,r)=>{const yy=parseInt(r.requested_year,10);(a[Number.isFinite(yy)?Math.floor(yy/10)*10+'s':'Other dates']??=[]).push(r);return a;},{}));
  const libraryIndex=`<div class="shelf-hero"><span>The stacks</span><strong>${rows.length} titles</strong><p>Choose a room, pull a book off the shelf.</p></div>
  <div class="archive-room-grid">${libraryShelves.map((s,i)=>{const books=rows.filter(r=>(s.rows as readonly string[]).includes(r.id.slice(2)));const image={household:'conditions',herbarium:'botanicals',dispensary:'preparations',clinical:'physicians',schools:'schools',domestic:'nutrition',anatomical:'anatomy'}[s.id];const art='assets/shelves/'+image+'.webp';return `<a class="archive-room" href="#catalog/${s.id}">${art?`<img src="${esc(asset(art))}" alt="" width="80" height="104" loading="lazy">`:''}<div><small>ROOM ${String(i+1).padStart(2,'0')} · ${books.length} titles</small><h2>${esc(s.name)}</h2><p>${esc(s.summary)}</p></div><span aria-hidden="true">→</span></a>`;}).join('')}</div>`;
- show(mode==='timeline'?'Publication timeline':section?section.name:'The Original Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Read here or take a copy with you in EPUB or plain text.',`
- ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':'<a class="stack-back" href="#volume-guides">Whole-book guides →</a><a class="stack-back" href="#book-cards">Find reference cards by book →</a>'}
+ show(mode==='timeline'?'Publication timeline':section?section.name:'Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Find a title or browse the shelves. Read online or download a copy.',`
+ ${section?'<a class="stack-back" href="#catalog">‹ All library shelves</a>':''}
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
+ ${!section&&mode==='catalog'?'<nav class="reference-tabs library-guides" aria-label="Library tools"><a href="#volume-guides">Whole-book guides</a><a href="#source-index">Book contents</a><a href="#book-cards">Topics by book</a><a href="#timeline">Publication timeline</a></nav>':''}
  <p id="download-status" class="sr" role="status"></p>
  ${mode==='timeline'?byDecade.map(([decade,list])=>`<h2 class="shelf-heading">${esc(decade)}</h2><div class="book-shelf">${list.map(row).join('')}</div>`).join(''):section?`<p class="shelf-count">${entries.length} titles · Author and year on every book</p><div class="book-shelf">${entries.map(row).join('')}</div>`:libraryIndex}`);
  const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();const q=form.querySelector('input')!.value.trim();if(q)location.hash=seek(q,'books');};
@@ -201,8 +227,8 @@ function category(key:string,az=false,letter='',pageArg=''){
  const pageSize=18,last=Math.max(1,Math.ceil(filtered.length/pageSize)),page=Math.min(last,Math.max(1,parseInt(pageArg,10)||1));
  const currentList=(l:string,p=1)=>az?`#az/${l||'all'}/${p}`:`#category/${key}/${l||'all'}/${p}`;
  const list=filtered.slice((page-1)*pageSize,page*pageSize);
- const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
- const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a><a href="#reading-trails">Reading trails</a><a href="#volume-guides">Whole-book guides</a></nav>`;
+ const title=az?'A–Z Reference Index':key==='all'?'Browse topics':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
+ const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a></nav>`;
  const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a><a href="#reading-trails">Follow a thread →</a></div>`;
  const alphabet=`<nav class="index-alphabet" aria-label="Filter by first letter"><a href="${currentList('')}"${!letter?' aria-current="page"':''}>All</a>${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>letters.has(l)?`<a href="${currentList(l)}"${l===letter?' aria-current="page"':''}>${l}</a>`:`<span>${l}</span>`).join('')}</nav>`;
  const numbers=[...new Set([1,page-2,page-1,page,page+1,page+2,last])].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
@@ -292,12 +318,12 @@ function botanicalEntry(t:Topic){
  const related=b.related.map(id=>topics.find(x=>x.id===id)).filter((x):x is Topic=>!!x);
  show(b.name,'',`<div class="botanical">
    <div class="botanical-name"><em>${esc(b.latin)}</em><a href="#category/botanicals">Botanical Library</a></div>
-   <div class="botanical-spread">
+   ${historicalUses(t)}<div class="botanical-spread">
      <figure class="botanical-plate"><img src="${esc(asset(b.art))}" width="1024" height="1536" alt="${esc(b.alt)}"><figcaption>Original Archive illustration</figcaption></figure>
      <div class="botanical-matter"><section><h2>Identification</h2><p>${esc(b.identification)}</p></section><section><h2>In the historical record</h2><p>${esc(t.summary)}</p></section>
      ${t.plate?`<section><h2>Historical illustration</h2><a href="${readLink(t.plate.book,t.plate.page,'','scan')}">${esc(t.plate.label)}</a></section>`:''}</div>
    </div>
-   ${historicalUses(t)}<section class="botanical-accounts"><h2>Source accounts</h2><ul>${accounts}</ul></section>
+   <section class="botanical-accounts"><h2>Other source pages</h2><ul>${accounts}</ul></section>
    <section class="botanical-related"><h2>Related entries</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.botanical?.name||x.title)}</a>`).join('')}</div></section>
  </div>`);
  $('#view').querySelector('article')?.classList.add('paper-botanical');
@@ -309,11 +335,12 @@ function referenceEntry(t:Topic){
  const related=(r.related||[]).map(x=>topics.find(k=>k.id===x)).filter((x):x is Topic=>!!x);
  show(t.title,'',`<div class="botanical">
   <div class="botanical-name"><span>${esc(r.kind)}</span><a href="#category/${esc(t.category)}">${esc(referenceSections.find(c=>c[0]===t.category)?.[1]||'Encyclopedia')}</a></div>
-  ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
+  ${historicalUses(t)}
+ ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
   <div class="${picture?'botanical-spread':'reference-spread'}">
   ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book page</figcaption></figure>`:''}
   <div class="botanical-matter"><section><h2>What it means</h2><p>${esc(r.meaning)}</p></section><section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section></div>
-  </div>${historicalUses(t)}<section class="botanical-accounts"><h2>From the books</h2><ul>${accounts}</ul></section>
+  </div><section class="botanical-accounts"><h2>Source pages</h2><ul>${accounts}</ul></section>
   ${related.length?`<section class="botanical-related"><h2>Read next</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.title)}</a>`).join('')}</div></section>`:''}
  </div>`);
  $('#view').querySelector('article')?.classList.add('paper-botanical');

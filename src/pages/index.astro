@@ -5,25 +5,27 @@ const base=import.meta.env.BASE_URL;
 <html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#12251b"/><title>The Physician’s Archive · 1909</title><link rel="icon" href={base + 'assets/seal.svg'}/></head><body>
 <a class="skip" href="#main">Skip to archive</a>
 <header class="mast"><nav aria-label="Main navigation">
-<a href="#home">Home</a><a href="#category/all">Encyclopedia</a><a href="#catalog">Library</a>
+<a href="#home">Home</a><a href="#category/all">Topics</a><a href="#catalog">Library</a>
 <a class="brand" href="#home"><span aria-hidden="true">⚕</span><b>The Physician’s Archive</b><small>The Medical Library of 1909</small></a>
-<a href="#timeline">Timeline</a><a href="#notebook">Notebook</a>
+<a href="#category/anatomy">Anatomy</a><a href="#notebook">Notebook</a>
 </nav></header>
 <main id="main">
-<section id="landing">
-  <div class="hero"><div class="hero-content"><h1>Centuries of medical knowledge.</h1><div class="flourish" aria-hidden="true">◇</div><p>One interconnected library.</p></div></div>
-  <div class="search-wrap">
-    <form id="search" role="search"><label class="sr" for="q">Search the archive</label><input id="q" type="search" placeholder="Search a symptom, plant, or book…" autocomplete="off"/><button>Search</button></form>
-    <nav id="filters" aria-label="Search collections"></nav>
+<section id="landing" class="archive-home">
+  <div class="home-mast">
+    <div class="home-intro"><p class="home-eyebrow">The Physician’s Archive</p><h1>Find what the old medical books say.</h1><p>Look up a plant, an old medical term, or a book. Follow the answer to the original page.</p></div>
+    <form id="search" role="search"><label class="sr" for="q">Search the archive</label><input id="q" type="search" placeholder="Plant, term, or book" autocomplete="off"/><button>Search</button></form>
+    <nav class="home-examples" aria-label="Example searches"><span>Try:</span><a href="#search/peppermint">Peppermint</a><a href="#search/dropsy">Dropsy</a><a href="#search/Bigelow/books">Bigelow</a></nav>
   </div>
-  <div class="shelves" id="shelves"></div>
-  <nav class="lower" aria-label="Research tools">
-  <a href="#category/anatomy"><span>♧</span><b>Human Anatomy</b><small>Explore the body</small></a>
-  <a href="#az"><span>ℒ</span><b>A–Z Index</b><small>Find a reference card</small></a>
-  <a href="#category/preparations"><span>⚗</span><b>Preparations</b><small>Explore original sources</small></a>
-  <a href="#entry/king-and-revisers"><span>✧</span><b>Cross References</b><small>Compare editions and authors</small></a>
-  <a href="#timeline"><span>◷</span><b>Medical Timeline</b><small>Trace publication dates</small></a>
-  </nav>
+  <section class="home-paths" aria-labelledby="home-browse">
+    <h2 id="home-browse">What are you looking for?</h2>
+    <div class="home-path-grid">
+      <a href="#plant-uses"><img src={base+'assets/shelves/botanicals.webp'} alt="" width="74" height="92"><div><strong>Find a plant and its uses</strong><span>See what each author recorded, with the passage beside it.</span></div><b aria-hidden="true">›</b></a>
+      <a href="#category/conditions"><img src={base+'assets/shelves/conditions.webp'} alt="" width="74" height="92"><div><strong>Look up a medical term</strong><span>Understand old names for symptoms and conditions.</span></div><b aria-hidden="true">›</b></a>
+      <a href="#category/anatomy"><img src={base+'assets/shelves/anatomy.webp'} alt="" width="74" height="92"><div><strong>Explore human anatomy</strong><span>Look at original plates by body system.</span></div><b aria-hidden="true">›</b></a>
+      <a href="#catalog"><img src={base+'assets/shelves/schools.webp'} alt="" width="74" height="92"><div><strong>Read or download a book</strong><span>Find a title, browse shelves, or open a whole-book guide.</span></div><b aria-hidden="true">›</b></a>
+    </div>
+    <nav class="home-secondary" aria-label="More ways to browse"><a href="#category/all">All topics</a><a href="#az">A–Z index</a><a href="#reading-trails">Reading trails</a></nav>
+  </section>
 </section>
 <section id="view" hidden tabindex="-1"></section>
 </main>
