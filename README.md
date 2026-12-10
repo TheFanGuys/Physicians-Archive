@@ -1,5 +1,5 @@
 # The Physician’s Archive · 1909
-An offline-first historical medical reference. This is the verified first-book pilot, not a finished encyclopedia.
+A historical medical archive with a searchable public reader and a separate offline pilot package.
 
 ## Open
 - **Single-file preview:** open `Physicians-Archive-Preview.html` in a desktop browser. It includes the full raw OCR, catalog, selected page images, bookmarks and notebook. If an iPhone file preview does not run local JavaScript, use the desktop launcher.
@@ -10,7 +10,7 @@ An offline-first historical medical reference. This is the verified first-book p
 ## What is real
 - John King, *The American Family Physician; or, Domestic Guide to Health* (Cincinnati: Longley Brothers, 1858). Internet Archive identifier `americanfamilyph00king`; University of Connecticut Libraries. The original scan is preserved byte for byte. Its title leaf is scan 5, and the index is present near the end.
 - 808 PDF pages accounted for; existing OCR extracted page by page without correction. Scan position is the citation key. Printed-page mapping and OCR proofing are not complete.
-- All 63 requested titles are preserved in the intake CSV. B009 is acquired; 62 need reconciliation. Catalog leads and OCR are not reviewed subject articles. No clinical claims have been extracted into the article layer.
+- All 63 requested titles are preserved in the intake CSV. The initial one-book pilot acquired B009; see the reading batches below for the current public collection. Catalog leads and OCR are not reviewed subject articles. No clinical claims have been extracted into the article layer.
 - Category images display only illustration regions of the supplied design reference as a temporary asset sheet. The hero is separate, without baked-in text. Navigation and all visible copy are real HTML.
 
 ## Work order
@@ -31,3 +31,8 @@ The 1858 work is public domain in the U.S. The scan is credited to University of
 The Library retains all 63 requested titles, without sending readers to external search pages. Three titles are readable: King's *Family Physician* (1858), *American Eclectic Dispensatory* (1854), and both volumes of Felter and Lloyd's 1905 *King's American Dispensatory*. The 1854 holding is missing its last printed leaf (p. 1391), as documented by the contributing library. Its available pages remain readable; acquisition is not complete for that copy. See `data/edition-ledger.json` for provenance and hashes, and `data/reading-notes.json` for the first nine indexed topics. Compiled OCR packs retain original scan indices, not inferred printed-page numbers.
 
 To rebuild the public test site, run `npm ci` then `sh scripts/build_pages.sh`. For future ingestion, supply the verified originals and their matching OCR files to `scripts/ingest_dispensatories.py`. The full originals are kept out of the Pages tree; source scans included in the app are labeled separately from full OCR.
+
+## Reading batch 02
+The public reader now contains five requested works in eight digitized volumes or books. The second batch adds 880 scan pages and eight reading notes: the three volumes of Jacob Bigelow's *American Medical Botany* (title leaves 1817, 1818 and 1820) and R. T. Trall's *New Hydropathic Cook-Book* (1854). It also adds section shortcuts and an illustrated Buckbean note with a link to the original plate in the reader.
+
+Bigelow's first source PDF includes six later scholarly leaves before the historical work. Only the historical portion was imported. Archive reader scan numbers start at the original title leaf; locally loaded source PDFs use a six-page offset for this volume. Source editions, offsets and checksums are in the edition ledger. Run the additive `scripts/ingest_botany_cookery.py` with the original PDFs and matching Internet Archive DjVu OCR XML files as its input directory; dependencies are PyMuPDF and Pillow.

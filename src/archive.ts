@@ -1,8 +1,9 @@
 type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string}
-type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;sha256:string;titlePage:number;pages:number;ocrParts?:string[];scans:Record<string,string>}
+type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
-type Topic={id:string;category:string;title:string;summary:string;refs:{book:string;page:number;label:string}[]}
+type Citation={book:string;page:number;label:string}
+type Topic={id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const esc=(v:unknown)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]||m));
 const root=new URL('.',location.href), asset=(s:string)=>new URL(s,root).href;
@@ -38,7 +39,7 @@ let editions:Edition[]=[];
 let topics:Topic[]=[];
 const loaded=new Map<string,Promise<string[]>>();
 const bookOf=(id:string)=>editions.find(b=>b.id===id);
-const readLink=(id:string,p:number,q='')=>id===pilotID?'#read/'+p+(q?'/'+encodeURIComponent(q):''):'#book/'+id+'/'+p+(q?'/'+encodeURIComponent(q):'');
+const readLink=(id:string,p:number,q='',mode?:'scan')=>id===pilotID?'#read/'+p+(q?'/'+encodeURIComponent(q):''):'#book/'+id+'/'+p+(q||mode?'/'+encodeURIComponent(q):'')+(mode?'/'+mode:'');
 const noteBook=(n:Note)=>n.book||pilotID;
 const noteKey=(n:Note)=>noteBook(n)+':'+n.page;
 async function readJSON(name:string){
@@ -98,7 +99,8 @@ function category(key:string){
 }
 function entry(id:string){
  const t=topics.find(t=>t.id===id);if(!t){category('all');return;}
- show(t.title,t.summary,`<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Scan ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
+ const plate=t.plate, picture=plate&&bookOf(plate.book)?.scans[plate.page];
+ show(t.title,t.summary,`${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Scan ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
 }
 function textMarkup(t:string,q:string){
  if(!q)return esc(t);
@@ -123,7 +125,7 @@ async function renderPDF(url:string,page:number){
 function scanControl(page:number,book:Edition){
  const area=$('#scan-area'), packaged=book.scans[String(page)];
  const fullPdf=pdfs.get(book.id);
- if(fullPdf){area.textContent='Loading original scan…';renderPDF(fullPdf,page);return;}
+ if(fullPdf){area.textContent='Loading original scan…';renderPDF(fullPdf,page+(book.pdfOffset||0));return;}
  if(!embedded&&book.id===pilotID){const url=asset('collection/king-1858/original.pdf');fetch(url,{method:'HEAD'}).then(r=>{if(r.ok&&r.headers.get('content-type')?.includes('pdf')&&area.isConnected){pdfs.set(book.id,url);renderPDF(url,page);}}).catch(()=>{});}
  if(packaged){area.innerHTML=`<img class="scan" src="${esc(packaged)}" alt="Original page image, scan ${page}">`;return;}
  area.innerHTML='<p>This scan image is in the full source PDF. Use “Load original PDF” to view it here, or switch to text.</p>';
@@ -132,7 +134,7 @@ async function reader(n:number,q='',id=pilotID){
  const current=location.hash,book=bookOf(id);if(!book){catalog();return;}
  let pages:string[];try{pages=await getPages(book);}catch{if(location.hash===current)show(book.title,'The text could not load. Return to the Library and try again.','');return;}if(location.hash!==current)return;
  const p=Math.max(1,Math.min(pages.length,Math.floor(n)||book.titlePage));
- const go=(v:number)=>readLink(id,v,q);
+ const go=(v:number)=>readLink(id,v,q,(screen==='scan'?'scan':undefined));
  const bookmarked=getNotes().some(n=>noteBook(n)===id&&n.page===p);
  show(book.title,`${book.author} · ${book.publisher}, ${book.year} · Scan ${p} of ${pages.length}`,`
  <div class="tools"><label>Scan <input id="page-number" type="number" min="1" max="${pages.length}" aria-label="Scan page number" value="${p}"></label><button id="go-page">Go</button>
@@ -140,6 +142,7 @@ async function reader(n:number,q='',id=pilotID){
  <button id="text-mode" aria-pressed="${screen==='text'}">OCR text</button><button id="scan-mode" aria-pressed="${screen==='scan'}">Original scan</button>
  <button id="bookmark" aria-pressed="${bookmarked}">${bookmarked?'Bookmarked':'Bookmark page'}</button></div>
  <div class="tools"><a href="${readLink(id,book.titlePage)}">Title page</a><button id="choose-pdf">Load original PDF</button><input id="pdf-file" type="file" accept="application/pdf,.pdf" hidden></div>
+ ${book.contents?.length?`<details class="chapter-jump"><summary>Jump to a section</summary><div class="tools">${book.contents.map(c=>`<a href="${readLink(id,c.page)}">${esc(c.label)}</a>`).join('')}</div></details>`: ''}
  <details><summary>Edition and provenance</summary><p>${esc(book.contributor)}. ${esc(book.notes||"")}</p><a href="${esc(book.source)}" target="_blank" rel="noopener noreferrer">Digitization record</a></details><p class="muted" id="reader-status" role="status"></p>
  <div id="reading">${screen==='text'?'<p class="muted">Raw OCR from the source scan. Page numbers here refer to scan order.</p><div class="ocr">'+(textMarkup(pages[p-1],q)||'[No OCR text on this scan page.]')+'</div>':'<div class="tools"><button id="scan-smaller">Zoom out</button><button id="scan-larger">Zoom in</button></div><div id="scan-area"></div>'}</div>`);
  $('#view').focus({preventScroll:true});
@@ -174,14 +177,14 @@ function notebook(){
  f.onchange=async()=>{try{const x=JSON.parse(await f.files![0].text());if(x.version!==1||!Array.isArray(x.notes)||x.notes.some((n:any)=>!Number.isInteger(n.page)||n.page<1||n.page>(bookOf(noteBook(n))?.pages||0)||typeof n.text!=='string'))throw Error();for(const item of x.notes as Note[]){const n=notes.find(a=>noteKey(a)===noteKey(item));if(!n)notes.push(item);else if(item.text&&!n.text.includes(item.text))n.text=[n.text,item.text].filter(Boolean).join('\n\n');}saveNotes();notebook();$('#note-status').textContent='Notes imported.';}catch{$('#note-status').textContent='Could not read that notebook backup.';}};
 }
 function route(){
- const [section,arg,arg2,arg3]=location.hash.slice(1).split('/');
+ const [section,arg,arg2,arg3,mode]=location.hash.slice(1).split('/');
  const decode=(value:string)=>{try{return decodeURIComponent(value||'')}catch{return ''}};
  if(!section||section==='home'){ $('#landing').hidden=false;$('#view').hidden=true;window.scrollTo(0,0);return; }
  if(section==='search')search(decode(arg),arg2);
  else if(section==='catalog'||section==='timeline'||section==='az')catalog(section);
  else if(section==='category')category(arg);
  else if(section==='read')reader(Number(arg),decode(arg2));
- else if(section==='book')reader(Number(arg2),decode(arg3),arg);
+ else if(section==='book'){screen=mode==='scan'?'scan':'text';reader(Number(arg2),decode(arg3),arg);}
  else if(section==='entry')entry(arg);
  else if(section==='notebook')notebook();
  else {location.hash='home';return;}

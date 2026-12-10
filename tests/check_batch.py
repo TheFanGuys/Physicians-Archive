@@ -13,9 +13,18 @@ for b in books:
  assert len(b['sha256'])==64
  known[b['id']]=len(pack);texts[b['id']]=pack
 assert len(c['rows'])==len({r['id'] for r in c['rows']})==63
-assert len(known)==4 and sum(known.values())==c['stats']['scansTotal']==4524
-assert len(topics)==9
+assert len(known)==8 and sum(known.values())==c['stats']['scansTotal']==5404
+assert c['stats']['acquired']==5
+assert len(topics)==17 and len({t['id'] for t in topics})==17
+by_id={b['id']:b for b in books}
+assert by_id['bigelow-1817-v1']['pdfOffset']==6
+assert '1974' not in texts['bigelow-1817-v1'][0]
+for b in books:
+ for j in b.get('contents',[]):
+  assert 1<=j['page']<=b['pages'] and texts[b['id']][j['page']-1].strip()
 for topic in topics:
+ if plate:=topic.get('plate'):
+  assert str(plate['page']) in by_id[plate['book']]['scans']
  for ref in topic['refs']:
   assert 1<=ref['page']<=known[ref['book']]
   assert texts[ref['book']][ref['page']-1].strip()
