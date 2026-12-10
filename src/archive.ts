@@ -10,8 +10,9 @@ type Edition={id:string;row:string;title:string;author:string;year:number;publis
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string;view?:'plate'}
+type HistoricalAccount={book:string;descriptionPage:number;treatmentPage:number;observed:string;approach:string};
 type HistoricalUse={book:string;page:number;subject:string;text:string};
-type Topic={historicalUses?:HistoricalUse[];id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
+type Topic={historicalAccounts?:HistoricalAccount[];conditionGroup?:string;historicalUses?:HistoricalUse[];id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const esc=(v:unknown)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]||m));
 const root=new URL('.',location.href), asset=(s:string)=>new URL(s,root).href;
@@ -109,7 +110,7 @@ const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–�
 const readable=(b:Edition,p:number,raw:string)=>corrections[b.id]?.[p]||raw;
 const searchText=(raw:string)=>raw.replace(/([a-z]{2})-\s*\n\s*([a-z])/g,'$1$2').replace(/\s+/g,' ').trim();
 const scoped=[['all','Quick answers'],['reference','Topics'],['books','Book titles'],['text','Full book text']];
-const plainQuery=(s:string)=>s.trim().replace(/^(?:what (?:was|were|is|are)|what does|what did (?:the old books|they) say about|tell me about|look up|find)\s+/i,'').replace(/\s+(?:used for|mean|mean in these books|in the old books)\??$/i,'').replace(/[?]+$/,'').trim();
+const plainQuery=(s:string)=>s.trim().replace(/^(?:how did (?:they|doctors|king|gunn) treat|what (?:did (?:they|doctors) use for|was used (?:for|to treat))|(?:treatments?|remedies|cures?) for|what (?:was|were|is|are)|what does|what did (?:the old books|they) say about|tell me about|look up|find)\s+/i,'').replace(/\s+(?:used for|mean|mean in these books|in the old books|treatments?|cures?|remedies)\??$/i,'').replace(/[?]+$/,'').trim();
 function rankedTopics(q:string){
  const needle=comparable(plainQuery(q)),terms=needle.split(/\s+/).filter(Boolean);
  const whole=(s:string)=>(' '+s.replace(/[^a-z0-9]+/gi,' ')+' ').includes(' '+needle.replace(/[^a-z0-9]+/gi,' ').trim()+' ');
@@ -119,19 +120,20 @@ function rankedTopics(q:string){
    const uses=t.historicalUses||[];
    const exact=names.some(n=>n===needle), name=names.some(whole), nameWords=names.some(n=>terms.every(w=>n.includes(w)));
    const matchingUse=uses.find(u=>whole(comparable(u.subject)))||uses.find(u=>terms.every(w=>comparable(u.subject).includes(w)));
-   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary);
+   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary+' '+(t.historicalAccounts||[]).map(a=>a.observed+' '+a.approach).join(' '));
    const score=exact?110:name?87:nameWords?73:matchingUse?51:whole(meaning)?42:terms.every(w=>meaning.includes(w)||context.includes(w))?23:0;
    return score?[{t,score,matchingUse,named:score>=73}]:[];
  }).sort((a,b)=>b.score-a.score+(a.score===b.score?Number(!!b.t.historicalUses?.length)-Number(!!a.t.historicalUses?.length):0)||a.t.title.localeCompare(b.t.title));
 }
 function quickResult(hit:ReturnType<typeof rankedTopics>[number]){
  const {t,matchingUse,named}=hit;
- const use=matchingUse|| (named?t.historicalUses?.[0]:undefined);
- const ref=use||t.refs[0],b=ref&&bookOf(ref.book);
+ const use=matchingUse||(named?t.historicalUses?.[0]:undefined);
+ const account=!use&&named?t.historicalAccounts?.[0]:undefined;
+ const ref=use||t.refs[0],b=bookOf(account?.book||ref?.book||'');
  const title=t.botanical?.name||t.title;
- const heading=use?use.subject:'';
- const intro=use?.text||t.reference?.meaning||t.summary;
- return `<article class="quick-result"><small>${esc(catName[t.category]||'Archive topic')}</small><h2><a href="#entry/${esc(t.id)}">${esc(title)}</a></h2>${heading?`<strong>${esc(heading)}</strong>`:''}<p>${esc(intro)}</p><nav aria-label="Read more about ${esc(title)}"><a href="#entry/${esc(t.id)}">Open topic →</a>${ref&&b?`<a href="${readLink(ref.book,ref.page)}">Read source · ${esc(b.author)} · p. ${ref.page}</a>`:''}</nav></article>`;
+ const heading=use?use.subject:account?'Treatment described in the book':'';
+ const intro=use?.text||account?.approach||t.reference?.meaning||t.summary;
+ return `<article class="quick-result"><small>${esc(catName[t.category]||'Archive topic')}</small><h2><a href="#entry/${esc(t.id)}">${esc(title)}</a></h2>${heading?`<strong>${esc(heading)}</strong>`:''}<p>${esc(intro)}</p><nav aria-label="Read more about ${esc(title)}"><a href="#entry/${esc(t.id)}">Open topic →</a>${account&&b?`<a href="${readLink(account.book,account.treatmentPage)}">Read original treatment · ${esc(b.year)} · p. ${account.treatmentPage}</a>`:ref&&b?`<a href="${readLink(ref.book,ref.page)}">Read source · ${esc(b.author)} · p. ${ref.page}</a>`:''}</nav></article>`;
 }
 async function search(q:string,requestedScope='all'){
  const needle=comparable(requestedScope==='text'?q:plainQuery(q));if(!needle){location.hash='catalog';return;}
@@ -218,6 +220,7 @@ const referenceDescriptions:Record<string,string>={
 const referenceVisuals:Record<string,string>={conditions:'assets/shelves/conditions.webp',botanicals:'assets/shelves/botanicals.webp',anatomy:'assets/shelves/anatomy.webp',preparations:'assets/shelves/preparations.webp',physicians:'assets/shelves/physicians.webp',nutrition:'assets/shelves/nutrition.webp'};
 function category(key:string,az=false,letter='',pageArg=''){
  if(!referenceSections.some(x=>x[0]===key))key='all';
+ if(!az&&key==='conditions'&&!letter&&!pageArg){ailmentDesk();return;}
  letter=/^[A-Z]$/.test(letter)?letter:'';
  const initial=(t:Topic)=>normalize(t.botanical?.name||t.title).charAt(0).toUpperCase();
  const articles=(key==='all'?topics:topics.filter(t=>t.category===key)).slice().sort((a,b)=>(a.botanical?.name||a.title).localeCompare(b.botanical?.name||b.title));
@@ -302,6 +305,36 @@ function bookCards(id=''){
  ${texts.total?`<p class="shelf-count">${texts.text.toLocaleString()} of ${texts.total.toLocaleString()} digital pages have searchable text. Open any volume below for its text coverage and the cards drawn from it.</p>`:''}
  <ul class="book-toc source-volume-list">${byTitle}</ul>`);
 }
+const conditionGroups=[
+ ['breathing','Breathing and throat'],['digestion','Digestion'],['rash','Fevers and rashes'],
+ ['skin','Skin and injuries'],['pain','Pain, mobility and injury'],['eyes','Eyes, ears and mouth'],
+ ['circulation','Heart and circulation'],['other','Other ailments']
+] as const;
+function ailmentDesk(group='',query=''){
+ const label=conditionGroups.find(([k])=>k===group)?.[1];
+ const all=topics.filter(t=>t.category==='conditions');
+ const q=comparable(plainQuery(query));
+ const rows=all.filter(t=>(!label||(t.conditionGroup||'Other ailments')===label)&&(!q||q.split(/\s+/).every(w=>comparable([t.title,t.summary,t.reference?.meaning,t.reference?.aliases?.join(' '),...(t.historicalAccounts||[]).map(x=>x.observed+' '+x.approach)].filter(Boolean).join(' ')).includes(w))))
+   .sort((a,b)=>Number(!!b.historicalAccounts)-Number(!!a.historicalAccounts)||a.title.localeCompare(b.title));
+ const route=(id:string)=>'#ailments/'+id+(query?'/'+encodeURIComponent(query):'');
+ const presented=rows.map(t=>quickResult({t,score:100,named:true}));
+ show('Symptoms, Ailments & Treatments','Read what doctors observed and what treatments they described in the books.',`
+ <form id="ailment-lookup" class="archive-query" role="search"><input type="search" value="${esc(query)}" aria-label="Find an ailment or symptom" placeholder="Try croup, heartburn, or sprains"><button>Find</button></form>
+ <nav class="reference-tabs" aria-label="Ailment categories"><a href="${route('all')}"${label?'':' aria-current="page"'}>All ailments</a>${conditionGroups.map(([id,name])=>`<a href="${route(id)}"${label===name?' aria-current="page"':''}>${name}</a>`).join('')}</nav>
+ <p class="shelf-count">${rows.length} topics · ${rows.filter(t=>t.historicalAccounts?.length).length} with treatment accounts</p>
+ ${presented.length?`<div class="quick-results">${presented.join('')}</div>`:'<p>No matching ailment in this view.</p>'}
+ <p><a href="#category/all">All Archive topics</a>${query?` · <a href="${seek(plainQuery(query),'text')}">Search the full book text</a>`:''}</p>`);
+ const form=$<HTMLFormElement>('#ailment-lookup');form.onsubmit=e=>{e.preventDefault();const val=form.querySelector('input')!.value.trim();location.hash='#ailments/'+(group||'all')+'/'+encodeURIComponent(val);};
+}
+function renderHistoricalAccounts(t:Topic){
+ if(!t.historicalAccounts?.length)return '';
+ return `<section class="botanical-accounts historic-accounts"><h2>Treatments in the books</h2>${t.historicalAccounts.map(v=>{
+  const b=bookOf(v.book);
+  return `<section class="historical-account"><h3>${esc(b?.author)} · ${esc(b?.yearLabel||b?.year)}</h3><p><em>${esc(b?.title)}</em></p>
+  <div><span class="account-label">Symptoms described</span><p>${esc(v.observed)}</p><a href="${readLink(v.book,v.descriptionPage)}">Read symptoms · page ${v.descriptionPage} →</a></div>
+  <div><span class="account-label">Treatment described</span><p>${esc(v.approach)}</p><a href="${readLink(v.book,v.treatmentPage)}">Read treatment · page ${v.treatmentPage} →</a></div></section>`;
+ }).join('')}</section>`;
+}
 function historicalUses(t:Topic){
  if(!t.historicalUses?.length)return '';
  return `<section class="botanical-accounts plant-uses"><h2>What the books say it was used for</h2><ul>${t.historicalUses.map(u=>{
@@ -335,7 +368,7 @@ function referenceEntry(t:Topic){
  const related=(r.related||[]).map(x=>topics.find(k=>k.id===x)).filter((x):x is Topic=>!!x);
  show(t.title,'',`<div class="botanical">
   <div class="botanical-name"><span>${esc(r.kind)}</span><a href="#category/${esc(t.category)}">${esc(referenceSections.find(c=>c[0]===t.category)?.[1]||'Encyclopedia')}</a></div>
-  ${historicalUses(t)}
+  ${historicalUses(t)}${renderHistoricalAccounts(t)}
  ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
   <div class="${picture?'botanical-spread':'reference-spread'}">
   ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book page</figcaption></figure>`:''}
@@ -350,7 +383,7 @@ function entry(id:string){
  if(t.botanical){botanicalEntry(t);return;}
  if(t.reference){referenceEntry(t);return;}
  const plate=t.plate, picture=plate&&bookOf(plate.book)?.scans[plate.page];
- show(t.title,t.summary,`${t.category==='anatomy'?anatomyReferencePlate(t.id):''}${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Page ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
+ show(t.title,t.summary,`${renderHistoricalAccounts(t)}${t.category==='anatomy'?anatomyReferencePlate(t.id):''}${picture&&plate?`<figure class="source-plate"><a href="${readLink(plate.book,plate.page,'','scan')}"><img width="600" src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · <a href="${readLink(plate.book,plate.page,'','scan')}">Open the original plate</a></figcaption></figure>`:''}<h2>Read the sources</h2><div class="tools">${t.refs.map(ref=>`<a href="${readLink(ref.book,ref.page)}">${esc(ref.label)} · Page ${ref.page}</a>`).join('')}</div><a href="#category/${esc(t.category)}">Back to ${esc(catName[t.category]||'the encyclopedia')}</a>`);
 }
 function textMarkup(t:string,q:string){
  if(!q)return esc(t);
@@ -473,6 +506,7 @@ function route(){
  else if(section==='az')category('all',true,arg,arg2);
  else if(section==='source-index')sourceIndex(decode(arg));
  else if(section==='plant-uses')useIndex(decode(arg));
+ else if(section==='ailments')ailmentDesk(arg,decode(arg2));
  else if(section==='reading-trails')readingTrails();
  else if(section==='volume-guides')volumeGuide(arg,arg2,decode(arg3),{show,read:readLink,asset,esc,fetch:readJSON,label:id=>bookOf(id)?.renditionLabel||String(bookOf(id)?.year||id),scan:(id,page)=>bookOf(id)?.scans[page],exists:id=>topics.some(t=>t.id===id)});
  else if(section==='book-cards')bookCards(arg);

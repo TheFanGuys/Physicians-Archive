@@ -644,6 +644,11 @@
         "book": "trall-1854",
         "page": 134,
         "label": "Trall’s drawing and account of the stomach"
+      },
+      {
+        "book": "king-1858",
+        "page": 407,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -653,14 +658,27 @@
         "stomach upset",
         "upper abdominal discomfort",
         "fullness",
-        "bloating"
+        "bloating",
+        "dyspepsia",
+        "indigestion",
+        "upset stomach"
       ],
       "related": [
         "stomach",
         "digestive-system",
         "constipation"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 403,
+        "treatmentPage": 407,
+        "observed": "King emphasizes how differently indigestion presented among patients instead of offering a single symptom pattern.",
+        "approach": "He divides management into medical and hygienic measures and says he cannot give one set of rules for every case."
+      }
+    ]
   },
   {
     "id": "cough",
@@ -703,6 +721,16 @@
         "book": "king-1858",
         "page": 435,
         "label": "King’s opening description of headache"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 333,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 338,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -710,13 +738,32 @@
       "meaning": "Pain in the head. Headache can be an illness in its own right or occur alongside another condition.",
       "aliases": [
         "head pain",
-        "cephalalgia"
+        "cephalalgia",
+        "pain in head",
+        "sick headache"
       ],
       "related": [
         "palpitations",
         "disease-in-the-family-manual"
       ]
-    }
+    },
+    "conditionGroup": "Pain, mobility and injury",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 435,
+        "treatmentPage": 435,
+        "observed": "King distinguishes different circumstances of headache and treats “sick headache” as its own pattern.",
+        "approach": "His historical examples for sick headache include inducing vomiting and proprietary or compounded mixtures. This is separate from his discussion of identifying contributing circumstances."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 333,
+        "treatmentPage": 338,
+        "observed": "Gunn devotes several sections to headache, distinguishing how it appeared and what he thought gave rise to it.",
+        "approach": "In the discussion of nervous headache, he begins with changing the activity he believed brought it on, such as prolonged study."
+      }
+    ]
   },
   {
     "id": "constipation",
@@ -746,14 +793,25 @@
       "aliases": [
         "costiveness",
         "constipated",
-        "hard stool"
+        "hard stool",
+        "slow bowels"
       ],
       "related": [
         "large-intestine",
         "digestive-system",
         "diarrhea"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 433,
+        "treatmentPage": 434,
+        "observed": "King discusses delayed or difficult bowel motions and uses the period word costiveness elsewhere in the book.",
+        "approach": "He points first to general measures earlier in the book, and discusses a rhubarb-based medicine for cases in which he thought medicine necessary."
+      }
+    ]
   },
   {
     "id": "diarrhea",
@@ -778,13 +836,24 @@
       "aliases": [
         "diarrhoea",
         "looseness of the bowels",
-        "loose stools"
+        "loose stools",
+        "loose bowels"
       ],
       "related": [
         "constipation",
         "large-intestine"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 429,
+        "treatmentPage": 431,
+        "observed": "King describes frequent loose motions with rumbling and discomfort before a bowel movement.",
+        "approach": "He distinguishes the chronic form and records a sequence of purgative medication followed by astringents; blackberry root and geranium were among those astringents."
+      }
+    ]
   },
   {
     "id": "palpitations",
@@ -814,13 +883,25 @@
       "aliases": [
         "heart flutter",
         "racing heart",
-        "heartbeat"
+        "heartbeat",
+        "pounding heartbeat",
+        "palpitation"
       ],
       "related": [
         "headache",
         "lungs"
       ]
-    }
+    },
+    "conditionGroup": "Heart and circulation",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 402,
+        "treatmentPage": 402,
+        "observed": "King treats a noticeable heartbeat as a symptom with several possible explanations, not one disease.",
+        "approach": "He separates temporary relief from dealing with a suspected heart condition or digestive complaint, and says relief does not amount to curing the cause."
+      }
+    ]
   },
   {
     "id": "bronchitis",
@@ -844,13 +925,25 @@
       "meaning": "Inflammation of the bronchial tubes, the airways that carry air into the lungs.",
       "aliases": [
         "bronchial tubes",
-        "inflammation of the windpipe"
+        "inflammation of the windpipe",
+        "bronchial cough",
+        "acute bronchitis"
       ],
       "related": [
         "cough",
         "lungs"
       ]
-    }
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 270,
+        "treatmentPage": 271,
+        "observed": "King describes a cold-like beginning followed by fever, cough, fast breathing, and soreness behind the upper breastbone.",
+        "approach": "He treated mild adult cases differently from severe cases, writing about warmth and nursing in the former and additional measures in the latter."
+      }
+    ]
   },
   {
     "id": "digestive-system",
@@ -1605,6 +1698,16 @@
         "book": "trall-1854",
         "page": 139,
         "label": "Trall on gastric juice"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 202,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 203,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -1612,13 +1715,34 @@
       "meaning": "A burning feeling behind the breastbone that can rise toward the throat. Heartburn is a symptom; it is not another name for every kind of indigestion.",
       "aliases": [
         "pyrosis",
-        "acid reflux"
+        "acid reflux",
+        "burning in chest",
+        "burning in throat",
+        "acidity",
+        "sour belching"
       ],
       "related": [
         "dyspepsia",
         "esophagus"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 417,
+        "treatmentPage": 417,
+        "observed": "King describes burning that starts near the stomach and may reach the throat.",
+        "approach": "He lists chalk, soda, and magnesia as examples of antacids, and explicitly calls the relief temporary."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 202,
+        "treatmentPage": 203,
+        "observed": "Gunn discusses heartburn and sour belching under related headings and describes them as symptoms rather than one uniform disease.",
+        "approach": "He records alkaline preparations and makes a distinction between attempts at temporary relief and the persistence of what he considered the underlying cause."
+      }
+    ]
   },
   {
     "id": "vomiting",
@@ -1740,6 +1864,11 @@
         "book": "king-1858",
         "page": 413,
         "label": "Continuation and comparison"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 228,
+        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -1748,13 +1877,34 @@
       "aliases": [
         "griping",
         "abdominal cramps",
-        "painter’s colic"
+        "painter’s colic",
+        "spasmodic colic",
+        "bilious colic",
+        "cramp colic",
+        "abdominal pain"
       ],
       "related": [
         "dyspepsia",
         "gravel"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 411,
+        "treatmentPage": 411,
+        "observed": "King describes violent twisting or griping abdominal pain in the flatulent form and gives a separate entry to bilious colic.",
+        "approach": "He made his historical treatment depend on what he believed triggered the episode, discussing vomiting and purging where he attributed it to something eaten."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 228,
+        "treatmentPage": 228,
+        "observed": "Gunn compares bilious colic with milk sickness because vomiting and constipation could occur in both descriptions.",
+        "approach": "This comparison leads into his treatment discussion, where he treats those two symptoms as practical problems to address."
+      }
+    ]
   },
   {
     "id": "fainting",
@@ -1771,6 +1921,11 @@
         "book": "king-1858",
         "page": 401,
         "label": "Continuation of King’s account"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 372,
+        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -1778,13 +1933,24 @@
       "meaning": "A brief loss of consciousness with spontaneous recovery, usually from a temporary reduction in blood flow to the brain. Not every collapse is a faint.",
       "aliases": [
         "syncope",
-        "passed out"
+        "passed out",
+        "swoon"
       ],
       "related": [
         "palpitations",
         "heart-and-circulation"
       ]
-    }
+    },
+    "conditionGroup": "Heart and circulation",
+    "historicalAccounts": [
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 372,
+        "treatmentPage": 372,
+        "observed": "Gunn treats swooning as a temporary loss of awareness and discusses the circumstances around it.",
+        "approach": "He describes laying the person flat and loosening clothing at the neck and chest, along with other period attempts at reviving the patient."
+      }
+    ]
   },
   {
     "id": "hiccups",
@@ -1808,13 +1974,24 @@
       "meaning": "An involuntary contraction involving the diaphragm followed by sudden closure at the voice box, which makes the familiar sound.",
       "aliases": [
         "hiccough",
-        "singultus"
+        "singultus",
+        "hiccup"
       ],
       "related": [
         "diaphragm",
         "hoarseness"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 400,
+        "treatmentPage": 400,
+        "observed": "King distinguishes an ordinary brief attack from hiccough accompanying another illness.",
+        "approach": "He records familiar interruption methods, including surprise, and handles persistent hiccough in the context of other symptoms."
+      }
+    ]
   },
   {
     "id": "hoarseness",
@@ -2024,6 +2201,11 @@
         "book": "howard-1832-v2",
         "page": 23,
         "label": "Howard’s description of an attack"
+      },
+      {
+        "book": "king-1858",
+        "page": 395,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -2031,13 +2213,25 @@
       "meaning": "A condition involving the airways that can cause variable wheeze, chest tightness, coughing, or shortness of breath.",
       "aliases": [
         "paroxysmal breathing",
-        "wheezing"
+        "wheezing",
+        "asthmatic attacks",
+        "paroxysm"
       ],
       "related": [
         "breathlessness",
         "bronchitis"
       ]
-    }
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 393,
+        "treatmentPage": 395,
+        "observed": "King gives a separate account of the warning sensations he associated with attacks and discusses breathing trouble as something that came in episodes.",
+        "approach": "He explicitly separates attempting to stop an attack from attempting to prevent the next episode. Lobelia was one of the historical medicines he discussed for the attack."
+      }
+    ]
   },
   {
     "id": "pneumonia",
@@ -2054,19 +2248,37 @@
         "book": "king-1858",
         "page": 283,
         "label": "Contrast with pleurisy"
+      },
+      {
+        "book": "king-1858",
+        "page": 280,
+        "label": "Treatment described"
       }
     ],
     "reference": {
       "kind": "Condition",
       "meaning": "An infection of lung tissue. Older references to lung inflammation need to be read in context because their classifications were not based on modern tests.",
       "aliases": [
-        "inflammation of the lungs"
+        "inflammation of the lungs",
+        "lung inflammation",
+        "chest pain",
+        "fever"
       ],
       "related": [
         "pleurisy",
         "lungs"
       ]
-    }
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 278,
+        "treatmentPage": 280,
+        "observed": "King describes a chill, fever, and dull chest pain. His book treats a sharper pain on breathing separately under pleurisy.",
+        "approach": "His treatment discussion uses the Eclectic idea of equalizing circulation and includes medicines intended to induce vomiting."
+      }
+    ]
   },
   {
     "id": "pleurisy",
@@ -2090,13 +2302,24 @@
       "meaning": "Inflammation of the pleura, the layers of tissue around the lungs and inside the chest wall. It can make breathing or coughing painful.",
       "aliases": [
         "pleuritis",
-        "pleuritic pain"
+        "pleuritic pain",
+        "side pain with breathing"
       ],
       "related": [
         "pneumonia",
         "pleura"
       ]
-    }
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 283,
+        "treatmentPage": 284,
+        "observed": "King distinguishes sharp side or chest pain made worse by a full breath from the dull pain he associated with pneumonia.",
+        "approach": "He discussed management under his inflammatory-disease framework, with measures intended to alter circulation and ease pain."
+      }
+    ]
   },
   {
     "id": "pertussis",
@@ -2118,6 +2341,11 @@
         "book": "north-1830",
         "page": 172,
         "label": "The hooping or chin cough chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 399,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -2125,13 +2353,24 @@
       "meaning": "A contagious bacterial respiratory illness that can cause repeated bouts of coughing. The characteristic whoop does not occur in everyone.",
       "aliases": [
         "hooping-cough",
-        "pertussis"
+        "pertussis",
+        "whoop"
       ],
       "related": [
         "cough",
         "bronchitis"
       ]
-    }
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 398,
+        "treatmentPage": 399,
+        "observed": "King describes a cold-like first stage followed by the more distinctive coughing stage.",
+        "approach": "He applied his catarrh treatment to the early stage and wrote that a physician was often first called after the more recognizable phase began."
+      }
+    ]
   },
   {
     "id": "dysentery",
@@ -2148,6 +2387,11 @@
         "book": "king-1858",
         "page": 429,
         "label": "Diarrhea as a separate heading"
+      },
+      {
+        "book": "king-1858",
+        "page": 297,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -2155,13 +2399,26 @@
       "meaning": "A term for an inflammatory diarrheal illness, often with blood in the stool. It describes a pattern rather than a single organism.",
       "aliases": [
         "colo-rectitis",
-        "bloody diarrhea"
+        "bloody diarrhea",
+        "bloody flux",
+        "bowel straining",
+        "dysentery"
       ],
       "related": [
         "diarrhea",
         "large-intestine"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 296,
+        "treatmentPage": 297,
+        "observed": "King describes bowel distress and repeated straining; he distinguishes the passage of only a little material from ordinary loose stools.",
+        "approach": "He first tried to divide cases by what he believed caused them. The treatments on this page follow that distinction rather than giving one approach for every case."
+      }
+    ]
   },
   {
     "id": "rheumatism",
@@ -2183,6 +2440,11 @@
         "book": "howard-1832-v2",
         "page": 165,
         "label": "Joint swelling and tenderness in Howard"
+      },
+      {
+        "book": "king-1858",
+        "page": 330,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -2190,13 +2452,26 @@
       "meaning": "An imprecise historical umbrella for pain or stiffness involving joints, muscles, or surrounding tissues. It is not a synonym for rheumatoid arthritis.",
       "aliases": [
         "inflammatory rheumatism",
-        "chronic rheumatism"
+        "chronic rheumatism",
+        "rheumatism",
+        "painful joints",
+        "joint pain with fever"
       ],
       "related": [
         "gout",
         "neuralgia"
       ]
-    }
+    },
+    "conditionGroup": "Pain, mobility and injury",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 328,
+        "treatmentPage": 330,
+        "observed": "King describes cases with feverishness, thirst, and restlessness and also says some began without warning fever.",
+        "approach": "He expressly distinguishes taking away the pain from treating what he believed was the underlying disease."
+      }
+    ]
   },
   {
     "id": "gout",
@@ -2375,6 +2650,11 @@
         "book": "king-1858",
         "page": 491,
         "label": "Continuation of the scurvy account"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 479,
+        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -2382,12 +2662,31 @@
       "meaning": "An illness due to severe vitamin C deficiency. The name was in use long before the vitamin was identified.",
       "aliases": [
         "vitamin C",
-        "scorbutus"
+        "scorbutus",
+        "bleeding gums",
+        "fatigue"
       ],
       "related": [
         "rickets"
       ]
-    }
+    },
+    "conditionGroup": "Fevers and rashes",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 490,
+        "treatmentPage": 491,
+        "observed": "King describes gradual weakness and fatigue, with changes in appearance and breathing on exertion.",
+        "approach": "He considers a change of diet the central treatment and names fresh fruits and other foods rather than relying on medicine alone."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 479,
+        "treatmentPage": 479,
+        "observed": "Gunn emphasizes softened, bleeding gums, offensive breath, weariness, and shortness of breath.",
+        "approach": "He writes that treatment should reverse the living conditions and diet he associated with the disease, agreeing with King’s emphasis on diet rather than medicine alone."
+      }
+    ]
   },
   {
     "id": "rickets",
@@ -4851,6 +5150,16 @@
         "book": "king-1858",
         "page": 225,
         "label": "King’s separate chapter on scarlet fever"
+      },
+      {
+        "book": "king-1858",
+        "page": 224,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 228,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -4865,7 +5174,17 @@
         "skin-desquamation",
         "clinical-thermometer"
       ]
-    }
+    },
+    "conditionGroup": "Fevers and rashes",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 224,
+        "treatmentPage": 228,
+        "observed": "King describes a scarlet eruption of the skin and lining of the mouth and throat. His milder form starts with feverishness, poor appetite, chills, and aching.",
+        "approach": "King separated mild and severe forms. In the severe cases discussed here, he cross-referenced his fever chapters and wrote separately about complications affecting the mouth and ears."
+      }
+    ]
   },
   {
     "id": "skin-desquamation",
@@ -10150,6 +10469,934 @@
         "page": 990,
         "subject": "King’s earlier description of ginger",
         "text": "The 1854 edition already calls ginger a stomachic and a carminative. The 1905 revisers retained those terms, so the later entry is not an independent confirmation of the earlier account."
+      }
+    ]
+  },
+  {
+    "id": "measles",
+    "category": "conditions",
+    "title": "Measles",
+    "summary": "King describes catarrh-like symptoms and fever before the eruption, including shivering, headache, and sometimes a sore throat.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 229,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 230,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes catarrh-like symptoms and fever before the eruption, including shivering, headache, and sometimes a sore throat.",
+      "aliases": [
+        "rubeola",
+        "measles rash"
+      ]
+    },
+    "conditionGroup": "Fevers and rashes",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 229,
+        "treatmentPage": 230,
+        "observed": "King describes catarrh-like symptoms and fever before the eruption, including shivering, headache, and sometimes a sore throat.",
+        "approach": "He wrote that mild cases needed little medicine. His account separates ordinary nursing and warm bathing from the much more involved treatment he discussed when lung inflammation complicated measles."
+      }
+    ]
+  },
+  {
+    "id": "smallpox",
+    "category": "conditions",
+    "title": "Smallpox",
+    "summary": "King describes early heaviness, aching and fever and distinguishes eruptions with separate spots from those that ran together.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 232,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 234,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes early heaviness, aching and fever and distinguishes eruptions with separate spots from those that ran together.",
+      "aliases": [
+        "small-pox",
+        "variola"
+      ]
+    },
+    "conditionGroup": "Fevers and rashes",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 232,
+        "treatmentPage": 234,
+        "observed": "King describes early heaviness, aching and fever and distinguishes eruptions with separate spots from those that ran together.",
+        "approach": "He warned against constant prescribing simply to appear busy, contrasting the patient's care with the family's expectation that the physician must keep giving medicines."
+      }
+    ]
+  },
+  {
+    "id": "erysipelas",
+    "category": "conditions",
+    "title": "Erysipelas",
+    "summary": "King describes chills followed by a hot, painful, itching area of bright red and swollen skin.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 240,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 241,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes chills followed by a hot, painful, itching area of bright red and swollen skin.",
+      "aliases": [
+        "bright red swollen skin",
+        "erysipelas"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 240,
+        "treatmentPage": 241,
+        "observed": "King describes chills followed by a hot, painful, itching area of bright red and swollen skin.",
+        "approach": "He separated the general illness from the local inflammation. The discussion reflects his idea of a constitutional disorder as well as the visible change in the skin."
+      }
+    ]
+  },
+  {
+    "id": "conjunctivitis",
+    "category": "conditions",
+    "title": "Catarrhal ophthalmia",
+    "summary": "King describes a scarlet or bloodshot surface of the eye, swelling, smarting, and pain.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 247,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 248,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a scarlet or bloodshot surface of the eye, swelling, smarting, and pain.",
+      "aliases": [
+        "conjunctivitis",
+        "bloodshot eye",
+        "inflamed eyes"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 247,
+        "treatmentPage": 248,
+        "observed": "King describes a scarlet or bloodshot surface of the eye, swelling, smarting, and pain.",
+        "approach": "He first considered whether a foreign particle was causing the irritation, then described baths and washes in his historical treatment section."
+      }
+    ]
+  },
+  {
+    "id": "iritis",
+    "category": "conditions",
+    "title": "Inflammation of the iris",
+    "summary": "King describes pain around the brow and eye, redness, watering, and intolerance of light.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 251,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 252,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes pain around the brow and eye, redness, watering, and intolerance of light.",
+      "aliases": [
+        "iritis",
+        "eye pain",
+        "light sensitivity"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 251,
+        "treatmentPage": 252,
+        "observed": "King describes pain around the brow and eye, redness, watering, and intolerance of light.",
+        "approach": "His chapter distinguishes the structures involved but refers back to his broader treatments for inflammation of the eye."
+      }
+    ]
+  },
+  {
+    "id": "oral-inflammation",
+    "category": "conditions",
+    "title": "Inflammation of the mouth",
+    "summary": "King describes a red, hot, painful mouth and tongue, sometimes dry and sometimes producing much saliva.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 256,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a red, hot, painful mouth and tongue, sometimes dry and sometimes producing much saliva.",
+      "aliases": [
+        "mouth soreness",
+        "stomatitis",
+        "sore tongue"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 256,
+        "treatmentPage": 256,
+        "observed": "King describes a red, hot, painful mouth and tongue, sometimes dry and sometimes producing much saliva.",
+        "approach": "He distinguished the local soreness from other illnesses in which it appeared and discussed historical mouthwashes and gargles, including preparations based on elm bark."
+      }
+    ]
+  },
+  {
+    "id": "oral-thrush",
+    "category": "conditions",
+    "title": "Thrush and muguet",
+    "summary": "King’s muguet account describes small curd-like patches inside the lips and at the tip of the tongue, especially in infants.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 258,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King’s muguet account describes small curd-like patches inside the lips and at the tip of the tongue, especially in infants.",
+      "aliases": [
+        "white thrush",
+        "sore mouth",
+        "white patches"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 258,
+        "treatmentPage": 258,
+        "observed": "King’s muguet account describes small curd-like patches inside the lips and at the tip of the tongue, especially in infants.",
+        "approach": "He distinguished mild cases from severe cases, referring to the mouth-inflammation chapter for the former and describing herbal washes for the latter. His categories do not exactly match current terminology."
+      }
+    ]
+  },
+  {
+    "id": "laryngitis",
+    "category": "conditions",
+    "title": "Laryngitis",
+    "summary": "King describes rapid hoarseness or loss of voice, painful breathing, and fever in the acute form.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 262,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 263,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes rapid hoarseness or loss of voice, painful breathing, and fever in the acute form.",
+      "aliases": [
+        "hoarseness",
+        "loss of voice",
+        "inflammation of larynx"
+      ]
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 262,
+        "treatmentPage": 263,
+        "observed": "King describes rapid hoarseness or loss of voice, painful breathing, and fever in the acute form.",
+        "approach": "His acute treatment relied on inducing vomiting and purging, common methods in his book. The separate chronic chapter discusses voice use rather than treating all hoarseness alike."
+      }
+    ]
+  },
+  {
+    "id": "chronic-laryngitis",
+    "category": "conditions",
+    "title": "Chronic laryngitis",
+    "summary": "King describes a persistent tickle and throat dryness, with hacking or repeated attempts to clear the throat.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 264,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 265,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a persistent tickle and throat dryness, with hacking or repeated attempts to clear the throat.",
+      "aliases": [
+        "throat tickle",
+        "hacking",
+        "throat clearing"
+      ]
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 264,
+        "treatmentPage": 265,
+        "observed": "King describes a persistent tickle and throat dryness, with hacking or repeated attempts to clear the throat.",
+        "approach": "He reports that he saw more improvement from a speaking method taught by C. P. Bronson than from medication, and discusses dust and repeated irritation."
+      }
+    ]
+  },
+  {
+    "id": "catarrh",
+    "category": "conditions",
+    "title": "Catarrh and the common cold",
+    "summary": "King lists forehead heaviness, watery eyes, nasal fullness, and chest discomfort. He uses catarrh for a cold-like illness in this passage.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 275,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 276,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King lists forehead heaviness, watery eyes, nasal fullness, and chest discomfort. He uses catarrh for a cold-like illness in this passage.",
+      "aliases": [
+        "cold",
+        "watery eyes",
+        "blocked nose",
+        "catarrhal cold"
+      ]
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 275,
+        "treatmentPage": 276,
+        "observed": "King lists forehead heaviness, watery eyes, nasal fullness, and chest discomfort. He uses catarrh for a cold-like illness in this passage.",
+        "approach": "He distinguished mild cases from ones with other complaints and wrote that purging was not ordinarily required unless he believed there was a separate bowel problem."
+      }
+    ]
+  },
+  {
+    "id": "acute-gastritis",
+    "category": "conditions",
+    "title": "Acute inflammation of the stomach",
+    "summary": "King describes burning stomach pain, swelling, nausea, and vomiting and lists poisoning separately as one possible circumstance.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 288,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 289,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes burning stomach pain, swelling, nausea, and vomiting and lists poisoning separately as one possible circumstance.",
+      "aliases": [
+        "gastritis",
+        "burning stomach",
+        "vomiting"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 288,
+        "treatmentPage": 289,
+        "observed": "King describes burning stomach pain, swelling, nausea, and vomiting and lists poisoning separately as one possible circumstance.",
+        "approach": "For poisoning-related cases he describes inducing vomiting, an example of a historical practice rather than a current poison-response instruction."
+      }
+    ]
+  },
+  {
+    "id": "chronic-gastritis",
+    "category": "conditions",
+    "title": "Chronic inflammation of the stomach",
+    "summary": "King describes distress after eating, discomfort on pressure, variable appetite, and poor digestion.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 290,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 291,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes distress after eating, discomfort on pressure, variable appetite, and poor digestion.",
+      "aliases": [
+        "gastritis",
+        "pain after eating",
+        "irregular appetite"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 290,
+        "treatmentPage": 291,
+        "observed": "King describes distress after eating, discomfort on pressure, variable appetite, and poor digestion.",
+        "approach": "The first point in his treatment section is how he adjusted diet. He names rice water, barley water, arrowroot, and toast among the foods he discussed during more active symptoms."
+      }
+    ]
+  },
+  {
+    "id": "chronic-rheumatism",
+    "category": "conditions",
+    "title": "Chronic rheumatism",
+    "summary": "King writes that pain often lay in the large joints and could shift between different areas.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 333,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 334,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King writes that pain often lay in the large joints and could shift between different areas.",
+      "aliases": [
+        "shifting joint pains",
+        "aching joints",
+        "chronic rheumatism"
+      ]
+    },
+    "conditionGroup": "Pain, mobility and injury",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 333,
+        "treatmentPage": 334,
+        "observed": "King writes that pain often lay in the large joints and could shift between different areas.",
+        "approach": "He divides his approach into palliative measures for pain and a separate set of measures he intended to prevent it returning."
+      }
+    ]
+  },
+  {
+    "id": "vertigo",
+    "category": "conditions",
+    "title": "Vertigo",
+    "summary": "King describes the surroundings appearing to turn, dim vision, and staggering.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes the surroundings appearing to turn, dim vision, and staggering.",
+      "aliases": [
+        "giddiness",
+        "spinning",
+        "swimming in the head"
+      ]
+    },
+    "conditionGroup": "Pain, mobility and injury",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 401,
+        "treatmentPage": 401,
+        "observed": "King describes the surroundings appearing to turn, dim vision, and staggering.",
+        "approach": "His opening direction is to look for the cause rather than make giddiness itself a disease. The period remedies he then lists include cooling and purging."
+      }
+    ]
+  },
+  {
+    "id": "water-brash",
+    "category": "conditions",
+    "title": "Water brash",
+    "summary": "King describes pain at the pit of the stomach and a constricted sensation, especially when the stomach was empty, in his water-brash entry.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 415,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 416,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes pain at the pit of the stomach and a constricted sensation, especially when the stomach was empty, in his water-brash entry.",
+      "aliases": [
+        "pyrosis",
+        "waterbrash",
+        "sudden saliva"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 415,
+        "treatmentPage": 416,
+        "observed": "King describes pain at the pit of the stomach and a constricted sensation, especially when the stomach was empty, in his water-brash entry.",
+        "approach": "The following page records remedies from his materia medica, including a senna preparation. He treats water brash separately from the next chapter on heartburn."
+      }
+    ]
+  },
+  {
+    "id": "nosebleed",
+    "category": "conditions",
+    "title": "Nosebleed",
+    "summary": "King says a nosebleed could begin without warning or follow sensations such as nasal heat or itching.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 460,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King says a nosebleed could begin without warning or follow sensations such as nasal heat or itching.",
+      "aliases": [
+        "epistaxis",
+        "bleeding from the nose"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 460,
+        "treatmentPage": 460,
+        "observed": "King says a nosebleed could begin without warning or follow sensations such as nasal heat or itching.",
+        "approach": "He distinguishes an ordinary episode from persistent or profuse bleeding and discusses local measures for the latter."
+      }
+    ]
+  },
+  {
+    "id": "deafness",
+    "category": "conditions",
+    "title": "Deafness and diminished hearing",
+    "summary": "King separates diminished hearing according to the obstruction or disorder he suspected, rather than assuming the same cause in every case.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 498,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King separates diminished hearing according to the obstruction or disorder he suspected, rather than assuming the same cause in every case.",
+      "aliases": [
+        "hearing loss",
+        "hard of hearing"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 498,
+        "treatmentPage": 498,
+        "observed": "King separates diminished hearing according to the obstruction or disorder he suspected, rather than assuming the same cause in every case.",
+        "approach": "He reserves instrument-based attempts to clear a suspected obstruction for a practitioner familiar with the operation."
+      }
+    ]
+  },
+  {
+    "id": "shingles",
+    "category": "conditions",
+    "title": "Shingles",
+    "summary": "King discusses shingles separately among eruptions he placed under herpes.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 500,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King discusses shingles separately among eruptions he placed under herpes.",
+      "aliases": [
+        "herpes zoster",
+        "shingles rash"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 500,
+        "treatmentPage": 500,
+        "observed": "King discusses shingles separately among eruptions he placed under herpes.",
+        "approach": "He describes local ointments and measures directed at the bowels, listing a zinc ointment as one of the period preparations."
+      }
+    ]
+  },
+  {
+    "id": "chilblains",
+    "category": "conditions",
+    "title": "Chilblains",
+    "summary": "King distinguishes chilblains where the skin was broken from those where there was no ulceration.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 513,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 752,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes chilblains where the skin was broken from those where there was no ulceration.",
+      "aliases": [
+        "cold swollen toes",
+        "pernio",
+        "frost-bite"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 513,
+        "treatmentPage": 513,
+        "observed": "King distinguishes chilblains where the skin was broken from those where there was no ulceration.",
+        "approach": "He writes that relief could be obtained even when a permanent cure was difficult, then lists historical local preparations."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 752,
+        "treatmentPage": 752,
+        "observed": "Gunn uses the combined heading “chilblains, or frost-bite,” terminology that covers different problems in modern usage.",
+        "approach": "He distinguishes milder from more severe cases. His account includes cold applications, in contrast to some of the stimulating preparations in King’s entry."
+      }
+    ]
+  },
+  {
+    "id": "acne",
+    "category": "conditions",
+    "title": "Acne and blotched face",
+    "summary": "King calls the section “blotched face” and treats more than one form of acne.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 509,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King calls the section “blotched face” and treats more than one form of acne.",
+      "aliases": [
+        "spots",
+        "pimples",
+        "blotched face"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 509,
+        "treatmentPage": 509,
+        "observed": "King calls the section “blotched face” and treats more than one form of acne.",
+        "approach": "He gives a combined program of diet, personal habits, and applications to the skin, reflecting a nineteenth-century household regimen rather than one uniform remedy."
+      }
+    ]
+  },
+  {
+    "id": "sprains",
+    "category": "conditions",
+    "title": "Sprains",
+    "summary": "King distinguishes injury around a joint from the displacement described in the preceding chapters on dislocation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 594,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes injury around a joint from the displacement described in the preceding chapters on dislocation.",
+      "aliases": [
+        "twisted ankle",
+        "sprained joint",
+        "swelling after twist"
+      ]
+    },
+    "conditionGroup": "Pain, mobility and injury",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 594,
+        "treatmentPage": 594,
+        "observed": "King distinguishes injury around a joint from the displacement described in the preceding chapters on dislocation.",
+        "approach": "He describes keeping the limb quiet and using local applications; elm bark poultices are among the historical remedies listed."
+      }
+    ]
+  },
+  {
+    "id": "wounds",
+    "category": "conditions",
+    "title": "Cuts and wounds",
+    "summary": "King sorts wounds by how they were made, rather than treating a cut, crush, and puncture as equivalent.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 560,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King sorts wounds by how they were made, rather than treating a cut, crush, and puncture as equivalent.",
+      "aliases": [
+        "cut",
+        "laceration",
+        "incised wound",
+        "puncture"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 560,
+        "treatmentPage": 560,
+        "observed": "King sorts wounds by how they were made, rather than treating a cut, crush, and puncture as equivalent.",
+        "approach": "For a clean cut he identifies three goals: controlling bleeding, removing foreign material, and bringing cut surfaces together."
+      }
+    ]
+  },
+  {
+    "id": "quinsy",
+    "category": "conditions",
+    "title": "Quinsy",
+    "summary": "Gunn lists a painful swallow, red or swollen tonsils, hoarseness, and sometimes breathing difficulty.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 260,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Gunn lists a painful swallow, red or swollen tonsils, hoarseness, and sometimes breathing difficulty.",
+      "aliases": [
+        "tonsil swelling",
+        "inflammatory sore throat"
+      ]
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 260,
+        "treatmentPage": 260,
+        "observed": "Gunn lists a painful swallow, red or swollen tonsils, hoarseness, and sometimes breathing difficulty.",
+        "approach": "His early treatment used emetics, drugs intended to bring on vomiting. He distinguishes that approach from the measures he describes for cases that advanced further."
+      }
+    ]
+  },
+  {
+    "id": "chickenpox",
+    "category": "conditions",
+    "title": "Chickenpox",
+    "summary": "Under “chicken-pox,” Gunn gives varicella a brief entry separate from the other eruptive illnesses.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 459,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 460,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Under “chicken-pox,” Gunn gives varicella a brief entry separate from the other eruptive illnesses.",
+      "aliases": [
+        "chicken-pox",
+        "varicella",
+        "blister rash"
+      ]
+    },
+    "conditionGroup": "Fevers and rashes",
+    "historicalAccounts": [
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 459,
+        "treatmentPage": 460,
+        "observed": "Under “chicken-pox,” Gunn gives varicella a brief entry separate from the other eruptive illnesses.",
+        "approach": "The care he describes was mostly simple nursing and sponging, with mild medicines and household teas mentioned in the context of his time."
+      }
+    ]
+  },
+  {
+    "id": "croup",
+    "category": "conditions",
+    "title": "Croup",
+    "summary": "King describes a distinctive ringing cough, hoarseness, and difficult breathing, often worsening overnight.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 267,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 269,
+        "label": "Treatment described"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 663,
+        "label": "Symptoms described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a distinctive ringing cough, hoarseness, and difficult breathing, often worsening overnight.",
+      "aliases": [
+        "barking cough",
+        "metallic cough",
+        "cynanche trachealis",
+        "night cough",
+        "bark cough"
+      ]
+    },
+    "conditionGroup": "Breathing and throat",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 267,
+        "treatmentPage": 269,
+        "observed": "King describes a distinctive ringing cough, hoarseness, and difficult breathing, often worsening overnight.",
+        "approach": "He split the condition into stages, beginning with his catarrh regimen and later turning to medicines intended to induce vomiting."
+      },
+      {
+        "book": "gunn-1867",
+        "descriptionPage": 663,
+        "treatmentPage": 663,
+        "observed": "Gunn emphasizes a striking cough coming on during sleep, then increasingly difficult breathing.",
+        "approach": "Like King, he placed emetics at the center of his treatment. These are accounts of how the two authors approached a breathing emergency in the 1800s."
+      }
+    ]
+  },
+  {
+    "id": "ringworm-scalp",
+    "category": "conditions",
+    "title": "Ringworm of the scalp",
+    "summary": "King describes circular patches on the scalp in this section and notes that separate patches could eventually meet.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 503,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 504,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes circular patches on the scalp in this section and notes that separate patches could eventually meet.",
+      "aliases": [
+        "scalp ringworm",
+        "circular scalp patches",
+        "tinea capitis"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 503,
+        "treatmentPage": 504,
+        "observed": "King describes circular patches on the scalp in this section and notes that separate patches could eventually meet.",
+        "approach": "The account includes efforts to clean and soften crusts and discusses local preparations such as elm-bark poultices."
       }
     ]
   }
