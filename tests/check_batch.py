@@ -13,10 +13,12 @@ for b in books:
  assert len(b['sha256'])==64
  known[b['id']]=len(pack);texts[b['id']]=pack
 assert len(c['rows'])==len({r['id'] for r in c['rows']})==63
-assert len(known)==8 and sum(known.values())==c['stats']['scansTotal']==5404
-assert c['stats']['acquired']==5
-assert len(topics)==33 and len({t['id'] for t in topics})==33
-assert len([t for t in topics if 'botanical' in t])==3
+assert len(known)==len(books)+1 and len(known)>=10 and sum(known.values())==c['stats']['scansTotal']
+assert known['scudder-1870']==264 and known['still-1899']==289 and known['rafinesque-1828']==660
+assert c['stats']['acquired']==len({b['row'] for b in books}|{'B009'}) and c['stats']['acquired']>=8
+assert len(topics)==len({t['id'] for t in topics}) and len(topics)>=46
+assert len([t for t in topics if t['category']=='anatomy'])>=15
+assert len([t for t in topics if 'botanical' in t])>=6
 by_id={b['id']:b for b in books}
 assert by_id['bigelow-1817-v1']['pdfOffset']==6
 assert '1974' not in texts['bigelow-1817-v1'][0]
@@ -31,7 +33,8 @@ for topic in topics:
   assert str(plate['page']) in by_id[plate['book']]['scans']
  for ref in topic['refs']:
   assert 1<=ref['page']<=known[ref['book']]
-  assert texts[ref['book']][ref['page']-1].strip()
+  if ref.get('view')=='plate': assert str(ref['page']) in by_id[ref['book']]['scans']
+  else: assert texts[ref['book']][ref['page']-1].strip()
 assert not list(Path('docs').rglob('*.pdf'))
 assert len(list(Path('docs/_astro').glob('*.js')))==1
 print('Verified:',len(c['rows']),'catalog records;',known,';',len(topics),'reading notes with valid internal citations.')
@@ -45,5 +48,5 @@ edits=load('corrected-pages.json')
 assert sum(map(len,edits.values()))==23
 for book,parts in edits.items():
  for page,txt in parts.items():assert 1<=int(page)<=known[book] and len(txt)>200
-assert len([t for t in topics if t.get('reference')])==15
+assert len([t for t in topics if t.get('reference')])>=23
 assert all(set(t.get('reference',{}).get('related',[]))<={x['id'] for x in topics} for t in topics)

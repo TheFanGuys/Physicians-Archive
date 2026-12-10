@@ -1,9 +1,10 @@
+import { anatomyAtlas } from './anatomy-atlas';
 import {readingBlocks} from './reading-text';
 type Row={id:string;requested_title:string;requested_author:string;requested_year:string;status:string;verified_edition:string;discovery_url:string}
 type Edition={id:string;row:string;title:string;author:string;year:number;publisher:string;contributor:string;notes:string;source:string;sha256:string;titlePage:number;pages:number;pdfOffset?:number;contents?:{page:number;label:string}[];ocrParts?:string[];scans:Record<string,string>}
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
-type Citation={book:string;page:number;label:string}
+type Citation={book:string;page:number;label:string;view?:'plate'}
 type Topic={id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
 const esc=(v:unknown)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]||m));
@@ -89,7 +90,7 @@ async function search(q:string,requestedScope='all'){
  const scope=scoped.some(c=>c[0]===requestedScope)?requestedScope:'all';
  const current=location.hash;
  const books=scope==='all'||scope==='books'?data.rows.filter(r=>comparable([r.requested_author,r.requested_title,r.requested_year,...editions.filter(b=>b.row===r.id).map(b=>b.title)].join(' ')).includes(needle)):[];
- const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.botanical?.latin].filter(Boolean).join(' ')).includes(needle)):[];
+ const articles=scope==='all'||scope==='reference'?topics.filter(t=>comparable([t.title,t.summary,t.reference?.aliases?.join(' '),t.reference?.meaning,t.botanical?.name,t.botanical?.latin].filter(Boolean).join(' ')).includes(needle)):[];
  show('Search the Archive','',`<p role="status">Looking up ${esc(q)}…</p>`);
  const results=scope==='all'||scope==='text'?await Promise.allSettled(editions.map(async b=>({b,pages:await getPages(b)}))):[];
  if(location.hash!==current)return;
@@ -152,7 +153,7 @@ function botanicalEntry(t:Topic){
  const b=t.botanical!;
  const accounts=t.refs.map(r=>{
   const book=bookOf(r.book);
-  return `<li><div><strong>${esc(r.label)}</strong><small>${esc(book?.title)} · ${esc(book?.year)} · Page ${r.page}</small></div><a href="${readLink(r.book,r.page)}" aria-label="Read ${esc(r.label)}">Open page</a></li>`;
+  return `<li><div><strong>${esc(r.label)}</strong><small>${esc(book?.title)} · ${esc(book?.year)} · Page ${r.page}</small></div><a href="${readLink(r.book,r.page,'',r.view==='plate'?'scan':undefined)}" aria-label="Read ${esc(r.label)}">${r.view==='plate'?'View plate':'Open page'}</a></li>`;
  }).join('');
  const related=b.related.map(id=>topics.find(x=>x.id===id)).filter((x):x is Topic=>!!x);
  show(b.name,'',`<div class="botanical">
@@ -160,7 +161,7 @@ function botanicalEntry(t:Topic){
    <div class="botanical-spread">
      <figure class="botanical-plate"><img src="${esc(asset(b.art))}" width="1024" height="1536" alt="${esc(b.alt)}"><figcaption>Original Archive illustration</figcaption></figure>
      <div class="botanical-matter"><section><h2>Identification</h2><p>${esc(b.identification)}</p></section><section><h2>In the historical record</h2><p>${esc(t.summary)}</p></section>
-     ${t.plate?`<section><h2>Historical illustration</h2><a href="${readLink(t.plate.book,t.plate.page,'','scan')}">View Bigelow’s original plate</a></section>`:''}</div>
+     ${t.plate?`<section><h2>Historical illustration</h2><a href="${readLink(t.plate.book,t.plate.page,'','scan')}">${esc(t.plate.label)}</a></section>`:''}</div>
    </div>
    <section class="botanical-accounts"><h2>Source accounts</h2><ul>${accounts}</ul></section>
    <section class="botanical-related"><h2>Related entries</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.botanical?.name||x.title)}</a>`).join('')}</div></section>
@@ -304,6 +305,10 @@ function route(){
  if(!section||section==='home'){ $('#landing').hidden=false;$('#view').hidden=true;window.scrollTo(0,0);return; }
  if(section==='search')search(decode(arg),arg2);
  else if(section==='catalog'||section==='timeline'||section==='az')catalog(section);
+ else if(section==='category'&&arg==='anatomy'){
+ show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
+ $('#view').querySelector('article')?.classList.add('paper-anatomy');
+ }
  else if(section==='category')category(arg);
  else if(section==='read'){screen=arg3==='scan'?'scan':'text';reader(Number(arg),decode(arg2));}
  else if(section==='book'){screen=mode==='scan'?'scan':'text';reader(Number(arg2),decode(arg3),arg);}
