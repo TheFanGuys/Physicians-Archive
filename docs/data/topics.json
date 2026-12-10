@@ -1,1 +1,3616 @@
-[{"id":"air-ventilation","category":"conditions","title":"Air, ventilation, and illness","summary":"King’s first chapter puts air and ventilation alongside broader ideas about health. The running heads on later pages show that ventilation was treated as a household subject, not just a medical one.","refs":[{"book":"king-1858","page":15,"label":"Opening of Chapter I"},{"book":"king-1858","page":25,"label":"Ventilation section"}]},{"id":"disease-in-the-family-manual","category":"conditions","title":"How King grouped diseases","summary":"In the preface, King describes organizing the book by classes of illness, then separating surgery, medicinal substances, and hydropathic material into later divisions. Read the author's outline before trying to map his terms to modern diagnoses.","refs":[{"book":"king-1858","page":11,"label":"King’s outline in the preface"}]},{"id":"peppermint","category":"botanicals","title":"Peppermint","summary":"The 1905 dispensatory gives peppermint its own monograph, just before the separate entry for spearmint. Compare the scientific headings and the description of the plant to see how the authors distinguished the two mints.","refs":[{"book":"king-1905-v2","page":364,"label":"Peppermint monograph"},{"book":"king-1905-v2","page":365,"label":"Spearmint monograph for comparison"}],"botanical":{"name":"Peppermint","latin":"Mentha × piperita","art":"assets/botanicals/peppermint.webp","identification":"Opposite, toothed leaves on short stalks. The small pink-to-lavender flowers crowd into a blunt spike at the tip of the stem. Peppermint is a hybrid of watermint and spearmint.","related":["peppermint-spearmint","echinacea","buckbean-plate"],"alt":"Dark green serrated leaves in opposite pairs with lavender flower spikes."}},{"id":"echinacea","category":"botanicals","title":"Echinacea in the 1905 dispensatory","summary":"Felter and Lloyd’s entry describes Echinacea angustifolia as a prairie plant and discusses its range and growing conditions. The entry is useful for seeing which observations the book treated as botanical description.","refs":[{"book":"king-1905-v1","page":688,"label":"Felter and Lloyd on Echinacea"}],"botanical":{"name":"Narrowleaf purple coneflower","latin":"Echinacea angustifolia","art":"assets/botanicals/echinacea.webp","identification":"Narrow, rough-textured leaves and pale pink to purple rays spreading or drooping from a dark, bristly cone. The narrow leaves help distinguish it from the broader-leaved purple coneflower.","related":["bigelow-from-field-to-plate","peppermint","buckbean-plate"],"alt":"A rose-colored coneflower with a dark spiny center and narrow leaves."}},{"id":"hemlock-spruce","category":"botanicals","title":"Hemlock spruce and its historical names","summary":"The first monograph in Volume I gives several scientific names under the heading Abies canadensis, then lists hemlock and hemlock spruce as common names. It is a good example of why a historical botanical index needs aliases. Scudder’s 1870 entry shortens the common name to hemlock. The longer name in the other sources helps distinguish the tree from unrelated plants with the same name.","refs":[{"book":"king-1905-v1","page":17,"label":"Abies canadensis monograph"},{"book":"scudder-1870","page":60,"label":"Scudder’s Abies canadensis heading"}],"botanical":{"name":"Eastern hemlock","latin":"Tsuga canadensis","art":"assets/botanicals/eastern-hemlock.webp","identification":"A conifer with short, flat needles arranged in sprays and small cones hanging from its branchlets. The older name Abies canadensis in King’s dispensatory refers to this tree, not poison hemlock.","related":["bigelow-winter-green","bigelow-bloodroot"],"alt":"Eastern hemlock branch with flat needles and small hanging cones."}},{"id":"peppermint-spearmint","category":"botanicals","title":"Peppermint and spearmint","summary":"Volume II places peppermint and spearmint in separate monographs. Compare the entry headings and botanical source lines rather than treating the two common names as interchangeable.","refs":[{"book":"king-1905-v2","page":364,"label":"Peppermint heading"},{"book":"king-1905-v2","page":365,"label":"Spearmint heading"}]},{"id":"dispensatory-genre","category":"preparations","title":"What a dispensatory was for","summary":"The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised.","refs":[{"book":"king-1854","page":12,"label":"King’s abbreviations"},{"book":"king-1905-v1","page":9,"label":"Revision preface"}]},{"id":"king-and-revisers","category":"physicians","title":"John King, Harvey Wickes Felter, and John Uri Lloyd","summary":"John King appears alone on the 1854 title leaf and again on the 1858 family manual. The 1905 title leaf names Felter and Lloyd and identifies their two-volume publication as the nineteenth edition, third revision. These editions keep their own author attribution in the archive.","refs":[{"book":"king-1854","page":9,"label":"King, 1854 title leaf"},{"book":"king-1858","page":5,"label":"King, 1858 title leaf"},{"book":"king-1905-v1","page":7,"label":"Felter and Lloyd, 1905 title leaf"}]},{"id":"food-and-household","category":"nutrition","title":"Food in the domestic medicine manual","summary":"King’s chapter on food moves from broad observations about diets to separate discussions of quantity and quality. Those headings make sense of the book’s household focus and make it easier to compare specific passages.","refs":[{"book":"king-1858","page":29,"label":"Food"},{"book":"king-1858","page":31,"label":"Quantity of food"},{"book":"king-1858","page":33,"label":"Quality of food"}]},{"id":"microscope-and-illustrations","category":"anatomy","title":"Microscopes and medical illustration","summary":"King gives the microscope its own chapter in the family manual. Felter and Lloyd separately list their illustration sources, showing which published plates their dispensatory drew on.","refs":[{"book":"king-1858","page":175,"label":"Chapter on the microscope"},{"book":"king-1905-v1","page":13,"label":"Illustration credits"}]},{"id":"bigelow-from-field-to-plate","category":"physicians","title":"Jacob Bigelow: From field sketches to colored plates","summary":"Bigelow lays out three kinds of evidence for his plant entries: botanical history, his own chemical observations where available, and earlier accounts of use. He says the first volume’s plates were based mainly on his own drawings. In Volume II he describes the expense and difficulty of colored botanical engraving and explains why he included results from his own observations rather than making a compilation alone.","refs":[{"book":"bigelow-1817-v1","page":9,"label":"Plan for the work"},{"book":"bigelow-1817-v1","page":10,"label":"Drawings and engraving"},{"book":"bigelow-1818-v2","page":3,"label":"Printing and circulation"},{"book":"bigelow-1818-v2","page":4,"label":"Drawings and original observations"}]},{"id":"bigelow-bloodroot","category":"botanicals","title":"Bloodroot: A spring flower with several names","summary":"Bigelow records bloodroot, puccoon, and red root for Sanguinaria canadensis. He distinguishes the white spring flowers from the orange juice he observed in a cut root. The later English index sends “red root” back to the bloodroot entry, a useful example of a historical name cross-reference. Rafinesque gives the names and distinguishing botanical characters in Volume II and illustrates bloodroot in plate 83.","refs":[{"book":"bigelow-1817-v1","page":74,"label":"Bloodroot entry"},{"book":"bigelow-1817-v1","page":75,"label":"Color of the root and juice"},{"book":"bigelow-1820-v3","page":208,"label":"“Red root” in the English index"},{"book":"rafinesque-1828","page":414,"label":"Rafinesque’s Bloodroot entry"},{"book":"rafinesque-1828","page":643,"label":"Rafinesque’s bloodroot plate (No. 83)","view":"plate"}],"botanical":{"name":"Bloodroot","latin":"Sanguinaria canadensis","art":"assets/botanicals/bloodroot.webp","identification":"A spring woodland wildflower with a single white blossom on a leafless stalk, a broad rounded and lobed leaf, and an underground stem that contains red sap.","related":["bigelow-winter-green","buckbean-plate"],"alt":"White bloodroot flower, rounded lobed leaf, and reddish rhizome."},"plate":{"book":"rafinesque-1828","page":643,"label":"Rafinesque’s bloodroot plate (No. 83)"}},{"id":"bigelow-winter-green","category":"botanicals","title":"Winter green: A name that can mislead","summary":"Bigelow’s Volume II calls Pyrola umbellata “Winter Green.” On the next page he discusses why other botanists put the plant in Chimaphila and explains why he kept the older name. Reading the scientific heading beside the common name prevents this entry from being confused with another plant simply because it also goes by wintergreen. Scudder filed pipsissewa under Chimaphilla umbellata, with two l’s in the printed genus name. Bigelow used the older Pyrola heading. Both names matter when searching the books. Rafinesque placed Chimaphila inside Pyrola, offering a third comparison for the plant’s names.","refs":[{"book":"bigelow-1818-v2","page":13,"label":"“Winter Green” heading"},{"book":"bigelow-1818-v2","page":14,"label":"Pyrola and Chimaphila"},{"book":"scudder-1870","page":107,"label":"Scudder’s pipsissewa heading"},{"book":"rafinesque-1828","page":407,"label":"Rafinesque’s subdivision of Pyrola"}],"botanical":{"name":"Pipsissewa","latin":"Chimaphila umbellata","art":"assets/botanicals/pipsissewa.webp","identification":"A low woodland evergreen with rings of leathery, sharply toothed leaves and a cluster of five-petaled pink flowers. Bigelow called it winter green under the older name Pyrola umbellata.","related":["bigelow-bloodroot","hemlock-spruce"],"alt":"Pipsissewa with tiered rings of leathery leaves and small pink blossoms."}},{"id":"buckbean-plate","category":"botanicals","title":"Buckbean and the details hidden in Plate XLVI","summary":"Bigelow describes buckbean, also called marsh trefoil, growing at the edges of ponds and brooks. The plate shows the whole flowering plant and smaller drawings at the bottom. Its numbered key identifies the calyx, petal, stamen, style, and fruit. The drawings make more sense when read alongside the key rather than on their own. Compare Bigelow with the later entry headed Menyanthes verna in Rafinesque’s Medical Flora.","refs":[{"book":"bigelow-1820-v3","page":58,"label":"Buckbean entry"},{"book":"bigelow-1820-v3","page":59,"label":"Habitat and plant description"},{"book":"bigelow-1820-v3","page":63,"label":"Numbered key to the plate"},{"book":"rafinesque-1828","page":370,"label":"Rafinesque’s buckbean entry"},{"book":"rafinesque-1828","page":623,"label":"Rafinesque’s buckbean plate (No. 63)","view":"plate"}],"plate":{"book":"bigelow-1820-v3","page":57,"label":"Plate XLVI: Buckbean (Menyanthes trifoliata)"},"botanical":{"name":"Buckbean","latin":"Menyanthes trifoliata","art":"assets/botanicals/buckbean.webp","identification":"Each long leaf stalk ends in three broad leaflets. A separate, leafless stalk bears white or pink-tinged flowers with fringed inner petals. Buckbean grows in wetlands.","related":["bigelow-index","bigelow-from-field-to-plate","echinacea"],"alt":"A buckbean with three-part marsh leaves and white fringed flowers."}},{"id":"bigelow-index","category":"botanicals","title":"How to find a plant in Bigelow’s three volumes","summary":"Bigelow explains that plants went into print when observations and drawings were ready, not in alphabetical order. At the end of the third volume, the English index points readers back to the plate, volume, and printed page. That index makes the three volumes work together as a reference.","refs":[{"book":"bigelow-1820-v3","page":2,"label":"Why entries were published out of order"},{"book":"bigelow-1820-v3","page":206,"label":"English index"}]},{"id":"trall-cookbook-guide","category":"nutrition","title":"How to read Trall’s 1854 cookbook","summary":"Trall wrote a book of arguments about food as well as a cookbook. The preface explains his two aims; the contents show where his discussions of ingredients and preservation give way to breads, cakes, vegetables, and fruit. The index is useful for finding a specific ingredient without reading his dietary arguments first.","refs":[{"book":"trall-1854","page":7,"label":"Trall’s preface"},{"book":"trall-1854","page":19,"label":"Opening of the contents"},{"book":"trall-1854","page":21,"label":"Cakes, biscuits, and related chapters"},{"book":"trall-1854","page":225,"label":"Opening of the index"}]},{"id":"trall-bread-kitchen","category":"nutrition","title":"From potato bread to pumpkin bread","summary":"Trall treats bread-making as a craft of its own. The chapter begins by comparing household bread with bread bought from a baker. Later pages move from discussion of flour and fermentation to specific bread variations, including potato, rye and corn, apple, pumpkin, and rice. “Indian” in “rye and Indian” refers to cornmeal in this recipe.","refs":[{"book":"trall-1854","page":152,"label":"Opening of Bread and Bread-Making"},{"book":"trall-1854","page":159,"label":"Flour and setting the sponge"},{"book":"trall-1854","page":167,"label":"Bread variations"}]},{"id":"trall-fruit-table","category":"nutrition","title":"Fruit as food, not just a preserve","summary":"Trall opens his prepared-fruits chapter by objecting to cookbooks that mainly turn fruit into confectionery, pickles, or preserves. Baked apples are his first counterexample. The contents also list preparations for pears, peaches, and other fruits, making the chapter a useful window into everyday cooking rather than just the preserving cupboard.","refs":[{"book":"trall-1854","page":22,"label":"Prepared fruits in the contents"},{"book":"trall-1854","page":205,"label":"Opening of Prepared Fruits and baked apples"}]},{"id":"dyspepsia","category":"conditions","title":"Indigestion (Dyspepsia)","summary":"John King uses Indigestion and Dyspepsia as alternate names. His account describes fullness, distension, and changes in appetite. The categories and causes he proposed reflect medicine in 1858.","refs":[{"book":"king-1858","page":403,"label":"King opens the entry on indigestion"},{"book":"king-1858","page":404,"label":"King’s description of symptoms"},{"book":"trall-1854","page":134,"label":"Trall’s drawing and account of the stomach"}],"reference":{"kind":"Symptom","meaning":"Discomfort or a sense of fullness in the upper abdomen, often around meals. Dyspepsia is another name for indigestion.","aliases":["stomach upset","upper abdominal discomfort","fullness","bloating"],"related":["stomach","digestive-system","constipation"]}},{"id":"cough","category":"conditions","title":"Cough","summary":"King pays attention to how a cough sounds and whether it brings up mucus. Compare his bronchitis account with his description of how the cough can sound in croup.","refs":[{"book":"king-1858","page":263,"label":"Cough in King’s comparison of laryngeal complaints"},{"book":"king-1858","page":270,"label":"Bronchitis and the progression of a cough"}],"reference":{"kind":"Symptom","meaning":"A reflex that helps clear the throat and airways. Cough is a symptom, not the name of a single illness.","aliases":["coughing","mucus","expectoration"],"related":["bronchitis","lungs"]}},{"id":"headache","category":"conditions","title":"Headache","summary":"King makes an early distinction between headache as a primary complaint and headache as a symptom of something else. His examples and remedies belong to the period in which he wrote.","refs":[{"book":"king-1858","page":435,"label":"King’s opening description of headache"}],"reference":{"kind":"Symptom","meaning":"Pain in the head. Headache can be an illness in its own right or occur alongside another condition.","aliases":["head pain","cephalalgia"],"related":["palpitations","disease-in-the-family-manual"]}},{"id":"constipation","category":"conditions","title":"Constipation","summary":"King uses Costiveness for constipation. Comparing the old heading with the modern term helps when searching nineteenth-century books.","refs":[{"book":"king-1858","page":433,"label":"The opening of King’s Constipation entry"},{"book":"king-1858","page":434,"label":"Continuation of King’s account"},{"book":"trall-1854","page":148,"label":"Trall’s illustration of the large intestine"}],"reference":{"kind":"Symptom","meaning":"Difficulty passing stool, stools that are hard or dry, or going less often than usual.","aliases":["costiveness","constipated","hard stool"],"related":["large-intestine","digestive-system","diarrhea"]}},{"id":"diarrhea","category":"conditions","title":"Diarrhea","summary":"King calls it Looseness of the Bowels and discusses frequency and consistency in the opening of his entry. His book treats the childhood label Summer Complaint separately.","refs":[{"book":"king-1858","page":429,"label":"King’s definition and symptoms"},{"book":"king-1858","page":431,"label":"The transition toward Summer Complaint"}],"reference":{"kind":"Symptom","meaning":"Loose or watery stools, often passed more frequently than usual.","aliases":["diarrhoea","looseness of the bowels","loose stools"],"related":["constipation","large-intestine"]}},{"id":"palpitations","category":"conditions","title":"Palpitations","summary":"King describes rapid beating or fluttering and treats palpitation as a symptom deserving its own entry.","refs":[{"book":"king-1858","page":402,"label":"Palpitation of the Heart in King"}],"reference":{"kind":"Symptom","meaning":"Awareness of a heartbeat that feels like it is racing, fluttering, or beating unusually hard.","aliases":["heart flutter","racing heart","heartbeat"],"related":["headache","lungs"]}},{"id":"bronchitis","category":"conditions","title":"Bronchitis","summary":"King separates acute from chronic bronchitis and describes changes in coughing and mucus. He sometimes uses Windpipe more broadly than modern anatomy does.","refs":[{"book":"king-1858","page":270,"label":"King’s Bronchitis entry"},{"book":"king-1858","page":271,"label":"Descriptions of several presentations"}],"reference":{"kind":"Condition","meaning":"Inflammation of the bronchial tubes, the airways that carry air into the lungs.","aliases":["bronchial tubes","inflammation of the windpipe"],"related":["cough","lungs"]}},{"id":"digestive-system","category":"anatomy","title":"Digestive system","summary":"In a cookbook, Trall made room for a chapter on the movement of food through the body. His illustration of the alimentary canal is a useful guide to the anatomy terms in the period text.","refs":[{"book":"trall-1854","page":130,"label":"Mouth and pharynx"},{"book":"trall-1854","page":134,"label":"Stomach and duodenum"},{"book":"trall-1854","page":143,"label":"Illustrated alimentary canal"}],"reference":{"kind":"Digestive system","meaning":"The digestive tract runs from the mouth to the anus. The liver, pancreas, and gallbladder support digestion.","aliases":["alimentary canal","gut","gastrointestinal tract"],"related":["stomach","small-intestine","large-intestine","dyspepsia"]},"plate":{"book":"trall-1854","page":143,"label":"The alimentary canal, Trall (1854)"}},{"id":"stomach","category":"anatomy","title":"Stomach","summary":"Trall uses drawings of the stomach to identify the pylorus and the beginning of the duodenum. Those landmarks are still useful for reading the older text even where his explanation of physiology has aged.","refs":[{"book":"trall-1854","page":134,"label":"Stomach, pylorus, and duodenum"},{"book":"trall-1854","page":135,"label":"Trall on the stomach wall and gastric juice"}],"reference":{"kind":"Digestive anatomy","meaning":"A muscular organ that mixes food with digestive juices before passing it in small amounts into the small intestine.","aliases":["gastric","pylorus","gastric juice"],"related":["digestive-system","small-intestine","dyspepsia"]},"plate":{"book":"trall-1854","page":134,"label":"The stomach, Trall (1854)"}},{"id":"small-intestine","category":"anatomy","title":"Small intestine","summary":"Trall draws the alimentary canal and then discusses the jejunum and its folds. “Chyle” and “lacteals” recur in his explanation of absorption.","refs":[{"book":"trall-1854","page":140,"label":"The duodenum"},{"book":"trall-1854","page":143,"label":"The alimentary canal"},{"book":"trall-1854","page":144,"label":"The jejunum and its folds"}],"reference":{"kind":"Digestive anatomy","meaning":"The small intestine follows the stomach and absorbs most of the nutrients from food. Its three sections are the duodenum, jejunum, and ileum.","aliases":["small bowel","duodenum","jejunum","ileum","lacteals"],"related":["digestive-system","stomach","large-intestine"]}},{"id":"large-intestine","category":"anatomy","title":"Large intestine","summary":"Trall places his large-intestine illustration near the end of his nutrition chapter. King’s separately indexed descriptions show how the anatomy vocabulary connects to symptoms.","refs":[{"book":"trall-1854","page":148,"label":"Trall’s large-intestine illustration"},{"book":"king-1858","page":429,"label":"Diarrhea"},{"book":"king-1858","page":433,"label":"Constipation"}],"reference":{"kind":"Digestive anatomy","meaning":"The large intestine absorbs water from what remains after digestion and helps form stool.","aliases":["colon","large bowel","lower bowel"],"related":["digestive-system","constipation","diarrhea"]},"plate":{"book":"trall-1854","page":148,"label":"The large intestine, Trall (1854)"}},{"id":"lungs","category":"anatomy","title":"Lungs and airways","summary":"King discusses respiration in his opening chapters on air and ventilation. He links breathing to the movement of blood through the lungs, though some of his terms and estimates differ from modern ones.","refs":[{"book":"king-1858","page":20,"label":"Air and respiration"},{"book":"king-1858","page":21,"label":"Respiration and blood in the lungs"},{"book":"king-1858","page":270,"label":"King’s description of the bronchial tubes"}],"reference":{"kind":"Respiratory system","meaning":"Air travels down the trachea into the bronchi and smaller airways. Oxygen and carbon dioxide are exchanged in tiny air sacs called alveoli.","aliases":["respiration","airways","alveoli","bronchi","trachea"],"related":["cough","bronchitis","air-ventilation"]}},{"id":"infusion","category":"preparations","title":"Infusions","summary":"King’s pharmacy chapter discusses hot and cold infusions together. Read the terminology alongside his entries on other ways of extracting a plant’s soluble constituents.","refs":[{"book":"king-1854","page":1001,"label":"Fluid preparations in the 1854 dispensatory"}],"reference":{"kind":"Preparation","meaning":"A historical preparation term for extracting material into a liquid by steeping, rather than actively boiling it for the duration.","aliases":["steeping","infusion","infuse"],"related":["decoction","tincture","dispensatory-genre"]}},{"id":"decoction","category":"preparations","title":"Decoctions","summary":"The pharmacy section groups decoction with other fluid preparations and explains the distinction in the language of mid-nineteenth-century pharmacy.","refs":[{"book":"king-1854","page":1001,"label":"King compares fluid preparations"}],"reference":{"kind":"Preparation","meaning":"A preparation made by boiling plant material in liquid. Older authors distinguish this from steeping an infusion.","aliases":["decoction","boiling"],"related":["infusion","tincture"]}},{"id":"tincture","category":"preparations","title":"Tinctures","summary":"The 1854 dispensatory collects tincture entries together. The entries are historical formulas, not modern dosing directions.","refs":[{"book":"king-1854","page":1267,"label":"Examples in King’s Tinctures section"}],"reference":{"kind":"Preparation","meaning":"In these dispensatories, liquid extracts made with alcohol or an alcohol-and-water mixture.","aliases":["tinctura","alcoholic extract"],"related":["infusion","decoction","dispensatory-genre"]}},{"id":"heart-and-circulation","category":"anatomy","title":"Heart and circulation","summary":"King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed.","refs":[{"book":"king-1858","page":793,"label":"King’s glossary: the two ventricles"},{"book":"king-1858","page":21,"label":"King follows blood to and from the lungs"}],"reference":{"kind":"Circulatory anatomy","meaning":"The heart has four chambers. Its right side pumps blood to the lungs, and its left side pumps blood out to the rest of the body. The two routes are called pulmonary and systemic circulation.","aliases":["cardiac","atrium","ventricle","blood flow","pulmonary circulation","systemic circulation"],"related":["lungs","palpitations"]}},{"id":"trachea-and-bronchi","category":"anatomy","title":"Trachea and bronchi","summary":"In Trall’s side view of the throat, the trachea is No. 9 and the esophagus is No. 12. King discusses the bronchial tubes under bronchitis, sometimes using windpipe more broadly than we do today.","refs":[{"book":"trall-1854","page":130,"label":"Figure 86: trachea and esophagus"},{"book":"king-1858","page":270,"label":"King’s entry on the bronchial tubes"}],"reference":{"kind":"Respiratory anatomy","meaning":"The trachea, or windpipe, carries air from the larynx toward the lungs. It divides into two main bronchi, one to each lung, which branch into smaller airways.","aliases":["windpipe","airway","bronchial tubes","bronchus","voice box","larynx"],"related":["lungs","esophagus","diaphragm","bronchitis"]},"plate":{"book":"trall-1854","page":130,"label":"Trachea and esophagus in Trall’s Figure 86"}},{"id":"diaphragm","category":"anatomy","title":"Diaphragm","summary":"King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs.","refs":[{"book":"king-1858","page":790,"label":"King’s glossary: diaphragm or midriff"},{"book":"king-1858","page":573,"label":"King distinguishes rib movement from the action of the diaphragm"}],"reference":{"kind":"Respiratory anatomy","meaning":"The diaphragm is a dome-shaped muscle that separates the chest from the abdomen. It contracts and moves downward when you breathe in, making more room for the lungs to expand.","aliases":["midriff","breathing muscle","chest and abdomen"],"related":["lungs","trachea-and-bronchi"]}},{"id":"mouth-and-salivary-glands","category":"anatomy","title":"Mouth and salivary glands","summary":"Trall places a diagram of the salivary glands next to his discussion of chewing. His side view of the mouth names the glands beneath the jaw and tongue. His term submaxillary is usually called submandibular today.","refs":[{"book":"trall-1854","page":127,"label":"Figure 83: salivary glands beside the teeth and chewing discussion"},{"book":"trall-1854","page":130,"label":"Figure 86: tongue and glands"}],"reference":{"kind":"Digestive anatomy","meaning":"Chewing breaks food into smaller pieces and mixes it with saliva. Saliva moistens food, and an enzyme in it begins breaking down starch.","aliases":["oral cavity","saliva","parotid","submaxillary","submandibular","sublingual","mastication"],"related":["esophagus","digestive-system"]},"plate":{"book":"trall-1854","page":130,"label":"Side view of the mouth in Trall’s Figure 86"}},{"id":"esophagus","category":"anatomy","title":"Esophagus","summary":"Under the older term deglutition, Trall explains how swallowing directs food away from the airway. His side view sets the esophagus behind the trachea; the alimentary canal drawing then traces it to the stomach.","refs":[{"book":"trall-1854","page":129,"label":"Trall on deglutition, or swallowing"},{"book":"trall-1854","page":130,"label":"Figure 86: the esophagus behind the trachea"},{"book":"trall-1854","page":143,"label":"Figure 93: the alimentary canal"}],"reference":{"kind":"Digestive anatomy","meaning":"The esophagus is the muscular tube that carries swallowed food and drink from the throat to the stomach. Waves of muscle contraction, called peristalsis, move the contents downward.","aliases":["oesophagus","gullet","food pipe","swallowing","deglutition","peristalsis"],"related":["mouth-and-salivary-glands","trachea-and-bronchi","stomach"]},"plate":{"book":"trall-1854","page":130,"label":"Esophagus and trachea in Trall’s Figure 86"}},{"id":"liver-and-bile","category":"anatomy","title":"Liver and bile","summary":"Trall’s print labels the underside of the liver and the gallbladder attached to it. In a later passage he weighs competing explanations of bile, treating it mainly as waste. That view differs from today’s understanding of bile’s role in digestion.","refs":[{"book":"trall-1854","page":136,"label":"Liver and gallbladder beside the stomach"},{"book":"trall-1854","page":141,"label":"Trall’s historical debate over the function of bile"}],"reference":{"kind":"Digestive anatomy","meaning":"The liver makes bile, a digestive fluid that helps the small intestine digest fats. Bile ducts carry bile to the gallbladder for storage or to the small intestine.","aliases":["hepatic","bile","biliary","bile ducts"],"related":["gallbladder","pancreas","small-intestine"]},"plate":{"book":"trall-1854","page":136,"label":"Liver and gallbladder in Trall’s anatomical diagram"}},{"id":"gallbladder","category":"anatomy","title":"Gallbladder","summary":"Trall labels the gallbladder separately from the liver. In his digestive apparatus figure it is No. 5, shown with its ducts; the adjacent pancreas is No. 6.","refs":[{"book":"trall-1854","page":136,"label":"Gallbladder in connection with the liver"},{"book":"trall-1854","page":148,"label":"Figure 98: gallbladder and ducts, No. 5"}],"reference":{"kind":"Digestive anatomy","meaning":"The gallbladder sits beneath the liver. It stores bile made by the liver and releases it through a duct into the small intestine, where the bile helps digest fats.","aliases":["gall bladder","gall-bladder","bile storage","biliary tract"],"related":["liver-and-bile","pancreas","small-intestine"]},"plate":{"book":"trall-1854","page":148,"label":"Gallbladder and ducts in Trall’s Figure 98"}},{"id":"pancreas","category":"anatomy","title":"Pancreas","summary":"Trall identifies the pancreas in his view of the organs around the stomach, and in a later print labels it together with its duct as No. 6. His digestive chapter compares pancreatic fluid with saliva and follows it into the duodenum.","refs":[{"book":"trall-1854","page":136,"label":"Pancreas, duodenum, and neighboring organs"},{"book":"trall-1854","page":142,"label":"Trall on pancreatic juice and the duodenum"},{"book":"trall-1854","page":148,"label":"Figure 98: pancreas and duct, No. 6"}],"reference":{"kind":"Digestive anatomy","meaning":"The pancreas makes digestive fluid containing enzymes that break down carbohydrates, proteins, and fats. The fluid travels through ducts into the first part of the small intestine, the duodenum.","aliases":["pancreatic duct","pancreatic juice","pancreatic enzymes"],"related":["stomach","small-intestine","liver-and-bile","gallbladder"]},"plate":{"book":"trall-1854","page":148,"label":"Pancreas and duct in Trall’s Figure 98"}},{"id":"scudder-specific-medication","title":"Scudder’s “specific medication”","category":"conditions","summary":"Scudder treated a named illness as a collection of distinct changes rather than a single target. Compare his opening theory with the later discussion of what a symptom did and did not tell him. This records a historical system of reasoning, not an account of present-day practice.","refs":[{"book":"scudder-1870","page":15,"label":"Opening theory"},{"book":"scudder-1870","page":19,"label":"When a symptom mattered to Scudder"}]},{"id":"scudder-office-pharmacy","title":"The nineteenth-century office pharmacy","category":"preparations","summary":"Scudder saw knowing how preparations were made as part of a physician’s education. He described the equipment for a small office pharmacy and treated neatness as a sign of skilled work.","refs":[{"book":"scudder-1870","page":41,"label":"Opening of Office Pharmacy"},{"book":"scudder-1870","page":42,"label":"Equipment and arrangement"}]},{"id":"still-anatomy-and-art","title":"Andrew Taylor Still: Anatomy as a working picture","category":"physicians","summary":"Still compares studying anatomy to an artist carrying a picture in mind. His preface and opening chapter explain that he is setting out his own organizing principles, not compiling a conventional anatomy textbook.","refs":[{"book":"still-1899","page":14,"label":"Still’s preface"},{"book":"still-1899","page":15,"label":"Purpose of the book"},{"book":"still-1899","page":24,"label":"The comparison with an artist"}]},{"id":"still-fascia-in-history","title":"Fascia in Still’s 1899 book","category":"anatomy","summary":"Still gave the connective tissues that surround and divide structures their own chapter. The historical value of this chapter is in how prominently he placed fascia in his system. His broader claims about disease are not established anatomical findings.","refs":[{"book":"still-1899","page":172,"label":"Still’s chapter on fascia"},{"book":"still-1899","page":174,"label":"Continuation of the chapter"}]},{"id":"rafinesque-illustrated-handbook","title":"Rafinesque: An illustrated handbook for readers","category":"botanicals","summary":"Rafinesque compares medical botany books with and without figures. He praises different strengths in Bigelow and Barton, then argues that the cost of publishing illustrated books limits who can use them. In Volume II he explains why he shifted toward a lexicon of plants instead of repeating the first volume’s approach.","refs":[{"book":"rafinesque-1828","page":11,"label":"Rafinesque compares earlier botanical books"},{"book":"rafinesque-1828","page":12,"label":"The cost of publishing botanical figures"},{"book":"rafinesque-1828","page":339,"label":"What Rafinesque changed in Volume II"},{"book":"rafinesque-1828","page":340,"label":"The plan for a lexicon of medical plants"}]}]
+[
+  {
+    "id": "air-ventilation",
+    "category": "conditions",
+    "title": "Air, ventilation, and illness",
+    "summary": "King’s first chapter puts air and ventilation alongside broader ideas about health. The running heads on later pages show that ventilation was treated as a household subject, not just a medical one.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 15,
+        "label": "Opening of Chapter I"
+      },
+      {
+        "book": "king-1858",
+        "page": 25,
+        "label": "Ventilation section"
+      }
+    ]
+  },
+  {
+    "id": "disease-in-the-family-manual",
+    "category": "conditions",
+    "title": "How King grouped diseases",
+    "summary": "In the preface, King describes organizing the book by classes of illness, then separating surgery, medicinal substances, and hydropathic material into later divisions. Read the author's outline before trying to map his terms to modern diagnoses.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 11,
+        "label": "King’s outline in the preface"
+      }
+    ]
+  },
+  {
+    "id": "peppermint",
+    "category": "botanicals",
+    "title": "Peppermint",
+    "summary": "The 1905 dispensatory gives peppermint its own monograph, just before the separate entry for spearmint. Compare the scientific headings and the description of the plant to see how the authors distinguished the two mints.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 364,
+        "label": "Peppermint monograph"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 365,
+        "label": "Spearmint monograph for comparison"
+      }
+    ],
+    "botanical": {
+      "name": "Peppermint",
+      "latin": "Mentha × piperita",
+      "art": "assets/botanicals/peppermint.webp",
+      "identification": "Opposite, toothed leaves on short stalks. The small pink-to-lavender flowers crowd into a blunt spike at the tip of the stem. Peppermint is a hybrid of watermint and spearmint.",
+      "related": [
+        "peppermint-spearmint",
+        "echinacea",
+        "buckbean-plate"
+      ],
+      "alt": "Dark green serrated leaves in opposite pairs with lavender flower spikes."
+    }
+  },
+  {
+    "id": "echinacea",
+    "category": "botanicals",
+    "title": "Echinacea in the 1905 dispensatory",
+    "summary": "Felter and Lloyd’s entry describes Echinacea angustifolia as a prairie plant and discusses its range and growing conditions. The entry is useful for seeing which observations the book treated as botanical description.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 688,
+        "label": "Felter and Lloyd on Echinacea"
+      }
+    ],
+    "botanical": {
+      "name": "Narrowleaf purple coneflower",
+      "latin": "Echinacea angustifolia",
+      "art": "assets/botanicals/echinacea.webp",
+      "identification": "Narrow, rough-textured leaves and pale pink to purple rays spreading or drooping from a dark, bristly cone. The narrow leaves help distinguish it from the broader-leaved purple coneflower.",
+      "related": [
+        "bigelow-from-field-to-plate",
+        "peppermint",
+        "buckbean-plate"
+      ],
+      "alt": "A rose-colored coneflower with a dark spiny center and narrow leaves."
+    }
+  },
+  {
+    "id": "hemlock-spruce",
+    "category": "botanicals",
+    "title": "Hemlock spruce and its historical names",
+    "summary": "The first monograph in Volume I gives several scientific names under the heading Abies canadensis, then lists hemlock and hemlock spruce as common names. It is a good example of why a historical botanical index needs aliases. Scudder’s 1870 entry shortens the common name to hemlock. The longer name in the other sources helps distinguish the tree from unrelated plants with the same name.",
+    "refs": [
+      {
+        "book": "king-1905-v1",
+        "page": 17,
+        "label": "Abies canadensis monograph"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 60,
+        "label": "Scudder’s Abies canadensis heading"
+      }
+    ],
+    "botanical": {
+      "name": "Eastern hemlock",
+      "latin": "Tsuga canadensis",
+      "art": "assets/botanicals/eastern-hemlock.webp",
+      "identification": "A conifer with short, flat needles arranged in sprays and small cones hanging from its branchlets. The older name Abies canadensis in King’s dispensatory refers to this tree, not poison hemlock.",
+      "related": [
+        "bigelow-winter-green",
+        "bigelow-bloodroot"
+      ],
+      "alt": "Eastern hemlock branch with flat needles and small hanging cones."
+    }
+  },
+  {
+    "id": "peppermint-spearmint",
+    "category": "botanicals",
+    "title": "Peppermint and spearmint",
+    "summary": "Volume II places peppermint and spearmint in separate monographs. Compare the entry headings and botanical source lines rather than treating the two common names as interchangeable.",
+    "refs": [
+      {
+        "book": "king-1905-v2",
+        "page": 364,
+        "label": "Peppermint heading"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 365,
+        "label": "Spearmint heading"
+      }
+    ]
+  },
+  {
+    "id": "dispensatory-genre",
+    "category": "preparations",
+    "title": "What a dispensatory was for",
+    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 12,
+        "label": "King’s abbreviations"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 9,
+        "label": "Revision preface"
+      }
+    ]
+  },
+  {
+    "id": "king-and-revisers",
+    "category": "physicians",
+    "title": "John King, Harvey Wickes Felter, and John Uri Lloyd",
+    "summary": "John King appears alone on the 1854 title leaf and again on the 1858 family manual. The 1905 title leaf names Felter and Lloyd and identifies their two-volume publication as the nineteenth edition, third revision. These editions keep their own author attribution in the archive.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 9,
+        "label": "King, 1854 title leaf"
+      },
+      {
+        "book": "king-1858",
+        "page": 5,
+        "label": "King, 1858 title leaf"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 7,
+        "label": "Felter and Lloyd, 1905 title leaf"
+      }
+    ]
+  },
+  {
+    "id": "food-and-household",
+    "category": "nutrition",
+    "title": "Food in the domestic medicine manual",
+    "summary": "King’s chapter on food moves from broad observations about diets to separate discussions of quantity and quality. Those headings make sense of the book’s household focus and make it easier to compare specific passages.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 29,
+        "label": "Food"
+      },
+      {
+        "book": "king-1858",
+        "page": 31,
+        "label": "Quantity of food"
+      },
+      {
+        "book": "king-1858",
+        "page": 33,
+        "label": "Quality of food"
+      }
+    ]
+  },
+  {
+    "id": "microscope-and-illustrations",
+    "category": "anatomy",
+    "title": "Microscopes and medical illustration",
+    "summary": "King gives the microscope its own chapter in the family manual. Felter and Lloyd separately list their illustration sources, showing which published plates their dispensatory drew on.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 175,
+        "label": "Chapter on the microscope"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 13,
+        "label": "Illustration credits"
+      }
+    ]
+  },
+  {
+    "id": "bigelow-from-field-to-plate",
+    "category": "physicians",
+    "title": "Jacob Bigelow: From field sketches to colored plates",
+    "summary": "Bigelow lays out three kinds of evidence for his plant entries: botanical history, his own chemical observations where available, and earlier accounts of use. He says the first volume’s plates were based mainly on his own drawings. In Volume II he describes the expense and difficulty of colored botanical engraving and explains why he included results from his own observations rather than making a compilation alone.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 9,
+        "label": "Plan for the work"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 10,
+        "label": "Drawings and engraving"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 3,
+        "label": "Printing and circulation"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 4,
+        "label": "Drawings and original observations"
+      }
+    ]
+  },
+  {
+    "id": "bigelow-bloodroot",
+    "category": "botanicals",
+    "title": "Bloodroot: A spring flower with several names",
+    "summary": "Bigelow records bloodroot, puccoon, and red root for Sanguinaria canadensis. He distinguishes the white spring flowers from the orange juice he observed in a cut root. The later English index sends “red root” back to the bloodroot entry, a useful example of a historical name cross-reference. Rafinesque gives the names and distinguishing botanical characters in Volume II and illustrates bloodroot in plate 83.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 74,
+        "label": "Bloodroot entry"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 75,
+        "label": "Color of the root and juice"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "“Red root” in the English index"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 414,
+        "label": "Rafinesque’s Bloodroot entry"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 643,
+        "label": "Rafinesque’s bloodroot plate (No. 83)",
+        "view": "plate"
+      }
+    ],
+    "botanical": {
+      "name": "Bloodroot",
+      "latin": "Sanguinaria canadensis",
+      "art": "assets/botanicals/bloodroot.webp",
+      "identification": "A spring woodland wildflower with a single white blossom on a leafless stalk, a broad rounded and lobed leaf, and an underground stem that contains red sap.",
+      "related": [
+        "bigelow-winter-green",
+        "buckbean-plate"
+      ],
+      "alt": "White bloodroot flower, rounded lobed leaf, and reddish rhizome."
+    },
+    "plate": {
+      "book": "rafinesque-1828",
+      "page": 643,
+      "label": "Rafinesque’s bloodroot plate (No. 83)"
+    }
+  },
+  {
+    "id": "bigelow-winter-green",
+    "category": "botanicals",
+    "title": "Winter green: A name that can mislead",
+    "summary": "Bigelow’s Volume II calls Pyrola umbellata “Winter Green.” On the next page he discusses why other botanists put the plant in Chimaphila and explains why he kept the older name. Reading the scientific heading beside the common name prevents this entry from being confused with another plant simply because it also goes by wintergreen. Scudder filed pipsissewa under Chimaphilla umbellata, with two l’s in the printed genus name. Bigelow used the older Pyrola heading. Both names matter when searching the books. Rafinesque placed Chimaphila inside Pyrola, offering a third comparison for the plant’s names.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 13,
+        "label": "“Winter Green” heading"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 14,
+        "label": "Pyrola and Chimaphila"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 107,
+        "label": "Scudder’s pipsissewa heading"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 407,
+        "label": "Rafinesque’s subdivision of Pyrola"
+      }
+    ],
+    "botanical": {
+      "name": "Pipsissewa",
+      "latin": "Chimaphila umbellata",
+      "art": "assets/botanicals/pipsissewa.webp",
+      "identification": "A low woodland evergreen with rings of leathery, sharply toothed leaves and a cluster of five-petaled pink flowers. Bigelow called it winter green under the older name Pyrola umbellata.",
+      "related": [
+        "bigelow-bloodroot",
+        "hemlock-spruce"
+      ],
+      "alt": "Pipsissewa with tiered rings of leathery leaves and small pink blossoms."
+    }
+  },
+  {
+    "id": "buckbean-plate",
+    "category": "botanicals",
+    "title": "Buckbean and the details hidden in Plate XLVI",
+    "summary": "Bigelow describes buckbean, also called marsh trefoil, growing at the edges of ponds and brooks. The plate shows the whole flowering plant and smaller drawings at the bottom. Its numbered key identifies the calyx, petal, stamen, style, and fruit. The drawings make more sense when read alongside the key rather than on their own. Compare Bigelow with the later entry headed Menyanthes verna in Rafinesque’s Medical Flora.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 58,
+        "label": "Buckbean entry"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 59,
+        "label": "Habitat and plant description"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 63,
+        "label": "Numbered key to the plate"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 370,
+        "label": "Rafinesque’s buckbean entry"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 623,
+        "label": "Rafinesque’s buckbean plate (No. 63)",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 57,
+      "label": "Plate XLVI: Buckbean (Menyanthes trifoliata)"
+    },
+    "botanical": {
+      "name": "Buckbean",
+      "latin": "Menyanthes trifoliata",
+      "art": "assets/botanicals/buckbean.webp",
+      "identification": "Each long leaf stalk ends in three broad leaflets. A separate, leafless stalk bears white or pink-tinged flowers with fringed inner petals. Buckbean grows in wetlands.",
+      "related": [
+        "bigelow-index",
+        "bigelow-from-field-to-plate",
+        "echinacea"
+      ],
+      "alt": "A buckbean with three-part marsh leaves and white fringed flowers."
+    }
+  },
+  {
+    "id": "bigelow-index",
+    "category": "botanicals",
+    "title": "How to find a plant in Bigelow’s three volumes",
+    "summary": "Bigelow explains that plants went into print when observations and drawings were ready, not in alphabetical order. At the end of the third volume, the English index points readers back to the plate, volume, and printed page. That index makes the three volumes work together as a reference.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 2,
+        "label": "Why entries were published out of order"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 206,
+        "label": "English index"
+      }
+    ]
+  },
+  {
+    "id": "trall-cookbook-guide",
+    "category": "nutrition",
+    "title": "How to read Trall’s 1854 cookbook",
+    "summary": "Trall wrote a book of arguments about food as well as a cookbook. The preface explains his two aims; the contents show where his discussions of ingredients and preservation give way to breads, cakes, vegetables, and fruit. The index is useful for finding a specific ingredient without reading his dietary arguments first.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 7,
+        "label": "Trall’s preface"
+      },
+      {
+        "book": "trall-1854",
+        "page": 19,
+        "label": "Opening of the contents"
+      },
+      {
+        "book": "trall-1854",
+        "page": 21,
+        "label": "Cakes, biscuits, and related chapters"
+      },
+      {
+        "book": "trall-1854",
+        "page": 225,
+        "label": "Opening of the index"
+      }
+    ]
+  },
+  {
+    "id": "trall-bread-kitchen",
+    "category": "nutrition",
+    "title": "From potato bread to pumpkin bread",
+    "summary": "Trall treats bread-making as a craft of its own. The chapter begins by comparing household bread with bread bought from a baker. Later pages move from discussion of flour and fermentation to specific bread variations, including potato, rye and corn, apple, pumpkin, and rice. “Indian” in “rye and Indian” refers to cornmeal in this recipe.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 152,
+        "label": "Opening of Bread and Bread-Making"
+      },
+      {
+        "book": "trall-1854",
+        "page": 159,
+        "label": "Flour and setting the sponge"
+      },
+      {
+        "book": "trall-1854",
+        "page": 167,
+        "label": "Bread variations"
+      }
+    ]
+  },
+  {
+    "id": "trall-fruit-table",
+    "category": "nutrition",
+    "title": "Fruit as food, not just a preserve",
+    "summary": "Trall opens his prepared-fruits chapter by objecting to cookbooks that mainly turn fruit into confectionery, pickles, or preserves. Baked apples are his first counterexample. The contents also list preparations for pears, peaches, and other fruits, making the chapter a useful window into everyday cooking rather than just the preserving cupboard.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 22,
+        "label": "Prepared fruits in the contents"
+      },
+      {
+        "book": "trall-1854",
+        "page": 205,
+        "label": "Opening of Prepared Fruits and baked apples"
+      }
+    ]
+  },
+  {
+    "id": "dyspepsia",
+    "category": "conditions",
+    "title": "Indigestion (Dyspepsia)",
+    "summary": "John King uses Indigestion and Dyspepsia as alternate names. His account describes fullness, distension, and changes in appetite. The categories and causes he proposed reflect medicine in 1858.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 403,
+        "label": "King opens the entry on indigestion"
+      },
+      {
+        "book": "king-1858",
+        "page": 404,
+        "label": "King’s description of symptoms"
+      },
+      {
+        "book": "trall-1854",
+        "page": 134,
+        "label": "Trall’s drawing and account of the stomach"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Discomfort or a sense of fullness in the upper abdomen, often around meals. Dyspepsia is another name for indigestion.",
+      "aliases": [
+        "stomach upset",
+        "upper abdominal discomfort",
+        "fullness",
+        "bloating"
+      ],
+      "related": [
+        "stomach",
+        "digestive-system",
+        "constipation"
+      ]
+    }
+  },
+  {
+    "id": "cough",
+    "category": "conditions",
+    "title": "Cough",
+    "summary": "King pays attention to how a cough sounds and whether it brings up mucus. Compare his bronchitis account with his description of how the cough can sound in croup.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 263,
+        "label": "Cough in King’s comparison of laryngeal complaints"
+      },
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "Bronchitis and the progression of a cough"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A reflex that helps clear the throat and airways. Cough is a symptom, not the name of a single illness.",
+      "aliases": [
+        "coughing",
+        "mucus",
+        "expectoration"
+      ],
+      "related": [
+        "bronchitis",
+        "lungs"
+      ]
+    }
+  },
+  {
+    "id": "headache",
+    "category": "conditions",
+    "title": "Headache",
+    "summary": "King makes an early distinction between headache as a primary complaint and headache as a symptom of something else. His examples and remedies belong to the period in which he wrote.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 435,
+        "label": "King’s opening description of headache"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Pain in the head. Headache can be an illness in its own right or occur alongside another condition.",
+      "aliases": [
+        "head pain",
+        "cephalalgia"
+      ],
+      "related": [
+        "palpitations",
+        "disease-in-the-family-manual"
+      ]
+    }
+  },
+  {
+    "id": "constipation",
+    "category": "conditions",
+    "title": "Constipation",
+    "summary": "King uses Costiveness for constipation. Comparing the old heading with the modern term helps when searching nineteenth-century books.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 433,
+        "label": "The opening of King’s Constipation entry"
+      },
+      {
+        "book": "king-1858",
+        "page": 434,
+        "label": "Continuation of King’s account"
+      },
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Trall’s illustration of the large intestine"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Difficulty passing stool, stools that are hard or dry, or going less often than usual.",
+      "aliases": [
+        "costiveness",
+        "constipated",
+        "hard stool"
+      ],
+      "related": [
+        "large-intestine",
+        "digestive-system",
+        "diarrhea"
+      ]
+    }
+  },
+  {
+    "id": "diarrhea",
+    "category": "conditions",
+    "title": "Diarrhea",
+    "summary": "King calls it Looseness of the Bowels and discusses frequency and consistency in the opening of his entry. His book treats the childhood label Summer Complaint separately.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 429,
+        "label": "King’s definition and symptoms"
+      },
+      {
+        "book": "king-1858",
+        "page": 431,
+        "label": "The transition toward Summer Complaint"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Loose or watery stools, often passed more frequently than usual.",
+      "aliases": [
+        "diarrhoea",
+        "looseness of the bowels",
+        "loose stools"
+      ],
+      "related": [
+        "constipation",
+        "large-intestine"
+      ]
+    }
+  },
+  {
+    "id": "palpitations",
+    "category": "conditions",
+    "title": "Palpitations",
+    "summary": "King describes rapid beating or fluttering and treats palpitation as a symptom deserving its own entry.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 402,
+        "label": "Palpitation of the Heart in King"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Awareness of a heartbeat that feels like it is racing, fluttering, or beating unusually hard.",
+      "aliases": [
+        "heart flutter",
+        "racing heart",
+        "heartbeat"
+      ],
+      "related": [
+        "headache",
+        "lungs"
+      ]
+    }
+  },
+  {
+    "id": "bronchitis",
+    "category": "conditions",
+    "title": "Bronchitis",
+    "summary": "King separates acute from chronic bronchitis and describes changes in coughing and mucus. He sometimes uses Windpipe more broadly than modern anatomy does.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "King’s Bronchitis entry"
+      },
+      {
+        "book": "king-1858",
+        "page": 271,
+        "label": "Descriptions of several presentations"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Inflammation of the bronchial tubes, the airways that carry air into the lungs.",
+      "aliases": [
+        "bronchial tubes",
+        "inflammation of the windpipe"
+      ],
+      "related": [
+        "cough",
+        "lungs"
+      ]
+    }
+  },
+  {
+    "id": "digestive-system",
+    "category": "anatomy",
+    "title": "Digestive system",
+    "summary": "In a cookbook, Trall made room for a chapter on the movement of food through the body. His illustration of the alimentary canal is a useful guide to the anatomy terms in the period text.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 130,
+        "label": "Mouth and pharynx"
+      },
+      {
+        "book": "trall-1854",
+        "page": 134,
+        "label": "Stomach and duodenum"
+      },
+      {
+        "book": "trall-1854",
+        "page": 143,
+        "label": "Illustrated alimentary canal"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive system",
+      "meaning": "The digestive tract runs from the mouth to the anus. The liver, pancreas, and gallbladder support digestion.",
+      "aliases": [
+        "alimentary canal",
+        "gut",
+        "gastrointestinal tract"
+      ],
+      "related": [
+        "stomach",
+        "small-intestine",
+        "large-intestine",
+        "dyspepsia"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 143,
+      "label": "The alimentary canal, Trall (1854)"
+    }
+  },
+  {
+    "id": "stomach",
+    "category": "anatomy",
+    "title": "Stomach",
+    "summary": "Trall uses drawings of the stomach to identify the pylorus and the beginning of the duodenum. Those landmarks are still useful for reading the older text even where his explanation of physiology has aged.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 134,
+        "label": "Stomach, pylorus, and duodenum"
+      },
+      {
+        "book": "trall-1854",
+        "page": 135,
+        "label": "Trall on the stomach wall and gastric juice"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "A muscular organ that mixes food with digestive juices before passing it in small amounts into the small intestine.",
+      "aliases": [
+        "gastric",
+        "pylorus",
+        "gastric juice"
+      ],
+      "related": [
+        "digestive-system",
+        "small-intestine",
+        "dyspepsia"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 134,
+      "label": "The stomach, Trall (1854)"
+    }
+  },
+  {
+    "id": "small-intestine",
+    "category": "anatomy",
+    "title": "Small intestine",
+    "summary": "Trall draws the alimentary canal and then discusses the jejunum and its folds. “Chyle” and “lacteals” recur in his explanation of absorption.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 140,
+        "label": "The duodenum"
+      },
+      {
+        "book": "trall-1854",
+        "page": 143,
+        "label": "The alimentary canal"
+      },
+      {
+        "book": "trall-1854",
+        "page": 144,
+        "label": "The jejunum and its folds"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The small intestine follows the stomach and absorbs most of the nutrients from food. Its three sections are the duodenum, jejunum, and ileum.",
+      "aliases": [
+        "small bowel",
+        "duodenum",
+        "jejunum",
+        "ileum",
+        "lacteals"
+      ],
+      "related": [
+        "digestive-system",
+        "stomach",
+        "large-intestine"
+      ]
+    }
+  },
+  {
+    "id": "large-intestine",
+    "category": "anatomy",
+    "title": "Large intestine",
+    "summary": "Trall places his large-intestine illustration near the end of his nutrition chapter. King’s separately indexed descriptions show how the anatomy vocabulary connects to symptoms.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Trall’s large-intestine illustration"
+      },
+      {
+        "book": "king-1858",
+        "page": 429,
+        "label": "Diarrhea"
+      },
+      {
+        "book": "king-1858",
+        "page": 433,
+        "label": "Constipation"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The large intestine absorbs water from what remains after digestion and helps form stool.",
+      "aliases": [
+        "colon",
+        "large bowel",
+        "lower bowel"
+      ],
+      "related": [
+        "digestive-system",
+        "constipation",
+        "diarrhea"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 148,
+      "label": "The large intestine, Trall (1854)"
+    }
+  },
+  {
+    "id": "lungs",
+    "category": "anatomy",
+    "title": "Lungs and airways",
+    "summary": "King discusses respiration in his opening chapters on air and ventilation. He links breathing to the movement of blood through the lungs, though some of his terms and estimates differ from modern ones.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 20,
+        "label": "Air and respiration"
+      },
+      {
+        "book": "king-1858",
+        "page": 21,
+        "label": "Respiration and blood in the lungs"
+      },
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "King’s description of the bronchial tubes"
+      }
+    ],
+    "reference": {
+      "kind": "Respiratory system",
+      "meaning": "Air travels down the trachea into the bronchi and smaller airways. Oxygen and carbon dioxide are exchanged in tiny air sacs called alveoli.",
+      "aliases": [
+        "respiration",
+        "airways",
+        "alveoli",
+        "bronchi",
+        "trachea"
+      ],
+      "related": [
+        "cough",
+        "bronchitis",
+        "air-ventilation"
+      ]
+    }
+  },
+  {
+    "id": "infusion",
+    "category": "preparations",
+    "title": "Infusions",
+    "summary": "King’s pharmacy chapter discusses hot and cold infusions together. Read the terminology alongside his entries on other ways of extracting a plant’s soluble constituents.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1001,
+        "label": "Fluid preparations in the 1854 dispensatory"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation",
+      "meaning": "A historical preparation term for extracting material into a liquid by steeping, rather than actively boiling it for the duration.",
+      "aliases": [
+        "steeping",
+        "infusion",
+        "infuse"
+      ],
+      "related": [
+        "decoction",
+        "tincture",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "decoction",
+    "category": "preparations",
+    "title": "Decoctions",
+    "summary": "The pharmacy section groups decoction with other fluid preparations and explains the distinction in the language of mid-nineteenth-century pharmacy.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1001,
+        "label": "King compares fluid preparations"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation",
+      "meaning": "A preparation made by boiling plant material in liquid. Older authors distinguish this from steeping an infusion.",
+      "aliases": [
+        "decoction",
+        "boiling"
+      ],
+      "related": [
+        "infusion",
+        "tincture"
+      ]
+    }
+  },
+  {
+    "id": "tincture",
+    "category": "preparations",
+    "title": "Tinctures",
+    "summary": "The 1854 dispensatory collects tincture entries together. The entries are historical formulas, not modern dosing directions.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1267,
+        "label": "Examples in King’s Tinctures section"
+      }
+    ],
+    "reference": {
+      "kind": "Preparation",
+      "meaning": "In these dispensatories, liquid extracts made with alcohol or an alcohol-and-water mixture.",
+      "aliases": [
+        "tinctura",
+        "alcoholic extract"
+      ],
+      "related": [
+        "infusion",
+        "decoction",
+        "dispensatory-genre"
+      ]
+    }
+  },
+  {
+    "id": "heart-and-circulation",
+    "category": "anatomy",
+    "title": "Heart and circulation",
+    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "King’s glossary: the two ventricles"
+      },
+      {
+        "book": "king-1858",
+        "page": 21,
+        "label": "King follows blood to and from the lungs"
+      }
+    ],
+    "reference": {
+      "kind": "Circulatory anatomy",
+      "meaning": "The heart has four chambers. Its right side pumps blood to the lungs, and its left side pumps blood out to the rest of the body. The two routes are called pulmonary and systemic circulation.",
+      "aliases": [
+        "cardiac",
+        "atrium",
+        "ventricle",
+        "blood flow",
+        "pulmonary circulation",
+        "systemic circulation"
+      ],
+      "related": [
+        "lungs",
+        "palpitations"
+      ]
+    }
+  },
+  {
+    "id": "trachea-and-bronchi",
+    "category": "anatomy",
+    "title": "Trachea and bronchi",
+    "summary": "In Trall’s side view of the throat, the trachea is No. 9 and the esophagus is No. 12. King discusses the bronchial tubes under bronchitis, sometimes using windpipe more broadly than we do today.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 130,
+        "label": "Figure 86: trachea and esophagus"
+      },
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "King’s entry on the bronchial tubes"
+      }
+    ],
+    "reference": {
+      "kind": "Respiratory anatomy",
+      "meaning": "The trachea, or windpipe, carries air from the larynx toward the lungs. It divides into two main bronchi, one to each lung, which branch into smaller airways.",
+      "aliases": [
+        "windpipe",
+        "airway",
+        "bronchial tubes",
+        "bronchus",
+        "voice box",
+        "larynx"
+      ],
+      "related": [
+        "lungs",
+        "esophagus",
+        "diaphragm",
+        "bronchitis"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 130,
+      "label": "Trachea and esophagus in Trall’s Figure 86"
+    }
+  },
+  {
+    "id": "diaphragm",
+    "category": "anatomy",
+    "title": "Diaphragm",
+    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 790,
+        "label": "King’s glossary: diaphragm or midriff"
+      },
+      {
+        "book": "king-1858",
+        "page": 573,
+        "label": "King distinguishes rib movement from the action of the diaphragm"
+      }
+    ],
+    "reference": {
+      "kind": "Respiratory anatomy",
+      "meaning": "The diaphragm is a dome-shaped muscle that separates the chest from the abdomen. It contracts and moves downward when you breathe in, making more room for the lungs to expand.",
+      "aliases": [
+        "midriff",
+        "breathing muscle",
+        "chest and abdomen"
+      ],
+      "related": [
+        "lungs",
+        "trachea-and-bronchi"
+      ]
+    }
+  },
+  {
+    "id": "mouth-and-salivary-glands",
+    "category": "anatomy",
+    "title": "Mouth and salivary glands",
+    "summary": "Trall places a diagram of the salivary glands next to his discussion of chewing. His side view of the mouth names the glands beneath the jaw and tongue. His term submaxillary is usually called submandibular today.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 127,
+        "label": "Figure 83: salivary glands beside the teeth and chewing discussion"
+      },
+      {
+        "book": "trall-1854",
+        "page": 130,
+        "label": "Figure 86: tongue and glands"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "Chewing breaks food into smaller pieces and mixes it with saliva. Saliva moistens food, and an enzyme in it begins breaking down starch.",
+      "aliases": [
+        "oral cavity",
+        "saliva",
+        "parotid",
+        "submaxillary",
+        "submandibular",
+        "sublingual",
+        "mastication"
+      ],
+      "related": [
+        "esophagus",
+        "digestive-system"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 130,
+      "label": "Side view of the mouth in Trall’s Figure 86"
+    }
+  },
+  {
+    "id": "esophagus",
+    "category": "anatomy",
+    "title": "Esophagus",
+    "summary": "Under the older term deglutition, Trall explains how swallowing directs food away from the airway. His side view sets the esophagus behind the trachea; the alimentary canal drawing then traces it to the stomach.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 129,
+        "label": "Trall on deglutition, or swallowing"
+      },
+      {
+        "book": "trall-1854",
+        "page": 130,
+        "label": "Figure 86: the esophagus behind the trachea"
+      },
+      {
+        "book": "trall-1854",
+        "page": 143,
+        "label": "Figure 93: the alimentary canal"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The esophagus is the muscular tube that carries swallowed food and drink from the throat to the stomach. Waves of muscle contraction, called peristalsis, move the contents downward.",
+      "aliases": [
+        "oesophagus",
+        "gullet",
+        "food pipe",
+        "swallowing",
+        "deglutition",
+        "peristalsis"
+      ],
+      "related": [
+        "mouth-and-salivary-glands",
+        "trachea-and-bronchi",
+        "stomach"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 130,
+      "label": "Esophagus and trachea in Trall’s Figure 86"
+    }
+  },
+  {
+    "id": "liver-and-bile",
+    "category": "anatomy",
+    "title": "Liver and bile",
+    "summary": "Trall’s print labels the underside of the liver and the gallbladder attached to it. In a later passage he weighs competing explanations of bile, treating it mainly as waste. That view differs from today’s understanding of bile’s role in digestion.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 136,
+        "label": "Liver and gallbladder beside the stomach"
+      },
+      {
+        "book": "trall-1854",
+        "page": 141,
+        "label": "Trall’s historical debate over the function of bile"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The liver makes bile, a digestive fluid that helps the small intestine digest fats. Bile ducts carry bile to the gallbladder for storage or to the small intestine.",
+      "aliases": [
+        "hepatic",
+        "bile",
+        "biliary",
+        "bile ducts"
+      ],
+      "related": [
+        "gallbladder",
+        "pancreas",
+        "small-intestine"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 136,
+      "label": "Liver and gallbladder in Trall’s anatomical diagram"
+    }
+  },
+  {
+    "id": "gallbladder",
+    "category": "anatomy",
+    "title": "Gallbladder",
+    "summary": "Trall labels the gallbladder separately from the liver. In his digestive apparatus figure it is No. 5, shown with its ducts; the adjacent pancreas is No. 6.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 136,
+        "label": "Gallbladder in connection with the liver"
+      },
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Figure 98: gallbladder and ducts, No. 5"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The gallbladder sits beneath the liver. It stores bile made by the liver and releases it through a duct into the small intestine, where the bile helps digest fats.",
+      "aliases": [
+        "gall bladder",
+        "gall-bladder",
+        "bile storage",
+        "biliary tract"
+      ],
+      "related": [
+        "liver-and-bile",
+        "pancreas",
+        "small-intestine"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 148,
+      "label": "Gallbladder and ducts in Trall’s Figure 98"
+    }
+  },
+  {
+    "id": "pancreas",
+    "category": "anatomy",
+    "title": "Pancreas",
+    "summary": "Trall identifies the pancreas in his view of the organs around the stomach, and in a later print labels it together with its duct as No. 6. His digestive chapter compares pancreatic fluid with saliva and follows it into the duodenum.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 136,
+        "label": "Pancreas, duodenum, and neighboring organs"
+      },
+      {
+        "book": "trall-1854",
+        "page": 142,
+        "label": "Trall on pancreatic juice and the duodenum"
+      },
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Figure 98: pancreas and duct, No. 6"
+      }
+    ],
+    "reference": {
+      "kind": "Digestive anatomy",
+      "meaning": "The pancreas makes digestive fluid containing enzymes that break down carbohydrates, proteins, and fats. The fluid travels through ducts into the first part of the small intestine, the duodenum.",
+      "aliases": [
+        "pancreatic duct",
+        "pancreatic juice",
+        "pancreatic enzymes"
+      ],
+      "related": [
+        "stomach",
+        "small-intestine",
+        "liver-and-bile",
+        "gallbladder"
+      ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 148,
+      "label": "Pancreas and duct in Trall’s Figure 98"
+    }
+  },
+  {
+    "id": "scudder-specific-medication",
+    "title": "Scudder’s “specific medication”",
+    "category": "conditions",
+    "summary": "Scudder treated a named illness as a collection of distinct changes rather than a single target. Compare his opening theory with the later discussion of what a symptom did and did not tell him. This records a historical system of reasoning, not an account of present-day practice.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 15,
+        "label": "Opening theory"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 19,
+        "label": "When a symptom mattered to Scudder"
+      }
+    ]
+  },
+  {
+    "id": "scudder-office-pharmacy",
+    "title": "The nineteenth-century office pharmacy",
+    "category": "preparations",
+    "summary": "Scudder saw knowing how preparations were made as part of a physician’s education. He described the equipment for a small office pharmacy and treated neatness as a sign of skilled work.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 41,
+        "label": "Opening of Office Pharmacy"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 42,
+        "label": "Equipment and arrangement"
+      }
+    ]
+  },
+  {
+    "id": "still-anatomy-and-art",
+    "title": "Andrew Taylor Still: Anatomy as a working picture",
+    "category": "physicians",
+    "summary": "Still compares studying anatomy to an artist carrying a picture in mind. His preface and opening chapter explain that he is setting out his own organizing principles, not compiling a conventional anatomy textbook.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 14,
+        "label": "Still’s preface"
+      },
+      {
+        "book": "still-1899",
+        "page": 15,
+        "label": "Purpose of the book"
+      },
+      {
+        "book": "still-1899",
+        "page": 24,
+        "label": "The comparison with an artist"
+      }
+    ]
+  },
+  {
+    "id": "still-fascia-in-history",
+    "title": "Fascia in Still’s 1899 book",
+    "category": "anatomy",
+    "summary": "Still gave the connective tissues that surround and divide structures their own chapter. The historical value of this chapter is in how prominently he placed fascia in his system. His broader claims about disease are not established anatomical findings.",
+    "refs": [
+      {
+        "book": "still-1899",
+        "page": 172,
+        "label": "Still’s chapter on fascia"
+      },
+      {
+        "book": "still-1899",
+        "page": 174,
+        "label": "Continuation of the chapter"
+      }
+    ]
+  },
+  {
+    "id": "rafinesque-illustrated-handbook",
+    "title": "Rafinesque: An illustrated handbook for readers",
+    "category": "botanicals",
+    "summary": "Rafinesque compares medical botany books with and without figures. He praises different strengths in Bigelow and Barton, then argues that the cost of publishing illustrated books limits who can use them. In Volume II he explains why he shifted toward a lexicon of plants instead of repeating the first volume’s approach.",
+    "refs": [
+      {
+        "book": "rafinesque-1828",
+        "page": 11,
+        "label": "Rafinesque compares earlier botanical books"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 12,
+        "label": "The cost of publishing botanical figures"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 339,
+        "label": "What Rafinesque changed in Volume II"
+      },
+      {
+        "book": "rafinesque-1828",
+        "page": 340,
+        "label": "The plan for a lexicon of medical plants"
+      }
+    ]
+  },
+  {
+    "id": "heartburn",
+    "category": "conditions",
+    "title": "Heartburn",
+    "summary": "King files pyrosis and heartburn in his stomach chapters, near discussion of regurgitation and gastric fermentation. Trall’s account of gastric juice shows why nineteenth-century writers were interested in acidity, even when their explanations differed from modern ones.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 417,
+        "label": "King’s heartburn entry"
+      },
+      {
+        "book": "trall-1854",
+        "page": 139,
+        "label": "Trall on gastric juice"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A burning feeling behind the breastbone that can rise toward the throat. Heartburn is a symptom; it is not another name for every kind of indigestion.",
+      "aliases": [
+        "pyrosis",
+        "acid reflux"
+      ],
+      "related": [
+        "dyspepsia",
+        "esophagus"
+      ]
+    }
+  },
+  {
+    "id": "vomiting",
+    "category": "conditions",
+    "title": "Vomiting",
+    "summary": "King gives vomiting its own short heading but also records it in accounts of other disorders. The jaundice section follows it on the same leaf: a reminder that a book’s order is not a claim that the two signs have a single cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 418,
+        "label": "Vomiting and the opening of jaundice"
+      },
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "Glossary of technical terms"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "The forceful ejection of stomach contents. Nausea is the feeling of needing to vomit, and the two do not always occur together.",
+      "aliases": [
+        "emesis",
+        "emesis and nausea"
+      ],
+      "related": [
+        "nausea"
+      ]
+    }
+  },
+  {
+    "id": "nausea",
+    "category": "conditions",
+    "title": "Nausea",
+    "summary": "Compare the scattered appearances of nausea in King’s condition chapters with his separate heading for vomiting. The book’s portrait of a disorder usually combines patient-reported sensations with visible signs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 291,
+        "label": "Symptoms in the stomach chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 418,
+        "label": "Separate heading for vomiting"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "The sensation that one might vomit. It describes how a person feels rather than a diagnosis or a particular cause.",
+      "aliases": [
+        "queasiness",
+        "sick to the stomach"
+      ],
+      "related": [
+        "vomiting",
+        "dyspepsia"
+      ]
+    }
+  },
+  {
+    "id": "jaundice",
+    "category": "conditions",
+    "title": "Jaundice",
+    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 419,
+        "label": "Visible changes and period descriptions"
+      },
+      {
+        "book": "king-1858",
+        "page": 419,
+        "label": "King on jaundice and gallstones"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Yellowing of the skin or whites of the eyes from a buildup of bilirubin. The visible change does not by itself explain the cause.",
+      "aliases": [
+        "icterus",
+        "yellow eyes",
+        "yellow skin"
+      ],
+      "related": [
+        "liver-and-bile",
+        "gallstones"
+      ]
+    }
+  },
+  {
+    "id": "colic",
+    "category": "conditions",
+    "title": "Colic",
+    "summary": "The three categories in King’s account include flatulent, bilious, and painter’s colic. Painter’s colic was associated with lead exposure, so its occupational name carries information lost if all three are indexed simply as stomachache.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 411,
+        "label": "The three varieties"
+      },
+      {
+        "book": "king-1858",
+        "page": 413,
+        "label": "Continuation and comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A word used for some patterns of cramping pain. Its meaning depends on the context; infant colic is not the same term as renal or biliary colic.",
+      "aliases": [
+        "griping",
+        "abdominal cramps",
+        "painter’s colic"
+      ],
+      "related": [
+        "dyspepsia",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "fainting",
+    "category": "conditions",
+    "title": "Fainting",
+    "summary": "King prints syncope and fainting as equivalents under one heading. The entry describes signs observers could reach for without instruments, including a change in the pulse.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "Opening of syncope"
+      },
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "Continuation of King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A brief loss of consciousness with spontaneous recovery, usually from a temporary reduction in blood flow to the brain. Not every collapse is a faint.",
+      "aliases": [
+        "syncope",
+        "passed out"
+      ],
+      "related": [
+        "palpitations",
+        "heart-and-circulation"
+      ]
+    }
+  },
+  {
+    "id": "hiccups",
+    "category": "conditions",
+    "title": "Hiccups",
+    "summary": "Look for the older spelling hiccough in King’s contents and disease text. His description connects it to the diaphragm but also folds in period explanations about nearby organs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "Hiccough in King’s handbook"
+      },
+      {
+        "book": "king-1858",
+        "page": 790,
+        "label": "Diaphragm in King’s glossary"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "An involuntary contraction involving the diaphragm followed by sudden closure at the voice box, which makes the familiar sound.",
+      "aliases": [
+        "hiccough",
+        "singultus"
+      ],
+      "related": [
+        "diaphragm",
+        "hoarseness"
+      ]
+    }
+  },
+  {
+    "id": "hoarseness",
+    "category": "conditions",
+    "title": "Hoarseness",
+    "summary": "King records a husky voice in his account of chronic inflammation of the larynx. Reading the separate throat sections shows why a title-based search for hoarseness alone misses some relevant observations.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 266,
+        "label": "Changes in the voice"
+      },
+      {
+        "book": "king-1858",
+        "page": 263,
+        "label": "Acute inflammation of the larynx"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A rough, breathy, strained, or otherwise altered voice. The term describes the sound or effort of speaking, not a specific infection.",
+      "aliases": [
+        "husky voice",
+        "dysphonia"
+      ],
+      "related": [
+        "larynx",
+        "cough"
+      ]
+    }
+  },
+  {
+    "id": "breathlessness",
+    "category": "conditions",
+    "title": "Shortness of breath",
+    "summary": "King’s glossary calls dyspnoea oppressed breathing. His chapter on asthma gives a longer account of interrupted efforts to breathe; the glossary term itself is not confined to asthma.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "Dyspnoea in the glossary"
+      },
+      {
+        "book": "king-1858",
+        "page": 393,
+        "label": "King’s account of asthma"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A feeling of difficulty breathing or not getting enough air. It is not the same thing as an audible wheeze.",
+      "aliases": [
+        "dyspnoea",
+        "dyspnea",
+        "breathlessness"
+      ],
+      "related": [
+        "asthma",
+        "lungs"
+      ]
+    }
+  },
+  {
+    "id": "edema",
+    "category": "conditions",
+    "title": "Edema (dropsy)",
+    "summary": "King’s dropsical diseases include localized fluid collections and a generalized pattern. Separate names for abdominal and generalized dropsy helped describe where fluid was seen, before the underlying cause was always clear.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 347,
+        "label": "Abdominal dropsy"
+      },
+      {
+        "book": "king-1858",
+        "page": 349,
+        "label": "General dropsy and tissue swelling"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Swelling caused by fluid in body tissues. Historical dropsy is a broader label and may also refer to fluid in a body cavity.",
+      "aliases": [
+        "dropsy",
+        "oedema",
+        "fluid retention",
+        "swelling"
+      ],
+      "related": [
+        "ascites",
+        "kidneys"
+      ]
+    }
+  },
+  {
+    "id": "ascites",
+    "category": "conditions",
+    "title": "Ascites",
+    "summary": "King gives abdominal dropsy its own heading under dropsical diseases. Compare that heading with his index entry for ascites and his nearby description of swelling outside the abdomen.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 347,
+        "label": "Dropsy of the abdomen"
+      },
+      {
+        "book": "king-1858",
+        "page": 794,
+        "label": "Index entry for ascites"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A buildup of fluid in the abdominal cavity, distinct from gas, body fat, or ordinary bloating.",
+      "aliases": [
+        "abdominal dropsy",
+        "water in the abdomen"
+      ],
+      "related": [
+        "edema",
+        "liver-and-bile"
+      ]
+    }
+  },
+  {
+    "id": "muscle-cramps",
+    "category": "conditions",
+    "title": "Muscle cramps",
+    "summary": "King begins with painful muscle contraction and describes the lower limbs as common sites. He then stretches the same label to symptoms attributed to the stomach, a broader scope than the everyday term muscle cramp.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 373,
+        "label": "Definition and examples of cramp"
+      },
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "A different involuntary contraction"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "A sudden involuntary muscle contraction, often painful. The word cramp is also used more loosely for abdominal discomfort.",
+      "aliases": [
+        "spasm",
+        "cramp",
+        "charley horse"
+      ],
+      "related": [
+        "colic",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "neuralgia",
+    "category": "conditions",
+    "title": "Neuralgia",
+    "summary": "King describes attacks of nerve pain and makes a separate effort to distinguish neuralgia from rheumatism. The comparison belongs to the author’s period system, not to a checklist for identifying the cause of pain now.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 551,
+        "label": "Opening of neuralgia"
+      },
+      {
+        "book": "king-1858",
+        "page": 552,
+        "label": "Comparison with rheumatism"
+      }
+    ],
+    "reference": {
+      "kind": "Symptom",
+      "meaning": "Pain in the distribution of a nerve. In the historical record, the label sometimes groups pains whose causes were not yet clear.",
+      "aliases": [
+        "nerve pain"
+      ],
+      "related": [
+        "rheumatism",
+        "headache"
+      ]
+    }
+  },
+  {
+    "id": "asthma",
+    "category": "conditions",
+    "title": "Asthma",
+    "summary": "King pays close attention to when attacks begin and how long they last. He records hay and smoke among reported triggers, alongside other explanations common in his period.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 393,
+        "label": "Symptoms and onset of attacks"
+      },
+      {
+        "book": "king-1858",
+        "page": 394,
+        "label": "Reported triggers and interval between attacks"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A condition involving the airways that can cause variable wheeze, chest tightness, coughing, or shortness of breath.",
+      "aliases": [
+        "paroxysmal breathing",
+        "wheezing"
+      ],
+      "related": [
+        "breathlessness",
+        "bronchitis"
+      ]
+    }
+  },
+  {
+    "id": "pneumonia",
+    "category": "conditions",
+    "title": "Pneumonia",
+    "summary": "King groups pneumonia under inflammation of the lungs. His terminology distinguishes inflammation in the lung from pleurisy, a separate heading a few pages later.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 278,
+        "label": "Inflammation of the lungs"
+      },
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "Contrast with pleurisy"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "An infection of lung tissue. Older references to lung inflammation need to be read in context because their classifications were not based on modern tests.",
+      "aliases": [
+        "inflammation of the lungs"
+      ],
+      "related": [
+        "pleurisy",
+        "lungs"
+      ]
+    }
+  },
+  {
+    "id": "pleurisy",
+    "category": "conditions",
+    "title": "Pleurisy",
+    "summary": "King treats pleurisy as a distinct heading from pneumonia and warns his readers that other chest pains might be mistaken for it. The distinction shows how much the book depends on location and pattern of pain.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "Pleurisy and pleuritis"
+      },
+      {
+        "book": "king-1858",
+        "page": 284,
+        "label": "King’s comparison with pleurodynia"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Inflammation of the pleura, the layers of tissue around the lungs and inside the chest wall. It can make breathing or coughing painful.",
+      "aliases": [
+        "pleuritis",
+        "pleuritic pain"
+      ],
+      "related": [
+        "pneumonia",
+        "pleura"
+      ]
+    }
+  },
+  {
+    "id": "pertussis",
+    "category": "conditions",
+    "title": "Whooping cough",
+    "summary": "King spells it hooping-cough. He describes successive stages, first resembling an ordinary respiratory illness and later distinguished by the pattern of the cough.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 398,
+        "label": "Opening and stages of hooping-cough"
+      },
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "End of the chapter"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A contagious bacterial respiratory illness that can cause repeated bouts of coughing. The characteristic whoop does not occur in everyone.",
+      "aliases": [
+        "hooping-cough",
+        "pertussis"
+      ],
+      "related": [
+        "cough",
+        "bronchitis"
+      ]
+    }
+  },
+  {
+    "id": "dysentery",
+    "category": "conditions",
+    "title": "Dysentery",
+    "summary": "King discusses dysentery beside inflammation of the colon and rectum. The reader can compare that section to the later independent heading for diarrhea and see why the book does not simply treat them as synonyms.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 296,
+        "label": "Dysentery and colo-rectitis"
+      },
+      {
+        "book": "king-1858",
+        "page": 429,
+        "label": "Diarrhea as a separate heading"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A term for an inflammatory diarrheal illness, often with blood in the stool. It describes a pattern rather than a single organism.",
+      "aliases": [
+        "colo-rectitis",
+        "bloody diarrhea"
+      ],
+      "related": [
+        "diarrhea",
+        "large-intestine"
+      ]
+    }
+  },
+  {
+    "id": "rheumatism",
+    "category": "conditions",
+    "title": "Rheumatism",
+    "summary": "King’s inflammatory account emphasizes joints that become swollen and tender and pain that shifts between them. His own comparison with gout makes the boundaries of the old categories easier to see.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 328,
+        "label": "Inflammatory rheumatism"
+      },
+      {
+        "book": "king-1858",
+        "page": 329,
+        "label": "Distinction from gout"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "An imprecise historical umbrella for pain or stiffness involving joints, muscles, or surrounding tissues. It is not a synonym for rheumatoid arthritis.",
+      "aliases": [
+        "inflammatory rheumatism",
+        "chronic rheumatism"
+      ],
+      "related": [
+        "gout",
+        "neuralgia"
+      ]
+    }
+  },
+  {
+    "id": "gout",
+    "category": "conditions",
+    "title": "Gout",
+    "summary": "King prints gout and podagra together and compares gout with what he called inflammatory rheumatism. The older pairing is broader than the way podagra is used in current terminology.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 336,
+        "label": "Gout or podagra"
+      },
+      {
+        "book": "king-1858",
+        "page": 329,
+        "label": "Comparison with rheumatism"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A form of inflammatory arthritis caused by urate crystals. Podagra refers specifically to gout involving the joint at the base of the big toe.",
+      "aliases": [
+        "podagra",
+        "urate"
+      ],
+      "related": [
+        "rheumatism",
+        "gravel"
+      ]
+    }
+  },
+  {
+    "id": "urinary-retention",
+    "category": "conditions",
+    "title": "Urinary retention",
+    "summary": "King separates retention of urine from ischuria renalis. Although names have changed, the neighboring headings show that the author distinguished a full bladder with difficulty passing urine from a problem of urine production.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 447,
+        "label": "Ischuria renalis"
+      },
+      {
+        "book": "king-1858",
+        "page": 448,
+        "label": "Retention of urine"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "An inability to empty the bladder completely. It is different from producing little or no urine in the first place.",
+      "aliases": [
+        "retention of urine",
+        "ischuria"
+      ],
+      "related": [
+        "bladder",
+        "kidneys"
+      ]
+    }
+  },
+  {
+    "id": "gravel",
+    "category": "conditions",
+    "title": "Urinary gravel",
+    "summary": "King observes the color and appearance of deposits after urine cools, then divides his account into different types of gravel. The pages describe what physicians observed, not a way to identify a stone at home.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 451,
+        "label": "Opening of the gravel chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 453,
+        "label": "Uric or lithic acid gravel"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A historical label for sandy material, crystals, or small calculi noticed in urine. It is not a modern diagnosis by itself.",
+      "aliases": [
+        "lithic acid",
+        "urinary sediment",
+        "kidney stones"
+      ],
+      "related": [
+        "urinary-retention",
+        "kidneys"
+      ]
+    }
+  },
+  {
+    "id": "gallstones",
+    "category": "conditions",
+    "title": "Gallstones",
+    "summary": "King introduces gallstones in his chapter on the liver and jaundice. Compare that clinical placement with Trall’s diagram of the gallbladder and the ducts that carry bile.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 419,
+        "label": "Jaundice and gallstones"
+      },
+      {
+        "book": "king-1858",
+        "page": 420,
+        "label": "Period term biliary concretions"
+      },
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Gallbladder and ducts in Figure 98"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Hardened material in the gallbladder, distinct from kidney stones despite similar historical names such as calculi.",
+      "aliases": [
+        "biliary calculi",
+        "cholelithiasis"
+      ],
+      "related": [
+        "gallbladder",
+        "jaundice"
+      ]
+    }
+  },
+  {
+    "id": "consumption",
+    "category": "conditions",
+    "title": "Consumption",
+    "summary": "King’s heading explicitly pairs consumption with phthisis pulmonalis. His features include persistent cough, wasting, and fever, but the book predates discovery of the tubercle bacillus and does not classify the illness as modern readers would.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 476,
+        "label": "Consumption or phthisis pulmonalis"
+      },
+      {
+        "book": "king-1858",
+        "page": 477,
+        "label": "Symptoms and historical explanations"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Pulmonary consumption was a historical name commonly used for tuberculosis of the lungs. The older term consumption could also describe wasting more broadly.",
+      "aliases": [
+        "phthisis",
+        "phthisis pulmonalis",
+        "tuberculosis"
+      ],
+      "related": [
+        "cough",
+        "pneumonia"
+      ]
+    }
+  },
+  {
+    "id": "scurvy",
+    "category": "conditions",
+    "title": "Scurvy",
+    "summary": "King describes scurvy in terms available in 1858, describing the changes in gums, skin, and strength that he associated with it. Compare the clinical account with the alphabetical index rather than expecting it under the modern heading vitamin deficiency.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 490,
+        "label": "Scurvy chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 491,
+        "label": "Continuation of the scurvy account"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "An illness due to severe vitamin C deficiency. The name was in use long before the vitamin was identified.",
+      "aliases": [
+        "vitamin C",
+        "scorbutus"
+      ],
+      "related": [
+        "rickets"
+      ]
+    }
+  },
+  {
+    "id": "rickets",
+    "category": "conditions",
+    "title": "Rickets",
+    "summary": "King treats rickets as a recognizable disorder of childhood and discusses living conditions. His chapter is useful as a pre-vitamin-era account, not as a reliable explanation of why rickets occurs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 487,
+        "label": "Rickets heading"
+      },
+      {
+        "book": "king-1858",
+        "page": 488,
+        "label": "Continuation of the chapter"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "A childhood disorder in which growing bones do not mineralize properly. Vitamin D deficiency is one cause, but it is not the only one.",
+      "aliases": [
+        "soft bones",
+        "bone mineralization"
+      ],
+      "related": [
+        "scurvy",
+        "femur"
+      ]
+    }
+  },
+  {
+    "id": "hemorrhoids",
+    "category": "conditions",
+    "title": "Hemorrhoids",
+    "summary": "King gives piles and hemorrhoids under a single heading, next to his account of anal fissure. His distinction between blind and bleeding piles is a period description and does not match every modern classification.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 603,
+        "label": "Piles and neighboring account of fissure"
+      },
+      {
+        "book": "king-1858",
+        "page": 604,
+        "label": "Continuation of the piles chapter"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "Swollen vascular tissue in or around the anus. Anal fissures and other causes of bleeding or pain are separate conditions.",
+      "aliases": [
+        "piles",
+        "haemorrhoids"
+      ],
+      "related": [
+        "constipation",
+        "large-intestine"
+      ]
+    }
+  },
+  {
+    "id": "sprain",
+    "category": "conditions",
+    "title": "Sprains",
+    "summary": "King describes pain and swelling following a joint being forcibly stretched and specifically separates sprain from dislocation. The wrist and ankle are his familiar examples.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 594,
+        "label": "Sprains"
+      },
+      {
+        "book": "king-1858",
+        "page": 586,
+        "label": "Wrist dislocation as a separate heading"
+      }
+    ],
+    "reference": {
+      "kind": "Condition",
+      "meaning": "An injury to a ligament. A strain affects muscle or tendon; a sprain is also distinct from a dislocation.",
+      "aliases": [
+        "ligament injury",
+        "twisted ankle"
+      ],
+      "related": [
+        "ligaments",
+        "rheumatism"
+      ]
+    }
+  },
+  {
+    "id": "american-ginseng",
+    "category": "botanicals",
+    "title": "American ginseng",
+    "summary": "Bigelow opens with travel and missionary accounts of a root valued in China and the subsequent search for a similar American plant. His plate key distinguishes the umbel, flowers, and developing fruit, giving readers something to compare beyond the famous root.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 87,
+        "label": "Bigelow’s opening historical account"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 102,
+        "label": "Plate XXIX and its labeled parts"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "This is the North American ginseng, not the Asian species with which Bigelow compares it. The historical name in the book differs in its Latin ending from the one most often used today.",
+      "aliases": [
+        "Panax quinquefolius",
+        "Panax quinquefolium"
+      ],
+      "related": [
+        "bigelow-from-field-to-plate"
+      ]
+    }
+  },
+  {
+    "id": "mayapple",
+    "category": "botanicals",
+    "title": "Mayapple",
+    "summary": "Bigelow introduces the plant under its American common names. Scudder later applies Podophyllum to a medicinal entry in which the root is the material under discussion. Reading the two side by side separates a plant monograph from an apothecary entry.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 33,
+        "label": "Bigelow’s May Apple monograph"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 183,
+        "label": "Podophyllum in Scudder"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The American plant called mandrake in this book is mayapple, not the Eurasian Mandragora. The shared name is not a basis for identifying or using either plant.",
+      "aliases": [
+        "Podophyllum peltatum",
+        "May Apple",
+        "American mandrake",
+        "wild lemon"
+      ],
+      "related": [
+        "american-ginseng",
+        "cranesbill"
+      ]
+    }
+  },
+  {
+    "id": "cranesbill",
+    "category": "botanicals",
+    "title": "Wild geranium (cranesbill)",
+    "summary": "Bigelow opens by contrasting botanical Geranium with the much broader everyday use of geranium. Scudder approaches it from a different angle, discussing tannins and questioning whether some contemporary claims for it were overstated.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 83,
+        "label": "Botanical meaning of geranium"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 136,
+        "label": "Scudder’s discussion of cranesbill"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Cranesbill refers to the long, beaklike fruit; Geranium maculatum specifies the North American woodland plant treated here.",
+      "aliases": [
+        "Geranium maculatum",
+        "common cranesbill"
+      ],
+      "related": [
+        "red-oak"
+      ]
+    }
+  },
+  {
+    "id": "blue-flag",
+    "category": "botanicals",
+    "title": "Northern blue flag",
+    "summary": "Bigelow compares figures in an earlier botanical work as part of sorting out which iris he is describing. Scudder, decades later, calls attention to the poor state of dried material being sold under the name.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 161,
+        "label": "Bigelow’s historical identification"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 152,
+        "label": "Scudder on commercial material"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "A native iris. The phrase flower de luce on this leaf is a historical common name, not a way of specifying the species among all irises.",
+      "aliases": [
+        "Iris versicolor",
+        "flower de luce",
+        "blue flag iris"
+      ],
+      "related": [
+        "butternut"
+      ]
+    }
+  },
+  {
+    "id": "butternut",
+    "category": "botanicals",
+    "title": "Butternut",
+    "summary": "Bigelow starts by noting uses of the tree beyond lumber. Scudder remembers butternut extract as an old Eclectic preparation and describes how pronounced its effects could be, an example of why period records should not be read as recipes.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 122,
+        "label": "Bigelow’s Butternut monograph"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 154,
+        "label": "Scudder’s recollection of older practice"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The walnut-family tree here is Juglans cinerea, not butternut squash. Bigelow’s index also sends readers from oilnut to butternut.",
+      "aliases": [
+        "Juglans cinerea",
+        "white walnut",
+        "oilnut"
+      ],
+      "related": [
+        "wax-myrtle",
+        "sassafras"
+      ]
+    }
+  },
+  {
+    "id": "sassafras",
+    "category": "botanicals",
+    "title": "Sassafras",
+    "summary": "Bigelow opens with how widely the tree was found in the United States. Scudder follows the older Latin heading and discusses uses known in his day. The shared name allows the reader to trace the tree across works with different purposes.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 151,
+        "label": "Bigelow on the range of the tree"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 155,
+        "label": "Scudder under Laurus Sassafras"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "A distinct North American tree. The historical label Laurus Sassafras places it in a classification that differs from the one in use today.",
+      "aliases": [
+        "Sassafras albidum",
+        "Laurus sassafras"
+      ],
+      "related": [
+        "tulip-tree",
+        "sweetbay-magnolia"
+      ]
+    }
+  },
+  {
+    "id": "seneca-snakeroot",
+    "category": "botanicals",
+    "title": "Seneca snakeroot",
+    "summary": "Bigelow notes how much attention the root had already received from physicians. Scudder indexes the same subject as Senega, illustrating why the names in different books may not match even when the Latin heading does.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 104,
+        "label": "Bigelow’s Seneca Snake Root"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 186,
+        "label": "Scudder’s Senega entry"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Senega is the plant discussed here, not Virginia snakeroot. The common word snakeroot was attached to several different plants.",
+      "aliases": [
+        "Polygala senega",
+        "Senega",
+        "Seneka root"
+      ],
+      "related": [
+        "virginia-snakeroot"
+      ]
+    }
+  },
+  {
+    "id": "virginia-snakeroot",
+    "category": "botanicals",
+    "title": "Virginia snakeroot",
+    "summary": "Bigelow’s text explains what earlier writers attributed to the root. Compare the Latin heading with the Seneca snakeroot entry: the shared common name conceals two different plants that were entered under different botanical genera.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 87,
+        "label": "Bigelow’s Virginia Snakeroot monograph"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 104,
+        "label": "Separate Seneca snakeroot monograph"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "This is a species of Aristolochia and not Seneca snakeroot. Aristolochia plants contain dangerous aristolochic acids; this is a historical entry, not a remedy listing.",
+      "aliases": [
+        "Aristolochia serpentaria",
+        "serpentary"
+      ],
+      "related": [
+        "seneca-snakeroot"
+      ]
+    }
+  },
+  {
+    "id": "skunk-cabbage",
+    "category": "botanicals",
+    "title": "Eastern skunk cabbage",
+    "summary": "Bigelow remarks on its conspicuous early appearance and gives a plate key showing the flower structure. Scudder calls it Symplocarpus and acknowledges that the reports he had did not isolate the plant’s effects well.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 42,
+        "label": "Opening account of skunk cabbage"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 51,
+        "label": "Flower structures in the plate key"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 236,
+        "label": "Scudder’s reservations about reports"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The eastern wetland plant treated by Bigelow has a hoodlike spathe around its flowering spike. Older books put it under different genera.",
+      "aliases": [
+        "Symplocarpus foetidus",
+        "Ictodes foetidus",
+        "skunk cabbage"
+      ],
+      "related": [
+        "goldthread"
+      ]
+    }
+  },
+  {
+    "id": "wax-myrtle",
+    "category": "botanicals",
+    "title": "Wax myrtle",
+    "summary": "Bigelow’s index directs bayberry and candleberry to wax myrtle, and his plate key shows both flowering and fruiting branches. Scudder uses Bayberry as the English heading and puts the bark, rather than the wax, at the center of his entry.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 31,
+        "label": "Wax myrtle in Bigelow"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 42,
+        "label": "Fruiting branch and flowers"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 169,
+        "label": "Bayberry in Scudder"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Wax-bearing fruit is the reason for two of the common names. Bayberry can name several plants, so the Latin headings are useful when comparing accounts.",
+      "aliases": [
+        "Morella cerifera",
+        "Myrica cerifera",
+        "bayberry",
+        "candleberry"
+      ],
+      "related": [
+        "butternut",
+        "sweetgum"
+      ]
+    }
+  },
+  {
+    "id": "goldthread",
+    "category": "botanicals",
+    "title": "Goldthread",
+    "summary": "Bigelow opens by describing dark sphagnum swamps shaded by firs. His account shows how location could be part of a botanist’s description rather than merely a note on where a drug was collected.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 56,
+        "label": "Bigelow’s Gold Thread monograph"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 145,
+        "label": "Contrast with Scudder’s Golden Seal"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "A small woodland plant named for its fine yellow underground stems. Goldthread and goldenseal are different entries despite their similar common names.",
+      "aliases": [
+        "Coptis trifolia",
+        "gold thread"
+      ],
+      "related": [
+        "goldenseal",
+        "skunk-cabbage"
+      ]
+    }
+  },
+  {
+    "id": "goldenseal",
+    "category": "botanicals",
+    "title": "Goldenseal",
+    "summary": "Scudder’s account is brief precisely because the material was already familiar to his own readership. That is an editorial choice, not evidence of effectiveness. Compare Bigelow’s goldthread chapter to see why searching only for a yellow root can lead to the wrong plant.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 145,
+        "label": "Hydrastis canadensis heading"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 146,
+        "label": "Continuation of Scudder’s remarks"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Hydrastis canadensis is the plant Scudder calls Golden Seal. Yellow-root names can point to other species, so the scientific heading matters.",
+      "aliases": [
+        "Hydrastis canadensis",
+        "golden seal",
+        "yellow root"
+      ],
+      "related": [
+        "goldthread"
+      ]
+    }
+  },
+  {
+    "id": "tulip-tree",
+    "category": "botanicals",
+    "title": "Tulip tree",
+    "summary": "Bigelow starts with the tree’s stature, then moves through the botanical description. His common-name index directs poplar back to tulip tree, an example of an older index knowingly preferring a different sense of a familiar word.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 113,
+        "label": "Description under Liriodendron"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "English index redirects poplar"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Tulip poplar is a common name for this magnolia relative; it is not a Populus. The entry is filed here under tulip tree, as in Bigelow’s heading.",
+      "aliases": [
+        "Liriodendron tulipifera",
+        "tulip poplar",
+        "yellow poplar"
+      ],
+      "related": [
+        "sweetbay-magnolia",
+        "sassafras"
+      ]
+    }
+  },
+  {
+    "id": "sweetbay-magnolia",
+    "category": "botanicals",
+    "title": "Sweetbay magnolia",
+    "summary": "Bigelow places the subject among a family he admired for its trees. Scudder distinguishes Glauca from another magnolia in his short entry and asks readers to test the locally available bark rather than claiming the question settled.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 71,
+        "label": "Small Magnolia in Bigelow"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 165,
+        "label": "Magnolia in Scudder"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Bigelow’s small magnolia is the sweetbay. The older name Magnolia glauca is useful when following references in later nineteenth-century books.",
+      "aliases": [
+        "Magnolia virginiana",
+        "Magnolia glauca",
+        "small magnolia"
+      ],
+      "related": [
+        "tulip-tree",
+        "horehound"
+      ]
+    }
+  },
+  {
+    "id": "eastern-redcedar",
+    "category": "botanicals",
+    "title": "Eastern redcedar",
+    "summary": "Bigelow describes the size the tree reaches and indexes savin to red cedar. Compare the adjacent common-juniper entry to see two distinctly named historical subjects rather than combining the pages under cedar.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 51,
+        "label": "Red Cedar heading"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 44,
+        "label": "Adjacent Common Juniper monograph"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Savin cross-reference"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Despite the name red cedar, this species is a juniper. Bigelow lists it next to common juniper but gives each a separate monograph.",
+      "aliases": [
+        "Juniperus virginiana",
+        "red cedar",
+        "savin"
+      ],
+      "related": [
+        "common-juniper"
+      ]
+    }
+  },
+  {
+    "id": "common-juniper",
+    "category": "botanicals",
+    "title": "Common juniper",
+    "summary": "Bigelow starts with the low, prostrate form found in America. His plate key separates a fruiting branch from a pollen-bearing twig, a useful detail often lost when readers encounter only the word juniper in a formula.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 44,
+        "label": "Common Juniper in Bigelow"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 49,
+        "label": "Key to the fruiting and flowering branches"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The plant here is Juniperus communis. Its rounded berry-like structures are seed cones; it is not interchangeable with eastern redcedar in the books.",
+      "aliases": [
+        "Juniperus communis",
+        "juniper berries"
+      ],
+      "related": [
+        "eastern-redcedar"
+      ]
+    }
+  },
+  {
+    "id": "flowering-dogwood",
+    "category": "botanicals",
+    "title": "Flowering dogwood",
+    "summary": "Bigelow’s dogwood account begins by comparing the forms found in Cornus. In his index, poison dogwood is redirected to poison sumach. Keeping the two terms separate is essential to finding the intended page.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 78,
+        "label": "Dogwood in Bigelow"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Poison dogwood in the index"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Cornus florida produces showy bracts around the smaller central flowers. An old reference to poison dogwood can point to an unrelated plant.",
+      "aliases": [
+        "Cornus florida",
+        "dogwood",
+        "cornel"
+      ],
+      "related": [
+        "poison-sumac"
+      ]
+    }
+  },
+  {
+    "id": "poison-sumac",
+    "category": "botanicals",
+    "title": "Poison sumac",
+    "summary": "Bigelow gives the names Poison Sumach and Dogwood in the same heading and describes the foliage. The index adds Swamp Sumach as another name. Scientific names resolve the ambiguity better than the book’s English names do.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 97,
+        "label": "Poison Sumach or Dogwood"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Historical common-name cross-references"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The historical name poison dogwood refers here to a plant distinct from flowering dogwood. Contact with poison sumac can produce a skin reaction.",
+      "aliases": [
+        "Rhus vernix",
+        "Toxicodendron vernix",
+        "poison dogwood",
+        "swamp sumach"
+      ],
+      "related": [
+        "flowering-dogwood"
+      ]
+    }
+  },
+  {
+    "id": "poison-hemlock-names",
+    "category": "botanicals",
+    "title": "Poison hemlock and water hemlock",
+    "summary": "In successive monographs Bigelow calls Conium simply Hemlock and gives Cicuta the heading American Hemlock. The separate chapters prevent a potentially serious mistake when the word hemlock turns up out of context.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 114,
+        "label": "Bigelow’s Conium monograph"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 127,
+        "label": "Bigelow’s American Hemlock"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 17,
+        "label": "The hemlock tree in the dispensatory"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The plants called poison hemlock and American or water hemlock are both dangerous and unrelated to the eastern hemlock tree.",
+      "aliases": [
+        "Conium maculatum",
+        "Cicuta maculata",
+        "American hemlock"
+      ],
+      "related": [
+        "hemlock-spruce"
+      ]
+    }
+  },
+  {
+    "id": "boneset",
+    "category": "botanicals",
+    "title": "Boneset",
+    "summary": "Bigelow treats the leaf arrangement as the easiest visible character to recognize. His index sends readers from Boneset to Thoroughwort, so searching for the familiar name alone would miss the original heading.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 29,
+        "label": "Description of the joined leaves"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 206,
+        "label": "Boneset cross-reference"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The leaves occur in opposite pairs that appear joined around the stem. Boneset and thoroughwort refer to the same plant in Bigelow’s index.",
+      "aliases": [
+        "Eupatorium perfoliatum",
+        "thoroughwort",
+        "thorough wort"
+      ],
+      "related": [
+        "goldthread"
+      ]
+    }
+  },
+  {
+    "id": "horehound",
+    "category": "botanicals",
+    "title": "White horehound",
+    "summary": "Scudder comments on how ordinary the plant was, then separates what he thought it did from what he wanted readers to study further. The paragraph is a record of an open question, not a completed clinical finding.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 165,
+        "label": "Scudder’s Horehound entry"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 43,
+        "label": "Scudder on how he groups remedies"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "White horehound is the Marrubium species in Scudder. The older spelling hoarhound in the book and the spelling horehound both belong in the index.",
+      "aliases": [
+        "Marrubium vulgare",
+        "hoarhound"
+      ],
+      "related": [
+        "sweetgum"
+      ]
+    }
+  },
+  {
+    "id": "sweetgum",
+    "category": "botanicals",
+    "title": "American sweetgum",
+    "summary": "Scudder recounts favorable reports from the South and unfavorable experiments in the North. He does not present the conflicting results as confirmation. That makes this entry especially useful for comparing how claims were reported and tested in the period.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 159,
+        "label": "Contrasting Southern and Northern reports"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 160,
+        "label": "Distinction between exudate and bark"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Sweet gum in Scudder can mean the tree or its aromatic exudate. The text also treats bark as a separate material.",
+      "aliases": [
+        "Liquidambar styraciflua",
+        "sweet gum"
+      ],
+      "related": [
+        "horehound",
+        "wax-myrtle"
+      ]
+    }
+  },
+  {
+    "id": "red-oak",
+    "category": "botanicals",
+    "title": "Red oak",
+    "summary": "Scudder associates the bark with tannins and astringency while also recording other period uses. His cranesbill entry attributes a similar astringency to tannins, despite the two plants being unrelated.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 197,
+        "label": "Scudder’s Red Oak entry"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 136,
+        "label": "A contrasting plant with tannins"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "The species named Quercus rubra is northern red oak. Oak bark in a general index may come from a broader range of oaks.",
+      "aliases": [
+        "Quercus rubra",
+        "northern red oak"
+      ],
+      "related": [
+        "cranesbill"
+      ]
+    }
+  },
+  {
+    "id": "eastern-teaberry",
+    "category": "botanicals",
+    "title": "Eastern teaberry (wintergreen)",
+    "summary": "Bigelow’s title and plate key establish which plant the chapter means even when the English name is misleading. The adjacent Winter Green chapter concerns pipsissewa, not this species.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 26,
+        "label": "Gaultheria monograph"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 32,
+        "label": "Bigelow’s plate key"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 13,
+        "label": "Separate chapter on pipsissewa"
+      }
+    ],
+    "reference": {
+      "kind": "Botanical reference",
+      "meaning": "Bigelow’s Partridge Berry in this chapter is Gaultheria procumbens. That common name is also used for Mitchella repens, a different plant.",
+      "aliases": [
+        "Gaultheria procumbens",
+        "partridge berry",
+        "checkerberry"
+      ],
+      "related": [
+        "bigelow-winter-green"
+      ]
+    }
+  },
+  {
+    "id": "kidneys",
+    "category": "anatomy",
+    "title": "Kidneys",
+    "summary": "King’s kidney section distinguishes the kidney tissue from its lining in his description of inflammation. Nearby chapters on low urine production and urinary retention show why a kidney chapter and a bladder chapter are not interchangeable.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 309,
+        "label": "Opening of the kidney section"
+      },
+      {
+        "book": "king-1858",
+        "page": 447,
+        "label": "Ischuria renalis"
+      },
+      {
+        "book": "king-1858",
+        "page": 448,
+        "label": "Retention in the bladder"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The kidneys filter blood, return much of the filtered water and dissolved material to the body, and send urine to the bladder. They also help regulate fluid and electrolyte balance.",
+      "aliases": [
+        "renal system",
+        "renal",
+        "nephrology"
+      ],
+      "related": [
+        "ureters",
+        "bladder",
+        "urinary-retention"
+      ]
+    }
+  },
+  {
+    "id": "ureters",
+    "category": "anatomy",
+    "title": "Ureters",
+    "summary": "King places ureters and urethra next to one another in the glossary. Read the entries alongside the chapter on retention to follow the path from the kidney to the outside of the body.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "Ureters and urethra in King’s glossary"
+      },
+      {
+        "book": "king-1858",
+        "page": 448,
+        "label": "Retention of urine"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "Two muscular tubes carry urine from the kidneys to the bladder. Ureter and urethra differ by more than spelling; their positions in the pathway differ.",
+      "aliases": [
+        "urine tubes",
+        "urinary tract"
+      ],
+      "related": [
+        "kidneys",
+        "bladder",
+        "urethra"
+      ]
+    }
+  },
+  {
+    "id": "bladder",
+    "category": "anatomy",
+    "title": "Urinary bladder",
+    "summary": "King’s urinary-retention chapter describes a bladder that holds urine but does not empty normally. His kidney chapter and glossary provide the upstream and downstream anatomy.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 448,
+        "label": "Retained urine and bladder"
+      },
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "Glossary of urinary structures"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "A muscular hollow organ that stores urine. It receives urine from the ureters and empties through the urethra.",
+      "aliases": [
+        "bladder",
+        "vesical"
+      ],
+      "related": [
+        "ureters",
+        "urethra",
+        "urinary-retention"
+      ]
+    }
+  },
+  {
+    "id": "urethra",
+    "category": "anatomy",
+    "title": "Urethra",
+    "summary": "King’s glossary defines it by direction of flow. The retention chapter discusses situations in which urine remains in the bladder; it is a useful nearby reference for understanding the word outlet.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "Urethra in the glossary"
+      },
+      {
+        "book": "king-1858",
+        "page": 448,
+        "label": "Retention of urine"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The passage that carries urine from the bladder out of the body, not either of the two ureters.",
+      "aliases": [
+        "urinary outlet",
+        "urine passage"
+      ],
+      "related": [
+        "bladder",
+        "ureters"
+      ]
+    }
+  },
+  {
+    "id": "larynx",
+    "category": "anatomy",
+    "title": "Larynx (voice box)",
+    "summary": "King indexes it among the body’s technical terms and discusses it in his inflammation chapters. Changes in the voice are observations in that account, not proof of a particular cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "King’s larynx glossary entry"
+      },
+      {
+        "book": "king-1858",
+        "page": 263,
+        "label": "Clinical account of the larynx"
+      },
+      {
+        "book": "king-1858",
+        "page": 266,
+        "label": "Voice changes"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The larynx houses the vocal folds and helps protect the airway when swallowing. It is located above the trachea.",
+      "aliases": [
+        "voice box",
+        "vocal folds",
+        "glottis"
+      ],
+      "related": [
+        "hoarseness",
+        "trachea-and-bronchi"
+      ]
+    }
+  },
+  {
+    "id": "epiglottis",
+    "category": "anatomy",
+    "title": "Epiglottis",
+    "summary": "King’s glossary defines it in relation to the glottis; Trall draws the neighboring upper food and airway passages as a visual aid. The older description is concise but leaves out the coordinated motion of the rest of the throat.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "Glossary entry on the epiglottis"
+      },
+      {
+        "book": "trall-1854",
+        "page": 130,
+        "label": "Upper passages in Trall’s diagram"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "A flap of cartilage that helps protect the airway during swallowing. It works with several other structures, not as a simple hinged lid in isolation.",
+      "aliases": [
+        "swallowing",
+        "airway flap"
+      ],
+      "related": [
+        "larynx",
+        "esophagus"
+      ]
+    }
+  },
+  {
+    "id": "pleura",
+    "category": "anatomy",
+    "title": "Pleura",
+    "summary": "King’s distinction between pneumonia and pleurisy works only if the reader knows that the historical book meant different structures. Follow his definition of pleuritis and contrast his entry for inflammation of the lungs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "The pleura in King’s pleurisy chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 278,
+        "label": "Pulmonary inflammation for comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "Two layers cover the lungs and line the inside of the chest wall, with a thin fluid film between them. The pleura is not the lung tissue itself.",
+      "aliases": [
+        "pleural membrane",
+        "lining of lung"
+      ],
+      "related": [
+        "lungs",
+        "pleurisy",
+        "diaphragm"
+      ]
+    }
+  },
+  {
+    "id": "spleen",
+    "category": "anatomy",
+    "title": "Spleen",
+    "summary": "Trall labels the spleen on a plate of the stomach and nearby blood vessels. In the later full diagram of the digestive organs, its inclusion helps locate it, not imply that food passes through it.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 136,
+        "label": "Figure 91 and neighboring vessels"
+      },
+      {
+        "book": "trall-1854",
+        "page": 148,
+        "label": "Figure 98, spleen beside stomach"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "An organ in the upper left abdomen involved in filtering blood and in immune function. It sits close to the stomach but is not part of the digestive tract.",
+      "aliases": [
+        "splenic"
+      ],
+      "related": [
+        "stomach",
+        "heart-and-circulation"
+      ]
+    }
+  },
+  {
+    "id": "lacteals",
+    "category": "anatomy",
+    "title": "Lacteals",
+    "summary": "Trall follows the path from the mucosal vessels to the mesentery and thoracic duct. The plate sequence makes that route clearer than the older phrase absorbent system on its own.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 145,
+        "label": "Small and large branches of the lacteals"
+      },
+      {
+        "book": "trall-1854",
+        "page": 146,
+        "label": "Mesenteric glands and their vessels"
+      },
+      {
+        "book": "trall-1854",
+        "page": 147,
+        "label": "Thoracic duct and the wider pathway"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "Lacteals are tiny lymph vessels within the small intestine that take up much of the fat absorbed there. Chyle is the fat-rich lymph that enters these vessels after a meal.",
+      "aliases": [
+        "lymph vessels",
+        "chyle",
+        "thoracic duct"
+      ],
+      "related": [
+        "small-intestine",
+        "mesentery"
+      ]
+    }
+  },
+  {
+    "id": "mesentery",
+    "category": "anatomy",
+    "title": "Mesentery",
+    "summary": "Trall places the collecting vessels within the folds of the mesentery. His early descriptions of mesenteric glands use the older gland vocabulary for structures now called lymph nodes.",
+    "refs": [
+      {
+        "book": "trall-1854",
+        "page": 146,
+        "label": "Mesenteric vessels and glands"
+      },
+      {
+        "book": "trall-1854",
+        "page": 147,
+        "label": "Description of the two sets of glands"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "A fold of tissue that supports the intestines and carries vessels, lymphatics, and nerves. The mesentery is not inside the passage through which food moves.",
+      "aliases": [
+        "intestinal support",
+        "mesenteric vessels",
+        "mesenteric glands"
+      ],
+      "related": [
+        "lacteals",
+        "small-intestine"
+      ]
+    }
+  },
+  {
+    "id": "clavicle",
+    "category": "anatomy",
+    "title": "Clavicle (collarbone)",
+    "summary": "King labels a fractured clavicle in Figure 47 and places a separate entry on collarbone dislocation in the surgical section. The figure is useful for bone orientation; the old treatment text belongs to the history of surgery.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 568,
+        "label": "Clavicle fracture and Figure 47"
+      },
+      {
+        "book": "king-1858",
+        "page": 583,
+        "label": "Separate dislocation entry"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The bone linking the breastbone to the shoulder blade. It helps hold the shoulder away from the chest and forms part of the shoulder girdle.",
+      "aliases": [
+        "collar bone",
+        "clavicle"
+      ],
+      "related": [
+        "ribs",
+        "ligaments"
+      ]
+    }
+  },
+  {
+    "id": "femur",
+    "category": "anatomy",
+    "title": "Femur (thighbone)",
+    "summary": "King’s surgical chapter distinguishes thigh-bone fracture from dislocation at the hip. Compare the two headings to see how the same bone appears in accounts of structurally different injuries.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 575,
+        "label": "Thigh-bone fracture and Figure 54"
+      },
+      {
+        "book": "king-1858",
+        "page": 589,
+        "label": "Dislocation at the hip"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The long bone of the thigh. Its rounded upper end is part of the hip joint; its lower end forms part of the knee joint.",
+      "aliases": [
+        "femur",
+        "thigh bone"
+      ],
+      "related": [
+        "ligaments",
+        "rickets"
+      ]
+    }
+  },
+  {
+    "id": "ribs",
+    "category": "anatomy",
+    "title": "Ribs and rib cage",
+    "summary": "King’s glossary links the terms thorax and intercostal to the chest and ribs. His rib fracture chapter relates pain to breathing and movement, complementing the glossary’s static definitions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 573,
+        "label": "Rib fracture chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "Intercostal in the glossary"
+      },
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "Thorax in the glossary"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "The curved bones of the chest help protect the heart and lungs. Muscles between ribs help change chest volume during breathing.",
+      "aliases": [
+        "thorax",
+        "rib cage",
+        "intercostal"
+      ],
+      "related": [
+        "diaphragm",
+        "pleura",
+        "clavicle"
+      ]
+    }
+  },
+  {
+    "id": "ligaments",
+    "category": "anatomy",
+    "title": "Ligaments",
+    "summary": "King’s account of a sprain describes an injury around a joint without a dislocation. The surgical chapters let readers compare the language of stretched parts to King’s description of a joint that has moved out of position.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 594,
+        "label": "Injury around a joint"
+      },
+      {
+        "book": "king-1858",
+        "page": 586,
+        "label": "Dislocation of the wrist"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomy",
+      "meaning": "Bands of connective tissue that generally connect bone to bone and help stabilize joints. Tendons, in contrast, transmit the pull of muscles to their attachments.",
+      "aliases": [
+        "joint ligaments",
+        "ligament injury"
+      ],
+      "related": [
+        "sprain",
+        "clavicle",
+        "femur"
+      ]
+    }
+  },
+  {
+    "id": "maceration",
+    "category": "preparations",
+    "title": "Maceration",
+    "summary": "King places maceration immediately after hot and cold infusions and distinguishes it from digestion, another pharmacy term. The same vocabulary appears in practical form when Scudder discusses equipment for an office pharmacy.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1001,
+        "label": "Fluid preparations and maceration"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 42,
+        "label": "Scudder’s office apparatus"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "The period term for letting a liquid sit in contact with a material to draw out soluble components. Heat is not what defines the process.",
+      "aliases": [
+        "steeping",
+        "soaking"
+      ],
+      "related": [
+        "infusion",
+        "pharmacy-digestion",
+        "percolation"
+      ]
+    }
+  },
+  {
+    "id": "pharmacy-digestion",
+    "category": "preparations",
+    "title": "Digestion in pharmacy",
+    "summary": "King differentiates digestion from maceration by temperature in his discussion of fluid preparations. A tincture elsewhere uses the word digest as a direction to the pharmacist, which illustrates how differently the verb can be used.",
+    "refs": [
+      {
+        "book": "king-1854",
+        "page": 1001,
+        "label": "Definitions of fluid preparations"
+      },
+      {
+        "book": "king-1854",
+        "page": 1267,
+        "label": "Digestion in the tincture section"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "In a nineteenth-century dispensatory, digestion can refer to prolonged extraction with warmth. It does not necessarily mean digestion of food.",
+      "aliases": [
+        "digestion",
+        "gentle heat",
+        "extraction"
+      ],
+      "related": [
+        "maceration",
+        "tincture",
+        "digestive-system"
+      ]
+    }
+  },
+  {
+    "id": "percolation",
+    "category": "preparations",
+    "title": "Percolation and displacement",
+    "summary": "Scudder lists percolators among the basic equipment he expected a physician to recognize. King describes both soaking and other means of extracting fluids, so compare percolation with the separate term maceration rather than treating it as just soaking where the apparatus happens to be different.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 42,
+        "label": "Percolators in the office pharmacy"
+      },
+      {
+        "book": "king-1854",
+        "page": 1001,
+        "label": "Alternative extraction terminology"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "A pharmacy process in which liquid passes through a bed of material. In an old formulary it is sometimes called displacement.",
+      "aliases": [
+        "displacement",
+        "percolator",
+        "filtration",
+        "extraction"
+      ],
+      "related": [
+        "maceration",
+        "tincture"
+      ]
+    }
+  },
+  {
+    "id": "astringent",
+    "category": "preparations",
+    "title": "Astringents",
+    "summary": "Read Scudder on cranesbill and red oak: each entry names tannins, but he discusses them as different plant materials with different histories. The class label is useful for comparing the texts, not for substituting plants.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 136,
+        "label": "Cranesbill and tannins"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 197,
+        "label": "Red oak and tannic acid"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "A historical drug class partly defined by the sensation of drawing together or drying tissue. It includes a variety of unrelated botanical materials, not one interchangeable ingredient.",
+      "aliases": [
+        "astringency",
+        "tannins"
+      ],
+      "related": [
+        "cranesbill",
+        "red-oak"
+      ]
+    }
+  },
+  {
+    "id": "diaphoretic",
+    "category": "preparations",
+    "title": "Diaphoretics",
+    "summary": "Bigelow places diaphoretics in the subject table of his third volume. Scudder uses the word in his pennyroyal account. Those are two different uses of the label: as a way of grouping plants and as part of an individual description.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 4,
+        "label": "Bigelow’s grouped subjects"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 142,
+        "label": "Scudder’s use of the label"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "A historical classification for agents expected to increase perspiration. The term is easy to confuse with diuretic, which concerns urine.",
+      "aliases": [
+        "sudorific",
+        "sweating",
+        "diaphoresis"
+      ],
+      "related": [
+        "cathartic",
+        "astringent"
+      ]
+    }
+  },
+  {
+    "id": "cathartic",
+    "category": "preparations",
+    "title": "Cathartics and purgatives",
+    "summary": "Scudder contrasts an old butternut practice with what he calls a laxative, and discusses the strength of buckthorn separately. Comparing these passages shows that the effect and its intensity helped define the vocabulary.",
+    "refs": [
+      {
+        "book": "scudder-1870",
+        "page": 154,
+        "label": "Butternut and the language of catharsis"
+      },
+      {
+        "book": "scudder-1870",
+        "page": 203,
+        "label": "Buckthorn and rhubarb as separate entries"
+      }
+    ],
+    "reference": {
+      "kind": "Pharmacy term",
+      "meaning": "Historical terms for agents used to promote bowel evacuation. The distinctions between cathartic, purgative, and laxative varied with author and context.",
+      "aliases": [
+        "catharsis",
+        "purgative",
+        "laxative"
+      ],
+      "related": [
+        "butternut",
+        "constipation"
+      ]
+    }
+  }
+]

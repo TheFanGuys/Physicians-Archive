@@ -16,8 +16,8 @@ assert len(c['rows'])==len({r['id'] for r in c['rows']})==63
 assert len(known)==len(books)+1 and len(known)>=10 and sum(known.values())==c['stats']['scansTotal']
 assert known['scudder-1870']==264 and known['still-1899']==289 and known['rafinesque-1828']==660
 assert c['stats']['acquired']==len({b['row'] for b in books}|{'B009'}) and c['stats']['acquired']>=8
-assert len(topics)==len({t['id'] for t in topics}) and len(topics)>=46
-assert len([t for t in topics if t['category']=='anatomy'])>=15
+assert len(topics)==len({t['id'] for t in topics}) and len(topics)>=118
+assert len([t for t in topics if t['category']=='anatomy'])>=29
 assert len([t for t in topics if 'botanical' in t])>=6
 by_id={b['id']:b for b in books}
 assert by_id['bigelow-1817-v1']['pdfOffset']==6

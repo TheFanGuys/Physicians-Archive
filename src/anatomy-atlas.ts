@@ -1,8 +1,10 @@
 // Interactive original schematic. Coordinates denote orientation, not diagnostic landmarks.
 const systems=[
- {id:'circulation',name:'Circulatory',full:'Circulatory system',number:'I',color:'#a14340',items:['heart-and-circulation'],text:'Follow blood from the heart to the lungs and through the body.'},
- {id:'respiration',name:'Respiratory',full:'Respiratory system',number:'II',color:'#2f6a69',items:['lungs','trachea-and-bronchi','diaphragm'],text:'Trace the airway into the lungs and see what moves when you breathe.'},
- {id:'digestion',name:'Digestive',full:'Digestive system',number:'III',color:'#87561d',items:['digestive-system','mouth-and-salivary-glands','esophagus','stomach','liver-and-bile','gallbladder','pancreas','small-intestine','large-intestine'],text:'Follow food through the digestive tract and explore the organs that support it.'}
+ {id:'circulation',name:'Circulatory',full:'Circulatory system',number:'I',color:'#a14340',items:['heart-and-circulation','spleen'],text:'Follow blood from the heart to the lungs and through the body.'},
+ {id:'respiration',name:'Respiratory',full:'Respiratory system',number:'II',color:'#2f6a69',items:['lungs','trachea-and-bronchi','larynx','epiglottis','diaphragm','pleura'],text:'Trace the airway into the lungs and see what moves when you breathe.'},
+ {id:'digestion',name:'Digestive',full:'Digestive system',number:'III',color:'#87561d',items:['digestive-system','mouth-and-salivary-glands','esophagus','stomach','liver-and-bile','gallbladder','pancreas','small-intestine','large-intestine','lacteals','mesentery'],text:'Follow food through the digestive tract and explore the organs that support it.'},
+ {id:'urinary',name:'Urinary',full:'Urinary system',number:'IV',color:'#644e76',items:['kidneys','ureters','bladder','urethra'],text:'Follow urine from the kidneys through the collecting tubes and the bladder.'},
+ {id:'skeleton',name:'Bones & joints',full:'Bones and joints',number:'V',color:'#6d583b',items:['clavicle','ribs','femur','ligaments','still-fascia-in-history'],text:'Find the bones and supporting tissues described in the surgical and anatomy books.'}
 ] as const;
 type AtlasTopic={id:string;title:string;summary:string;reference?:{meaning:string;kind:string}};
 const esc=(x:string)=>x.replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]||s));
@@ -89,7 +91,8 @@ export function anatomyAtlas(selected:string,entries:AtlasTopic[]){
    const t=map.get(id)!;
    return `<a href="${entry(id)}"><span>${esc(t.title)}</span><b aria-hidden="true">›</b></a>`;
   }).join('')}</div></section>`).join('');
+ const textOnly=active==='urinary'||active==='skeleton';
  const grouped=new Set(systems.flatMap(x=>[...x.items]));
  const more=entries.filter(x=>!grouped.has(x.id as never));
- return `${tabs}<div class="anatomy-spread">${diagram(active,map)}<div class="atlas-guides">${guides}${active==='all'&&more.length?`<section class="atlas-other"><h2>Also in the Archive</h2>${more.map(t=>`<a href="${entry(t.id)}">${esc(t.title)}</a>`).join('')}</section>`:''}</div></div><p class="atlas-caption">Schematic for orientation. Historical illustrations and original passages are linked in the cards.</p>`;
+ return `${tabs}<div class="${textOnly?'anatomy-list':'anatomy-spread'}">${textOnly?'':diagram(active,map)}<div class="atlas-guides">${guides}${active==='all'&&more.length?`<section class="atlas-other"><h2>Also in the Archive</h2>${more.map(t=>`<a href="${entry(t.id)}">${esc(t.title)}</a>`).join('')}</section>`:''}</div></div>${textOnly?'':'<p class="atlas-caption">Schematic for orientation. Historical illustrations and original passages are linked in the cards.</p>'}`;
 }
