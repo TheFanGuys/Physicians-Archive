@@ -8801,5 +8801,797 @@
         "ulna"
       ]
     }
+  },
+  {
+    "id": "bigelow-plate-1",
+    "category": "botanicals",
+    "title": "Thorn apple",
+    "summary": "His first chapter starts with a plant moving alongside settlement, not with a recommendation to use it.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 12,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 11,
+        "label": "Bigelow’s Plate 1: Datura stramonium",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 11,
+      "label": "Bigelow’s Plate 1: Datura stramonium",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow describes a wandering annual associated with cultivated ground near dwellings. The plate pairs the plant with its distinctive spiny fruit.",
+      "aliases": [
+        "Thorn apple",
+        "Datura stramonium"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-3",
+    "category": "botanicals",
+    "title": "Pokeweed",
+    "summary": "Bigelow reasons that the plant was probably American and traces the naming back to Parkinson’s 1640 book.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 34,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 33,
+        "label": "Bigelow’s Plate 3: Phytolacca decandra",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 33,
+      "label": "Bigelow’s Plate 3: Phytolacca decandra",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The poke entry brings the plant’s clusters of berries into view. Bigelow uses Phytolacca decandra as his heading.",
+      "aliases": [
+        "Poke",
+        "Phytolacca decandra"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-9",
+    "category": "botanicals",
+    "title": "Fever root",
+    "summary": "“Wild ipecac” is a name Bigelow gives for it, not an identification with the imported plant sold as ipecac.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 90,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 91,
+        "label": "Bigelow’s Plate 9: Triosteum perfoliatum",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 91,
+      "label": "Bigelow’s Plate 9: Triosteum perfoliatum",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The chapter describes a solitary woodland-edge plant and records flowers in June and ripe fruit in September around Boston.",
+      "aliases": [
+        "Fever root",
+        "Triosteum perfoliatum"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-14",
+    "category": "botanicals",
+    "title": "Carolina pinkroot",
+    "summary": "He credits James Macbride of Charleston for providing his living specimens.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 145,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 146,
+        "label": "Bigelow’s Plate 14: Spigelia marilandica",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 146,
+      "label": "Bigelow’s Plate 14: Spigelia marilandica",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow distinguishes the genus by its funnel-shaped corolla and describes its occurrence near woodland borders in rich soil.",
+      "aliases": [
+        "Carolina pinkroot",
+        "Spigelia marilandica"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-17",
+    "category": "botanicals",
+    "title": "Henbane",
+    "summary": "He considered the plant imported and explained its reappearance by the ability of seeds to remain dormant.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 168,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 167,
+        "label": "Bigelow’s Plate 17: Hyoscyamus niger",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 167,
+      "label": "Bigelow’s Plate 17: Hyoscyamus niger",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow remarks on occasional appearances in newly disturbed garden, cellar, and burial-ground soil.",
+      "aliases": [
+        "Henbane",
+        "Hyoscyamus niger"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-18",
+    "category": "botanicals",
+    "title": "Bittersweet nightshade",
+    "summary": "He leaves its origin in North America unresolved. The name bittersweet here is Solanum dulcamara, not the same as the plants of the genus Celastrus.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 177,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 176,
+        "label": "Bigelow’s Plate 18: Solanum dulcamara",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 176,
+      "label": "Bigelow’s Plate 18: Solanum dulcamara",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow describes luxuriant growth around brooks and ditches, while noting its ability to grow in sheltered and fertile places away from water.",
+      "aliases": [
+        "Bittersweet nightshade",
+        "Solanum dulcamara"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-19",
+    "category": "botanicals",
+    "title": "Indian tobacco",
+    "summary": "Bigelow places it beside cardinal flower and water lobelia to illustrate how differently species within one genus can look.",
+    "refs": [
+      {
+        "book": "bigelow-1817-v1",
+        "page": 186,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 185,
+        "label": "Bigelow’s Plate 19: Lobelia inflata",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1817-v1",
+      "page": 185,
+      "label": "Bigelow’s Plate 19: Lobelia inflata",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The chapter calls it an annual of fields and roadsides, flowering from midsummer. The plant is a Lobelia, not a Nicotiana.",
+      "aliases": [
+        "Indian tobacco",
+        "Lobelia inflata"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-25",
+    "category": "botanicals",
+    "title": "Marsh rosemary",
+    "summary": "Despite its common name, the book treats this as a shore plant, not culinary rosemary. Its historical name in the chapter is Statice caroliniana.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 53,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 52,
+        "label": "Bigelow’s Plate 25: Statice caroliniana",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 52,
+      "label": "Bigelow’s Plate 25: Statice caroliniana",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow introduces the plant with a description of maritime vegetation growing in salt-influenced ground.",
+      "aliases": [
+        "Marsh rosemary",
+        "Statice caroliniana"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-33",
+    "category": "botanicals",
+    "title": "American hellebore",
+    "summary": "Bigelow compares its spring appearance with skunk cabbage, already described earlier in the volume.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 129,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 128,
+        "label": "Bigelow’s Plate 33: Veratrum viride",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 128,
+      "label": "Bigelow’s Plate 33: Veratrum viride",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "In swamps and wet meadows, Bigelow notes its large, bright spring leaves well ahead of the surrounding grass.",
+      "aliases": [
+        "American hellebore",
+        "Veratrum viride"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-34",
+    "category": "botanicals",
+    "title": "Blue gentian",
+    "summary": "James Macbride supplied the specimens from Charleston. The heading preserves Bigelow’s historical spelling.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 146,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 145,
+        "label": "Bigelow’s Plate 34: Gentiana catesbaei",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 145,
+      "label": "Bigelow’s Plate 34: Gentiana catesbaei",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow introduces the species through the pronounced bitterness of gentian roots, comparing American plants with the imported gentian sold in shops.",
+      "aliases": [
+        "Blue gentian",
+        "Gentiana catesbaei"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-36",
+    "category": "botanicals",
+    "title": "Spreading dogbane",
+    "summary": "Its flowering time in his account is June and July. The plate and text use the name Dog’s Bane.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 158,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 159,
+        "label": "Bigelow’s Plate 36: Apocynum androsemifolium",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 159,
+      "label": "Bigelow’s Plate 36: Apocynum androsemifolium",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow describes a branching perennial of fence lines and woodland edges with a smooth appearance, fibrous bark, and delicate flowers.",
+      "aliases": [
+        "Dog’s bane",
+        "Apocynum androsemifolium"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-37",
+    "category": "botanicals",
+    "title": "Leatherwood",
+    "summary": "Bigelow compares his Maine observations with John Bartram’s record of the plant on Georgia’s Savannah River.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 165,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 166,
+        "label": "Bigelow’s Plate 37: Dirca palustris",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 166,
+      "label": "Bigelow’s Plate 37: Dirca palustris",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The chapter describes a shrub of low woods and watersides flowering in April and May.",
+      "aliases": [
+        "Leatherwood",
+        "Dirca palustris"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-38",
+    "category": "botanicals",
+    "title": "Tall blackberry",
+    "summary": "Rubus villosus is the name printed in his work. Historical blackberry names do not map neatly onto every modern species.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 172,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 173,
+        "label": "Bigelow’s Plate 38: Rubus villosus",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 173,
+      "label": "Bigelow’s Plate 38: Rubus villosus",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow places the blackberry among brambles that also include raspberries and dewberries, distinguishing their growth habits and fruit.",
+      "aliases": [
+        "Tall blackberry",
+        "Rubus villosus"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-40",
+    "category": "botanicals",
+    "title": "Tobacco",
+    "summary": "This is a historical account of cultivation and use, not a recommendation. The separate plant called “Indian tobacco” elsewhere in this work is a lobelia.",
+    "refs": [
+      {
+        "book": "bigelow-1818-v2",
+        "page": 186,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 185,
+        "label": "Bigelow’s Plate 40: Nicotiana tabacum",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1818-v2",
+      "page": 185,
+      "label": "Bigelow’s Plate 40: Nicotiana tabacum",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The plate illustrates Nicotiana tabacum. Bigelow opens with its cultivation in parts of the Americas before and during early European contact.",
+      "aliases": [
+        "Tobacco",
+        "Nicotiana tabacum"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-42",
+    "category": "botanicals",
+    "title": "Poison ivy",
+    "summary": "The opening compares it with his earlier poison-sumac chapter and discusses harm from exposure. The plant is not the same species as poison sumac.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 18,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 17,
+        "label": "Bigelow’s Plate 42: Rhus radicans",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 17,
+      "label": "Bigelow’s Plate 42: Rhus radicans",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow records the names poison vine, poison creeper and poison ivy for the plant he labels Rhus radicans.",
+      "aliases": [
+        "Poison ivy",
+        "Rhus radicans"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-47",
+    "category": "botanicals",
+    "title": "Bulbous crowfoot",
+    "summary": "He points out that names such as buttercup, crowfoot, and yellow weed were used for several species rather than one unambiguous plant.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 65,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 64,
+        "label": "Bigelow’s Plate 47: Ranunculus bulbosus",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 64,
+      "label": "Bigelow’s Plate 47: Ranunculus bulbosus",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow discusses this buttercup among plants encountered in meadow and grazing ground.",
+      "aliases": [
+        "Bulbous crowfoot",
+        "Ranunculus bulbosus"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-48",
+    "category": "botanicals",
+    "title": "Florida anise",
+    "summary": "His account compares this species with Asian Illicium but does not identify it as the spice sold as star anise. Similar names and aroma are not proof of interchangeability.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 80,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 81,
+        "label": "Bigelow’s Plate 48: Illicium floridanum",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 81,
+      "label": "Bigelow’s Plate 48: Illicium floridanum",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow gives the heading Illicium floridanum and describes the genus as a group of aromatic flowering shrubs.",
+      "aliases": [
+        "Starry anise",
+        "Illicium floridanum"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-50",
+    "category": "botanicals",
+    "title": "Star grass",
+    "summary": "The author says that the trials then available were not enough to fix its exact character as a medicinal article.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 98,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 99,
+        "label": "Bigelow’s Plate 50: Aletris farinosa",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 99,
+      "label": "Bigelow’s Plate 50: Aletris farinosa",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow describes a strikingly bitter plant under the name Aletris farinosa.",
+      "aliases": [
+        "Star grass",
+        "Aletris farinosa"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-52",
+    "category": "botanicals",
+    "title": "Ipecacuanha spurge",
+    "summary": "Bigelow traces the misleading name to an early belief about the source of imported ipecacuanha and distinguishes it from the actual source.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 114,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 113,
+        "label": "Bigelow’s Plate 52: Euphorbia ipecacuanha",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 113,
+      "label": "Bigelow’s Plate 52: Euphorbia ipecacuanha",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "The historical name is Euphorbia ipecacuanha, a spurge.",
+      "aliases": [
+        "Ipecacuanha spurge",
+        "Euphorbia ipecacuanha"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-53",
+    "category": "botanicals",
+    "title": "Large-flowering spurge",
+    "summary": "The neighboring plates are useful together: their shared genus is clearer from the two entries than from the old common names.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 127,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 126,
+        "label": "Bigelow’s Plate 53: Euphorbia corollata",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 126,
+      "label": "Bigelow’s Plate 53: Euphorbia corollata",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow contrasts its greater stature and showier flowers with the spurge in the preceding chapter.",
+      "aliases": [
+        "Large-flowering spurge",
+        "Euphorbia corollata"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-55",
+    "category": "botanicals",
+    "title": "Sweet-scented water lily",
+    "summary": "He treats it as part of a chiefly warm-climate group of aquatic plants and discusses how northern kinds persist beneath the water.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 143,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 144,
+        "label": "Bigelow’s Plate 55: Nymphaea odorata",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 144,
+      "label": "Bigelow’s Plate 55: Nymphaea odorata",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow contrasts this North American water lily’s fragrant flowers with those of a European species.",
+      "aliases": [
+        "Sweet-scented water lily",
+        "Nymphaea odorata"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-56",
+    "category": "botanicals",
+    "title": "Black alder (winterberry)",
+    "summary": "The book’s Black Alder is headed Prinos verticillatus, the winterberry holly, not an alder of the genus Alnus.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 152,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 151,
+        "label": "Bigelow’s Plate 56: Prinos verticillatus",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 151,
+      "label": "Bigelow’s Plate 56: Prinos verticillatus",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow draws attention to clusters of glossy scarlet berries that remain after the shrub sheds its leaves.",
+      "aliases": [
+        "Black alder",
+        "Prinos verticillatus"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-57",
+    "category": "botanicals",
+    "title": "American centaury",
+    "summary": "He records Chironia angularis as the earlier name familiar to practitioners who considered the plant a native bitter.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 159,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 158,
+        "label": "Bigelow’s Plate 57: Sabbatia angularis",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 158,
+      "label": "Bigelow’s Plate 57: Sabbatia angularis",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow uses differences in anthers and stigma to place the plant in Sabbatia instead of Chironia.",
+      "aliases": [
+        "American centaury",
+        "Sabbatia angularis"
+      ]
+    }
+  },
+  {
+    "id": "bigelow-plate-59",
+    "category": "botanicals",
+    "title": "Prickly ash",
+    "summary": "The heading uses Xanthoxylum fraxineum. The familiar name prickly ash does not make it one of the true ash trees.",
+    "refs": [
+      {
+        "book": "bigelow-1820-v3",
+        "page": 169,
+        "label": "Bigelow’s chapter opening"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 170,
+        "label": "Bigelow’s Plate 59: Xanthoxylum fraxineum",
+        "view": "plate"
+      }
+    ],
+    "plate": {
+      "book": "bigelow-1820-v3",
+      "page": 170,
+      "label": "Bigelow’s Plate 59: Xanthoxylum fraxineum",
+      "view": "plate"
+    },
+    "reference": {
+      "kind": "Illustrated plant record",
+      "meaning": "Bigelow describes a shrub of woods and moist or shady slopes and records finding a thicket near Boston.",
+      "aliases": [
+        "Prickly ash",
+        "Xanthoxylum fraxineum"
+      ]
+    }
   }
 ]

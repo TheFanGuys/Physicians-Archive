@@ -1,0 +1,518 @@
+[
+  {
+    "book": "bigelow-1817-v1",
+    "page": 12,
+    "platePage": 11,
+    "plateNumber": 1,
+    "title": "Thorn apple",
+    "latin": "Datura stramonium"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 29,
+    "platePage": 28,
+    "plateNumber": 2,
+    "title": "Thoroughwort (boneset)",
+    "latin": "Eupatorium perfoliatum",
+    "entryId": "boneset"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 34,
+    "platePage": 33,
+    "plateNumber": 3,
+    "title": "Poke",
+    "latin": "Phytolacca decandra"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 47,
+    "platePage": 48,
+    "plateNumber": 4,
+    "title": "Dragon root (Jack-in-the-pulpit)",
+    "latin": "Arum triphyllum",
+    "entryId": "jack-in-the-pulpit"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 56,
+    "platePage": 57,
+    "plateNumber": 5,
+    "title": "Goldthread",
+    "latin": "Coptis trifolia",
+    "entryId": "goldthread"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 63,
+    "platePage": 64,
+    "plateNumber": 6,
+    "title": "Bearberry",
+    "latin": "Arbutus uva ursi",
+    "entryId": "bearberry"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 74,
+    "platePage": 73,
+    "plateNumber": 7,
+    "title": "Bloodroot",
+    "latin": "Sanguinaria canadensis",
+    "entryId": "bigelow-bloodroot"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 83,
+    "platePage": 84,
+    "plateNumber": 8,
+    "title": "Common cranesbill",
+    "latin": "Geranium maculatum",
+    "entryId": "cranesbill"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 90,
+    "platePage": 91,
+    "plateNumber": 9,
+    "title": "Fever root",
+    "latin": "Triosteum perfoliatum"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 97,
+    "platePage": 98,
+    "plateNumber": 10,
+    "title": "Poison sumac",
+    "latin": "Rhus vernix",
+    "entryId": "poison-sumac"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 114,
+    "platePage": 113,
+    "plateNumber": 11,
+    "title": "Hemlock (poison hemlock)",
+    "latin": "Conium maculatum",
+    "entryId": "poison-hemlock-names"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 127,
+    "platePage": 126,
+    "plateNumber": 12,
+    "title": "American hemlock (water hemlock)",
+    "latin": "Cicuta maculata",
+    "entryId": "poison-hemlock-names"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 136,
+    "platePage": 135,
+    "plateNumber": 13,
+    "title": "Mountain laurel",
+    "latin": "Kalmia latifolia",
+    "entryId": "mountain-laurel"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 145,
+    "platePage": 146,
+    "plateNumber": 14,
+    "title": "Carolina pinkroot",
+    "latin": "Spigelia marilandica"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 154,
+    "platePage": 153,
+    "plateNumber": 15,
+    "title": "Wild ginger",
+    "latin": "Asarum canadense",
+    "entryId": "canada-wild-ginger"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 161,
+    "platePage": 160,
+    "plateNumber": 16,
+    "title": "Blue flag",
+    "latin": "Iris versicolor",
+    "entryId": "blue-flag"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 168,
+    "platePage": 167,
+    "plateNumber": 17,
+    "title": "Henbane",
+    "latin": "Hyoscyamus niger"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 177,
+    "platePage": 176,
+    "plateNumber": 18,
+    "title": "Bittersweet nightshade",
+    "latin": "Solanum dulcamara"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 186,
+    "platePage": 185,
+    "plateNumber": 19,
+    "title": "Indian tobacco",
+    "latin": "Lobelia inflata"
+  },
+  {
+    "book": "bigelow-1817-v1",
+    "page": 197,
+    "platePage": 196,
+    "plateNumber": 20,
+    "title": "Sweet-scented goldenrod",
+    "latin": "Solidago odora",
+    "entryId": "sweet-goldenrod"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 13,
+    "platePage": 12,
+    "plateNumber": 21,
+    "title": "Winter green (pipsissewa)",
+    "latin": "Pyrola umbellata",
+    "entryId": "bigelow-winter-green"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 26,
+    "platePage": 25,
+    "plateNumber": 22,
+    "title": "Partridge berry (eastern teaberry)",
+    "latin": "Gaultheria procumbens",
+    "entryId": "eastern-teaberry"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 33,
+    "platePage": 34,
+    "plateNumber": 23,
+    "title": "Mayapple",
+    "latin": "Podophyllum peltatum",
+    "entryId": "mayapple"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 42,
+    "platePage": 41,
+    "plateNumber": 24,
+    "title": "Skunk cabbage",
+    "latin": "Ictodes foetidus",
+    "entryId": "skunk-cabbage"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 53,
+    "platePage": 52,
+    "plateNumber": 25,
+    "title": "Marsh rosemary",
+    "latin": "Statice caroliniana"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 62,
+    "platePage": 61,
+    "plateNumber": 26,
+    "title": "Butterfly weed",
+    "latin": "Asclepias tuberosa",
+    "entryId": "butterfly-weed"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 71,
+    "platePage": 70,
+    "plateNumber": 27,
+    "title": "Small magnolia (sweetbay)",
+    "latin": "Magnolia glauca",
+    "entryId": "sweetbay-magnolia"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 78,
+    "platePage": 77,
+    "plateNumber": 28,
+    "title": "Flowering dogwood",
+    "latin": "Cornus florida",
+    "entryId": "flowering-dogwood"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 87,
+    "platePage": 88,
+    "plateNumber": 29,
+    "title": "American ginseng",
+    "latin": "Panax quinquefolium",
+    "entryId": "american-ginseng"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 104,
+    "platePage": 103,
+    "plateNumber": 30,
+    "title": "Seneca snakeroot",
+    "latin": "Polygala senega",
+    "entryId": "seneca-snakeroot"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 113,
+    "platePage": 112,
+    "plateNumber": 31,
+    "title": "Tulip tree",
+    "latin": "Liriodendron tulipifera",
+    "entryId": "tulip-tree"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 122,
+    "platePage": 121,
+    "plateNumber": 32,
+    "title": "Butternut",
+    "latin": "Juglans cinerea",
+    "entryId": "butternut"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 129,
+    "platePage": 128,
+    "plateNumber": 33,
+    "title": "American hellebore",
+    "latin": "Veratrum viride"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 146,
+    "platePage": 145,
+    "plateNumber": 34,
+    "title": "Blue gentian",
+    "latin": "Gentiana catesbaei"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 151,
+    "platePage": 152,
+    "plateNumber": 35,
+    "title": "Sassafras",
+    "latin": "Laurus sassafras",
+    "entryId": "sassafras"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 158,
+    "platePage": 159,
+    "plateNumber": 36,
+    "title": "Dog’s bane",
+    "latin": "Apocynum androsemifolium"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 165,
+    "platePage": 166,
+    "plateNumber": 37,
+    "title": "Leatherwood",
+    "latin": "Dirca palustris"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 172,
+    "platePage": 173,
+    "plateNumber": 38,
+    "title": "Tall blackberry",
+    "latin": "Rubus villosus"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 179,
+    "platePage": 180,
+    "plateNumber": 39,
+    "title": "American senna",
+    "latin": "Cassia marilandica",
+    "entryId": "american-senna"
+  },
+  {
+    "book": "bigelow-1818-v2",
+    "page": 186,
+    "platePage": 185,
+    "plateNumber": 40,
+    "title": "Tobacco",
+    "latin": "Nicotiana tabacum"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 9,
+    "platePage": 8,
+    "plateNumber": 41,
+    "title": "Common gillenia",
+    "latin": "Gillenia trifoliata",
+    "entryId": "common-gillenia"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 18,
+    "platePage": 17,
+    "plateNumber": 42,
+    "title": "Poison ivy",
+    "latin": "Rhus radicans"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 31,
+    "platePage": 32,
+    "plateNumber": 43,
+    "title": "Wax myrtle",
+    "latin": "Myrica cerifera",
+    "entryId": "wax-myrtle"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 44,
+    "platePage": 43,
+    "plateNumber": 44,
+    "title": "Common juniper",
+    "latin": "Juniperus communis",
+    "entryId": "common-juniper"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 51,
+    "platePage": 50,
+    "plateNumber": 45,
+    "title": "Eastern redcedar",
+    "latin": "Juniperus virginiana",
+    "entryId": "eastern-redcedar"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 58,
+    "platePage": 57,
+    "plateNumber": 46,
+    "title": "Buckbean",
+    "latin": "Menyanthes trifoliata",
+    "entryId": "buckbean-plate"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 65,
+    "platePage": 64,
+    "plateNumber": 47,
+    "title": "Bulbous crowfoot",
+    "latin": "Ranunculus bulbosus"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 80,
+    "platePage": 81,
+    "plateNumber": 48,
+    "title": "Starry anise",
+    "latin": "Illicium floridanum"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 87,
+    "platePage": 88,
+    "plateNumber": 49,
+    "title": "Virginia snakeroot",
+    "latin": "Aristolochia serpentaria",
+    "entryId": "virginia-snakeroot"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 98,
+    "platePage": 99,
+    "plateNumber": 50,
+    "title": "Star grass",
+    "latin": "Aletris farinosa"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 107,
+    "platePage": 106,
+    "plateNumber": 51,
+    "title": "American rosebay",
+    "latin": "Rhododendron maximum",
+    "entryId": "great-rhododendron"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 114,
+    "platePage": 113,
+    "plateNumber": 52,
+    "title": "Ipecacuanha spurge",
+    "latin": "Euphorbia ipecacuanha"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 127,
+    "platePage": 126,
+    "plateNumber": 53,
+    "title": "Large-flowering spurge",
+    "latin": "Euphorbia corollata"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 138,
+    "platePage": 137,
+    "plateNumber": 54,
+    "title": "Bitter polygala",
+    "latin": "Polygala rubella",
+    "entryId": "bitter-polygala"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 143,
+    "platePage": 144,
+    "plateNumber": 55,
+    "title": "Sweet-scented water lily",
+    "latin": "Nymphaea odorata"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 152,
+    "platePage": 151,
+    "plateNumber": 56,
+    "title": "Black alder",
+    "latin": "Prinos verticillatus"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 159,
+    "platePage": 158,
+    "plateNumber": 57,
+    "title": "American centaury",
+    "latin": "Sabbatia angularis"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 164,
+    "platePage": 163,
+    "plateNumber": 58,
+    "title": "Yellow trout lily",
+    "latin": "Erythronium americanum",
+    "entryId": "yellow-trout-lily"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 169,
+    "platePage": 170,
+    "plateNumber": 59,
+    "title": "Prickly ash",
+    "latin": "Xanthoxylum fraxineum"
+  },
+  {
+    "book": "bigelow-1820-v3",
+    "page": 178,
+    "platePage": 177,
+    "plateNumber": 60,
+    "title": "Common hop",
+    "latin": "Humulus lupulus",
+    "entryId": "common-hop"
+  }
+]

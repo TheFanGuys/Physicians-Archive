@@ -1,3 +1,4 @@
+import {guideForBook,volumeGuide} from './volume-guides';
 import {shelves as libraryShelves} from './archive-shelves';
 import {offlineBook} from './offline-book';
 import './archive-shelves.css';
@@ -103,7 +104,7 @@ function row(r:Row){
  const years=ready?[...new Set(matches.map(b=>b.yearLabel||String(b.year)))].join('–'):r.requested_year;
  const art=bookArt(matches[0]);
  return `<section class="book-shelf-row ${art?'book-with-art':''}">${art?`<img class="book-jacket" src="${esc(asset(art))}" alt="" width="62" height="88" loading="lazy">`:'<div class="book-spine" aria-hidden="true"></div>'}<div><h2>${ready&&matches.length===1?`<a href="${primaryBook(matches[0])}">${esc(title)}</a>`:esc(title)}</h2><p>${esc([author,years].filter(Boolean).join(' · '))}</p>
- ${ready?matches.map((b,i)=>`<div class="shelf-edition"><nav class="edition-actions" aria-label="Available edition"><a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Read volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>${b.partialReason?'<small class="variant-tag">Alternate or incomplete copy</small>':''}</nav>${downloadButtons(b)}<a class="source-related-link" href="#book-cards/${esc(b.id)}">Cards from this book</a>${b.partialReason?`<details><summary>Edition note</summary><small>${esc(b.partialReason)}</small></details>`:''}</div>`).join(''):`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
+ ${ready?matches.map((b,i)=>`<div class="shelf-edition"><nav class="edition-actions" aria-label="Available edition"><a href="${primaryBook(b)}">${b.renditionLabel?esc(b.renditionLabel):matches.length>1?'Read volume '+(i+1):'Read book'} <span aria-hidden="true">→</span></a>${b.partialReason?'<small class="variant-tag">Alternate or incomplete copy</small>':''}</nav>${guideForBook(b.id)?`<a class="source-related-link" href="#volume-guides/${guideForBook(b.id)}">Whole-book guide →</a>`:String()}${downloadButtons(b)}<a class="source-related-link" href="#book-cards/${esc(b.id)}">Cards from this book</a>${b.partialReason?`<details><summary>Edition note</summary><small>${esc(b.partialReason)}</small></details>`:''}</div>`).join(''):`<small>${esc(r.notes||'Edition not yet available')}</small>`}</div></section>`;
 }
 const seek=(q:string,scope='all')=>'#search/'+encodeURIComponent(q)+(scope==='all'?'':'/'+scope);
 const comparable=(v:string)=>normalize(v.replace(/[’‘]/g,"'").replace(/[–—]/g,'-').replace(/[\u00ad\u200b]/g,'').replace(/ﬁ/g,'fi').replace(/ﬂ/g,'fl'));
@@ -168,7 +169,7 @@ function catalog(mode='catalog',shelfID=''){
  const libraryIndex=`<div class="shelf-hero"><span>The stacks</span><strong>${rows.length} titles</strong><p>Choose a room, pull a book off the shelf.</p></div>
  <div class="archive-room-grid">${libraryShelves.map((s,i)=>{const books=rows.filter(r=>(s.rows as readonly string[]).includes(r.id.slice(2)));const image={household:'conditions',herbarium:'botanicals',dispensary:'preparations',clinical:'physicians',schools:'schools',domestic:'nutrition',anatomical:'anatomy'}[s.id];const art='assets/shelves/'+image+'.webp';return `<a class="archive-room" href="#catalog/${s.id}">${art?`<img src="${esc(asset(art))}" alt="" width="80" height="104" loading="lazy">`:''}<div><small>ROOM ${String(i+1).padStart(2,'0')} · ${books.length} titles</small><h2>${esc(s.name)}</h2><p>${esc(s.summary)}</p></div><span aria-hidden="true">→</span></a>`;}).join('')}</div>`;
  show(mode==='timeline'?'Publication timeline':section?section.name:'The Original Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Read here or take a copy with you in EPUB or plain text.',`
- ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':'<a class="stack-back" href="#book-cards">Find reference cards by book →</a>'}
+ ${section?'<a class="stack-back" href="#catalog">‹ All library rooms</a>':'<a class="stack-back" href="#volume-guides">Whole-book guides →</a><a class="stack-back" href="#book-cards">Find reference cards by book →</a>'}
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
  <p id="download-status" class="sr" role="status"></p>
  ${mode==='timeline'?byDecade.map(([decade,list])=>`<h2 class="shelf-heading">${esc(decade)}</h2><div class="book-shelf">${list.map(row).join('')}</div>`).join(''):section?`<p class="shelf-count">${entries.length} titles · Author and year on every book</p><div class="book-shelf">${entries.map(row).join('')}</div>`:libraryIndex}`);
@@ -201,7 +202,7 @@ function category(key:string,az=false,letter='',pageArg=''){
  const currentList=(l:string,p=1)=>az?`#az/${l||'all'}/${p}`:`#category/${key}/${l||'all'}/${p}`;
  const list=filtered.slice((page-1)*pageSize,page*pageSize);
  const title=az?'A–Z Reference Index':key==='all'?'The Encyclopedia':referenceSections.find(x=>x[0]===key)?.[1]||'The Encyclopedia';
- const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a><a href="#reading-trails">Reading trails</a></nav>`;
+ const sectionTabs=`<nav class="reference-tabs" aria-label="Departments">${referenceSections.map(([id,label])=>`<a href="#category/${id}"${id===key&&!az?' aria-current="page"':''}>${label}</a>`).join('')}<a href="#az"${az?' aria-current="page"':''}>A–Z</a><a href="#source-index">Book contents</a><a href="#book-cards">Cards by book</a><a href="#reading-trails">Reading trails</a><a href="#volume-guides">Whole-book guides</a></nav>`;
  const dept=`<div class="archive-room-grid reference-rooms">${referenceSections.slice(1).map(([id,label])=>`<a class="archive-room" href="#category/${id}"><img src="${esc(asset(referenceVisuals[id]))}" alt="" width="80" height="104" loading="lazy"><div><small>${topics.filter(t=>t.category===id).length} entries</small><h2>${esc(label)}</h2><p>${esc(referenceDescriptions[id])}</p></div><span aria-hidden="true">→</span></a>`).join('')}</div><div class="index-drawer"><div><h2>Looking for a particular term or passage?</h2><p>Browse the alphabetical cards, jump to a chapter, or search the books themselves.</p></div><a href="#az">A–Z cards →</a><a href="#source-index">Book contents →</a><a href="#reading-trails">Follow a thread →</a></div>`;
  const alphabet=`<nav class="index-alphabet" aria-label="Filter by first letter"><a href="${currentList('')}"${!letter?' aria-current="page"':''}>All</a>${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>letters.has(l)?`<a href="${currentList(l)}"${l===letter?' aria-current="page"':''}>${l}</a>`:`<span>${l}</span>`).join('')}</nav>`;
  const numbers=[...new Set([1,page-2,page-1,page,page+1,page+2,last])].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
@@ -377,7 +378,7 @@ async function reader(n:number,q='',id=pilotID){
   <div class="reader-menu-row"><form id="jump-form"><label for="page-number">Go to page</label><input id="page-number" type="number" min="1" max="${pages.length}" inputmode="numeric" value="${p}"><button type="submit">Go</button></form>
   <button id="bookmark" aria-pressed="${!!bookmark()}">${bookmark()?'Bookmarked':'Bookmark'}</button></div>
   ${contents.length?`<section><h2>In this book</h2><ul class="book-toc">${contents.map(c=>`<li><a href="${go(c.page)}"${c.label===chapter?' aria-current="location"':''}><span>${esc(c.label)}</span><span>${c.page}</span></a></li>`).join('')}</ul></section>`:''}
-  <section><h2>Take this book with you</h2>${downloadButtons(book)}</section>
+  <section><h2>Take this book with you</h2>${downloadButtons(book)}${guideForBook(id)?`<p><a href="#volume-guides/${guideForBook(id)}">Whole-book guide →</a></p>`:String()}</section>
   ${companionVolumes.length?`<section><h2>Other volumes</h2><ul class="book-toc">${companionVolumes.map(b=>`<li><a href="${readLink(b.id,readingIndex[b.id]?.start||b.titlePage)}">${esc(b.renditionLabel||b.title)}</a></li>`).join('')}</ul></section>`:''}
   <details class="reader-edition"><summary>Edition & text options</summary><p>${esc(book.publisher)} · ${esc(book.contributor)}. ${esc(book.notes)} ${book.pageBasis?esc(book.pageBasis):'Page numbers here follow the digital edition.'} ${book.transcriptionSource?'Read from the credited transcription.':'Some transcriptions still contain errors.'}</p><div class="reader-menu-row">
    <a href="${go(book.titlePage)}">${esc(book.titleLabel||"Title page")}</a><button id="raw-mode" aria-pressed="false">Original transcription</button>
@@ -446,6 +447,7 @@ function route(){
  else if(section==='source-index')sourceIndex(decode(arg));
  else if(section==='plant-uses')useIndex(decode(arg));
  else if(section==='reading-trails')readingTrails();
+ else if(section==='volume-guides')volumeGuide(arg,arg2,decode(arg3),{show,read:readLink,asset,esc,fetch:readJSON,label:id=>bookOf(id)?.renditionLabel||String(bookOf(id)?.year||id),scan:(id,page)=>bookOf(id)?.scans[page],exists:id=>topics.some(t=>t.id===id)});
  else if(section==='book-cards')bookCards(arg);
  else if(section==='category'&&arg==='anatomy'){
  show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
