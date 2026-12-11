@@ -6414,6 +6414,11 @@
         "book": "stout-1885",
         "page": 23,
         "label": "Diseases of the skin"
+      },
+      {
+        "book": "king-1858",
+        "page": 135,
+        "label": "King’s illustrated skin section"
       }
     ],
     "reference": {
@@ -8381,6 +8386,11 @@
         "book": "ewell-1847",
         "page": 49,
         "label": "Skin and insensible perspiration"
+      },
+      {
+        "book": "king-1858",
+        "page": 134,
+        "label": "Compare King’s visible and invisible perspiration"
       }
     ],
     "plate": {
@@ -11738,6 +11748,16 @@
         "book": "king-1858",
         "page": 97,
         "label": "King on lead as a wine additive"
+      },
+      {
+        "book": "king-1858",
+        "page": 144,
+        "label": "Lead compounds in nineteenth-century cosmetics"
+      },
+      {
+        "book": "king-1858",
+        "page": 150,
+        "label": "Lead in Twiggs’ historical hair dye"
       }
     ],
     "reference": {
@@ -14575,6 +14595,11 @@
         "book": "king-1858",
         "page": 114,
         "label": "Symptoms, proposed cause and hat design"
+      },
+      {
+        "book": "king-1858",
+        "page": 147,
+        "label": "Compare King’s fuller discussion of hair loss"
       }
     ],
     "reference": {
@@ -14881,5 +14906,504 @@
         "approach": "King discusses sleep position and meal habits, then mentions a historical antacid-and-aromatic preparation for cases he attributed to digestive symptoms."
       }
     ]
+  },
+  {
+    "id": "sweat-glands-king",
+    "category": "anatomy",
+    "title": "Sweat glands and evaporation in King’s skin engraving",
+    "summary": "King distinguishes invisible water loss from visible sweat and links humid weather with slower evaporation. Wilson’s pore counts are an explicitly historical estimate extrapolated from parts of the hand and heel.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 134,
+        "label": "Wilson’s counts and the coiled ducts"
+      },
+      {
+        "book": "king-1858",
+        "page": 135,
+        "label": "Skin section and humid air"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes invisible water loss from visible sweat and links humid weather with slower evaporation. Wilson’s pore counts are an explicitly historical estimate extrapolated from parts of the hand and heel.",
+      "aliases": [
+        "sweat pores",
+        "sensible perspiration",
+        "Erasmus Wilson",
+        "evaporation",
+        "humidity"
+      ]
+    }
+  },
+  {
+    "id": "blackheads-follicle-mite-king",
+    "category": "anatomy",
+    "title": "Blackheads, skin oil, and a follicle mite under the microscope",
+    "summary": "King tells readers that the material squeezed out of a blackhead was not itself a worm. He distinguishes the retained oil from the microscopic creatures shown in Figure 9, labeled Steatozoon Folliculorum.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 136,
+        "label": "Oil ducts, black points, and Figure 9"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King tells readers that the material squeezed out of a blackhead was not itself a worm. He distinguishes the retained oil from the microscopic creatures shown in Figure 9, labeled Steatozoon Folliculorum.",
+      "aliases": [
+        "blackheads",
+        "sebaceous glands",
+        "Steatozoon Folliculorum",
+        "skin oil",
+        "follicle mite"
+      ]
+    }
+  },
+  {
+    "id": "sponge-bath-household-king",
+    "category": "preparations",
+    "title": "Sponge baths before built-in bathrooms",
+    "summary": "King distinguishes a quick sponge wash from whole-body immersion and describes a rack over a washbasin and a shallow tin pan used to protect the floor.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 137,
+        "label": "Sponge washing and skin friction"
+      },
+      {
+        "book": "king-1858",
+        "page": 138,
+        "label": "Sponge racks and protecting the floor"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes a quick sponge wash from whole-body immersion and describes a rack over a washbasin and a shallow tin pan used to protect the floor.",
+      "aliases": [
+        "sponge bath",
+        "washbasin",
+        "bathing equipment",
+        "tin pan"
+      ]
+    }
+  },
+  {
+    "id": "cold-warm-baths-king",
+    "category": "preparations",
+    "title": "Cold shock, seawater, and warm bathing in King",
+    "summary": "King argues against a universal cold-bathing rule. He distinguishes the initial chill from the warming response he expected, and discusses different reported effects of immersion, douches, showers, and sea and warm baths.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 138,
+        "label": "Initial cooling and King’s response theory"
+      },
+      {
+        "book": "king-1858",
+        "page": 139,
+        "label": "Immersion, directed stream, and shower"
+      },
+      {
+        "book": "king-1858",
+        "page": 140,
+        "label": "Seawater and warm baths"
+      },
+      {
+        "book": "king-1858",
+        "page": 141,
+        "label": "King’s historical warm-bath uses"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King argues against a universal cold-bathing rule. He distinguishes the initial chill from the warming response he expected, and discusses different reported effects of immersion, douches, showers, and sea and warm baths.",
+      "aliases": [
+        "cold bath",
+        "shower bath",
+        "sea bathing",
+        "warm bath",
+        "douche",
+        "hydropathy"
+      ]
+    }
+  },
+  {
+    "id": "boston-castile-soap-king",
+    "category": "preparations",
+    "title": "Windsor, Castile, and nineteenth-century bath soap",
+    "summary": "King distinguishes bath soaps from strongly alkaline laundry soap and household abrasives. He discusses white Windsor, marbled Castile, and transparent washballs and describes irritation he attributed to excess alkali, rosin, or strong perfumes.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 142,
+        "label": "Laundry soap versus skin soap"
+      },
+      {
+        "book": "king-1858",
+        "page": 143,
+        "label": "Windsor, Castile, and commercial soaps"
+      },
+      {
+        "book": "king-1858",
+        "page": 144,
+        "label": "Abrasive washing powders"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes bath soaps from strongly alkaline laundry soap and household abrasives. He discusses white Windsor, marbled Castile, and transparent washballs and describes irritation he attributed to excess alkali, rosin, or strong perfumes.",
+      "aliases": [
+        "white Windsor soap",
+        "Castile soap",
+        "transparent washballs",
+        "petroline soap",
+        "rosin"
+      ]
+    }
+  },
+  {
+    "id": "palmar-psoriasis-bullar-king",
+    "category": "conditions",
+    "title": "Bullar’s account of psoriasis of the palms",
+    "summary": "King quotes J. Bullar’s account of one person who had palmar psoriasis for more than twenty years. He records the outcome Bullar attributed to washing, separately from Bullar’s proposed explanation for eruptions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 142,
+        "label": "Bullar’s case and theory"
+      },
+      {
+        "book": "king-1858",
+        "page": 143,
+        "label": "Continuation of Bullar’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King quotes J. Bullar’s account of one person who had palmar psoriasis for more than twenty years. He records the outcome Bullar attributed to washing, separately from Bullar’s proposed explanation for eruptions.",
+      "aliases": [
+        "psoriasis palmaria",
+        "palm psoriasis",
+        "J. Bullar",
+        "skin eruptions"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 142,
+        "causePage": 142,
+        "treatmentPage": 142,
+        "observed": "The passage gives a longstanding case called psoriasis palmaria. It does not describe the lesions in detail.",
+        "causeLabel": "Explanation proposed by Bullar",
+        "cause": "Bullar interpreted some eruptions as outlets for retained waste. The passage does not demonstrate that theory or identify a cause specific to this case.",
+        "approach": "Bullar describes an improvement during a period of washing with soap and water. This is one case, not a general treatment result."
+      }
+    ]
+  },
+  {
+    "id": "cosmetic-metals-king",
+    "category": "preparations",
+    "title": "Lead and mercury compounds in historical complexion cosmetics",
+    "summary": "King lists white lead, sugar of lead, and corrosive sublimate among ingredients he encountered in nineteenth-century washes and powders. He opposes staining and irritating preparations and compares commercial cosmetics with ordinary bathing.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 144,
+        "label": "Cosmetic ingredients and King’s objections"
+      },
+      {
+        "book": "king-1858",
+        "page": 150,
+        "label": "Related discussion of a lead-containing hair dye"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King lists white lead, sugar of lead, and corrosive sublimate among ingredients he encountered in nineteenth-century washes and powders. He opposes staining and irritating preparations and compares commercial cosmetics with ordinary bathing.",
+      "aliases": [
+        "white lead",
+        "sugar of lead",
+        "corrosive sublimate",
+        "complexion powders"
+      ]
+    }
+  },
+  {
+    "id": "sickroom-air-king",
+    "category": "preparations",
+    "title": "Sickroom cleanliness before modern infection control",
+    "summary": "King recommends moving soiled materials away, changing bedding, and ventilating the room. He also records historical attempts to fumigate sickrooms and dry out contaminated institutions. The described vapors could irritate the lungs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 144,
+        "label": "Cleanliness during illness"
+      },
+      {
+        "book": "king-1858",
+        "page": 145,
+        "label": "Ventilation and historical fumigation"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King recommends moving soiled materials away, changing bedding, and ventilating the room. He also records historical attempts to fumigate sickrooms and dry out contaminated institutions. The described vapors could irritate the lungs.",
+      "aliases": [
+        "sickroom",
+        "ventilation",
+        "disinfectants",
+        "fumigation"
+      ]
+    }
+  },
+  {
+    "id": "hair-follicle-king",
+    "category": "anatomy",
+    "title": "Hair shafts, roots, bulbs, and Coale’s twig analogy",
+    "summary": "Figure 10 labels a magnified hair and its oil ducts. Coale compares its middle, strengthening fibers, and overlapping scales with the pith, wood, and bark of a twig. King gives an adjacent historical interpretation of dandruff.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 145,
+        "label": "Opening anatomy of hair"
+      },
+      {
+        "book": "king-1858",
+        "page": 146,
+        "label": "Figure 10 and the twig comparison"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Figure 10 labels a magnified hair and its oil ducts. Coale compares its middle, strengthening fibers, and overlapping scales with the pith, wood, and bark of a twig. King gives an adjacent historical interpretation of dandruff.",
+      "aliases": [
+        "hair shaft",
+        "hair root",
+        "hair bulb",
+        "hair papilla",
+        "dandruff"
+      ]
+    }
+  },
+  {
+    "id": "hair-after-fever-king",
+    "category": "conditions",
+    "title": "Hair loss after fever in King",
+    "summary": "King distinguishes age-related baldness from thinning after prolonged illness or severe fever. He says hair often returned months after fever and cautions readers about advertised restorers; the chapter also includes outdated explanations of thinning.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 147,
+        "label": "Age-related and after-illness explanations"
+      },
+      {
+        "book": "king-1858",
+        "page": 148,
+        "label": "Other suspected contributors"
+      },
+      {
+        "book": "king-1858",
+        "page": 149,
+        "label": "Regrowth after fever and commercial restorers"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes age-related baldness from thinning after prolonged illness or severe fever. He says hair often returned months after fever and cautions readers about advertised restorers; the chapter also includes outdated explanations of thinning.",
+      "aliases": [
+        "hair loss",
+        "alopecia",
+        "post-fever shedding",
+        "tight braids",
+        "hair restorers"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 149,
+        "causePage": 147,
+        "treatmentPage": 149,
+        "observed": "King reports thinning or loss after fever and says regrowth often occurred later.",
+        "causeLabel": "Contributors named by King",
+        "cause": "King links some episodes to severe fever, debilitating illness or tight styling. He separately proposes a heat-and-perspiration explanation for hats.",
+        "approach": "King describes some regrowth without treatment, discusses scalp care, and warns that marketed restorers could make shedding worse."
+      }
+    ]
+  },
+  {
+    "id": "twiggs-hair-dye-king",
+    "category": "preparations",
+    "title": "Twiggs’ hair dye and stained pocket watches",
+    "summary": "King identifies sugar of lead as an ingredient in Twiggs’ dye and recalls damage to watches or other metal worn by users. He contrasts this preparation with silver-based dyes, which he also opposed.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 149,
+        "label": "Hair dyes introduced"
+      },
+      {
+        "book": "king-1858",
+        "page": 150,
+        "label": "Twiggs’ preparation and stained objects"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King identifies sugar of lead as an ingredient in Twiggs’ dye and recalls damage to watches or other metal worn by users. He contrasts this preparation with silver-based dyes, which he also opposed.",
+      "aliases": [
+        "Twiggs hair dye",
+        "sugar of lead",
+        "silver nitrate",
+        "pocket watches"
+      ]
+    }
+  },
+  {
+    "id": "shoe-pressure-king",
+    "category": "conditions",
+    "title": "Shoe fit, corns, and ingrown toenails in King",
+    "summary": "King links repeated pressure from misshapen shoes to corns, bunions, and nails growing into the flesh. He distinguishes that pressure from rubbing and blisters, and from discomfort caused by stocking seams.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 150,
+        "label": "Lasts, heels, pressure and friction"
+      },
+      {
+        "book": "king-1858",
+        "page": 153,
+        "label": "Inversion of the toenail"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King links repeated pressure from misshapen shoes to corns, bunions, and nails growing into the flesh. He distinguishes that pressure from rubbing and blisters, and from discomfort caused by stocking seams.",
+      "aliases": [
+        "shoe lasts",
+        "corns",
+        "bunions",
+        "ingrown toenails",
+        "stocking seams"
+      ]
+    }
+  },
+  {
+    "id": "cork-insoles-king",
+    "category": "preparations",
+    "title": "Cork insoles, wool liners, and rubber overshoes",
+    "summary": "King describes cork under a layer of wool and rubber barriers inside shoes. He distinguishes keeping external water out from letting perspiration escape, though his broader explanations of illnesses attributed to damp feet are historical.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 151,
+        "label": "Materials, insulation and moisture"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes cork under a layer of wool and rubber barriers inside shoes. He distinguishes keeping external water out from letting perspiration escape, though his broader explanations of illnesses attributed to damp feet are historical.",
+      "aliases": [
+        "cork insoles",
+        "India rubber",
+        "leather boots",
+        "wool liners",
+        "wet feet"
+      ]
+    }
+  },
+  {
+    "id": "nail-bed-king",
+    "category": "anatomy",
+    "title": "The nail bed, root, and regrowth after injury",
+    "summary": "Figure 11 shows a magnified transverse nail section and labels the bed and horny layer. King separates thickening from forward growth and compares injuries that detach a nail with damage to the tissue that produces it.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 152,
+        "label": "Figure 11 and nail anatomy"
+      },
+      {
+        "book": "king-1858",
+        "page": 153,
+        "label": "Regrowth, brittleness, and hangnails"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Figure 11 shows a magnified transverse nail section and labels the bed and horny layer. King separates thickening from forward growth and compares injuries that detach a nail with damage to the tissue that produces it.",
+      "aliases": [
+        "nail bed",
+        "fingernail growth",
+        "nail root",
+        "lunula",
+        "nail injury"
+      ]
+    }
+  },
+  {
+    "id": "lamp-glare-king",
+    "category": "anatomy",
+    "title": "Gas lamps, glare, and fine print in King",
+    "summary": "King considers lamp height, reflected light, and the readability of fine type. He mentions engravers, watchmakers, and a clerk working on yellow bills, and calls for more readable printing instead of crowding several volumes into one.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 154,
+        "label": "Lamp position and reflected light"
+      },
+      {
+        "book": "king-1858",
+        "page": 155,
+        "label": "Paper color and the gas-company bills"
+      },
+      {
+        "book": "king-1858",
+        "page": 156,
+        "label": "Small type and line spacing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King considers lamp height, reflected light, and the readability of fine type. He mentions engravers, watchmakers, and a clerk working on yellow bills, and calls for more readable printing instead of crowding several volumes into one.",
+      "aliases": [
+        "gas lamps",
+        "task lighting",
+        "glare",
+        "fine type",
+        "eye strain"
+      ]
+    }
+  },
+  {
+    "id": "barrister-spectacles-king",
+    "category": "anatomy",
+    "title": "Barrister’s spectacles and early near-distance split lenses",
+    "summary": "King describes semicircular reading lenses a wearer could look over for distance, and a divided lens with convex glass below and concave above. The next page discusses concave lenses for myopia and names Spencer and Eaton of Canastota.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 157,
+        "label": "Half-frames and divided lenses"
+      },
+      {
+        "book": "king-1858",
+        "page": 158,
+        "label": "Concave lenses and a period optician"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes semicircular reading lenses a wearer could look over for distance, and a divided lens with convex glass below and concave above. The next page discusses concave lenses for myopia and names Spencer and Eaton of Canastota.",
+      "aliases": [
+        "barrister spectacles",
+        "pulpit spectacles",
+        "split lenses",
+        "myopia",
+        "Spencer and Eaton"
+      ]
+    }
   }
 ]
