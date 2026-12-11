@@ -1722,6 +1722,480 @@
     ]
   },
   {
+    "id": "king-1858-eruptive-fevers",
+    "book": "king-1858",
+    "title": "Scarlet fever, measles, and smallpox",
+    "first": 223,
+    "last": 239,
+    "pages": [
+      {
+        "page": 223,
+        "text": "Closes hectic fever with period symptomatic care; defines eruptive fever and introduces scarlatina."
+      },
+      {
+        "page": 224,
+        "text": "Describes fine red rash, skin shedding, and throat disease without an outward rash."
+      },
+      {
+        "page": 225,
+        "text": "Compares three scarlet fever forms with measles, and notes swelling after apparent recovery."
+      },
+      {
+        "page": 226,
+        "text": "Illustrates urinary tract cells and sets out King's theory of an unidentified specific poison."
+      },
+      {
+        "page": 227,
+        "text": "Discusses severe throat symptoms and historical local care."
+      },
+      {
+        "page": 228,
+        "text": "Records reduced urine, ear discharge, uncertainty about belladonna prevention, and later swelling."
+      },
+      {
+        "page": 229,
+        "text": "Closes scarlatina and describes watery eyes, sneezing, and cough before the measles rash."
+      },
+      {
+        "page": 230,
+        "text": "Discusses epidemics and a presumed contagious agent for measles; contrasts scarlet fever."
+      },
+      {
+        "page": 231,
+        "text": "Considers complications and historical airway care and rejects routine purging."
+      },
+      {
+        "page": 232,
+        "text": "Describes recovery, possible later eye and bowel complaints, and opens smallpox."
+      },
+      {
+        "page": 233,
+        "text": "Recounts King's own illness and describes discrete pustules."
+      },
+      {
+        "page": 234,
+        "text": "Distinguishes confluent pustules, severe illness, and varioloid; calls the underlying cause unknown."
+      },
+      {
+        "page": 235,
+        "text": "Opposes indiscriminate treatment of mild smallpox and discusses period measures for complications."
+      },
+      {
+        "page": 236,
+        "text": "Closes smallpox nursing and opens Jenner's account of cowpox protection."
+      },
+      {
+        "page": 237,
+        "text": "Discusses how long protection lasted and describes the vaccine vesicle."
+      },
+      {
+        "page": 238,
+        "text": "Describes subsequent scab and scar and compares clear, itchy chickenpox vesicles."
+      },
+      {
+        "page": 239,
+        "text": "Describes a postpartum syndrome with millet-sized vesicles and opens the inflammation classification."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "scarlatina-rashless-king",
+        "label": "Scarlet fever without an outward rash",
+        "text": "King describes illness centered on the mouth and throat without an outward rash, particularly during an epidemic. He proposes an unidentified specific cause.",
+        "page": 224
+      },
+      {
+        "topic": "rubeola-crescent-king",
+        "label": "Measles: cough, watery eyes, and rash timing",
+        "text": "King compares the later rash and preceding cough and watery eyes with the earlier rash of scarlet fever. He describes a supposed specific contagious cause, unidentified in the book.",
+        "page": 229
+      },
+      {
+        "topic": "variola-forms-king",
+        "label": "Smallpox with separate or confluent pustules",
+        "text": "King separates individual from merging pustules and recognizes transmissibility while stating that the underlying cause was not known to him.",
+        "page": 233
+      },
+      {
+        "topic": "jenner-cowpox-king",
+        "label": "Jenner and the historical case for cowpox protection",
+        "text": "King reviews Jenner’s account and describes the appearance of the historical vaccination mark and discussion over the durability of protection.",
+        "page": 236
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-inflammation-eyes-throat",
+    "book": "king-1858",
+    "title": "Erysipelas, brain inflammation, and conditions of the eyes and throat",
+    "first": 240,
+    "last": 255,
+    "pages": [
+      {
+        "page": 240,
+        "text": "Distinguishes two types of inflammation and describes spreading redness and swelling in erysipelas."
+      },
+      {
+        "page": 241,
+        "text": "Gives King's humoral explanation and separately discusses his atmospheric theory for epidemics."
+      },
+      {
+        "page": 242,
+        "text": "Distinguishes local burning or itching from ensuing systemic illness."
+      },
+      {
+        "page": 243,
+        "text": "Closes erysipelas and opens King's broad grouping of brain inflammation."
+      },
+      {
+        "page": 244,
+        "text": "Describes altered responsiveness, pupils and convulsions, separating injury from conjectures."
+      },
+      {
+        "page": 245,
+        "text": "Discusses prognosis and period management of severe agitation."
+      },
+      {
+        "page": 246,
+        "text": "Introduces otitis, contrasts persistent ear pain with intermittent neuralgic pain, and mentions foreign bodies."
+      },
+      {
+        "page": 247,
+        "text": "Compares redness, discharge, pain and vessel patterns of two historical ophthalmia types."
+      },
+      {
+        "page": 248,
+        "text": "Emphasizes checking for a foreign body and differentiates active and lingering inflammation."
+      },
+      {
+        "page": 249,
+        "text": "Names persistent eyelid trouble and describes increasing discharge in purulent ophthalmia."
+      },
+      {
+        "page": 250,
+        "text": "Compares ophthalmia signs, discusses uncertain contagion, and notes clouded cornea as ominous."
+      },
+      {
+        "page": 251,
+        "text": "Describes infants’ swollen, stuck eyelids and discharge with possible vision loss; introduces iritis."
+      },
+      {
+        "page": 252,
+        "text": "Describes iris color change, pupil contraction and possible adhesions."
+      },
+      {
+        "page": 253,
+        "text": "Introduces tonsillar swelling, painful swallowing, altered voice, and sometimes airway obstruction."
+      },
+      {
+        "page": 254,
+        "text": "Discusses how swallowing difficulty changed the period treatment choices."
+      },
+      {
+        "page": 255,
+        "text": "Discusses abscess, chronic tonsil symptoms, and a distinction from pharyngeal soreness."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "erysipelas-st-anthony-king",
+        "label": "Erysipelas and expanding redness",
+        "text": "King describes spreading red, swollen skin and then introduces both a humoral explanation and a theory about epidemics. Neither established the cause.",
+        "page": 240
+      },
+      {
+        "topic": "purulent-ophthalmia-king",
+        "label": "Purulent ophthalmia versus catarrhal ophthalmia",
+        "text": "King compares discharge, swelling, and clouding of the cornea and records uncertainty about how some forms spread.",
+        "page": 249
+      },
+      {
+        "topic": "iritis-color-king",
+        "label": "Iritis, changing iris color, and a contracted pupil",
+        "text": "King describes discoloration, contraction of the pupil, and reduced vision, and discusses proposed associations including rheumatism.",
+        "page": 251
+      },
+      {
+        "topic": "quinsy-tonsils-king",
+        "label": "Quinsy and difficulty swallowing",
+        "text": "King describes painful swallowing and altered voice alongside tonsillar swelling. He lists several suspected irritants and notes that swelling could obstruct breathing.",
+        "page": 253
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-mouth-airway",
+    "book": "king-1858",
+    "title": "Thrush, mumps, croup, and bronchitis",
+    "first": 256,
+    "last": 272,
+    "pages": [
+      {
+        "page": 256,
+        "text": "Introduces follicular mouth inflammation, excess saliva, and suspected contributors."
+      },
+      {
+        "page": 257,
+        "text": "Describes ulcerating thrush and possible associations with feeding and other illness."
+      },
+      {
+        "page": 258,
+        "text": "Distinguishes curd-like white thrush from ulcerating disease."
+      },
+      {
+        "page": 259,
+        "text": "Describes ulcers, gray membranes, and trouble feeding; introduces gangrenous disease."
+      },
+      {
+        "page": 260,
+        "text": "Describes spreading tissue injury and contrasts King's mercury theory with explanations by other doctors."
+      },
+      {
+        "page": 261,
+        "text": "Closes the account and introduces mumps with stiffness, gland swelling, and apparent contagion."
+      },
+      {
+        "page": 262,
+        "text": "Discusses distant swelling in mumps and introduces laryngitis and altered voice."
+      },
+      {
+        "page": 263,
+        "text": "Distinguishes laryngitis from croup and notes vocal strain and irritants."
+      },
+      {
+        "page": 264,
+        "text": "Introduces chronic laryngitis in occupations involving sustained speaking."
+      },
+      {
+        "page": 265,
+        "text": "Discusses prolonged hoarseness after acute illness or among those exposed to dust or vocal strain."
+      },
+      {
+        "page": 266,
+        "text": "Closes chronic laryngitis and introduces early catarrhal croup."
+      },
+      {
+        "page": 267,
+        "text": "Describes metallic cough, noisy breathing, nighttime attacks, and reported false membrane."
+      },
+      {
+        "page": 268,
+        "text": "Distinguishes inflammatory and spasmodic croup from glottic spasm and discusses supposed triggers."
+      },
+      {
+        "page": 269,
+        "text": "Describes changing symptoms and period stage-dependent management."
+      },
+      {
+        "page": 270,
+        "text": "Concludes croup and differentiates acute and chronic bronchitis."
+      },
+      {
+        "page": 271,
+        "text": "Describes cough and difficult breathing and mentions inhaled irritants and influenza."
+      },
+      {
+        "page": 272,
+        "text": "Closes acute bronchitis, then opens the chronic form."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "thrush-muguet-king",
+        "label": "White thrush and ulcerating mouth disease",
+        "text": "King contrasts curd-like patches with ulcerating disease and discusses feeding, pre-existing illness, and suspected transmission in some cases.",
+        "page": 256
+      },
+      {
+        "topic": "cancrum-oris-king",
+        "label": "Cancrum oris and disputed explanations",
+        "text": "King associates some cases he saw with prior mercury treatment. Other writers he mentions proposed crowding, poor food, or a preceding illness.",
+        "page": 259
+      },
+      {
+        "topic": "croup-glottis-king",
+        "label": "Croup, metallic cough, and glottic spasm",
+        "text": "King distinguishes forms of croup from glottic spasm, describing secretions and noisy breathing and naming environmental triggers he suspected.",
+        "page": 266
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-respiratory-differential",
+    "book": "king-1858",
+    "title": "Chronic bronchitis, pneumonia, and pleurisy",
+    "first": 273,
+    "last": 286,
+    "pages": [
+      {
+        "page": 273,
+        "text": "Compares chronic bronchitis and consumption and names preceding childhood disease and occupational dust."
+      },
+      {
+        "page": 274,
+        "text": "Closes bronchitis; defines catarrh by location in the mucous membrane."
+      },
+      {
+        "page": 275,
+        "text": "Distinguishes epidemic influenza and childhood snuffles, and names proposed influences."
+      },
+      {
+        "page": 276,
+        "text": "Describes period care and feeding difficulties with nasal obstruction."
+      },
+      {
+        "page": 277,
+        "text": "Closes influenza and opens chronic coryza, discussing drainage, cough and hearing changes."
+      },
+      {
+        "page": 278,
+        "text": "Introduces lung fever affecting lung tissue and notes overlap with bronchial illness in children."
+      },
+      {
+        "page": 279,
+        "text": "Discusses proposed triggers, listening and percussion, and possible complications of pneumonia."
+      },
+      {
+        "page": 280,
+        "text": "Describes period diet and management during episodes and remissions."
+      },
+      {
+        "page": 281,
+        "text": "Finishes pneumonia discussion and introduces cold plague."
+      },
+      {
+        "page": 282,
+        "text": "Describes difficult breathing and later stupor; records uncertainty over epidemic influence."
+      },
+      {
+        "page": 283,
+        "text": "Closes cold plague and distinguishes pleurisy by breathing-linked pain."
+      },
+      {
+        "page": 284,
+        "text": "Differentiates pleurisy from muscular pleurodynia and discusses likely outcomes."
+      },
+      {
+        "page": 285,
+        "text": "Describes chronic pleurisy with little fever and possible fluid-related enlargement."
+      },
+      {
+        "page": 286,
+        "text": "Closes pleurisy and opens inflammation of heart structures."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "chronic-coryza-king",
+        "label": "Chronic coryza and long-lasting nasal drainage",
+        "text": "King describes persistent drainage and cough, sometimes with reduced hearing, and says the condition could follow recurring colds or certain eruptive illnesses.",
+        "page": 277
+      },
+      {
+        "topic": "typhoid-pneumonia-king",
+        "label": "Typhoid pneumonia, or cold plague",
+        "text": "King reports difficulty breathing followed by stupor and records possible epidemic or environmental causes rather than a demonstrated explanation.",
+        "page": 281
+      },
+      {
+        "topic": "pleurodynia-king",
+        "label": "Pleurisy versus muscular pleurodynia",
+        "text": "King distinguishes pain of the intercostal muscles from his description of pleural inflammation by the breathing pattern and accompanying cough or fever.",
+        "page": 283
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-dropsy",
+    "book": "king-1858",
+    "title": "Gout, hydrocephalus, and different forms of dropsy",
+    "first": 338,
+    "last": 351,
+    "pages": [
+      {
+        "page": 338,
+        "text": "Continues gout and contrasts local cooling with historical medicines and a uric-acid explanation."
+      },
+      {
+        "page": 339,
+        "text": "Defines dropsy in terms of fluid movement and opens acute childhood hydrocephalus."
+      },
+      {
+        "page": 340,
+        "text": "Describes successive stages and a false impression of improvement."
+      },
+      {
+        "page": 341,
+        "text": "Names suspected familial and other influences, admits unexplained cases, and compares another childhood fever."
+      },
+      {
+        "page": 342,
+        "text": "Describes period treatment and doubts that some apparent recoveries followed true effusion."
+      },
+      {
+        "page": 343,
+        "text": "Discusses chronic head enlargement and uncertain causes."
+      },
+      {
+        "page": 344,
+        "text": "Records adverse historical outcomes and opens the account of pleural fluid."
+      },
+      {
+        "page": 345,
+        "text": "Describes breathlessness when lying flat and positional dullness on percussion."
+      },
+      {
+        "page": 346,
+        "text": "Discusses difficulty distinguishing fluid around the heart and historical treatments for fluid."
+      },
+      {
+        "page": 347,
+        "text": "Distinguishes widespread abdominal fluid from localized swelling."
+      },
+      {
+        "page": 348,
+        "text": "Compares abdominal fluid with pregnancy or uterine swelling, and names organ and peritoneal causes."
+      },
+      {
+        "page": 349,
+        "text": "Describes pitting swelling and discusses venous pressure and organ disorders."
+      },
+      {
+        "page": 350,
+        "text": "Connects period treatment with the suspected cause, including Bright's disease."
+      },
+      {
+        "page": 351,
+        "text": "Describes slowly enlarging hydrocele, distinguishes it from hernia, and notes some childhood resolution."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "ascites-king",
+        "label": "Ascites and abdominal fluid",
+        "text": "King describes tense, even swelling with fluctuation. He contrasts it with localized swelling and names liver, heart, and peritoneal disorders as possible contributors.",
+        "page": 347
+      },
+      {
+        "topic": "pitting-dropsy-king",
+        "label": "Pitting dropsy at the ankles",
+        "text": "King notes a depression that remains after pressure, often at the ankles first, and describes the finding as a sign that could accompany several disorders.",
+        "page": 349
+      },
+      {
+        "topic": "hydrothorax-king",
+        "label": "Hydrothorax and shifting dullness on percussion",
+        "text": "King associates fluid in the chest with breathlessness when recumbent and discusses pleural inflammation or impaired circulation as explanations for some cases.",
+        "page": 345
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",
@@ -2132,5 +2606,405 @@
         "text": "Closes hematuria with cases associated with stones, cases of uncertain origin, and obstruction by clots. The bottom of the page opens a new section, constitutional diseases, and introduces cancer."
       }
     ]
+  },
+  {
+    "id": "king-1858-cancer-scrofula-consumption",
+    "book": "king-1858",
+    "title": "Cancer, scrofula, consumption, and joint disease",
+    "first": 467,
+    "last": 487,
+    "pages": [
+      {
+        "page": 467,
+        "text": "Contrasts tumor and ulcer descriptions and identifies nonmalignant look-alikes."
+      },
+      {
+        "page": 468,
+        "text": "Quotes observations on cancer cell nuclei and varied shapes."
+      },
+      {
+        "page": 469,
+        "text": "Differentiates hard and soft tumors, notes uncertain causes, and cautions against unreliable cure reports."
+      },
+      {
+        "page": 470,
+        "text": "Explains why disappearance of a lesion cannot prove that a correctly diagnosed cancer was cured."
+      },
+      {
+        "page": 471,
+        "text": "Surveys historical caustics and records King's objection to some toxic ingredients."
+      },
+      {
+        "page": 472,
+        "text": "Introduces scrofula as a broad diagnosis and describes recurring neck swellings and draining ulcers."
+      },
+      {
+        "page": 473,
+        "text": "Reports proposed inherited and environmental influences without determining a cause."
+      },
+      {
+        "page": 474,
+        "text": "Distinguishes local from constitutional approaches to swellings, abscesses and ulcers."
+      },
+      {
+        "page": 475,
+        "text": "Discusses food, activity and air; begins a detailed follow-up case."
+      },
+      {
+        "page": 476,
+        "text": "Opens consumption and closes the preceding case report, including ongoing impairment."
+      },
+      {
+        "page": 477,
+        "text": "Describes early and intermediate symptoms and cautions that bleeding alone does not establish diagnosis."
+      },
+      {
+        "page": 478,
+        "text": "Discusses advancing symptoms, auscultation and tubercles, separately from explanations for susceptibility."
+      },
+      {
+        "page": 479,
+        "text": "Distinguishes similar signs without tubercles and argues against a weakening diet."
+      },
+      {
+        "page": 480,
+        "text": "Discusses posture and movement; cautions against relocating people with advanced disease."
+      },
+      {
+        "page": 481,
+        "text": "Reviews historical inhalation and cough treatment."
+      },
+      {
+        "page": 482,
+        "text": "Discusses sweats, diarrhea and bleeding, including uncertainty about durable improvement."
+      },
+      {
+        "page": 483,
+        "text": "Raises concern about adulterated cod-liver oil and records harm from late use of electromagnetism."
+      },
+      {
+        "page": 484,
+        "text": "Argues for movement in childhood education."
+      },
+      {
+        "page": 485,
+        "text": "Describes wasting in tabes mesenterica and opens the white-swelling account."
+      },
+      {
+        "page": 486,
+        "text": "Follows knee swelling into chronic tissue changes and distinguishes local and general treatment."
+      },
+      {
+        "page": 487,
+        "text": "Compares hip disease with knee disease, then discusses deficient mineral deposition in rickets."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "cancer-microscopy-king",
+        "label": "What King could and could not tell from cancer microscopy",
+        "text": "King discusses tumor cells and nonmalignant look-alikes and questions some reported cures because the original diagnosis was uncertain.",
+        "page": 467
+      },
+      {
+        "topic": "scrofula-neck-glands-king",
+        "label": "Scrofula and recurring swellings of the neck",
+        "text": "King describes persistent swellings and slow-healing draining ulcers under the historical term scrofula. He records inherited and environmental theories without establishing a cause.",
+        "page": 472
+      },
+      {
+        "topic": "consumption-three-stages-king",
+        "label": "The three stages King described for consumption",
+        "text": "King compares cough, bleeding and other respiratory symptoms across stages. He considers tubercles alongside proposed predispositions and cautions that bleeding alone does not establish diagnosis.",
+        "page": 477
+      },
+      {
+        "topic": "white-swelling-knee-king",
+        "label": "White swelling of the knee",
+        "text": "King follows persistent swelling through pain, stiffness, and sometimes draining sores. He places it under historical scrofula, a broader label than a single present-day diagnosis.",
+        "page": 485
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-infants-surgical",
+    "book": "king-1858",
+    "title": "Infant observations, wounds, and fractures",
+    "first": 554,
+    "last": 575,
+    "pages": [
+      {
+        "page": 554,
+        "text": "Discusses skin chafing, damp infant clothes, and historical feeding preferences."
+      },
+      {
+        "page": 555,
+        "text": "Describes infant hygiene and crawling and objects to sedating a restless infant instead of checking causes."
+      },
+      {
+        "page": 556,
+        "text": "Distinguishes changes in face, posture, breathing and cries, and names differing explanations."
+      },
+      {
+        "page": 557,
+        "text": "Contrasts red and yellow gum and describes changes in breathing and stool."
+      },
+      {
+        "page": 558,
+        "text": "Discusses the navel, bulges with straining, and transient breast swelling."
+      },
+      {
+        "page": 559,
+        "text": "Defines gangrene, sphacelus and dry mortification and names injuries and other associated conditions."
+      },
+      {
+        "page": 560,
+        "text": "Describes a boundary between dead and living tissue and classifies wounds."
+      },
+      {
+        "page": 561,
+        "text": "Distinguishes arterial and venous bleeding and reserves some procedures for a surgeon."
+      },
+      {
+        "page": 562,
+        "text": "Contrasts torn, bruised and punctured wounds and notes hidden injury and delayed bleeding."
+      },
+      {
+        "page": 563,
+        "text": "Discusses retained material, bites and stings, and disagreement about historical antidotes."
+      },
+      {
+        "page": 564,
+        "text": "Closes bites and opens fractures, including an illustrated evacuation hurdle."
+      },
+      {
+        "page": 565,
+        "text": "Describes displacement and shortening, with period approaches to fracture stability."
+      },
+      {
+        "page": 566,
+        "text": "Discusses recovery and introduces depressed nasal fractures."
+      },
+      {
+        "page": 567,
+        "text": "Describes jaw pain with motion and uneven teeth and shows a historical figure."
+      },
+      {
+        "page": 568,
+        "text": "Continues jaw care and opens collarbone fracture, showing its usual site."
+      },
+      {
+        "page": 569,
+        "text": "Finishes collarbone and compares fracture sites in the shoulder blade."
+      },
+      {
+        "page": 570,
+        "text": "Finishes the shoulder blade and opens upper arm fractures."
+      },
+      {
+        "page": 571,
+        "text": "Distinguishes the olecranon and forearm bones."
+      },
+      {
+        "page": 572,
+        "text": "Shows forearm fracture illustrations and explains why an intact second bone can conceal displacement."
+      },
+      {
+        "page": 573,
+        "text": "Moves from wrist, hand and fingers to difficult breathing after rib fracture."
+      },
+      {
+        "page": 574,
+        "text": "Links air beneath the skin with puncture of lung tissue, and introduces sternum and femur fractures."
+      },
+      {
+        "page": 575,
+        "text": "Illustrates historical femoral support and distinguishes neck from shaft fractures."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "gangrene-demarcation-king",
+        "label": "Gangrene and the line of demarcation",
+        "text": "King lists burns, cold, injury, compression, and several illnesses among possible antecedents of tissue death, then describes the line between dead and living tissue.",
+        "page": 559
+      },
+      {
+        "topic": "rib-fracture-air-king",
+        "label": "Rib injury and air beneath the skin",
+        "text": "King links difficult breathing and air beneath the skin to some cases in which a fractured rib punctured the lung.",
+        "page": 573
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-materia-cleavers-goldenseal",
+    "book": "king-1858",
+    "title": "Materia medica from cleavers to golden seal",
+    "first": 651,
+    "last": 663,
+    "pages": [
+      {
+        "page": 651,
+        "text": "Closes cinnamon, describes citric acid, cleavers and cloves, and introduces cochineal."
+      },
+      {
+        "page": 652,
+        "text": "Notes carmine, cod-liver oil adulteration, colchicum hazards, collodion and the distinction between kinds of colombo."
+      },
+      {
+        "page": 653,
+        "text": "Closes comfrey, distinguishes silkweed latex from the root, and discusses copper compounds and cotton root bark."
+      },
+      {
+        "page": 654,
+        "text": "Discusses cotton lint as a wound covering and records Crawley root, creosote, croton oil and cubebs."
+      },
+      {
+        "page": 655,
+        "text": "Closes cubebs and introduces dandelion, cumulative hazards attributed to foxglove, and dogwood bark."
+      },
+      {
+        "page": 656,
+        "text": "Distinguishes dwarf elder preparations, egg contents, elder parts and the hazards of squirting cucumber extract."
+      },
+      {
+        "page": 657,
+        "text": "Discusses elecampane, warns that reported effects of electromagnetism could be temporary, and begins ergot."
+      },
+      {
+        "page": 658,
+        "text": "Reviews ergot hazards, then ether, chloroform, false bittersweet, feverfew, figwort and fireweed."
+      },
+      {
+        "page": 659,
+        "text": "Distinguishes fireweed oil, mentions hazardous historical counter-irritation, and begins flax."
+      },
+      {
+        "page": 660,
+        "text": "Closes flax and discusses frostweed, gallic acid, insect-related oak galls, and gamboge."
+      },
+      {
+        "page": 661,
+        "text": "Closes gamboge, gives historical garlic accounts, and distinguishes European yellow gentian from American gentians."
+      },
+      {
+        "page": 662,
+        "text": "Distinguishes wild geranium and geraniin, then discusses ginger, ginseng, and glycerin."
+      },
+      {
+        "page": 663,
+        "text": "Describes glycerin, a corrosive gold salt, and golden seal rootstock and hydrastin."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "digitalis-cumulative-effects-king",
+        "label": "King’s warning about the cumulative effects of foxglove",
+        "text": "King notes the possibility that the effects of foxglove could accumulate and describes serious risks. This card records the warning without dosing instructions.",
+        "page": 655
+      },
+      {
+        "topic": "galls-insect-origin-king",
+        "label": "Oak galls and gallic acid",
+        "text": "King describes oak galls as growths associated with insects and discusses gallic acid under nineteenth-century pharmacy.",
+        "page": 660
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
+  },
+  {
+    "id": "king-1858-glossary-index",
+    "book": "king-1858",
+    "title": "King’s medical glossary and original index",
+    "first": 790,
+    "last": 806,
+    "pages": [
+      {
+        "page": 790,
+        "text": "Opens the glossary with anatomy and terms including confluent and crisis."
+      },
+      {
+        "page": 791,
+        "text": "Defines epidemic and endemic, exhibition as administering medicine, and malaria in period terminology."
+      },
+      {
+        "page": 792,
+        "text": "Includes pulse vocabulary and distinguishes paroxysm from remission."
+      },
+      {
+        "page": 793,
+        "text": "Ends the glossary and differentiates ureter from urethra."
+      },
+      {
+        "page": 794,
+        "text": "Opens the index and maps synonymous disease names to common locations."
+      },
+      {
+        "page": 795,
+        "text": "Indexes Bright's disease and groups anatomical terms, foods, baths and medicines."
+      },
+      {
+        "page": 796,
+        "text": "Links painters’ colic with colica pictonum and indexes chronic inflammations."
+      },
+      {
+        "page": 797,
+        "text": "Indexes constipation at the introductory and later disease pages and separates diarrhea headings."
+      },
+      {
+        "page": 798,
+        "text": "Indexes dropsy types, injuries, eye and ear bathing, and preparations."
+      },
+      {
+        "page": 799,
+        "text": "Groups gout, gastric disorders, hepatitis, hernias and infant care."
+      },
+      {
+        "page": 800,
+        "text": "Indexes infant signs, organ-specific inflammations, mineral preparations and joint injuries."
+      },
+      {
+        "page": 801,
+        "text": "Cross-references menstruation and menopause terms and indexes preparations."
+      },
+      {
+        "page": 802,
+        "text": "Indexes ointments, pepper names, pleurisy, peritonitis and plasters."
+      },
+      {
+        "page": 803,
+        "text": "Lists powders, poultices, pregnancy-related conditions and urinary entries."
+      },
+      {
+        "page": 804,
+        "text": "Combines synonym references and wound entries with indented headings for preparations."
+      },
+      {
+        "page": 805,
+        "text": "Indexes tinctures, mineral preparations, and distinct typhus and typhoid entries."
+      },
+      {
+        "page": 806,
+        "text": "Closes with worms, wound types, white-prefixed names and the printed FINIS."
+      }
+    ],
+    "threads": [
+      {
+        "topic": "pulse-vocabulary-king",
+        "label": "Bounding, small, and wiry pulses in King’s glossary",
+        "text": "King defines the terms he uses for pulse character and distinguishes a paroxysm from a remission. The glossary helps readers interpret his earlier fever descriptions.",
+        "page": 792
+      },
+      {
+        "topic": "ureter-urethra-king",
+        "label": "Ureter and urethra in the original glossary",
+        "text": "King finishes the glossary by distinguishing the tubes carrying urine from the kidneys to the bladder from the passage leading out of the bladder.",
+        "page": 793
+      }
+    ],
+    "method": "Sequential reading notes for the listed digital pages, with links into King’s 1858 text. Author explanations are distinguished from symptoms and historical care."
   }
 ]

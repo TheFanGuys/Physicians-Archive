@@ -16866,5 +16866,765 @@
         "typhoid skin"
       ]
     }
+  },
+  {
+    "id": "scarlatina-rashless-king",
+    "title": "Scarlet fever without an outward rash",
+    "category": "conditions",
+    "summary": "King describes illness centered on the mouth and throat without an outward rash, particularly during an epidemic. He proposes an unidentified specific cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 224,
+        "label": "King's original text, digital page 224"
+      },
+      {
+        "book": "king-1858",
+        "page": 226,
+        "label": "King's original text, digital page 226"
+      },
+      {
+        "book": "king-1858",
+        "page": 227,
+        "label": "King's original text, digital page 227"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes illness centered on the mouth and throat without an outward rash, particularly during an epidemic. He proposes an unidentified specific cause.",
+      "aliases": [
+        "scarlet fever without an outward rash"
+      ]
+    }
+  },
+  {
+    "id": "rubeola-crescent-king",
+    "title": "Measles: cough, watery eyes, and rash timing",
+    "category": "conditions",
+    "summary": "King compares the later rash and preceding cough and watery eyes with the earlier rash of scarlet fever. He describes a supposed specific contagious cause, unidentified in the book.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 229,
+        "label": "King's original text, digital page 229"
+      },
+      {
+        "book": "king-1858",
+        "page": 230,
+        "label": "King's original text, digital page 230"
+      },
+      {
+        "book": "king-1858",
+        "page": 231,
+        "label": "King's original text, digital page 231"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares the later rash and preceding cough and watery eyes with the earlier rash of scarlet fever. He describes a supposed specific contagious cause, unidentified in the book.",
+      "aliases": [
+        "measles",
+        " cough",
+        " watery eyes",
+        " and rash timing"
+      ]
+    }
+  },
+  {
+    "id": "variola-forms-king",
+    "title": "Smallpox with separate or confluent pustules",
+    "category": "conditions",
+    "summary": "King separates individual from merging pustules and recognizes transmissibility while stating that the underlying cause was not known to him.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 233,
+        "label": "King's original text, digital page 233"
+      },
+      {
+        "book": "king-1858",
+        "page": 234,
+        "label": "King's original text, digital page 234"
+      },
+      {
+        "book": "king-1858",
+        "page": 235,
+        "label": "King's original text, digital page 235"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King separates individual from merging pustules and recognizes transmissibility while stating that the underlying cause was not known to him.",
+      "aliases": [
+        "smallpox with separate or confluent pustules"
+      ]
+    }
+  },
+  {
+    "id": "jenner-cowpox-king",
+    "title": "Jenner and the historical case for cowpox protection",
+    "category": "physicians",
+    "summary": "King reviews Jenner’s account and describes the appearance of the historical vaccination mark and discussion over the durability of protection.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 236,
+        "label": "King's original text, digital page 236"
+      },
+      {
+        "book": "king-1858",
+        "page": 237,
+        "label": "King's original text, digital page 237"
+      },
+      {
+        "book": "king-1858",
+        "page": 238,
+        "label": "King's original text, digital page 238"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King reviews Jenner’s account and describes the appearance of the historical vaccination mark and discussion over the durability of protection.",
+      "aliases": [
+        "jenner and the historical case for cowpox protection"
+      ]
+    }
+  },
+  {
+    "id": "erysipelas-st-anthony-king",
+    "title": "Erysipelas and expanding redness",
+    "category": "conditions",
+    "summary": "King describes spreading red, swollen skin and then introduces both a humoral explanation and a theory about epidemics. Neither established the cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 240,
+        "label": "King's original text, digital page 240"
+      },
+      {
+        "book": "king-1858",
+        "page": 241,
+        "label": "King's original text, digital page 241"
+      },
+      {
+        "book": "king-1858",
+        "page": 242,
+        "label": "King's original text, digital page 242"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes spreading red, swollen skin and then introduces both a humoral explanation and a theory about epidemics. Neither established the cause.",
+      "aliases": [
+        "erysipelas and expanding redness"
+      ]
+    }
+  },
+  {
+    "id": "purulent-ophthalmia-king",
+    "title": "Purulent ophthalmia versus catarrhal ophthalmia",
+    "category": "conditions",
+    "summary": "King compares discharge, swelling, and clouding of the cornea and records uncertainty about how some forms spread.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 249,
+        "label": "King's original text, digital page 249"
+      },
+      {
+        "book": "king-1858",
+        "page": 250,
+        "label": "King's original text, digital page 250"
+      },
+      {
+        "book": "king-1858",
+        "page": 251,
+        "label": "King's original text, digital page 251"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares discharge, swelling, and clouding of the cornea and records uncertainty about how some forms spread.",
+      "aliases": [
+        "purulent ophthalmia versus catarrhal ophthalmia"
+      ]
+    }
+  },
+  {
+    "id": "iritis-color-king",
+    "title": "Iritis, changing iris color, and a contracted pupil",
+    "category": "conditions",
+    "summary": "King describes discoloration, contraction of the pupil, and reduced vision, and discusses proposed associations including rheumatism.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 251,
+        "label": "King's original text, digital page 251"
+      },
+      {
+        "book": "king-1858",
+        "page": 252,
+        "label": "King's original text, digital page 252"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes discoloration, contraction of the pupil, and reduced vision, and discusses proposed associations including rheumatism.",
+      "aliases": [
+        "iritis",
+        " changing iris color",
+        " and a contracted pupil"
+      ]
+    }
+  },
+  {
+    "id": "quinsy-tonsils-king",
+    "title": "Quinsy and difficulty swallowing",
+    "category": "conditions",
+    "summary": "King describes painful swallowing and altered voice alongside tonsillar swelling. He lists several suspected irritants and notes that swelling could obstruct breathing.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 253,
+        "label": "King's original text, digital page 253"
+      },
+      {
+        "book": "king-1858",
+        "page": 254,
+        "label": "King's original text, digital page 254"
+      },
+      {
+        "book": "king-1858",
+        "page": 255,
+        "label": "King's original text, digital page 255"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes painful swallowing and altered voice alongside tonsillar swelling. He lists several suspected irritants and notes that swelling could obstruct breathing.",
+      "aliases": [
+        "quinsy and difficulty swallowing"
+      ]
+    }
+  },
+  {
+    "id": "thrush-muguet-king",
+    "title": "White thrush and ulcerating mouth disease",
+    "category": "conditions",
+    "summary": "King contrasts curd-like patches with ulcerating disease and discusses feeding, pre-existing illness, and suspected transmission in some cases.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 256,
+        "label": "King's original text, digital page 256"
+      },
+      {
+        "book": "king-1858",
+        "page": 257,
+        "label": "King's original text, digital page 257"
+      },
+      {
+        "book": "king-1858",
+        "page": 258,
+        "label": "King's original text, digital page 258"
+      },
+      {
+        "book": "king-1858",
+        "page": 259,
+        "label": "King's original text, digital page 259"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King contrasts curd-like patches with ulcerating disease and discusses feeding, pre-existing illness, and suspected transmission in some cases.",
+      "aliases": [
+        "white thrush and ulcerating mouth disease"
+      ]
+    }
+  },
+  {
+    "id": "cancrum-oris-king",
+    "title": "Cancrum oris and disputed explanations",
+    "category": "conditions",
+    "summary": "King associates some cases he saw with prior mercury treatment. Other writers he mentions proposed crowding, poor food, or a preceding illness.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 259,
+        "label": "King's original text, digital page 259"
+      },
+      {
+        "book": "king-1858",
+        "page": 260,
+        "label": "King's original text, digital page 260"
+      },
+      {
+        "book": "king-1858",
+        "page": 261,
+        "label": "King's original text, digital page 261"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King associates some cases he saw with prior mercury treatment. Other writers he mentions proposed crowding, poor food, or a preceding illness.",
+      "aliases": [
+        "cancrum oris and disputed explanations"
+      ]
+    }
+  },
+  {
+    "id": "croup-glottis-king",
+    "title": "Croup, metallic cough, and glottic spasm",
+    "category": "conditions",
+    "summary": "King distinguishes forms of croup from glottic spasm, describing secretions and noisy breathing and naming environmental triggers he suspected.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 266,
+        "label": "King's original text, digital page 266"
+      },
+      {
+        "book": "king-1858",
+        "page": 267,
+        "label": "King's original text, digital page 267"
+      },
+      {
+        "book": "king-1858",
+        "page": 268,
+        "label": "King's original text, digital page 268"
+      },
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "King's original text, digital page 270"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes forms of croup from glottic spasm, describing secretions and noisy breathing and naming environmental triggers he suspected.",
+      "aliases": [
+        "croup",
+        " metallic cough",
+        " and glottic spasm"
+      ]
+    }
+  },
+  {
+    "id": "chronic-coryza-king",
+    "title": "Chronic coryza and long-lasting nasal drainage",
+    "category": "conditions",
+    "summary": "King describes persistent drainage and cough, sometimes with reduced hearing, and says the condition could follow recurring colds or certain eruptive illnesses.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 277,
+        "label": "King's original text, digital page 277"
+      },
+      {
+        "book": "king-1858",
+        "page": 278,
+        "label": "King's original text, digital page 278"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes persistent drainage and cough, sometimes with reduced hearing, and says the condition could follow recurring colds or certain eruptive illnesses.",
+      "aliases": [
+        "chronic coryza and long-lasting nasal drainage"
+      ]
+    }
+  },
+  {
+    "id": "typhoid-pneumonia-king",
+    "title": "Typhoid pneumonia, or cold plague",
+    "category": "conditions",
+    "summary": "King reports difficulty breathing followed by stupor and records possible epidemic or environmental causes rather than a demonstrated explanation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 281,
+        "label": "King's original text, digital page 281"
+      },
+      {
+        "book": "king-1858",
+        "page": 282,
+        "label": "King's original text, digital page 282"
+      },
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "King's original text, digital page 283"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King reports difficulty breathing followed by stupor and records possible epidemic or environmental causes rather than a demonstrated explanation.",
+      "aliases": [
+        "typhoid pneumonia",
+        " or cold plague"
+      ]
+    }
+  },
+  {
+    "id": "pleurodynia-king",
+    "title": "Pleurisy versus muscular pleurodynia",
+    "category": "conditions",
+    "summary": "King distinguishes pain of the intercostal muscles from his description of pleural inflammation by the breathing pattern and accompanying cough or fever.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "King's original text, digital page 283"
+      },
+      {
+        "book": "king-1858",
+        "page": 284,
+        "label": "King's original text, digital page 284"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes pain of the intercostal muscles from his description of pleural inflammation by the breathing pattern and accompanying cough or fever.",
+      "aliases": [
+        "pleurisy versus muscular pleurodynia"
+      ]
+    }
+  },
+  {
+    "id": "ascites-king",
+    "title": "Ascites and abdominal fluid",
+    "category": "conditions",
+    "summary": "King describes tense, even swelling with fluctuation. He contrasts it with localized swelling and names liver, heart, and peritoneal disorders as possible contributors.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 347,
+        "label": "King's original text, digital page 347"
+      },
+      {
+        "book": "king-1858",
+        "page": 348,
+        "label": "King's original text, digital page 348"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes tense, even swelling with fluctuation. He contrasts it with localized swelling and names liver, heart, and peritoneal disorders as possible contributors.",
+      "aliases": [
+        "ascites and abdominal fluid"
+      ]
+    }
+  },
+  {
+    "id": "pitting-dropsy-king",
+    "title": "Pitting dropsy at the ankles",
+    "category": "conditions",
+    "summary": "King notes a depression that remains after pressure, often at the ankles first, and describes the finding as a sign that could accompany several disorders.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 349,
+        "label": "King's original text, digital page 349"
+      },
+      {
+        "book": "king-1858",
+        "page": 350,
+        "label": "King's original text, digital page 350"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King notes a depression that remains after pressure, often at the ankles first, and describes the finding as a sign that could accompany several disorders.",
+      "aliases": [
+        "pitting dropsy at the ankles"
+      ]
+    }
+  },
+  {
+    "id": "hydrothorax-king",
+    "title": "Hydrothorax and shifting dullness on percussion",
+    "category": "conditions",
+    "summary": "King associates fluid in the chest with breathlessness when recumbent and discusses pleural inflammation or impaired circulation as explanations for some cases.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 345,
+        "label": "King's original text, digital page 345"
+      },
+      {
+        "book": "king-1858",
+        "page": 346,
+        "label": "King's original text, digital page 346"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King associates fluid in the chest with breathlessness when recumbent and discusses pleural inflammation or impaired circulation as explanations for some cases.",
+      "aliases": [
+        "hydrothorax and shifting dullness on percussion"
+      ]
+    }
+  },
+  {
+    "id": "cancer-microscopy-king",
+    "title": "What King could and could not tell from cancer microscopy",
+    "category": "physicians",
+    "summary": "King discusses tumor cells and nonmalignant look-alikes and questions some reported cures because the original diagnosis was uncertain.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 467,
+        "label": "King's original text, digital page 467"
+      },
+      {
+        "book": "king-1858",
+        "page": 468,
+        "label": "King's original text, digital page 468"
+      },
+      {
+        "book": "king-1858",
+        "page": 469,
+        "label": "King's original text, digital page 469"
+      },
+      {
+        "book": "king-1858",
+        "page": 470,
+        "label": "King's original text, digital page 470"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King discusses tumor cells and nonmalignant look-alikes and questions some reported cures because the original diagnosis was uncertain.",
+      "aliases": [
+        "what king could and could not tell from cancer microscopy"
+      ]
+    }
+  },
+  {
+    "id": "scrofula-neck-glands-king",
+    "title": "Scrofula and recurring swellings of the neck",
+    "category": "conditions",
+    "summary": "King describes persistent swellings and slow-healing draining ulcers under the historical term scrofula. He records inherited and environmental theories without establishing a cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 472,
+        "label": "King's original text, digital page 472"
+      },
+      {
+        "book": "king-1858",
+        "page": 473,
+        "label": "King's original text, digital page 473"
+      },
+      {
+        "book": "king-1858",
+        "page": 474,
+        "label": "King's original text, digital page 474"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes persistent swellings and slow-healing draining ulcers under the historical term scrofula. He records inherited and environmental theories without establishing a cause.",
+      "aliases": [
+        "scrofula and recurring swellings of the neck"
+      ]
+    }
+  },
+  {
+    "id": "consumption-three-stages-king",
+    "title": "The three stages King described for consumption",
+    "category": "conditions",
+    "summary": "King compares cough, bleeding and other respiratory symptoms across stages. He considers tubercles alongside proposed predispositions and cautions that bleeding alone does not establish diagnosis.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 477,
+        "label": "King's original text, digital page 477"
+      },
+      {
+        "book": "king-1858",
+        "page": 478,
+        "label": "King's original text, digital page 478"
+      },
+      {
+        "book": "king-1858",
+        "page": 479,
+        "label": "King's original text, digital page 479"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares cough, bleeding and other respiratory symptoms across stages. He considers tubercles alongside proposed predispositions and cautions that bleeding alone does not establish diagnosis.",
+      "aliases": [
+        "the three stages king described for consumption"
+      ]
+    }
+  },
+  {
+    "id": "white-swelling-knee-king",
+    "title": "White swelling of the knee",
+    "category": "conditions",
+    "summary": "King follows persistent swelling through pain, stiffness, and sometimes draining sores. He places it under historical scrofula, a broader label than a single present-day diagnosis.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 485,
+        "label": "King's original text, digital page 485"
+      },
+      {
+        "book": "king-1858",
+        "page": 486,
+        "label": "King's original text, digital page 486"
+      },
+      {
+        "book": "king-1858",
+        "page": 487,
+        "label": "King's original text, digital page 487"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King follows persistent swelling through pain, stiffness, and sometimes draining sores. He places it under historical scrofula, a broader label than a single present-day diagnosis.",
+      "aliases": [
+        "white swelling of the knee"
+      ]
+    }
+  },
+  {
+    "id": "gangrene-demarcation-king",
+    "title": "Gangrene and the line of demarcation",
+    "category": "conditions",
+    "summary": "King lists burns, cold, injury, compression, and several illnesses among possible antecedents of tissue death, then describes the line between dead and living tissue.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 559,
+        "label": "King's original text, digital page 559"
+      },
+      {
+        "book": "king-1858",
+        "page": 560,
+        "label": "King's original text, digital page 560"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King lists burns, cold, injury, compression, and several illnesses among possible antecedents of tissue death, then describes the line between dead and living tissue.",
+      "aliases": [
+        "gangrene and the line of demarcation"
+      ]
+    }
+  },
+  {
+    "id": "rib-fracture-air-king",
+    "title": "Rib injury and air beneath the skin",
+    "category": "conditions",
+    "summary": "King links difficult breathing and air beneath the skin to some cases in which a fractured rib punctured the lung.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 573,
+        "label": "King's original text, digital page 573"
+      },
+      {
+        "book": "king-1858",
+        "page": 574,
+        "label": "King's original text, digital page 574"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King links difficult breathing and air beneath the skin to some cases in which a fractured rib punctured the lung.",
+      "aliases": [
+        "rib injury and air beneath the skin"
+      ]
+    }
+  },
+  {
+    "id": "digitalis-cumulative-effects-king",
+    "title": "King’s warning about the cumulative effects of foxglove",
+    "category": "botanicals",
+    "summary": "King notes the possibility that the effects of foxglove could accumulate and describes serious risks. This card records the warning without dosing instructions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 655,
+        "label": "King's original text, digital page 655"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King notes the possibility that the effects of foxglove could accumulate and describes serious risks. This card records the warning without dosing instructions.",
+      "aliases": [
+        "king’s warning about the cumulative effects of foxglove"
+      ]
+    }
+  },
+  {
+    "id": "galls-insect-origin-king",
+    "title": "Oak galls and gallic acid",
+    "category": "botanicals",
+    "summary": "King describes oak galls as growths associated with insects and discusses gallic acid under nineteenth-century pharmacy.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 660,
+        "label": "King's original text, digital page 660"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes oak galls as growths associated with insects and discusses gallic acid under nineteenth-century pharmacy.",
+      "aliases": [
+        "oak galls and gallic acid"
+      ]
+    }
+  },
+  {
+    "id": "pulse-vocabulary-king",
+    "title": "Bounding, small, and wiry pulses in King’s glossary",
+    "category": "anatomy",
+    "summary": "King defines the terms he uses for pulse character and distinguishes a paroxysm from a remission. The glossary helps readers interpret his earlier fever descriptions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 182,
+        "label": "King's original text, digital page 182"
+      },
+      {
+        "book": "king-1858",
+        "page": 792,
+        "label": "King's original text, digital page 792"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King defines the terms he uses for pulse character and distinguishes a paroxysm from a remission. The glossary helps readers interpret his earlier fever descriptions.",
+      "aliases": [
+        "bounding",
+        " small",
+        " and wiry pulses in king’s glossary"
+      ]
+    }
+  },
+  {
+    "id": "ureter-urethra-king",
+    "title": "Ureter and urethra in the original glossary",
+    "category": "anatomy",
+    "summary": "King finishes the glossary by distinguishing the tubes carrying urine from the kidneys to the bladder from the passage leading out of the bladder.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "King's original text, digital page 793"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King finishes the glossary by distinguishing the tubes carrying urine from the kidneys to the bladder from the passage leading out of the bladder.",
+      "aliases": [
+        "ureter and urethra in the original glossary"
+      ]
+    }
   }
 ]
