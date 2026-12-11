@@ -51594,8 +51594,8 @@
   {
     "id": "beard69-gland-unknown",
     "category": "reference",
-    "title": "Lymphatic return and gland secretion",
-    "summary": "Beard describes two different movements of fluid. Lymphatic vessels collect fluid from tissues and return it to circulation. Glands make or release substances, which Beard discusses separately. His sources could describe the difference in routes while acknowledging they did not fully understand how glands produced their secretions.",
+    "title": "A scientific unknown Beard left on the page",
+    "summary": "Beard separates two processes. Valved lymph vessels carry collected fluid back into veins; in his model of a gland, an artery brings blood in, a duct carries the secretion away, and a vein returns the remaining blood. He could trace that plumbing but still called secretion itself unknown: apparently similar vessels, supplied with the same blood, produced substances as different as tears and bile.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51615,7 +51615,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard describes two different movements of fluid. Lymphatic vessels collect fluid from tissues and return it to circulation. Glands make or release substances, which Beard discusses separately. His sources could describe the difference in routes while acknowledging they did not fully understand how glands produced their secretions.",
+      "meaning": "Beard distinguishes lymphatic return from secretion by glands and says the exact way glands accomplish secretion remained undetermined in his sources.",
       "aliases": [
         "glands",
         "secretion",
@@ -51626,8 +51626,8 @@
   {
     "id": "beard69-birth-circulation",
     "category": "anatomy",
-    "title": "How blood flow changes at birth",
-    "summary": "Beard first describes the placenta, then follows changes in circulation as the newborn begins to breathe. Before birth, oxygen exchange takes place at the placenta and much of the blood bypasses the lungs. Once the lungs expand, more blood flows through them for oxygen exchange. The route changes; the heart was already working before birth.",
+    "title": "Why circulation changes when breathing begins",
+    "summary": "Before the lungs take over, Beard traces two routes around them: an oval opening between the atria, and a vessel joining the pulmonary artery to the aorta. The placenta does the exchange work the lungs will do after birth. As breathing begins, flow through the lungs increases and the temporary routes stop carrying blood as before. Beard's shorthand about an infant having ‘two hearts’ means two circulation loops, not two organs.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51647,7 +51647,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard first describes the placenta, then follows changes in circulation as the newborn begins to breathe. Before birth, oxygen exchange takes place at the placenta and much of the blood bypasses the lungs. Once the lungs expand, more blood flows through them for oxygen exchange. The route changes; the heart was already working before birth.",
+      "meaning": "The author follows circulation before and after birth, distinguishing blood’s earlier route from what happens once the lungs become active. Nearby text moves to different organs only after completing that explanation.",
       "aliases": [
         "fetal circulation",
         "birth"
@@ -51658,7 +51658,7 @@
     "id": "beard69-adulteration-tables",
     "category": "reference",
     "title": "What adulteration looked like in a nineteenth-century market",
-    "summary": "Beard credits Thomas Hoskins in a survey that pairs foods with substances reported as adulterants. The tables include confectionery dyes, coffee or chocolate substitutes, and additions to flour, spices, milk and sugar. Beard distinguishes what was added from whether a substitution was harmful or deceptive.",
+    "summary": "Beard identifies three incentives for food adulteration: adding weight, lowering cost and improving appearances. His examples show how those motives could combine: mustard was stretched with flour, then colored with turmeric to restore the yellow; brown sugar could be weighted with sand. Powdered cayenne was reportedly colored with red lead, and Hoskins’s list of candy colorants includes toxic lead compounds. These are reported market practices, not typical contents of all goods.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51699,7 +51699,7 @@
     "id": "beard69-tea-colors",
     "category": "reference",
     "title": "How Beard distinguished green and black tea",
-    "summary": "Beard discusses green and black tea in terms of leaf processing and distinguishes this from artificial color in trade. He recounts European reactions to tea and identifies mate and khat as other plants considered under the wider heading, not varieties of the tea shrub.",
+    "summary": "Johnston, quoted by Beard, distinguished black tea's color from the artificial color sometimes added to commercial tea. He attributed the darkening of black tea leaves to longer exposure to air during processing and suspected oxygen was changing the leaf juices. The book separately describes maté, which comes from a South American holly, rather than treating it as another preparation of the tea plant.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51736,7 +51736,7 @@
     "id": "beard69-coffee-route",
     "category": "reference",
     "title": "From Ethiopia to the coffeehouse",
-    "summary": "Beard recounts a reported journey from Ethiopia through Arabia and Ottoman cities to English coffeehouses. He then shifts from coffee as a public institution to the beans and substitutes sold in the market.",
+    "summary": "Beard reproduces an old account tracing coffee from southern Abyssinia into Arabia, then to Constantinople and the London coffeehouse. It places the first London shop in 1652 and names a Greek proprietor called Pasqua. The next page turns from trade history to a different question: chicory’s bitter white taproot was sold as a coffee substitute, and merchants could mix it into coffee without saying so.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51762,7 +51762,7 @@
     "id": "beard69-ventilation-mechanics",
     "category": "reference",
     "title": "A heated shaft for a room that has cooled",
-    "summary": "Beard distinguishes opening a window from designing a building to draw stale air away. The Lesperance example uses a heated shaft to keep air moving upward even after the room itself cools.",
+    "summary": "John H. Griscom’s scheme relied on a separate exhaust shaft beside the furnace’s warm-air duct. Even after the supply of hot air stopped, the warmed shaft walls were meant to keep an upward draft going. Beard points out what the design did not do: an exhaust shaft could carry stale air out, but it did not supply outdoor air. That was the separate role he assigned to the Lesperance window apparatus.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51803,7 +51803,7 @@
     "id": "beard-water-evaporation",
     "category": "history",
     "title": "Water as solvent and cooler",
-    "summary": "The text explains evaporative cooling and distinguishes dissolved substances in sea, spring and distilled water, before turning to debates about water at meals.",
+    "summary": "The book uses water's ability to do two things at once: carry material and take up heat. Spring water takes up minerals along its route; distilled water lacks much of the dissolved material Beard associates with taste. When moisture evaporates from the skin, heat leaves with it. This physical explanation is distinct from Beard’s period opinions about whether iced drinks slowed digestion.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51834,7 +51834,7 @@
     "id": "beard-sleep-and-work",
     "category": "history",
     "title": "Sleep schedules and nineteenth-century occupations",
-    "summary": "Beard compares the schedules of artisans, farmers and professional men and treats restful sleep as a sign of recovery. His account of how much sleep different occupations required and how blood in the brain changed during sleep reflects nineteenth-century theory.",
+    "summary": "A worker who had to open at seven might get up at five or six, Beard notes, and some had miles to travel before work. He contrasts that schedule with merchants and professionals who could stay in bed later. The observed difference in opportunity is more useful than his explanation that thinking supposedly wore out more brain tissue and therefore called for more sleep. In the sickroom, he watched how well a patient slept, not only the hours in bed.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51866,7 +51866,7 @@
     "id": "beard-plant-dial",
     "category": "botanical",
     "title": "A plant-dial of closing flowers",
-    "summary": "Beard describes a plant dial based on flowers closing at different hours, including early-morning closure of Tragopogon luteum. He calls this plant ‘sleep’ by analogy, not because animals and flowers sleep in the same way.",
+    "summary": "A plant-dial uses flowers that close at different hours as a rough clock. The writer quoted by Beard gives yellow goat’s-beard, named Tragopogon luteum in the text, as an example that closed by nine in the morning. Closing also occurred in greenhouses and in daylight, observations that complicated simple explanations based on evening chill or darkness. ‘Sleep’ was an analogy for the visible movement.",
     "refs": [
       {
         "book": "beard-1869",
