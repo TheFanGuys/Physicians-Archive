@@ -29671,8 +29671,8 @@
   {
     "id": "north-opodeldoc-north-1830",
     "category": "preparations",
-    "title": "Opodeldoc as a historical liniment",
-    "summary": "North records opodeldoc as a soap-and-spirit liniment with camphor and aromatic oils, distinct from dry powders and ointments listed immediately before it.",
+    "title": "Opodeldoc: a historical camphor liniment",
+    "summary": "North lists opodeldoc as a liquid liniment based on soap and spirit, with camphor and aromatic oils. Its place beside powders and ointments shows that the handbook sorted preparations by how they were made and used, not just by ingredients.",
     "refs": [
       {
         "book": "north-1830",
@@ -29687,7 +29687,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North records opodeldoc as a soap-and-spirit liniment with camphor and aromatic oils, distinct from dry powders and ointments listed immediately before it.",
+      "meaning": "North lists opodeldoc as a liquid liniment based on soap and spirit, with camphor and aromatic oils. Its place beside powders and ointments shows that the handbook sorted preparations by how they were made and used, not just by ingredients.",
       "aliases": [
         "Liniment",
         "Camphor",
@@ -29697,9 +29697,9 @@
   },
   {
     "id": "mr1890-symptom-versus-cause",
-    "title": "Why a symptom does not identify its cause",
+    "title": "Why a cough does not tell you what caused it",
     "category": "reference",
-    "summary": "Taking cough as the example, McGregor-Robertson argues that a symptom alone cannot justify a routine drug answer. He distinguishes normal function, the process behind a particular illness and what an intervention was observed to do.",
+    "summary": "McGregor-Robertson uses cough to explain why treating a symptom by routine can miss the process behind it. He distinguishes normal bodily function, what may have changed in a particular illness, and what a medicine was actually observed to do.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29719,7 +29719,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Taking cough as the example, McGregor-Robertson argues that a symptom alone cannot justify a routine drug answer. He distinguishes normal function, the process behind a particular illness and what an intervention was observed to do.",
+      "meaning": "McGregor-Robertson uses cough to explain why treating a symptom by routine can miss the process behind it. He distinguishes normal bodily function, what may have changed in a particular illness, and what a medicine was actually observed to do.",
       "aliases": [
         "treatment reasoning",
         "empirical treatment"
@@ -29728,9 +29728,9 @@
   },
   {
     "id": "mr1890-iron-haematinics",
-    "title": "Haematinics and iron in the 1890 manual",
+    "title": "Haematinics: what the 1890 manual meant by blood-restoring medicines",
     "category": "history",
-    "summary": "The term haematinic refers here to a medicine intended to restore perceived deficiencies affecting blood color or red corpuscles. The author distinguishes that use of iron from a direct action on other organs and records digestive intolerance.",
+    "summary": "McGregor-Robertson uses haematinic for a substance meant to address a deficiency thought to affect red corpuscles or blood color. He discusses iron in that role, distinguishes it from direct action on other organs and notes that some patients did not tolerate it well.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29745,7 +29745,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The term haematinic refers here to a medicine intended to restore perceived deficiencies affecting blood color or red corpuscles. The author distinguishes that use of iron from a direct action on other organs and records digestive intolerance.",
+      "meaning": "McGregor-Robertson uses haematinic for a substance meant to address a deficiency thought to affect red corpuscles or blood color. He discusses iron in that role, distinguishes it from direct action on other organs and notes that some patients did not tolerate it well.",
       "aliases": [
         "blood tonic",
         "haematinic",
@@ -29755,9 +29755,9 @@
   },
   {
     "id": "mr1890-antipyretic-language",
-    "title": "Antipyretics and the idea of 'cooling the blood'",
+    "title": "Antipyretics: lowering fever, not literally cooling the blood",
     "category": "history",
-    "summary": "The book defines antipyretics by observed reduction of fever rather than literal cooling of blood. Quinine, salicin and antipyrin appear as historically distinct examples, not interchangeable products.",
+    "summary": "The author groups antipyretics by an observed effect on fever, not by a single ingredient or a literal cooling of blood. Quinine, salicin and antipyrin are examples from the period; their inclusion in one category does not make them equivalent.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29782,7 +29782,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book defines antipyretics by observed reduction of fever rather than literal cooling of blood. Quinine, salicin and antipyrin appear as historically distinct examples, not interchangeable products.",
+      "meaning": "The author groups antipyretics by an observed effect on fever, not by a single ingredient or a literal cooling of blood. Quinine, salicin and antipyrin are examples from the period; their inclusion in one category does not make them equivalent.",
       "aliases": [
         "antifebrile",
         "salicin",
@@ -29792,9 +29792,9 @@
   },
   {
     "id": "mr1890-digitalis-uses",
-    "title": "Digitalis as a historical heart medicine",
+    "title": "Digitalis: historical observations on the heartbeat",
     "category": "history",
-    "summary": "The author uses foxglove-derived digitalis as an example of targeting the strength and frequency of heart action, distinguishing those effects from stomach and bowel adverse effects and warning of dangerous cardiac toxicity.",
+    "summary": "Foxglove-derived digitalis appears as an example of a drug that changes the force and frequency of the heartbeat. The manual distinguishes those changes from digestive effects and recognizes that the cardiac action can itself become dangerous.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29814,7 +29814,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author uses foxglove-derived digitalis as an example of targeting the strength and frequency of heart action, distinguishing those effects from stomach and bowel adverse effects and warning of dangerous cardiac toxicity.",
+      "meaning": "Foxglove-derived digitalis appears as an example of a drug that changes the force and frequency of the heartbeat. The manual distinguishes those changes from digestive effects and recognizes that the cardiac action can itself become dangerous.",
       "aliases": [
         "foxglove",
         "digitalis",
@@ -29824,9 +29824,9 @@
   },
   {
     "id": "mr1890-monkshood-toxicity",
-    "title": "Monkshood (aconite) in historical pharmacology",
+    "title": "Monkshood: why historical pharmacology classed it as a potent drug",
     "category": "botanical",
-    "summary": "The book treats aconite as a potent drug historically grouped with heart sedatives, not a safe household herb. It warns that its action can dangerously weaken the heart.",
+    "summary": "Aconite, obtained from monkshood, appears in the book’s historical group of drugs described as slowing or quieting heart action. The text also records the risk of dangerously weakened heart function.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29841,7 +29841,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book treats aconite as a potent drug historically grouped with heart sedatives, not a safe household herb. It warns that its action can dangerously weaken the heart.",
+      "meaning": "Aconite, obtained from monkshood, appears in the book’s historical group of drugs described as slowing or quieting heart action. The text also records the risk of dangerously weakened heart function.",
       "aliases": [
         "aconite",
         "monkshood"
@@ -29851,8 +29851,8 @@
   {
     "id": "mcg-wound-union",
     "category": "reference",
-    "title": "First and second intention: two kinds of wound healing",
-    "summary": "The text distinguishes neighboring wound surfaces joining directly from a gap gradually filling with new tissue. The comparison is central to why the author separated clean cuts from tissue-damaging injuries.",
+    "title": "Wound healing: direct union versus filling a gap",
+    "summary": "The book calls healing by first intention the direct joining of adjacent wound surfaces. In healing by second intention, new tissue gradually fills a gap. It uses a clean cut and a more destructive injury to explain why the amount of tissue lost changes how healing proceeds.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29872,7 +29872,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The text distinguishes neighboring wound surfaces joining directly from a gap gradually filling with new tissue. The comparison is central to why the author separated clean cuts from tissue-damaging injuries.",
+      "meaning": "The book calls healing by first intention the direct joining of adjacent wound surfaces. In healing by second intention, new tissue gradually fills a gap. It uses a clean cut and a more destructive injury to explain why the amount of tissue lost changes how healing proceeds.",
       "aliases": [
         "first intention",
         "second intention",
@@ -29883,8 +29883,8 @@
   {
     "id": "mcg-burn-contracture",
     "category": "conditions",
-    "title": "Why an old burn scar could restrict motion",
-    "summary": "The author distinguishes closing a wound from recovering function: the replacement tissue can contract, and some nineteenth-century surgeons considered transplantation to restore movement.",
+    "title": "Burn scars: when a healed wound still limits movement",
+    "summary": "McGregor-Robertson explains that as a burn scar contracts it can pull surrounding tissue tight and restrict movement even though the wound has closed. Later pages document skin transplantation as a period surgical response to that problem.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29899,7 +29899,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes closing a wound from recovering function: the replacement tissue can contract, and some nineteenth-century surgeons considered transplantation to restore movement.",
+      "meaning": "McGregor-Robertson explains that as a burn scar contracts it can pull surrounding tissue tight and restrict movement even though the wound has closed. Later pages document skin transplantation as a period surgical response to that problem.",
       "aliases": [
         "contracture",
         "cicatrix"
@@ -29909,8 +29909,8 @@
   {
     "id": "mcg-history-resuscitation",
     "category": "reference",
-    "title": "The illustrated resuscitation methods before CPR",
-    "summary": "The book describes and illustrates two once-taught manual breathing schemes, the Sylvester and Howard methods. The plate documents how Victorian popular medicine taught resuscitation; it is not the present-day technique.",
+    "title": "Resuscitation before CPR: the Sylvester and Howard methods",
+    "summary": "The book records two once-taught approaches to moving air by hand. The illustrations document the history of resuscitation teaching; they depict the Sylvester and Howard methods, not present-day CPR.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29930,7 +29930,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes and illustrates two once-taught manual breathing schemes, the Sylvester and Howard methods. The plate documents how Victorian popular medicine taught resuscitation; it is not the present-day technique.",
+      "meaning": "The book records two once-taught approaches to moving air by hand. The illustrations document the history of resuscitation teaching; they depict the Sylvester and Howard methods, not present-day CPR.",
       "aliases": [
         "Howard method",
         "Sylvester method"
@@ -29941,7 +29941,7 @@
     "id": "mcg-ambulance-system",
     "category": "reference",
     "title": "Ambulance work before motor ambulances",
-    "summary": "The chapter goes from military bearer companies and dressing stations to civilian training organizations, then describes a collapsible stretcher that doubled as a field bed.",
+    "summary": "The chapter follows the movement of casualties from military bearer companies and collecting stations to civilian training organizations. It includes a folding stretcher that could double as a field bed, showing how one piece of equipment served transport and shelter.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -29961,7 +29961,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The chapter goes from military bearer companies and dressing stations to civilian training organizations, then describes a collapsible stretcher that doubled as a field bed.",
+      "meaning": "The chapter follows the movement of casualties from military bearer companies and collecting stations to civilian training organizations. It includes a folding stretcher that could double as a field bed, showing how one piece of equipment served transport and shelter.",
       "aliases": [
         "St. John Ambulance",
         "St. Andrew’s Ambulance",
@@ -29972,8 +29972,8 @@
   {
     "id": "north-heat-theory-north-1830",
     "category": "physicians",
-    "title": "Thomson’s theory of heat and disease",
-    "summary": "North records Thomson’s view that fever was a consequence of an obstruction created by cold, and that loss or unequal distribution of internal heat lay beneath disease. The book’s steaming discussion follows this account.",
+    "title": "Thomson’s theory of fever as an effect of cold",
+    "summary": "In North’s account, Thomson interprets disease as unequal or diminished internal heat, and fever as an effect of obstruction rather than the original problem. This theory explains why he assigned a central place to steaming; it is his explanation, not a verified cause of fever.",
     "refs": [
       {
         "book": "north-1830",
@@ -30008,7 +30008,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North records Thomson’s view that fever was a consequence of an obstruction created by cold, and that loss or unequal distribution of internal heat lay beneath disease. The book’s steaming discussion follows this account.",
+      "meaning": "In North’s account, Thomson interprets disease as unequal or diminished internal heat, and fever as an effect of obstruction rather than the original problem. This theory explains why he assigned a central place to steaming; it is his explanation, not a verified cause of fever.",
       "aliases": [
         "Samuel Thomson",
         "Fever",
@@ -30020,7 +30020,7 @@
     "id": "north-infusion-decoction-north-1830",
     "category": "preparations",
     "title": "Infusion versus decoction in North’s herbal",
-    "summary": "North distinguishes covered steeping from boiling during extraction and argues that prolonged heat can disperse a plant’s volatile aroma. The same introduction discusses when botanical material was gathered and dried.",
+    "summary": "North distinguishes steeping plant material from extracting it by boiling. He cautions that prolonged heating can drive off aromatic components and considers collection, drying and freshness separately from the way a preparation is extracted.",
     "refs": [
       {
         "book": "north-1830",
@@ -30045,7 +30045,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North distinguishes covered steeping from boiling during extraction and argues that prolonged heat can disperse a plant’s volatile aroma. The same introduction discusses when botanical material was gathered and dried.",
+      "meaning": "North distinguishes steeping plant material from extracting it by boiling. He cautions that prolonged heating can drive off aromatic components and considers collection, drying and freshness separately from the way a preparation is extracted.",
       "aliases": [
         "Extraction",
         "Decoction",
@@ -30057,8 +30057,8 @@
   {
     "id": "north-fir-balsam-north-1830",
     "category": "botanicals",
-    "title": "Fir balsam from blisters in the bark",
-    "summary": "North describes collecting balsam from small blisters in fir bark, then differentiates other aromatic tree material. The book’s old Latin name needs to be read in historical context rather than applied to a modern specimen.",
+    "title": "Fir balsam: resin from blisters in bark",
+    "summary": "North describes balsam coming from blisters on fir bark and distinguishes it from the aromatic material gathered from the buds of a different tree. The period name is useful for reading the source but not enough to identify a modern specimen.",
     "refs": [
       {
         "book": "north-1830",
@@ -30068,7 +30068,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes collecting balsam from small blisters in fir bark, then differentiates other aromatic tree material. The book’s old Latin name needs to be read in historical context rather than applied to a modern specimen.",
+      "meaning": "North describes balsam coming from blisters on fir bark and distinguishes it from the aromatic material gathered from the buds of a different tree. The period name is useful for reading the source but not enough to identify a modern specimen.",
       "aliases": [
         "Balsam of fir",
         "Tree resin",
@@ -30079,8 +30079,8 @@
   {
     "id": "north-bloodroot-sap-north-1830",
     "category": "botanicals",
-    "title": "Recognizing bloodroot by its colored sap",
-    "summary": "The plant description describes how its leaves initially surround the stalk, the early white flower, and orange-colored sap from a broken root. This is a separate observation from its hazardous medicinal uses in the book.",
+    "title": "Bloodroot: early white flowers and orange sap",
+    "summary": "North describes the leaves initially enclosing the stalk, an early white flower and orange-colored sap when the root breaks. The colored sap is a botanical observation, separate from the historical medicinal uses discussed nearby.",
     "refs": [
       {
         "book": "north-1830",
@@ -30095,7 +30095,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The plant description describes how its leaves initially surround the stalk, the early white flower, and orange-colored sap from a broken root. This is a separate observation from its hazardous medicinal uses in the book.",
+      "meaning": "North describes the leaves initially enclosing the stalk, an early white flower and orange-colored sap when the root breaks. The colored sap is a botanical observation, separate from the historical medicinal uses discussed nearby.",
       "aliases": [
         "Bloodroot",
         "Sanguinaria",
@@ -30106,8 +30106,8 @@
   {
     "id": "north-maranta-jelly-north-1830",
     "category": "botanicals",
-    "title": "Maranta arrowroot as a convalescent food",
-    "summary": "North identifies Maranta arundinacea as an imported druggist’s powder and describes the clear jelly as food during bouts of diarrhoea and dysentery in the book’s historical practice.",
+    "title": "Maranta arrowroot as a historical convalescent food",
+    "summary": "North identifies the druggist’s imported powder as arrowroot from Maranta arundinacea. He describes its clear jelly as food offered during bowel illness; the passage records diet in historical care rather than proof that it treated the cause.",
     "refs": [
       {
         "book": "north-1830",
@@ -30122,7 +30122,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North identifies Maranta arundinacea as an imported druggist’s powder and describes the clear jelly as food during bouts of diarrhoea and dysentery in the book’s historical practice.",
+      "meaning": "North identifies the druggist’s imported powder as arrowroot from Maranta arundinacea. He describes its clear jelly as food offered during bowel illness; the passage records diet in historical care rather than proof that it treated the cause.",
       "aliases": [
         "Arrowroot",
         "Maranta",
@@ -30132,9 +30132,9 @@
   },
   {
     "id": "mr1890-standing-walking-running",
-    "title": "Standing, walking and running",
+    "title": "Standing, walking and running: three kinds of support",
     "category": "Anatomy",
-    "summary": "The author contrasts steadying the trunk against gravity, alternating foot support, and the brief aerial phase of running.",
+    "summary": "The author contrasts balancing the body over the feet at rest, shifting support from one foot to the other while walking, and the brief period in running when neither foot touches the ground.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30149,7 +30149,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author contrasts steadying the trunk against gravity, alternating foot support, and the brief aerial phase of running.",
+      "meaning": "The author contrasts balancing the body over the feet at rest, shifting support from one foot to the other while walking, and the brief period in running when neither foot touches the ground.",
       "aliases": [
         "gait",
         "centre of gravity",
@@ -30159,9 +30159,9 @@
   },
   {
     "id": "mr1890-club-foot",
-    "title": "Talipes: four directions of club-foot",
+    "title": "Talipes: four foot positions in figure 75",
     "category": "Conditions",
-    "summary": "Fig. 75 shows which parts of the foot bear weight in the author’s varieties: equinus, calcaneus, varus and valgus. It separates deformity present at birth from later presentations and records period theories.",
+    "summary": "The figure compares equinus, calcaneus, varus and valgus by the direction of the foot and where it bears weight. The book distinguishes cases present at birth from those that developed later and discusses muscular imbalance as its period explanation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30181,7 +30181,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Fig. 75 shows which parts of the foot bear weight in the author’s varieties: equinus, calcaneus, varus and valgus. It separates deformity present at birth from later presentations and records period theories.",
+      "meaning": "The figure compares equinus, calcaneus, varus and valgus by the direction of the foot and where it bears weight. The book distinguishes cases present at birth from those that developed later and discusses muscular imbalance as its period explanation.",
       "aliases": [
         "club-foot",
         "equinus",
@@ -30195,7 +30195,7 @@
     "id": "mr1890-nerve-fibre",
     "title": "Nerve cells, fibres and ganglia",
     "category": "Anatomy",
-    "summary": "The author connects the process of the nerve cell to the axis-cylinder of a fibre and organizes the component structures into nerves and communicating nerve-cell groups.",
+    "summary": "The author traces the long process of a nerve cell into the central part of a nerve fibre and compares the surrounding sheath to insulation on a wire. The book contrasts bundles of fibres, which form nerves, with grouped nerve cells called ganglia.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30220,7 +30220,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author connects the process of the nerve cell to the axis-cylinder of a fibre and organizes the component structures into nerves and communicating nerve-cell groups.",
+      "meaning": "The author traces the long process of a nerve cell into the central part of a nerve fibre and compares the surrounding sheath to insulation on a wire. The book contrasts bundles of fibres, which form nerves, with grouped nerve cells called ganglia.",
       "aliases": [
         "neuron",
         "axis-cylinder",
@@ -30230,9 +30230,9 @@
   },
   {
     "id": "mr1890-reflex-arc",
-    "title": "The reflex arc: afferent and efferent",
+    "title": "The reflex arc: a signal in, a signal out",
     "category": "Anatomy",
-    "summary": "Fig. 78 traces an impulse inward to a centre and then outward to a muscle. The author emphasizes that a reflex need not involve conscious sensation.",
+    "summary": "Figure 78 traces an incoming signal to a nerve center and an outgoing signal from that center to a muscle. The author illustrates the distinction with withdrawal of a sleeping person’s foot: the movement need not wait for conscious awareness.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30247,7 +30247,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Fig. 78 traces an impulse inward to a centre and then outward to a muscle. The author emphasizes that a reflex need not involve conscious sensation.",
+      "meaning": "Figure 78 traces an incoming signal to a nerve center and an outgoing signal from that center to a muscle. The author illustrates the distinction with withdrawal of a sleeping person’s foot: the movement need not wait for conscious awareness.",
       "aliases": [
         "reflex action",
         "afferent",
@@ -30257,9 +30257,9 @@
   },
   {
     "id": "mr1890-meninges",
-    "title": "The meninges and ventricular spaces",
+    "title": "The meninges and ventricles are different structures",
     "category": "Anatomy",
-    "summary": "Describes dura mater, arachnoid and pia mater by position, and distinguishes the membranes from the internal fluid spaces called ventricles.",
+    "summary": "The dura mater, arachnoid and pia mater are layers associated with the brain’s outer surface. Ventricles are spaces inside the brain. The book’s sectional and underside views help place the internal cavities relative to the brain’s other structures.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30274,7 +30274,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Describes dura mater, arachnoid and pia mater by position, and distinguishes the membranes from the internal fluid spaces called ventricles.",
+      "meaning": "The dura mater, arachnoid and pia mater are layers associated with the brain’s outer surface. Ventricles are spaces inside the brain. The book’s sectional and underside views help place the internal cavities relative to the brain’s other structures.",
       "aliases": [
         "dura mater",
         "arachnoid",
@@ -39698,8 +39698,8 @@
   {
     "id": "ewell47-water-cure-plate",
     "category": "reference",
-    "title": "Six scenes on the water-cure plate",
-    "summary": "A plate of six settings interrupts the historical narrative about water-cure and Priessnitz. It vividly depicts the contrast between the use of wash tubs, directed water, and the ritual of covering the patient.",
+    "title": "Six Views on Ewell’s Water-Cure Plate",
+    "summary": "The six illustrations accompany a section on Priessnitz and hydropathy. They show tubs, directed streams and a patient being wrapped, making the movement’s equipment and rituals visible in a way the text alone cannot. The plate documents a movement, not instructions to reproduce it.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39719,7 +39719,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A plate of six settings interrupts the historical narrative about water-cure and Priessnitz. It vividly depicts the contrast between the use of wash tubs, directed water, and the ritual of covering the patient.",
+      "meaning": "The six illustrations accompany a section on Priessnitz and hydropathy. They show tubs, directed streams and a patient being wrapped, making the movement’s equipment and rituals visible in a way the text alone cannot. The plate documents a movement, not instructions to reproduce it.",
       "aliases": [
         "hydropathy",
         "water-cure",
@@ -39730,8 +39730,8 @@
   {
     "id": "ewell47-chrono-thermal",
     "category": "reference",
-    "title": "What chrono-thermal medicine meant",
-    "summary": "The theory described in this edition argued that symptoms and diseased activity shifted in intermittent cycles. Its explanation stood alongside the separate chapters on hydropathy and homeopathy.",
+    "title": "Chrono-Thermal Medicine and the Idea of Repeating Cycles",
+    "summary": "The theory treats disease as shifting through intermittent changes rather than holding a fixed state. The book puts it next to hydropathy and homeopathy without merging them, showing three different ways practitioners tried to explain illness and treatment.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39751,7 +39751,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The theory described in this edition argued that symptoms and diseased activity shifted in intermittent cycles. Its explanation stood alongside the separate chapters on hydropathy and homeopathy.",
+      "meaning": "The theory treats disease as shifting through intermittent changes rather than holding a fixed state. The book puts it next to hydropathy and homeopathy without merging them, showing three different ways practitioners tried to explain illness and treatment.",
       "aliases": [
         "chrono-thermal system",
         "intermittency"
@@ -39761,8 +39761,8 @@
   {
     "id": "ewell47-ginseng-trade",
     "category": "botanicals",
-    "title": "Canadian ginseng and the China trade in Ewell",
-    "summary": "Ewell gives the North American plant a historical entry that links Canadian collecting to a once-profitable trade with China. The trade story sits next to the plant's description and historical uses.",
+    "title": "Why Ewell Discussed Canadian Ginseng and China Together",
+    "summary": "The plant entry follows ginseng collected in Canada into a trade with China that Ewell describes as having been profitable. Commercial demand is one part of the account; the plant’s description and the author’s medicinal uses are separate.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39777,7 +39777,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell gives the North American plant a historical entry that links Canadian collecting to a once-profitable trade with China. The trade story sits next to the plant's description and historical uses.",
+      "meaning": "The plant entry follows ginseng collected in Canada into a trade with China that Ewell describes as having been profitable. Commercial demand is one part of the account; the plant’s description and the author’s medicinal uses are separate.",
       "aliases": [
         "ginseng",
         "Panax quinquefolium"
@@ -39787,8 +39787,8 @@
   {
     "id": "ewell47-poison-hemlock-name",
     "category": "botanicals",
-    "title": "Which hemlock is Conium?",
-    "summary": "The 1847 entry labels the tall plant Conium maculatum. Its name distinguishes this toxic herb from trees also called hemlock in other historical sources.",
+    "title": "Poison Hemlock Is Not the Hemlock Tree",
+    "summary": "Ewell labels the tall herb Conium maculatum. That scientific name distinguishes the poisonous plant in this entry from unrelated trees bearing the same English name. The shared term can otherwise send a reader to the wrong species.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39803,7 +39803,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The 1847 entry labels the tall plant Conium maculatum. Its name distinguishes this toxic herb from trees also called hemlock in other historical sources.",
+      "meaning": "Ewell labels the tall herb Conium maculatum. That scientific name distinguishes the poisonous plant in this entry from unrelated trees bearing the same English name. The shared term can otherwise send a reader to the wrong species.",
       "aliases": [
         "Conium maculatum",
         "poison hemlock"
@@ -39812,9 +39812,9 @@
   },
   {
     "id": "ewell1847-somniloquism",
-    "title": "Somniloquism and somnambulism in the 1847 manual",
+    "title": "How Ewell Distinguished Sleep Talking From Sleepwalking",
     "category": "History",
-    "summary": "The author names sleep talking and sleepwalking and places them within a period explanation of bodily or mental stimuli, alongside attention to the sleeping environment.",
+    "summary": "Somniloquism is speaking in sleep; somnambulism is walking or moving about in sleep. Ewell sets the two beside his remarks on surroundings and possible bodily or mental stimuli, separating their observable actions from his historical explanation of why they happen.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39839,7 +39839,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author names sleep talking and sleepwalking and places them within a period explanation of bodily or mental stimuli, alongside attention to the sleeping environment.",
+      "meaning": "Somniloquism is speaking in sleep; somnambulism is walking or moving about in sleep. Ewell sets the two beside his remarks on surroundings and possible bodily or mental stimuli, separating their observable actions from his historical explanation of why they happen.",
       "aliases": [
         "sleep talking",
         "sleepwalking"
@@ -39848,9 +39848,9 @@
   },
   {
     "id": "ewell1847-evacuations-hygiene",
-    "title": "Elimination in the non-naturals",
+    "title": "Why the ‘Non-Naturals’ Included What Leaves the Body",
     "category": "History",
-    "summary": "The volume groups bowel function, urine and perspiration under the non-naturals. Its theory of pathological retained humours is historical.",
+    "summary": "Ewell organizes bowel movements, urine and perspiration under the same daily-health heading. The subjects can be recognized separately from the book’s theory that illness resulted from retaining unhealthy humours.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39870,7 +39870,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The volume groups bowel function, urine and perspiration under the non-naturals. Its theory of pathological retained humours is historical.",
+      "meaning": "Ewell organizes bowel movements, urine and perspiration under the same daily-health heading. The subjects can be recognized separately from the book’s theory that illness resulted from retaining unhealthy humours.",
       "aliases": [
         "evacuations",
         "emunctories"
@@ -39879,9 +39879,9 @@
   },
   {
     "id": "ewell1847-passions-hygiene",
-    "title": "The passions as part of hygiene",
+    "title": "Why Ewell Put the Passions in a Hygiene Chapter",
     "category": "History",
-    "summary": "The author includes love, hope, joy, grief, fear and anger in hygiene. Literature and religious argument appear alongside observations about appetite, sleep, pulse and behaviour.",
+    "summary": "Love, hope, joy, grief, fear and anger enter Ewell’s hygiene plan alongside sleep and diet. He combines literature and theology with remarks about appetite, pulse and behavior. The range shows what he meant by hygiene, not a single physiological mechanism for emotion.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39926,7 +39926,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author includes love, hope, joy, grief, fear and anger in hygiene. Literature and religious argument appear alongside observations about appetite, sleep, pulse and behaviour.",
+      "meaning": "Love, hope, joy, grief, fear and anger enter Ewell’s hygiene plan alongside sleep and diet. He combines literature and theology with remarks about appetite, pulse and behavior. The range shows what he meant by hygiene, not a single physiological mechanism for emotion.",
       "aliases": [
         "emotion",
         "hygieine",
@@ -39936,9 +39936,9 @@
   },
   {
     "id": "ewell1847-breda-expectation",
-    "title": "Expectation and the Siege of Breda scurvy story",
+    "title": "The Siege of Breda and Ewell’s Story About Expectation",
     "category": "History",
-    "summary": "Ewell quotes a reported wartime episode in which dramatic claims accompanied an imputed inert remedy, using it to argue that hope can change how patients feel. It is a historical anecdote, not proof of a scurvy treatment.",
+    "summary": "Ewell tells of an extraordinary promise made to sick people during a siege and of apparent benefit attributed to a substance he understood to be inert. He uses the story to argue that hope changes how a person feels; it is not evidence that the remedy reversed scurvy.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39958,7 +39958,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell quotes a reported wartime episode in which dramatic claims accompanied an imputed inert remedy, using it to argue that hope can change how patients feel. It is a historical anecdote, not proof of a scurvy treatment.",
+      "meaning": "Ewell tells of an extraordinary promise made to sick people during a siege and of apparent benefit attributed to a substance he understood to be inert. He uses the story to argue that hope changes how a person feels; it is not evidence that the remedy reversed scurvy.",
       "aliases": [
         "Breda",
         "James Lind",
@@ -39968,9 +39968,9 @@
   },
   {
     "id": "ewell1847-fear-attention",
-    "title": "Fear, attention and physical symptoms",
+    "title": "Fear, Attention, and Changing Symptoms in Ewell’s Stories",
     "category": "History",
-    "summary": "The author assembles stories in which fear or intense attention coincided with changed symptoms. The text’s explanation is historical and these accounts do not establish medical causation.",
+    "summary": "Ewell collects examples in which fright or intense attention occurred alongside a change in bodily symptoms. He reads them through period ideas about the passions. The stories give the timing of the events as reported, not independent evidence of what caused the change.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39995,7 +39995,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author assembles stories in which fear or intense attention coincided with changed symptoms. The text’s explanation is historical and these accounts do not establish medical causation.",
+      "meaning": "Ewell collects examples in which fright or intense attention occurred alongside a change in bodily symptoms. He reads them through period ideas about the passions. The stories give the timing of the events as reported, not independent evidence of what caused the change.",
       "aliases": [
         "Medical Extracts",
         "Boerhaave",
@@ -40005,9 +40005,9 @@
   },
   {
     "id": "ewell1847-palpitation-many-causes",
-    "title": "Palpitation has multiple proposed causes in Ewell",
+    "title": "Why Ewell Did Not Treat Palpitation as a Diagnosis",
     "category": "symptom",
-    "summary": "Ewell distinguishes the sensation of palpitation from its cause. The historical differential includes heart or vessel disease but also weakness and more general bodily conditions.",
+    "summary": "Ewell describes palpitation as a sensation that can have more than one explanation. He considers conditions of the heart and vessels alongside weakness and other bodily states, so the reported feeling is a starting point rather than the name of one disease.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40017,7 +40017,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell distinguishes the sensation of palpitation from its cause. The historical differential includes heart or vessel disease but also weakness and more general bodily conditions.",
+      "meaning": "Ewell describes palpitation as a sensation that can have more than one explanation. He considers conditions of the heart and vessels alongside weakness and other bodily states, so the reported feeling is a starting point rather than the name of one disease.",
       "aliases": [
         "palpitations",
         "felt heartbeat"
@@ -40026,9 +40026,9 @@
   },
   {
     "id": "ewell1847-dyspepsia-eating-factors",
-    "title": "Ewell on indigestion, acidity, and how meals are handled",
+    "title": "Indigestion, Acidity, and How Meals Were Eaten",
     "category": "ailment",
-    "summary": "Ewell distinguishes poor appetite, nausea and sometimes vomiting from possible contributors such as acidity, bowel symptoms or poor chewing. He asks the reader to notice what seems to worsen or ease symptoms.",
+    "summary": "Ewell records poor appetite, nausea and sometimes vomiting, then considers acidity, bowel symptoms and how thoroughly the food was chewed. The observations about what preceded symptoms are separate from any one theory of what caused them.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40048,7 +40048,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell distinguishes poor appetite, nausea and sometimes vomiting from possible contributors such as acidity, bowel symptoms or poor chewing. He asks the reader to notice what seems to worsen or ease symptoms.",
+      "meaning": "Ewell records poor appetite, nausea and sometimes vomiting, then considers acidity, bowel symptoms and how thoroughly the food was chewed. The observations about what preceded symptoms are separate from any one theory of what caused them.",
       "aliases": [
         "dyspepsia",
         "indigestion",
@@ -40058,9 +40058,9 @@
   },
   {
     "id": "ewell1847-epidemic-cholera-course",
-    "title": "Epidemic cholera as observed by Ewell",
+    "title": "How Ewell Described the Course of Epidemic Cholera",
     "category": "ailment",
-    "summary": "Ewell separates an early bowel phase, worsening discharges and vomiting, intense thirst and collapse. He describes an atmospheric theory of spread in the original book; that is not the modern explanation.",
+    "summary": "Ewell follows early bowel disturbance with worsening discharges, vomiting, intense thirst and collapse. Those observations should be read separately from the book’s theory that an atmospheric influence spread cholera.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40085,7 +40085,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell separates an early bowel phase, worsening discharges and vomiting, intense thirst and collapse. He describes an atmospheric theory of spread in the original book; that is not the modern explanation.",
+      "meaning": "Ewell follows early bowel disturbance with worsening discharges, vomiting, intense thirst and collapse. Those observations should be read separately from the book’s theory that an atmospheric influence spread cholera.",
       "aliases": [
         "malignant cholera",
         "epidemic cholera"
@@ -40094,9 +40094,9 @@
   },
   {
     "id": "ewell1847-ewell-dropsy-mechanism",
-    "title": "Dropsy in Ewell: fluid accumulation and mechanism",
+    "title": "Dropsy: Where Fluid Collected and Why Ewell Thought It Stayed",
     "category": "symptom",
-    "summary": "Ewell defines dropsy by where excess fluid accumulates and distinguishes the observable swelling from his explanation that tissue fluids may be supplied or absorbed in unequal amounts.",
+    "summary": "Ewell uses dropsy for fluid collecting where it should not, distinguishing swelling in tissues from fluid in enclosed spaces. He proposes an imbalance between fluid supplied and fluid absorbed. The description and the mechanism are different parts of his account.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40111,7 +40111,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell defines dropsy by where excess fluid accumulates and distinguishes the observable swelling from his explanation that tissue fluids may be supplied or absorbed in unequal amounts.",
+      "meaning": "Ewell uses dropsy for fluid collecting where it should not, distinguishing swelling in tissues from fluid in enclosed spaces. He proposes an imbalance between fluid supplied and fluid absorbed. The description and the mechanism are different parts of his account.",
       "aliases": [
         "dropsy",
         "edema",
@@ -40121,9 +40121,9 @@
   },
   {
     "id": "ewell1847-gonorrhea-syphilis-distinction",
-    "title": "Ewell's distinction between gonorrhea and syphilis",
+    "title": "Why Ewell Put Gonorrhea and Syphilis in Separate Categories",
     "category": "ailment",
-    "summary": "Ewell separates a local mucous-membrane disorder he calls gonorrhea from the constitutional complaint called pox or syphilis. He notes that discharge alone could be mistaken for a different cause.",
+    "summary": "Ewell treats gonorrhea as a disorder of a local mucous surface and pox or syphilis as a broader constitutional illness. He notes that similar-looking discharge can have other explanations, one reason not to infer cause from that sign alone.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40143,7 +40143,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell separates a local mucous-membrane disorder he calls gonorrhea from the constitutional complaint called pox or syphilis. He notes that discharge alone could be mistaken for a different cause.",
+      "meaning": "Ewell treats gonorrhea as a disorder of a local mucous surface and pox or syphilis as a broader constitutional illness. He notes that similar-looking discharge can have other explanations, one reason not to infer cause from that sign alone.",
       "aliases": [
         "gonorrhoea",
         "syphilis",
@@ -40153,9 +40153,9 @@
   },
   {
     "id": "ewell1847-ewell-scurvy-fresh-food",
-    "title": "Fresh vegetables and citrus in Ewell's scurvy chapter",
+    "title": "Fresh Produce and Citrus in Ewell’s Scurvy Chapter",
     "category": "history",
-    "summary": "The author emphasizes fresh produce, naming lemons and limes in particular. The account provides an example of a dietary pattern recognized before vitamins were identified.",
+    "summary": "Ewell gives fresh plant foods a central place in his scurvy account and names lemons and limes. That specific dietary association is worth separating from the period’s other disease theories: the description precedes the identification of vitamins.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40170,7 +40170,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author emphasizes fresh produce, naming lemons and limes in particular. The account provides an example of a dietary pattern recognized before vitamins were identified.",
+      "meaning": "Ewell gives fresh plant foods a central place in his scurvy account and names lemons and limes. That specific dietary association is worth separating from the period’s other disease theories: the description precedes the identification of vitamins.",
       "aliases": [
         "scurvy",
         "lemons",
@@ -40180,9 +40180,9 @@
   },
   {
     "id": "ewell1847-ewell-rash-itch",
-    "title": "The itch, tetter, and scald head",
+    "title": "How Ewell Separated ‘The Itch,’ Tetter, and Scald Head",
     "category": "reference",
-    "summary": "Ewell treats the itch as contagious, with watery bumps first appearing between the fingers. He separately names tetter or ringworm and a scalp disorder called scald head; the period categories should not be treated as identical.",
+    "summary": "Ewell calls the itch contagious and describes small watery bumps between the fingers. He separately names tetter or ringworm and a scalp eruption called scald head. The labels are useful for navigating his text, but are broader than present-day diagnostic terms.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40197,7 +40197,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell treats the itch as contagious, with watery bumps first appearing between the fingers. He separately names tetter or ringworm and a scalp disorder called scald head; the period categories should not be treated as identical.",
+      "meaning": "Ewell calls the itch contagious and describes small watery bumps between the fingers. He separately names tetter or ringworm and a scalp eruption called scald head. The labels are useful for navigating his text, but are broader than present-day diagnostic terms.",
       "aliases": [
         "itch",
         "ringworm",
@@ -40207,9 +40207,9 @@
   },
   {
     "id": "ewell1847-ewell-scrofula-glands",
-    "title": "Scrofula and ulcerating swellings in Ewell",
+    "title": "Scrofula, the ‘King’s Evil,’ and Swellings That Ulcerated",
     "category": "ailment",
-    "summary": "The book describes swellings historically called King's evil, some progressing to ulcers with pale curd-like discharge. Ewell distinguishes changes in the mass from later changes at the skin.",
+    "summary": "Ewell describes a lump or gland swelling before the overlying skin changes. Some lesions then ulcerate and produce a pale curd-like discharge. King’s evil is the historical name associated with this picture, not a diagnosis that appearance alone can establish.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40224,7 +40224,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The book describes swellings historically called King's evil, some progressing to ulcers with pale curd-like discharge. Ewell distinguishes changes in the mass from later changes at the skin.",
+      "meaning": "Ewell describes a lump or gland swelling before the overlying skin changes. Some lesions then ulcerate and produce a pale curd-like discharge. King’s evil is the historical name associated with this picture, not a diagnosis that appearance alone can establish.",
       "aliases": [
         "king's evil",
         "scrofula"
@@ -40233,9 +40233,9 @@
   },
   {
     "id": "ewell1847-ewell-wound-healing-types",
-    "title": "Wound healing by adhesion or after discharge",
+    "title": "Wound Surfaces That Join and Wounds That Heal More Slowly",
     "category": "reference",
-    "summary": "Ewell contrasts closure of adjacent wound surfaces with slower healing through discharge and later repair. He notes that swelling and tension can change how a previously closed wound must be assessed.",
+    "summary": "Ewell distinguishes surfaces that adhere soon after being brought together from a wound that discharges before later repair. He observes that increasing swelling or tension can change the appearance of an already closed wound. His procedural proposals are not part of the summary.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40260,7 +40260,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell contrasts closure of adjacent wound surfaces with slower healing through discharge and later repair. He notes that swelling and tension can change how a previously closed wound must be assessed.",
+      "meaning": "Ewell distinguishes surfaces that adhere soon after being brought together from a wound that discharges before later repair. He observes that increasing swelling or tension can change the appearance of an already closed wound. His procedural proposals are not part of the summary.",
       "aliases": [
         "wound adhesion",
         "wound healing"
@@ -40269,9 +40269,9 @@
   },
   {
     "id": "ewell1847-ewell-mortification",
-    "title": "Mortification and visible tissue changes",
+    "title": "What ‘Mortification’ Looked Like in Ewell’s Account",
     "category": "ailment",
-    "summary": "Ewell identifies mortification by a sequence of serious changes including swelling, blisters of variable color and darkening, distinguishing this from uncomplicated sprains. His historical treatment methods are not part of this summary.",
+    "summary": "Mortification is Ewell’s term for tissue death. He describes swelling, differently colored blisters and darkening as the condition proceeds, distinguishing the sequence from a simple sprain rather than making discoloration by itself the defining sign.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40286,7 +40286,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell identifies mortification by a sequence of serious changes including swelling, blisters of variable color and darkening, distinguishing this from uncomplicated sprains. His historical treatment methods are not part of this summary.",
+      "meaning": "Mortification is Ewell’s term for tissue death. He describes swelling, differently colored blisters and darkening as the condition proceeds, distinguishing the sequence from a simple sprain rather than making discoloration by itself the defining sign.",
       "aliases": [
         "gangrene",
         "mortification"
@@ -40296,8 +40296,8 @@
   {
     "id": "ewell-glossary-typhus-ewell-1847",
     "category": "conditions",
-    "title": "“Typhus” did not always mean the same thing",
-    "summary": "Ewell’s glossary groups “nervous,” “yellow” and “putrid” fevers under the same historical heading. Readers should not assume the old label identifies a modern pathogen or even one disease.",
+    "title": "Why ‘Typhus’ Was a Broader Word in Ewell’s Glossary",
+    "summary": "Ewell groups nervous, yellow and putrid fevers under the heading typhus. This shows overlap in his period vocabulary. A report using the term does not by itself identify the microorganism or the modern disease now called typhus.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40307,7 +40307,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell’s glossary groups “nervous,” “yellow” and “putrid” fevers under the same historical heading. Readers should not assume the old label identifies a modern pathogen or even one disease.",
+      "meaning": "Ewell groups nervous, yellow and putrid fevers under the heading typhus. This shows overlap in his period vocabulary. A report using the term does not by itself identify the microorganism or the modern disease now called typhus.",
       "aliases": [
         "Typhus",
         "Nervous fever",
@@ -40318,8 +40318,8 @@
   {
     "id": "ewell-glossary-vaccinous-variolous-ewell-1847",
     "category": "preparations",
-    "title": "Vaccinous and variolous in Ewell’s glossary",
-    "summary": "The glossary differentiates language for cowpox material from language for smallpox material. These are historical vocabulary entries, not instructions for handling either material.",
+    "title": "Vaccinous Means Cowpox; Variolous Means Smallpox",
+    "summary": "Ewell’s glossary distinguishes the words used for cowpox-related material and smallpox-related material. The distinction helps readers understand terms in nineteenth-century vaccination passages without implying that the substances or methods were interchangeable.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40329,7 +40329,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The glossary differentiates language for cowpox material from language for smallpox material. These are historical vocabulary entries, not instructions for handling either material.",
+      "meaning": "Ewell’s glossary distinguishes the words used for cowpox-related material and smallpox-related material. The distinction helps readers understand terms in nineteenth-century vaccination passages without implying that the substances or methods were interchangeable.",
       "aliases": [
         "Cowpox",
         "Smallpox",
@@ -40340,9 +40340,9 @@
   },
   {
     "id": "ewell1847-music-anger",
-    "title": "Music and anger in the 1847 hygiene essays",
+    "title": "Music, Anger, and Self-Restraint in Ewell’s Essays",
     "category": "History",
-    "summary": "The author moves from anger and self-restraint to literary and historical anecdotes about music calming intense emotion. It is an intellectual-history entry, not evidence that music treats disease.",
+    "summary": "Ewell moves from self-restraint to anecdotes about music interrupting moments of anger or agitation. Historical and literary examples do the work in his argument; they are evidence of how he thought about emotion, not medical treatment trials.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40372,7 +40372,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author moves from anger and self-restraint to literary and historical anecdotes about music calming intense emotion. It is an intellectual-history entry, not evidence that music treats disease.",
+      "meaning": "Ewell moves from self-restraint to anecdotes about music interrupting moments of anger or agitation. Historical and literary examples do the work in his argument; they are evidence of how he thought about emotion, not medical treatment trials.",
       "aliases": [
         "Clinias",
         "Flavianus",
@@ -40382,9 +40382,9 @@
   },
   {
     "id": "ewell1847-drinking-cycle",
-    "title": "Ewell’s account of repeated drinking",
+    "title": "Relief, Returning Distress, and the Drinking Cycle",
     "category": "History",
-    "summary": "The author describes using alcohol for relief, followed by return of distress and repeated use. He illustrates bodily harm with a Prometheus allegory and family consequences with period stories.",
+    "summary": "Ewell describes drinking for relief, the distress returning, and renewed drinking. He uses Prometheus as an image for recurring bodily damage and period stories to show how the cycle affected a household.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40419,7 +40419,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author describes using alcohol for relief, followed by return of distress and repeated use. He illustrates bodily harm with a Prometheus allegory and family consequences with period stories.",
+      "meaning": "Ewell describes drinking for relief, the distress returning, and renewed drinking. He uses Prometheus as an image for recurring bodily damage and period stories to show how the cycle affected a household.",
       "aliases": [
         "intemperance",
         "alcohol",
@@ -40429,9 +40429,9 @@
   },
   {
     "id": "ewell1847-stays-clothing",
-    "title": "Stays, flannel and household hygiene",
+    "title": "Stays, Flannel, and Ewell’s Clothing Advice",
     "category": "History",
-    "summary": "The manual criticizes restrictive stays for growing children, weighs warmth and appearance, and attributes highly speculative benefits to flannel and perspiration.",
+    "summary": "Ewell criticizes restrictive stays for growing children and distinguishes room for movement from questions of warmth and appearance. The case for less restrictive clothes is separable from his speculative argument that flannel and perspiration protected against illness.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40461,7 +40461,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual criticizes restrictive stays for growing children, weighs warmth and appearance, and attributes highly speculative benefits to flannel and perspiration.",
+      "meaning": "Ewell criticizes restrictive stays for growing children and distinguishes room for movement from questions of warmth and appearance. The case for less restrictive clothes is separable from his speculative argument that flannel and perspiration protected against illness.",
       "aliases": [
         "corsets",
         "Henry Cline",
@@ -40471,9 +40471,9 @@
   },
   {
     "id": "ewell1847-hygiene-cleanliness",
-    "title": "Cleanliness as a household routine",
+    "title": "Clean Bedding and Access to Bathing in Ewell’s Household Hygiene",
     "category": "History",
-    "summary": "The author argues for access to bathing and clean surroundings, mixing practical historical observations with aesthetic and moral claims.",
+    "summary": "Ewell’s hospital account describes bedding and ventilation, while the hygiene chapters argue that bathing and clean surroundings should be ordinary habits. Practical observations of washing and cleanliness sit alongside the book’s moral and aesthetic language.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40503,7 +40503,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author argues for access to bathing and clean surroundings, mixing practical historical observations with aesthetic and moral claims.",
+      "meaning": "Ewell’s hospital account describes bedding and ventilation, while the hygiene chapters argue that bathing and clean surroundings should be ordinary habits. Practical observations of washing and cleanliness sit alongside the book’s moral and aesthetic language.",
       "aliases": [
         "bathing",
         "The Spectator"
@@ -40512,9 +40512,9 @@
   },
   {
     "id": "ewell1847-religion-hygiene",
-    "title": "Religion and melancholy in Ewell’s hygiene",
+    "title": "Religion and Melancholy in Ewell’s Account of the Passions",
     "category": "History",
-    "summary": "The author explicitly places religion within a management-of-passions framework and distinguishes it from superstition, then quotes Zimmermann’s account of distress after illness.",
+    "summary": "Ewell places religion within his discussion of how people bear sorrow and distinguishes it from superstition. He also quotes Zimmermann about distress following illness. These belong to the book’s moral and historical account, not a clinical treatment plan.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40544,7 +40544,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author explicitly places religion within a management-of-passions framework and distinguishes it from superstition, then quotes Zimmermann’s account of distress after illness.",
+      "meaning": "Ewell places religion within his discussion of how people bear sorrow and distinguishes it from superstition. He also quotes Zimmermann about distress following illness. These belong to the book’s moral and historical account, not a clinical treatment plan.",
       "aliases": [
         "Zimmermann",
         "passions",
@@ -40554,9 +40554,9 @@
   },
   {
     "id": "ewell1847-fever-taxonomy",
-    "title": "How Ewell classified fever in 1847",
+    "title": "Why Ewell Called Some Fevers Symptomatic and Others Putrid",
     "category": "History",
-    "summary": "The book distinguishes local-injury-associated symptomatic fever from other period categories, and notes that ‘putrid’ did not mean literal putrefaction in the living body.",
+    "summary": "Symptomatic fever in Ewell can accompany an injury or inflammation elsewhere. Putrid is one of his other period terms, but he explicitly says it does not require literal decomposition in a living body. The categories reflect what observers thought linked different cases.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40586,7 +40586,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book distinguishes local-injury-associated symptomatic fever from other period categories, and notes that ‘putrid’ did not mean literal putrefaction in the living body.",
+      "meaning": "Symptomatic fever in Ewell can accompany an injury or inflammation elsewhere. Putrid is one of his other period terms, but he explicitly says it does not require literal decomposition in a living body. The categories reflect what observers thought linked different cases.",
       "aliases": [
         "phlogistic diathesis",
         "symptomatic fever",
@@ -40596,9 +40596,9 @@
   },
   {
     "id": "ewell1847-marsh-fever-miasma",
-    "title": "Marsh-air theories and observations of crowding",
+    "title": "Marsh Air, Crowding, and the Old Debate About Fever",
     "category": "History",
-    "summary": "Ewell distinguishes supposed emanations from marshland from human cases in crowded ships and hospitals, discussing bedding as a possible medium. These are historical hypotheses, not modern explanations of malaria.",
+    "summary": "Ewell reports hypotheses about air near marshes and separately considers illness aboard crowded ships and in hospitals, including the possible role of bedding. The grouping preserves several competing ideas about transmission rather than a modern explanation of malaria.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40628,7 +40628,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell distinguishes supposed emanations from marshland from human cases in crowded ships and hospitals, discussing bedding as a possible medium. These are historical hypotheses, not modern explanations of malaria.",
+      "meaning": "Ewell reports hypotheses about air near marshes and separately considers illness aboard crowded ships and in hospitals, including the possible role of bedding. The grouping preserves several competing ideas about transmission rather than a modern explanation of malaria.",
       "aliases": [
         "miasma",
         "marsh effluvia",
@@ -40638,9 +40638,9 @@
   },
   {
     "id": "ewell1847-intermittent-ague",
-    "title": "Intermittent fever and the stages of an ague",
+    "title": "How Often an Ague Returned: Daily, Tertian, or Quartan",
     "category": "Conditions",
-    "summary": "Ewell describes chills followed by heat and sweating and a clear interval, and uses recurrence to distinguish quotidian, tertian and quartan patterns.",
+    "summary": "Ewell describes shaking chill, heat and sweating followed by a clear interval. The rhythm of return gives the historical patterns their names: daily, every other day, or every third day in ordinary counting.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40670,7 +40670,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes chills followed by heat and sweating and a clear interval, and uses recurrence to distinguish quotidian, tertian and quartan patterns.",
+      "meaning": "Ewell describes shaking chill, heat and sweating followed by a clear interval. The rhythm of return gives the historical patterns their names: daily, every other day, or every third day in ordinary counting.",
       "aliases": [
         "ague",
         "quotidian",
@@ -40681,9 +40681,9 @@
   },
   {
     "id": "ewell1847-cinchona-to-quinine",
-    "title": "From Peruvian bark to quinine sulfate",
+    "title": "What Changed When Quinine Sulfate Replaced Whole Bark",
     "category": "History",
-    "summary": "A later note says quinine sulfate largely displaced whole cinchona bark. The nearby body text retains older bark accounts and the search for alternatives.",
+    "summary": "A later note in this edition says quinine sulfate had largely taken the place of whole cinchona bark. The surrounding text preserves older accounts of bark and the search for local substitutes, letting readers distinguish layers of practice in one edition.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40708,7 +40708,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A later note says quinine sulfate largely displaced whole cinchona bark. The nearby body text retains older bark accounts and the search for alternatives.",
+      "meaning": "A later note in this edition says quinine sulfate had largely taken the place of whole cinchona bark. The surrounding text preserves older accounts of bark and the search for local substitutes, letting readers distinguish layers of practice in one edition.",
       "aliases": [
         "Cinchona",
         "Peruvian bark",
@@ -48737,8 +48737,8 @@
   {
     "id": "stout-otitis-v-otalgia",
     "category": "condition",
-    "title": "Otitis versus otalgia in the 1885 manual",
-    "summary": "The manual contrasts deep throbbing inflammation and swelling with brief shooting earache without fever. Its labels and putative causes reflect nineteenth-century categories.",
+    "title": "Stout distinguishes ear inflammation from earache",
+    "summary": "Stout describes otitis as deep, throbbing pain with inflammation and swelling. Under otalgia, he describes shorter shooting pains without fever.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48758,7 +48758,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual contrasts deep throbbing inflammation and swelling with brief shooting earache without fever. Its labels and putative causes reflect nineteenth-century categories.",
+      "meaning": "Stout describes otitis as deep, throbbing pain with inflammation and swelling. Under otalgia, he describes shorter shooting pains without fever.",
       "aliases": [
         "Earache",
         "Otitis",
@@ -48769,8 +48769,8 @@
   {
     "id": "stout-surditas",
     "category": "condition",
-    "title": "Hardness of hearing or surditas",
-    "summary": "The manual distinguishes physical obstruction by wax or foreign bodies, injuries and disease affecting ear or nerve. It separately notices hearing difficulty following measles or scarlet fever.",
+    "title": "Why Stout listed several causes of hearing loss",
+    "summary": "Under ‘surditas,’ Stout distinguishes obstructions such as earwax or foreign bodies from injury or disease affecting the ear or its nerve. He also notices that hearing difficulties can follow measles or scarlet fever.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48785,7 +48785,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual distinguishes physical obstruction by wax or foreign bodies, injuries and disease affecting ear or nerve. It separately notices hearing difficulty following measles or scarlet fever.",
+      "meaning": "Under ‘surditas,’ Stout distinguishes obstructions such as earwax or foreign bodies from injury or disease affecting the ear or its nerve. He also notices that hearing difficulties can follow measles or scarlet fever.",
       "aliases": [
         "Deafness",
         "Hearing loss"
@@ -48795,8 +48795,8 @@
   {
     "id": "stout-ear-discharge",
     "category": "symptom",
-    "title": "Running of the ears",
-    "summary": "The text describes acute pain, fever and swelling followed by watery then thicker discharge, and notes occurrences after measles and scarlet fever. It records disagreement among treatment schools.",
+    "title": "What Stout meant by ‘running of the ears’",
+    "summary": "Stout describes pain, fever, and swelling followed by discharge that starts watery and later thickens. He notes cases following measles or scarlet fever and records disagreement among treatment schools.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48811,7 +48811,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The text describes acute pain, fever and swelling followed by watery then thicker discharge, and notes occurrences after measles and scarlet fever. It records disagreement among treatment schools.",
+      "meaning": "Stout describes pain, fever, and swelling followed by discharge that starts watery and later thickens. He notes cases following measles or scarlet fever and records disagreement among treatment schools.",
       "aliases": [
         "Otorrhoea",
         "Ear drainage"
@@ -48821,8 +48821,8 @@
   {
     "id": "stout-coryza-ozoena",
     "category": "condition",
-    "title": "Acute coryza and chronic ozoena",
-    "summary": "The book describes initial nasal blockage and watery discharge versus longer-lasting mucus and facial pain labeled chronic catarrh or nasal ulceration.",
+    "title": "A short-lived head cold versus persistent nasal symptoms",
+    "summary": "Stout’s acute coryza entry begins with blockage and watery discharge. His separate chronic entries describe persistent mucus and facial pain under terms such as chronic catarrh, ozoena, or nasal ulceration.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48847,7 +48847,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book describes initial nasal blockage and watery discharge versus longer-lasting mucus and facial pain labeled chronic catarrh or nasal ulceration.",
+      "meaning": "Stout’s acute coryza entry begins with blockage and watery discharge. His separate chronic entries describe persistent mucus and facial pain under terms such as chronic catarrh, ozoena, or nasal ulceration.",
       "aliases": [
         "Catarrh",
         "Cold in the head",
@@ -48883,8 +48883,8 @@
   {
     "id": "stout-facial-acne",
     "category": "history",
-    "title": "The manual’s three facial-acne labels",
-    "summary": "The author distinguishes simplex, rosacea and pustulosa by appearance and symptoms, but treats them together as disorders of blocked perspiration, an obsolete explanation.",
+    "title": "Three facial eruptions Stout grouped under ‘acne’",
+    "summary": "Stout distinguishes simplex, rosacea, and pustulosa by appearance but explains them together as blocked perspiration. That theory also shows how his grouping differs from current use of the terms.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48894,7 +48894,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author distinguishes simplex, rosacea and pustulosa by appearance and symptoms, but treats them together as disorders of blocked perspiration, an obsolete explanation.",
+      "meaning": "Stout distinguishes simplex, rosacea, and pustulosa by appearance but explains them together as blocked perspiration. That theory also shows how his grouping differs from current use of the terms.",
       "aliases": [
         "Acne simplex",
         "Acne rosacea",
@@ -48905,8 +48905,8 @@
   {
     "id": "stout-tic-douloureux",
     "category": "condition",
-    "title": "Tic douloureux in the 1885 manual",
-    "summary": "The manual connects facial pain to branches of the fifth cranial nerve. It describes intermittent shock-like or lancinating attacks, sometimes followed by numbness, and supplies period causal guesses that are not modern diagnosis.",
+    "title": "Shock-like facial pain under the name ‘tic douloureux’",
+    "summary": "Stout traces the pain to branches of the fifth cranial nerve. He describes intermittent, sharp or electric-like attacks and notes that numbness can follow.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48926,7 +48926,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual connects facial pain to branches of the fifth cranial nerve. It describes intermittent shock-like or lancinating attacks, sometimes followed by numbness, and supplies period causal guesses that are not modern diagnosis.",
+      "meaning": "Stout traces the pain to branches of the fifth cranial nerve. He describes intermittent, sharp or electric-like attacks and notes that numbness can follow.",
       "aliases": [
         "Trigeminal neuralgia",
         "Face-ache"
@@ -48936,8 +48936,8 @@
   {
     "id": "stout-trismus",
     "category": "condition",
-    "title": "Locked jaw and whole-body spasms",
-    "summary": "The book differentiates jaw-only trismus from postures bent forward, backward or sideways. It notes puncture wounds as preceding severe attacks while assigning an obsolete nerve-pressure mechanism.",
+    "title": "Locked jaw versus spasms involving the whole body",
+    "summary": "Stout distinguishes jaw-only trismus from spasms that bend the body forward, backward, or sideways. He observes that some severe attacks follow puncture wounds but explains them through an obsolete theory of nerve pressure.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48962,7 +48962,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book differentiates jaw-only trismus from postures bent forward, backward or sideways. It notes puncture wounds as preceding severe attacks while assigning an obsolete nerve-pressure mechanism.",
+      "meaning": "Stout distinguishes jaw-only trismus from spasms that bend the body forward, backward, or sideways. He observes that some severe attacks follow puncture wounds but explains them through an obsolete theory of nerve pressure.",
       "aliases": [
         "Tetanus",
         "Opisthotonos",
@@ -48999,8 +48999,8 @@
   {
     "id": "stout-glossitis",
     "category": "condition",
-    "title": "Glossitis and threatened airway",
-    "summary": "The manual describes red, painful tongue swelling, trouble swallowing or speaking, and possible airway compromise. Historical precipitating factors include burns and other injuries.",
+    "title": "Tongue inflammation and difficulty swallowing",
+    "summary": "Under glossitis, Stout records a red, painful, swollen tongue and trouble speaking or swallowing. He notes that severe swelling can obstruct breathing and discusses burns and other injuries among possible triggers.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49015,7 +49015,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual describes red, painful tongue swelling, trouble swallowing or speaking, and possible airway compromise. Historical precipitating factors include burns and other injuries.",
+      "meaning": "Under glossitis, Stout records a red, painful, swollen tongue and trouble speaking or swallowing. He notes that severe swelling can obstruct breathing and discusses burns and other injuries among possible triggers.",
       "aliases": [
         "Tongue swelling",
         "Inflammation of the tongue"
@@ -49025,8 +49025,8 @@
   {
     "id": "stout-stomacace",
     "category": "condition",
-    "title": "Stomacace or destructive canker of the mouth",
-    "summary": "The childhood presentation described is more severe than a solitary canker sore: bleeding spongy gums, ulceration or false membrane, bad breath and sometimes loosening teeth.",
+    "title": "‘Stomacace’ meant more than one canker sore",
+    "summary": "Stout describes a serious illness in children involving swollen, bleeding gums, ulceration or a false membrane, foul breath, and sometimes loose teeth.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49046,7 +49046,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The childhood presentation described is more severe than a solitary canker sore: bleeding spongy gums, ulceration or false membrane, bad breath and sometimes loosening teeth.",
+      "meaning": "Stout describes a serious illness in children involving swollen, bleeding gums, ulceration or a false membrane, foul breath, and sometimes loose teeth.",
       "aliases": [
         "Canker of the mouth",
         "Ulcerative stomatitis"
@@ -49113,8 +49113,8 @@
   {
     "id": "stout-quinsy",
     "category": "condition",
-    "title": "Quinsy and painful swallowing",
-    "summary": "The manual groups fever, sore swollen tonsils, thick voice, painful swallowing and possible abscess or airway obstruction under quinsy.",
+    "title": "Quinsy in Stout’s account of a painfully swollen throat",
+    "summary": "Stout describes fever, swollen tonsils, a thickened voice and painful swallowing. His account includes cases in which an abscess or swelling could obstruct the airway.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49124,7 +49124,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual groups fever, sore swollen tonsils, thick voice, painful swallowing and possible abscess or airway obstruction under quinsy.",
+      "meaning": "Stout describes fever, swollen tonsils, a thickened voice and painful swallowing. His account includes cases in which an abscess or swelling could obstruct the airway.",
       "aliases": [
         "Quinsy",
         "Tonsillar abscess"
@@ -49134,8 +49134,8 @@
   {
     "id": "stout-angina-gangrenosa",
     "category": "condition",
-    "title": "Malignant quinsy or angina gangrenosa",
-    "summary": "The manual describes an ulcerating throat illness with fever, offensive discharge, neck swelling and profound weakness; compares the syndrome with the sore throat of severe scarlet fever without asserting one modern diagnosis.",
+    "title": "Malignant quinsy and the ulcerating throat",
+    "summary": "Under malignant quinsy or ‘angina gangrenosa,’ Stout describes fever, throat ulceration, foul discharge, swelling around the neck, and profound weakness. He compares this picture with severe scarlet fever without making them the same illness.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49155,7 +49155,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual describes an ulcerating throat illness with fever, offensive discharge, neck swelling and profound weakness; compares the syndrome with the sore throat of severe scarlet fever without asserting one modern diagnosis.",
+      "meaning": "Under malignant quinsy or ‘angina gangrenosa,’ Stout describes fever, throat ulceration, foul discharge, swelling around the neck, and profound weakness. He compares this picture with severe scarlet fever without making them the same illness.",
       "aliases": [
         "Putrid sore throat",
         "Malignant quinsy"
@@ -49258,8 +49258,8 @@
   {
     "id": "stout-stout-cough-sign",
     "category": "symptom",
-    "title": "Cough as a shared symptom",
-    "summary": "The manual explicitly directs readers from cough to underlying pneumonia, bronchitis or influenza rather than treating every case as a standalone disease.",
+    "title": "Why Stout treated cough as a symptom",
+    "summary": "Stout points readers from cough to separate accounts of pneumonia, bronchitis, or influenza. In his organization, the underlying illness mattered more than the mere presence of a cough.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49279,7 +49279,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The manual explicitly directs readers from cough to underlying pneumonia, bronchitis or influenza rather than treating every case as a standalone disease.",
+      "meaning": "Stout points readers from cough to separate accounts of pneumonia, bronchitis, or influenza. In his organization, the underlying illness mattered more than the mere presence of a cough.",
       "aliases": [
         "Spasmodic cough",
         "Hacking cough"
@@ -49342,8 +49342,8 @@
   {
     "id": "stout-stout-carditis",
     "category": "condition",
-    "title": "Corditis, endocarditis and pericarditis",
-    "summary": "The manual separates the heart muscle, inner lining and surrounding membrane anatomically, but discusses fever, chest pain and breathlessness together in its treatment scheme.",
+    "title": "The three layers named in Stout’s heart inflammation chapter",
+    "summary": "The manual distinguishes inflammation of the heart muscle, the inner lining, and the surrounding membrane. It discusses fever, chest pain, and breathlessness together even though the three names describe different locations.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49358,7 +49358,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The manual separates the heart muscle, inner lining and surrounding membrane anatomically, but discusses fever, chest pain and breathlessness together in its treatment scheme.",
+      "meaning": "The manual distinguishes inflammation of the heart muscle, the inner lining, and the surrounding membrane. It discusses fever, chest pain, and breathlessness together even though the three names describe different locations.",
       "aliases": [
         "Corditis",
         "Carditis",
@@ -49396,8 +49396,8 @@
   {
     "id": "stout-stout-breast-pang",
     "category": "condition",
-    "title": "Breast pang or angina pectoris",
-    "summary": "The book describes paroxysms of chest pain traveling to the back, shoulder or arm, associated with cold sweat and anguish; notes exertion as a trigger and structural heart or arterial disease as possible contributors.",
+    "title": "Angina pectoris, once called ‘breast pang’",
+    "summary": "Stout describes attacks of chest pain that can travel to the shoulder, arm, or back, sometimes with cold sweats and distress. He identifies exertion as one trigger and discusses disease of the heart or arteries among possible explanations.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49412,7 +49412,7 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book describes paroxysms of chest pain traveling to the back, shoulder or arm, associated with cold sweat and anguish; notes exertion as a trigger and structural heart or arterial disease as possible contributors.",
+      "meaning": "Stout describes attacks of chest pain that can travel to the shoulder, arm, or back, sometimes with cold sweats and distress. He identifies exertion as one trigger and discusses disease of the heart or arteries among possible explanations.",
       "aliases": [
         "Angina pectoris",
         "Neuralgia of the heart"
@@ -49422,8 +49422,8 @@
   {
     "id": "stout-stout-hemoptysis",
     "category": "symptom",
-    "title": "Hemoptysis and vomiting blood",
-    "summary": "The book distinguishes blood brought up with coughing, often bright or frothy, from blood mixed with stomach contents. It recognizes a range of severity and does not identify a sole cause.",
+    "title": "Coughing blood and vomiting blood in Stout",
+    "summary": "Stout distinguishes blood brought up by coughing, sometimes bright or frothy, from blood mixed with stomach contents. He does not reduce either pattern to a single cause.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49438,7 +49438,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The book distinguishes blood brought up with coughing, often bright or frothy, from blood mixed with stomach contents. It recognizes a range of severity and does not identify a sole cause.",
+      "meaning": "Stout distinguishes blood brought up by coughing, sometimes bright or frothy, from blood mixed with stomach contents. He does not reduce either pattern to a single cause.",
       "aliases": [
         "Coughing blood",
         "Pulmonary hemorrhage"
@@ -49620,8 +49620,8 @@
   {
     "id": "stout85-retention",
     "category": "symptoms",
-    "title": "Retention and incontinence were separate entries",
-    "summary": "The urinary chapter separates an inability to pass urine from involuntary loss, including nighttime wetting in children. The contrast remains useful when reading the book’s older terminology.",
+    "title": "Urinary retention and incontinence are different symptoms",
+    "summary": "Stout separates difficulty or inability to pass urine from involuntary leakage. The incontinence entry includes nighttime wetting in children.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49636,7 +49636,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The urinary chapter separates an inability to pass urine from involuntary loss, including nighttime wetting in children. The contrast remains useful when reading the book’s older terminology.",
+      "meaning": "Stout separates difficulty or inability to pass urine from involuntary leakage. The incontinence entry includes nighttime wetting in children.",
       "aliases": [
         "urinary retention",
         "incontinence"
@@ -49646,8 +49646,8 @@
   {
     "id": "stout85-local-school",
     "category": "reference",
-    "title": "A Chicago classroom inside a household manual",
-    "summary": "The author places an example attributed to Hahnemann Medical College, Chicago, within a chapter structured by competing approaches, showing how nineteenth-century teaching might reach family readers.",
+    "title": "How a Chicago teaching example reached household readers",
+    "summary": "Stout attributes one example to Hahnemann Medical College in Chicago. Its place in a chapter organized by competing schools shows how teaching material from one school traveled into a family handbook.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49667,7 +49667,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author places an example attributed to Hahnemann Medical College, Chicago, within a chapter structured by competing approaches, showing how nineteenth-century teaching might reach family readers.",
+      "meaning": "Stout attributes one example to Hahnemann Medical College in Chicago. Its place in a chapter organized by competing schools shows how teaching material from one school traveled into a family handbook.",
       "aliases": [
         "Hahnemann Medical College",
         "Chicago",
@@ -49797,8 +49797,8 @@
   {
     "id": "stout85-milk-fever",
     "category": "reference",
-    "title": "Why Stout divided early breast complaints by timing",
-    "summary": "Stout describes ‘milk fever’ shortly after confinement and separates it from persistent milk leakage, soreness of the nipples, and breast inflammation. The categories preserve the book’s historical organization rather than establishing current diagnoses.",
+    "title": "How Stout grouped breast complaints after birth",
+    "summary": "Stout discusses ‘milk fever’ shortly after childbirth in a separate entry from persistent leakage, sore nipples, and breast inflammation. The headings show what the manual distinguished, rather than providing current diagnostic categories.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49823,7 +49823,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Stout describes ‘milk fever’ shortly after confinement and separates it from persistent milk leakage, soreness of the nipples, and breast inflammation. The categories preserve the book’s historical organization rather than establishing current diagnoses.",
+      "meaning": "Stout discusses ‘milk fever’ shortly after childbirth in a separate entry from persistent leakage, sore nipples, and breast inflammation. The headings show what the manual distinguished, rather than providing current diagnostic categories.",
       "aliases": [
         "milk fever",
         "lactation"
@@ -49833,8 +49833,8 @@
   {
     "id": "stout85-milk-leg",
     "category": "conditions",
-    "title": "What the manual called “milk leg”",
-    "summary": "The author considers postpartum fever and the distinctive painful swelling of a leg in neighboring but separate sections. The original label records a historical diagnosis, not a prescription or an explanation that the symptoms were caused by milk.",
+    "title": "What ‘milk leg’ meant after childbirth",
+    "summary": "Stout discusses a distinct painful swelling of one leg under the historical name ‘milk leg.’ It appears separately from postpartum fever; the label does not establish that milk caused the swelling.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49854,7 +49854,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author considers postpartum fever and the distinctive painful swelling of a leg in neighboring but separate sections. The original label records a historical diagnosis, not a prescription or an explanation that the symptoms were caused by milk.",
+      "meaning": "Stout discusses a distinct painful swelling of one leg under the historical name ‘milk leg.’ It appears separately from postpartum fever; the label does not establish that milk caused the swelling.",
       "aliases": [
         "milk leg",
         "postpartum swelling"
@@ -49886,9 +49886,9 @@
   },
   {
     "id": "stout1885-pertussis-complications",
-    "title": "Pertussis and severe repeated paroxysms",
+    "title": "Whooping cough and closely spaced coughing fits",
     "category": "ailment",
-    "summary": "The infant section distinguishes ordinary onset and contagiousness from severe closely spaced coughing fits that could be accompanied by bleeding.",
+    "summary": "The childhood chapter describes whooping cough as contagious and distinguishes its early course from repeated, closely spaced fits. Stout notes that bleeding could occur in severe cases.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49903,15 +49903,15 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The infant section distinguishes ordinary onset and contagiousness from severe closely spaced coughing fits that could be accompanied by bleeding.",
+      "meaning": "The childhood chapter describes whooping cough as contagious and distinguishes its early course from repeated, closely spaced fits. Stout notes that bleeding could occur in severe cases.",
       "aliases": []
     }
   },
   {
     "id": "stout1885-hydrocephalus-term",
-    "title": "Dropsy of the brain",
+    "title": "Hydrocephalus, historically ‘dropsy of the brain’",
     "category": "ailment",
-    "summary": "The manual uses dropsy of the brain as a name for hydrocephalus and links its clinical description to fluid accumulation within the skull, while presenting several period treatment traditions.",
+    "summary": "Stout uses ‘dropsy of the brain’ for hydrocephalus and explains the condition in terms of fluid collecting within the skull. The chapter then presents responses from several historical schools.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49926,7 +49926,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The manual uses dropsy of the brain as a name for hydrocephalus and links its clinical description to fluid accumulation within the skull, while presenting several period treatment traditions.",
+      "meaning": "Stout uses ‘dropsy of the brain’ for hydrocephalus and explains the condition in terms of fluid collecting within the skull. The chapter then presents responses from several historical schools.",
       "aliases": []
     }
   },
@@ -49960,9 +49960,9 @@
   },
   {
     "id": "stout1885-sickroom-air-bedding",
-    "title": "What Stout cared about in the sick room",
+    "title": "What Stout wanted attendants to notice in the sickroom",
     "category": "history",
-    "summary": "Stout pays attention to the bedding, the ability to move a patient, and the immediate atmosphere. He objects to routine room fumigation and discusses convalescent nourishment separately.",
+    "summary": "Stout considers bedding, moving a patient, and the air in the room. He objects to routine fumigation and discusses feeding during recovery separately.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49982,7 +49982,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Stout pays attention to the bedding, the ability to move a patient, and the immediate atmosphere. He objects to routine room fumigation and discusses convalescent nourishment separately.",
+      "meaning": "Stout considers bedding, moving a patient, and the air in the room. He objects to routine fumigation and discusses feeding during recovery separately.",
       "aliases": []
     }
   },
@@ -50016,9 +50016,9 @@
   },
   {
     "id": "stout1885-stout-pharmacy-forms",
-    "title": "Pharmacy forms in Stout: liniments, tinctures and powders",
+    "title": "How Stout organized a household pharmacy",
     "category": "history",
-    "summary": "The author distinguishes external compounds from botanical extracts and powders. The section describes how household pharmacy was organized and closes with a printed measures table.",
+    "summary": "Stout separates forms such as liniments, tinctures, and powders rather than listing every preparation in one sequence. A printed table of measures closes the section.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50043,15 +50043,15 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author distinguishes external compounds from botanical extracts and powders. The section describes how household pharmacy was organized and closes with a printed measures table.",
+      "meaning": "Stout separates forms such as liniments, tinctures, and powders rather than listing every preparation in one sequence. A printed table of measures closes the section.",
       "aliases": []
     }
   },
   {
     "id": "stout1885-stout-symptom-table",
-    "title": "Stout's symptom table as a book-finding aid",
+    "title": "How to use Stout’s rear symptom table to find a chapter",
     "category": "reference",
-    "summary": "The rear table groups complaints by recognizable signs and body region, then summarizes infant presentations separately. It serves as a historical navigation aid, not validated diagnostic rules.",
+    "summary": "The table groups recognizable signs by body region and puts infant complaints in a separate list. It helps readers find the relevant historical text; it is not a tool for diagnosing symptoms.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50076,15 +50076,15 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The rear table groups complaints by recognizable signs and body region, then summarizes infant presentations separately. It serves as a historical navigation aid, not validated diagnostic rules.",
+      "meaning": "The table groups recognizable signs by body region and puts infant complaints in a separate list. It helps readers find the relevant historical text; it is not a tool for diagnosing symptoms.",
       "aliases": []
     }
   },
   {
     "id": "stout1885-stout-scrofula-supplement",
-    "title": "Scrofula in the rear supplement",
+    "title": "‘King’s evil’ in Stout’s supplement",
     "category": "ailment",
-    "summary": "The supplement gives the historical name King's evil and discusses gland swelling and suppuration. It is a separate entry from the general index and preserves Stout's terminology.",
+    "summary": "The supplement uses ‘King’s evil’ as another name for scrofula and describes swollen glands that may form pus. This is a separate account, not merely an index term.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50099,7 +50099,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The supplement gives the historical name King's evil and discusses gland swelling and suppuration. It is a separate entry from the general index and preserves Stout's terminology.",
+      "meaning": "The supplement uses ‘King’s evil’ as another name for scrofula and describes swollen glands that may form pus. This is a separate account, not merely an index term.",
       "aliases": []
     }
   },
@@ -50137,8 +50137,8 @@
   {
     "id": "stout-climate-resorts",
     "category": "history",
-    "title": "Climates recommended for consumptives",
-    "summary": "The book recommends outdoor activity and a mild climate, naming places including New Mexico, northern Texas, Pau, Biarritz and Madeira. These are historical resort practices, not validated cures for pulmonary tuberculosis.",
+    "title": "Places Stout recommended for people with ‘consumption’",
+    "summary": "Stout names New Mexico, northern Texas, Pau, Biarritz, and Madeira when discussing outdoor life and mild climates. The list documents a historical resort practice, not evidence that a change of climate cured tuberculosis.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50148,7 +50148,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book recommends outdoor activity and a mild climate, naming places including New Mexico, northern Texas, Pau, Biarritz and Madeira. These are historical resort practices, not validated cures for pulmonary tuberculosis.",
+      "meaning": "Stout names New Mexico, northern Texas, Pau, Biarritz, and Madeira when discussing outdoor life and mild climates. The list documents a historical resort practice, not evidence that a change of climate cured tuberculosis.",
       "aliases": [
         "Climate treatment",
         "Consumption"
@@ -52822,7 +52822,7 @@
     "id": "gunn1867-medical-flora-sarsaparilla",
     "title": "Sarsaparilla and Sassafras Are Separate Flora Entries",
     "category": "Botanical",
-    "summary": "Gunn's revised flora distinguishes Smilax sarsaparilla from sassafras, which it places under Laurus. It treats the sassafras root bark and oil as distinct materials.",
+    "summary": "The revised flora gives sarsaparilla (Smilax sarsaparilla) and sassafras separate entries. Sassafras appears under the older name Laurus, and Gunn treats its root bark and oil as distinct materials.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52837,7 +52837,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn's revised flora distinguishes Smilax sarsaparilla from sassafras, which it places under Laurus. It treats the sassafras root bark and oil as distinct materials.",
+      "meaning": "The revised flora gives sarsaparilla (Smilax sarsaparilla) and sassafras separate entries. Sassafras appears under the older name Laurus, and Gunn treats its root bark and oil as distinct materials.",
       "aliases": []
     }
   },
@@ -52845,7 +52845,7 @@
     "id": "gunn1867-nursing-quiet",
     "title": "Rest, Noise and Visitor Behavior in the Sickroom",
     "category": "History",
-    "summary": "Gunn discusses avoiding unnecessary visitors and interruptions, keeping appointments with patients, and not whispering at the bedside.",
+    "summary": "Gunn writes that sleep can be disturbed by avoidable noise, unexpected visitors or whispering at the bedside. He asks attendants to keep promises and appointments and arrange conversations so patients do not have to strain to take part.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52885,7 +52885,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn discusses avoiding unnecessary visitors and interruptions, keeping appointments with patients, and not whispering at the bedside.",
+      "meaning": "Gunn writes that sleep can be disturbed by avoidable noise, unexpected visitors or whispering at the bedside. He asks attendants to keep promises and appointments and arrange conversations so patients do not have to strain to take part.",
       "aliases": []
     }
   },
@@ -52951,40 +52951,48 @@
     "id": "gunn1867-muscle-figures",
     "title": "Front and Back Muscle Figures in the 1867 Edition",
     "category": "Anatomy",
-    "summary": "The revised scan includes a named muscle key and captioned Figure 3 anterior and Figure 4 posterior views.",
+    "summary": "The revised edition includes a numbered key for two muscle engravings: Figure 3 shows the front of the body and Figure 4 the back. The key also describes the actions of some posterior muscles.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 1032,
-        "label": "Front and Back Muscle Figures in the 1867 Edition"
+        "label": "Numbered muscle key"
       },
       {
         "book": "gunn-1867",
         "page": 1033,
-        "label": "Front and Back Muscle Figures in the 1867 Edition"
+        "label": "Posterior muscle names and actions"
       },
       {
         "book": "gunn-1867",
         "page": 1034,
-        "label": "Front and Back Muscle Figures in the 1867 Edition"
+        "label": "Figure 3: anterior muscles",
+        "view": "plate"
       },
       {
         "book": "gunn-1867",
         "page": 1035,
-        "label": "Front and Back Muscle Figures in the 1867 Edition"
+        "label": "Figure 4: posterior muscles",
+        "view": "plate"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised scan includes a named muscle key and captioned Figure 3 anterior and Figure 4 posterior views.",
+      "meaning": "The revised edition includes a numbered key for two muscle engravings: Figure 3 shows the front of the body and Figure 4 the back. The key also describes the actions of some posterior muscles.",
       "aliases": []
+    },
+    "plate": {
+      "book": "gunn-1867",
+      "page": 1034,
+      "label": "Figure 3: anterior muscles",
+      "view": "plate"
     }
   },
   {
     "id": "gunn1867-circulation-and-valves",
     "title": "Heart Chambers, Valves and Blood Circulation",
     "category": "Anatomy",
-    "summary": "The revised appendix describes cardiac chambers and the motion of blood through the vessels, credits William Harvey and discusses how valves prevent reversal.",
+    "summary": "The appendix follows blood through the heart’s chambers and vessels and explains the part valves play in preventing backward flow. It compares branching vessels to a tree and credits William Harvey in its account of circulation.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53034,7 +53042,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised appendix describes cardiac chambers and the motion of blood through the vessels, credits William Harvey and discusses how valves prevent reversal.",
+      "meaning": "The appendix follows blood through the heart’s chambers and vessels and explains the part valves play in preventing backward flow. It compares branching vessels to a tree and credits William Harvey in its account of circulation.",
       "aliases": []
     }
   },
@@ -53042,7 +53050,7 @@
     "id": "gunn1867-muscle-origin-insertion",
     "title": "Muscle Origin, Insertion and Control",
     "category": "Anatomy",
-    "summary": "The anatomy section differentiates muscle fiber and attachments, describes origin and insertion, and groups actions by degree of voluntary control.",
+    "summary": "The anatomy appendix identifies muscle fibers and their attachments, then defines ‘origin’ and ‘insertion’ as different points of attachment. Its next distinction concerns how far muscle actions are under voluntary control.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53067,7 +53075,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The anatomy section differentiates muscle fiber and attachments, describes origin and insertion, and groups actions by degree of voluntary control.",
+      "meaning": "The anatomy appendix identifies muscle fibers and their attachments, then defines ‘origin’ and ‘insertion’ as different points of attachment. Its next distinction concerns how far muscle actions are under voluntary control.",
       "aliases": []
     }
   },
@@ -53075,7 +53083,7 @@
     "id": "gunn1867-nursing-cookery",
     "title": "Gruels, Broths and Bread in Historical Nursing",
     "category": "History",
-    "summary": "The revised nursing chapter closes with food forms intended for sickrooms, including soft preparations and bread. It illustrates a household food tradition rather than prescribing a diet.",
+    "summary": "The nursing chapter describes gruels, stock, soft foods and bread as forms suited to the nineteenth-century sickroom or to convalescence. These pages show how household cooks varied texture and richness.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53110,7 +53118,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised nursing chapter closes with food forms intended for sickrooms, including soft preparations and bread. It illustrates a household food tradition rather than prescribing a diet.",
+      "meaning": "The nursing chapter describes gruels, stock, soft foods and bread as forms suited to the nineteenth-century sickroom or to convalescence. These pages show how household cooks varied texture and richness.",
       "aliases": []
     }
   },
@@ -53118,7 +53126,7 @@
     "id": "gunn1867-air-in-workshops",
     "title": "Ventilation in Houses, Workshops and Public Buildings",
     "category": "History",
-    "summary": "The sanitary supplement discusses poor ventilation across private, industrial and public spaces. Its argument compares worker exposure, crowded rooms and proposed public standards; its gas estimates are historical.",
+    "summary": "The supplement treats poor ventilation as a concern in workshops and public buildings and also in well-to-do private homes. It compares occupied spaces and argues for sanitary rules; its estimates of gases in room air belong to the period.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53163,7 +53171,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The sanitary supplement discusses poor ventilation across private, industrial and public spaces. Its argument compares worker exposure, crowded rooms and proposed public standards; its gas estimates are historical.",
+      "meaning": "The supplement treats poor ventilation as a concern in workshops and public buildings and also in well-to-do private homes. It compares occupied spaces and argues for sanitary rules; its estimates of gases in room air belong to the period.",
       "aliases": []
     }
   },
@@ -53224,7 +53232,7 @@
     "id": "gunn1867-deodorizing-not-ventilation",
     "title": "Why Deodorizing Was Not a Substitute for Clean Air",
     "category": "History",
-    "summary": "The sanitary text connects removal of waste, cleaning and ventilation, and distinguishes control of odors from other forms of hygiene. It also uses miasma and proposed oxidants in the context of nineteenth-century theory.",
+    "summary": "The sanitary supplement draws a practical distinction between removing waste and changing a room’s smell. It regards washing and ventilation as basic measures, while cataloging deodorizers and discussing ozone and miasma within period theory.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53264,7 +53272,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The sanitary text connects removal of waste, cleaning and ventilation, and distinguishes control of odors from other forms of hygiene. It also uses miasma and proposed oxidants in the context of nineteenth-century theory.",
+      "meaning": "The sanitary supplement draws a practical distinction between removing waste and changing a room’s smell. It regards washing and ventilation as basic measures, while cataloging deodorizers and discussing ozone and miasma within period theory.",
       "aliases": []
     }
   },
@@ -53335,7 +53343,7 @@
     "id": "gd-hemorrhage-origin-goodenough-1904",
     "category": "conditions",
     "title": "Where the book thought the bleeding came from",
-    "summary": "The chapter compares frothy blood brought up with coughing, blood mixed with stomach contents and dark clots attributed to an overnight nosebleed. Its assurances are historical and are not a basis for deciding whether bleeding is serious.",
+    "summary": "Goodenough distinguishes frothy blood brought up by coughing, blood mixed with stomach contents, and dark clots he sometimes attributed to a prior nosebleed. These are historical descriptions of different possible sources, not a way to rule out serious bleeding.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53350,7 +53358,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The chapter compares frothy blood brought up with coughing, blood mixed with stomach contents and dark clots attributed to an overnight nosebleed. Its assurances are historical and are not a basis for deciding whether bleeding is serious.",
+      "meaning": "Goodenough distinguishes frothy blood brought up by coughing, blood mixed with stomach contents, and dark clots he sometimes attributed to a prior nosebleed. These are historical descriptions of different possible sources, not a way to rule out serious bleeding.",
       "aliases": [
         "Hemorrhage",
         "Spitting of blood",
@@ -53452,7 +53460,7 @@
     "id": "gunn-1867-red-gum-yellow-gum",
     "category": "physicians",
     "title": "Red gum, yellow gum and milk scab",
-    "summary": "Gunn assigns different old names to a papular infant rash, yellowish skin with sleepiness, and forehead scabs. Some of the causes and remedies he assigns reflect nineteenth-century assumptions.",
+    "summary": "Gunn calls a papular infant rash ‘red gum,’ uses ‘yellow gum’ for yellowish skin with sleepiness and poor nursing, and describes ‘milk scab’ as scabs on the forehead. The old labels and proposed causes do not necessarily correspond to present diagnoses.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53472,7 +53480,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn assigns different old names to a papular infant rash, yellowish skin with sleepiness, and forehead scabs. Some of the causes and remedies he assigns reflect nineteenth-century assumptions.",
+      "meaning": "Gunn calls a papular infant rash ‘red gum,’ uses ‘yellow gum’ for yellowish skin with sleepiness and poor nursing, and describes ‘milk scab’ as scabs on the forehead. The old labels and proposed causes do not necessarily correspond to present diagnoses.",
       "aliases": [
         "Red gum, yellow gum and milk scab"
       ]
@@ -53482,7 +53490,7 @@
     "id": "gunn-1867-infant-summer-diarrhea",
     "category": "physicians",
     "title": "Summer complaint in the 1867 edition",
-    "summary": "Gunn records the danger of prolonged summer diarrhea, distinguishing it from especially severe vomiting and purging and from small bloody stools. His historical remedies include hazardous medicines, and are not current treatment.",
+    "summary": "Gunn separates prolonged summer diarrhea from severe vomiting and purging, and distinguishes both from the small bloody stools described under dysentery. He says prolonged illness could be fatal; the categories and treatment reflect nineteenth-century practice.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53512,7 +53520,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn records the danger of prolonged summer diarrhea, distinguishing it from especially severe vomiting and purging and from small bloody stools. His historical remedies include hazardous medicines, and are not current treatment.",
+      "meaning": "Gunn separates prolonged summer diarrhea from severe vomiting and purging, and distinguishes both from the small bloody stools described under dysentery. He says prolonged illness could be fatal; the categories and treatment reflect nineteenth-century practice.",
       "aliases": [
         "Summer complaint in the 1867 edition"
       ]
@@ -53522,7 +53530,7 @@
     "id": "gunn-1867-infant-snuffles",
     "category": "physicians",
     "title": "‘Snuffles’ and interrupted suckling",
-    "summary": "Gunn uses ‘snuffles’ for nasal blockage that made an infant pause or struggle to breathe while sucking, separately from his accounts of colic and teething.",
+    "summary": "Gunn uses ‘snuffles’ for nasal obstruction that causes an infant to pause or struggle for breath while suckling. He describes it separately from colic and teething.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53532,7 +53540,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses ‘snuffles’ for nasal blockage that made an infant pause or struggle to breathe while sucking, separately from his accounts of colic and teething.",
+      "meaning": "Gunn uses ‘snuffles’ for nasal obstruction that causes an infant to pause or struggle for breath while suckling. He describes it separately from colic and teething.",
       "aliases": [
         "‘Snuffles’ and interrupted suckling"
       ]
@@ -53577,7 +53585,7 @@
     "id": "gunn-1867-barking-croup",
     "category": "physicians",
     "title": "Croup’s nocturnal barking cough",
-    "summary": "Gunn describes a nighttime cough like barking or crowing, often following hoarseness and cold-like symptoms, and recounts the distress of advancing breathing difficulty. The historical treatment section contains dangerous practices.",
+    "summary": "Gunn describes croup beginning with hoarseness or cold-like signs and progressing in some children to a barking or crowing cough, often at night. He recounts distress as breathing becomes harder; the period treatment discussion is separate.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53597,7 +53605,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a nighttime cough like barking or crowing, often following hoarseness and cold-like symptoms, and recounts the distress of advancing breathing difficulty. The historical treatment section contains dangerous practices.",
+      "meaning": "Gunn describes croup beginning with hoarseness or cold-like signs and progressing in some children to a barking or crowing cough, often at night. He recounts distress as breathing becomes harder; the period treatment discussion is separate.",
       "aliases": [
         "Croup’s nocturnal barking cough"
       ]
@@ -53802,7 +53810,7 @@
     "id": "gunn-1867-ulcer-margins-and-veins",
     "category": "physicians",
     "title": "Old sore legs: ulcer margins and swollen veins",
-    "summary": "Gunn differentiates historical ulcer types by margins, tenderness and discharge, then associates ulceration near the ankle with visibly swollen veins and lower-leg edema.",
+    "summary": "Gunn distinguishes painful ulcers that bleed readily from more sluggish sores with pale tissue and thicker drainage. He describes another pattern near the ankle alongside enlarged veins and swelling of the lower leg.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53832,7 +53840,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn differentiates historical ulcer types by margins, tenderness and discharge, then associates ulceration near the ankle with visibly swollen veins and lower-leg edema.",
+      "meaning": "Gunn distinguishes painful ulcers that bleed readily from more sluggish sores with pale tissue and thicker drainage. He describes another pattern near the ankle alongside enlarged veins and swelling of the lower leg.",
       "aliases": [
         "Old sore legs: ulcer margins and swollen veins"
       ]
@@ -53842,7 +53850,7 @@
     "id": "gunn-1867-mortification-demarcation",
     "category": "physicians",
     "title": "Mortification and the line of demarcation",
-    "summary": "Gunn describes cold, dark tissue and names the visible boundary between living and dead tissue the ‘line of demarcation.’ His suggested interventions are historical, not current care.",
+    "summary": "Gunn describes dark, cold tissue, sometimes with blisters, in his account of mortification. He uses ‘line of demarcation’ for the visible boundary between dead and living tissue.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53862,7 +53870,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes cold, dark tissue and names the visible boundary between living and dead tissue the ‘line of demarcation.’ His suggested interventions are historical, not current care.",
+      "meaning": "Gunn describes dark, cold tissue, sometimes with blisters, in his account of mortification. He uses ‘line of demarcation’ for the visible boundary between dead and living tissue.",
       "aliases": [
         "Mortification and the line of demarcation"
       ]
@@ -53872,7 +53880,7 @@
     "id": "gunn-1867-consistency-and-hernia",
     "category": "physicians",
     "title": "What Gunn called rupture, hernia and strangulation",
-    "summary": "Gunn distinguishes reducible, incarcerated and strangulated hernia and recognizes that a protrusion may contain intestine, omentum or both.",
+    "summary": "Gunn classifies hernia by site and whether a protrusion can return. He distinguishes incarceration from strangulation and notes that the protruding material may be intestine, omentum or both.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53887,7 +53895,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes reducible, incarcerated and strangulated hernia and recognizes that a protrusion may contain intestine, omentum or both.",
+      "meaning": "Gunn classifies hernia by site and whether a protrusion can return. He distinguishes incarceration from strangulation and notes that the protruding material may be intestine, omentum or both.",
       "aliases": [
         "What Gunn called rupture, hernia and strangulation"
       ]
@@ -53922,7 +53930,7 @@
     "id": "gunn-1867-buckle-and-braid",
     "category": "physicians",
     "title": "Gaze, suggestion and animal magnetism",
-    "summary": "Gunn places James Braid’s fixed-gaze demonstrations beside earlier ideas of animal magnetism. He also recounts William Buckland’s practical joke about supposed alligator soup to show how suggestion can alter experience.",
+    "summary": "Gunn sets James Braid’s fixed-gaze demonstrations alongside animal-magnetism theories and records that people did not all respond alike. In William Buckland’s dinner anecdote, diners believed calf’s-head soup was alligator soup, an example of expectation shaping experience.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53947,7 +53955,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn places James Braid’s fixed-gaze demonstrations beside earlier ideas of animal magnetism. He also recounts William Buckland’s practical joke about supposed alligator soup to show how suggestion can alter experience.",
+      "meaning": "Gunn sets James Braid’s fixed-gaze demonstrations alongside animal-magnetism theories and records that people did not all respond alike. In William Buckland’s dinner anecdote, diners believed calf’s-head soup was alligator soup, an example of expectation shaping experience.",
       "aliases": [
         "Gaze, suggestion and animal magnetism"
       ]
@@ -53987,7 +53995,7 @@
     "id": "gunn-1867-health-of-cities-combustion",
     "category": "physicians",
     "title": "Urban ventilation and combustion in Gunn’s ‘Health of Cities’",
-    "summary": "Gunn considers indoor lamps, gas, candles, crowding and housing form as contributors to stale air and discusses carrying combustion products outside. The chapter mixes careful observations with erroneous explanations of infectious disease.",
+    "summary": "Gunn treats lamps, gas flames, candles and crowded rooms as separate contributors to stale city air. He compares arrangements in New York and Philadelphia and discusses venting combustion products outdoors, while applying period theories of infectious disease.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -54012,7 +54020,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn considers indoor lamps, gas, candles, crowding and housing form as contributors to stale air and discusses carrying combustion products outside. The chapter mixes careful observations with erroneous explanations of infectious disease.",
+      "meaning": "Gunn treats lamps, gas flames, candles and crowded rooms as separate contributors to stale city air. He compares arrangements in New York and Philadelphia and discusses venting combustion products outdoors, while applying period theories of infectious disease.",
       "aliases": [
         "Urban ventilation and combustion in Gunn’s ‘Health of Cities’"
       ]
@@ -54067,7 +54075,7 @@
     "id": "gunn1867-provenance-king-dispensatory",
     "title": "The Revised Gunn Edition Advertises John King’s Dispensatory",
     "category": "History",
-    "summary": "The publishers append their own catalogue, including a full advertisement for the sixth edition of John King's American Dispensatory and another for Jones's Eclectic practice. These advertisements document publishing connections, not independent evidence for the clinical claims.",
+    "summary": "The publishers’ catalogue advertises the sixth edition of John King’s American Dispensatory and I. G. Jones’s American Eclectic Practice of Medicine. The notices document ties between publishers and titles, not independent evidence for the medical claims.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -54087,7 +54095,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The publishers append their own catalogue, including a full advertisement for the sixth edition of John King's American Dispensatory and another for Jones's Eclectic practice. These advertisements document publishing connections, not independent evidence for the clinical claims.",
+      "meaning": "The publishers’ catalogue advertises the sixth edition of John King’s American Dispensatory and I. G. Jones’s American Eclectic Practice of Medicine. The notices document ties between publishers and titles, not independent evidence for the medical claims.",
       "aliases": []
     }
   },
@@ -54190,7 +54198,7 @@
     "id": "gd-obstruction-types-goodenough-1904",
     "category": "conditions",
     "title": "Mechanical obstruction, intussusception and strangulation",
-    "summary": "The text contrasts progressive narrowing, twisting, internal hernia and one segment slipping into another. Goodenough says their symptoms can overlap and uses strangulation when circulation, not just passage through the bowel, is blocked.",
+    "summary": "Goodenough distinguishes narrowing, twisting, internal hernia and intussusception, in which one segment of bowel enters another. The symptoms can overlap. In this account strangulation means the blood supply is compromised, not merely that contents cannot pass.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54225,7 +54233,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text contrasts progressive narrowing, twisting, internal hernia and one segment slipping into another. Goodenough says their symptoms can overlap and uses strangulation when circulation, not just passage through the bowel, is blocked.",
+      "meaning": "Goodenough distinguishes narrowing, twisting, internal hernia and intussusception, in which one segment of bowel enters another. The symptoms can overlap. In this account strangulation means the blood supply is compromised, not merely that contents cannot pass.",
       "aliases": [
         "Volvulus",
         "Intussusception",
@@ -54237,7 +54245,7 @@
     "id": "gd-hip-referred-pain-goodenough-1904",
     "category": "conditions",
     "title": "When old hip disease was felt in the knee",
-    "summary": "Goodenough notes that slight initial lameness and knee or thigh pain can conceal a disorder at the hip. The following discussion distinguishes that early presentation from shortening and deformity after structural destruction.",
+    "summary": "Goodenough records mild lameness and knee or thigh pain before damage at the hip is obvious. He distinguishes that early presentation from shortening and deformity after structural changes in the joint.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54252,7 +54260,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough notes that slight initial lameness and knee or thigh pain can conceal a disorder at the hip. The following discussion distinguishes that early presentation from shortening and deformity after structural destruction.",
+      "meaning": "Goodenough records mild lameness and knee or thigh pain before damage at the hip is obvious. He distinguishes that early presentation from shortening and deformity after structural changes in the joint.",
       "aliases": [
         "Hip joint disease",
         "Referred pain"
@@ -54263,7 +54271,7 @@
     "id": "gd-white-swelling-goodenough-1904",
     "category": "conditions",
     "title": "What white swelling meant in 1904",
-    "summary": "White swelling is a historical name connected here with chronic tuberculous joint disease. Pale appearance explains the name, while stiffness is tied to connective-tissue contraction and damaged bone, tendons or ligaments.",
+    "summary": "Goodenough uses ‘white swelling’ for a chronic joint disease associated in this chapter with tuberculosis of the joint. The pale swelling explains the name; stiffness and deformation are discussed as separate effects of tissue and joint damage.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54278,7 +54286,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "White swelling is a historical name connected here with chronic tuberculous joint disease. Pale appearance explains the name, while stiffness is tied to connective-tissue contraction and damaged bone, tendons or ligaments.",
+      "meaning": "Goodenough uses ‘white swelling’ for a chronic joint disease associated in this chapter with tuberculosis of the joint. The pale swelling explains the name; stiffness and deformation are discussed as separate effects of tissue and joint damage.",
       "aliases": [
         "White swelling",
         "Tuberculous joint"
@@ -54289,7 +54297,7 @@
     "id": "gd-brights-usage-goodenough-1904",
     "category": "conditions",
     "title": "Bright's disease was not one unambiguous diagnosis",
-    "summary": "The book records broad, narrow and rejected uses of Bright's disease. Its account contrasts a small contracted kidney with a large white kidney by gross appearance and changes in tissues, rather than treating the name as a modern diagnosis.",
+    "summary": "Goodenough reviews broad and narrow uses of ‘Bright’s disease’ and disputes treating it as a uniform diagnosis. A small contracted kidney and a large white kidney are contrasted by appearance and tissue changes.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54309,7 +54317,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book records broad, narrow and rejected uses of Bright's disease. Its account contrasts a small contracted kidney with a large white kidney by gross appearance and changes in tissues, rather than treating the name as a modern diagnosis.",
+      "meaning": "Goodenough reviews broad and narrow uses of ‘Bright’s disease’ and disputes treating it as a uniform diagnosis. A small contracted kidney and a large white kidney are contrasted by appearance and tissue changes.",
       "aliases": [
         "Bright's disease",
         "Contracted kidney",
@@ -54321,7 +54329,7 @@
     "id": "gd-floating-kidney-goodenough-1904",
     "category": "conditions",
     "title": "Movable and floating kidney",
-    "summary": "The entry says the same findings are not present in every case and some produce no symptoms. A patient detected a shifting lump not found on preoperative examination, illustrating the limitations of fixed symptom lists in the book's own example.",
+    "summary": "Goodenough says a movable kidney can cause no symptoms. One patient reported feeling a shifting lump that had not been detected on a preoperative examination, illustrating why the book does not give one symptom list for all cases.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54336,7 +54344,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The entry says the same findings are not present in every case and some produce no symptoms. A patient detected a shifting lump not found on preoperative examination, illustrating the limitations of fixed symptom lists in the book's own example.",
+      "meaning": "Goodenough says a movable kidney can cause no symptoms. One patient reported feeling a shifting lump that had not been detected on a preoperative examination, illustrating why the book does not give one symptom list for all cases.",
       "aliases": [
         "Wandering kidney",
         "Dislocated kidney"
@@ -54347,7 +54355,7 @@
     "id": "gd-kidney-gravel-goodenough-1904",
     "category": "conditions",
     "title": "Gravel, brick dust and kidney stones",
-    "summary": "Goodenough uses period language for visible urinary sediment and distinguishes small particles that pass, colic attributed to movement, and upstream retention when a large stone blocks outflow.",
+    "summary": "Goodenough uses ‘gravel’ and ‘brick dust’ for visible urinary deposits, while distinguishing sediment from a moving stone that causes colic and a larger obstruction that can trap urine upstream.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54372,7 +54380,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough uses period language for visible urinary sediment and distinguishes small particles that pass, colic attributed to movement, and upstream retention when a large stone blocks outflow.",
+      "meaning": "Goodenough uses ‘gravel’ and ‘brick dust’ for visible urinary deposits, while distinguishing sediment from a moving stone that causes colic and a larger obstruction that can trap urine upstream.",
       "aliases": [
         "Gravel",
         "Renal colic",
@@ -54478,7 +54486,7 @@
     "id": "gd-locomotor-signs-goodenough-1904",
     "category": "conditions",
     "title": "Three named signs of locomotor ataxia",
-    "summary": "Goodenough groups Westphal's, Argyll Robertson and Romberg signs under locomotor ataxia, a historical label. Earlier pages add shooting pains, uncertain gait, sensory changes and overlapping stages.",
+    "summary": "Goodenough’s locomotor-ataxia chapter groups Westphal’s absent knee jerk, the Argyll Robertson pupil sign and instability with the feet together (Romberg). Earlier pages describe shooting pain, an uncertain gait and altered sensation.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54498,7 +54506,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough groups Westphal's, Argyll Robertson and Romberg signs under locomotor ataxia, a historical label. Earlier pages add shooting pains, uncertain gait, sensory changes and overlapping stages.",
+      "meaning": "Goodenough’s locomotor-ataxia chapter groups Westphal’s absent knee jerk, the Argyll Robertson pupil sign and instability with the feet together (Romberg). Earlier pages describe shooting pain, an uncertain gait and altered sensation.",
       "aliases": [
         "Locomotor ataxia",
         "Romberg",
@@ -54511,7 +54519,7 @@
     "id": "gd-bronchitis-small-tubes-goodenough-1904",
     "category": "conditions",
     "title": "Capillary bronchitis and the smallest airways",
-    "summary": "The chapter calls inflammation in the smallest airways more dangerous because discharge can impede air reaching the terminal sacs. It compares scattered catarrhal sounds with pitched sounds through a partial narrowing.",
+    "summary": "The book calls bronchitis in the smallest airways more dangerous because secretion may block air from reaching the terminal sacs. It contrasts scattered moist sounds with pitched sounds from partially narrowed airways.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54531,7 +54539,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The chapter calls inflammation in the smallest airways more dangerous because discharge can impede air reaching the terminal sacs. It compares scattered catarrhal sounds with pitched sounds through a partial narrowing.",
+      "meaning": "The book calls bronchitis in the smallest airways more dangerous because secretion may block air from reaching the terminal sacs. It contrasts scattered moist sounds with pitched sounds from partially narrowed airways.",
       "aliases": [
         "Capillary bronchitis",
         "Bronchial tubes"
@@ -54606,7 +54614,7 @@
     "id": "gd-parotid-mumps-goodenough-1904",
     "category": "anatomy",
     "title": "Parotid glands and the mumps chapter",
-    "summary": "Goodenough traces small parotid ducts into a single duct on each side, then explains why swelling in mumps is visible near the ear and cheek, sometimes only on one side.",
+    "summary": "Goodenough follows the parotid gland’s smaller ducts into one larger cheek duct on each side. In the mumps account, swelling is near the ear and cheek and can affect one side or both.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54626,7 +54634,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough traces small parotid ducts into a single duct on each side, then explains why swelling in mumps is visible near the ear and cheek, sometimes only on one side.",
+      "meaning": "Goodenough follows the parotid gland’s smaller ducts into one larger cheek duct on each side. In the mumps account, swelling is near the ear and cheek and can affect one side or both.",
       "aliases": [
         "Mumps",
         "Parotid gland",
@@ -54665,7 +54673,7 @@
     "id": "gd-trigeminal-neuralgia-goodenough-1904",
     "category": "conditions",
     "title": "Mapping facial pain to the fifth cranial nerve",
-    "summary": "The entry locates facial tenderness near nerve exits and discusses one-sided pain and facial twitching under older labels. It explicitly observes that neuralgia can be a label for where pain is felt without deciding its cause.",
+    "summary": "Goodenough maps facial tenderness to branches of the fifth cranial (trigeminal) nerve and uses tic douloureux for a painful condition with twitching. The chapter stresses that a pain’s location does not necessarily identify its cause.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54685,7 +54693,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The entry locates facial tenderness near nerve exits and discusses one-sided pain and facial twitching under older labels. It explicitly observes that neuralgia can be a label for where pain is felt without deciding its cause.",
+      "meaning": "Goodenough maps facial tenderness to branches of the fifth cranial (trigeminal) nerve and uses tic douloureux for a painful condition with twitching. The chapter stresses that a pain’s location does not necessarily identify its cause.",
       "aliases": [
         "Tic douloureux",
         "Hemicrania",
@@ -54698,7 +54706,7 @@
     "id": "gd-peritoneal-rupture-goodenough-1904",
     "category": "conditions",
     "title": "Peritonitis after rupture or perforation",
-    "summary": "Goodenough distinguishes damage or rupture inside the abdomen from its other proposed causes. The editors recall one collapse without the expected pain, limiting reliance on a single symptom in their own account.",
+    "summary": "Goodenough separates rupture or perforation inside the abdomen from the other proposed origins of peritonitis. One case in the book involved collapse without the expected pain, a counterexample to relying on that symptom alone.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54718,7 +54726,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough distinguishes damage or rupture inside the abdomen from its other proposed causes. The editors recall one collapse without the expected pain, limiting reliance on a single symptom in their own account.",
+      "meaning": "Goodenough separates rupture or perforation inside the abdomen from the other proposed origins of peritonitis. One case in the book involved collapse without the expected pain, a counterexample to relying on that symptom alone.",
       "aliases": [
         "Peritoneum",
         "Peritonitis",
@@ -54861,7 +54869,7 @@
     "id": "gd-chorea-conduct-goodenough-1904",
     "category": "conditions",
     "title": "St. Vitus's dance and involuntary movement",
-    "summary": "The writer follows loss of control from hands or face to other muscles, and explicitly tells caregivers not to blame the child for conduct produced by the disorder. Proposed triggers reflect the period.",
+    "summary": "Goodenough describes involuntary movements beginning in the hands or face and sometimes spreading elsewhere. He tells caregivers not to blame the child for conduct the disorder produces; his list of possible causes reflects the period.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54876,7 +54884,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The writer follows loss of control from hands or face to other muscles, and explicitly tells caregivers not to blame the child for conduct produced by the disorder. Proposed triggers reflect the period.",
+      "meaning": "Goodenough describes involuntary movements beginning in the hands or face and sometimes spreading elsewhere. He tells caregivers not to blame the child for conduct the disorder produces; his list of possible causes reflects the period.",
       "aliases": [
         "Chorea",
         "St. Vitus's dance"
@@ -55866,8 +55874,8 @@
   {
     "id": "beard-rubus-clones",
     "category": "botanical",
-    "title": "Rubus rooting blurs the age of one plant",
-    "summary": "The book notes that creeping branches of bramble, blackberry and raspberry establish new plants, making the age of an original growth difficult to distinguish.",
+    "title": "How brambles make a plant’s age hard to count",
+    "summary": "Beard uses blackberry, raspberry and other brambles to show why a perennial’s lifespan can be difficult to measure. Creeping branches can root and start fresh growth, blurring the boundary between the original plant and its descendants.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55888,8 +55896,8 @@
   {
     "id": "beard-lambert-family",
     "category": "history",
-    "title": "Lambert family: a historical familial skin report",
-    "summary": "Beard recounts the Royal Society-era exhibition and describes how a similar unusual skin appearance was reported in Lambert’s children. The observation is not a confirmed modern diagnosis.",
+    "title": "The Lambert family’s unusual skin: an early inheritance report",
+    "summary": "Beard cites a Royal Society-era report of an unusual skin appearance in Lambert and some of his children. The account documents a family resemblance without establishing the diagnosis or the pattern of inheritance.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55914,8 +55922,8 @@
   {
     "id": "beard-atavism",
     "category": "history",
-    "title": "Reversion or atavism in the hereditary lecture",
-    "summary": "Beard uses the breeders’ terms for traits reappearing after several generations, and distinguishes proposed susceptibility from provoking circumstances. Some historical examples are not valid hereditary diagnoses.",
+    "title": "Atavism: a trait appearing again after several generations",
+    "summary": "Beard borrows ‘reversion’ and ‘atavism’ from animal breeders for traits that reappear after several generations. He separates a proposed inherited susceptibility from the circumstances said to bring it out and warns that shared symptom names can make unrelated cases look alike.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55945,8 +55953,8 @@
   {
     "id": "beard-protoplasm",
     "category": "history",
-    "title": "Energy conservation and Huxley’s protoplasm",
-    "summary": "Beard connects nineteenth-century energy experiments by Rumford and Joule with Huxley’s argument for a shared material basis of living things. This is a historical synthesis, not modern cell biology.",
+    "title": "From Rumford’s friction experiment to Huxley’s protoplasm",
+    "summary": "Beard opens ‘What Is Life?’ with Rumford’s production of heat through friction and Joule’s work relating heat to mechanical work. He then turns to Huxley’s argument for a shared material basis of living things, putting physical experiments alongside a broader nineteenth-century theory of life.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55983,8 +55991,8 @@
   {
     "id": "beard-medical-schools",
     "category": "history",
-    "title": "Medical schools and the critique of cure-alls",
-    "summary": "The author evaluates homeopathy, hydropathy, Eclecticism, herbal treatment, electricity and older heroic methods. He rejects single-system panaceas, warns that ‘herbal’ need not mean safe, and distinguishes a school label from judging an individual treatment.",
+    "title": "Why Beard rejected medical cure-alls",
+    "summary": "Beard compares homeopathy, hydropathy, Eclecticism, botanical medicine and electricity without granting any school a cure for everything. He notes that plant preparations can be poisonous and treats choosing a method for a case as distinct from joining the Eclectic school.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56026,8 +56034,8 @@
   {
     "id": "beard-fracture-callus",
     "category": "anatomy",
-    "title": "Fracture callus in the surgical chapter",
-    "summary": "Beard describes a soft material forming around a break and consolidating as healing proceeds. He separates ordinary fractures from crushed and open injuries; his lay setting advice is not reproduced.",
+    "title": "Fracture callus: the tissue that forms around a break",
+    "summary": "Beard describes a soft material forming around a fracture and becoming firmer during healing. He distinguishes simpler breaks from open or crushing injuries and separately notes pain, outward turning and possible shortening after a thighbone fracture.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56052,8 +56060,8 @@
   {
     "id": "beard-radius-ulna",
     "category": "anatomy",
-    "title": "Radius and ulna fractures distinguished",
-    "summary": "The manual distinguishes the two forearm bones and reports difficulty rotating the forearm and deformity near the wrist; injuries to both bones may produce greater deformity.",
+    "title": "Radius and ulna: how Beard distinguished forearm fractures",
+    "summary": "Beard separates breaks of the radius and ulna, the two forearm bones. His account notes pain with rotation or deformity near the wrist and contrasts isolated breaks with injuries in which both bones are broken.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56079,8 +56087,8 @@
   {
     "id": "beard-trapped-hernia",
     "category": "condition",
-    "title": "Rupture or hernia: historical recognition and danger",
-    "summary": "The book describes a swelling that may vary with position. Severe pain, hard swelling, vomiting and constipation are listed in its discussion of strangulation and need for surgical care.",
+    "title": "Hernia, from changing swelling to strangulation",
+    "summary": "The book describes a swelling that may change with posture or coughing, contrasting it with a trapped swelling. Beard treats hard swelling with severe pain, vomiting or constipation as signs of possible strangulation requiring surgical attention.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56110,8 +56118,8 @@
   {
     "id": "beard-surface-deep-bruising",
     "category": "history",
-    "title": "Visible bruising versus internal injury",
-    "summary": "The author uses an ordinary black eye to distinguish superficial discoloration from potentially serious bleeding inside the skull, chest or abdomen after a blow.",
+    "title": "A black eye and the limits of visible bruising",
+    "summary": "Beard uses the familiar black eye to explain surface discoloration after a blow. He contrasts it with bleeding or tissue injury inside the skull, chest or abdomen, where the outside appearance may not reflect the injury underneath.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56141,8 +56149,8 @@
   {
     "id": "beard-burn-depth",
     "category": "history",
-    "title": "Four historical degrees of burns",
-    "summary": "The manual describes transient redness, blisters, destruction of skin and deeper tissue involvement, noting that a deeper burn need not hurt more. This is Beard’s historical classification, not a treatment guide.",
+    "title": "Beard’s four degrees of burns",
+    "summary": "Beard progresses from surface redness to blistering, destruction of skin and injury to deeper tissues. One important distinction in his account is that a deeper burn need not hurt more; greater pain does not necessarily mean greater depth.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56167,8 +56175,8 @@
   {
     "id": "beard-collodion-film",
     "category": "history",
-    "title": "Collodion as an early ‘artificial skin’",
-    "summary": "The book describes a solvent evaporating to leave a thin barrier on the skin and compares it to an epidermis. It records a historical material, not a home formulation.",
+    "title": "Collodion as an early film dressing",
+    "summary": "Beard likens the thin film left as collodion’s solvent evaporates to a replacement epidermis. The entry grows out of his discussion of dressings that stick or stiffen over injured skin.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56193,8 +56201,8 @@
   {
     "id": "beard-old-resuscitation",
     "category": "history",
-    "title": "Changing approaches to resuscitation",
-    "summary": "The book describes Howard’s and Marshall Hall’s historic approaches and emphasizes supplying air over using stimulants. These methods are obsolete and not current CPR instructions.",
+    "title": "Why Beard put breathing first in drowning resuscitation",
+    "summary": "Beard recounts the rival approaches associated with Benjamin Howard and Marshall Hall. His argument that restoring breathing took priority over stimulants is historically notable; the nineteenth-century maneuvers and ideas about draining water are obsolete.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56235,8 +56243,8 @@
   {
     "id": "beard-acid-names",
     "category": "history",
-    "title": "Older names for caustic chemicals",
-    "summary": "The book calls sulfuric acid vitriol, nitric acid aqua fortis and hydrochloric acid spirits of salts, and records an accidental substitution of oxalic acid for a different household powder.",
+    "title": "Vitriol, aqua fortis and spirits of salts: old names for strong acids",
+    "summary": "The poisoning chapter identifies sulfuric acid as vitriol, nitric acid as aqua fortis and hydrochloric acid as spirits of salts. It also records oxalic acid being mistaken for Epsom salt, illustrating the danger of similar-looking household powders.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56267,8 +56275,8 @@
   {
     "id": "beard-ergot-appearance",
     "category": "botanical",
-    "title": "Ergot on rye in the poisoning chapter",
-    "summary": "The author describes the altered dark, elongated grain and records neurological illness and eventual tissue damage in some accounts. The historical illustration and comparison are not a specimen identification protocol.",
+    "title": "Ergot on rye: an account of contaminated grain",
+    "summary": "Beard describes the affected grain as elongated and dark. His account connects ergot-contaminated rye with neurological illness and, in severe cases, tissue death rather than treating the altered grain as merely a crop defect.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56293,8 +56301,8 @@
   {
     "id": "beard-perkins-controls",
     "category": "history",
-    "title": "Perkins’s tractors and lookalike controls",
-    "summary": "Beard describes a physician reporting similar results with painted wooden copies and Perkins’s metal devices, treating it as a challenge to the metal-specific cure claim. He also records symptoms produced under expectation of a different gas.",
+    "title": "Perkins’s metal tractors and the painted wooden copies",
+    "summary": "A physician Beard cites reported similar effects with Perkins’s metal instruments and painted wooden lookalikes, challenging the claim that the metal itself mattered. Nearby, Woodhouse reports symptoms in people expecting nitrous oxide who instead breathed ordinary air.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56320,8 +56328,8 @@
   {
     "id": "beard-abscess-patterns",
     "category": "Conditions",
-    "title": "Acute and chronic abscess in Beard",
-    "summary": "The 1869 reference distinguishes rapid heat and throbbing with later fluctuation from slowly developing swelling with little heat. It also notes that deep sites can behave differently.",
+    "title": "Acute and chronic abscesses in Beard’s handbook",
+    "summary": "Beard describes acute abscess pain becoming throbbing, followed by a detectable fluid-like movement under the skin. He contrasts that with slow swelling and little heat in some chronic abscesses, and notes that deeper collections may present differently.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56357,8 +56365,8 @@
   {
     "id": "beard-ether-history",
     "category": "Medical history",
-    "title": "Ether and early anesthesia",
-    "summary": "Beard's account associates Morton with ether and Wells with nitrous oxide, then contrasts historical anesthetic agents and settings.",
+    "title": "Ether and nitrous oxide in Beard’s anesthesia history",
+    "summary": "Beard associates Morton with ether and Wells with nitrous oxide. He presents the agents as part of an emerging field in which the choice and use of anesthetics differed between operations and childbirth.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56384,8 +56392,8 @@
   {
     "id": "beard-ague-stages",
     "category": "Symptoms",
-    "title": "The three stages of ague",
-    "summary": "Beard describes cold, heat and sweating in the attack and distinguishes recurrence patterns under the terms quotidian, tertian and quartan. The causal explanations belong to the period.",
+    "title": "Ague: chills, heat, sweating and the timing of attacks",
+    "summary": "Beard follows the attack through three stages: cold, heat and sweating. He distinguishes daily, alternate-day and every-third-day recurrences under the historical terms quotidian, tertian and quartan; his theories of what produced malaria belong to the period.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56416,8 +56424,8 @@
   {
     "id": "beard-apoplexy-aphasia",
     "category": "Symptoms",
-    "title": "Speech loss after apoplexy",
-    "summary": "In Beard's account aphasia can follow apoplexy, while contemporary observers disagreed over localization; he distinguishes the presentation from isolated dizziness.",
+    "title": "Aphasia after apoplexy",
+    "summary": "Beard discusses loss of speech after what nineteenth-century medicine called apoplexy, often associated with one-sided paralysis. He distinguishes isolated dizziness from this pattern and notes that observers disagreed about where speech was localized in the brain.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56448,8 +56456,8 @@
   {
     "id": "beard-asthma-exposure",
     "category": "Conditions",
-    "title": "Asthma and work exposures in Beard",
-    "summary": "The reference describes recurrent wheeze or constriction and names dust, fumes, textile particles and hay as suspected triggers; responses and affected settings differed.",
+    "title": "Asthma, nocturnal wheeze and workplace irritants",
+    "summary": "Beard describes recurrent bouts of tight or labored breathing, often at night and sometimes separated by clear intervals. Among suspected exposures he lists metallic fumes, textile dust and hay; the history also records how responses varied by person and setting.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56485,8 +56493,8 @@
   {
     "id": "beard-auscultation-laennec",
     "category": "Medical history",
-    "title": "Laennec and auscultation",
-    "summary": "Beard distinguishes direct listening from stethoscope listening and describes how examination combined auscultation with percussion.",
+    "title": "Laennec’s stethoscope and listening to the chest",
+    "summary": "Beard distinguishes placing the ear directly against the patient from listening through a stethoscope, associated with Laennec. He explains that clinicians used these sounds alongside what they heard when tapping the chest, a separate method called percussion.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57740,8 +57748,8 @@
   {
     "id": "gd-consumption-model-goodenough-1904",
     "category": "conditions",
-    "title": "What Goodenough meant by consumption",
-    "summary": "The book uses consumption, phthisis and pulmonary tuberculosis for the lung disease. It describes wasting, night sweats and structural damage, but its proposed roots in deficient nourishment and circulating poisons do not explain the infection.",
+    "title": "Consumption: What Goodenough observed and what caused it",
+    "summary": "Consumption and phthisis are older names for pulmonary tuberculosis. Goodenough describes wasting, weakness, night sweats, and patches of lung injury that could soften or leave scars. The authors blamed poor nourishment and irritating substances in the blood. Those ideas do not explain the disease: tuberculosis is an infection caused by bacteria. The book’s descriptions of the illness and its explanation of the cause should be read separately.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57776,7 +57784,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book uses consumption, phthisis and pulmonary tuberculosis for the lung disease. It describes wasting, night sweats and structural damage, but its proposed roots in deficient nourishment and circulating poisons do not explain the infection.",
+      "meaning": "Consumption and phthisis are older names for pulmonary tuberculosis. Goodenough describes wasting, weakness, night sweats, and patches of lung injury that could soften or leave scars. The authors blamed poor nourishment and irritating substances in the blood. Those ideas do not explain the disease: tuberculosis is an infection caused by bacteria. The book’s descriptions of the illness and its explanation of the cause should be read separately.",
       "aliases": [
         "Consumption",
         "Phthisis",
@@ -57787,8 +57795,8 @@
   {
     "id": "gd-lymphatic-drainage-goodenough-1904",
     "category": "anatomy",
-    "title": "How Goodenough traced lymph back to the veins",
-    "summary": "The account follows a principal duct through the abdomen and chest into a large left-side vein and describes a separate right upper-body path. The lymphatic explanation introduces the historical scrofula chapter.",
+    "title": "Where lymph returns to the bloodstream",
+    "summary": "Goodenough follows the principal lymph duct up from the abdomen through the chest and into a large vein on the left side. A separate route drains the upper right part of the body. The practical distinction is that lymph vessels pick up fluid from tissues and return it to blood, rather than carrying blood in a circuit on their own. The chapter introduces these routes to help readers understand why glands could become involved in the illnesses the book grouped as scrofula.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57803,7 +57811,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The account follows a principal duct through the abdomen and chest into a large left-side vein and describes a separate right upper-body path. The lymphatic explanation introduces the historical scrofula chapter.",
+      "meaning": "Goodenough follows the principal lymph duct up from the abdomen through the chest and into a large vein on the left side. A separate route drains the upper right part of the body. The practical distinction is that lymph vessels pick up fluid from tissues and return it to blood, rather than carrying blood in a circuit on their own. The chapter introduces these routes to help readers understand why glands could become involved in the illnesses the book grouped as scrofula.",
       "aliases": [
         "Thoracic duct",
         "Lymphatic vessels",
@@ -57814,8 +57822,8 @@
   {
     "id": "gd-potts-scrofula-goodenough-1904",
     "category": "conditions",
-    "title": "Scrofula, white swelling and Pott's disease in one historical chapter",
-    "summary": "The book links deep and superficial gland disease with a discussion of tuberculosis in bones and joints, calling vertebral damage with curvature Pott's disease and distinguishing it from joint and nasal involvement.",
+    "title": "Scrofula, white swelling, and tuberculosis of the spine",
+    "summary": "Goodenough groups illnesses of the lymph glands with tuberculosis affecting bone and joints. The account distinguishes superficial glands from deeper disease, and uses ‘white swelling’ for a joint presentation. ‘Pott’s disease’ is the spelling to look for when the text describes illness in the vertebrae: damage can weaken the spine and lead to curvature. These names describe different sites and appearances rather than three interchangeable conditions.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57830,7 +57838,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book links deep and superficial gland disease with a discussion of tuberculosis in bones and joints, calling vertebral damage with curvature Pott's disease and distinguishing it from joint and nasal involvement.",
+      "meaning": "Goodenough groups illnesses of the lymph glands with tuberculosis affecting bone and joints. The account distinguishes superficial glands from deeper disease, and uses ‘white swelling’ for a joint presentation. ‘Pott’s disease’ is the spelling to look for when the text describes illness in the vertebrae: damage can weaken the spine and lead to curvature. These names describe different sites and appearances rather than three interchangeable conditions.",
       "aliases": [
         "Pott's disease",
         "Spinal tuberculosis",
@@ -57841,8 +57849,8 @@
   {
     "id": "gd-syphilis-stages-goodenough-1904",
     "category": "conditions",
-    "title": "Syphilis stages and the book's late-stage error",
-    "summary": "Goodenough describes the primary sore, secondary rash and destructive late gummas but disputes calling late manifestations syphilis. The dispute is preserved as historical context, not a current distinction.",
+    "title": "Syphilis: The sore, the rash, and late disease",
+    "summary": "Goodenough describes an early sore and nearby gland changes, then a later widespread rash that could take several forms. The editors also describe gummas, destructive growths associated with late disease, but dispute whether to call them syphilis. That is where the book’s classification differs from modern medicine: tertiary syphilis can cause gummas. The sequence helps explain why the book lists different signs on adjacent pages.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57867,7 +57875,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough describes the primary sore, secondary rash and destructive late gummas but disputes calling late manifestations syphilis. The dispute is preserved as historical context, not a current distinction.",
+      "meaning": "Goodenough describes an early sore and nearby gland changes, then a later widespread rash that could take several forms. The editors also describe gummas, destructive growths associated with late disease, but dispute whether to call them syphilis. That is where the book’s classification differs from modern medicine: tertiary syphilis can cause gummas. The sequence helps explain why the book lists different signs on adjacent pages.",
       "aliases": [
         "Chancre",
         "Gumma",
@@ -57878,8 +57886,8 @@
   {
     "id": "gd-pertussis-whoop-goodenough-1904",
     "category": "conditions",
-    "title": "What causes the sound in the whooping-cough account",
-    "summary": "Repeated expirations are followed by a forceful intake of air, which the entry identifies as the source of the whoop. Goodenough notes that contributors offered several products, but no specific cure was recognized in the book's era.",
+    "title": "Whooping cough: Where the whoop comes from",
+    "summary": "Goodenough describes a fit as a series of coughs that expel air, followed by a forceful breath in. It is the breath in, not the individual coughs, that makes the characteristic whoop. The book separates the symptoms it describes from the assorted preparations offered by contributors and says it recognized no specific cure. The passage is an example of careful description even where treatments differed.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57899,7 +57907,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Repeated expirations are followed by a forceful intake of air, which the entry identifies as the source of the whoop. Goodenough notes that contributors offered several products, but no specific cure was recognized in the book's era.",
+      "meaning": "Goodenough describes a fit as a series of coughs that expel air, followed by a forceful breath in. It is the breath in, not the individual coughs, that makes the characteristic whoop. The book separates the symptoms it describes from the assorted preparations offered by contributors and says it recognized no specific cure. The passage is an example of careful description even where treatments differed.",
       "aliases": [
         "Whooping cough",
         "Pertussis",
@@ -57910,8 +57918,8 @@
   {
     "id": "gd-warner-child-questions-goodenough-1904",
     "category": "physicians",
-    "title": "Helen F. Warner on answering children's questions",
-    "summary": "Warner tells mothers not to invent a story when a child asks where babies come from. She places truthful, age-sensitive answers alongside her period-specific advice on puberty and household care.",
+    "title": "Helen F. Warner on talking to children about birth",
+    "summary": "Warner advises mothers to answer a child’s questions about pregnancy or birth rather than invent a story. Her argument is about trust: if a parent takes a first question seriously, the child may be more willing to confide later. Read the adjacent material on first menstruation in that light. The recommendation to answer honestly and the period rules about activity or warmth are two separate parts of the chapter.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57931,7 +57939,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Warner tells mothers not to invent a story when a child asks where babies come from. She places truthful, age-sensitive answers alongside her period-specific advice on puberty and household care.",
+      "meaning": "Warner advises mothers to answer a child’s questions about pregnancy or birth rather than invent a story. Her argument is about trust: if a parent takes a first question seriously, the child may be more willing to confide later. Read the adjacent material on first menstruation in that light. The recommendation to answer honestly and the period rules about activity or warmth are two separate parts of the chapter.",
       "aliases": [
         "Helen F. Warner",
         "Puberty",
@@ -57942,8 +57950,8 @@
   {
     "id": "gd-warner-well-water-goodenough-1904",
     "category": "conditions",
-    "title": "A typhoid household and a poorly placed well",
-    "summary": "Warner recalls illness in a household whose well was in a depression near an outhouse and barnyard. Its location is the key historical observation, alongside her broader discussion of water and waste management.",
+    "title": "Typhoid and the well below the barnyard",
+    "summary": "Warner describes a household affected by typhoid whose well sat in a depression near an outhouse and a barnyard. The location matters because runoff or seepage can carry contamination downhill into a water source. The account illustrates why clear-looking water could still be suspect; it does not include a test that proved the well caused this outbreak. Warner then distinguishes routine waste removal from disinfection during an illness.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57958,7 +57966,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Warner recalls illness in a household whose well was in a depression near an outhouse and barnyard. Its location is the key historical observation, alongside her broader discussion of water and waste management.",
+      "meaning": "Warner describes a household affected by typhoid whose well sat in a depression near an outhouse and a barnyard. The location matters because runoff or seepage can carry contamination downhill into a water source. The account illustrates why clear-looking water could still be suspect; it does not include a test that proved the well caused this outbreak. Warner then distinguishes routine waste removal from disinfection during an illness.",
       "aliases": [
         "Typhoid",
         "Well water",
@@ -57969,8 +57977,8 @@
   {
     "id": "goodenough04-yerba-not-interchangeable",
     "category": "botanicals",
-    "title": "Why yerba buena and yerba santa have separate headings",
-    "summary": "The catalogue gives adjacent but distinct entries: yerba buena appears with the name Micromeria douglasii, while California’s yerba santa is called Eriodictyon glutinosum. The period spelling and nomenclature matter when searching historical books.",
+    "title": "Yerba buena and yerba santa are different plants",
+    "summary": "Goodenough lists these plants next to each other, which makes them easy to confuse in a search. Yerba buena appears under Micromeria douglasii, while California yerba santa is headed Eriodictyon glutinosum. Read both the common and the scientific names before following an old reference: the similar English headings do not make them the same plant, and the book’s scientific names reflect its period.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57980,7 +57988,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The catalogue gives adjacent but distinct entries: yerba buena appears with the name Micromeria douglasii, while California’s yerba santa is called Eriodictyon glutinosum. The period spelling and nomenclature matter when searching historical books.",
+      "meaning": "Goodenough lists these plants next to each other, which makes them easy to confuse in a search. Yerba buena appears under Micromeria douglasii, while California yerba santa is headed Eriodictyon glutinosum. Read both the common and the scientific names before following an old reference: the similar English headings do not make them the same plant, and the book’s scientific names reflect its period.",
       "aliases": [
         "yerba buena",
         "yerba santa"
@@ -57990,8 +57998,8 @@
   {
     "id": "goodenough04-nicotine-context",
     "category": "reference",
-    "title": "When a historical herbal warned against tobacco",
-    "summary": "The catalogue notes older uses for tobacco but explicitly describes nicotine as poisonous and says fear of poisoning had reduced those uses. It is an example of risk acknowledged inside the source itself.",
+    "title": "Why Goodenough warned about tobacco remedies",
+    "summary": "Goodenough’s catalogue names nicotine as the poisonous constituent of tobacco and says concern about poisoning had already reduced older medicinal uses. It is an example of the source recording a change in practice, not simply listing remedies. The tobacco discussion follows separate entries on thyme and the plant called dragon; the toxicity warning is about tobacco.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -58001,7 +58009,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The catalogue notes older uses for tobacco but explicitly describes nicotine as poisonous and says fear of poisoning had reduced those uses. It is an example of risk acknowledged inside the source itself.",
+      "meaning": "Goodenough’s catalogue names nicotine as the poisonous constituent of tobacco and says concern about poisoning had already reduced older medicinal uses. It is an example of the source recording a change in practice, not simply listing remedies. The tobacco discussion follows separate entries on thyme and the plant called dragon; the toxicity warning is about tobacco.",
       "aliases": [
         "nicotine",
         "tobacco"
@@ -58011,8 +58019,8 @@
   {
     "id": "goodenough04-lead-hair-analysis",
     "category": "reference",
-    "title": "The Board of Health separated dissolved lead from sediment",
-    "summary": "Goodenough’s compilation reprints comparative analyses of several hair restoratives. The report breaks results into lead dissolved in the product and lead in the sediment, a record of product-safety investigation rather than a formulation.",
+    "title": "Lead in nineteenth-century hair restoratives",
+    "summary": "Goodenough reprints a New York Board of Health comparison of commercial hair restoratives. The report looks separately at lead in the liquid and lead in the material that settled to the bottom. That matters because a residue and a clear-looking liquid can both be relevant to an analysis. Read the table as an early comparison of finished products, not as a recipe.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -58027,7 +58035,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough’s compilation reprints comparative analyses of several hair restoratives. The report breaks results into lead dissolved in the product and lead in the sediment, a record of product-safety investigation rather than a formulation.",
+      "meaning": "Goodenough reprints a New York Board of Health comparison of commercial hair restoratives. The report looks separately at lead in the liquid and lead in the material that settled to the bottom. That matters because a residue and a clear-looking liquid can both be relevant to an analysis. Read the table as an early comparison of finished products, not as a recipe.",
       "aliases": [
         "lead",
         "hair restorative",
@@ -58038,8 +58046,8 @@
   {
     "id": "goodenough04-cosmetic-price-gap",
     "category": "reference",
-    "title": "A $1.50 cosmetic and a ten-cent estimate",
-    "summary": "The catalogue quotes the Boston Journal of Health and gives estimated preparation costs far below advertised retail prices for branded Recamier products. These are historically printed estimates, not verified manufacturing ledgers.",
+    "title": "Recamier cosmetics: Advertised price versus estimated cost",
+    "summary": "Goodenough quotes the Boston Journal of Health comparing an advertised price of $1.50 with an estimate of about ten cents to prepare a branded Recamier product. The striking price gap explains why the compiler made it a subject of inquiry. The estimate is evidence of what the journal argued about markups, not a manufacturer’s accounting record.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -58049,7 +58057,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The catalogue quotes the Boston Journal of Health and gives estimated preparation costs far below advertised retail prices for branded Recamier products. These are historically printed estimates, not verified manufacturing ledgers.",
+      "meaning": "Goodenough quotes the Boston Journal of Health comparing an advertised price of $1.50 with an estimate of about ten cents to prepare a branded Recamier product. The striking price gap explains why the compiler made it a subject of inquiry. The estimate is evidence of what the journal argued about markups, not a manufacturer’s accounting record.",
       "aliases": [
         "Recamier",
         "Boston Journal of Health",
@@ -58059,9 +58067,9 @@
   },
   {
     "id": "goodenough1904-soothing-syrup-opium",
-    "title": "Winslow's Soothing Syrup and the book's warning about opium",
+    "title": "Winslow’s Soothing Syrup: Morphine in an infant product",
     "category": "history",
-    "summary": "The book records morphine in the commercial soothing syrup and then explicitly warns that opium medicines can be fatal in children. This juxtaposition documents how the compiler distinguished a popular product from infant safety.",
+    "summary": "Goodenough names morphine in Winslow’s Soothing Syrup and, nearby, warns that giving opium preparations to children can be fatal. A product’s intended audience and the safety of its ingredients were not the same thing. Later pages list products for similar complaints, including one advertised as opium-free. That is a different marketing claim, not evidence that the alternative was safe.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -58076,7 +58084,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Commercial soothing syrups and the contemporary warning about pediatric opioid exposure.",
+      "meaning": "Goodenough names morphine in Winslow’s Soothing Syrup and, nearby, warns that giving opium preparations to children can be fatal. A product’s intended audience and the safety of its ingredients were not the same thing. Later pages list products for similar complaints, including one advertised as opium-free. That is a different marketing claim, not evidence that the alternative was safe.",
       "aliases": [
         "Winslow's Soothing Syrup",
         "opium"
@@ -58085,9 +58093,9 @@
   },
   {
     "id": "goodenough1904-painters-wrist",
-    "title": "Painters' wrist weakness and lead exposure",
+    "title": "Lead exposure and wrist weakness in painters",
     "category": "history",
-    "summary": "The book connects loss of wrist motion among painters with exposure to lead-containing paint. It specifically blamed use of turpentine to clean paint from the hands, documenting a historical exposure theory rather than establishing the route or suitable prevention.",
+    "summary": "Goodenough records painters losing the ability to move the wrist normally and links the problem with lead-containing paint. The text singled out the practice of cleaning paint from the hands with turpentine. That detail records where the author looked for an explanation; it does not prove that turpentine was the route by which the lead entered the body. The occupational pattern is the central observation.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -58097,7 +58105,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Historical occupational observation about lead and weakness of the wrists.",
+      "meaning": "Goodenough records painters losing the ability to move the wrist normally and links the problem with lead-containing paint. The text singled out the practice of cleaning paint from the hands with turpentine. That detail records where the author looked for an explanation; it does not prove that turpentine was the route by which the lead entered the body. The occupational pattern is the central observation.",
       "aliases": [
         "painters' paralysis",
         "wrist drop"
