@@ -43,8 +43,8 @@
   {
     "id": "peppermint",
     "category": "botanicals",
-    "title": "Peppermint (Mentha × piperita)",
-    "summary": "Peppermint’s square, often reddish stems carry dark, toothed leaves on short stalks. Felter and Lloyd distinguish its short, blunt terminal flower spike from the looser, cylindrical spike of spearmint. Their official entry names the leaves and flowering tops, then discusses historic uses for flatulent colic, cramps, and upset stomach and the use of its flavor to mask other medicines. The 1905 headings spell it Mentha piperita; the multiplication sign in the current name identifies it as a hybrid.",
+    "title": "Peppermint: what the dispensatory meant by carminative",
+    "summary": "The compilers describe peppermint as aromatic and cooling and distinguish the plant’s volatile oil from other material dissolved into an infusion. They use ‘carminative’ for its historical association with gas, griping and digestive discomfort, including cramps accompanying stronger cathartics. That heading describes how physicians classified the plant, not proof that the same preparation served every use listed.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -81,8 +81,8 @@
   {
     "id": "echinacea",
     "category": "botanicals",
-    "title": "Narrowleaf purple coneflower (Echinacea angustifolia)",
-    "summary": "Felter and Lloyd place this species in the central and western prairies. They explain that the genus name refers to the bristly, hedgehog-like fruiting head and the species name to unusually narrow leaves. The next page’s root cross-section, Fig. 102, illustrates the radiating woody tissue under a wrinkled brown exterior. The editors trace its promotion by H. F. C. Meyer and John King and separately record reports by other practitioners. Those accounts document nineteenth-century practice, not an antidote for venom or a proven treatment for infection.",
+    "title": "Narrowleaf purple coneflower: prairie habitat and the limits of case reports",
+    "summary": "The dispensatory places Echinacea angustifolia through the central and southern prairies, and contrasts prairie material with plants said to come from wetter ground. The following pages compile personal reports and distinguish the crude preparation from a product called echafolta. Cases involving stings, ulcers or septic illness were not comparative trials; a long list of reports did not establish that the plant cured them.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -93,11 +93,6 @@
         "book": "king-1905-v1",
         "page": 689,
         "label": "Chronic catarrh and ulcers"
-      },
-      {
-        "book": "king-1905-v1",
-        "page": 689,
-        "label": "Fig. 102: Root cross-section"
       }
     ],
     "botanical": {
@@ -130,8 +125,8 @@
   {
     "id": "hemlock-spruce",
     "category": "botanicals",
-    "title": "Eastern hemlock (hemlock spruce)",
-    "summary": "King’s headings identify a northern forest conifer, not the herb called poison hemlock. Look for short, flat needles set in two rows, paler on the underside, and small hanging cones. King treats the bark and resin as separate materials and gives the older names Abies canadensis and Picea canadensis; the modern name Tsuga canadensis appears among his synonyms. Scudder also distinguishes the bark from the foliage rather than treating the tree as a single medicinal ingredient.",
+    "title": "Eastern hemlock: the tree, its bark and its oil",
+    "summary": "The dispensatory prints Abies canadensis, lists Tsuga canadensis as a synonym and describes a tall conifer with short leaves, rough bark and near-horizontal limbs. The bark, prepared resin and oil were different materials. Scudder likewise distinguishes the older uses of bark as an astringent from oil applied to the skin. This hemlock is a tree, not the plant called poison hemlock.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -167,8 +162,8 @@
   {
     "id": "peppermint-spearmint",
     "category": "botanicals",
-    "title": "How to tell peppermint from spearmint in King’s Dispensatory",
-    "summary": "The peppermint entry describes toothed leaves borne on small stalks and an upper flower cluster that forms a short, blunt spike. The spearmint entry uses Mentha viridis, describes nearly stalkless leaves and loose, cylindrical spikes, and begins directly after the end of the peppermint entry. Read the medical passages separately too: the editors associate peppermint with colic and nausea and give spearmint greater attention for fever and urinary complaints. Both are historical descriptions, not instructions to substitute one mint for the other.",
+    "title": "Why the dispensatory gave peppermint and spearmint separate entries",
+    "summary": "The compilers give peppermint its own heading, Mentha piperita, then describe spearmint under Mentha viridis. They associate peppermint more strongly with digestive cramping and flatulence, but give more space to urinary uses and fever in the spearmint entry. Menthol gets another heading. A mint’s common name, the whole herb and an isolated constituent are not equivalent descriptions.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -204,8 +199,8 @@
   {
     "id": "dispensatory-genre",
     "category": "preparations",
-    "title": "Dispensatories, materia medica, and pharmacy",
-    "summary": "A dispensatory tells readers what medicinal substances were called and how different published standards described them. A materia medica deals with the substances themselves; the pharmacy section deals with how preparations were made. Gardner and Aylworth put the two under separate headings in 1836. In his revision preface, John Uri Lloyd says the existing pharmaceutical and chemical material needed rewriting rather than simple correction and credits librarian Sigmund Waldbott for tracing foreign chemical and historical sources.",
+    "title": "What belongs in a dispensatory, a materia medica or a pharmacy section?",
+    "summary": "Gardner and Aylworth place a description of medicinal plants in materia medica and the work of preparing them under pharmacy. Coxe distinguishes materials normally bought from druggists from preparations commonly made by an apothecary; he also discusses rival 1830 Pharmacopoeias. Both King editions combine multiple kinds of material, and Lloyd explicitly says he had to rewrite the pharmacy and chemistry for the later edition.",
     "refs": [
       {
         "book": "king-1854",
@@ -242,8 +237,8 @@
   {
     "id": "king-and-revisers",
     "category": "physicians",
-    "title": "John King, Harvey Wickes Felter, and John Uri Lloyd",
-    "summary": "The 1854 American Eclectic Dispensatory and the 1858 household manual name John King as author. The 1905 two-volume dispensatory is the nineteenth edition, third revision, naming Harvey Wickes Felter and John Uri Lloyd. Lloyd explains in the revision preface that he rewrote the pharmacy and chemistry sections; Felter took the medical section, botany, and botanical history and description. The name on an entry’s title page and its particular edition therefore matter when attributing a statement.",
+    "title": "Who wrote the two dispensatories attributed to King?",
+    "summary": "John King is the named author of the 1854 Eclectic Dispensatory and the 1858 American Family Physician. The 1905 title retains King’s name as part of the book’s title but names Harvey Wickes Felter and John Uri Lloyd as the editors of the substantially rewritten edition. Lloyd’s preface explains that his promise to revise particular sections turned into a rewrite.",
     "refs": [
       {
         "book": "king-1854",
@@ -1218,8 +1213,8 @@
   {
     "id": "infusion",
     "category": "preparations",
-    "title": "Infusions",
-    "summary": "King defines infusion as letting a solvent, usually water, act on a substance to extract soluble material. He distinguishes hot from cold infusion and both from a decoction, in which the material itself is boiled.",
+    "title": "Infusion in King: contact with a liquid, not necessarily boiling",
+    "summary": "King describes infusing as letting a solvent act upon a material so soluble constituents pass into the liquid. Water was usual, but not the only solvent. His hot infusion begins with boiling water poured over the material, while a cold one relies on contact over time; neither label means the ingredients were kept boiling together.",
     "refs": [
       {
         "book": "king-1854",
@@ -1234,7 +1229,6 @@
     ],
     "reference": {
       "kind": "Preparation",
-      "meaning": "A historical preparation term for extracting material into a liquid by steeping, rather than actively boiling it for the duration.",
       "aliases": [
         "steeping",
         "infusion",
@@ -1250,8 +1244,8 @@
   {
     "id": "decoction",
     "category": "preparations",
-    "title": "Decoctions",
-    "summary": "King defines a decoction by boiling the material, rather than steeping it as an infusion. He notes that some materials needed boiling to yield soluble constituents, while others were altered by it or lost volatile constituents.",
+    "title": "Decoction versus infusion in the 1854 dispensatory",
+    "summary": "In a decoction the material itself is boiled in the liquid. In King’s hot infusion, hot water is poured over the material and then allowed to stand. King cautions that extended heat can be useful for some substances and can drive off volatile constituents in others. The word ‘decoction’ therefore tells you more than that the old preparation was served hot.",
     "refs": [
       {
         "book": "king-1854",
@@ -1261,7 +1255,6 @@
     ],
     "reference": {
       "kind": "Preparation",
-      "meaning": "A preparation made by boiling plant material in liquid. Older authors distinguish this from steeping an infusion.",
       "aliases": [
         "decoction",
         "boiling"
@@ -1275,8 +1268,8 @@
   {
     "id": "tincture",
     "category": "preparations",
-    "title": "Tinctures",
-    "summary": "King defines tinctures as preparations often extracted with alcohol. He distinguishes simple tinctures, containing one substance, from compounds containing several, and lists variants made with other solvents or wine.",
+    "title": "Why a simple tincture was not the same as a compound tincture",
+    "summary": "King calls a tincture simple when its active material is drawn from one substance, compound when several are included. Soaking, warming, and passing liquid through a bed of material are named as alternative preparations rather than different meanings of ‘tincture.’ His neighboring guaiac entries illustrate the point: the same base ingredient appears under differently named combinations.",
     "refs": [
       {
         "book": "king-1854",
@@ -1291,7 +1284,6 @@
     ],
     "reference": {
       "kind": "Preparation",
-      "meaning": "A historical liquid preparation commonly made with alcohol or diluted alcohol; King also classifies preparations with alternative solvents.",
       "aliases": [
         "tinctura",
         "alcoholic extract"
@@ -4366,8 +4358,8 @@
   {
     "id": "maceration",
     "category": "preparations",
-    "title": "Maceration",
-    "summary": "Maceration is extraction by leaving material immersed in a solvent, without holding it at the warmer conditions historically termed ‘digestion.’ Compare Scudder’s office percolator: there the apparatus ultimately lets liquid pass through a bed of material. The terms identify different operations, not a particular ingredient or finished strength.",
+    "title": "Maceration: soaking material before or instead of percolating it",
+    "summary": "King uses maceration for letting a liquid remain in contact with a material at ordinary or mildly warm temperatures. Percolation is the moving stage, in which liquid runs through a packed substance. Scudder’s office chapter puts both ideas in the same workflow: the material can stand in contact with the liquid before the preparation is drawn through. An old instruction can name both without repeating itself.",
     "refs": [
       {
         "book": "king-1854",
@@ -4382,7 +4374,6 @@
     ],
     "reference": {
       "kind": "Pharmacy term",
-      "meaning": "The period term for letting a liquid sit in contact with a material to draw out soluble components. Heat is not what defines the process.",
       "aliases": [
         "steeping",
         "soaking"
@@ -4397,8 +4388,8 @@
   {
     "id": "pharmacy-digestion",
     "category": "preparations",
-    "title": "Digestion in pharmacy",
-    "summary": "In period pharmacy, to ‘digest’ a material usually meant holding it in a solvent with gentle warmth. King sets that operation apart from maceration as well as from the bodily process of breaking down food. A tincture instruction that uses the verb ‘digest’ is therefore a direction about extraction, not about a use for indigestion.",
+    "title": "‘Digestion’ in King’s pharmacy did not refer to the stomach",
+    "summary": "King gives the word a technical meaning: holding a material in a solvent with gentle warmth, higher than his range for maceration but below the liquid’s boiling point. A decoction instead boils. This is why an old pharmacy note saying to ‘digest’ something describes controlled warmth and time, not swallowing it.",
     "refs": [
       {
         "book": "king-1854",
@@ -4408,7 +4399,6 @@
     ],
     "reference": {
       "kind": "Pharmacy term",
-      "meaning": "In a nineteenth-century dispensatory, digestion can refer to prolonged extraction with warmth. It does not necessarily mean digestion of food.",
       "aliases": [
         "digestion",
         "gentle heat",
@@ -5885,53 +5875,18 @@
   {
     "id": "ague-intermittent-fever",
     "category": "conditions",
-    "title": "The Repeating Chill, Heat, and Sweat of Historical Ague",
-    "summary": "North associates ague with marshy country using an older explanation. Douglas separates the stages of chills, heat and sweating and pays attention to what happens between episodes. King provides another account of the pattern; the observations can be read without adopting the authors’ theories.",
+    "title": "Ague: the sequence inside a fit and the time between fits",
+    "summary": "North describes yawning and cold extremities giving way to full shivering, then describes heat and thirst after the shaking ends. He separately discusses appetite and care in the interval between attacks. The fact that North built a separate section around the interval is important: the complaint was recognizable by its recurring fits rather than one steady fever. North thought effluvia from stagnant water could explain the marsh connection; that is his explanation, separate from the recurring pattern he observed.",
     "refs": [
       {
         "book": "north-1830",
         "page": 11,
         "label": "Agues and the marsh explanation"
-      },
-      {
-        "book": "douglas-1853",
-        "page": 10,
-        "label": "During and between attacks"
-      },
-      {
-        "book": "douglas-1853",
-        "page": 111,
-        "label": "Contents keyed to the stages"
-      },
-      {
-        "book": "king-1858",
-        "page": 85,
-        "label": "King considers a historic ferment theory for ague"
-      },
-      {
-        "book": "king-1858",
-        "page": 193,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 194,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 195,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 197,
-        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
       "kind": "Historical symptom label",
-      "meaning": "North associates ague with marshy country using an older explanation. Douglas separates the stages of chills, heat and sweating and pays attention to what happens between episodes. King provides another account of the pattern; the observations can be read without adopting the authors’ theories.",
+      "meaning": "Ague was an older name for intermittent fever. The term describes a pattern of attacks, not a laboratory diagnosis of their cause.",
       "aliases": [
         "ague",
         "intermitting fever",
@@ -6209,8 +6164,8 @@
   {
     "id": "gunn-three-imprints",
     "category": "physicians",
-    "title": "How to Tell the 1834, 1863, and 1867 Gunn Manuals Apart",
-    "summary": "The 1834 Madisonville book opens with its alphabetical index; the bigger 1863 Cincinnati holding includes botanical plates but lacks its original publisher’s title leaf. The 1867 New Family Physician has a separately titled section on domestic and sanitary economy. These landmarks identify different holdings without relying on title alone.",
+    "title": "Three Gunn editions, three different ways into the book",
+    "summary": "The 1834 Madisonville edition opens with an index mixing anger, ague, childbirth, and named medicines. A reader opening the 1863 edition at its Medical Flora introduction instead finds Gunn’s defense of roots and barks over habitual mineral dosing. The 1867 edition sets apart domestic and sanitary economy, including ventilation, water supply, drainage, and disinfectants. These landmarks help identify the edition before following a reference.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -6230,7 +6185,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "The 1834 Madisonville book opens with its alphabetical index; the bigger 1863 Cincinnati holding includes botanical plates but lacks its original publisher’s title leaf. The 1867 New Family Physician has a separately titled section on domestic and sanitary economy. These landmarks identify different holdings without relying on title alone.",
       "aliases": [
         "John C Gunn",
         "Poor Man’s Friend",
@@ -7838,8 +7792,8 @@
   {
     "id": "apothecary-weight",
     "category": "preparations",
-    "title": "Reading historical apothecary weights and fluid measures",
-    "summary": "King provides separate tables for mass and fluid volume and compares older volume systems. A printed ounce by weight is not a fluidounce; the original typography is useful where the transcription confuses their symbols.",
+    "title": "When ‘drachm’ measures weight and when it measures volume",
+    "summary": "King supplies one table of weights and another of liquids, then compares British Imperial, apothecaries’ and French decimal measures. His abbreviation note warns that the word ‘fluid’ was sometimes omitted. A copied historical formula containing only ‘drachm’ or ‘ounce’ is therefore ambiguous without the surrounding text; the same name did not always measure the same thing.",
     "refs": [
       {
         "book": "king-1854",
@@ -7850,11 +7804,15 @@
         "book": "king-1854",
         "page": 1327,
         "label": "Apothecary and imperial measures"
+      },
+      {
+        "book": "king-1854",
+        "page": 12,
+        "label": "Abbreviations and omitted ‘fluid’"
       }
     ],
     "reference": {
       "kind": "Workshop vocabulary",
-      "meaning": "A drachm and a fluidrachm describe different kinds of measurement in the old books.",
       "aliases": [
         "grain",
         "scruple",
@@ -7874,8 +7832,8 @@
   {
     "id": "pharmacy-cerates",
     "category": "preparations",
-    "title": "Why King separated cerates from ointments",
-    "summary": "The appendix lists cerates under Cerata and ointments under Unguenta. King characterizes the cerate as firmer and the ointment as easier to spread. The paired headings are useful for finding the same terms in an older index.",
+    "title": "The difference between a waxy cerate and a softer ointment",
+    "summary": "King describes cerates as wax-containing preparations thick enough to stay where they were spread at body temperature. His separate ointment section describes preparations with a softer, unctuous consistency and gives examples based on fats. The division concerns how the preparation behaves on a surface, not whether it has the same intended medical effect.",
     "refs": [
       {
         "book": "king-1854",
@@ -7890,7 +7848,6 @@
     ],
     "reference": {
       "kind": "Preparation vocabulary",
-      "meaning": "In King’s pharmacy, a cerate is a firmer semisolid than an ointment.",
       "aliases": [
         "Cerata",
         "Unguenta",
@@ -7906,8 +7863,8 @@
   {
     "id": "pharmacy-plasters",
     "category": "preparations",
-    "title": "Apothecary plasters sold in rolls and sticks",
-    "summary": "King’s Emplastra section describes a preparation that softened enough to spread and adhered at the body’s usual temperature. Its period forms explain why ‘plaster’ in a stock list might refer to the apothecary’s material, not a finished dressing or rigid cast.",
+    "title": "Why apothecaries sold plasters in sticks or rolls",
+    "summary": "King describes a plaster as a preparation that could be softened for spreading, then remain pliable and adhesive without melting on the body. A roll or stick was the storage form before that spreading step, not a description of how the finished dressing fit the skin. The backing depended on the job the plaster was intended to do.",
     "refs": [
       {
         "book": "king-1854",
@@ -7917,7 +7874,6 @@
     ],
     "reference": {
       "kind": "Preparation vocabulary",
-      "meaning": "The historical plaster was a solid or firm adhesive external preparation.",
       "aliases": [
         "Emplastra",
         "plaster",
@@ -7932,8 +7888,8 @@
   {
     "id": "pharmacy-extracts",
     "category": "preparations",
-    "title": "Extracts and the old pharmacy meaning of ‘menstruum’",
-    "summary": "In King’s Extracta chapter, a menstruum is the liquid used to draw components out of the starting material. The resulting extract is distinct from its starting infusion, tincture or juice; the choice of liquid helps explain why two named extracts were not automatically equivalent.",
+    "title": "‘Menstruum’ was the solvent, not the finished extract",
+    "summary": "King separates expression, in which liquid is obtained from the material, from extraction using a solvent. He uses the older word menstruum for that solvent. The index lists fluid and hydroalcoholic preparations separately even when the named plant is the same, so the solvent and the form of the finished extract can both matter for identifying an entry.",
     "refs": [
       {
         "book": "king-1854",
@@ -7948,7 +7904,6 @@
     ],
     "reference": {
       "kind": "Preparation vocabulary",
-      "meaning": "In a dispensatory, a menstruum is the liquid used to dissolve selected constituents.",
       "aliases": [
         "Extracta",
         "menstruum",
@@ -7965,8 +7920,8 @@
   {
     "id": "pharmacy-liniments",
     "category": "preparations",
-    "title": "Liniments stayed liquid where ointments did not",
-    "summary": "King defines historical liniments as comparatively thin preparations for use on the surface of the body, liquid at body temperature. His separate ointment heading explains why works with partly overlapping ingredients could classify their forms differently.",
+    "title": "A liniment flowed where an ointment held its shape",
+    "summary": "King’s liniment chapter describes liquids applied to a surface, and not all examples were labeled for the same mode of application. The ointment chapter instead describes the soft fatty preparations classed under unguenta. Both names can turn up for skin applications, but their physical form is the difference readers need to understand.",
     "refs": [
       {
         "book": "king-1854",
@@ -7981,7 +7936,6 @@
     ],
     "reference": {
       "kind": "Preparation vocabulary",
-      "meaning": "King describes a liniment as a fluid external preparation distinct from an ointment.",
       "aliases": [
         "Linimenta",
         "liniment",
@@ -7996,8 +7950,8 @@
   {
     "id": "pharmacy-powders",
     "category": "preparations",
-    "title": "Powdering and storage in King’s dispensatory",
-    "summary": "King links smaller particles to greater exposure to air and light, then gives examples of how nineteenth-century dispensers thought about limiting that exposure. His discussion explains why a historical entry could distinguish a powdered preparation from the same substance left whole.",
+    "title": "Why King wanted powders in tightly closed bottles",
+    "summary": "Grinding a substance increases the surface exposed to air and light. King therefore warns that what stored tolerably as a lump could deteriorate faster after powdering. He also notes that some substances are difficult to pulverize on their own. ‘Powder’ in this chapter describes both a dosage form and a storage problem introduced by grinding.",
     "refs": [
       {
         "book": "king-1854",
@@ -8007,7 +7961,6 @@
     ],
     "reference": {
       "kind": "Workshop vocabulary",
-      "meaning": "Pulveres identifies a prepared powder; trituration is the grinding or rubbing operation.",
       "aliases": [
         "Pulveres",
         "trituration",
@@ -8335,8 +8288,8 @@
   {
     "id": "passions-in-gunn",
     "category": "physicians",
-    "title": "What Gunn meant by ‘the passions’",
-    "summary": "Gunn opens the medical text with strong emotions, conduct and their supposed bodily effects. He considers passions to have a purpose but uses religious and political examples to argue that unchecked extremes could harm both an individual and a nation.",
+    "title": "What counted as one of Gunn’s “passions”",
+    "summary": "Gunn did not mean enthusiasm for one pursuit. He meant strong human feelings and impulses, discussing such examples as fear, anger, and hope before teaching about particular diseases. He believed those feelings served legitimate purposes if governed, and that the consequences changed when they became excessive. The opening is a statement of his medical and moral outlook, not a list of symptoms for one illness.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -8351,8 +8304,7 @@
       "view": "plate"
     },
     "reference": {
-      "kind": "Reading the historical books",
-      "meaning": "“Passions” here refers to strong emotions and impulses, not a particular diagnosis."
+      "kind": "Reading the historical books"
     }
   },
   {
@@ -27560,24 +27512,24 @@
   },
   {
     "id": "mr1890-semilunar-cartilage",
-    "title": "The knee’s crescent cartilages and mechanical locking",
+    "title": "Why the Book Blamed Some Locked Knees on a Displaced Meniscus",
     "category": "Conditions",
-    "summary": "The book calls the knee’s crescent-shaped pads semilunar cartilages, now known as the menisci. It describes sudden pain and a knee that will not straighten when a cartilage is displaced. This is the book’s explanation for one pattern of locking.",
+    "summary": "The manual calls the knee’s crescent-shaped pads semilunar cartilages. Robertson describes a pattern in which a sudden pain is accompanied by the knee becoming impossible to straighten; swelling follows. He attributes that pattern to a cartilage slipping out of its usual position. That is the historical explanation for the locked joint in this passage, not the definition of a dislocated kneecap or of all knee locking.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 99,
-        "label": "Digital leaf 99"
+        "label": "Relationship of the joint surfaces and nearby structures"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 100,
-        "label": "Digital leaf 100"
+        "label": "The book’s displaced cartilage and locked-knee example"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book calls the knee’s crescent-shaped pads semilunar cartilages, now known as the menisci. It describes sudden pain and a knee that will not straighten when a cartilage is displaced. This is the book’s explanation for one pattern of locking.",
+      "meaning": "The semilunar cartilages of the knee are the menisci.",
       "aliases": [
         "meniscus",
         "menisci",
@@ -27587,29 +27539,29 @@
   },
   {
     "id": "mr1890-dry-vapour-baths",
-    "title": "Dry hot-air baths versus steam baths",
+    "title": "Why Steam and Dry Heat Feel Different at the Same Temperature",
     "category": "history",
-    "summary": "Dry air lets sweat evaporate more readily than air saturated with moisture. The author uses this difference to explain why the experiences of a hot-air bath and a steam bath differ, and records changes in pulse and breathing as observations rather than as measures of benefit.",
+    "summary": "In dry air, the book says, sweat can evaporate and take heat away. As the air becomes more saturated with moisture, evaporation slows even though the skin is wet. Robertson reports changes in heartbeat and breathing as people become hotter in the bath. The comparison is about how heat leaves the body, not whether a stronger change in pulse meant a better result.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 793,
-        "label": "Warm and hot air"
+        "label": "Dry heat and evaporation of sweat"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 794,
-        "label": "Dry heat and pulse"
+        "label": "How moisture interferes with cooling"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 796,
-        "label": "Vapour bath comparison"
+        "label": "Comparison with the vapor bath"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Dry air lets sweat evaporate more readily than air saturated with moisture. The author uses this difference to explain why the experiences of a hot-air bath and a steam bath differ, and records changes in pulse and breathing as observations rather than as measures of benefit.",
+      "meaning": "The amount of moisture in the surrounding air changes how readily sweating can cool the skin.",
       "aliases": [
         "Turkish bath",
         "vapour bath"
@@ -27618,29 +27570,29 @@
   },
   {
     "id": "mr1890-exercise-disuse",
-    "title": "Muscles with use and disuse",
+    "title": "Why the Blacksmith’s Arm and an Immobilized Limb Change in Opposite Ways",
     "category": "reference",
-    "summary": "The book contrasts a blacksmith’s working arm with a limb weakened after immobilization. It uses the examples to discuss how muscles change with activity or disuse and connects repeated work with blood flow.",
+    "summary": "The book compares a blacksmith’s repeatedly used arm with a limb kept still after injury. One gains strength and size through repeated use; the other can weaken and waste. Robertson puts these examples beside an account of blood supplying working muscle and carrying away its by-products. His comparison shows why the changes are local as well as general: the muscle used or kept still is the one whose demands change most directly.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 801,
-        "label": "Chemical changes during contraction"
+        "label": "Exercise defined as use of bodily structures"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 802,
-        "label": "Effects on muscle"
+        "label": "Blood supply and the effects of work and disuse"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 803,
-        "label": "Blacksmith and immobilization"
+        "label": "Circulatory and breathing changes during exercise"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The book contrasts a blacksmith’s working arm with a limb weakened after immobilization. It uses the examples to discuss how muscles change with activity or disuse and connects repeated work with blood flow.",
+      "meaning": "Regular use and prolonged disuse affect the size and capacity of the muscles involved.",
       "aliases": [
         "muscular exercise",
         "disuse"
@@ -27649,29 +27601,29 @@
   },
   {
     "id": "mr1890-rowing-breathing",
-    "title": "Rowing: leg drive and breathing rhythm",
+    "title": "Why Rowing Isn’t Just Work for the Arms",
     "category": "reference",
-    "summary": "McGregor-Robertson places much of the work of rowing in the legs, hips and back, not just the arms. The book separates early breathlessness attributed to disrupted breathing rhythm from fatigue arising from the work of the stroke.",
+    "summary": "Robertson discusses where the work of the stroke comes from: the legs and trunk extend as well as the arms pulling. He also describes the disadvantage of holding the breath through one part of the stroke and then rushing to catch up. The motion can be mechanically powerful yet feel unusually tiring when breathing is out of rhythm. His source distinguishes training the body through the stroke from training solely to make a boat go faster.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 813,
-        "label": "Racing changes"
+        "label": "Rowing as exercise versus rowing for speed"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 814,
-        "label": "Muscles used"
+        "label": "Work of the legs and trunk"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 815,
-        "label": "Breath and fatigue"
+        "label": "Breathing and early fatigue in inexperienced rowers"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "McGregor-Robertson places much of the work of rowing in the legs, hips and back, not just the arms. The book separates early breathlessness attributed to disrupted breathing rhythm from fatigue arising from the work of the stroke.",
+      "meaning": "The stroke uses multiple muscle groups, and breathing rhythm is a separate part of the work.",
       "aliases": [
         "rowing stroke",
         "rowing fatigue"
@@ -27680,29 +27632,29 @@
   },
   {
     "id": "mr1890-balanced-gymnastics",
-    "title": "Gymnastics: balanced development or spectacular feats",
+    "title": "What Robertson Wanted Gymnastics to Develop Besides a Feat",
     "category": "history",
-    "summary": "McGregor-Robertson contrasts training for a single impressive feat with exercise intended to develop the body more evenly. The illustrated home exercises belong to the second approach; the book treats directed medical gymnastics separately.",
+    "summary": "Robertson criticizes a view of gymnastics centered on one impressive display. His stated aim is to exercise the body evenly, and the illustrated section starts with ordinary positions and movements without apparatus. Much later he treats medical gymnastics under a separate heading, describing a different historical tradition of directed movements. The distinction matters when reading the pictures: a demonstration of general training is not the same as a treatment for an ailment.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 818,
-        "label": "Purpose of gymnastics"
+        "label": "General aims of gymnastic training"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 819,
-        "label": "Historical class drills"
+        "label": "Exercises without apparatus"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 830,
-        "label": "Medical gymnastics"
+        "label": "The separate tradition of medical gymnastics"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "McGregor-Robertson contrasts training for a single impressive feat with exercise intended to develop the body more evenly. The illustrated home exercises belong to the second approach; the book treats directed medical gymnastics separately.",
+      "meaning": "General gymnastics in this chapter seeks broad development rather than performance of one specialized action.",
       "aliases": [
         "gymnastics",
         "physical education"
@@ -27712,18 +27664,18 @@
   {
     "id": "mcg-leukerbad",
     "category": "reference",
-    "title": "Dominoes and chess at the Leukerbad baths",
-    "summary": "Visitors at the Swiss mountain resort reportedly played dominoes and chess while spending extended periods in the baths. The detail gives a glimpse of daily resort life alongside the book’s descriptions of mineral waters and bath facilities.",
+    "title": "What Bathers Did During a Long Soak at Leukerbad",
+    "summary": "Robertson places Leukerbad at the foot of the Gemmi Pass and tells readers that visitors wore woolen capes and shared the baths. Some played dominoes or chess; lunch could arrive on boards floated out to the bathers. Those details give the long bathing sessions a social setting rather than leaving the resort as a list of mineral concentrations. They describe what a visitor of the period might have seen, not what a bath should be used to treat.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 993,
-        "label": "Open the 1890 digitized edition"
+        "label": "Leukerbad’s location, patrons and activities in the bath"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Visitors at the Swiss mountain resort reportedly played dominoes and chess while spending extended periods in the baths. The detail gives a glimpse of daily resort life alongside the book’s descriptions of mineral waters and bath facilities.",
+      "meaning": "A Swiss spa where the book records communal bathing as part of resort life.",
       "aliases": [
         "Leukerbad",
         "spa"
@@ -27733,23 +27685,18 @@
   {
     "id": "mcg-vichy",
     "category": "reference",
-    "title": "Vichy’s springs compared",
-    "summary": "Vichy refers to a resort with several named springs, not one chemically identical water. The book compares mineral analyses side by side and describes the facilities built to handle the volume of visitors.",
+    "title": "Why Vichy Was Not One Identical Water",
+    "summary": "Robertson describes nine springs, then prints analyses of five of them. In the table the Hôpital spring has more bicarbonate of soda per given measure than Mesdames, while their temperatures also differ. The account notes that water served several purposes: drinking at the resort, baths, bottling and making salts by evaporation. The single place name could therefore refer to waters with different analyses and to several ways of packaging or using them.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1005,
-        "label": "Open the 1890 digitized edition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 1006,
-        "label": "Open the 1890 digitized edition"
+        "label": "Named springs, five comparative analyses and resort uses"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Vichy refers to a resort with several named springs, not one chemically identical water. The book compares mineral analyses side by side and describes the facilities built to handle the volume of visitors.",
+      "meaning": "Vichy identifies a resort and a group of springs, not one unvarying chemical formula.",
       "aliases": [
         "Vichy",
         "mineral waters"
@@ -27759,23 +27706,23 @@
   {
     "id": "mcg-resort-factors",
     "category": "reference",
-    "title": "What spa visits offered besides mineral water",
-    "summary": "At Carlsbad the book considers fresh air, activity and rest alongside the spring itself. In its discussion of sulphur baths, it asks whether ordinary bathing or mountain air might explain effects credited to the water.",
+    "title": "Why a Stay at a Spa Was Hard to Separate From the Water",
+    "summary": "The book calls Carlsbad a package of changed diet, fresh air, activity and rest as well as drinking water. It then reports Braun’s doubt that external sulfur baths produced effects beyond ordinary baths. In another example, it asks whether people with respiratory complaints credited the spring for a change that might also reflect mountain air. A visitor experienced all of those factors together, so improvement afterward could not identify one of them on its own.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1001,
-        "label": "Open the 1890 digitized edition"
+        "label": "Carlsbad’s water, diet, air, exercise and rest"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1008,
-        "label": "Open the 1890 digitized edition"
+        "label": "Ordinary baths and mountain air as competing explanations"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "At Carlsbad the book considers fresh air, activity and rest alongside the spring itself. In its discussion of sulphur baths, it asks whether ordinary bathing or mountain air might explain effects credited to the water.",
+      "meaning": "A historical resort stay changed many circumstances at the same time.",
       "aliases": [
         "Carlsbad",
         "spa medicine"
@@ -27785,28 +27732,28 @@
   {
     "id": "mcg-bandage-geometries",
     "category": "reference",
-    "title": "Bandage shapes for changing contours",
-    "summary": "A straight spiral, reversed spiral and figure-of-eight make different paths around a limb. The historical diagrams show how each shape responds to changing width or a bend at a joint. The book also distinguishes holding a dressing in place from applying support or pressure.",
+    "title": "Why a Spiral and a Figure-of-Eight Make Different Bandage Shapes",
+    "summary": "Robertson’s simple spiral keeps overlapping as it goes around a relatively even surface. In the reversed spiral, the fold alters the band’s direction so it can lie flatter along a changing width. The figure-of-eight crosses itself instead, making it useful to illustrate how a strip can follow the shape of a bent joint. These figures show the geometry of the paths; the book separately distinguishes keeping a dressing in place from applying support or pressure.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1020,
-        "label": "Open the 1890 digitized edition"
+        "label": "Uses and named varieties of bandage turns"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1023,
-        "label": "Open the 1890 digitized edition"
+        "label": "Why uneven overlap changes pressure"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1024,
-        "label": "Open the 1890 digitized edition"
+        "label": "Figures 339–340: reversed spiral and figure-of-eight"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A straight spiral, reversed spiral and figure-of-eight make different paths around a limb. The historical diagrams show how each shape responds to changing width or a bend at a joint. The book also distinguishes holding a dressing in place from applying support or pressure.",
+      "meaning": "Each pattern solves a different problem created by the shape underneath.",
       "aliases": [
         "bandage",
         "figure-of-eight"
@@ -27815,29 +27762,29 @@
   },
   {
     "id": "mr1890-climate-averages",
-    "title": "Resort climate: why the mean temperature can mislead",
+    "title": "Why the Same Mean Temperature Can Hide Very Different Days",
     "category": "reference",
-    "summary": "Two resorts with similar average temperatures can have different highs, lows and swings through the day. The book uses elevation, shelter, slope and air moisture to explain why even nearby sites could feel distinctly different.",
+    "summary": "Robertson shows how a daily average blends the high and low readings. A simple average cannot tell you whether the temperature hardly moved or whether a hot afternoon was followed by a cold night. His Mentone example contrasts adjacent bays with different mountain shelter, while the neighboring discussion explains how water vapor can alter heating and cooling. Those examples explain why a resort’s average temperature alone is a poor description of what its days feel like.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 835,
-        "label": "Elevation and local exposure"
+        "label": "Elevation and conditions affecting temperature"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 836,
-        "label": "Mean temperature"
+        "label": "Mentone shelter and the meaning of mean temperature"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 837,
-        "label": "Moisture and daily variation"
+        "label": "Daily extremes and the role of moisture"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Two resorts with similar average temperatures can have different highs, lows and swings through the day. The book uses elevation, shelter, slope and air moisture to explain why even nearby sites could feel distinctly different.",
+      "meaning": "A mean summarizes readings but leaves out their spread and timing.",
       "aliases": [
         "climate averages",
         "microclimate"
@@ -28829,8 +28776,8 @@
   {
     "id": "measles-rash-sequence-north-1830",
     "category": "conditions",
-    "title": "Measles: the cough and the rash’s order of appearance",
-    "summary": "North describes fever, a sharp cough and watery eyes before the eruption. The spots begin on the face and spread downward. He distinguishes their relatively flat appearance from the more raised pustules of smallpox and notes cough can persist.",
+    "title": "Measles in North: cough and watery eyes before spots reached the limbs",
+    "summary": "North places a sharp cough, light-sensitive watery eyes and a running nose among the early signs, though he says the cough sometimes came later. He describes spots appearing first on the face, then the breast, then the extremities, and says they scarcely rose above the skin compared with smallpox. The fading of those spots did not, in his account, mean the cough or difficulty breathing had already ended.",
     "refs": [
       {
         "book": "north-1830",
@@ -28850,7 +28797,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes fever, a sharp cough and watery eyes before the eruption. The spots begin on the face and spread downward. He distinguishes their relatively flat appearance from the more raised pustules of smallpox and notes cough can persist.",
+      "meaning": "The chapter is valuable for following signs over time: what appeared before the rash, where it spread, and which complaints could outlast it.",
       "aliases": [
         "Measles",
         "Rubeola"
@@ -28860,8 +28807,8 @@
   {
     "id": "north-cow-pock-north-1830",
     "category": "conditions",
-    "title": "Cow-pock vaccination: how the 1830 handbook judged a take",
-    "summary": "North records the sequence of local skin changes that practitioners expected after cow-pock vaccination and describes appearances they regarded as doubtful. The next page discusses a period attempt to verify protection, a different question from whether the local lesion changed.",
+    "title": "Two questions early cow-pock observers asked: did a lesion form, and did it protect?",
+    "summary": "North describes a dull-white area with a red edge, clear fluid, and the later formation of a hard glossy scab. He treats a jagged lesion or cloudy fluid appearing unusually early as a reason for doubt. Yet he also says a lesion that looked right could fail to show what happened in the rest of the body, which is why he discusses historical attempts to test protection separately. A local sign and an outcome were not the same thing.",
     "refs": [
       {
         "book": "north-1830",
@@ -28876,7 +28823,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North records the sequence of local skin changes that practitioners expected after cow-pock vaccination and describes appearances they regarded as doubtful. The next page discusses a period attempt to verify protection, a different question from whether the local lesion changed.",
+      "meaning": "‘Cow-pock’ refers to historical cowpox vaccination in this chapter. The lesion description is a historical record, not current vaccination instructions.",
       "aliases": [
         "Cowpox",
         "Cow-pock",
@@ -28887,8 +28834,8 @@
   {
     "id": "croup-warnings-north-1830",
     "category": "conditions",
-    "title": "Croup: from a ringing cough to labored breathing",
-    "summary": "The account starts with abrupt illness and a hoarse, ringing cough. North distinguishes those early observations from signs he associates with worsening illness, including blue lips or cheeks and a weakening pulse.",
+    "title": "Croup or ‘the rattles’: how the sound changed as breathing worsened",
+    "summary": "North describes a sudden illness in some children, with hoarseness, a ringing voice and a wheeze as though air had too little room to pass. Some brought up pieces of phlegm into the mouth; others had a dry cough. Blue cheeks or lips, cold extremities and a faint irregular pulse appear much later in his description. The sequence shows why the chapter is about a changing breathing problem, not only a striking cough.",
     "refs": [
       {
         "book": "north-1830",
@@ -28903,7 +28850,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The account starts with abrupt illness and a hoarse, ringing cough. North distinguishes those early observations from signs he associates with worsening illness, including blue lips or cheeks and a weakening pulse.",
+      "meaning": "North’s chapter calls the illness croup, hives or the rattles. These are names from the 1830 manual, not modern equivalents for every use of ‘hives.’",
       "aliases": [
         "Croup",
         "Hoarseness",
@@ -28914,8 +28861,8 @@
   {
     "id": "north-moist-dry-asthma-north-1830",
     "category": "conditions",
-    "title": "Moist and dry asthma in North’s classification",
-    "summary": "North divided attacks by whether the patient typically brought up mucus, calling the moist variety humoral and the dry variety nervous. The mucus distinction is a description; the historical names should not be read as proven causes.",
+    "title": "‘Moist’ and ‘dry’ asthma: what North was actually distinguishing",
+    "summary": "North says patients in both groups might breathe quickly, laboriously and with a wheezing noise. In the ‘moist’ variety they brought up material more readily; in the ‘dry’ one they might produce only a little tough phlegm after forceful coughing. He calls the first humoral and the second nervous, but the labels go farther than the observations. Whether mucus appeared did not prove the origin of the attack.",
     "refs": [
       {
         "book": "north-1830",
@@ -28935,7 +28882,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North divided attacks by whether the patient typically brought up mucus, calling the moist variety humoral and the dry variety nervous. The mucus distinction is a description; the historical names should not be read as proven causes.",
+      "meaning": "Moist and dry are North’s descriptions of expectoration during an attack, not established modern causes of asthma.",
       "aliases": [
         "Asthma",
         "Expectoration"
@@ -28945,8 +28892,8 @@
   {
     "id": "lead-workers-colic-north-1830",
     "category": "conditions",
-    "title": "Lead work and the “dry bellyache”",
-    "summary": "North reports persistent painful colic and constipation among people who mined or smelted lead, worked as plumbers, or made white lead. The passage is notable for linking a recognizable symptom pattern to particular occupations.",
+    "title": "The ‘dry belly-ache’ North linked to lead work",
+    "summary": "North connects the complaint with four jobs: mining, smelting lead, plumbing and making white lead. He describes severe abdominal pain and constipation lasting days, with lingering weakness and in some cases what he called palsy. The distinctive lesson is that the jobs shared a material, so a patient's work history could be more revealing than the generic label ‘colic.’",
     "refs": [
       {
         "book": "north-1830",
@@ -28961,7 +28908,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North reports persistent painful colic and constipation among people who mined or smelted lead, worked as plumbers, or made white lead. The passage is notable for linking a recognizable symptom pattern to particular occupations.",
+      "meaning": "North calls it nervous colic or dry belly-ache. The occupational cluster is the strongest part of the account.",
       "aliases": [
         "Lead colic",
         "Dry bellyache",
@@ -28972,8 +28919,8 @@
   {
     "id": "consumption-progression-north-1830",
     "category": "conditions",
-    "title": "North’s account of consumption: cough, wasting and weakness",
-    "summary": "The book follows a persistent dry cough through later wasting, swelling of the legs and increasing weakness. North and Thomson offer different period explanations, which the account can preserve separately from the symptoms described.",
+    "title": "How a dry cough could become the wasting illness North called consumption",
+    "summary": "North begins with a dry cough and a feeling of oppression in the chest after motion. Later he records blood-streaked or colored sputum, sweating, declining strength, changes in the fingers and nails, and swollen feet or legs. On the same pages he quotes Samuel Thomson’s incompatible explanation about inward heat and canker. The sequence of changes is something the reader can follow without adopting either writer’s causal theory.",
     "refs": [
       {
         "book": "north-1830",
@@ -28998,7 +28945,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book follows a persistent dry cough through later wasting, swelling of the legs and increasing weakness. North and Thomson offer different period explanations, which the account can preserve separately from the symptoms described.",
+      "meaning": "Consumption describes a progressive wasting illness in this manual. It is not enough to identify the cause of every historic case.",
       "aliases": [
         "Consumption",
         "Wasting",
@@ -29009,8 +28956,8 @@
   {
     "id": "north-cholera-morbus-north-1830",
     "category": "conditions",
-    "title": "Cholera morbus: a historical name for sudden digestive illness",
-    "summary": "North uses cholera morbus for a pattern of abrupt vomiting, purging and gripping abdominal pain. His explanations invoke bile and irritation; the heading alone does not establish what caused an individual case or identify epidemic cholera.",
+    "title": "Cholera morbus: the sudden bowel illness North described",
+    "summary": "The chapter builds from stomach discomfort or sour belching to abrupt vomiting, purging, gripping abdominal pain and thirst. He distinguishes the color of what was brought up but attributes the illness broadly to irritating bile. His use of ‘cholera morbus’ therefore names a cluster of symptoms, not proof that this was the same disease as epidemic cholera in later books.",
     "refs": [
       {
         "book": "north-1830",
@@ -29030,7 +28977,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North uses cholera morbus for a pattern of abrupt vomiting, purging and gripping abdominal pain. His explanations invoke bile and irritation; the heading alone does not establish what caused an individual case or identify epidemic cholera.",
+      "meaning": "The label comes from a nineteenth-century classification and does not identify a particular pathogen or single cause.",
       "aliases": [
         "Cholera morbus",
         "Vomiting"
@@ -29040,8 +28987,8 @@
   {
     "id": "apothecary-units-north-1830",
     "category": "preparations",
-    "title": "Apothecaries’ weights in North’s handbook",
-    "summary": "North supplies a key to the old units used in the formulations around it, including the drachm, scruple and grain. Consult it to interpret the terms in the source, not to translate a historical formulation into a modern dose.",
+    "title": "Why North’s pound has twelve ounces in the weights table",
+    "summary": "The key puts twelve ounces in a medicinal pound and divides the ounce into drachms, the drachm into scruples and the scruple into grains. The same leaf then turns to liquid measures such as pints and spoonfuls. That juxtaposition makes a practical reading point: the author moves from weights to volumes, and the pound there is not an ordinary sixteen-ounce shopping pound.",
     "refs": [
       {
         "book": "north-1830",
@@ -29056,7 +29003,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North supplies a key to the old units used in the formulations around it, including the drachm, scruple and grain. Consult it to interpret the terms in the source, not to translate a historical formulation into a modern dose.",
+      "meaning": "An apothecary’s table lets a reader decode the old units. It does not make a historical dose suitable to take today.",
       "aliases": [
         "Apothecaries’ weights",
         "Drachm",
@@ -29068,8 +29015,8 @@
   {
     "id": "north-pill-compounding-north-1830",
     "category": "preparations",
-    "title": "Pill, tincture or infusion: what changed with the form",
-    "summary": "North explains that pills could disguise disagreeable flavors and carry small quantities. He distinguishes them from wine preparations, spirit-based tinctures and water-based infusions, which differ in how they hold or extract their ingredients.",
+    "title": "Pills had a different job from wines, tinctures and infusions",
+    "summary": "North says pills were well suited to drugs used in small amounts and could hide an unpleasant taste until swallowed. He describes binders that made a powdered ingredient into a mass, while his neighboring recipes use water, wine or proof spirit to extract material into a liquid. An ingredient could appear in more than one form; the form determined whether it remained as a solid or was extracted into the liquid.",
     "refs": [
       {
         "book": "north-1830",
@@ -29089,7 +29036,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North explains that pills could disguise disagreeable flavors and carry small quantities. He distinguishes them from wine preparations, spirit-based tinctures and water-based infusions, which differ in how they hold or extract their ingredients.",
+      "meaning": "Pill, infusion, tincture and medicated wine name preparations. They do not identify the same concentration or exchangeable quantities.",
       "aliases": [
         "Pills",
         "Mucilage",
@@ -29100,8 +29047,8 @@
   {
     "id": "north-jonas-rishel-north-1830",
     "category": "physicians",
-    "title": "Rishel and Thomson: similar steam methods, separate formulas",
-    "summary": "North explicitly compares Jonas Rishel’s approach to heat and steam with Samuel Thomson’s. The book does not merge the systems: it prints Rishel’s formulas and then opens a separate preparation table modeled on Thomson.",
+    "title": "Why North printed separate tables for Rishel and Thomson",
+    "summary": "North says Rishel’s method of steaming was so close to Thomson’s that he made little distinction at that point, but records Rishel’s particular use of bitter herbs in the steam. He then tells readers Rishel’s name and remedy identifiers will accompany the formulas in the disease chapters. A new chapter introduces preparations similar to Thomson’s. Shared practice in one area did not erase which table a formula came from.",
     "refs": [
       {
         "book": "north-1830",
@@ -29126,7 +29073,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North explicitly compares Jonas Rishel’s approach to heat and steam with Samuel Thomson’s. The book does not merge the systems: it prints Rishel’s formulas and then opens a separate preparation table modeled on Thomson.",
+      "meaning": "Jonas Rishel and Samuel Thomson are separate attributions, even where North compares their methods of using heat.",
       "aliases": [
         "Jonas Rishel",
         "Samuel Thomson",
@@ -29137,8 +29084,8 @@
   {
     "id": "patent-coffee-numbering-north-1830",
     "category": "preparations",
-    "title": "Thomson’s No. 3: why the book says “patent coffee”",
-    "summary": "North lists preparations under Thomson’s numbers and calls No. 3 patent coffee. The nickname does not make it a coffee-bean preparation. The passage associates the mixture with Thomson’s broad period concept of canker.",
+    "title": "‘Patent coffee’ was Thomsonian preparation No. 3, not coffee beans",
+    "summary": "In the numbered table following the emetic herb and warming preparations, North gives ‘patent coffee’ as the nickname for No. 3, his preparation for ‘canker.’ White pond lily and hemlock bark are named there, and the first bark name as printed should be read as barberry rather than bayberry according to North’s errata. The number and the errata are better guides to what the entry means than the commercial-sounding nickname.",
     "refs": [
       {
         "book": "north-1830",
@@ -29154,11 +29101,16 @@
         "book": "north-1830",
         "page": 237,
         "label": "North 1830, digital leaf 237"
+      },
+      {
+        "book": "north-1830",
+        "page": 328,
+        "label": "Correction of bayberry to barberry"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North lists preparations under Thomson’s numbers and calls No. 3 patent coffee. The nickname does not make it a coffee-bean preparation. The passage associates the mixture with Thomson’s broad period concept of canker.",
+      "meaning": "This ‘coffee’ was an herbal preparation within the Thomsonian numbering system. The label does not imply coffee beans.",
       "aliases": [
         "Patent coffee",
         "Thomsonian medicine",
@@ -29169,8 +29121,8 @@
   {
     "id": "north-sinapism-north-1830",
     "category": "preparations",
-    "title": "Sinapism: the historical mustard poultice",
-    "summary": "North distinguishes an intentionally irritating mustard poultice, called a sinapism, from soothing or other poultices. The word denotes a form of historical external treatment, not a particular disease.",
+    "title": "What separated a sinapism from an ordinary poultice",
+    "summary": "In one entry North describes a soft warm preparation intended to encourage the ‘ripening’ of a swelling. In the next he gives mustard poultice its own name: sinapism. He expects that preparation to stimulate the surface and bases its use on a period idea of recalling blood and spirits to a weak part. Both were soft external applications, but one name deliberately signals an irritating ingredient.",
     "refs": [
       {
         "book": "north-1830",
@@ -29185,7 +29137,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North distinguishes an intentionally irritating mustard poultice, called a sinapism, from soothing or other poultices. The word denotes a form of historical external treatment, not a particular disease.",
+      "meaning": "Sinapism is a historical name for a mustard poultice, not a disease or a synonym for every warm dressing.",
       "aliases": [
         "Mustard plaster",
         "Poultice",
@@ -29196,8 +29148,8 @@
   {
     "id": "north-opodeldoc-north-1830",
     "category": "preparations",
-    "title": "Opodeldoc: a historical camphor liniment",
-    "summary": "North lists opodeldoc as a liquid liniment based on soap and spirit, with camphor and aromatic oils. Its place beside powders and ointments shows that the handbook sorted preparations by how they were made and used, not just by ingredients.",
+    "title": "Opodeldoc: a soap-and-spirit liniment in North’s formulary",
+    "summary": "North lists Windsor soap, alcohol and camphor under the opodeldoc heading, with rosemary and origanum oils. Nearby are quite different physical forms, including an astringent powder and a lard-based ointment. ‘Opodeldoc’ therefore identifies a particular historical external preparation, rather than the general idea of a fragrant medicine or one of the oils named in it.",
     "refs": [
       {
         "book": "north-1830",
@@ -29212,7 +29164,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North lists opodeldoc as a liquid liniment based on soap and spirit, with camphor and aromatic oils. Its place beside powders and ointments shows that the handbook sorted preparations by how they were made and used, not just by ingredients.",
+      "meaning": "A liniment is a preparation meant to be rubbed on the outside of the body. This named example is compounded, not a single plant extract.",
       "aliases": [
         "Liniment",
         "Camphor",
@@ -29492,8 +29444,8 @@
   {
     "id": "north-heat-theory-north-1830",
     "category": "physicians",
-    "title": "Thomson’s theory of fever as an effect of cold",
-    "summary": "In North’s account, Thomson interprets disease as unequal or diminished internal heat, and fever as an effect of obstruction rather than the original problem. This theory explains why he assigned a central place to steaming; it is his explanation, not a verified cause of fever.",
+    "title": "Why Thomson’s ‘heat is life’ theory made steaming central",
+    "summary": "North reproduces a theory that divides the body into the four elements and makes loss of internal heat a common cause of illness. In that system a fever was the reaction to supposed obstruction, rather than the disease itself, and steam was supposed to help restore internal warmth and perspiration. The account becomes intelligible once those premises are explicit; the premises do not establish that cold causes fever or that steam treats it.",
     "refs": [
       {
         "book": "north-1830",
@@ -29528,7 +29480,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "In North’s account, Thomson interprets disease as unequal or diminished internal heat, and fever as an effect of obstruction rather than the original problem. This theory explains why he assigned a central place to steaming; it is his explanation, not a verified cause of fever.",
+      "meaning": "Samuel Thomson’s ‘internal heat’ is a historical explanatory system, distinct from measuring a patient’s temperature.",
       "aliases": [
         "Samuel Thomson",
         "Fever",
@@ -29539,8 +29491,8 @@
   {
     "id": "north-infusion-decoction-north-1830",
     "category": "preparations",
-    "title": "Infusion versus decoction in North’s herbal",
-    "summary": "North distinguishes steeping plant material from extracting it by boiling. He cautions that prolonged heating can drive off aromatic components and considers collection, drying and freshness separately from the way a preparation is extracted.",
+    "title": "Why North did not always want an extract boiled",
+    "summary": "North advises collecting flowers around bloom, seeds when ripe and roots before spring growth or after autumn dieback, then storing dried material away from air and moisture. He treats extraction as a second decision. Boiling could obtain material but dissipate volatile fragrance, whereas a covered steep in hot or cold water could retain what he thought mattered. One operation preserved the ingredient; the other drew material from it.",
     "refs": [
       {
         "book": "north-1830",
@@ -29565,7 +29517,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North distinguishes steeping plant material from extracting it by boiling. He cautions that prolonged heating can drive off aromatic components and considers collection, drying and freshness separately from the way a preparation is extracted.",
+      "meaning": "A decoction boils the material; an infusion steeps it. North’s warning chiefly concerns aromatic parts that do not tolerate extended heat.",
       "aliases": [
         "Extraction",
         "Decoction",
@@ -29577,8 +29529,8 @@
   {
     "id": "north-fir-balsam-north-1830",
     "category": "botanicals",
-    "title": "Fir balsam: resin from blisters in bark",
-    "summary": "North describes balsam coming from blisters on fir bark and distinguishes it from the aromatic material gathered from the buds of a different tree. The period name is useful for reading the source but not enough to identify a modern specimen.",
+    "title": "Fir balsam from bark blisters was not balm from poplar buds",
+    "summary": "North says the first balsam was taken from small blisters on the bark of a tree he calls Abies canadensis. Directly afterward he gives Balm of Gilead its own heading and identifies it as a kind of poplar whose buds were used in spirits. The similar names hide a difference in both tree and plant part. An old remedy using buds is not a reference to the resin collected from bark blisters.",
     "refs": [
       {
         "book": "north-1830",
@@ -29588,7 +29540,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes balsam coming from blisters on fir bark and distinguishes it from the aromatic material gathered from the buds of a different tree. The period name is useful for reading the source but not enough to identify a modern specimen.",
+      "meaning": "The manual distinguishes a bark exudate from a preparation of aromatic buds; the nearby terms do not mean the same material.",
       "aliases": [
         "Balsam of fir",
         "Tree resin",
@@ -29599,8 +29551,8 @@
   {
     "id": "north-bloodroot-sap-north-1830",
     "category": "botanicals",
-    "title": "Bloodroot: early white flowers and orange sap",
-    "summary": "North describes the leaves initially enclosing the stalk, an early white flower and orange-colored sap when the root breaks. The colored sap is a botanical observation, separate from the historical medicinal uses discussed nearby.",
+    "title": "Bloodroot: the first leaf enfolds the stalk and the broken root gives orange sap",
+    "summary": "North places the white flower early in spring and describes the first leaf as wrapped around the stalk and flower. The root, when broken, releases orange-colored juice. He next notes harsh effects, including faintness and altered vision, from the preparation described there. The spring structure and sap are useful observations; they do not imply that the plant’s strong physiological effects made it a safe household remedy.",
     "refs": [
       {
         "book": "north-1830",
@@ -29615,7 +29567,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes the leaves initially enclosing the stalk, an early white flower and orange-colored sap when the root breaks. The colored sap is a botanical observation, separate from the historical medicinal uses discussed nearby.",
+      "meaning": "Bloodroot is Sanguinaria canadensis in this herbal. North draws attention to both its appearance and its capacity to cause harm.",
       "aliases": [
         "Bloodroot",
         "Sanguinaria",
@@ -29626,8 +29578,8 @@
   {
     "id": "north-maranta-jelly-north-1830",
     "category": "botanicals",
-    "title": "Maranta arrowroot as a historical convalescent food",
-    "summary": "North identifies the druggist’s imported powder as arrowroot from Maranta arundinacea. He describes its clear jelly as food offered during bowel illness; the passage records diet in historical care rather than proof that it treated the cause.",
+    "title": "Maranta arrowroot: why a dry powder became a clear jelly",
+    "summary": "North identifies the shop powder with Maranta arundinacea and says it reached his market from South America and parts of the West Indies. He describes it making a clear jelly rather than a thin drink and records its place as a food offered during bowel illness. The change in texture explains its appeal better than treating its use in a sickroom as proof that it addressed the cause of the illness.",
     "refs": [
       {
         "book": "north-1830",
@@ -29642,7 +29594,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North identifies the druggist’s imported powder as arrowroot from Maranta arundinacea. He describes its clear jelly as food offered during bowel illness; the passage records diet in historical care rather than proof that it treated the cause.",
+      "meaning": "This arrowroot is a starch preparation made from Maranta. The passage is about nourishing food during an illness.",
       "aliases": [
         "Arrowroot",
         "Maranta",
@@ -31233,8 +31185,8 @@
   {
     "id": "north-shared-dogwood-name-north-1830",
     "category": "botanicals",
-    "title": "“Dogwood” could name very different plants",
-    "summary": "North warns that the same common name could refer either to a tree whose bark was used as a bitter or to a poisonous plant also called swamp or white sumac. The entries are not interchangeable.",
+    "title": "‘Dogwood’ could point to different trees, including one North called poisonous",
+    "summary": "North heads his first entry Cornus florida. He describes its hard fine-textured wood and astringent-bitter bark, comparing that taste with Peruvian bark, then cautions that freshly collected bark could upset the stomach. Elsewhere on the same page he warns that the New England name ‘dogwood’ could instead mean a plant also called swamp sumac or white sumac. The regional nickname did not let the reader identify a substitute.",
     "refs": [
       {
         "book": "north-1830",
@@ -31244,7 +31196,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North warns that the same common name could refer either to a tree whose bark was used as a bitter or to a poisonous plant also called swamp or white sumac. The entries are not interchangeable.",
+      "meaning": "North distinguishes flowering dogwood (Cornus florida) from a poisonous plant sold or spoken of under the same common name.",
       "aliases": [
         "Dogwood",
         "Swamp sumac",
@@ -31255,8 +31207,8 @@
   {
     "id": "north-hoarhound-north-1830",
     "category": "botanicals",
-    "title": "Hoarhound: the plant and its historical place in cough preparations",
-    "summary": "North describes a hoary square stalk and prickly flower cups. He separately records the use of leaves or young shoots in sweet preparations for longstanding cough or hoarseness.",
+    "title": "White hoarhound: the right plant and the parts used in cough sweets",
+    "summary": "North describes a square, hoary stalk, rugged pale leaves and white flowers with prickly cups. He singles out leaves and the tops of young shoots, rather than the woody fibrous root, in the historical cough syrups and candies on the next page. The sweet preparations explain how the bitter herb could appear as a household confection without turning the account into proof it cured persistent lung disease.",
     "refs": [
       {
         "book": "north-1830",
@@ -31271,7 +31223,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes a hoary square stalk and prickly flower cups. He separately records the use of leaves or young shoots in sweet preparations for longstanding cough or hoarseness.",
+      "meaning": "Hoarhound’s square stem and pale hairy surface are plant observations. The leaf and shoot appear in the confectionery and household-drug sections.",
       "aliases": [
         "Horehound",
         "Hoarhound candy",
@@ -31282,8 +31234,8 @@
   {
     "id": "north-pipsissewa-north-1830",
     "category": "botanicals",
-    "title": "Pipsissewa: the plant called prince’s pine",
-    "summary": "North describes glossy leaves in clusters and pungent creeping roots. The account of Indigenous use for fever and rheumatism is relayed through Benjamin Smith Barton, rather than identified as North’s firsthand observation.",
+    "title": "Pipsissewa: what North describes and what he attributes to Barton",
+    "summary": "North describes a low evergreen with glossy toothed leaves gathered around the stem and a creeping root whose pungency lingered on the tongue. When the account turns to Indigenous use in fever and rheumatism, North cites Dr. Barton rather than identifying a visit or an observation of his own. That source distinction helps separate a plant description from knowledge passed along through another writer.",
     "refs": [
       {
         "book": "north-1830",
@@ -31298,7 +31250,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes glossy leaves in clusters and pungent creeping roots. The account of Indigenous use for fever and rheumatism is relayed through Benjamin Smith Barton, rather than identified as North’s firsthand observation.",
+      "meaning": "Pipsissewa, prince’s pine and ground-holly are names listed together in this passage. The cited use is a historical report.",
       "aliases": [
         "Pipsissewa",
         "Ground holly",
@@ -31310,8 +31262,8 @@
   {
     "id": "north-pleurisy-root-north-1830",
     "category": "botanicals",
-    "title": "Pleurisy root: orange flowers and an old medicinal name",
-    "summary": "North records bright orange flowers, a hairy stem and upright pods. The names pleurisy root and colic root reflect historical associations; for the chest-illness use, he cites an earlier Virginia practitioner.",
+    "title": "Butterfly weed and the limits of the named pleurisy cases",
+    "summary": "North describes upright narrow pods, bright orange flowers and a hairy stem. The pleurisy discussion cites Dr. Mason of Virginia, but Mason’s reported cases also involved bloodletting and an emetic. He names Dr. Parker separately for reports that patients brought up phlegm more readily. The details show both why the plant earned a medical nickname and why those cases cannot isolate what the root did.",
     "refs": [
       {
         "book": "north-1830",
@@ -31326,7 +31278,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North records bright orange flowers, a hairy stem and upright pods. The names pleurisy root and colic root reflect historical associations; for the chest-illness use, he cites an earlier Virginia practitioner.",
+      "meaning": "Pleurisy root, white root, colic root and butterfly weed are names North groups under Asclepias tuberosa.",
       "aliases": [
         "Asclepias tuberosa",
         "Butterfly weed",
@@ -31337,8 +31289,8 @@
   {
     "id": "north-elm-mucilage-north-1830",
     "category": "botanicals",
-    "title": "Slippery elm: why the inner bark felt slick",
-    "summary": "North singles out the inner bark and its slippery texture when wet. He also records the use of its mucilaginous preparations as soothing agents for throat or digestive complaints in historical practice.",
+    "title": "Slippery elm: what the moist inner bark did in a cup and in a dressing",
+    "summary": "North specifies inner bark. He describes bruising it or using it in powdered form, and notes it could produce a jelly-like mixture with water. On the same leaf he records a completely different form, an external poultice. The common property is that wet bark yields a slippery thick material; the claimed effects on throat and bowel illness are separate historical uses.",
     "refs": [
       {
         "book": "north-1830",
@@ -31348,7 +31300,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North singles out the inner bark and its slippery texture when wet. He also records the use of its mucilaginous preparations as soothing agents for throat or digestive complaints in historical practice.",
+      "meaning": "Mucilage is a water-thickening plant material. The text’s term ‘slippery’ is about the appearance and feel of the prepared inner bark.",
       "aliases": [
         "Slippery elm",
         "Mucilage"
@@ -34425,9 +34377,9 @@
   },
   {
     "id": "gunn1834-tennessee-edition",
-    "title": "Gunn’s Domestic Medicine: Madisonville Second Edition",
+    "title": "How to identify the Madisonville second edition",
     "category": "History",
-    "summary": "The title identifies a second edition printed by J. F. Grant at Madisonville, accompanied by an index of diseases and medicinal plants. The earlier 1832 date on the copyright leaf belongs to the copyright record and need not be the date of this edition.",
+    "summary": "The title leaf names J. F. Grant of Madisonville, Tennessee and calls the book a second edition. The scan is dated 1834, while the copyright notice on the next leaf records 1832 and names Gunn of Knoxville. The opening index already interleaves subjects such as anger and childbirth with ague and medicines. A date copied from the copyright alone would misidentify this edition.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34457,15 +34409,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The title identifies a second edition printed by J. F. Grant at Madisonville, accompanied by an index of diseases and medicinal plants. The earlier 1832 date on the copyright leaf belongs to the copyright record and need not be the date of this edition.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-medicine-not-secret",
-    "title": "Gunn’s Argument for Sharing Medical Knowledge",
+    "title": "Why Gunn did not want medicine hidden behind difficult words",
     "category": "History",
-    "summary": "Gunn questions why useful medical knowledge should be concealed and criticizes secrecy and professional self-interest. The opening sets out a reason for writing a household book, rather than an argument that experience or observation can be replaced by reading.",
+    "summary": "Gunn asks on the title leaf why anyone should hide what could relieve suffering. In the introduction, he criticizes professional pride and the use of technical names to make the work seem mysterious. He also names physicians such as Boerhaave as examples of generosity toward the poor. His complaint was not that all physicians were secretive; it was that useful knowledge and professional status need not depend on keeping readers in the dark.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34490,15 +34441,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn questions why useful medical knowledge should be concealed and criticizes secrecy and professional self-interest. The opening sets out a reason for writing a household book, rather than an argument that experience or observation can be replaced by reading.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-body-mind",
-    "title": "Fear, Hope and the Body in Gunn’s Medical Theory",
+    "title": "How fear and hope entered Gunn’s account of the body",
     "category": "History",
-    "summary": "Gunn recounts changes in breathing, digestion and circulation that he associates with emotional experiences such as fear and hope. The discussion combines observations and anecdotes with his own historical explanation of how these changes occurred.",
+    "summary": "Gunn pairs trembling in the face of danger with the lift in spirits he thought hope could bring in a sick room. He remarks that even a commander considered brave might tremble, distinguishing a bodily reaction from a judgment about character. These examples support his view that body and mind acted on each other, while he explicitly says he could not explain exactly how.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34528,15 +34478,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn recounts changes in breathing, digestion and circulation that he associates with emotional experiences such as fear and hope. The discussion combines observations and anecdotes with his own historical explanation of how these changes occurred.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-anger-habits",
-    "title": "Anger in the Household and in Public Life",
+    "title": "Why Gunn distinguished resentment from rage",
     "category": "History",
-    "summary": "Gunn moves from disagreements inside a household to the face and behavior of a person in a rage, then to public quarrels. He treats anger as a passion that changes how people judge and act, not as a disease with a separate diagnosis.",
+    "summary": "Gunn treated resentment at an injury as a signal that a wrong should be stopped, but regarded uncontrolled anger as capable of worsening it. He follows the distinction outside the home to elections, where choosing a different candidate could cost a friendship. The effect he is describing is not mere irritation: people begin treating an independent judgment as a personal attack.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34571,15 +34520,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn moves from disagreements inside a household to the face and behavior of a person in a rage, then to public quarrels. He treats anger as a passion that changes how people judge and act, not as a disease with a separate diagnosis.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-heartbreak-and-melancholy",
-    "title": "Gunn on Heartbreak and Melancholy",
+    "title": "When Gunn called grief a “broken heart”",
     "category": "History",
-    "summary": "In his essay on love, Gunn connects severe disappointment with a mind drawn repeatedly back to its loss. He uses constitutional melancholy for an enduring disposition and broken heart for the effects of grief. These are his ways of describing distress, not equivalent modern diagnoses.",
+    "summary": "Gunn believed disappointed love could produce suffering severe enough to change a person’s behavior and health. He distinguishes brief or passing upset from sustained concentration on what was lost and describes depression of spirits becoming a habitual tone of feeling. His claim belongs to the book’s account of melancholy; “broken heart” here is not the name of a specific modern heart disorder.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34609,15 +34557,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In his essay on love, Gunn connects severe disappointment with a mind drawn repeatedly back to its loss. He uses constitutional melancholy for an enduring disposition and broken heart for the effects of grief. These are his ways of describing distress, not equivalent modern diagnoses.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-pulse-qualities",
-    "title": "How Gunn Described the Pulse",
+    "title": "What Gunn meant by a “corded” pulse",
     "category": "reference",
-    "summary": "Gunn says the same pulse can feel different depending on the patient's age, recent activity, or excitement. His distinctions between a full or weak pulse and a hard or tense one refer to qualities felt under the fingers. He uses these to describe the person's state before trying to explain the illness.",
+    "summary": "Gunn describes a full pulse as an artery swelling against the fingers and a corded pulse as one that feels like a tightly drawn string and resists pressure. He also tells readers to account for recent running, eating, or strong emotions. Those practical distinctions explain why the character he tried to feel was not reducible to a beat count.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34632,7 +34579,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn says the same pulse can feel different depending on the patient's age, recent activity, or excitement. His distinctions between a full or weak pulse and a hard or tense one refer to qualities felt under the fingers. He uses these to describe the person's state before trying to explain the illness.",
       "aliases": [
         "pulse",
         "1834 pulse examination"
@@ -34641,9 +34587,9 @@
   },
   {
     "id": "gunn1834-ague-remission",
-    "title": "Ague and Bilious Fever: Fever That Stops and Fever That Eases",
+    "title": "How Gunn distinguished a fever that stopped from one that eased",
     "category": "ailment",
-    "summary": "Gunn's key distinction is timing: an attack of ague breaks completely between bouts, whereas the fever he calls bilious diminishes but persists. He follows an ague bout from shaking chill to heat and thirst to sweating. These historical categories are not one-to-one diagnoses for today's readers.",
+    "summary": "Gunn’s ague passes through chills, dry heat and thirst, then sweating, followed by an interval when the attack has stopped. In the bilious or remittent fever entry, the violence eases but does not have the same complete break. The rule he stresses is to look between attacks. His printed intervals on the ague page differ from the conventional meanings of some terms, so the comparison stands better than the numbers.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34663,7 +34609,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn's key distinction is timing: an attack of ague breaks completely between bouts, whereas the fever he calls bilious diminishes but persists. He follows an ague bout from shaking chill to heat and thirst to sweating. These historical categories are not one-to-one diagnoses for today's readers.",
       "aliases": [
         "intermittent fever",
         "bilious fever"
@@ -34672,9 +34617,9 @@
   },
   {
     "id": "gunn1834-nervous-fever",
-    "title": "Nervous Fever: Trembling, Sweating, and Weakness",
+    "title": "What Gunn noticed in the fever he called “nervous”",
     "category": "ailment",
-    "summary": "Gunn describes a sinking patient with tremulous limbs, a weak pulse, and clammy sweat; as the illness proceeds, the look of the mouth and face changes. He distinguishes a gradual onset from deterioration after a prolonged bilious fever. His rejection of bloodletting here contrasts with his advice elsewhere.",
+    "summary": "One passage describes trembling limbs, cold clammy sweat, and an extremely weak pulse while the patient seems to be sinking. Gunn remarks that the illness sometimes came on so gradually that little alarm was felt until it became severe. His refusal to bleed these weakened patients also shows how differently he interpreted this pattern from a fever with forceful circulation.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34694,7 +34639,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn describes a sinking patient with tremulous limbs, a weak pulse, and clammy sweat; as the illness proceeds, the look of the mouth and face changes. He distinguishes a gradual onset from deterioration after a prolonged bilious fever. His rejection of bloodletting here contrasts with his advice elsewhere.",
       "aliases": [
         "nervous fever",
         "Gunn typhus terminology"
@@ -34703,9 +34647,9 @@
   },
   {
     "id": "gunn1834-colic-differential",
-    "title": "Colic: Gunn's Signs and Suspected Causes",
+    "title": "What Gunn was trying to separate under “colic”",
     "category": "symptom",
-    "summary": "Gunn describes a swollen belly that feels bound by a cord, pain around the navel, belching and constipation. Relief after passing gas helped him recognize one pattern; he also discusses hard stool, food and worms. These were his proposed explanations for a symptom pattern, not a single diagnosis.",
+    "summary": "Gunn’s examples involve pain around the navel, belching, constipation, and sometimes cold sweat during the worst pain. He did not think the intensity alone gave the cause. In persistent cases he considered whether an obstruction low in the bowel could account for symptoms that had not yielded to the usual treatment. “Colic” identifies a pattern of pain, not a single explanation.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34725,7 +34669,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn describes a swollen belly that feels bound by a cord, pain around the navel, belching and constipation. Relief after passing gas helped him recognize one pattern; he also discusses hard stool, food and worms. These were his proposed explanations for a symptom pattern, not a single diagnosis.",
       "aliases": [
         "colic",
         "abdominal pain"
@@ -34734,9 +34677,9 @@
   },
   {
     "id": "gunn1834-dyspepsia-1834",
-    "title": "Dyspepsia Beyond the Stomach",
+    "title": "Why patients with “dyspepsia” complained about more than their stomach",
     "category": "ailment",
-    "summary": "Post-meal fullness is only one part of Gunn's dyspepsia account. He also records unsettled sleep and changes in mood, and asks readers to look at what and when a person eats before assuming all cases have the same cause or remedy.",
+    "summary": "Gunn links heaviness and fullness after eating with irregular bowels, disturbed sleep, and confusion or low spirits. He says the effects vary enough to be hard to describe under one head. This is why “dyspepsia” in the manual covers a wider account than a single bout of heartburn. It also explains why he objected to trying a succession of medicines before examining habits and symptoms together.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34756,7 +34699,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Post-meal fullness is only one part of Gunn's dyspepsia account. He also records unsettled sleep and changes in mood, and asks readers to look at what and when a person eats before assuming all cases have the same cause or remedy.",
       "aliases": [
         "indigestion",
         "post-meal fullness"
@@ -34765,9 +34707,9 @@
   },
   {
     "id": "gunn1834-mental-history",
-    "title": "Asking About Grief When Taking a Patient History",
+    "title": "Why Gunn thought grief belonged in a patient history",
     "category": "History",
-    "summary": "Gunn argues that a history is incomplete if it lists aches and other bodily symptoms but leaves out recent grief, loss or strain. His case for asking about the patient's life remains distinct from his period theories about which diseases grief could cause.",
+    "summary": "Gunn criticizes attending to physical complaints without asking what grief, despair, or worry preceded them, particularly in people whose work or habits involved long periods indoors and study. He reads lasting dejection and later sickness in relation to each other. The useful distinction is between remembering to ask about a patient’s experience and assuming that every bodily symptom came from it.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34802,15 +34744,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn argues that a history is incomplete if it lists aches and other bodily symptoms but leaves out recent grief, loss or strain. His case for asking about the patient's life remains distinct from his period theories about which diseases grief could cause.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-temperance-beyond-alcohol",
-    "title": "Temperance as a Habit, Not Just Abstinence",
+    "title": "Why Gunn’s “temperance” meant more than avoiding alcohol",
     "category": "History",
-    "summary": "For Gunn, abstaining from drink is one example of temperance rather than its full meaning. He applies the same idea of restraint to appetite, ambition, pleasures and responses to distress, placing it in a broader argument about habits.",
+    "summary": "Gunn applies “intemperance” to unchecked habits of mind and appetite as well as drinking. He is especially concerned about a repeated behavior becoming hard to interrupt, and rejects treating all people with the habit as though it began for the same reason. For him, temperance meant governing a habit before excess became normal, not just naming the thing that was consumed.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34850,15 +34791,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "For Gunn, abstaining from drink is one example of temperance rather than its full meaning. He applies the same idea of restraint to appetite, ambition, pleasures and responses to distress, placing it in a broader argument about habits.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-causes-versus-effects",
-    "title": "Why Punishing the Visible Effect Could Miss the Cause",
+    "title": "Why punishment could miss what drove a habit",
     "category": "History",
-    "summary": "In a discussion of intemperance, Gunn draws a parallel with medicine: naming the visible effect and trying to suppress it will not necessarily remove what brought it about. He applies that distinction to punishment that ignores the circumstances shaping a person's conduct.",
+    "summary": "Gunn compares attempts to punish drinking with a physician treating the effects of disease without learning its cause. He reasons that threats to the body might do little when people were already driven by despair or disappointed hopes. His comparison does not excuse every act. It identifies a different problem: a penalty can address conduct without explaining why the conduct keeps returning.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34883,15 +34823,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In a discussion of intemperance, Gunn draws a parallel with medicine: naming the visible effect and trying to suppress it will not necessarily remove what brought it about. He applies that distinction to punishment that ignores the circumstances shaping a person's conduct.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-plant-names",
-    "title": "Gunn's Scientific and Local Plant Names",
+    "title": "What Gunn thought Latin plant names could and couldn’t tell readers",
     "category": "History",
-    "summary": "Gunn juxtaposes local names with botanical names, including Lobelia inflata. That pairing helps readers follow nineteenth-century terms across books and regions. A local name can have more than one use, so the naming list is a historical index rather than a field-identification guide.",
+    "summary": "Gunn complains that someone might recite the genus, species, and Latin name of a plant without knowing whether it was useful or poisonous. He also warns that buyers might not get pure, unadulterated material. For his readers, matching a name to the right substance and knowing something about its properties were separate problems. A learned label could settle neither one by itself.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34926,15 +34865,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn juxtaposes local names with botanical names, including Lobelia inflata. That pairing helps readers follow nineteenth-century terms across books and regions. A local name can have more than one use, so the naming list is a historical index rather than a field-identification guide.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-sleep-observations",
-    "title": "Sleep Onset and Sleeplessness in Gunn's Manual",
+    "title": "What Gunn said goes on after you fall asleep",
     "category": "History",
-    "summary": "Gunn describes attention to sights, sounds and surroundings dropping away as sleep begins. He moves between observations about sleeplessness and preferences about bedding, rooms and habits. The observations can be read apart from his personal rules about when and how long to sleep.",
+    "summary": "Gunn says people can notice that sleep is approaching but cannot point to the instant consciousness gives way. Meanwhile breathing, heartbeat, digestion, and perspiration continue without deliberate effort. He uses those examples to distinguish sleep from death and to explain why he did not treat the sleeping body as simply inactive. The chapter admits how much the physicians of his time did not know about why sleep begins.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -34969,15 +34907,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes attention to sights, sounds and surroundings dropping away as sleep begins. He moves between observations about sleeplessness and preferences about bedding, rooms and habits. The observations can be read apart from his personal rules about when and how long to sleep.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-exercise-effects",
-    "title": "How Gunn Compared Exercise With Sedentary Habits",
+    "title": "Why Gunn compared training with inactivity rather than prescribing one exercise",
     "category": "History",
-    "summary": "Gunn connects inactivity with unsettled sleep and bowel complaints, but does not present the same activity as suitable for everyone. He distinguishes his everyday observations from explanations that relied on nineteenth-century ideas about the circulation and bodily secretions.",
+    "summary": "Gunn’s examples contrast people made stronger through repeated work with people who lost vigor when they exchanged active occupations for more sedentary ones. He describes a runner keeping pace beside a carriage as an illustration of what practice can do to endurance. But he also distinguishes exertion in proportion to strength from too much exertion. It is the adjustment and repetition, not the one feat, that carry his argument.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35012,15 +34949,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn connects inactivity with unsettled sleep and bowel complaints, but does not present the same activity as suitable for everyone. He distinguishes his everyday observations from explanations that relied on nineteenth-century ideas about the circulation and bodily secretions.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-bath-comparison",
-    "title": "Warm, Cold, and Shower Baths in Gunn's 1834 Manual",
+    "title": "Why Gunn distinguished a warm bath from a cold plunge or shower",
     "category": "History",
-    "summary": "Gunn treats warm, cold and shower baths as different practices with different reported effects, not as interchangeable cures. He considers ordinary bathing habits alongside medical uses and argues against applying one kind indiscriminately. His accounts reflect the physiology and evidence of the day.",
+    "summary": "Gunn treats a portion of a room fitted for bathing, a cold-water plunge, and a shower as different things. He assigns special importance to the first shock of cold immersion, while saying a shower avoids the weight of surrounding water. He even asks Nashville to build a public bath. The chapter therefore concerns access and the form of bathing as well as the temperature.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35065,15 +35001,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn treats warm, cold and shower baths as different practices with different reported effects, not as interchangeable cures. He considers ordinary bathing habits alongside medical uses and argues against applying one kind indiscriminately. His accounts reflect the physiology and evidence of the day.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-scurvy-cabbage",
-    "title": "Pickled Cabbage and Scurvy at Sea",
+    "title": "What pickled cabbage had to do with scurvy at sea",
     "category": "History",
-    "summary": "Gunn repeats a naval story in which pickled cabbage was among the provisions associated with fewer cases of scurvy. The account is useful for seeing what observers noticed about shipboard food before vitamin C was known. The reward anecdote is part of his account, not an independently verified event.",
+    "summary": "Gunn’s food chapter turns to long voyages, where sailors could not simply obtain fresh produce when supplies ran low. He singles out keeping pickled cabbage aboard and repeats a story that a man was rewarded for introducing it to the British navy, although he says he has forgotten the name. Whatever the exact origin of that story, the reason for bringing it up is practical: food that could last at sea changed what crews could eat.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35093,15 +35028,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn repeats a naval story in which pickled cabbage was among the provisions associated with fewer cases of scurvy. The account is useful for seeing what observers noticed about shipboard food before vitamin C was known. The reward anecdote is part of his account, not an independently verified event.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-first-patient-questions",
-    "title": "Gunn's First Questions for a Sick Patient",
+    "title": "The questions Gunn wanted asked before deciding what a patient had",
     "category": "History",
-    "summary": "Gunn asks how the illness began, when it started, where the first pain was felt and how the person felt beforehand. He also asks what had changed in the patient's daily life and state of mind. His account of a caregiver who knew a patient for years illustrates why he valued that history over first impressions.",
+    "summary": "Gunn starts with when the illness began, where the first pain was, and what the preceding days had been like. He adds food, habits, and recent exposure rather than beginning with the symptom visible at the bedside. Then he tells on himself: his plans for Colonel Willis failed until a longtime attendant told him about an earlier, similar attack. The prior history corrected the young doctor’s assumptions.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35126,15 +35060,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn asks how the illness began, when it started, where the first pain was felt and how the person felt beforehand. He also asks what had changed in the patient's daily life and state of mind. His account of a caregiver who knew a patient for years illustrates why he valued that history over first impressions.",
       "aliases": []
     }
   },
   {
     "id": "gunn1834-consumption-symptom-course",
-    "title": "Gunn's Account of the Course of Consumption",
+    "title": "How Gunn described consumption progressing beyond a cold",
     "category": "ailment",
-    "summary": "An initially easy-to-miss cough and weakness on exertion precede recurring flushes and sweating in Gunn's account. He then describes a more obvious decline. His ideas about constitution, climate and exposure should be read separately from those observations: tuberculosis is an infection.",
+    "summary": "Gunn describes an early illness so gradual it might be dismissed as a simple cold. He gives a more serious pattern later: midday flushing, another rise of fever in the evening, and heavy sweating followed by weakness. He often interpreted such cases as a family tendency. The symptom timeline, rather than the proposed hereditary explanation, is the concrete observation the chapter preserves.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35159,7 +35092,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "An initially easy-to-miss cough and weakness on exertion precede recurring flushes and sweating in Gunn's account. He then describes a more obvious decline. His ideas about constitution, climate and exposure should be read separately from those observations: tuberculosis is an infection.",
       "aliases": [
         "phthisis",
         "consumption",
@@ -35169,9 +35101,9 @@
   },
   {
     "id": "gunn1834-liverwort-case-reports",
-    "title": "Liverwort Reports in the Consumption Chapter",
+    "title": "Why Gunn’s liverwort reports cannot isolate one remedy",
     "category": "botanical",
-    "summary": "Gunn discusses lungwort separately before introducing other physicians' accounts involving liverwort. Several interventions appear in the same narratives. The reports preserve how their authors understood the results without isolating what, if anything, the plant contributed.",
+    "summary": "Gunn reproduces Dr. Hereford’s newspaper reports about treating consumption. One early case had undergone other treatments; Hereford himself admitted he could only offer that one complete success at first and that its early stage made the interpretation open to challenge. A later patient had several changes in drugs and diet over months. The reports are informative about what doctors tried, but they cannot separate the effect of the plant from that course.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35196,7 +35128,6 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Gunn discusses lungwort separately before introducing other physicians' accounts involving liverwort. Several interventions appear in the same narratives. The reports preserve how their authors understood the results without isolating what, if anything, the plant contributed.",
       "aliases": [
         "liverwort",
         "lungwort"
@@ -35205,9 +35136,9 @@
   },
   {
     "id": "gunn1834-stoner-differential",
-    "title": "Mrs. Stoner: Two Readings of the Same Illness",
+    "title": "What Mrs. Stoner told Gunn that changed his diagnosis",
     "category": "history",
-    "summary": "Gunn says earlier practitioners treated Mrs. Stoner for consumption, while he read the history as a disorder of the liver. The story documents a diagnostic disagreement and an improvement as reported by Gunn. It does not independently establish either diagnosis.",
+    "summary": "Other physicians had treated Mrs. Stoner for consumption. Gunn watched her reject a small meal and then learned from her that even slight amounts of food had caused burning, fullness, and vomiting from the start. That chronology led him to move his attention to the liver. The source supports his reasoning process and the recovery he reported; it does not independently prove his diagnosis.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35227,7 +35158,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn says earlier practitioners treated Mrs. Stoner for consumption, while he read the history as a disorder of the liver. The story documents a diagnostic disagreement and an improvement as reported by Gunn. It does not independently establish either diagnosis.",
       "aliases": [
         "Mrs. Stoner",
         "historical differential diagnosis"
@@ -35236,9 +35166,9 @@
   },
   {
     "id": "gunn1834-tenesmus",
-    "title": "Tenesmus in Gunn's Dysentery Chapter",
+    "title": "What “tenesmus” felt like in Gunn’s account of dysentery",
     "category": "symptom",
-    "summary": "Gunn records painful repeated urges, straining and bloody discharge in dysentery. The urge can persist without a substantial bowel movement, which is the point of the historical term tenesmus. His next entry uses lax for continuing looseness without fever.",
+    "summary": "Gunn describes strong, repeated urges to pass stool even though very little comes out, sometimes only bloody mucus, with severe griping during the effort. The key distinction is that frequent urging does not necessarily mean frequent output. He contrasts this with the following account of ordinary looseness of the bowels, where he does not give fever and these painful urges the same significance.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35253,7 +35183,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn records painful repeated urges, straining and bloody discharge in dysentery. The urge can persist without a substantial bowel movement, which is the point of the historical term tenesmus. His next entry uses lax for continuing looseness without fever.",
       "aliases": [
         "flux",
         "dysentery",
@@ -35263,9 +35192,9 @@
   },
   {
     "id": "gunn1834-dropsy-pitting",
-    "title": "What Pitting Meant in Gunn's Dropsy Account",
+    "title": "Why a finger mark mattered in Gunn’s account of dropsy",
     "category": "symptom",
-    "summary": "Gunn notes that pressure on swollen tissue can leave a small indentation that lingers after the pressure is removed. That is the observation called pitting. Dropsy is the broader period label for swelling from fluid, while the causes discussed elsewhere in his account are historical.",
+    "summary": "Gunn tells how a depression could still be visible in swollen flesh after the fingers were removed. He labels that pitting and interprets it as a sign of collected fluid. His book allows fluid to gather in different parts of the body and argues against considering the swelling just a local problem. The finger mark illustrated the type of swelling, not the underlying cause.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35280,7 +35209,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn notes that pressure on swollen tissue can leave a small indentation that lingers after the pressure is removed. That is the observation called pitting. Dropsy is the broader period label for swelling from fluid, while the causes discussed elsewhere in his account are historical.",
       "aliases": [
         "pitting edema",
         "dropsy"
@@ -35289,9 +35217,9 @@
   },
   {
     "id": "gunn1834-scurvy-gums",
-    "title": "Bleeding Gums and Food Shortage in Gunn's Scurvy Account",
+    "title": "What Gunn noticed about bleeding gums and scarcity of fresh food",
     "category": "symptom",
-    "summary": "Gunn describes soft gums that bleed readily and may later ulcerate. He connects this pattern to going a long time without vegetable foods, alongside other explanations current in the 1830s. The dietary association is distinct from those other period theories.",
+    "summary": "Gunn describes scurvy gums as soft and spongy, bleeding even after slight contact. He connects the disease with restricted food on long sea voyages and repeats the example of preserved cabbage in the British navy. He also credits cleanliness and bathing with prevention. These pages show a valuable observation about gums and diet alongside other explanations that the author could not separate in his own experience.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35311,7 +35239,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn describes soft gums that bleed readily and may later ulcerate. He connects this pattern to going a long time without vegetable foods, alongside other explanations current in the 1830s. The dietary association is distinct from those other period theories.",
       "aliases": [
         "scurvy",
         "bleeding gums"
@@ -35320,9 +35247,9 @@
   },
   {
     "id": "gunn1834-stone-symptom-patterns",
-    "title": "Gravel, Kidney Pain, and Stones in the Bladder",
+    "title": "Why Gunn described “gravel” and a bladder stone differently",
     "category": "ailment",
-    "summary": "Gunn uses gravel for small particles passing through the urinary tract. He contrasts the pain of passage from the kidney with urgency, painful drops, or an interrupted stream from a stone in the bladder. He relays testimony involving bearberry, not evidence that it dissolved a stone.",
+    "summary": "Small particles might pass in urine after severe pain, in Gunn’s account of gravel. With a larger stone in the bladder, he describes frequent urging, drops of urine, or a stream that stops abruptly. The case reports describe patients interpreting traveling pain as the stone moving from the kidney. Gunn’s contrast concerns both where he thought the stone lay and what it did to urination.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35347,7 +35274,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn uses gravel for small particles passing through the urinary tract. He contrasts the pain of passage from the kidney with urgency, painful drops, or an interrupted stream from a stone in the bladder. He relays testimony involving bearberry, not evidence that it dissolved a stone.",
       "aliases": [
         "urinary stone",
         "gravel",
@@ -35357,9 +35283,9 @@
   },
   {
     "id": "gunn1834-diabetes-great-flow",
-    "title": "Marked Urination in Gunn's Chapter on Diabetes",
+    "title": "Why Gunn’s diabetes chapter begins with “great flow of urine”",
     "category": "symptom",
-    "summary": "Gunn begins with a great and gradually increasing flow of urine, and adds changes in thirst and appetite. Diabetes is the name under which he groups the pattern. The chapter predates distinctions between the different conditions that can cause excessive urination.",
+    "summary": "Gunn describes a gradual change marked by increasing amounts of urine, frequent trips to urinate, and thirst. He interprets a return toward usual volume and less urgency as signs of improvement. This is the observation the chapter was built around. It does not sort the different modern conditions that can cause a person to produce excessive amounts of urine.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35374,7 +35300,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn begins with a great and gradually increasing flow of urine, and adds changes in thirst and appetite. Diabetes is the name under which he groups the pattern. The chapter predates distinctions between the different conditions that can cause excessive urination.",
       "aliases": [
         "polyuria",
         "diabetes"
@@ -35383,9 +35308,9 @@
   },
   {
     "id": "gunn1834-scald-head-sharing",
-    "title": "Scald Head and Shared Hats, Combs, or Bedding",
+    "title": "Why Gunn singled out shared hats, combs, and bedding",
     "category": "ailment",
-    "summary": "Gunn uses scald head for a scalp eruption he regarded as contagious. He points specifically to articles people shared, such as hats, combs and bedding. The old name was broad, so it is not enough to identify a specific modern scalp disorder.",
+    "summary": "Gunn describes small scalp sores that discharge and form scales while new spots appear at hair roots. He also says children could acquire the complaint after wearing the same cap, using the same comb, or sharing a bed. “Scald head” was a broad historical label. The practical historical observation is that the author recognized ways a scalp complaint might pass between people who shared objects.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35395,7 +35320,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn uses scald head for a scalp eruption he regarded as contagious. He points specifically to articles people shared, such as hats, combs and bedding. The old name was broad, so it is not enough to identify a specific modern scalp disorder.",
       "aliases": [
         "scald head",
         "scalp eruption"
@@ -35404,9 +35328,9 @@
   },
   {
     "id": "gunn1834-tobacco-1834",
-    "title": "Tobacco Habits and Acute Poisoning in Gunn’s Manual",
+    "title": "Where Gunn distinguished the tobacco habit from acute poisoning",
     "category": "history",
-    "summary": "Gunn discusses smoking, chewing and taking snuff as ordinary habits of his day. He separates abrupt poisoning from the much wider range of long-term harms he attributed to tobacco. His observations and anti-tobacco arguments are not all supported by the same kind of evidence.",
+    "summary": "Gunn describes Scotch snuff reportedly taken up first as a tooth powder before it became a regular habit for some users. He separately warns that a relatively small amount taken into the body or applied moist could produce sudden severe illness. The chapter mixes social criticism and medical observation. The immediate reaction he recounts is not the same as his longer list of harms attributed to a habit.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35426,7 +35350,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn discusses smoking, chewing and taking snuff as ordinary habits of his day. He separates abrupt poisoning from the much wider range of long-term harms he attributed to tobacco. His observations and anti-tobacco arguments are not all supported by the same kind of evidence.",
       "aliases": [
         "snuff",
         "chewing tobacco",
@@ -35436,9 +35359,9 @@
   },
   {
     "id": "gunn1834-knox-sore-throat-1827",
-    "title": "The 1827 Knox County Outbreak of Putrid Sore Throat",
+    "title": "What Gunn saw during the Knox County sore-throat outbreak",
     "category": "ailment",
-    "summary": "Gunn recalls a contagious illness with spots and ulceration in the throat, accompanied by changes in the skin. He reports heavy mortality in Knox County. He presents favorable treatment accounts separately, as testimony from the households involved.",
+    "summary": "Gunn dates the outbreak to the fall of 1827 and says his own practice covered only some cases in Knoxville, since he had recently arrived from Virginia. The chapter describes difficult swallowing, foul breath, brown spots in the throat, and blotches spreading from the face. He then reports trying an approach learned in the West Indies. His limited firsthand caseload matters when interpreting what he said about the entire outbreak.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35453,7 +35376,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn recalls a contagious illness with spots and ulceration in the throat, accompanied by changes in the skin. He reports heavy mortality in Knox County. He presents favorable treatment accounts separately, as testimony from the households involved.",
       "aliases": [
         "putrid sore throat",
         "Knox County 1827"
@@ -35462,9 +35384,9 @@
   },
   {
     "id": "gunn1834-gunn-mumps-complications",
-    "title": "Mumps in Adults",
+    "title": "Why Gunn paid special attention to mumps in adults",
     "category": "ailment",
-    "summary": "Gunn recognizes that mumps also affects adults. Alongside fever and the familiar swelling near the jaw, he records testicular swelling in some adult cases. The point in this short entry is that childhood experience did not account for all presentations.",
+    "summary": "Gunn describes painful swelling under one or both sides of the jaw, sometimes making swallowing difficult. He says children usually had it but specifically recounts painful testicular swelling in men and breast swelling in women. Those were different sites from the swollen jaw. His suggestion that the complications followed catching cold reflects his own explanation, not something the cases established.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35474,7 +35396,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn recognizes that mumps also affects adults. Alongside fever and the familiar swelling near the jaw, he records testicular swelling in some adult cases. The point in this short entry is that childhood experience did not account for all presentations.",
       "aliases": [
         "mumps",
         "testicular swelling"
@@ -35483,9 +35404,9 @@
   },
   {
     "id": "gunn1834-gunn-smallpox-travel",
-    "title": "Smallpox and Steamboat Travel",
+    "title": "Why steamboats changed how Gunn thought about smallpox",
     "category": "history",
-    "summary": "Gunn fears that commerce and steamboats will carry smallpox farther and argues for vaccination rather than assuming distance offers protection. His description distinguishes separated sores and fever that declines from darker lesions that run together while fever persists.",
+    "summary": "Gunn argues that improving inland navigation and steamboat commerce could expose remote western settlements to the same dangers as coastal cities. The surrounding pages distinguish vaccination from what he saw as severe forms of smallpox, including eruptions that ran together instead of rising separately. His reason for stressing vaccination was that the apparent protection of being far from port might not last.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35505,7 +35426,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn fears that commerce and steamboats will carry smallpox farther and argues for vaccination rather than assuming distance offers protection. His description distinguishes separated sores and fever that declines from darker lesions that run together while fever persists.",
       "aliases": [
         "cowpox",
         "smallpox",
@@ -35515,9 +35435,9 @@
   },
   {
     "id": "gunn1834-gunn-pox-clap",
-    "title": "Why Gunn Separated Pox From Clap",
+    "title": "How Gunn distinguished “pox” from “clap”",
     "category": "reference",
-    "summary": "Gunn argues against treating all venereal complaints as one disease. He contrasts the sores and swollen glands associated with pox with discharge, painful urination and painful curvature associated with clap. His dispute over mercury is part of the history, not a guide to treatment.",
+    "summary": "Gunn describes sores and swollen glands in the former discussion and a painful urinary discharge in the latter, with some patients reporting painful curvature. He uses the distinction to object to giving a single blanket regimen for dissimilar complaints. His historical arguments about mercury do not change the main observation: the old umbrella name covered more than one presentation.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35542,7 +35462,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn argues against treating all venereal complaints as one disease. He contrasts the sores and swollen glands associated with pox with discharge, painful urination and painful curvature associated with clap. His dispute over mercury is part of the history, not a guide to treatment.",
       "aliases": [
         "pox",
         "clap",
@@ -35554,8 +35473,8 @@
   {
     "id": "gunn-medicine-mixups",
     "category": "physicians",
-    "title": "When Emetic Tartar Was Mistaken for Cream of Tartar",
-    "summary": "Gunn recounts two substitutions, one involving a Knoxville merchant whose mistake was caught just in time. The argument is about identifying drugs: even someone comfortable handling familiar-looking materials could receive a poisonous substitute.",
+    "title": "Why Gunn warned that two names containing “tartar” were not interchangeable",
+    "summary": "Gunn says he himself received emetic tartar when he had ordered cream of tartar. In a second account, a Knoxville merchant was about to give the same mistaken substitute to a friend when the drugstore proprietor arrived and stopped him. The problem was not ignorance of the word “tartar.” It was that a familiar-sounding label could conceal a different and dangerous substance, even when the order came through a shop.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35570,7 +35489,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn recounts two substitutions, one involving a Knoxville merchant whose mistake was caught just in time. The argument is about identifying drugs: even someone comfortable handling familiar-looking materials could receive a poisonous substitute.",
       "aliases": [
         "When emetic tartar looked like cream of tartar"
       ]
@@ -35579,8 +35497,8 @@
   {
     "id": "gunn-indoor-combustion",
     "category": "physicians",
-    "title": "Theater Lighting and Charcoal in Closed Rooms",
-    "summary": "Gunn quotes a description of theatergoers developing headaches and profound weakness where gas was burned for light. He separately records deaths after charcoal was burned overnight in closed rooms. The episodes show why observers began to pay attention to indoor combustion, without identifying what each person inhaled.",
+    "title": "Theater gas and charcoal were two different indoor hazards",
+    "summary": "Gunn quotes Dr. Paris on playhouse patrons whose headache and weakness he attributed to escaping, unburned lighting gas. He separately records deaths among people who went to sleep with a charcoal fire in a closed room. The contrast matters: a fuel can be hazardous through a leak, while burning fuel in an enclosed room can create a different hazard. The historical reports did not measure what anyone inhaled.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35590,7 +35508,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn quotes a description of theatergoers developing headaches and profound weakness where gas was burned for light. He separately records deaths after charcoal was burned overnight in closed rooms. The episodes show why observers began to pay attention to indoor combustion, without identifying what each person inhaled.",
       "aliases": [
         "Theater gas and charcoal in closed rooms"
       ]
@@ -35599,8 +35516,8 @@
   {
     "id": "gunn-facial-nerve-pain",
     "category": "physicians",
-    "title": "Brief, Shooting Facial Pain in Gunn’s Account",
-    "summary": "Attacks near the cheekbone last seconds and can start when the face is touched or the jaw moves. Gunn separates them from painful swelling of the cheek. He acknowledges that previous attempts at treatment had disappointed him before quoting other practitioners.",
+    "title": "How Gunn recognized brief, shooting facial pain",
+    "summary": "Gunn describes pain shooting suddenly over a cheekbone and abruptly easing. A slight touch or quickly opening the mouth could bring it back with twitching; he specifically notes that the cheek did not have to be swollen. Those details are more useful for understanding what he meant by “tic douloureux” than the intensity of the pain on its own.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35615,7 +35532,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Attacks near the cheekbone last seconds and can start when the face is touched or the jaw moves. Gunn separates them from painful swelling of the cheek. He acknowledges that previous attempts at treatment had disappointed him before quoting other practitioners.",
       "aliases": [
         "Facial nerve pain that comes in jolts"
       ]
@@ -35624,8 +35540,8 @@
   {
     "id": "gunn-small-wound-tetanus",
     "category": "physicians",
-    "title": "Locked Jaw After a Needle Puncture",
-    "summary": "Gunn’s example of a fatal illness after a small needle puncture stands out because the wound seemed minor. He describes difficulty swallowing and increasing rigidity in the neck, tongue and jaw while awareness may remain. The wound association was recognized before its microbiology.",
+    "title": "Why a needle prick mattered in Gunn’s account of locked jaw",
+    "summary": "Gunn says he saw fatal locked jaw after a small needle puncture. In his description, neck stiffness and trouble swallowing could appear before the teeth clenched, and a patient might remain conscious through the spasms. The tiny wound and severe later illness are the central contrast: looking at the size of the original injury did not tell him how serious the outcome would be.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35635,7 +35551,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn’s example of a fatal illness after a small needle puncture stands out because the wound seemed minor. He describes difficulty swallowing and increasing rigidity in the neck, tongue and jaw while awareness may remain. The wound association was recognized before its microbiology.",
       "aliases": [
         "Locked jaw after a small puncture"
       ]
@@ -35644,8 +35559,8 @@
   {
     "id": "gunn-hands-off-labor",
     "category": "physicians",
-    "title": "Gunn’s Case Against Unnecessary Intervention in Labor",
-    "summary": "Gunn objects both to rushing labor and to hindering it just so an attendant can appear to act. He criticizes inexperienced physicians as well as other attendants and commends experienced midwives who know when to seek additional help.",
+    "title": "Why Gunn warned attendants against rushing labor",
+    "summary": "Gunn remembers thinking, when he began practicing, that he always ought to give something. His older teacher instead told him neither to hurry nor retard labor. The later chapters describe pressure from an anxious woman or attendant to speed what is happening and explain why Gunn distrusted intervention made simply to appear useful. The distinction is between paying attention and assuming every delay requires a procedure.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35665,7 +35580,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn objects both to rushing labor and to hindering it just so an attendant can appear to act. He criticizes inexperienced physicians as well as other attendants and commends experienced midwives who know when to seek additional help.",
       "aliases": [
         "‘Neither hurry nor retard nature’"
       ]
@@ -35674,8 +35588,8 @@
   {
     "id": "gunn-place-of-placenta",
     "category": "physicians",
-    "title": "Why Gunn Opposed Forced Placental Separation",
-    "summary": "Gunn links pulling away the placenta before it has separated to bleeding and injury. He explains the danger in terms of vessels that have not yet closed and repeats the point in material addressed to midwives. This is his rationale, not a set of delivery instructions.",
+    "title": "Why Gunn connected forced placental separation with bleeding",
+    "summary": "Gunn treats delivery of the child and delivery of the placenta as separate events. He explains that the womb’s later contraction normally helps separate and expel the afterbirth, while forcing it away before that point could provoke dangerous bleeding or pull the womb downward. His warning addresses a specific mechanism, not simply a preference for doing nothing.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35700,7 +35614,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn links pulling away the placenta before it has separated to bleeding and injury. He explains the danger in terms of vessels that have not yet closed and repeats the point in material addressed to midwives. This is his rationale, not a set of delivery instructions.",
       "aliases": [
         "Why Gunn worried about pulling away the placenta"
       ]
@@ -35709,8 +35622,8 @@
   {
     "id": "gunn-maternal-impressions",
     "category": "physicians",
-    "title": "Pregnancy Anecdotes and Criminal Responsibility",
-    "summary": "Gunn describes two stories about urges to steal, in one appearing during pregnancy and in the other ceasing. He uses them to ask what criminal responsibility means if an impulse is genuinely irresistible, and whether execution is justified when confinement is possible. The stories are not evidence of a particular effect of pregnancy.",
+    "title": "How pregnancy anecdotes led Gunn to ask a legal question",
+    "summary": "Gunn tells of a woman habitually taking articles whose father would settle the accounts. In his telling, the behavior paused during pregnancies and returned afterward. He uses that reported change to ask whether law should consider impulses that a person might not fully control. The anecdote shows the question he was asking, not proof that pregnancy caused or removed a criminal tendency.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35730,7 +35643,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes two stories about urges to steal, in one appearing during pregnancy and in the other ceasing. He uses them to ask what criminal responsibility means if an impulse is genuinely irresistible, and whether execution is justified when confinement is possible. The stories are not evidence of a particular effect of pregnancy.",
       "aliases": [
         "Pregnancy anecdotes lead to a legal argument"
       ]
@@ -35739,8 +35651,8 @@
   {
     "id": "gunn-fever-after-childbirth",
     "category": "physicians",
-    "title": "Childbed Fever in Gunn’s Case Accounts",
-    "summary": "Gunn reports fever, thirst and abdominal swelling painful to the touch after childbirth. He distinguishes more than one appearance of the illness, urges physician involvement and includes a case in which the patient developed mental disturbance. The remedies and explanations belong to his period.",
+    "title": "What Gunn recorded as childbed fever worsened",
+    "summary": "Gunn describes an initial chill followed by heat, restlessness, and sweating after delivery. Later accounts add a dark coating in the mouth, offensive discharges, and sometimes purple spots. He offered several explanations and quoted competing remedies, including cases he thought challenged bloodletting. The course he observed is distinct from his theories about what caused the fever and what could cure it.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35765,7 +35677,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn reports fever, thirst and abdominal swelling painful to the touch after childbirth. He distinguishes more than one appearance of the illness, urges physician involvement and includes a case in which the patient developed mental disturbance. The remedies and explanations belong to his period.",
       "aliases": [
         "What Gunn observed in childbed fever"
       ]
@@ -35774,8 +35685,8 @@
   {
     "id": "gunn-newborn-sedatives",
     "category": "physicians",
-    "title": "Why Gunn Objected to Infant Cordials",
-    "summary": "Gunn names Godfrey’s Cordial and Bateman’s Drops as household products containing opium. His objection is to giving a newborn a medicine just to keep the child quiet, even though such cordials were sold to families for precisely that sort of routine use.",
+    "title": "Why Gunn opposed dosing newborns just to quiet them",
+    "summary": "Gunn names Godfrey’s Cordial and Bateman’s Drops as examples of opium-containing preparations given to infants. He especially objected to giving medicine immediately after birth or repeatedly for quiet rather than for a specific reason. The brand names help make his objection concrete: a reassuring label did not tell a parent what drug the cordial contained.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35790,7 +35701,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn names Godfrey’s Cordial and Bateman’s Drops as household products containing opium. His objection is to giving a newborn a medicine just to keep the child quiet, even though such cordials were sold to families for precisely that sort of routine use.",
       "aliases": [
         "A warning about proprietary infant cordials"
       ]
@@ -35799,8 +35709,8 @@
   {
     "id": "gunn-newborn-coating",
     "category": "physicians",
-    "title": "The Coating on a Newborn’s Skin",
-    "summary": "Gunn calls the coating on newborn skin mealy matter, describing what is now called vernix. He questions the impulse to scrub it away and objects to using spirits on delicate skin. The entry offers an example of a physician resisting a routine nursery practice.",
+    "title": "Why Gunn did not treat a newborn’s skin coating as dirt",
+    "summary": "Gunn calls the substance on newly born infants “mealy matter.” He objects to scrubbing it off with a towel, arguing that it covers delicate skin and that rubbing could leave the skin inflamed. The passage contrasts a protective coating, now called vernix, with something that must be removed simply because it looks foreign to the skin.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35815,7 +35725,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn calls the coating on newborn skin mealy matter, describing what is now called vernix. He questions the impulse to scrub it away and objects to using spirits on delicate skin. The entry offers an example of a physician resisting a routine nursery practice.",
       "aliases": [
         "Gunn’s defense of the newborn’s coating"
       ]
@@ -35824,8 +35733,8 @@
   {
     "id": "gunn-meconium-first-milk",
     "category": "physicians",
-    "title": "Meconium and First Milk in Gunn’s Manual",
-    "summary": "Gunn describes the first stool by its dark green color, and associates its passage with the baby’s first milk. He distinguishes delay from the possibility of an obstruction. His explanatory connection and the measures he discusses should be understood in their nineteenth-century setting.",
+    "title": "How Gunn connected meconium with a newborn’s first milk",
+    "summary": "Gunn identifies meconium as the dark greenish material already in the newborn’s bowels. He noticed that in his experience it was often passed after the child began taking the first milk and treated that observation as a reason not to delay feeding. The card preserves what he saw without presenting the old book’s purgatives as a substitute for feeding or assessment.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35840,7 +35749,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes the first stool by its dark green color, and associates its passage with the baby’s first milk. He distinguishes delay from the possibility of an obstruction. His explanatory connection and the measures he discusses should be understood in their nineteenth-century setting.",
       "aliases": [
         "Newborn first stool and first milk"
       ]
@@ -35849,8 +35757,8 @@
   {
     "id": "gunn-tongue-tie-caution",
     "category": "physicians",
-    "title": "Why Gunn Questioned Some Tongue-Tie Operations",
-    "summary": "Gunn reports seeing infants operated on who, in his judgment, did not have tongue-tie at all. He asks whether feeding is actually impaired and records that the procedure can produce substantial bleeding. It is an argument against intervention based on appearance alone.",
+    "title": "Why Gunn questioned some tongue-tie operations",
+    "summary": "Gunn recognized that a tongue restriction could prevent an infant from sucking. He also says he saw children cut for a restriction that was not actually present and warns that a careless operation could cause severe bleeding. The contrast makes his point: the visible fold is not enough to justify a procedure unless the attendant has first established that it really restricts movement.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35860,7 +35768,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn reports seeing infants operated on who, in his judgment, did not have tongue-tie at all. He asks whether feeding is actually impaired and records that the procedure can produce substantial bleeding. It is an argument against intervention based on appearance alone.",
       "aliases": [
         "Not every infant needed the ‘tongue-tie’ operation"
       ]
@@ -35869,8 +35776,8 @@
   {
     "id": "gunn-infantile-summer-diarrhea",
     "category": "physicians",
-    "title": "Cholera Infantum and Tennessee Summers",
-    "summary": "Gunn describes severe infant diarrhea recurring in hot months and rejects teething as the main explanation. He observes unquenchable thirst, dry skin and sunken eyes. Read together, those details show how evident fluid loss was to observers before the illness was classified in modern terms.",
+    "title": "Why Gunn did not blame summer diarrhea on teething alone",
+    "summary": "Gunn describes vomiting and purging in children during hot weather, including a child who briefly seemed better in the evening before the purging returned. He thought teething might make a child more susceptible or the illness worse, but rejected it as the cause of every such case. “Cholera infantum” was a broad seasonal label in this book, not one proven cause for every infant’s illness.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35890,7 +35797,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes severe infant diarrhea recurring in hot months and rejects teething as the main explanation. He observes unquenchable thirst, dry skin and sunken eyes. Read together, those details show how evident fluid loss was to observers before the illness was classified in modern terms.",
       "aliases": [
         "Tennessee’s summer epidemic of infant diarrhea"
       ]
@@ -35899,8 +35805,8 @@
   {
     "id": "gunn-seneca-knowledge",
     "category": "botanicals",
-    "title": "Seneca Snakeroot and the Dispute Over Snakebite",
-    "summary": "Gunn traces John Tenant’s interest to Indigenous knowledge and reports that Tenant’s confidence in snakebite use was disputed by later practitioners. He distinguishes that story from other uses discussed by Archer and Hartshorn rather than treating every historical use as having equal support.",
+    "title": "How Seneca snakeroot entered Gunn’s materia medica",
+    "summary": "Gunn says physician John Tennant learned of the root through Indigenous knowledge of snakebite treatment. He also says Tennant’s belief that the plant was a certain remedy had already been doubted. The same pages record later uses the author discussed, including pleurisy and dropsical swelling. Those are distinct pieces of history: how knowledge reached physicians, what they later tried, and what the original snakebite story cannot establish.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35920,7 +35826,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn traces John Tenant’s interest to Indigenous knowledge and reports that Tenant’s confidence in snakebite use was disputed by later practitioners. He distinguishes that story from other uses discussed by Archer and Hartshorn rather than treating every historical use as having equal support.",
       "aliases": [
         "Seneca snakeroot: Indigenous knowledge and a disputed snakebite use"
       ]
@@ -35929,8 +35834,8 @@
   {
     "id": "gunn-newworld-materia",
     "category": "physicians",
-    "title": "Why Gunn Favored Locally Obtained Medicinal Plants",
-    "summary": "Gunn says he did not add plant entries just to fill out his book. He compares needless imports to bringing in materials that could be obtained locally, and uses dogwood to discuss how freshness and adulteration complicate the choice between domestic and imported drugs.",
+    "title": "Why Gunn wanted a short list of local medicinal plants",
+    "summary": "Gunn says a family manual becomes longer but not more useful if it lists every obscure root. He wanted descriptions that readers could connect to plants they might obtain and to actual reports of use. The entries he points toward, including his account of thorn apple, also show the weakness of availability as a test: a plant may be easy to find without being safe or a proven remedy.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35955,7 +35860,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn says he did not add plant entries just to fill out his book. He compares needless imports to bringing in materials that could be obtained locally, and uses dogwood to discuss how freshness and adulteration complicate the choice between domestic and imported drugs.",
       "aliases": [
         "Why Gunn promoted local drug plants"
       ]
