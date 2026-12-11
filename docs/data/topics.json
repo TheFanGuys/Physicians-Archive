@@ -24090,5 +24090,2761 @@
         "Cooking"
       ]
     }
+  },
+  {
+    "id": "mr1890-airborne-decay",
+    "title": "Airborne dust and decay experiments",
+    "category": "history",
+    "summary": "The book uses the contrast between protected flasks and infusions exposed to ordinary air to discuss decay, living organisms, and alternatives to spontaneous generation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 427,
+        "label": "Discovery of germs"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 428,
+        "label": "Protected infusion experiments"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 431,
+        "label": "Pasteur and airborne material"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 432,
+        "label": "Role of heat-resistant forms"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The book uses the contrast between protected flasks and infusions exposed to ordinary air to discuss decay, living organisms, and alternatives to spontaneous generation.",
+      "aliases": [
+        "Pasteur",
+        "spontaneous generation",
+        "sterilization"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-tuberculous-consumption",
+    "title": "Consumption and tuberculosis",
+    "category": "ailment",
+    "summary": "The book connects previously separated forms of consumption with Koch's organism, distinguishing lung, bowel and other locations while considering how the infectious material could spread.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 435,
+        "label": "Koch and consumption"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 436,
+        "label": "Germs, incubation and exposure"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 477,
+        "label": "Tubercle and scrofula"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The book connects previously separated forms of consumption with Koch's organism, distinguishing lung, bowel and other locations while considering how the infectious material could spread.",
+      "aliases": [
+        "phthisis",
+        "consumption",
+        "tubercle"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-rash-fever-differentials",
+    "title": "Recognizing eruptive fevers",
+    "category": "reference",
+    "summary": "The author's comparison uses when the rash appears, where it starts, how it spreads and what happens afterward. The two separate color plates illustrate distinctions that OCR alone does not preserve.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 441,
+        "label": "Comparative fever table"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 443,
+        "label": "Rash plate"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 455,
+        "label": "Smallpox and chickenpox plate"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The author's comparison uses when the rash appears, where it starts, how it spreads and what happens afterward. The two separate color plates illustrate distinctions that OCR alone does not preserve.",
+      "aliases": [
+        "exanthem",
+        "rash fever"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-scarlatina",
+    "title": "Scarlet fever (scarlatina)",
+    "category": "ailment",
+    "summary": "The author records sore throat, scarlet eruption and later peeling. He warns that a mild case may be recognized only from peeling or kidney symptoms and treats isolation and nursing as separate from any medicinal care.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 441,
+        "label": "Characteristic course"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 442,
+        "label": "Mild cases, later complications, and prevention"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author records sore throat, scarlet eruption and later peeling. He warns that a mild case may be recognized only from peeling or kidney symptoms and treats isolation and nursing as separate from any medicinal care.",
+      "aliases": [
+        "scarlatina",
+        "scarlet rash"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-variolation-vaccination",
+    "title": "Variolation versus Jenner's vaccination",
+    "category": "history",
+    "summary": "The text distinguishes deliberate exposure to smallpox from Jenner's prevention work with cowpox. It discusses period concerns, outcome comparisons and how crude vaccination groupings obscure differences.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 449,
+        "label": "Smallpox inoculation history"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 450,
+        "label": "Jenner and cowpox"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 452,
+        "label": "Comparing outcomes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 453,
+        "label": "Grouping and public policy"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The text distinguishes deliberate exposure to smallpox from Jenner's prevention work with cowpox. It discusses period concerns, outcome comparisons and how crude vaccination groupings obscure differences.",
+      "aliases": [
+        "Jenner",
+        "cowpox",
+        "variolation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-enteric-fever",
+    "title": "Enteric fever (typhoid)",
+    "category": "ailment",
+    "summary": "The author separates enteric from typhus fever and describes the suspected role of an organism carried in contaminated water or milk, early digestive symptoms, and intestinal hemorrhage and perforation. His historical treatment emphasizes nursing and convalescence.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 457,
+        "label": "Distinction from typhus"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 458,
+        "label": "Transmission and early presentation"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 459,
+        "label": "Intestinal complications"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 460,
+        "label": "Convalescence"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author separates enteric from typhus fever and describes the suspected role of an organism carried in contaminated water or milk, early digestive symptoms, and intestinal hemorrhage and perforation. His historical treatment emphasizes nursing and convalescence.",
+      "aliases": [
+        "typhoid fever",
+        "gastric fever"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-pertussis-course",
+    "title": "Whooping cough (pertussis)",
+    "category": "ailment",
+    "summary": "The book follows a cold-like start into bouts of coughing, the whoop and exhaustion, then a more gradual recovery. It treats spread between children as distinct from the symptoms themselves.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 462,
+        "label": "Spread and symptoms"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 463,
+        "label": "Course and historical nursing"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The book follows a cold-like start into bouts of coughing, the whoop and exhaustion, then a more gradual recovery. It treats spread between children as distinct from the symptoms themselves.",
+      "aliases": [
+        "pertussis",
+        "paroxysmal cough"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-diphtheritic-membrane",
+    "title": "Diphtheria and the false membrane",
+    "category": "ailment",
+    "summary": "Mild initial illness can precede a throat membrane, difficulty swallowing, or airway obstruction when the larynx is involved. Croup is treated as a descriptive overlap, not always the same disease.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 463,
+        "label": "Diphtheria onset"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 464,
+        "label": "Membrane, airway and complications"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 465,
+        "label": "Croup differential"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "Mild initial illness can precede a throat membrane, difficulty swallowing, or airway obstruction when the larynx is involved. Croup is treated as a descriptive overlap, not always the same disease.",
+      "aliases": [
+        "membranous croup",
+        "throat membrane"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-hydrophobia-rabies",
+    "title": "Hydrophobia (rabies) in the 1890 household manual",
+    "category": "ailment",
+    "summary": "The book associates rabies with infected bites and records an interval before returning pain, restlessness and difficulty swallowing. Its account of animal behavior and hydrophobia is historical, not a substitute for modern bite care.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 467,
+        "label": "Bite transmission and human symptoms"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 468,
+        "label": "Animal signs and historical account"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The book associates rabies with infected bites and records an interval before returning pain, restlessness and difficulty swallowing. Its account of animal behavior and hydrophobia is historical, not a substitute for modern bite care.",
+      "aliases": [
+        "rabies",
+        "hydrophobia"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-intermittent-ague",
+    "title": "Ague and remittent fever",
+    "category": "ailment",
+    "summary": "Ague in the book features a cold stage, heat, sweat and a clear interval. Remittent fever differs by fever that eases without a clean break. The author separates observed patterns from period theories of marsh environments.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 473,
+        "label": "Intermittent fever"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 474,
+        "label": "Paroxysms and intermissions"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 475,
+        "label": "Remittent pattern"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "Ague in the book features a cold stage, heat, sweat and a clear interval. Remittent fever differs by fever that eases without a clean break. The author separates observed patterns from period theories of marsh environments.",
+      "aliases": [
+        "intermittent fever",
+        "marsh fever",
+        "ague"
+      ]
+    }
+  },
+  {
+    "id": "helme-two-schools",
+    "category": "physicians",
+    "title": "A single household book for two medical schools",
+    "summary": "Helme promised that households could use his book regardless of whether they favored mineral medicines or botanical practice. His fever chapters present the schools side by side, showing both their differences and how often their underlying approaches overlapped.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 9,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 40,
+        "label": "Read the related passage"
+      },
+      {
+        "book": "helme-1852",
+        "page": 41,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme promised that households could use his book regardless of whether they favored mineral medicines or botanical practice. His fever chapters present the schools side by side, showing both their differences and how often their underlying approaches overlapped.",
+      "aliases": [
+        "W. C. Helme",
+        "Medical pluralism",
+        "Reformed botanic"
+      ]
+    }
+  },
+  {
+    "id": "helme-farcy",
+    "category": "physicians",
+    "title": "Farcy: a warning from the horse stable",
+    "summary": "Helme describes small hard knots becoming ulcers along veins, calls farcy contagious, and connects it to glanders. His instruction to keep the horse away from others gives the section a distinct historical infection-control interest.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 17,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 26,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme describes small hard knots becoming ulcers along veins, calls farcy contagious, and connects it to glanders. His instruction to keep the horse away from others gives the section a distinct historical infection-control interest.",
+      "aliases": [
+        "Glanders",
+        "Farcy",
+        "Equine medicine"
+      ]
+    }
+  },
+  {
+    "id": "helme-poll-evil",
+    "category": "physicians",
+    "title": "Poll evil and pressure from equipment",
+    "summary": "The book links swelling at the nape of a horse’s neck to repeated contact with the manger or pressure from hanging back on a halter. Nearby, it describes saddle and harness galls as a separate friction injury.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 18,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 26,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book links swelling at the nape of a horse’s neck to repeated contact with the manger or pressure from hanging back on a halter. Nearby, it describes saddle and harness galls as a separate friction injury.",
+      "aliases": [
+        "Poll evil",
+        "Harness galls",
+        "Horse anatomy"
+      ]
+    }
+  },
+  {
+    "id": "helme-ruminating-cattle",
+    "category": "physicians",
+    "title": "The cow that drops its food",
+    "summary": "In Helme’s lost-cud entry, the animal drops food without trying to swallow and stops ruminating. The author attributed those observations to an overloaded rumen, which he calls the cud bag.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 27,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "In Helme’s lost-cud entry, the animal drops food without trying to swallow and stops ruminating. The author attributed those observations to an overloaded rumen, which he calls the cud bag.",
+      "aliases": [
+        "Loss of cud",
+        "Rumen",
+        "Cattle"
+      ]
+    }
+  },
+  {
+    "id": "helme-scab-in-flocks",
+    "category": "physicians",
+    "title": "Sheep scab and separation of the flock",
+    "summary": "The sheep chapter describes removing affected animals from the flock, then discusses unrelated newborn lamb problems, including scouring and inadequate nursing.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 31,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The sheep chapter describes removing affected animals from the flock, then discusses unrelated newborn lamb problems, including scouring and inadequate nursing.",
+      "aliases": [
+        "Sheep scab",
+        "Scouring",
+        "Flock isolation"
+      ]
+    }
+  },
+  {
+    "id": "helme-ague",
+    "category": "physicians",
+    "title": "Ague: a symptom cycle and a marsh-air theory",
+    "summary": "Helme identifies a cold fit followed by burning heat and emphasizes a clear symptom-free interval. The book attributes intermittent fever to stagnant water and marsh effluvia, a period explanation rather than the modern account of malaria transmission.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 39,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 40,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme identifies a cold fit followed by burning heat and emphasizes a clear symptom-free interval. The book attributes intermittent fever to stagnant water and marsh effluvia, a period explanation rather than the modern account of malaria transmission.",
+      "aliases": [
+        "Intermittent fever",
+        "Fever and ague",
+        "Miasma"
+      ]
+    }
+  },
+  {
+    "id": "helme-jaundice",
+    "category": "physicians",
+    "title": "Clay-colored stool and the path of bile",
+    "summary": "Helme groups yellow skin and eyes with pale stool, dark urine, and right-sided pain. He explains that bile normally passes into the intestines and uses obstructed ducts to interpret the observed changes.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 42,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 43,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme groups yellow skin and eyes with pale stool, dark urine, and right-sided pain. He explains that bile normally passes into the intestines and uses obstructed ducts to interpret the observed changes.",
+      "aliases": [
+        "Biliary ducts",
+        "Yellow eyes",
+        "Jaundice"
+      ]
+    }
+  },
+  {
+    "id": "helme-consumption",
+    "category": "physicians",
+    "title": "What Helme’s two schools said about advanced consumption",
+    "summary": "The book describes cough, wasting and night sweats. Its orthodox section concedes that confirmed lung consumption could only be palliated; the botanical section is more hopeful but limits that hope to cases it calls curable.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 44,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 45,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book describes cough, wasting and night sweats. Its orthodox section concedes that confirmed lung consumption could only be palliated; the botanical section is more hopeful but limits that hope to cases it calls curable.",
+      "aliases": [
+        "Consumption",
+        "Night sweats",
+        "Palliation"
+      ]
+    }
+  },
+  {
+    "id": "helme-dropsy",
+    "category": "physicians",
+    "title": "Dropsy and the fingerprint left in swollen skin",
+    "summary": "The account distinguishes swelling that remains indented after a finger is lifted, alongside reduced urine, thirst and shortness of breath. Dropsy is used here as a descriptive category of fluid collection.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 46,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The account distinguishes swelling that remains indented after a finger is lifted, alongside reduced urine, thirst and shortness of breath. Dropsy is used here as a descriptive category of fluid collection.",
+      "aliases": [
+        "Pitting edema",
+        "Dropsy",
+        "Swollen legs"
+      ]
+    }
+  },
+  {
+    "id": "helme-scald-head",
+    "category": "physicians",
+    "title": "Shared hats and combs in Helme’s scald-head entry",
+    "summary": "Helme describes an inflamed scalp followed by a widespread scabby eruption and explicitly links transmission to shared hats, combs and sleeping arrangements. The historical label does not by itself establish a single modern diagnosis.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 53,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme describes an inflamed scalp followed by a widespread scabby eruption and explicitly links transmission to shared hats, combs and sleeping arrangements. The historical label does not by itself establish a single modern diagnosis.",
+      "aliases": [
+        "Scald head",
+        "Scalp eruption",
+        "Household contagion"
+      ]
+    }
+  },
+  {
+    "id": "helme-whitlow",
+    "category": "physicians",
+    "title": "Three depths of whitlow",
+    "summary": "The text separates inflammation around the nail, in deeper tissue, and under the tendon sheath. It considers the deepest form most painful and dangerous, making anatomy central to how the entry is organized.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 56,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text separates inflammation around the nail, in deeper tissue, and under the tendon sheath. It considers the deepest form most painful and dangerous, making anatomy central to how the entry is organized.",
+      "aliases": [
+        "Felon",
+        "Whitlow",
+        "Tendon sheath"
+      ]
+    }
+  },
+  {
+    "id": "helme-gravel",
+    "category": "physicians",
+    "title": "Gravel and pain along the urinary tract",
+    "summary": "The historical entry records pain in the loins, scant painful urine and sometimes blood. It relates a worsening pain episode to the passage of gravel from kidney toward bladder.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 68,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 69,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The historical entry records pain in the loins, scant painful urine and sometimes blood. It relates a worsening pain episode to the passage of gravel from kidney toward bladder.",
+      "aliases": [
+        "Urinary gravel",
+        "Kidney stones",
+        "Flank pain"
+      ]
+    }
+  },
+  {
+    "id": "helme-pulse",
+    "category": "physicians",
+    "title": "The pulse as a taut violin string",
+    "summary": "Helme explains that contraction of the heart produces an arterial beat perceptible near the skin. He compares a hard, corded pulse with a taut violin string and notes that rates differ across ages.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 71,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme explains that contraction of the heart produces an arterial beat perceptible near the skin. He compares a hard, corded pulse with a taut violin string and notes that rates differ across ages.",
+      "aliases": [
+        "Artery",
+        "Pulse",
+        "Blood circulation"
+      ]
+    }
+  },
+  {
+    "id": "helme-blue-pills",
+    "category": "preparations",
+    "title": "The mercury behind blue pills",
+    "summary": "The blue pill entry explicitly lists purified quicksilver. The adjoining pills show how catalog labels sorted products by intended action, and how some formulas included both botanicals and mercury compounds.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 74,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 75,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The blue pill entry explicitly lists purified quicksilver. The adjoining pills show how catalog labels sorted products by intended action, and how some formulas included both botanicals and mercury compounds.",
+      "aliases": [
+        "Blue mass",
+        "Quicksilver",
+        "Calomel"
+      ]
+    }
+  },
+  {
+    "id": "helme-godfrey-cordial",
+    "category": "preparations",
+    "title": "Godfrey’s Cordial and its hidden opium",
+    "summary": "Helme lists Godfrey’s Cordial among other household cordials and says it soothed children’s pain. The source identifies opium as one of its ingredients; the entry documents historical household use, not an acceptable pediatric medicine.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 90,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme lists Godfrey’s Cordial among other household cordials and says it soothed children’s pain. The source identifies opium as one of its ingredients; the entry documents historical household use, not an acceptable pediatric medicine.",
+      "aliases": [
+        "Godfrey’s Cordial",
+        "Children’s cordials",
+        "Opium"
+      ]
+    }
+  },
+  {
+    "id": "helme-pipsissewa",
+    "category": "botanicals",
+    "title": "Pipsissewa or prince’s pine in Helme",
+    "summary": "The book equates pipsissewa with prince’s pine and names it in the entry for rheumatic drops. The glossary also calls it a detergent, a period medicinal category distinct from ordinary cleaning products.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 81,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 99,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book equates pipsissewa with prince’s pine and names it in the entry for rheumatic drops. The glossary also calls it a detergent, a period medicinal category distinct from ordinary cleaning products.",
+      "aliases": [
+        "Prince’s pine",
+        "Chimaphila",
+        "Pipsissewa"
+      ]
+    }
+  },
+  {
+    "id": "helme-cranesbill",
+    "category": "botanicals",
+    "title": "Cranesbill: historical astringent and styptic",
+    "summary": "Helme lists cranesbill with both astringent and styptic qualities and names it in the botanical discussion of dysentery. The glossary defines astringent in terms of checking looseness, rather than supplying modern evidence.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 58,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 98,
+        "label": "Read the related passage"
+      },
+      {
+        "book": "helme-1852",
+        "page": 102,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme lists cranesbill with both astringent and styptic qualities and names it in the botanical discussion of dysentery. The glossary defines astringent in terms of checking looseness, rather than supplying modern evidence.",
+      "aliases": [
+        "Cranesbill",
+        "Bloody flux",
+        "Astringents"
+      ]
+    }
+  },
+  {
+    "id": "helme-oxalic-confusion",
+    "category": "physicians",
+    "title": "An old household mix-up: oxalic acid and Epsom salts",
+    "summary": "Helme warns oxalic acid was sometimes mistaken for Epsom salts. That mix-up is a useful historical observation independent of the neighboring obsolete poison remedies.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 101,
+        "label": "Open Helme’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme warns oxalic acid was sometimes mistaken for Epsom salts. That mix-up is a useful historical observation independent of the neighboring obsolete poison remedies.",
+      "aliases": [
+        "Oxalic acid",
+        "Epsom salts",
+        "Poison misidentification"
+      ]
+    }
+  },
+  {
+    "id": "helme-old-words",
+    "category": "preparations",
+    "title": "A brief dictionary for reading old remedies",
+    "summary": "Helme calls a cataplasm a poultice and glosses a carminative as a medicine for wind. Across the two leaves, he distinguishes sweating terms and defines styptics as agents meant to stop bleeding.",
+    "refs": [
+      {
+        "book": "helme-1852",
+        "page": 102,
+        "label": "Open Helme’s account"
+      },
+      {
+        "book": "helme-1852",
+        "page": 103,
+        "label": "Read the related passage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Helme calls a cataplasm a poultice and glosses a carminative as a medicine for wind. Across the two leaves, he distinguishes sweating terms and defines styptics as agents meant to stop bleeding.",
+      "aliases": [
+        "Cataplasm",
+        "Carminative",
+        "Sudorific",
+        "Styptic"
+      ]
+    }
+  },
+  {
+    "id": "cholera-water-koch-robertson",
+    "category": "conditions",
+    "title": "A contaminated well and the cholera investigations",
+    "summary": "The book links cholera outbreaks to human travel and explains how sewage can contaminate a drinking well. It distinguishes this mechanism from appearances or taste and reports early bacteriological investigations as they were understood in 1890.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 223,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 224,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book links cholera outbreaks to human travel and explains how sewage can contaminate a drinking well. It distinguishes this mechanism from appearances or taste and reports early bacteriological investigations as they were understood in 1890.",
+      "aliases": [
+        "cholera",
+        "Koch",
+        "sewage",
+        "drinking water"
+      ]
+    }
+  },
+  {
+    "id": "biliousness-jaundice-robertson",
+    "category": "conditions",
+    "title": "Why ‘biliousness’ was not the same as jaundice",
+    "summary": "McGregor-Robertson contrasts a loose household label with observable yellowing and explains how inflamed or obstructed ducts may interfere with bile flow.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 234,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 233,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "McGregor-Robertson contrasts a loose household label with observable yellowing and explains how inflamed or obstructed ducts may interfere with bile flow.",
+      "aliases": [
+        "biliousness",
+        "jaundice",
+        "bile ducts"
+      ]
+    }
+  },
+  {
+    "id": "mesentery-lymphatics-robertson",
+    "category": "anatomy",
+    "title": "Lacteals, lymph nodes, and the thoracic duct",
+    "summary": "Figures 107–109 trace absorption from vessels near the bowel and the route back to large veins. The author includes what lymphatic glands do along the route.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 237,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 238,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Figures 107–109 trace absorption from vessels near the bowel and the route back to large veins. The author includes what lymphatic glands do along the route.",
+      "aliases": [
+        "lacteals",
+        "mesentery",
+        "thoracic duct",
+        "absorption"
+      ]
+    }
+  },
+  {
+    "id": "swollen-lymph-node-source-robertson",
+    "category": "conditions",
+    "title": "Why a swollen node might point elsewhere",
+    "summary": "The book distinguishes swelling caused in the gland from a problem carried there from a nearby area. Figures 111–113 map nodes in the head and neck, arm, and groin.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 243,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 244,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book distinguishes swelling caused in the gland from a problem carried there from a nearby area. Figures 111–113 map nodes in the head and neck, arm, and groin.",
+      "aliases": [
+        "lymph nodes",
+        "glands",
+        "drainage"
+      ]
+    }
+  },
+  {
+    "id": "addison-adrenal-robertson",
+    "category": "conditions",
+    "title": "Addison’s disease and the adrenal capsules",
+    "summary": "The account connects severe weakness and sometimes darkened skin with disease of the structures above the kidneys, while acknowledging that the discoloration was not seen in every case.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 248,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The account connects severe weakness and sometimes darkened skin with disease of the structures above the kidneys, while acknowledging that the discoloration was not seen in every case.",
+      "aliases": [
+        "Addison",
+        "adrenal glands",
+        "suprarenal capsules"
+      ]
+    }
+  },
+  {
+    "id": "serum-plasma-clot-robertson",
+    "category": "anatomy",
+    "title": "Blood cells, plasma, clot, and serum",
+    "summary": "The author distinguishes the circulating corpuscles and liquid from the clot and serum that separate when blood coagulates.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 251,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 252,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes the circulating corpuscles and liquid from the clot and serum that separate when blood coagulates.",
+      "aliases": [
+        "plasma",
+        "serum",
+        "blood clot",
+        "fibrin"
+      ]
+    }
+  },
+  {
+    "id": "valve-one-way-robertson",
+    "category": "anatomy",
+    "title": "What a crowd at a door tells us about heart valves",
+    "summary": "McGregor-Robertson compares reverse pressure in a crowd with blood closing a valve, helping the reader trace one-way movement through the heart.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 257,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 258,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "McGregor-Robertson compares reverse pressure in a crowd with blood closing a valve, helping the reader trace one-way movement through the heart.",
+      "aliases": [
+        "heart valves",
+        "semilunar",
+        "one-way flow"
+      ]
+    }
+  },
+  {
+    "id": "murmur-caution-robertson",
+    "category": "conditions",
+    "title": "Why a heart murmur did not always mean valve disease",
+    "summary": "The author uses the timing of a murmur to discuss what a clinician hears, but notes that an audible change can occur without a diseased valve.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 280,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 279,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author uses the timing of a murmur to discuss what a clinician hears, but notes that an audible change can occur without a diseased valve.",
+      "aliases": [
+        "murmur",
+        "heart sounds",
+        "anemia",
+        "valve disease"
+      ]
+    }
+  },
+  {
+    "id": "thrombus-embolus-robertson",
+    "category": "conditions",
+    "title": "A clot formed in place versus one carried by the blood",
+    "summary": "The book distinguishes a thrombus forming in the affected vessel from an embolus carried into it, and discusses why the source matters.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 284,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 285,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book distinguishes a thrombus forming in the affected vessel from an embolus carried into it, and discusses why the source matters.",
+      "aliases": [
+        "thrombosis",
+        "embolism",
+        "clot"
+      ]
+    }
+  },
+  {
+    "id": "breathing-chest-model-robertson",
+    "category": "anatomy",
+    "title": "A mechanical model of the chest in breathing",
+    "summary": "The book compares ribs and a movable diaphragm with a sealed chamber model. Expansion makes room for the lungs without requiring the lungs themselves to pull outward.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 293,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 292,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book compares ribs and a movable diaphragm with a sealed chamber model. Expansion makes room for the lungs without requiring the lungs themselves to pull outward.",
+      "aliases": [
+        "diaphragm",
+        "Figure 133",
+        "respiration",
+        "chest model"
+      ]
+    }
+  },
+  {
+    "id": "respiratory-cilia-robertson",
+    "category": "anatomy",
+    "title": "Why airway cilia move in the same direction",
+    "summary": "The author distinguishes cartilage that holds the airway open from the coordinated movement of cilia carrying mucus upward.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 290,
+        "label": "Read the original account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 289,
+        "label": "Read the original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes cartilage that holds the airway open from the coordinated movement of cilia carrying mucus upward.",
+      "aliases": [
+        "cilia",
+        "windpipe",
+        "mucous membrane"
+      ]
+    }
+  },
+  {
+    "id": "gardner-preface",
+    "category": "reference",
+    "title": "Why Gardner and Aylworth published a family manual",
+    "summary": "The authors describe uneven access to botanic physicians, objections to licensing demands, and expensive reference books. They also explain why they planned to reserve much of obstetrics for a separate work.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 5,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 6,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors describe uneven access to botanic physicians, objections to licensing demands, and expensive reference books. They also explain why they planned to reserve much of obstetrics for a separate work.",
+      "aliases": [
+        "botanic medicine",
+        "medical reform"
+      ]
+    }
+  },
+  {
+    "id": "gardner-cartilage",
+    "category": "anatomy",
+    "title": "Four jobs of cartilage in the 1836 anatomy",
+    "summary": "Their examples distinguish elastic support in the nose, a precursor to long bone formation, smooth joint surfaces and flexible connections in spine and pelvis.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 7,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 8,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Their examples distinguish elastic support in the nose, a precursor to long bone formation, smooth joint surfaces and flexible connections in spine and pelvis.",
+      "aliases": [
+        "cartilage",
+        "ossification"
+      ]
+    }
+  },
+  {
+    "id": "gardner-sutures",
+    "category": "anatomy",
+    "title": "Skull sutures: the arrow and the scales",
+    "summary": "Their analogies distinguish the sagittal line running along the top of the skull from the scale-overlapping edges above each ear.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 10,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 11,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Their analogies distinguish the sagittal line running along the top of the skull from the scale-overlapping edges above each ear.",
+      "aliases": [
+        "cranial sutures",
+        "sagittal suture",
+        "squamous suture"
+      ]
+    }
+  },
+  {
+    "id": "gardner-heart",
+    "category": "anatomy",
+    "title": "From right heart to lungs to left heart",
+    "summary": "The authors trace blood through the right chambers and lungs back to the left heart and aorta. They distinguish arterial pulse from the filling action of the auricles.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 20,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 21,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors trace blood through the right chambers and lungs back to the left heart and aorta. They distinguish arterial pulse from the filling action of the auricles.",
+      "aliases": [
+        "circulation",
+        "auricle",
+        "aorta"
+      ]
+    }
+  },
+  {
+    "id": "gardner-gastric",
+    "category": "anatomy",
+    "title": "Stomach coats and gastric juice",
+    "summary": "The authors describe the stomach's lining, introduce gastric juice, and place the pylorus at the outlet towards the intestines.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 22,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 23,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors describe the stomach's lining, introduce gastric juice, and place the pylorus at the outlet towards the intestines.",
+      "aliases": [
+        "pylorus",
+        "stomach"
+      ]
+    }
+  },
+  {
+    "id": "gardner-ladys-slipper",
+    "category": "botanicals",
+    "title": "Lady’s slipper in the 1836 plant catalogue",
+    "summary": "Under a group of common names including lady’s slipper and nervine, Gardner and Aylworth distinguish plants by habitat and flower color. They classify the root in relation to nervous and spasmodic complaints.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 31,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 32,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Under a group of common names including lady’s slipper and nervine, Gardner and Aylworth distinguish plants by habitat and flower color. They classify the root in relation to nervous and spasmodic complaints.",
+      "aliases": [
+        "lady’s slipper",
+        "nervine"
+      ]
+    }
+  },
+  {
+    "id": "gardner-slippery-elm",
+    "category": "botanicals",
+    "title": "Slippery elm: why the inner bark mattered",
+    "summary": "The authors tie the historical demulcent classification of slippery elm to its mucilaginous inner bark and name bowel and urinary complaints among its reported uses.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 37,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors tie the historical demulcent classification of slippery elm to its mucilaginous inner bark and name bowel and urinary complaints among its reported uses.",
+      "aliases": [
+        "slippery elm",
+        "demulcent"
+      ]
+    }
+  },
+  {
+    "id": "gardner-skunk-cabbage",
+    "category": "botanicals",
+    "title": "Skunk cabbage by its smell",
+    "summary": "The authors compare the odor of skunk cabbage with asafoetida and group the plant with historical expectorants and respiratory remedies.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 36,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors compare the odor of skunk cabbage with asafoetida and group the plant with historical expectorants and respiratory remedies.",
+      "aliases": [
+        "skunk cabbage",
+        "asafoetida"
+      ]
+    }
+  },
+  {
+    "id": "gardner-dragon-turnip",
+    "category": "botanicals",
+    "title": "Dragon turnip and its hooded flower",
+    "summary": "The 1836 account describes the flower-like sheath around the plant’s reproductive structure; it appears under Arum Triphillum in a period taxonomy.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 42,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The 1836 account describes the flower-like sheath around the plant’s reproductive structure; it appears under Arum Triphillum in a period taxonomy.",
+      "aliases": [
+        "dragon turnip",
+        "Jack-in-the-pulpit"
+      ]
+    }
+  },
+  {
+    "id": "gardner-formulary-labels",
+    "category": "reference",
+    "title": "Vegetable elixir, hot drops and No. 6",
+    "summary": "Names used in a household manual can refer to the same entry. Here the authors explicitly equate hot drops and No. 6 with their vegetable elixir, while the miscellany separately uses the alias third preparation.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 61,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 77,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Names used in a household manual can refer to the same entry. Here the authors explicitly equate hot drops and No. 6 with their vegetable elixir, while the miscellany separately uses the alias third preparation.",
+      "aliases": [
+        "hot drops",
+        "No. 6",
+        "vegetable elixir"
+      ]
+    }
+  },
+  {
+    "id": "gardner-fever-timing",
+    "category": "conditions",
+    "title": "Intermittent versus remittent fever",
+    "summary": "The authors distinguish entirely separate attacks with intervening relief from attacks whose peaks overlap. Timing is part of their descriptive classification, not a modern diagnosis.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 90,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 91,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 92,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors distinguish entirely separate attacks with intervening relief from attacks whose peaks overlap. Timing is part of their descriptive classification, not a modern diagnosis.",
+      "aliases": [
+        "fever and ague",
+        "paroxysm"
+      ]
+    }
+  },
+  {
+    "id": "gardner-dropsy",
+    "category": "conditions",
+    "title": "Dropsy was not one site of swelling",
+    "summary": "The book separates fluid described within the head, abdomen or chest from anasarca in the tissues. The latter entry specifically mentions an impression remaining after finger pressure.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 109,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 111,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 112,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 113,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 114,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 115,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book separates fluid described within the head, abdomen or chest from anasarca in the tissues. The latter entry specifically mentions an impression remaining after finger pressure.",
+      "aliases": [
+        "dropsy",
+        "ascites",
+        "hydrothorax",
+        "anasarca"
+      ]
+    }
+  },
+  {
+    "id": "gardner-consumption",
+    "category": "conditions",
+    "title": "Pulmonary consumption: the course Gardner and Aylworth describe",
+    "summary": "The authors connect persistent cough, changing sputum, wasting and later hectic fever. They also distinguish what they believed were several routes into the condition.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 103,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 104,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors connect persistent cough, changing sputum, wasting and later hectic fever. They also distinguish what they believed were several routes into the condition.",
+      "aliases": [
+        "consumption",
+        "phthisis"
+      ]
+    }
+  },
+  {
+    "id": "gardner-water-brash",
+    "category": "symptoms",
+    "title": "Water brash in the 1836 manual",
+    "summary": "Described as a recurrent sensation of constriction followed by bringing up a watery or sour liquid, and printed immediately before the dyspepsia subsection.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 120,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Described as a recurrent sensation of constriction followed by bringing up a watery or sour liquid, and printed immediately before the dyspepsia subsection.",
+      "aliases": [
+        "water brash",
+        "eructation"
+      ]
+    }
+  },
+  {
+    "id": "gardner-dyspepsia",
+    "category": "conditions",
+    "title": "Why the authors divided dyspepsia into immediate and remote causes",
+    "summary": "The manual attributes the symptoms to several possibilities, including altered gastric fluid or weak stomach action, then lists more distant contributors such as diet, inactivity and trouble with other organs. The reported signs include upper abdominal pain, nausea and heartburn.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 120,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 121,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 122,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The manual attributes the symptoms to several possibilities, including altered gastric fluid or weak stomach action, then lists more distant contributors such as diet, inactivity and trouble with other organs. The reported signs include upper abdominal pain, nausea and heartburn.",
+      "aliases": [
+        "indigestion",
+        "dyspepsia"
+      ]
+    }
+  },
+  {
+    "id": "gardner-scrofula",
+    "category": "conditions",
+    "title": "Scrofula in the household manual",
+    "summary": "The authors describe persistent hard lumps that can break down and leave scars. Their heading includes several forms and is broader than a straightforward single modern diagnosis.",
+    "refs": [
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 134,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      },
+      {
+        "book": "gardner-aylworth-1836",
+        "page": 135,
+        "label": "Read Gardner and Aylworth’s digitized copy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The authors describe persistent hard lumps that can break down and leave scars. Their heading includes several forms and is broader than a straightforward single modern diagnosis.",
+      "aliases": [
+        "scrofula",
+        "glandular swelling"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-rheumatism-heart",
+    "title": "Acute rheumatism and heart complications",
+    "category": "ailment",
+    "summary": "The author distinguishes fluctuating joint illness from the possibility of separate, more serious heart effects, then discusses period nursing, recurrence and the adoption of salicylates.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 475,
+        "label": "Acute rheumatism opens"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 476,
+        "label": "Heart complications and management"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author distinguishes fluctuating joint illness from the possibility of separate, more serious heart effects, then discusses period nursing, recurrence and the adoption of salicylates.",
+      "aliases": [
+        "rheumatic fever",
+        "salicylates"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-scrofulous-glands",
+    "title": "Scrofula (King's evil)",
+    "category": "ailment",
+    "summary": "The author relates swollen glands that can break down to the tuberculous process. He contrasts localized glands with spread and records period nutritional care rather than treating the term as a distinct unknown disease.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 477,
+        "label": "Tubercle and the glandular form"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 478,
+        "label": "Continuation of historical care"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author relates swollen glands that can break down to the tuberculous process. He contrasts localized glands with spread and records period nutritional care rather than treating the term as a distinct unknown disease.",
+      "aliases": [
+        "king's evil",
+        "scrofula"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dropsical-edema",
+    "title": "Dropsy (edema) and its causes",
+    "category": "symptom",
+    "summary": "Dropsy is fluid accumulation, not a single diagnosis. The author separates impeded venous return or valve function from other systemic causes and frames his historical care around the underlying disorder.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 481,
+        "label": "Meaning and sites of fluid accumulation"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 482,
+        "label": "Circulatory causes and treatment discussion"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "Dropsy is fluid accumulation, not a single diagnosis. The author separates impeded venous return or valve function from other systemic causes and frames his historical care around the underlying disorder.",
+      "aliases": [
+        "dropsy",
+        "oedema",
+        "edema"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-soothing-medicines",
+    "title": "Victorian soothing medicines for infants",
+    "category": "history",
+    "summary": "The manual strongly objects to the use of sedating preparations merely to quiet a child, setting them apart from addressing the actual reason for distress or feeding trouble.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 494,
+        "label": "Infant medicines and feeding"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 495,
+        "label": "Criticism of soothing preparations"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 496,
+        "label": "Continuation"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The manual strongly objects to the use of sedating preparations merely to quiet a child, setting them apart from addressing the actual reason for distress or feeding trouble.",
+      "aliases": [
+        "soothing syrup",
+        "infant sedation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-newborn-eye",
+    "title": "Newborn eye inflammation",
+    "category": "ailment",
+    "summary": "The book describes discharge and swelling in the newborn eye as dangerous to sight despite otherwise unremarkable appearance. The author directs readers to obtain professional attention rather than wait for the condition to settle.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 506,
+        "label": "Newborn eye inflammation"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 507,
+        "label": "Threat to vision and urgent referral"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The book describes discharge and swelling in the newborn eye as dangerous to sight despite otherwise unremarkable appearance. The author directs readers to obtain professional attention rather than wait for the condition to settle.",
+      "aliases": [
+        "ophthalmia neonatorum",
+        "newborn conjunctivitis"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-summer-diarrhea",
+    "title": "Summer diarrhea (infantile cholera)",
+    "category": "ailment",
+    "summary": "In the period terminology this described a severe sudden illness with vomiting or diarrhea and rapid exhaustion in children. The book separates it from ordinary digestive upset and from acute painful bowel obstruction.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 509,
+        "label": "Vomiting and diarrhea differential"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 510,
+        "label": "Summer diarrhea and obstructive illness"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "In the period terminology this described a severe sudden illness with vomiting or diarrhea and rapid exhaustion in children. The book separates it from ordinary digestive upset and from acute painful bowel obstruction.",
+      "aliases": [
+        "cholera infantum",
+        "infantile cholera"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-child-crowing",
+    "title": "Child-crowing and childhood convulsions",
+    "category": "symptom",
+    "summary": "The author separates a characteristic spasmodic crowing sound and disturbed breathing from other convulsive events; his discussion of nervous excitability and digestive irritation reflects the era's causal theories.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 511,
+        "label": "Convulsions and historical differential"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 512,
+        "label": "Child-crowing and respiratory spasm"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "The author separates a characteristic spasmodic crowing sound and disturbed breathing from other convulsive events; his discussion of nervous excitability and digestive irritation reflects the era's causal theories.",
+      "aliases": [
+        "laryngismus stridulus",
+        "child-crowing"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-child-growth-rate",
+    "title": "Historical growth measurements in children",
+    "category": "reference",
+    "summary": "The chapter uses repeated height and weight readings to distinguish a growth rate from a one-off measurement. Its tables reflect the populations studied and are not modern clinical reference charts.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 514,
+        "label": "Purpose and scope"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 516,
+        "label": "Historical tables"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 517,
+        "label": "Limits of comparison"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 518,
+        "label": "Worked examples"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The chapter uses repeated height and weight readings to distinguish a growth rate from a one-off measurement. Its tables reflect the populations studied and are not modern clinical reference charts.",
+      "aliases": [
+        "growth tables",
+        "serial height and weight"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-atlas-axis",
+    "title": "Atlas and axis",
+    "category": "Anatomy",
+    "summary": "The first two vertebrae have different roles in nodding and turning; the atlas turns around a pivot of the axis.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 54,
+        "label": "Digital leaf 54"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 55,
+        "label": "Digital leaf 55"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 58,
+        "label": "Digital leaf 58"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 59,
+        "label": "Digital leaf 59"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The first two vertebrae have different roles in nodding and turning; the atlas turns around a pivot of the axis.",
+      "aliases": [
+        "odontoid process",
+        "pivot joint"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-joint-types",
+    "title": "Joint types",
+    "category": "Anatomy",
+    "summary": "The text classifies joints by both structure and motion, from immovable skull sutures and vertebral cushions to ball-and-socket, hinge, pivot and gliding joints.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 57,
+        "label": "Digital leaf 57"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 58,
+        "label": "Digital leaf 58"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 59,
+        "label": "Digital leaf 59"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The text classifies joints by both structure and motion, from immovable skull sutures and vertebral cushions to ball-and-socket, hinge, pivot and gliding joints.",
+      "aliases": [
+        "perfect joints",
+        "imperfect joints",
+        "synovia"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-bone-necrosis",
+    "title": "Bone necrosis and sequestrum",
+    "category": "Conditions",
+    "summary": "The author distinguishes a separated piece of dead bone, called a sequestrum, from gradual bone disintegration described as caries.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 59,
+        "label": "Digital leaf 59"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 60,
+        "label": "Digital leaf 60"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 61,
+        "label": "Digital leaf 61"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes a separated piece of dead bone, called a sequestrum, from gradual bone disintegration described as caries.",
+      "aliases": [
+        "sequestrum",
+        "bone caries",
+        "ostitis"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-potts-curvature",
+    "title": "Pott’s spinal curvature",
+    "category": "Conditions",
+    "summary": "The book associates vertebral collapse and a projecting spinal angle with vertebral disease, sometimes with abscess and nerve involvement; this is not the later ankle fracture entry.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 61,
+        "label": "Digital leaf 61"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 62,
+        "label": "Digital leaf 62"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 63,
+        "label": "Digital leaf 63"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book associates vertebral collapse and a projecting spinal angle with vertebral disease, sometimes with abscess and nerve involvement; this is not the later ankle fracture entry.",
+      "aliases": [
+        "posterior curvature",
+        "Pott's curvature",
+        "psoas abscess"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-rickets",
+    "title": "Rickets",
+    "category": "Conditions",
+    "summary": "The author connects softened growing bones and childhood deformity to deficient mineral deposition, while recording nutritional, environmental and inherited explanations current in 1890.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 64,
+        "label": "Digital leaf 64"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 65,
+        "label": "Digital leaf 65"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author connects softened growing bones and childhood deformity to deficient mineral deposition, while recording nutritional, environmental and inherited explanations current in 1890.",
+      "aliases": [
+        "bone mineralization",
+        "pigeon breast"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "descriptionPage": 64,
+        "causePage": 64,
+        "treatmentPage": 65,
+        "observed": "Bowed weight-bearing bones, prominent joints, variable chest changes and delayed development.",
+        "causeLabel": "McGregor-Robertson’s explanation",
+        "cause": "Inadequate mineral salts in growing bone; the author also invoked diet, light, housing, and period theories of inherited constitution.",
+        "approach": "The author stressed general nourishment and documented historical orthopedic supports."
+      }
+    ]
+  },
+  {
+    "id": "mr1890-synovitis",
+    "title": "Synovitis and joint fluid",
+    "category": "Conditions",
+    "summary": "Inflammation of the synovial lining was used to explain fluid and changes in joint shape. The author contrasts mild stiffness with severe febrile cases and later tissue destruction.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 58,
+        "label": "Digital leaf 58"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 66,
+        "label": "Digital leaf 66"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 67,
+        "label": "Digital leaf 67"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Inflammation of the synovial lining was used to explain fluid and changes in joint shape. The author contrasts mild stiffness with severe febrile cases and later tissue destruction.",
+      "aliases": [
+        "dropsy of joints",
+        "joint effusion",
+        "white swelling"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "descriptionPage": 66,
+        "causePage": 66,
+        "treatmentPage": 67,
+        "observed": "Stiffness, fluid-related contour change and, in severe presentations, marked pain and fever.",
+        "causeLabel": "Contributing factors listed in 1890",
+        "cause": "Injury including strains and wounds, and systemic processes including gout and bloodstream illness; the text also listed cold exposure.",
+        "approach": "The author contrasted conservative support with surgical management when joints were severely damaged or infected."
+      }
+    ]
+  },
+  {
+    "id": "mr1890-anchylosis",
+    "title": "Anchylosis",
+    "category": "Conditions",
+    "summary": "The period text distinguishes limitation from internal tissue bands (false anchylosis) from permanently rigid joints (true anchylosis).",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 66,
+        "label": "Digital leaf 66"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 67,
+        "label": "Digital leaf 67"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The period text distinguishes limitation from internal tissue bands (false anchylosis) from permanently rigid joints (true anchylosis).",
+      "aliases": [
+        "ankylosis",
+        "joint fixation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-hip-joint-disease",
+    "title": "Childhood hip disease and referred knee pain",
+    "category": "Conditions",
+    "summary": "The text warns that hip disease can present as a limp and pain felt chiefly at the knee, diverting attention from the diseased joint.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 66,
+        "label": "Digital leaf 66"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 68,
+        "label": "Digital leaf 68"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text warns that hip disease can present as a limp and pain felt chiefly at the knee, diverting attention from the diseased joint.",
+      "aliases": [
+        "morbus coxae",
+        "referred knee pain"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "descriptionPage": 68,
+        "causePage": 68,
+        "treatmentPage": 68,
+        "observed": "Limp that is more obvious after activity, protective positioning, gluteal wasting and sometimes knee pain.",
+        "causeLabel": "Author’s period explanation",
+        "cause": "The author commonly attributed it to injury and compared its evolution with joint inflammation; the symptom pattern does not establish a diagnosis.",
+        "approach": "The book documented historical joint rest, support and traction as professional management."
+      }
+    ]
+  },
+  {
+    "id": "victorian-food-budget-mcgregor-1890",
+    "category": "nutrition",
+    "title": "What a penny bought in nourishment",
+    "summary": "The author compares foods by what a penny bought rather than by appearance or social reputation, ranking staples and comparing breakfasts using the period’s carbon and nitrogen measures.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 672,
+        "label": "McGregor-Robertson 1890, digital leaf 672"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 673,
+        "label": "McGregor-Robertson 1890, digital leaf 673"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author compares foods by what a penny bought rather than by appearance or social reputation, ranking staples and comparing breakfasts using the period’s carbon and nitrogen measures.",
+      "aliases": [
+        "Diet economics",
+        "Food budgets"
+      ]
+    }
+  },
+  {
+    "id": "bantingism-1860s-mcgregor-1890",
+    "category": "nutrition",
+    "title": "William Banting’s dietary experiment",
+    "summary": "The text compares Banting’s ordinary food with the regime he credited with losing weight, then debates whether the same restrictions and heavy reliance on animal foods were appropriate for everyone.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 675,
+        "label": "McGregor-Robertson 1890, digital leaf 675"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 676,
+        "label": "McGregor-Robertson 1890, digital leaf 676"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text compares Banting’s ordinary food with the regime he credited with losing weight, then debates whether the same restrictions and heavy reliance on animal foods were appropriate for everyone.",
+      "aliases": [
+        "Bantingism",
+        "Weight reduction"
+      ]
+    }
+  },
+  {
+    "id": "liebig-voits-meat-extract-mcgregor-1890",
+    "category": "nutrition",
+    "title": "Liebig’s meat extract and Voit’s test",
+    "summary": "The textbook describes why a strongly flavored extract should not be equated with the protein and energy in whole meat. Voit is cited for finding it inadequate as a sole food.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 677,
+        "label": "McGregor-Robertson 1890, digital leaf 677"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 678,
+        "label": "McGregor-Robertson 1890, digital leaf 678"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 679,
+        "label": "McGregor-Robertson 1890, digital leaf 679"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The textbook describes why a strongly flavored extract should not be equated with the protein and energy in whole meat. Voit is cited for finding it inadequate as a sole food.",
+      "aliases": [
+        "Beef tea",
+        "Liebig",
+        "Voit"
+      ]
+    }
+  },
+  {
+    "id": "appert-canning-theories-mcgregor-1890",
+    "category": "nutrition",
+    "title": "Why canning worked before its theory was settled",
+    "summary": "The book traces Saddington and Appert, then argues that exposure to uncontaminated air alone would not make a boiled substance putrefy. It separates practical results from Appert’s explanation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 680,
+        "label": "McGregor-Robertson 1890, digital leaf 680"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 681,
+        "label": "McGregor-Robertson 1890, digital leaf 681"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 682,
+        "label": "McGregor-Robertson 1890, digital leaf 682"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book traces Saddington and Appert, then argues that exposure to uncontaminated air alone would not make a boiled substance putrefy. It separates practical results from Appert’s explanation.",
+      "aliases": [
+        "Food preservation",
+        "Nicolas Appert",
+        "Canning"
+      ]
+    }
+  },
+  {
+    "id": "dunedin-frozen-meat-mcgregor-1890",
+    "category": "nutrition",
+    "title": "The Dunedin and historical refrigerated shipping",
+    "summary": "The book records the Dunedin leaving Port Chalmers in 1882 and uses the voyage to discuss how cold-air equipment made shipping frozen meat practical.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 683,
+        "label": "McGregor-Robertson 1890, digital leaf 683"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 684,
+        "label": "McGregor-Robertson 1890, digital leaf 684"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book records the Dunedin leaving Port Chalmers in 1882 and uses the voyage to discuss how cold-air equipment made shipping frozen meat practical.",
+      "aliases": [
+        "Dunedin",
+        "New Zealand meat",
+        "Refrigeration"
+      ]
+    }
+  },
+  {
+    "id": "clear-well-water-mcgregor-1890",
+    "category": "conditions",
+    "title": "Why clear well water could still be dangerous",
+    "summary": "A shallow well could look clear after water filtered through a little soil without becoming safe. The author describes pollution from nearby human activity and contrasts appearance with origin and disease evidence.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 691,
+        "label": "McGregor-Robertson 1890, digital leaf 691"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 692,
+        "label": "McGregor-Robertson 1890, digital leaf 692"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 694,
+        "label": "McGregor-Robertson 1890, digital leaf 694"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 695,
+        "label": "McGregor-Robertson 1890, digital leaf 695"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "A shallow well could look clear after water filtered through a little soil without becoming safe. The author describes pollution from nearby human activity and contrasts appearance with origin and disease evidence.",
+      "aliases": [
+        "Waterborne disease",
+        "Shallow wells",
+        "Typhoid"
+      ]
+    }
+  },
+  {
+    "id": "typhoid-water-milk-mcgregor-1890",
+    "category": "conditions",
+    "title": "Typhoid, contaminated water and a milk route",
+    "summary": "The author traces a historical route in which polluted water could reach many households through milk when used to wash vessels or mix with the product. Appearance and routine chemical testing could miss the particular danger.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 691,
+        "label": "McGregor-Robertson 1890, digital leaf 691"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 692,
+        "label": "McGregor-Robertson 1890, digital leaf 692"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author traces a historical route in which polluted water could reach many households through milk when used to wash vessels or mix with the product. Appearance and routine chemical testing could miss the particular danger.",
+      "aliases": [
+        "Milk-borne infection",
+        "Well contamination"
+      ]
+    }
+  },
+  {
+    "id": "lead-in-siphons-mcgregor-1890",
+    "category": "conditions",
+    "title": "Lead from water pipes and soda siphons",
+    "summary": "McGregor-Robertson reports that drinking water can pick up lead from plumbing and from metal fittings inside soda siphons, even when the water itself is otherwise clear.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 692,
+        "label": "McGregor-Robertson 1890, digital leaf 692"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 703,
+        "label": "McGregor-Robertson 1890, digital leaf 703"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 704,
+        "label": "McGregor-Robertson 1890, digital leaf 704"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "McGregor-Robertson reports that drinking water can pick up lead from plumbing and from metal fittings inside soda siphons, even when the water itself is otherwise clear.",
+      "aliases": [
+        "Pewter",
+        "Lead contamination"
+      ]
+    }
+  },
+  {
+    "id": "tea-coffee-same-caffeine-mcgregor-1890",
+    "category": "botanicals",
+    "title": "Theine and caffeine are the same substance",
+    "summary": "The drinks chapter distinguishes the substance in tea and coffee, once thought different, from the chemically related cocoa constituent theobromine.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 704,
+        "label": "McGregor-Robertson 1890, digital leaf 704"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 705,
+        "label": "McGregor-Robertson 1890, digital leaf 705"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 711,
+        "label": "McGregor-Robertson 1890, digital leaf 711"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 712,
+        "label": "McGregor-Robertson 1890, digital leaf 712"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The drinks chapter distinguishes the substance in tea and coffee, once thought different, from the chemically related cocoa constituent theobromine.",
+      "aliases": [
+        "Caffeine",
+        "Theine",
+        "Theobromine"
+      ]
+    }
+  },
+  {
+    "id": "tea-leaf-counterfeiting-mcgregor-1890",
+    "category": "botanicals",
+    "title": "Recognizing adulterated tea by leaf veins",
+    "summary": "The author recommends learning the true tea leaf’s serration and the direction of its primary veins so foreign dried leaves can be identified.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 706,
+        "label": "McGregor-Robertson 1890, digital leaf 706"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 707,
+        "label": "McGregor-Robertson 1890, digital leaf 707"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 709,
+        "label": "McGregor-Robertson 1890, digital leaf 709"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author recommends learning the true tea leaf’s serration and the direction of its primary veins so foreign dried leaves can be identified.",
+      "aliases": [
+        "Tea adulteration",
+        "Leaf morphology"
+      ]
+    }
+  },
+  {
+    "id": "cocoa-nibs-versus-powder-mcgregor-1890",
+    "category": "nutrition",
+    "title": "Cocoa nibs, chocolate and cocoa powders",
+    "summary": "The author distinguishes crushed dehusked nibs from preparations that add sugar or starch, and gives cocoa a different nutritional role than brewed tea or coffee because the bean contains considerable solid material.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 710,
+        "label": "McGregor-Robertson 1890, digital leaf 710"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 711,
+        "label": "McGregor-Robertson 1890, digital leaf 711"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 712,
+        "label": "McGregor-Robertson 1890, digital leaf 712"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author distinguishes crushed dehusked nibs from preparations that add sugar or starch, and gives cocoa a different nutritional role than brewed tea or coffee because the bean contains considerable solid material.",
+      "aliases": [
+        "Cacao",
+        "Chocolate",
+        "Theobromine"
+      ]
+    }
+  },
+  {
+    "id": "alcohol-cold-march-mcgregor-1890",
+    "category": "nutrition",
+    "title": "Alcohol, marching and exposure to cold",
+    "summary": "The author compares a brief feeling of revival with the results of longer exertion and the danger of mistaking the sensation of warmth for protection in cold conditions.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 721,
+        "label": "McGregor-Robertson 1890, digital leaf 721"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 722,
+        "label": "McGregor-Robertson 1890, digital leaf 722"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 723,
+        "label": "McGregor-Robertson 1890, digital leaf 723"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author compares a brief feeling of revival with the results of longer exertion and the danger of mistaking the sensation of warmth for protection in cold conditions.",
+      "aliases": [
+        "Alcohol",
+        "Thermoregulation",
+        "Edmund Parkes"
+      ]
+    }
+  },
+  {
+    "id": "airtight-room-volume-mcgregor-1890",
+    "category": "anatomy",
+    "title": "Room size was not the same as ventilation",
+    "summary": "The text distinguishes the nominal volume of air from the rate at which it is replaced, and considers sources of indoor contaminants such as people and gas lamps.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 737,
+        "label": "McGregor-Robertson 1890, digital leaf 737"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 738,
+        "label": "McGregor-Robertson 1890, digital leaf 738"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 739,
+        "label": "McGregor-Robertson 1890, digital leaf 739"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 740,
+        "label": "McGregor-Robertson 1890, digital leaf 740"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text distinguishes the nominal volume of air from the rate at which it is replaced, and considers sources of indoor contaminants such as people and gas lamps.",
+      "aliases": [
+        "Fresh-air exchange",
+        "Combustion",
+        "Carbon dioxide"
+      ]
+    }
+  },
+  {
+    "id": "aitken-dust-gaslight-mcgregor-1890",
+    "category": "physicians",
+    "title": "Aitken’s particle counts in gas-lit rooms",
+    "summary": "McGregor-Robertson compares early airborne particle measurements in rainy outdoor air and occupied rooms with burning gas, showing that indoor air was not automatically cleaner.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 734,
+        "label": "McGregor-Robertson 1890, digital leaf 734"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 735,
+        "label": "McGregor-Robertson 1890, digital leaf 735"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "McGregor-Robertson compares early airborne particle measurements in rainy outdoor air and occupied rooms with burning gas, showing that indoor air was not automatically cleaner.",
+      "aliases": [
+        "John Aitken",
+        "Gas lighting",
+        "Dust counts"
+      ]
+    }
+  },
+  {
+    "id": "soil-air-and-damp-mcgregor-1890",
+    "category": "anatomy",
+    "title": "Soil air and moisture under buildings",
+    "summary": "The book distinguishes air coming through walls from gases or moisture entering from beneath a building, and illustrates contemporary provisions for keeping them separate.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 742,
+        "label": "McGregor-Robertson 1890, digital leaf 742"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 743,
+        "label": "McGregor-Robertson 1890, digital leaf 743"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 744,
+        "label": "McGregor-Robertson 1890, digital leaf 744"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book distinguishes air coming through walls from gases or moisture entering from beneath a building, and illustrates contemporary provisions for keeping them separate.",
+      "aliases": [
+        "Wall permeability",
+        "Foundations",
+        "Damp"
+      ]
+    }
+  },
+  {
+    "id": "sheringham-ventilator-mcgregor-1890",
+    "category": "anatomy",
+    "title": "The Sheringham wall ventilator",
+    "summary": "The Victorian handbook illustrates an adjustable wall inlet and compares its upward-directed flow with sash inlets and other ways to avoid a strong draft at floor level.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 744,
+        "label": "McGregor-Robertson 1890, digital leaf 744"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 745,
+        "label": "McGregor-Robertson 1890, digital leaf 745"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 746,
+        "label": "McGregor-Robertson 1890, digital leaf 746"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The Victorian handbook illustrates an adjustable wall inlet and compares its upward-directed flow with sash inlets and other ways to avoid a strong draft at floor level.",
+      "aliases": [
+        "Ventilation",
+        "Wall air inlet"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-stays-tight-lacing",
+    "title": "Stays, tight lacing and dress reform",
+    "category": "history",
+    "summary": "The book argues that tight lacing restricts ribs and breathing and describes visible pressure deformation. It goes on to propose broader causal effects on the organs and criticizes dress customs that hamper movement.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 520,
+        "label": "Principles of dress"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 521,
+        "label": "Chest and abdominal compression"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 522,
+        "label": "Deformations in the period account"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 523,
+        "label": "Dress reform"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The book argues that tight lacing restricts ribs and breathing and describes visible pressure deformation. It goes on to propose broader causal effects on the organs and criticizes dress customs that hamper movement.",
+      "aliases": [
+        "corsets",
+        "tight lacing",
+        "stays"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-placenta-amnion",
+    "title": "Placenta, amnion and umbilical cord",
+    "category": "anatomy",
+    "summary": "The author distinguishes the membranes surrounding the developing offspring from the placenta's attachment and the role of the connecting cord, and explains why the placenta is called the afterbirth.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 532,
+        "label": "Ovum after conception"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 533,
+        "label": "Placenta, membrane and cord"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 539,
+        "label": "Afterbirth in labor"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The author distinguishes the membranes surrounding the developing offspring from the placenta's attachment and the role of the connecting cord, and explains why the placenta is called the afterbirth.",
+      "aliases": [
+        "afterbirth",
+        "fetal membranes",
+        "placental anatomy"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-pregnancy-signs",
+    "title": "Historical signs of pregnancy",
+    "category": "reference",
+    "summary": "The author distinguishes missed periods, nausea, breast change and perceived movement from stronger findings, noting that other conditions can mimic each early sign. Dating also varies with when conception actually occurred.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 535,
+        "label": "Duration and missed periods"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 536,
+        "label": "Breast and abdominal signs"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 537,
+        "label": "What makes a finding stronger"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The author distinguishes missed periods, nausea, breast change and perceived movement from stronger findings, noting that other conditions can mimic each early sign. Dating also varies with when conception actually occurred.",
+      "aliases": [
+        "pregnancy signs",
+        "quickening"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-genital-fistula",
+    "title": "Rectovaginal and vesicovaginal fistulas",
+    "category": "ailment",
+    "summary": "The author separates openings to the rectum from openings to the bladder and discusses damage during labor as a possible cause. An abnormal passage explains the different pattern of leakage.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 548,
+        "label": "Named fistula types and labor injuries"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author separates openings to the rectum from openings to the bladder and discusses damage during labor as a possible cause. An abnormal passage explains the different pattern of leakage.",
+      "aliases": [
+        "obstetric fistula",
+        "rectovaginal fistula",
+        "vesicovaginal fistula"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-uterine-fibrous-growths",
+    "title": "Fibrous growths of the uterus",
+    "category": "ailment",
+    "summary": "The author describes bleeding, pain and pressure with uterine fibrous growths, and distinguishes the historical category of simple growths from malignant disease. Both location and symptoms mattered to his classification.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 551,
+        "label": "Tumors and symptoms"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 552,
+        "label": "Bleeding and comparison with cancer"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The author describes bleeding, pain and pressure with uterine fibrous growths, and distinguishes the historical category of simple growths from malignant disease. Both location and symptoms mattered to his classification.",
+      "aliases": [
+        "uterine fibroids",
+        "fibrous tumors"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dysmenorrhea",
+    "title": "Dysmenorrhea (painful periods)",
+    "category": "symptom",
+    "summary": "The manual rejects assuming menstrual pain has just one cause or must always be endured. It sorts explanations by accompanying circumstances and warns of heavy reliance on opium preparations in its historical discussion.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 558,
+        "label": "Painful periods and multiple causes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 559,
+        "label": "Continuation and medication concerns"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "The manual rejects assuming menstrual pain has just one cause or must always be endured. It sorts explanations by accompanying circumstances and warns of heavy reliance on opium preparations in its historical discussion.",
+      "aliases": [
+        "dysmenorrhoea",
+        "painful menstruation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dangerous-pregnancy-bleeding",
+    "title": "Flooding and placenta previa",
+    "category": "symptom",
+    "summary": "The book describes serious bleeding in pregnancy as a sign rather than a diagnosis and distinguishes the placenta lying over the opening of the uterus from other causes. The author explicitly directs readers to immediate skilled help.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 562,
+        "label": "Pregnancy loss and bleeding"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 563,
+        "label": "Flooding and placental location"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "The book describes serious bleeding in pregnancy as a sign rather than a diagnosis and distinguishes the placenta lying over the opening of the uterus from other causes. The author explicitly directs readers to immediate skilled help.",
+      "aliases": [
+        "flooding",
+        "placenta praevia",
+        "pregnancy bleeding"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-childbed-fever",
+    "title": "Child-bed fever (puerperal fever)",
+    "category": "ailment",
+    "summary": "The book describes a severe postpartum illness distinguished from breast symptoms or psychiatric distress, with shivering and systemic decline. The period discussion emphasizes recognizing the problem and seeking professional care.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 564,
+        "label": "Comparison with milk fever"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 566,
+        "label": "Child-bed fever discussion begins"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 567,
+        "label": "Timing, signs and historical treatment"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The book describes a severe postpartum illness distinguished from breast symptoms or psychiatric distress, with shivering and systemic decline. The period discussion emphasizes recognizing the problem and seeking professional care.",
+      "aliases": [
+        "puerperal fever",
+        "postpartum infection"
+      ]
+    }
   }
 ]

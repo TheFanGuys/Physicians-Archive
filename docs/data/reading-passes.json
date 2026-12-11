@@ -1,5 +1,1261 @@
 [
   {
+    "id": "gardner-aylworth-1836-front-binding",
+    "title": "Front cover and opening end leaf",
+    "book": "gardner-aylworth-1836",
+    "first": 1,
+    "last": 2,
+    "pages": [
+      {
+        "page": 1,
+        "text": "Exterior front leather cover, without authorial text."
+      },
+      {
+        "page": 2,
+        "text": "Blank opening end leaf verified in the facsimile."
+      }
+    ],
+    "threads": [],
+    "method": "Checked directly against the original library scan."
+  },
+  {
+    "id": "gardner-aylworth-1836-front",
+    "book": "gardner-aylworth-1836",
+    "title": "Title, copyright and the authors’ preface",
+    "first": 3,
+    "last": 6,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 3,
+        "text": "Title page: Cooperstown edition printed by H. and E. Phinney for the two self-described botanic physicians; lists the four-part design."
+      },
+      {
+        "page": 4,
+        "text": "Copyright filing entered in 1836 with the Northern District of New York clerk."
+      },
+      {
+        "page": 5,
+        "text": "The authors portray low access to botanic practitioners and high prices for competing books as reasons to publish a family manual."
+      },
+      {
+        "page": 6,
+        "text": "The preface promises brief, accessible writing and suggests a separate work would cover women, children and obstetrics."
+      }
+    ],
+    "threads": [
+      {
+        "page": 5,
+        "topic": "gardner-preface",
+        "label": "Why Gardner and Aylworth published a family manual",
+        "text": "The authors describe uneven access to botanic physicians, objections to licensing demands, and expensive reference books. They also explain why they planned to reserve much of obstetrics for a separate work."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-anatomy",
+    "book": "gardner-aylworth-1836",
+    "title": "Part I · A short system of anatomy",
+    "first": 7,
+    "last": 24,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 7,
+        "text": "Contrasts compact shafts and spongy ends of long bones, then describes the periosteum and introduces cartilage."
+      },
+      {
+        "page": 8,
+        "text": "Classifies four functions of cartilage and distinguishes how the authors understood the formation of long bones, cranial bones and teeth."
+      },
+      {
+        "page": 9,
+        "text": "Defines bone landmarks, including processes, heads, condyles and tuberosities; contrasts skeletons held by ligaments with ones wired for teaching."
+      },
+      {
+        "page": 10,
+        "text": "Names the eight cranial bones using Latin terms and identifies the outer pericranium and seams between bones."
+      },
+      {
+        "page": 11,
+        "text": "Describes the sagittal suture by an arrow analogy and the squamous sutures by overlapping scales; moves into facial bones."
+      },
+      {
+        "page": 12,
+        "text": "Sorts teeth into four types and names cervical, dorsal and lumbar regions before describing the sacrum and coccyx."
+      },
+      {
+        "page": 13,
+        "text": "Compares ribs attached directly to the sternum with inferior ribs and locates the hip socket on the outer side of the pelvis."
+      },
+      {
+        "page": 14,
+        "text": "Identifies the shoulder’s glenoid cavity; distinguishes the ulna's relation to the elbow and the radius's relation to the hand."
+      },
+      {
+        "page": 15,
+        "text": "Lists eight wrist bones and uses a historical convention for counting the thumb and metacarpals before turning to the femur."
+      },
+      {
+        "page": 16,
+        "text": "Identifies the shinbone, outer fibula and patella; gives the old names astragalus and os calcis for bones of the foot."
+      },
+      {
+        "page": 17,
+        "text": "Contrasts the muscle fibres moving the skeleton with fibres in the heart and the walls of hollow organs."
+      },
+      {
+        "page": 18,
+        "text": "Explains diaphragm movement in breathing; turns to the dura mater and pia mater around the brain."
+      },
+      {
+        "page": 19,
+        "text": "Describes the relationship of brain, spinal cord and nerves; begins the period description of layers and pigment of the skin."
+      },
+      {
+        "page": 20,
+        "text": "Locates three groups of salivary glands and introduces the pericardium, auricles and ventricles."
+      },
+      {
+        "page": 21,
+        "text": "Traces the pulmonary circuit and aorta, distinguishing pulse from the action of the upper heart chambers; describes division of the windpipe."
+      },
+      {
+        "page": 22,
+        "text": "Describes the peritoneum and the oesophagus; distinguishes stomach coats and introduces gastric juice."
+      },
+      {
+        "page": 23,
+        "text": "Continues from the pylorus and intestines to liver, pancreas, spleen and kidneys."
+      },
+      {
+        "page": 24,
+        "text": "Finishes the section on ureters and bladder."
+      }
+    ],
+    "threads": [
+      {
+        "page": 7,
+        "topic": "gardner-cartilage",
+        "label": "Four jobs of cartilage in the 1836 anatomy",
+        "text": "Their examples distinguish elastic support in the nose, a precursor to long bone formation, smooth joint surfaces and flexible connections in spine and pelvis."
+      },
+      {
+        "page": 10,
+        "topic": "gardner-sutures",
+        "label": "Skull sutures: the arrow and the scales",
+        "text": "Their analogies distinguish the sagittal line running along the top of the skull from the scale-overlapping edges above each ear."
+      },
+      {
+        "page": 20,
+        "topic": "gardner-heart",
+        "label": "From right heart to lungs to left heart",
+        "text": "The authors trace blood through the right chambers and lungs back to the left heart and aorta. They distinguish arterial pulse from the filling action of the auricles."
+      },
+      {
+        "page": 22,
+        "topic": "gardner-gastric",
+        "label": "Stomach coats and gastric juice",
+        "text": "The authors describe the stomach's lining, introduce gastric juice, and place the pylorus at the outlet towards the intestines."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-plants",
+    "book": "gardner-aylworth-1836",
+    "title": "Part II · Materia medica and medicinal vegetables",
+    "first": 25,
+    "last": 49,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 25,
+        "text": "Defines materia medica across botany, chemistry and natural history, and shows why collection and storage mattered to the authors."
+      },
+      {
+        "page": 26,
+        "text": "Distinguishes gums, starch-like fecula, sugars and expressed versus volatile oils; notes differing solubility of resin."
+      },
+      {
+        "page": 27,
+        "text": "Moves from plant acids and extractive substances to a vocabulary for classes of medicines."
+      },
+      {
+        "page": 28,
+        "text": "Defines categories by historical intended effects, including expectorants, diaphoretics, diuretics and sialagogues."
+      },
+      {
+        "page": 29,
+        "text": "Differentiates demulcents from emollients and closes with period apothecary weights and age-based conventions."
+      },
+      {
+        "page": 30,
+        "text": "Sets up the plant entries as compact descriptions with pointers onward to Pharmacy, opening with capsicum and lobelia."
+      },
+      {
+        "page": 31,
+        "text": "Continues lobelia, then describes the close-clustered berries of bayberry and gives local names for lady’s slipper."
+      },
+      {
+        "page": 32,
+        "text": "Distinguishes yellow and red lady’s slipper, then describes bitter root and goldenseal as separate roots."
+      },
+      {
+        "page": 33,
+        "text": "Gives multiple common names for Virginia bugleweed and describes white pond lily; moves to the shrubs."
+      },
+      {
+        "page": 34,
+        "text": "Completes juniper, then distinguishes bitter leaves and the separately described roots of dwarf elder from nearby entries."
+      },
+      {
+        "page": 35,
+        "text": "Describes poplar and fir balsam alongside black alder bark; the blue vervain entry places flowers on long branching stems."
+      },
+      {
+        "page": 36,
+        "text": "Describes skullcap and horehound, then distinguishes skunk cabbage by its strong smell and conspicuous spongy structure."
+      },
+      {
+        "page": 37,
+        "text": "Uses the character of slippery elm's inner bark to explain its historical classification; adds dandelion and prickly ash entries."
+      },
+      {
+        "page": 38,
+        "text": "Identifies bloodroot by its orange-red sap and contrasts comfrey's mucilaginous root texture."
+      },
+      {
+        "page": 39,
+        "text": "Finishes witch hazel and helps distinguish butternut, bitter-sweet and ox balm from one another through bark, roots and leaves."
+      },
+      {
+        "page": 40,
+        "text": "Names gentian, red raspberry, queen of the meadow and common hemlock; describes the latter separately from other roots and herbs."
+      },
+      {
+        "page": 41,
+        "text": "Begins with mandrake and common sumac and includes the distinct heading English saxifrage."
+      },
+      {
+        "page": 42,
+        "text": "Describes the sheath around the flowering structure of dragon turnip; distinguishes fleshy fruit and kernel in the adjacent entry."
+      },
+      {
+        "page": 43,
+        "text": "Rose willow, Solomon’s seal and spotted cranesbill appear together; the authors distinguish roots, bark and berries."
+      },
+      {
+        "page": 44,
+        "text": "Uses separate entries for sassafras, dragon’s claw, dock and whipsiwog, preserving several folk names."
+      },
+      {
+        "page": 45,
+        "text": "Continues horsetail and names red mulberry, cleavers and ginger before turning to the international trade in myrrh."
+      },
+      {
+        "page": 46,
+        "text": "Distinguishes myrrh by color and translucency and records other materials under vernacular headings, including dog mackymoose."
+      },
+      {
+        "page": 47,
+        "text": "Poke is described as common on cleared ground; neighbouring entries include fennel and Virginia snake root."
+      },
+      {
+        "page": 48,
+        "text": "Places jalap in Mexico and Vera Cruz and describes gamboge as an Asian commercial resin; notes senna as a separate article."
+      },
+      {
+        "page": 49,
+        "text": "Continues Seneca snake root and includes separately headed entries for rhubarb and Carolina pink."
+      }
+    ],
+    "threads": [
+      {
+        "page": 31,
+        "topic": "gardner-ladys-slipper",
+        "label": "Lady’s slipper in the 1836 plant catalogue",
+        "text": "Under a group of common names including lady’s slipper and nervine, Gardner and Aylworth distinguish plants by habitat and flower color. They classify the root in relation to nervous and spasmodic complaints."
+      },
+      {
+        "page": 37,
+        "topic": "gardner-slippery-elm",
+        "label": "Slippery elm: why the inner bark mattered",
+        "text": "The authors tie the historical demulcent classification of slippery elm to its mucilaginous inner bark and name bowel and urinary complaints among its reported uses."
+      },
+      {
+        "page": 36,
+        "topic": "gardner-skunk-cabbage",
+        "label": "Skunk cabbage by its smell",
+        "text": "The authors compare the odor of skunk cabbage with asafoetida and group the plant with historical expectorants and respiratory remedies."
+      },
+      {
+        "page": 42,
+        "topic": "gardner-dragon-turnip",
+        "label": "Dragon turnip and its hooded flower",
+        "text": "The 1836 account describes the flower-like sheath around the plant’s reproductive structure; it appears under Arum Triphillum in a period taxonomy."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-pharmacy",
+    "book": "gardner-aylworth-1836",
+    "title": "Part III · Pharmacy and the household formulary",
+    "first": 50,
+    "last": 80,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 50,
+        "text": "Introduces pharmacy as an applied branch and powders as one preparation class; opens a numbered formulary."
+      },
+      {
+        "page": 51,
+        "text": "More numbered powders are assigned historical roles, then syrups are introduced as a different preparation class."
+      },
+      {
+        "page": 52,
+        "text": "Historical discussion of syrups emphasizes the limits of water as a solvent; compares one multi-plant syrup with Swaim’s Panacea."
+      },
+      {
+        "page": 53,
+        "text": "Continues the numbered syrup catalogue with contrasted purposes, including convalescence and chronic complaints."
+      },
+      {
+        "page": 54,
+        "text": "Closes the syrup series and defines cordials as a different grouping, with listed bases such as honey or spirits."
+      },
+      {
+        "page": 55,
+        "text": "Sets out distinct numbered cordial entries and associates them with breathing complaints or debility."
+      },
+      {
+        "page": 56,
+        "text": "Continues cordials, then introduces the small-volume class termed drops and describes how bottles were stored."
+      },
+      {
+        "page": 57,
+        "text": "Continues the drops series; the authors distinguish their urinary and aromatic uses rather than using drops as a single indication."
+      },
+      {
+        "page": 58,
+        "text": "Finishes the drops entries and distinguishes decoction as a different historical class of preparation."
+      },
+      {
+        "page": 59,
+        "text": "Transitions from decoctions to fomentations; the authors contrast warming and cooling intentions for local applications."
+      },
+      {
+        "page": 60,
+        "text": "Continues fomentations and introduces gargles as another class, grouped by local use in the mouth and throat."
+      },
+      {
+        "page": 61,
+        "text": "Moves from stimulating gargle to tinctures and identifies vegetable elixir, hot drops and No. 6 as overlapping period names."
+      },
+      {
+        "page": 62,
+        "text": "Continues tinctures and distinguishes infusions by their relation to the source material, with examples grouped below the definition."
+      },
+      {
+        "page": 63,
+        "text": "Introduces the historical class of clysters, recommended very broadly by the authors; starts numbering entries in that class."
+      },
+      {
+        "page": 64,
+        "text": "Moves from the end of the clyster cluster to liniments and explains the authors’ rationale for rubbing oily preparations onto the skin."
+      },
+      {
+        "page": 65,
+        "text": "Finishes liniments; identifies a poultice by soft, pulpy texture and organizes the examples by intended local effect."
+      },
+      {
+        "page": 66,
+        "text": "Continues the poultice series; applications are distinguished in the authors’ scheme by intended action, temperature and location."
+      },
+      {
+        "page": 67,
+        "text": "Closes the poultice catalogue and transitions to historical caustics and then salves, emphasizing different functions."
+      },
+      {
+        "page": 68,
+        "text": "Salves include ingredients that qualify the book’s botanic identity, including a lead compound; the text then distinguishes softer ointments."
+      },
+      {
+        "page": 69,
+        "text": "Numbered ointment entries range from lettuce ointment to formulas assigned to swellings and eruptions."
+      },
+      {
+        "page": 70,
+        "text": "Continues ointments for skin and eyes and continues the formulary numbering, separate from the salve series."
+      },
+      {
+        "page": 71,
+        "text": "Explains the distinction between softer ointments and plasters intended to adhere without melting."
+      },
+      {
+        "page": 72,
+        "text": "Closes historical plasters and introduces pills; records concealment of unpleasant taste as a reason for that form."
+      },
+      {
+        "page": 73,
+        "text": "Continues numbered pill entries, sorted by the intended effect named by the authors."
+      },
+      {
+        "page": 74,
+        "text": "Defines bitters as a liquid class and organizes several entries around differing intended digestive roles."
+      },
+      {
+        "page": 75,
+        "text": "Distinguishes eye waters by vegetable or mineral origin, then introduces a group of miscellaneous preparations by name."
+      },
+      {
+        "page": 76,
+        "text": "Miscellaneous preparations include multiple named proprietary-style entries, including Little’s Mineral Water."
+      },
+      {
+        "page": 77,
+        "text": "Continues the miscellany, linking names such as scorbutic wash and third preparation to numbered entries."
+      },
+      {
+        "page": 78,
+        "text": "Completes the numbered miscellany and introduces the prominence of vapour bathing in the authors’ practice."
+      },
+      {
+        "page": 79,
+        "text": "Discusses several 1836 household arrangements for vapour bathing and gives the rationale the authors believed explained sweating."
+      },
+      {
+        "page": 80,
+        "text": "A short final section distinguishes what they called a dry vapour bath from the preceding steam method."
+      }
+    ],
+    "threads": [
+      {
+        "page": 61,
+        "topic": "gardner-formulary-labels",
+        "label": "Vegetable elixir, hot drops and No. 6",
+        "text": "Names used in a household manual can refer to the same entry. Here the authors explicitly equate hot drops and No. 6 with their vegetable elixir, while the miscellany separately uses the alias third preparation."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-fevers",
+    "book": "gardner-aylworth-1836",
+    "title": "Part IV · Fevers, inflammations and consumption",
+    "first": 81,
+    "last": 104,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 81,
+        "text": "Opens the disease section with fever understood as nature's response; separates supposed causes, presentation and treatment."
+      },
+      {
+        "page": 82,
+        "text": "Contrasts environmental causes, including putrid matter, with an immediate irritation-of-the-blood theory."
+      },
+      {
+        "page": 83,
+        "text": "Continues its argument from eruptions and then orders common fever observations in a chill-to-heat sequence."
+      },
+      {
+        "page": 84,
+        "text": "Adds tongue, appetite and bowel observations and uses them to argue for an historically central role for the stomach."
+      },
+      {
+        "page": 85,
+        "text": "Expands the authors’ theory of stomach–bowel interaction into an explanation of why their regimen emphasized evacuations."
+      },
+      {
+        "page": 86,
+        "text": "Connects sweats and their terms for skin and capillary action with the earlier fever model."
+      },
+      {
+        "page": 87,
+        "text": "Continues the argument about skin, temperature and blood distribution and introduces a generalized fever regimen."
+      },
+      {
+        "page": 88,
+        "text": "Discusses quiet and the patient's surroundings alongside fluid and food considerations during fever."
+      },
+      {
+        "page": 89,
+        "text": "Stresses vulnerability to relapse during apparent recovery and includes changing clothing and bedding among household measures."
+      },
+      {
+        "page": 90,
+        "text": "Defines intermittent fever by distinct breaks between attacks and differentiates daily and every-other-day timing."
+      },
+      {
+        "page": 91,
+        "text": "Maps out the paroxysm in sequence from cold extremities to warmth and eventual moisture; distinguishes signs between attacks."
+      },
+      {
+        "page": 92,
+        "text": "Transitions from an environmental explanation for intermittent fever to remittent fever, in which attacks overlap."
+      },
+      {
+        "page": 93,
+        "text": "Continues remittent variations, including bilious remittent fever, and argues that names could vary with climate and severity."
+      },
+      {
+        "page": 94,
+        "text": "Introduces inflammatory diseases; a travel anecdote supports the authors’ general method before the section turns to brain inflammation."
+      },
+      {
+        "page": 95,
+        "text": "Moves from inflammation of the brain to swollen glands and then to quinsy, distinguishing the tonsils as its seat."
+      },
+      {
+        "page": 96,
+        "text": "Distinguishes catarrh from the preceding tonsil entry and begins a description of croup with hoarseness and cough."
+      },
+      {
+        "page": 97,
+        "text": "Continues croup, then describes asthma paroxysms and their sometimes nocturnal onset."
+      },
+      {
+        "page": 98,
+        "text": "Concludes asthma and begins lung inflammation with pain, cough and increasing difficulty breathing."
+      },
+      {
+        "page": 99,
+        "text": "Separates pleurisy, inflammation of the pleural lining, from inflammation attributed to the diaphragm."
+      },
+      {
+        "page": 100,
+        "text": "Distinguishes acute and chronic liver presentations; begins stomach inflammation with general and local signs."
+      },
+      {
+        "page": 101,
+        "text": "Introduces intestinal and peritoneal inflammation, contrasts their presentation, and begins the kidney subsection."
+      },
+      {
+        "page": 102,
+        "text": "Distinguishes nephritis signs and course from descriptions of acute and chronic rheumatism."
+      },
+      {
+        "page": 103,
+        "text": "Compares gout and rheumatism, then introduces pulmonary consumption through wasting, cough and a lengthy historical differential."
+      },
+      {
+        "page": 104,
+        "text": "Describes advancing consumption as the authors saw it, including changes in sputum and hectic fever; introduces eruptive disease."
+      }
+    ],
+    "threads": [
+      {
+        "page": 90,
+        "topic": "gardner-fever-timing",
+        "label": "Intermittent versus remittent fever",
+        "text": "The authors distinguish entirely separate attacks with intervening relief from attacks whose peaks overlap. Timing is part of their descriptive classification, not a modern diagnosis."
+      },
+      {
+        "page": 103,
+        "topic": "gardner-consumption",
+        "label": "Pulmonary consumption: the course Gardner and Aylworth describe",
+        "text": "The authors connect persistent cough, changing sputum, wasting and later hectic fever. They also distinguish what they believed were several routes into the condition."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-eruption",
+    "book": "gardner-aylworth-1836",
+    "title": "Part IV · Eruptions, dropsies and nervous or stomach complaints",
+    "first": 105,
+    "last": 122,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 105,
+        "text": "Distinguishes distinct smallpox by successive changes in the eruption and introduces the confluent form."
+      },
+      {
+        "page": 106,
+        "text": "Contrasts separate and merging pustules and links its treatment discussion back to the authors' generalized fever scheme."
+      },
+      {
+        "page": 107,
+        "text": "Historic smallpox discussion turns to postillness signs and the authors’ increasing confidence in cowpox inoculation."
+      },
+      {
+        "page": 108,
+        "text": "Tells chickenpox from smallpox by its course and begins measles with eye irritation, fever and cough."
+      },
+      {
+        "page": 109,
+        "text": "Continues measles and changes systems to fluid collections; distinguishes internal and external hydrocephalus historically."
+      },
+      {
+        "page": 110,
+        "text": "Gives a staged account of childhood hydrocephalus and notes how the authors thought early signs resembled ordinary childhood illness."
+      },
+      {
+        "page": 111,
+        "text": "Moves from hydrocephalus to ascites, distinguishing abdominal fluid from other types and offering a period fluid-balance explanation."
+      },
+      {
+        "page": 112,
+        "text": "Describes abdominal distention and urine changes and distinguishes free from encysted fluid; introduces hydrothorax."
+      },
+      {
+        "page": 113,
+        "text": "Relates chest fluid location to difficulty breathing, cough and swelling of the lower limbs."
+      },
+      {
+        "page": 114,
+        "text": "Closes the authors’ hydrothorax regimen and sets apart anasarca as generalized fluid in tissue rather than a single body cavity."
+      },
+      {
+        "page": 115,
+        "text": "Describes pitting on pressure in anasarca, briefly lists other forms of dropsy, and introduces an account of seizures."
+      },
+      {
+        "page": 116,
+        "text": "Records the authors’ blood-pressure-like theory of epilepsy in their own framework and distinguishes apoplexy as another term."
+      },
+      {
+        "page": 117,
+        "text": "Continues apoplexy, then describes the historically labeled states syncope and hysterics."
+      },
+      {
+        "page": 118,
+        "text": "Finishes the historical hysterics rubric and defines paralysis by affected sensation and motion."
+      },
+      {
+        "page": 119,
+        "text": "Describes the involuntary gestures of St. Vitus’ dance and introduces cholera morbus as a historical syndrome."
+      },
+      {
+        "page": 120,
+        "text": "Moves from cholera morbus to water brash and dyspepsia; distinguishes water brash by sour or liquid eructation."
+      },
+      {
+        "page": 121,
+        "text": "Organizes dyspepsia into immediate and remote causes and lists nausea, upper abdominal pain, heartburn and appetite changes."
+      },
+      {
+        "page": 122,
+        "text": "Distinguishes a general convulsions subsection from earlier epilepsy and groups possible sources of fits using period concepts."
+      }
+    ],
+    "threads": [
+      {
+        "page": 109,
+        "topic": "gardner-dropsy",
+        "label": "Dropsy was not one site of swelling",
+        "text": "The book separates fluid described within the head, abdomen or chest from anasarca in the tissues. The latter entry specifically mentions an impression remaining after finger pressure."
+      },
+      {
+        "page": 120,
+        "topic": "gardner-water-brash",
+        "label": "Water brash in the 1836 manual",
+        "text": "Described as a recurrent sensation of constriction followed by bringing up a watery or sour liquid, and printed immediately before the dyspepsia subsection."
+      },
+      {
+        "page": 120,
+        "topic": "gardner-dyspepsia",
+        "label": "Why the authors divided dyspepsia into immediate and remote causes",
+        "text": "The manual attributes the symptoms to several possibilities, including altered gastric fluid or weak stomach action, then lists more distant contributors such as diet, inactivity and trouble with other organs. The reported signs include upper abdominal pain, nausea and heartburn."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-ailments",
+    "book": "gardner-aylworth-1836",
+    "title": "Part IV · Digestive, urinary, skin and other complaints",
+    "first": 123,
+    "last": 139,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 123,
+        "text": "Closes convulsions and introduces ‘canker’ as a much broader historical explanatory category than its modern colloquial namesake."
+      },
+      {
+        "page": 124,
+        "text": "Moves through vomiting and into dysentery, distinguishing tenesmus and bloody or mucous evacuation."
+      },
+      {
+        "page": 125,
+        "text": "Records a historical corrosive-acid theory of dysentery and describes the features of what the authors term bilious colic."
+      },
+      {
+        "page": 126,
+        "text": "Distinguishes vomiting blood from bleeding at the nose and includes a historical account of possible sources of stomach bleeding."
+      },
+      {
+        "page": 127,
+        "text": "Continues nosebleed and describes thirst, wasting and excessive urination under a single period heading; starts jaundice."
+      },
+      {
+        "page": 128,
+        "text": "Links jaundice to the movement of bile in the authors’ account and lists clues they historically attributed to worms."
+      },
+      {
+        "page": 129,
+        "text": "Moves from fever-associated headache to burns and freezing injuries; distinguishes different causes the authors assigned to headache."
+      },
+      {
+        "page": 130,
+        "text": "Distinguishes fine urinary ‘gravel’ from a larger stone and notes that the authors contrasted medical and surgical options."
+      },
+      {
+        "page": 131,
+        "text": "Continues the urinary-stone discussion, then separates itch and toothache into short entries."
+      },
+      {
+        "page": 132,
+        "text": "Ascribes hydrophobia to specific contagion and describes swallowing spasms; closes by introducing cancer terminology."
+      },
+      {
+        "page": 133,
+        "text": "Distinguishes an initially hard ‘scirrhous’ mass from the authors’ description of an ulcerated cancer."
+      },
+      {
+        "page": 134,
+        "text": "Introduces scrofula through slowly enlarging lumps, changes in appearance, and scars; groups several forms under the heading."
+      },
+      {
+        "page": 135,
+        "text": "Closes scrofula and starts fever-sores, an umbrella heading for swellings or ulcers of different appearances."
+      },
+      {
+        "page": 136,
+        "text": "Concludes the fever-sores discussion and introduces the historical category ‘white swelling’ with local pain and enlargement."
+      },
+      {
+        "page": 137,
+        "text": "Starts with white swelling, then distinguishes piles from the adjacent historical category ‘canker of the rectum.’"
+      },
+      {
+        "page": 138,
+        "text": "Describes salt rheum and tetter by itching, burning and the spread of skin changes; starts erysipelas."
+      },
+      {
+        "page": 139,
+        "text": "Continues erysipelas by spreading redness and swelling and closes disease prose with inflamed eyes."
+      }
+    ],
+    "threads": [
+      {
+        "page": 134,
+        "topic": "gardner-scrofula",
+        "label": "Scrofula in the household manual",
+        "text": "The authors describe persistent hard lumps that can break down and leave scars. Their heading includes several forms and is broader than a straightforward single modern diagnosis."
+      }
+    ]
+  },
+  {
+    "id": "gardner-aylworth-1836-index",
+    "book": "gardner-aylworth-1836",
+    "title": "The original printed index",
+    "first": 140,
+    "last": 145,
+    "method": "Reviewed the digitized edition's page text in order. Numbered formula notes describe organization and intended historical context, not dosing or operational procedures.",
+    "pages": [
+      {
+        "page": 140,
+        "text": "Printed index, first leaf: pairs anatomical, botanical, disease and formulary subjects with printed page numbers."
+      },
+      {
+        "page": 141,
+        "text": "Index continues, placing grouped fever and anatomy terms next to medicinal vegetable names for lookup."
+      },
+      {
+        "page": 142,
+        "text": "Index includes gravel, gout, inflammation and lung/kidney locations alongside numbered-formulary subject terms."
+      },
+      {
+        "page": 143,
+        "text": "Index continues with ointment groupings and entries including pores and palsy."
+      },
+      {
+        "page": 144,
+        "text": "Index includes stomach-in-fever and historical classes of remedies alongside names of plants and preparations."
+      },
+      {
+        "page": 145,
+        "text": "Last printed index leaf, brief W entries, including witch hazel, water brash, whipsiwog and whooping cough."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gardner-aylworth-1836-rear-binding",
+    "title": "Rear end leaves and binding",
+    "book": "gardner-aylworth-1836",
+    "first": 146,
+    "last": 148,
+    "pages": [
+      {
+        "page": 146,
+        "text": "Blank rear end leaf."
+      },
+      {
+        "page": 147,
+        "text": "Rear leaf with manuscript markings and a library shelfmark, not printed authorial text."
+      },
+      {
+        "page": 148,
+        "text": "Exterior back leather cover."
+      }
+    ],
+    "threads": [],
+    "method": "Checked directly against the original library scan."
+  },
+  {
+    "id": "helme-1852-read-1",
+    "title": "Title and preface",
+    "book": "helme-1852",
+    "first": 7,
+    "last": 9,
+    "method": "Full readable body reviewed in digital-leaf order from the hosted transcription. Dose and procedure details are not copied. Leaves 2–6, 107–110, and 112 have no OCR; 1, 10, and 111 have no usable OCR text and were not counted as read.",
+    "pages": [
+      {
+        "page": 7,
+        "text": "Title leaf identifies W. C. Helme, Cleveland printer Smead and Cowles, and the combined human and animal remit; imprint appears as 1852."
+      },
+      {
+        "page": 8,
+        "text": "Copyright leaf prints 1853, distinct from the title imprint."
+      },
+      {
+        "page": 9,
+        "text": "Helme argues that Latin vocabulary mystified medicine and made native herbs expensive. The preface promises an accessible household guide containing both mineral and botanical practices."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "helme-1852-read-2",
+    "title": "Farriery: horses, cattle, sheep, and swine",
+    "book": "helme-1852",
+    "first": 11,
+    "last": 38,
+    "method": "Full readable body reviewed in digital-leaf order from the hosted transcription. Dose and procedure details are not copied. Leaves 2–6, 107–110, and 112 have no OCR; 1, 10, and 111 have no usable OCR text and were not counted as read.",
+    "pages": [
+      {
+        "page": 11,
+        "text": "Opens farriery with livestock wounds and bleeding; distinguishes severed vessels from deep cuts and criticizes irritating washes on fresh wounds."
+      },
+      {
+        "page": 12,
+        "text": "Sores and bruises; the green wound ointment illustrates use of verdigris; observable changes in discharge and appearance guide the narrative."
+      },
+      {
+        "page": 13,
+        "text": "Continues judging wounds by their edges, then describes stable air, quiet, feeding, abscesses, and warts."
+      },
+      {
+        "page": 14,
+        "text": "Catalogues staggers, loss of appetite, inflamed bladder and spavin; begins bots with hoof-stamping, abdominal kicking and groaning."
+      },
+      {
+        "page": 15,
+        "text": "Continues bots; distinguishes severe and more internal bowel inflammation, and introduces canker and capped hocks."
+      },
+      {
+        "page": 16,
+        "text": "Finishes capped hocks, then covers colds, convulsions, cough, corns, cracked heels and gripes. Equine convulsions are described by posture and breathing."
+      },
+      {
+        "page": 17,
+        "text": "Finishes gripes; describes pale involuntary urine as equine diabetes, farcy as contagious with ulcerating knots and a connection to glanders, and contracted hoof in foundered feet."
+      },
+      {
+        "page": 18,
+        "text": "Lampas is a swelling along the front upper palate; the page also treats laxity, lung inflammation, mallenders and poll evil."
+      },
+      {
+        "page": 19,
+        "text": "Covers mange, molten grease, ringbone, quittor, sand-crack, sitfasts and sallenders. Distinguishes superficial horn cracks from deeper injury."
+      },
+      {
+        "page": 20,
+        "text": "Strains, strangury, strangles, thrush and vives; locates strangles between jaw and tongue root, and describes vives as swelling along the parotid area."
+      },
+      {
+        "page": 21,
+        "text": "Locates windgalls near the fetlock and warns puncturing them can cause lasting lameness. Links fullness of blood to rich feed and reduced exercise after stabling."
+      },
+      {
+        "page": 22,
+        "text": "Concludes preparations for physicking and catalogs horse purge balls, overpurging remedies, cough drink and fever balls."
+      },
+      {
+        "page": 23,
+        "text": "Catalogues preparations for inflammatory fever, jaundice, broken wind, worms, surfeit and mange; some formulations contain calomel and antimony."
+      },
+      {
+        "page": 24,
+        "text": "Covers unusually profuse urination, staggers and worm drinks, followed by a restorative drink and another lung-inflammation formula."
+      },
+      {
+        "page": 25,
+        "text": "Finishes lung inflammation, then describes historical preparations for colic, sprains, mouth canker and ringbone."
+      },
+      {
+        "page": 26,
+        "text": "Continues ringbone and records purported glanders and bots remedies. Attributes poll evil to blows or halter pressure, and galls to saddle or harness chafing."
+      },
+      {
+        "page": 27,
+        "text": "Repeats windgall remedies; cattle chapter begins with lost cud attributed to an obstructed rumen and jaundice identified by yellow eyes and mouth."
+      },
+      {
+        "page": 28,
+        "text": "Finishes cattle jaundice then describes hoof ail with interdigital cracks, warts as superficial horny growths, and itchy contagious mange."
+      },
+      {
+        "page": 29,
+        "text": "Continues cattle mange. Explains horn distemper through period nutritional and circulatory reasoning, and udder ill through an obsolete digestive theory."
+      },
+      {
+        "page": 30,
+        "text": "Cattle entries cover sore teats, lice, dry murrain, red water and swelling attributed to green feed; shows the use of assertive remedy marketing."
+      },
+      {
+        "page": 31,
+        "text": "Sheep scab includes separation of an affected animal from its flock. Pinning describes adherent excrement in newborn lambs; scouring discusses shelter and a shortage of ewe milk."
+      },
+      {
+        "page": 32,
+        "text": "Finishes lamb scouring; covers ticks, damp-ground colds, contagious foot rot also attributed to poor feed, hoose and observed signs of plant poisoning."
+      },
+      {
+        "page": 33,
+        "text": "Swine entries set out murrain or leprosy, rising of the lights, mange, and lung illness; links rubbing and pustular scabbing to dirty sties."
+      },
+      {
+        "page": 34,
+        "text": "Finishes swine lung disease and foreleg issues, then starts the horse dispensatory with alteratives and tonic alteratives."
+      },
+      {
+        "page": 35,
+        "text": "Horse dispensatory lists scouring drinks, heel washes, powders for cracks, and pastes for thrush, foot rot and grease."
+      },
+      {
+        "page": 36,
+        "text": "Completes a grease wash; groups blisters, clysters, cough medicines, a urine drink and external sprain preparations."
+      },
+      {
+        "page": 37,
+        "text": "Groups eyewaters, fever drink, hoof liquid, purges, poll-evil mixture, foot stoppings and proud-flesh wash. Notes relative strengths and adjustment across species."
+      },
+      {
+        "page": 38,
+        "text": "Additional receipts for yellow water, bots, heaves and black tongue conclude the veterinary section."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "helme-1852-read-3",
+    "title": "Family physician: causes, symptoms, and rival schools",
+    "book": "helme-1852",
+    "first": 39,
+    "last": 71,
+    "method": "Full readable body reviewed in digital-leaf order from the hosted transcription. Dose and procedure details are not copied. Leaves 2–6, 107–110, and 112 have no OCR; 1, 10, and 111 have no usable OCR text and were not counted as read.",
+    "pages": [
+      {
+        "page": 39,
+        "text": "Frames fever as obstruction, especially of perspiration, and sorts drugs by effects. Describes fever and ague as alternating chills and heat; attributes it to marsh effluvia and impure water."
+      },
+      {
+        "page": 40,
+        "text": "Gives competing orthodox and botanical approaches to ague. Introduces remittent fever with head/back pain, yellow skin, delirium and coffee-ground-like vomiting; carries forward the previous explanation."
+      },
+      {
+        "page": 41,
+        "text": "Continues the competing fever approaches, including historical mercury-induced salivation. Introduces low nervous fever, contrasting it with putrid fever and offering period debility explanations."
+      },
+      {
+        "page": 42,
+        "text": "Finishes low nervous fever; calls hectic fever a symptom of underlying illness such as consumption. Jaundice includes yellow eyes, clay-colored stool, dark urine and reasoning about obstructed bile ducts."
+      },
+      {
+        "page": 43,
+        "text": "Finishes both approaches to jaundice. Introduces colic with pain near the navel, constipation and vomiting; distinguishes it from bowel inflammation by how pressure affects pain."
+      },
+      {
+        "page": 44,
+        "text": "Finishes colic, describes cholera morbus as acute vomiting and purging with thirst and cold sweat, and starts the account of consumption."
+      },
+      {
+        "page": 45,
+        "text": "Describes advanced consumption with wasting, night sweats and altered sputum; orthodox passage concedes palliation, while the botanical passage expresses conditional optimism. Begins chronic rheumatism."
+      },
+      {
+        "page": 46,
+        "text": "Finishes chronic rheumatism, then records dropsy through persistent finger indentation, low urine, thirst and shortness of breath."
+      },
+      {
+        "page": 47,
+        "text": "Classifies measles and mumps among contagions. Traces measles from cough and nasal discharge to facial then general rash, and mumps from fever to swelling under the jaws."
+      },
+      {
+        "page": 48,
+        "text": "Finishes putrid sore throat based on throat and rash findings and distinguishes it from measles by absent cough and sneezing; begins whooping cough."
+      },
+      {
+        "page": 49,
+        "text": "Completes whooping cough and records the eruption, pustules, swelling and secondary fever of smallpox; lists itching eruptions between fingers and at wrists."
+      },
+      {
+        "page": 50,
+        "text": "Lists dyspepsia symptoms after meals and attributes the condition to eating/drinking habits, inactivity and diseased liver; introduces fluor albus and period explanations."
+      },
+      {
+        "page": 51,
+        "text": "Continues fluor albus and introduces hysterics, a broad period label covering cold extremities, breathlessness, palpitation, throat sensations and variable emotional and convulsive features."
+      },
+      {
+        "page": 52,
+        "text": "Finishes hysterics. Distinguishes palpitations attributed to heart disease from those attributed to general debility; adds hypochondria and flatulency."
+      },
+      {
+        "page": 53,
+        "text": "Groups ringworm, due worm, scald head and itch. Attributes transmission of scald head to shared hats, combs or sleeping arrangements."
+      },
+      {
+        "page": 54,
+        "text": "Describes salt rheum as fluid-discharging blotches, commonly on the hands. Divides erysipelas into skin-limited and systemic illness and describes escalating signs."
+      },
+      {
+        "page": 55,
+        "text": "Continues competing erysipelas approaches, then records swollen, painful and sometimes shifting joints in inflammatory rheumatism."
+      },
+      {
+        "page": 56,
+        "text": "Covers burns, scalds and boils, then distinguishes three whitlow locations by depth, from nail-area to tendon sheath."
+      },
+      {
+        "page": 57,
+        "text": "Groups cuts and nosebleeds under hemorrhages and describes bloody flux with frequent small stools, bleeding, cramping, persistent urge and vomiting."
+      },
+      {
+        "page": 58,
+        "text": "Finishes dysentery treatment accounts; gives historical explanations of heavy menstrual bleeding, including pregnancy loss and exertion, and describes frothy blood brought up by coughing."
+      },
+      {
+        "page": 59,
+        "text": "Continues lung bleeding, distinguishes external/internal and blind/bleeding piles, then lists early influenza symptoms."
+      },
+      {
+        "page": 60,
+        "text": "Describes pleuritic side pain and discomfort lying on the affected side. The liver-inflammation entry emphasizes right-sided tenderness, shoulder pain and sallow complexion."
+      },
+      {
+        "page": 61,
+        "text": "Describes episodic asthma with wheeze worsened by exertion or in bed, and sudden pediatric croup with breathing difficulty and a shrill cough."
+      },
+      {
+        "page": 62,
+        "text": "Records fit descriptions, including post-convulsion sleep, and stomach cramps. Begins locked jaw with neck stiffness, difficulty swallowing and preceding penetrating injury."
+      },
+      {
+        "page": 63,
+        "text": "Finishes locked jaw with competing historical schools; describes malignant tumors by surface and pain, then starts the scrofula account."
+      },
+      {
+        "page": 64,
+        "text": "Continues scrofula from neck gland swelling to severe joint and bone damage; briefly cross-refers wens to cancer and introduces the period description of gonorrhea."
+      },
+      {
+        "page": 65,
+        "text": "Finishes gonorrhea and distinguishes chordee as painful erection and gleet as a persistent thin discharge; adds period explanations for seminal weakness."
+      },
+      {
+        "page": 66,
+        "text": "Traces the textbook progression of syphilis from genital lesions to systemic changes, differentiates headache as a symptom with several possible causes, and notes sprains."
+      },
+      {
+        "page": 67,
+        "text": "Describes drowsiness and slow breathing after concussion; includes a historical bloodletting section and begins the differentiation of intestinal worms."
+      },
+      {
+        "page": 68,
+        "text": "Distinguishes round, thread and tape worms by location and appearance. Opens gravel with flank or loin pain, painful scant urine, and sometimes blood."
+      },
+      {
+        "page": 69,
+        "text": "Finishes gravel, then describes diabetes by frequent high-volume urine, hunger, weakness and wasting. The infant chapter opens with yellow gum and vomiting."
+      },
+      {
+        "page": 70,
+        "text": "Continues vomiting in infancy and discusses hiccups, griping, nettle-rash and rectal prolapse. Attributes prolapse to crying, straining or diarrhea in the period account."
+      },
+      {
+        "page": 71,
+        "text": "Explains the pulse as an arterial beat after heart contraction, notes age variation, and describes qualitative pulse labels; contrasts arterial and venous flow."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "helme-1852-read-4",
+    "title": "Family dispensatory and household remedies",
+    "book": "helme-1852",
+    "first": 72,
+    "last": 96,
+    "method": "Full readable body reviewed in digital-leaf order from the hosted transcription. Dose and procedure details are not copied. Leaves 2–6, 107–110, and 112 have no OCR; 1, 10, and 111 have no usable OCR text and were not counted as read.",
+    "pages": [
+      {
+        "page": 72,
+        "text": "Classifies pills by purpose and composition: laxative, aloes-and-fetida, purging, colic, aperient, tonic-astringent and compound colocynth."
+      },
+      {
+        "page": 73,
+        "text": "Continues colocynth; catalogs compound aloetic, assafoetida and rhubarb pills, Plummer’s pills and expectorants. Plummer’s includes mercury and antimony."
+      },
+      {
+        "page": 74,
+        "text": "Continues expectorants; lists tar, sudorific, bilious, blue, emetic and diuretic pills. Blue pills use quicksilver despite their innocuous name."
+      },
+      {
+        "page": 75,
+        "text": "Continues expectorants, introduces vegetable emetics and bilious pills, and lists anti-venereal and sovereign anti-fever formulas. The anti-venereal pills combine botanical ingredients with calomel."
+      },
+      {
+        "page": 76,
+        "text": "Groups powders: Dover’s, aloetic with iron, aromatic, astringent, cathartic, stimulating cathartic and two cough preparations."
+      },
+      {
+        "page": 77,
+        "text": "Finishes cough powders; adds nerve, colic, emetic, expectorant, sudorific, anodyne sudorific and steel powders."
+      },
+      {
+        "page": 78,
+        "text": "Syrups range from simple, ginger and fruit syrups to two sarsaparilla preparations; begins rhubarb syrup."
+      },
+      {
+        "page": 79,
+        "text": "Completes rhubarb; sets out tonic, detergent and tar syrups. Starts bark and guaiac tinctures; describes detergent as a supposed blood purifier, not a cleaning product."
+      },
+      {
+        "page": 80,
+        "text": "Finishes tincture of guaiac and adds cayenne, senna, rhubarb, compound rhubarb, laudanum and antispasmodic tinctures. Identifies laudanum with opium."
+      },
+      {
+        "page": 81,
+        "text": "Concludes antispasmodic tincture; begins asthma and dropsy tinctures and the section on rheumatic and carminative drops. Pipsissewa is equated with prince’s pine."
+      },
+      {
+        "page": 82,
+        "text": "Finishes carminative drops, records Helme’s personal cholera claim without supplying trial evidence, and lists the first three cough-drop formulations."
+      },
+      {
+        "page": 83,
+        "text": "Finishes cough drops; lists two anti-dysenteric mixtures and aperient and astringent mixtures."
+      },
+      {
+        "page": 84,
+        "text": "Lists jaundice, female, ague and India Cholagogue bitters and starts ointments with simple and golden; the latter contains mercury."
+      },
+      {
+        "page": 85,
+        "text": "Finishes golden ointment; lists yellow basilicon, pile, itch, sovereign itch, due worm and nerve ointments. Shows overlap in household and farrier names."
+      },
+      {
+        "page": 86,
+        "text": "Gives sovereign salt-rheum and rupture ointments and common, green, Foot’s, yellow and Indian ulcer salves."
+      },
+      {
+        "page": 87,
+        "text": "Finishes Indian ulcer salve, then groups anodyne, Burgundy pitch, adhesive and anodyne sanative plasters. The latter includes lead and laudanum."
+      },
+      {
+        "page": 88,
+        "text": "Concludes the sanative plaster, then lists strengthening, leaden, adhesive, tonic absorbent and Hebrew Excelsior plasters."
+      },
+      {
+        "page": 89,
+        "text": "Groups volatile, camphorated, lime-oil and sedative liniments, plus opodeldoc, and begins ulcer lotions."
+      },
+      {
+        "page": 90,
+        "text": "Finishes lotions; lists Godfrey’s opium-containing cordial for children, a gout cordial and vermifuges headed by male fern and wormseed."
+      },
+      {
+        "page": 91,
+        "text": "Continues worm lozenges and tapeworm preparations, including turpentine. Other named worm agents include black alder, blue flag, mandrake and tansy."
+      },
+      {
+        "page": 92,
+        "text": "Lists balsams of honey and wild cherry and named patent-style balsams; opens cataplasms with linseed-meal poultice."
+      },
+      {
+        "page": 93,
+        "text": "Continues poultices (bread, yeast, carrot and sorrel) and begins the ordered list of eyewaters, some containing lead."
+      },
+      {
+        "page": 94,
+        "text": "Completes eyewaters and introduces lime and tar waters, followed by astringent, anodyne and stimulating clysters."
+      },
+      {
+        "page": 95,
+        "text": "Continues clysters; records historical urethral and vaginal injections, then introduces Elixir Proprietatis, Picra and Cook’s sticking salve."
+      },
+      {
+        "page": 96,
+        "text": "Finishes Cook’s salve; lists toothache nostrums including snuff and chloroform, plus imperial drops, composition powder and corn preparations."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "helme-1852-read-5",
+    "title": "Botanical glossary, poison chapter, dictionary and indexes",
+    "book": "helme-1852",
+    "first": 97,
+    "last": 106,
+    "method": "Full readable body reviewed in digital-leaf order from the hosted transcription. Dose and procedure details are not copied. Leaves 2–6, 107–110, and 112 have no OCR; 1, 10, and 111 have no usable OCR text and were not counted as read.",
+    "pages": [
+      {
+        "page": 97,
+        "text": "Alphabetic botanical properties through caraway. Distinguishes burdock root as detergent from seeds as sudorific and equates boneset and thoroughwort."
+      },
+      {
+        "page": 98,
+        "text": "Second botanical glossary leaf classifies cranesbill, flaxseed, dandelion, elder, goldenseal, cleavers, hemlock, Indian hemp, Indian physic, lady’s slipper and lobelia, among others."
+      },
+      {
+        "page": 99,
+        "text": "Third botanical glossary leaf covers motherwort through spotted alder; identifies pipsissewa, pleurisy root, slippery elm and Seneca snakeroot by their period drug classes."
+      },
+      {
+        "page": 100,
+        "text": "Ends the botanical list with tobacco through wormwood; begins the historical poisons list with alkalis, ammonia, alcohol and acids."
+      },
+      {
+        "page": 101,
+        "text": "Continues poisons alphabetically, including arsenic, lead, mercury compounds, nitrate of silver, opium, oxalic acid, nicotine and snakebite; lists the risk of confusing oxalic acid with Epsom salts."
+      },
+      {
+        "page": 102,
+        "text": "Completes the obsolete poisons discussion, then begins a dictionary from absorbents through corroborants; defines anodyne, cataplasm and carminative."
+      },
+      {
+        "page": 103,
+        "text": "Completes the dictionary from demulcent through vermifuge, including the period senses of fungus, phlogistic, styptic and sudorific."
+      },
+      {
+        "page": 104,
+        "text": "First index leaf covers farriery and begins the human companion index; note printed original page numbers and two-column OCR interleaving."
+      },
+      {
+        "page": 105,
+        "text": "Continues the Family Medical Companion alphabetical index, including diseases and dispensatory formulas; OCR interleaves its two columns."
+      },
+      {
+        "page": 106,
+        "text": "Finishes the alphabetical index through yeast poultice; some page numerals are mangled in OCR."
+      }
+    ],
+    "threads": []
+  },
+  {
     "id": "king-1858-opening-facsimile",
     "book": "king-1858",
     "title": "Opening leaves checked against the original scan",
@@ -5343,6 +6599,100 @@
     ]
   },
   {
+    "id": "mcgregor-robertson-1890-053-068",
+    "book": "mcgregor-robertson-1890",
+    "title": "The skeleton in motion and disorders of bones and joints",
+    "first": 53,
+    "last": 68,
+    "method": "Editorial body review of archive OCR; anatomy, historical cause accounts, and nonprocedural care indexed separately. Figure labels read where present; not facsimile-proofread.",
+    "pages": [
+      {
+        "page": 53,
+        "text": "Distinguishes cranial from facial bones and identifies the foramen magnum, mastoid, ethmoid, facial arches, and jaw in relation to surrounding landmarks."
+      },
+      {
+        "page": 54,
+        "text": "Surveys the spinal regions and curves. Uses a vertebral figure to distinguish bodies, projections, and the opening that contributes to the vertebral canal."
+      },
+      {
+        "page": 55,
+        "text": "Contrasts nodding at the atlas and skull with turning about the axis. Classifies the ribs by their attachments and introduces the shoulder girdle."
+      },
+      {
+        "page": 56,
+        "text": "Pairs radius and ulna with forearm rotation, lays out the two rows of wrist bones and the digit bones, and introduces the pelvic socket or acetabulum."
+      },
+      {
+        "page": 57,
+        "text": "Identifies the lower-limb bones and ankle prominences; describes the foot as an arch with the astragalus as its keystone, then begins joint structure."
+      },
+      {
+        "page": 58,
+        "text": "Contrasts hyaline cartilage with fibrous and elastic varieties. Lists articular cartilage, synovial lining, and ligaments; distinguishes sutures and vertebral cushions from ball-and-socket, hinge, pivot and gliding joints."
+      },
+      {
+        "page": 59,
+        "text": "Names angular motion, coaptation, circumduction and rotation before dividing bone inflammation into ostitis, periostitis and osteomyelitis. Describes initial porosity and possible subsequent thickening."
+      },
+      {
+        "page": 60,
+        "text": "Separates caries, the gradual disintegration of bone, from necrosis and the detached dead fragment called a sequestrum. Fixed pain figures in the account of localized abscess."
+      },
+      {
+        "page": 61,
+        "text": "Explains how lifted periosteum could interrupt bone nourishment. Contrasts surface growths with inflammation of inner bone structures and introduces posterior spinal curvature caused by vertebral breakdown."
+      },
+      {
+        "page": 62,
+        "text": "Links posterior curvature to vertebral destruction; traces historical lumbar and psoas abscess descriptions and identifies stiff gait and effects on the cord. Introduces period aims of support, rest and nourishment."
+      },
+      {
+        "page": 63,
+        "text": "Figures 26–27 record historical support apparatus for the spine. The author discusses supporting general health and transitions from posterior to lateral curvature."
+      },
+      {
+        "page": 64,
+        "text": "Describes shoulder, shoulder-blade and hip asymmetry in lateral curvature, attaching period explanations involving posture, muscles and uneven leg length. Rickets is attributed to poor bone mineralization along with inherited and environmental explanations of the period."
+      },
+      {
+        "page": 65,
+        "text": "Continues early and later signs of rickets, including delayed closure of the soft spot and teething, and records a mix of nutritional care and orthopedic support. Distinguishes adult bone softening and reviews benign and malignant bone growths."
+      },
+      {
+        "page": 66,
+        "text": "Explains synovial fluid accumulation, joint contour change and fluctuation, contrasting mild stiffness with severe pain, fever, and destructive disease. Lists historical local and systemic causes."
+      },
+      {
+        "page": 67,
+        "text": "Distinguishes restricted motion from tissue bands and permanent fixation; describes chronic rheumatic inflammation with cartilage loss, polished bone, new projections, creaking and painful stairs."
+      },
+      {
+        "page": 68,
+        "text": "Emphasizes early limp, protective positioning, wasting and referred knee pain in childhood hip-joint disease; catalogs historical support and describes a separate period label for painful joints without local signs."
+      }
+    ],
+    "threads": [
+      {
+        "page": 58,
+        "topic": "mr1890-atlas-axis",
+        "label": "Joint structure and movement",
+        "text": "Connects materials and architecture to the motion of the skull, spine, shoulder, wrist and other joints."
+      },
+      {
+        "page": 64,
+        "topic": "mr1890-rickets",
+        "label": "Bone growth and mineralization",
+        "text": "Distinguishes observed childhood deformation from the author’s causal explanations and period care."
+      },
+      {
+        "page": 68,
+        "topic": "mr1890-hip-joint-disease",
+        "label": "Pain away from its joint of origin",
+        "text": "Shows why the author said to consider a hip source in the history of a child with knee pain."
+      }
+    ]
+  },
+  {
     "id": "robertson-1890-bowel-obstruction-indigestion",
     "book": "mcgregor-robertson-1890",
     "title": "Bowel obstruction, parasites, and what indigestion does not tell you",
@@ -5481,6 +6831,428 @@
         "topic": "bowel-custom-robertson",
         "label": "Constipation and the question of what is customary",
         "text": "McGregor-Robertson asks what is usual for the person and rejects imposing a daily rule by medicine on every reader. He distinguishes altered habit from several possible underlying processes."
+      }
+    ]
+  },
+  {
+    "id": "robertson-1890-cholera-liver-glands",
+    "title": "Dysentery, epidemic cholera, liver disease and the lymphatic glands",
+    "book": "mcgregor-robertson-1890",
+    "first": 221,
+    "last": 248,
+    "method": "Reviewed the historical transcription and its readable figure captions. A digital position without text is noted separately where applicable.",
+    "pages": [
+      {
+        "page": 221,
+        "text": "Closes diarrhea with historical treatment and opens dysentery as inflammation predominantly of the lower large bowel."
+      },
+      {
+        "page": 222,
+        "text": "Describes ulceration, persistent straining, and varied signs of dysentery; opens cholera as an infectious disease distinct from it."
+      },
+      {
+        "page": 223,
+        "text": "Traces epidemic reports from the Ganges region to Britain and Quebec; discusses human travel and the early bacteriological investigations."
+      },
+      {
+        "page": 224,
+        "text": "Uses a sewage-contaminated well to explain waterborne spread and describes stages and varying severity."
+      },
+      {
+        "page": 225,
+        "text": "Continues collapse signs and records historical care and public measures after suspected exposure."
+      },
+      {
+        "page": 226,
+        "text": "Finishes historical disinfection and introduces the peritoneum; describes pain, swelling, and abdominal inflammation."
+      },
+      {
+        "page": 227,
+        "text": "Distinguishes abdominal fluid from peritoneal inflammation and opens the account of hernia."
+      },
+      {
+        "page": 228,
+        "text": "Describes several anatomical sites of hernia, distinguishing urgency if bowel becomes trapped; opens anal fissure."
+      },
+      {
+        "page": 229,
+        "text": "Describes fissure pain and separates piles and other sources of rectal bleeding."
+      },
+      {
+        "page": 230,
+        "text": "Discusses anal fistula, abscess, and obstruction of the rectum in separate accounts."
+      },
+      {
+        "page": 231,
+        "text": "Closes rectal conditions and opens hepatic congestion, distinguishing causes that impede blood leaving the liver."
+      },
+      {
+        "page": 232,
+        "text": "Discusses inflammation of the liver and gradual changes associated with chronic disease."
+      },
+      {
+        "page": 233,
+        "text": "Relates chronic liver disease to abdominal fluid and bowel bleeding; explains why swelling of bile ducts impedes bile flow."
+      },
+      {
+        "page": 234,
+        "text": "Questions applying biliousness to unrelated symptoms and distinguishes it from actual jaundice."
+      },
+      {
+        "page": 235,
+        "text": "Discusses gallstone pain and obstruction, then introduces fatty changes in the liver."
+      },
+      {
+        "page": 236,
+        "text": "Closes fatty liver and introduces the glands, noting how lacteals transport absorbed material."
+      },
+      {
+        "page": 237,
+        "text": "Discusses absorption and shows vessels and nodes in the bowel mesentery."
+      },
+      {
+        "page": 238,
+        "text": "Describes the thoracic duct and the relationship of its vessels to large veins in Figure 109."
+      },
+      {
+        "page": 239,
+        "text": "Describes tissue fluid and lymph and uses the swelling of a nearby gland as an example of lymphatic drainage."
+      },
+      {
+        "page": 240,
+        "text": "Continues lymph and opens blood glands; Figure 110 shows splenic structures around artery branches."
+      },
+      {
+        "page": 241,
+        "text": "Discusses blood flow through spleen pulp and describes other glands, including the pituitary."
+      },
+      {
+        "page": 242,
+        "text": "Opens diseases of lymphatics; relates red lines in the skin and inflamed nodes to a process extending from an injured area."
+      },
+      {
+        "page": 243,
+        "text": "Distinguishes acute and chronic node enlargement and emphasizes looking for the source rather than treating the swollen region alone."
+      },
+      {
+        "page": 244,
+        "text": "Figures 111–113 map node groups and drainage in the head, neck, arm and groin."
+      },
+      {
+        "page": 245,
+        "text": "Continues inflamed-node care and distinguishes malignant or structural enlargement from reactive swelling."
+      },
+      {
+        "page": 246,
+        "text": "Discusses cancer spreading through lymph channels and introduces thyroid enlargement or goitre."
+      },
+      {
+        "page": 247,
+        "text": "Continues goitre, including old local water theories and period treatment; describes associated developmental impairment in historical terms."
+      },
+      {
+        "page": 248,
+        "text": "Finishes the account with historical care and opens Addison’s disease, relating it to the adrenal capsules; transitions to blood."
+      }
+    ],
+    "threads": [
+      {
+        "page": 223,
+        "topic": "cholera-water-koch-robertson",
+        "label": "A contaminated well and the cholera investigations",
+        "text": "The book links cholera outbreaks to human travel and explains how sewage can contaminate a drinking well. It distinguishes this mechanism from appearances or taste and reports early bacteriological investigations as they were understood in 1890."
+      },
+      {
+        "page": 234,
+        "topic": "biliousness-jaundice-robertson",
+        "label": "Why ‘biliousness’ was not the same as jaundice",
+        "text": "McGregor-Robertson contrasts a loose household label with observable yellowing and explains how inflamed or obstructed ducts may interfere with bile flow."
+      },
+      {
+        "page": 237,
+        "topic": "mesentery-lymphatics-robertson",
+        "label": "Lacteals, lymph nodes, and the thoracic duct",
+        "text": "Figures 107–109 trace absorption from vessels near the bowel and the route back to large veins. The author includes what lymphatic glands do along the route."
+      },
+      {
+        "page": 243,
+        "topic": "swollen-lymph-node-source-robertson",
+        "label": "Why a swollen node might point elsewhere",
+        "text": "The book distinguishes swelling caused in the gland from a problem carried there from a nearby area. Figures 111–113 map nodes in the head and neck, arm, and groin."
+      },
+      {
+        "page": 248,
+        "topic": "addison-adrenal-robertson",
+        "label": "Addison’s disease and the adrenal capsules",
+        "text": "The account connects severe weakness and sometimes darkened skin with disease of the structures above the kidneys, while acknowledging that the discoloration was not seen in every case."
+      }
+    ]
+  },
+  {
+    "id": "robertson-1890-circulation-anatomy",
+    "title": "Blood, the heart, and the circulation",
+    "book": "mcgregor-robertson-1890",
+    "first": 249,
+    "last": 271,
+    "method": "Reviewed the historical transcription and its readable figure captions. A digital position without text is noted separately where applicable.",
+    "pages": [
+      {
+        "page": 249,
+        "text": "Describes microscopic blood characters and introduces the book’s figures of red and white corpuscles."
+      },
+      {
+        "page": 250,
+        "text": "Compares red and white cells, including observations on white-cell movement and connections with lymph."
+      },
+      {
+        "page": 251,
+        "text": "Distinguishes plasma and corpuscles and describes clot formation and serum."
+      },
+      {
+        "page": 252,
+        "text": "Continues classification of the constituents of blood and explains oxygen carriage."
+      },
+      {
+        "page": 253,
+        "text": "Discusses plasma constituents and relates blood supply and its quality to the rest of the body."
+      },
+      {
+        "page": 254,
+        "text": "Completes general blood functions and begins the structure and position of the heart."
+      },
+      {
+        "page": 255,
+        "text": "Figure 116 maps the heart’s position; describes its covering, the pericardium, and the neighboring diaphragm."
+      },
+      {
+        "page": 256,
+        "text": "Describes heart muscle, lining, paired atria and ventricles, and the main outgoing vessels."
+      },
+      {
+        "page": 257,
+        "text": "Describes semilunar valves and uses a crowd-and-door comparison to explain one-way flow."
+      },
+      {
+        "page": 258,
+        "text": "Follows blood through the left heart and names the large veins returning it from the body."
+      },
+      {
+        "page": 259,
+        "text": "Continues the route of blood and introduces the coordinated timing of atrial and ventricular contraction."
+      },
+      {
+        "page": 260,
+        "text": "Distinguishes the phases of the heartbeat and estimates mechanical work through a lifting analogy."
+      },
+      {
+        "page": 261,
+        "text": "Continues estimates of the heart’s work and discusses nervous control; opens blood vessels."
+      },
+      {
+        "page": 262,
+        "text": "Figures 120–121 compare capillary, arterial, and venous walls; turns to major artery branches."
+      },
+      {
+        "page": 263,
+        "text": "Explanatory key for a vascular plate uses red for arteries, blue for veins, and labels the major territories."
+      },
+      {
+        "page": 264,
+        "text": "No body text in the available transcription. This digital position follows the vascular plate; its physical status was not verified."
+      },
+      {
+        "page": 265,
+        "text": "Traces arteries of the head, neck and upper limb with numbered branches down to the palm and fingers."
+      },
+      {
+        "page": 266,
+        "text": "Continues aortic branches and illustrates lower-limb arterial routes into the foot."
+      },
+      {
+        "page": 267,
+        "text": "Describes surface and deeper veins of the head and limbs, including the saphenous systems."
+      },
+      {
+        "page": 268,
+        "text": "Follows return flow and distinguishes the larger circuit through body tissues from the circuit through the lungs."
+      },
+      {
+        "page": 269,
+        "text": "Traces portal circulation and explains the pulse and the influence of artery caliber."
+      },
+      {
+        "page": 270,
+        "text": "Explains movement through capillaries and the effect of venous valves on backward flow."
+      },
+      {
+        "page": 271,
+        "text": "Discusses muscle action in returning venous blood and the nervous control of the circulation."
+      }
+    ],
+    "threads": [
+      {
+        "page": 251,
+        "topic": "serum-plasma-clot-robertson",
+        "label": "Blood cells, plasma, clot, and serum",
+        "text": "The author distinguishes the circulating corpuscles and liquid from the clot and serum that separate when blood coagulates."
+      },
+      {
+        "page": 257,
+        "topic": "valve-one-way-robertson",
+        "label": "What a crowd at a door tells us about heart valves",
+        "text": "McGregor-Robertson compares reverse pressure in a crowd with blood closing a valve, helping the reader trace one-way movement through the heart."
+      }
+    ]
+  },
+  {
+    "id": "robertson-1890-circulation-respiration",
+    "title": "Circulatory disease and the mechanics of breathing",
+    "book": "mcgregor-robertson-1890",
+    "first": 272,
+    "last": 300,
+    "method": "Reviewed the historical transcription and its readable figure captions. A digital position without text is noted separately where applicable.",
+    "pages": [
+      {
+        "page": 272,
+        "text": "Introduces the diseases of the circulatory system and explains how blood constituents and circulation can both be affected."
+      },
+      {
+        "page": 273,
+        "text": "Describes anemia, pallor, blood loss and microscope observations; contrasts the period category of plethora."
+      },
+      {
+        "page": 274,
+        "text": "Describes white-cell blood and enlarged spleen, then opens blood poisoning and contrasts sources of contamination."
+      },
+      {
+        "page": 275,
+        "text": "Continues blood poisoning, considers wound-related signs and introduces scurvy and purpura."
+      },
+      {
+        "page": 276,
+        "text": "Discusses bleeding tendency and turns to pericarditis, including fluid between inflamed surfaces."
+      },
+      {
+        "page": 277,
+        "text": "Traces pericarditis from friction to effusion and possible adhesion; names several reported associations."
+      },
+      {
+        "page": 278,
+        "text": "Explains valve narrowing or leakage and how these effects can burden the heart and circulation."
+      },
+      {
+        "page": 279,
+        "text": "Relates valve disease to congestion, altered heart size, and changes in sounds heard over the heart."
+      },
+      {
+        "page": 280,
+        "text": "Explains differences in murmur timing, cautions that not every murmur proves valve disease, and turns to altered heart size and palpitation."
+      },
+      {
+        "page": 281,
+        "text": "Distinguishes palpitations without structural disease, introduces fainting and begins the account of angina."
+      },
+      {
+        "page": 282,
+        "text": "Closes angina and introduces blue-disease and aneurysms, explaining different ways the vessel can form a bulging sac."
+      },
+      {
+        "page": 283,
+        "text": "Names injuries and diseased vessel walls among possible aneurysm contributors and distinguishes features of external and internal cases."
+      },
+      {
+        "page": 284,
+        "text": "Finishes historical aneurysm care and differentiates a clot forming locally from an obstructing material carried in the circulation."
+      },
+      {
+        "page": 285,
+        "text": "Describes overstretched veins and then distinguishes early congestion from later inflammation."
+      },
+      {
+        "page": 286,
+        "text": "Describes fluid passing into tissues and white cells crossing vessel walls, illustrating the process with a soap-bubble comparison."
+      },
+      {
+        "page": 287,
+        "text": "Closes general inflammation and presents the respiratory section’s outline."
+      },
+      {
+        "page": 288,
+        "text": "Relates the lungs both to replenishing oxygen in blood and to removing carbon dioxide."
+      },
+      {
+        "page": 289,
+        "text": "Traces air through the pharynx and larynx to the windpipe and explains the role of swallowing structures."
+      },
+      {
+        "page": 290,
+        "text": "Describes airway cartilage, elastic tissue and cilia, linking each with a different function."
+      },
+      {
+        "page": 291,
+        "text": "Describes air cells, capillaries and the two pleural layers surrounding the lungs."
+      },
+      {
+        "page": 292,
+        "text": "Explains diaphragm movement and distinguishes inspiration from expiration."
+      },
+      {
+        "page": 293,
+        "text": "Uses the Figure 133 mechanical model to explain how enlarging the chest allows the lungs to expand."
+      },
+      {
+        "page": 294,
+        "text": "Distinguishes diaphragm- and rib-dominated breathing and notes how pain changes movement; discusses respiratory volumes and control."
+      },
+      {
+        "page": 295,
+        "text": "Describes nervous control of breathing and introduces the gases carried by blood."
+      },
+      {
+        "page": 296,
+        "text": "Contrasts blood returning from tissues with blood leaving the lungs and introduces membrane exchange."
+      },
+      {
+        "page": 297,
+        "text": "Explains transfer between air and blood using an illustration of the movement of gases across a membrane."
+      },
+      {
+        "page": 298,
+        "text": "Explains why the composition of air in the air cells differs from outside air."
+      },
+      {
+        "page": 299,
+        "text": "Discusses ventilation and introduces the larynx as the organ of voice."
+      },
+      {
+        "page": 300,
+        "text": "Describes larynx cartilage and vocal folds using Figure 134 and introduces the glottis."
+      }
+    ],
+    "threads": [
+      {
+        "page": 280,
+        "topic": "murmur-caution-robertson",
+        "label": "Why a heart murmur did not always mean valve disease",
+        "text": "The author uses the timing of a murmur to discuss what a clinician hears, but notes that an audible change can occur without a diseased valve."
+      },
+      {
+        "page": 284,
+        "topic": "thrombus-embolus-robertson",
+        "label": "A clot formed in place versus one carried by the blood",
+        "text": "The book distinguishes a thrombus forming in the affected vessel from an embolus carried into it, and discusses why the source matters."
+      },
+      {
+        "page": 293,
+        "topic": "breathing-chest-model-robertson",
+        "label": "A mechanical model of the chest in breathing",
+        "text": "The book compares ribs and a movable diaphragm with a sealed chamber model. Expansion makes room for the lungs without requiring the lungs themselves to pull outward."
+      },
+      {
+        "page": 290,
+        "topic": "respiratory-cilia-robertson",
+        "label": "Why airway cilia move in the same direction",
+        "text": "The author distinguishes cartilage that holds the airway open from the coordinated movement of cilia carrying mucus upward."
       }
     ]
   },
@@ -5655,6 +7427,765 @@
         "topic": "mr1890-tympanic-injury",
         "label": "Tympanic membrane injury",
         "text": "Injury to the eardrum may follow direct trauma or pressure changes; the author lists a sudden crack, pain, giddiness and altered hearing. An opening into the middle ear distinguishes perforation from simple wax obstruction or unbroken inflammation."
+      }
+    ],
+    "book": "mcgregor-robertson-1890"
+  },
+  {
+    "id": "mr1890-426-475",
+    "title": "Germs and infectious fevers: observation, transmission, and historical care",
+    "first": 426,
+    "last": 475,
+    "pages": [
+      {
+        "page": 426,
+        "text": "Finishes sense-organ care and opens acute infectious disease, with contents grouping contagion, disinfection, general fever care and individual diseases."
+      },
+      {
+        "page": 427,
+        "text": "Infection and contagion are brought together. The author recounts the microscope's revolution in knowledge of organisms and moves to the question of where they come from."
+      },
+      {
+        "page": 428,
+        "text": "Sterilized and isolated infusion experiments are used to dispute spontaneous generation. The author distinguishes experimental observations from a competing interpretation about the effect of heat."
+      },
+      {
+        "page": 429,
+        "text": "Microscopic forms are sorted into historical groups and named for appearance; the author also distinguishes visible growth from the ability to reproduce."
+      },
+      {
+        "page": 430,
+        "text": "Diagrams show microbial forms and opening discussion of airborne dust; the author connects organisms with the breakdown of putrescible material."
+      },
+      {
+        "page": 431,
+        "text": "Pasteur's comparison of protected and ordinary air exposure is used to explain why an infusion could remain unchanged without excluding air itself."
+      },
+      {
+        "page": 432,
+        "text": "The author distinguishes organisms from their more heat-resistant forms, and develops the connection between atmospheric deposits and fermentation or decay."
+      },
+      {
+        "page": 433,
+        "text": "Silkworm illness illustrates the economic stakes of infection. The book introduces splenic fever as an animal disease also observed among wool workers."
+      },
+      {
+        "page": 434,
+        "text": "The author describes historical reasoning used to separate evidence of an organism causing splenic fever from merely finding it in diseased animals."
+      },
+      {
+        "page": 435,
+        "text": "Koch's work is presented as changing the explanation of consumption and other tuberculous disorders; the author distinguishes the location of disease from the proposed shared organism."
+      },
+      {
+        "page": 436,
+        "text": "The author considers the interval before symptoms, host differences, and how material from an infectious patient can reach other people."
+      },
+      {
+        "page": 437,
+        "text": "The household prevention discussion distinguishes susceptibility from exposure and introduces physical and chemical disinfection; formulas belong to the period."
+      },
+      {
+        "page": 438,
+        "text": "Disinfection shifts from objects and garments to rooms and household management. Glasgow sanitary officials are cited for the role of washing and heat."
+      },
+      {
+        "page": 439,
+        "text": "The book combines advice about visitors, nursing and keeping contaminated objects separate with a moral argument that preventing infection is a public responsibility."
+      },
+      {
+        "page": 440,
+        "text": "General fever care stresses nursing, observation and diet. The author distinguishes an infectious agent carried via drains or water from a vague idea that cold or bad air creates fever itself."
+      },
+      {
+        "page": 441,
+        "text": "A comparison table aligns rash fevers by incubation and eruption; scarlet fever is distinguished by sore throat, a scarlet rash and later peeling."
+      },
+      {
+        "page": 442,
+        "text": "Scarlet fever may be mild and overlooked until peeling or signs of kidney trouble. The author advocates isolation from the beginning and records period nursing concerns."
+      },
+      {
+        "page": 443,
+        "text": "Illustrated eruptive-fever plate with caption OCR, comparing the look and timing of rashes; figures themselves are not represented by transcription."
+      },
+      {
+        "page": 444,
+        "text": "No extractable text follows the eruptive-fever plate. Printed discussion continues on digital 445, so this is an OCR bookkeeping gap, not proof of missing prose."
+      },
+      {
+        "page": 445,
+        "text": "Scarlet-fever transmission closes; the measles section begins with catarrhal symptoms followed by a rash first noted at the hairline and face."
+      },
+      {
+        "page": 446,
+        "text": "Measles sequelae and historical nursing precede German measles (rubella), distinguished by relatively mild symptoms and a different course; smallpox classification begins."
+      },
+      {
+        "page": 447,
+        "text": "Distinct smallpox has separate pocks and an early illness with fever, vomiting and back pain. The book tracks skin and throat stages and temporary improvement before the rash."
+      },
+      {
+        "page": 448,
+        "text": "Pustules drying and scabbing end the distinct form. The confluent and hemorrhagic forms are distinguished by merging eruptions or dark hemorrhagic marks."
+      },
+      {
+        "page": 449,
+        "text": "Vaccination-altered smallpox is contrasted with natural severe smallpox. A separate historical note discusses variolation, deliberate exposure to smallpox itself."
+      },
+      {
+        "page": 450,
+        "text": "Variolation is contrasted with Jenner's cowpox investigation published in 1798. The text treats this as a different preventive method with an initially local reaction."
+      },
+      {
+        "page": 451,
+        "text": "The author addresses historical objections to vaccination, including fears that other diseases could be carried through contemporary clinical practice."
+      },
+      {
+        "page": 452,
+        "text": "Smallpox outcomes are compared by vaccination history. The author's discussion reflects the era's theory of attenuation and limits of crude vaccinated/unvaccinated groups."
+      },
+      {
+        "page": 453,
+        "text": "The author discusses public responsibilities and differences within the vaccinated group, then records contemporary practice concerning vaccination reactions."
+      },
+      {
+        "page": 454,
+        "text": "Typhus is described with severe systemic illness and rash. The author contrasts it with typhoid and records a period uncertainty about how typhus infection is conveyed."
+      },
+      {
+        "page": 455,
+        "text": "The second eruptive-fevers plate compares smallpox variants and chickenpox; OCR mostly consists of captions and misread plate labels."
+      },
+      {
+        "page": 456,
+        "text": "No extractable text follows the smallpox plate. Numbered prose resumes on leaf 457, without evidence here of omitted printed discussion."
+      },
+      {
+        "page": 457,
+        "text": "Typhus care closes and typhoid is distinguished as a separate disease. Historical synonyms include enteric and gastric fever; similarity of names is not identity."
+      },
+      {
+        "page": 458,
+        "text": "The author links typhoid epidemics to material from patients entering water or milk, and outlines early symptoms that can resemble less dangerous digestive upset."
+      },
+      {
+        "page": 459,
+        "text": "Typical typhoid signs and an uncertain presentation are contrasted. Intestinal bleeding and perforation are treated as serious complications; observation governs nursing."
+      },
+      {
+        "page": 460,
+        "text": "Typhoid convalescence is still treated as fragile. The author turns to dengue (dandy-fever), describing fever, pain and eruption that could mimic other diagnoses."
+      },
+      {
+        "page": 461,
+        "text": "The dengue discussion concludes with rash and recovery. Influenza is treated as a systemic epidemic illness rather than simply an ordinary cold in the nose."
+      },
+      {
+        "page": 462,
+        "text": "Whooping cough may begin like a cold, then cause repeated coughing bursts, a whoop, and exhaustion; the book describes spread and a variable course."
+      },
+      {
+        "page": 463,
+        "text": "Whooping-cough convalescence and nursing are followed by the opening of diphtheria, in which initial symptoms can understate the seriousness of the throat process."
+      },
+      {
+        "page": 464,
+        "text": "The author describes a false membrane, difficult swallowing and breathing, and the risk when the larynx is involved. Historical care and later complications are distinct topics."
+      },
+      {
+        "page": 465,
+        "text": "Croup describes hoarseness and a characteristic dry cough with breathing difficulty; the author separates membranous and swelling explanations, then opens relapsing fever."
+      },
+      {
+        "page": 466,
+        "text": "Relapsing fever finishes before plague and yellow fever. Plague is described with fever and painful swellings; city sanitation and crowding are emphasized in the period account."
+      },
+      {
+        "page": 467,
+        "text": "Yellow-fever nursing closes. The rabies section attributes hydrophobia to infected bites and lists returning pain, restlessness and difficulty swallowing among early signs."
+      },
+      {
+        "page": 468,
+        "text": "Rabies in animals concludes, with a distinction between real illness and fear. Glanders and farcy are then discussed as animal disease capable of infecting people."
+      },
+      {
+        "page": 469,
+        "text": "Glanders closes and syphilis begins: infectious transmission, incubation and local lesions are distinguished from later systemic disease."
+      },
+      {
+        "page": 470,
+        "text": "Secondary and later manifestations of syphilis are described, including varied rashes and deeper destructive lesions. The author treats the apparently healed primary lesion as distinct from resolution."
+      },
+      {
+        "page": 471,
+        "text": "The author describes congenital transmission, pregnancy loss, and skin and nasal signs in affected infants. Historical treatment discussion starts."
+      },
+      {
+        "page": 472,
+        "text": "The historical management of syphilis used mercury-based approaches and observed patients after lesions cleared. Text here is pharmacological history, not a regimen."
+      },
+      {
+        "page": 473,
+        "text": "After a separate discussion of alcohol-associated delirium, the author opens intermittent ague with its repeated attacks and uncertain older theories of cause."
+      },
+      {
+        "page": 474,
+        "text": "Ague is organized by cold, hot and sweating phases, then a clear interval. The book distinguishes historical care during the attack from medication between attacks."
+      },
+      {
+        "page": 475,
+        "text": "Remittent fever differs by an incomplete fall of fever, against a background of historical environmental theories. Acute rheumatism begins at the end."
+      }
+    ],
+    "threads": [
+      {
+        "page": 427,
+        "topic": "mr1890-airborne-decay",
+        "label": "Airborne dust and decay experiments",
+        "text": "The book uses the contrast between protected flasks and infusions exposed to ordinary air to discuss decay, living organisms, and alternatives to spontaneous generation."
+      },
+      {
+        "page": 435,
+        "topic": "mr1890-tuberculous-consumption",
+        "label": "Consumption and tuberculosis",
+        "text": "The book connects previously separated forms of consumption with Koch's organism, distinguishing lung, bowel and other locations while considering how the infectious material could spread."
+      },
+      {
+        "page": 441,
+        "topic": "mr1890-rash-fever-differentials",
+        "label": "Recognizing eruptive fevers",
+        "text": "The author's comparison uses when the rash appears, where it starts, how it spreads and what happens afterward. The two separate color plates illustrate distinctions that OCR alone does not preserve."
+      },
+      {
+        "page": 441,
+        "topic": "mr1890-scarlatina",
+        "label": "Scarlet fever (scarlatina)",
+        "text": "The author records sore throat, scarlet eruption and later peeling. He warns that a mild case may be recognized only from peeling or kidney symptoms and treats isolation and nursing as separate from any medicinal care."
+      },
+      {
+        "page": 449,
+        "topic": "mr1890-variolation-vaccination",
+        "label": "Variolation versus Jenner's vaccination",
+        "text": "The text distinguishes deliberate exposure to smallpox from Jenner's prevention work with cowpox. It discusses period concerns, outcome comparisons and how crude vaccination groupings obscure differences."
+      },
+      {
+        "page": 457,
+        "topic": "mr1890-enteric-fever",
+        "label": "Enteric fever (typhoid)",
+        "text": "The author separates enteric from typhus fever and describes the suspected role of an organism carried in contaminated water or milk, early digestive symptoms, and intestinal hemorrhage and perforation. His historical treatment emphasizes nursing and convalescence."
+      },
+      {
+        "page": 462,
+        "topic": "mr1890-pertussis-course",
+        "label": "Whooping cough (pertussis)",
+        "text": "The book follows a cold-like start into bouts of coughing, the whoop and exhaustion, then a more gradual recovery. It treats spread between children as distinct from the symptoms themselves."
+      },
+      {
+        "page": 463,
+        "topic": "mr1890-diphtheritic-membrane",
+        "label": "Diphtheria and the false membrane",
+        "text": "Mild initial illness can precede a throat membrane, difficulty swallowing, or airway obstruction when the larynx is involved. Croup is treated as a descriptive overlap, not always the same disease."
+      },
+      {
+        "page": 467,
+        "topic": "mr1890-hydrophobia-rabies",
+        "label": "Hydrophobia (rabies) in the 1890 household manual",
+        "text": "The book associates rabies with infected bites and records an interval before returning pain, restlessness and difficulty swallowing. Its account of animal behavior and hydrophobia is historical, not a substitute for modern bite care."
+      },
+      {
+        "page": 473,
+        "topic": "mr1890-intermittent-ague",
+        "label": "Ague and remittent fever",
+        "text": "Ague in the book features a cold stage, heat, sweat and a clear interval. Remittent fever differs by fever that eases without a clean break. The author separates observed patterns from period theories of marsh environments."
+      }
+    ],
+    "book": "mcgregor-robertson-1890"
+  },
+  {
+    "id": "mr1890-476-518",
+    "title": "General disease, child health, infant illness, and historical growth standards",
+    "first": 476,
+    "last": 518,
+    "pages": [
+      {
+        "page": 476,
+        "text": "Acute rheumatism ranges from brief fever to protracted joint illness. The book discusses recurrences, heart complications, and the period adoption of salicylate medicines."
+      },
+      {
+        "page": 477,
+        "text": "Tubercle may break down, calcify, or spread. Scrofula (King's evil) is treated as glandular disease related to the tuberculous process, not a separate supernatural affliction."
+      },
+      {
+        "page": 478,
+        "text": "The glandular-disease discussion ends with period nutritional care. Gout is attributed to accumulation of uric acid in blood and tissues; predisposing conditions and an immediate attack are separated."
+      },
+      {
+        "page": 479,
+        "text": "The gout account follows symptoms beyond the joint and then turns to tumors. Cancer starts as a contrast between simple and malign growths."
+      },
+      {
+        "page": 480,
+        "text": "Malignant tissue's invasion and deposits distinguish it from simple tumors. The author compares historical tumor classes including sarcoma and carcinoma."
+      },
+      {
+        "page": 481,
+        "text": "The author notes limits to knowledge of cancer causes and describes effects as a tumor progresses. Dropsy opens as fluid collecting in tissues or body cavities."
+      },
+      {
+        "page": 482,
+        "text": "Causes of edema are separated: impaired circulation such as valve disease or venous obstruction, and other systemic disease. The management section seeks the underlying cause rather than treating swelling as a single disease."
+      },
+      {
+        "page": 483,
+        "text": "The child-health section gives a plan of topics and emphasizes infant mortality as distinguishable from the death rate of the entire population."
+      },
+      {
+        "page": 484,
+        "text": "Local mortality statistics are given alongside sanitary explanations. The author then opens care of the newborn and first feeding."
+      },
+      {
+        "page": 485,
+        "text": "No extractable OCR at this digital leaf. Nearby pages span the newborn discussion and mention a Nursery Appliances plate; verify the facsimile for exact leaf contents."
+      },
+      {
+        "page": 486,
+        "text": "No extractable OCR; the newborn feeding prose resumes on digital 487. Do not count this leaf as reviewed text."
+      },
+      {
+        "page": 487,
+        "text": "Newborn nursing is discussed in terms of timing, hunger signals and difficulties at the nipple. The details are period infant-care practice."
+      },
+      {
+        "page": 488,
+        "text": "The author's discussion considers the mother's health and feeding conditions, then describes wet-nursing as a historical alternative."
+      },
+      {
+        "page": 489,
+        "text": "Wet-nurse selection leads to artificial feeding. The author contrasts human and cow's milk and discusses period efforts to compensate for differences."
+      },
+      {
+        "page": 490,
+        "text": "The artificial-feeding continuation discusses curd formation, commercially sold foods and feeding equipment. Historical mixtures are not modern formula instructions."
+      },
+      {
+        "page": 491,
+        "text": "Feeding apparatus and cleaning precede newborn bathing and attention to skin folds. The surrounding text cross-references the Nursery Appliances plate."
+      },
+      {
+        "page": 492,
+        "text": "Infant clothing is discussed in relation to warmth, moisture, fit and irritation. The author singles out accidental pin injuries as a cause of distress."
+      },
+      {
+        "page": 493,
+        "text": "Clothing material and support close; exercise, ventilation and sleep bring attention to how a baby is carried and covered."
+      },
+      {
+        "page": 494,
+        "text": "The book connects handling, feeding and digestion before considering drugs given to healthy newborns. It argues that an infant's first milk has a role often missed when medicines are used routinely."
+      },
+      {
+        "page": 495,
+        "text": "Some disturbances are attributed to feeding or ordinary excretion rather than a need for drugs. The author strongly condemns sedating soothing preparations."
+      },
+      {
+        "page": 496,
+        "text": "Newborn medication discussion closes. Prematurity is separated from normal newborn care, with particular concern for temperature, feeding and weakness."
+      },
+      {
+        "page": 497,
+        "text": "Vaccination and nursery transitions give way to food after the sixth month. The period schedule introduces complementary foods gradually rather than abruptly."
+      },
+      {
+        "page": 498,
+        "text": "The author discusses historical choices during weaning, food composition and practical reasons to avoid an abrupt transition when possible."
+      },
+      {
+        "page": 499,
+        "text": "The child's diet after weaning leads to teething; the author explains the developing temporary teeth and the order in which they emerge."
+      },
+      {
+        "page": 500,
+        "text": "Tooth emergence, saliva and later replacement are described. The chapter resumes with clothing freedom and fit for an older infant."
+      },
+      {
+        "page": 501,
+        "text": "Children's rooms, footwear and surroundings precede recognizing illness in a child too young to report how they feel."
+      },
+      {
+        "page": 502,
+        "text": "The author lists observations of the belly, warmth, cry, posture and expression, and describes how different pains may alter the way a child moves or lies."
+      },
+      {
+        "page": 503,
+        "text": "The author advocates recording temperature and changes before considering general care. The book warns against assuming one cause whenever a child is restless."
+      },
+      {
+        "page": 504,
+        "text": "Discusses household contingencies when a clinician was distant. The historical warm-pack approach and thermal interventions reflect the treatment practices of the era."
+      },
+      {
+        "page": 505,
+        "text": "General child illness care concludes. The book begins distinguishing cleft lip and cleft palate, including implications for feeding and speech."
+      },
+      {
+        "page": 506,
+        "text": "The author covers other congenital problems and bleeding at the umbilical cord before identifying newborn eye inflammation as a serious threat to sight."
+      },
+      {
+        "page": 507,
+        "text": "The newborn eye section calls for prompt professional attention. The book then distinguishes teething discomfort from coincident disease and introduces catarrhal complaints."
+      },
+      {
+        "page": 508,
+        "text": "Cold and cough are treated as symptoms by site. The page separately describes oral thrush and other reasons a feeding child might show mouth discomfort."
+      },
+      {
+        "page": 509,
+        "text": "Vomiting and diarrhea are differentiated by feeding context, character and severity. The author distinguishes uncomplicated upset from serious illness and calls for observation."
+      },
+      {
+        "page": 510,
+        "text": "Summer diarrhea (labeled infantile cholera) is described as sudden and exhausting. The book separately describes obstructive bowel illness with severe abrupt pain."
+      },
+      {
+        "page": 511,
+        "text": "Constipation, worms and umbilical hernia precede convulsions. The author describes possible triggers in the medical thinking of the time, not a single established cause."
+      },
+      {
+        "page": 512,
+        "text": "The author's convulsion account invokes nerve excitability and irritation. Child-crowing is treated as a spasmodic breathing problem, with overlap but not identity."
+      },
+      {
+        "page": 513,
+        "text": "Skin eruptions, hair and bone disorders and childhood accidents close the disease section. The author calls for inquiry into the child's health when symptoms persist."
+      },
+      {
+        "page": 514,
+        "text": "The growth chapter distinguishes height, weight and their rate of change, emphasizing periodic measurement over a single observation."
+      },
+      {
+        "page": 515,
+        "text": "Weight and growth are interpreted in context rather than treated as standalone measures of ability or health. Historical comparisons depend on the measured population."
+      },
+      {
+        "page": 516,
+        "text": "Tables present recorded means and yearly rates by age, alongside sample distinctions. Broken OCR columns need facsimile consultation before transcription of figures."
+      },
+      {
+        "page": 517,
+        "text": "The author distinguishes patterns of height from weight and explains limits of comparing classes or extrapolating before the ages covered in the tables."
+      },
+      {
+        "page": 518,
+        "text": "Worked examples demonstrate tracking a child's rate across repeated observations, and which patterns prompted historical investigation."
+      }
+    ],
+    "threads": [
+      {
+        "page": 477,
+        "topic": "mr1890-scrofulous-glands",
+        "label": "Scrofula (King's evil)",
+        "text": "The author relates swollen glands that can break down to the tuberculous process. He contrasts localized glands with spread and records period nutritional care rather than treating the term as a distinct unknown disease."
+      },
+      {
+        "page": 481,
+        "topic": "mr1890-dropsical-edema",
+        "label": "Dropsy (edema) and its causes",
+        "text": "Dropsy is fluid accumulation, not a single diagnosis. The author separates impeded venous return or valve function from other systemic causes and frames his historical care around the underlying disorder."
+      },
+      {
+        "page": 494,
+        "topic": "mr1890-soothing-medicines",
+        "label": "Victorian soothing medicines for infants",
+        "text": "The manual strongly objects to the use of sedating preparations merely to quiet a child, setting them apart from addressing the actual reason for distress or feeding trouble."
+      },
+      {
+        "page": 506,
+        "topic": "mr1890-newborn-eye",
+        "label": "Newborn eye inflammation",
+        "text": "The book describes discharge and swelling in the newborn eye as dangerous to sight despite otherwise unremarkable appearance. The author directs readers to obtain professional attention rather than wait for the condition to settle."
+      },
+      {
+        "page": 509,
+        "topic": "mr1890-summer-diarrhea",
+        "label": "Summer diarrhea (infantile cholera)",
+        "text": "In the period terminology this described a severe sudden illness with vomiting or diarrhea and rapid exhaustion in children. The book separates it from ordinary digestive upset and from acute painful bowel obstruction."
+      },
+      {
+        "page": 511,
+        "topic": "mr1890-child-crowing",
+        "label": "Child-crowing and childhood convulsions",
+        "text": "The author separates a characteristic spasmodic crowing sound and disturbed breathing from other convulsive events; his discussion of nervous excitability and digestive irritation reflects the era's causal theories."
+      },
+      {
+        "page": 514,
+        "topic": "mr1890-child-growth-rate",
+        "label": "Historical growth measurements in children",
+        "text": "The chapter uses repeated height and weight readings to distinguish a growth rate from a one-off measurement. Its tables reflect the populations studied and are not modern clinical reference charts."
+      }
+    ],
+    "book": "mcgregor-robertson-1890"
+  },
+  {
+    "id": "mr1890-519-569",
+    "title": "Healthy womanhood, reproductive anatomy, and historical obstetrics and gynecology",
+    "first": 519,
+    "last": 569,
+    "pages": [
+      {
+        "page": 519,
+        "text": "Contents identify the chapter's divisions: clothing and education, menstruation, conception, pregnancy, labor, and disorders of reproductive organs."
+      },
+      {
+        "page": 520,
+        "text": "The author uses the preceding growth discussion to open a critique of girls' clothing that limits normal movement or carries unnecessary weight."
+      },
+      {
+        "page": 521,
+        "text": "Tight stays are discussed in relation to the shape of the trunk and movement during breathing, with historical illustrations grounding the argument."
+      },
+      {
+        "page": 522,
+        "text": "The author cites visible changes to ribs and liver from tight lacing, and proposes compression as a contributor to some organ symptoms. These broader attributions are period views."
+      },
+      {
+        "page": 523,
+        "text": "Infant swathing and adult garments are discussed as examples of restricting movement; practical dress reform is framed as a social problem rather than individual fashion alone."
+      },
+      {
+        "page": 524,
+        "text": "Clothing and circulation give way to arguments for girls' education, physical exercise and avoiding one-sided demands on development."
+      },
+      {
+        "page": 525,
+        "text": "American educators, including Wellesley's President Freeman, are cited in the case for college education rather than assuming women's bodies cannot sustain study."
+      },
+      {
+        "page": 526,
+        "text": "The discussion compares institutions and testimony on study, rest and health, not clinical trial evidence."
+      },
+      {
+        "page": 527,
+        "text": "Educational testimony concludes and menstruation introduces an illustrated description of the reproductive organs."
+      },
+      {
+        "page": 528,
+        "text": "The text locates uterus, tubes and ovaries in relation to each other and describes the follicle releasing an ovum."
+      },
+      {
+        "page": 529,
+        "text": "Menstrual terminology and the beginning of cycle life are discussed, along with the author's period account of physical and emotional symptoms."
+      },
+      {
+        "page": 530,
+        "text": "Variation in duration is distinguished from the cessation of periods at the change of life. The author emphasizes giving girls information in advance."
+      },
+      {
+        "page": 531,
+        "text": "Period management closes before the introductory explanation of conception and the relation of sperm to the ovum."
+      },
+      {
+        "page": 532,
+        "text": "Spermatozoa and the earliest changes in the ovum are described, with period estimates and illustrations."
+      },
+      {
+        "page": 533,
+        "text": "Development in the womb distinguishes embryo and fetus and describes the placenta, amnion and umbilical cord."
+      },
+      {
+        "page": 534,
+        "text": "The author describes growth through pregnancy and distinguishes an estimated average duration from the uncertain date of conception."
+      },
+      {
+        "page": 535,
+        "text": "Pregnancy duration is illustrated by disputed case timing. Missed periods begin a comparison of possible but not definitive signs."
+      },
+      {
+        "page": 536,
+        "text": "Breast changes and abdominal enlargement are described alongside nonpregnancy explanations. Perceived movement is treated as part of a differential rather than conclusive alone."
+      },
+      {
+        "page": 537,
+        "text": "The author distinguishes subjective sensations from stronger examination findings and begins historical management of pregnancy."
+      },
+      {
+        "page": 538,
+        "text": "Diet, exercise and clothing are considered in relation to pregnancy; the author separates ordinary circumstances from decisions requiring the medical attendant."
+      },
+      {
+        "page": 539,
+        "text": "The stages of natural labor begin with opening of the cervix and explain why strong initial pain may not visibly advance delivery."
+      },
+      {
+        "page": 540,
+        "text": "Birth and delivery of the placenta distinguish the later stages. Duration varies by stage and individual circumstances."
+      },
+      {
+        "page": 541,
+        "text": "The book depicts typical fetal position and separates ordinary labor from circumstances requiring intervention."
+      },
+      {
+        "page": 542,
+        "text": "Historical labor instructions lead into immediate newborn care. This page records practice of the period rather than a home-delivery procedure."
+      },
+      {
+        "page": 543,
+        "text": "Illustrated newborn handling continues and the emphasis shifts to the mother's uterine contraction and immediate observation after birth."
+      },
+      {
+        "page": 544,
+        "text": "Afterbirth care is followed by after-pains. The author distinguishes expected contraction-related sensations from conditions requiring further attention."
+      },
+      {
+        "page": 545,
+        "text": "Postpartum discharge closes the labor discussion. External genital ailments begin with irritation, redness and damage from scratching."
+      },
+      {
+        "page": 546,
+        "text": "Itching can be disproportionate to visible injury. The author separates the underlying cause from damage produced by scratching and opens disorders of the genital passage."
+      },
+      {
+        "page": 547,
+        "text": "Burning, discharge and urinary urgency may accompany inflammation. The author treats 'the whites' as a descriptive discharge, to be interpreted by cause."
+      },
+      {
+        "page": 548,
+        "text": "The book distinguishes recto-vaginal and vesico-vaginal fistulas, mentioning pressure-related injury in labor, before moving to the uterus."
+      },
+      {
+        "page": 549,
+        "text": "Inflammation is differentiated by location in the uterus or its neck. The author says the symptoms alone do not determine cause or treatment."
+      },
+      {
+        "page": 550,
+        "text": "Historic 'ulceration' covers more than one visible change; the author rejects a uniform local procedure and distinguishes underlying contributors."
+      },
+      {
+        "page": 551,
+        "text": "The discussion passes from cervical tissue changes to uterine growths, distinguishing bleeding and pressure effects by location."
+      },
+      {
+        "page": 552,
+        "text": "Common bleeding in fibrous uterine growths is discussed before the distinction between simple and malignant disease of the uterus."
+      },
+      {
+        "page": 553,
+        "text": "The account follows serious effects of advanced uterine cancer, then describes different directions of uterine displacement."
+      },
+      {
+        "page": 554,
+        "text": "Symptoms of displacement overlap with other conditions. The author separates clinical examination from period mechanical support methods."
+      },
+      {
+        "page": 555,
+        "text": "The author records ovarian pain associated with inflammation or other causes and begins the account of ovarian cysts and their persistence."
+      },
+      {
+        "page": 556,
+        "text": "The cyst discussion closes before absence of menstruation; the author distinguishes failure of onset, suppression, and blocked outflow."
+      },
+      {
+        "page": 557,
+        "text": "Menstrual irregularities distinguish too-frequent or heavy periods from bleeding outside the cycle. The author describes different possible causes."
+      },
+      {
+        "page": 558,
+        "text": "Painful periods are treated as a symptom with varied causes, not invariably a normal part of menstruation. Period care and secondary effects are discussed."
+      },
+      {
+        "page": 559,
+        "text": "Historical menstrual pain care includes discussion of hazards of opium preparations, then opens bladder complaints and urinary discomfort."
+      },
+      {
+        "page": 560,
+        "text": "The book considers urinary disturbance and pregnancy vomiting separately and notes that severe vomiting can be difficult to relieve."
+      },
+      {
+        "page": 561,
+        "text": "The pregnancy discussion links altered urine and some neurologic symptoms in serious conditions; miscarriage begins with period terminology."
+      },
+      {
+        "page": 562,
+        "text": "The author distinguishes causes proposed for pregnancy loss from signs such as bleeding and pain, then records historical care."
+      },
+      {
+        "page": 563,
+        "text": "The text distinguishes postpartum care after later pregnancy loss and 'flooding' from placental and other causes, urging immediate professional attention."
+      },
+      {
+        "page": 564,
+        "text": "An unusual pregnancy passage gives way to postpartum fever and breast symptoms, using the period term 'milk fever' or 'weed'."
+      },
+      {
+        "page": 565,
+        "text": "Pregnancy convulsions are described among severe complications. The book's different causal theories reflect the limits of obstetric medicine in 1890."
+      },
+      {
+        "page": 566,
+        "text": "Postpartum mental illness is separated from systemic child-bed fever; the author begins a discussion of how maternal fever develops."
+      },
+      {
+        "page": 567,
+        "text": "Child-bed fever's warning signs and period medical care conclude, including rigors and fast deterioration. The author then opens sterility and painful intercourse."
+      },
+      {
+        "page": 568,
+        "text": "The book considers ovarian, tubal, uterine and male factors in infertility before discussing 'hysteria' as a broad period diagnosis."
+      },
+      {
+        "page": 569,
+        "text": "Historical management of cases described as hysteria concludes with trance and sleep-like unresponsiveness. The terminology and explanations are historical."
+      }
+    ],
+    "threads": [
+      {
+        "page": 520,
+        "topic": "mr1890-stays-tight-lacing",
+        "label": "Stays, tight lacing and dress reform",
+        "text": "The book argues that tight lacing restricts ribs and breathing and describes visible pressure deformation. It goes on to propose broader causal effects on the organs and criticizes dress customs that hamper movement."
+      },
+      {
+        "page": 532,
+        "topic": "mr1890-placenta-amnion",
+        "label": "Placenta, amnion and umbilical cord",
+        "text": "The author distinguishes the membranes surrounding the developing offspring from the placenta's attachment and the role of the connecting cord, and explains why the placenta is called the afterbirth."
+      },
+      {
+        "page": 535,
+        "topic": "mr1890-pregnancy-signs",
+        "label": "Historical signs of pregnancy",
+        "text": "The author distinguishes missed periods, nausea, breast change and perceived movement from stronger findings, noting that other conditions can mimic each early sign. Dating also varies with when conception actually occurred."
+      },
+      {
+        "page": 548,
+        "topic": "mr1890-genital-fistula",
+        "label": "Rectovaginal and vesicovaginal fistulas",
+        "text": "The author separates openings to the rectum from openings to the bladder and discusses damage during labor as a possible cause. An abnormal passage explains the different pattern of leakage."
+      },
+      {
+        "page": 551,
+        "topic": "mr1890-uterine-fibrous-growths",
+        "label": "Fibrous growths of the uterus",
+        "text": "The author describes bleeding, pain and pressure with uterine fibrous growths, and distinguishes the historical category of simple growths from malignant disease. Both location and symptoms mattered to his classification."
+      },
+      {
+        "page": 558,
+        "topic": "mr1890-dysmenorrhea",
+        "label": "Dysmenorrhea (painful periods)",
+        "text": "The manual rejects assuming menstrual pain has just one cause or must always be endured. It sorts explanations by accompanying circumstances and warns of heavy reliance on opium preparations in its historical discussion."
+      },
+      {
+        "page": 562,
+        "topic": "mr1890-dangerous-pregnancy-bleeding",
+        "label": "Flooding and placenta previa",
+        "text": "The book describes serious bleeding in pregnancy as a sign rather than a diagnosis and distinguishes the placenta lying over the opening of the uterus from other causes. The author explicitly directs readers to immediate skilled help."
+      },
+      {
+        "page": 564,
+        "topic": "mr1890-childbed-fever",
+        "label": "Child-bed fever (puerperal fever)",
+        "text": "The book describes a severe postpartum illness distinguished from breast symptoms or psychiatric distress, with shivering and systemic decline. The period discussion emphasizes recognizing the problem and seeking professional care."
       }
     ],
     "book": "mcgregor-robertson-1890"
@@ -5992,6 +8523,488 @@
         "label": "Beaumont’s digestion tables",
         "text": "The account presents timings from the unusual case of Alexis St. Martin, and notes differences in quantities, exercise and timing between meals. These were observations of one person, not universal digestion clocks.",
         "topic": "beaumont-digestion-times-mcgregor-1890"
+      }
+    ]
+  },
+  {
+    "id": "mcgregor-robertson-1890-658-686",
+    "book": "mcgregor-robertson-1890",
+    "title": "Cooking, household ration economics, food preservation and water",
+    "first": 658,
+    "last": 686,
+    "method": "Page-level notes on the edition’s OCR; separated illustrations and pages with missing text where encountered. Historical descriptions do not reproduce hazardous procedures.",
+    "pages": [
+      {
+        "page": 658,
+        "text": "Contrasts extracting meat for broth with roasting or grilling and discusses how frying fat gets hotter than boiling water."
+      },
+      {
+        "page": 659,
+        "text": "Describes coating fried food with egg and crumbs, then discusses low heat and gravy in historical stewing."
+      },
+      {
+        "page": 660,
+        "text": "Describes continually simmered pots and cooking losses and compares nutrient usage from flour made of peas with whole soaked and boiled peas."
+      },
+      {
+        "page": 661,
+        "text": "Explains a historical method of setting subsistence requirements from daily nitrogen and carbon accounting, using observations of hardship and population diets."
+      },
+      {
+        "page": 662,
+        "text": "Moves from a bare subsistence benchmark to a standard diet and outlines calculation from quantities of dry protein, fat and carbohydrate."
+      },
+      {
+        "page": 663,
+        "text": "Works examples for lean beef, bread, oatmeal and potato, breaking each into energy- and tissue-yielding components."
+      },
+      {
+        "page": 664,
+        "text": "Converts four foods to historical nitrogen and carbon units to show why foods rich in one may not satisfy requirements for the other."
+      },
+      {
+        "page": 665,
+        "text": "Uses beef as an example of imbalance when treated as an exclusive food; introduces regular meal timing as dependent on work and comfort."
+      },
+      {
+        "page": 666,
+        "text": "Uses Beaumont’s mutton example to argue that chewing and division can matter more than the size of a moderate meal; discusses breaks between meals."
+      },
+      {
+        "page": 667,
+        "text": "Discusses dietary differences by work and age, noting children tolerate long intervals and fasting less well."
+      },
+      {
+        "page": 668,
+        "text": "Argues that gain in weight alone is an inadequate marker of nutrition in children and reproduces period Glasgow Sick Children’s Hospital diet schedules."
+      },
+      {
+        "page": 669,
+        "text": "Discusses older persons’ food preferences and then varies diet by season, including an example of a deliberately small diet."
+      },
+      {
+        "page": 670,
+        "text": "Describes historical accounts of Arctic food and Liebig’s theory of diet and climate, then advocates seasonal variation in temperate climates."
+      },
+      {
+        "page": 671,
+        "text": "Introduces Victorian athletic training through gradual exercise and diet, relating it to respiratory and circulatory effort and historical restrictions."
+      },
+      {
+        "page": 672,
+        "text": "Discusses drinks used in training and introduces choices driven by cost per quantity of usable food rather than social ideas about thrift."
+      },
+      {
+        "page": 673,
+        "text": "Ranks how much nourishment one penny could buy in different foods and compares breakfast cost with historical measures of nitrogen and carbon."
+      },
+      {
+        "page": 674,
+        "text": "Discusses tissue depletion during prolonged food shortage, the use of reserves, and historical accounts of the effects of excess."
+      },
+      {
+        "page": 675,
+        "text": "Lists early symptoms the author attributed to overnutrition and gives William Banting’s account of a substantial change in his diet."
+      },
+      {
+        "page": 676,
+        "text": "Continues Bantingism and compares this regime with historical diets aimed at gout, including an explicit question about kidney burden."
+      },
+      {
+        "page": 677,
+        "text": "Describes appetite and digestive difficulties in illness and explains how nineteenth-century cooks distinguished various concentrated meat foods."
+      },
+      {
+        "page": 678,
+        "text": "Contrasts beef tea and extracts, citing Voit’s objection that Liebig’s extract could not alone sustain life; introduces partially digested products."
+      },
+      {
+        "page": 679,
+        "text": "Continues predigested meat preparations and surveys why contemporary commercial infant foods differed from human milk, including historical peptonization efforts."
+      },
+      {
+        "page": 680,
+        "text": "Mentions commercial peptonizing preparations and opens the preservation section, asking how food can move from places or seasons of abundance to scarcity."
+      },
+      {
+        "page": 681,
+        "text": "Surveys drying, cold and exclusion of air, names Saddington and Appert in the history of bottling and distinguishes practice from Appert’s explanation."
+      },
+      {
+        "page": 682,
+        "text": "Discusses putrefactive organisms, weak points in tinned food, and the scale of the lobster canning trade."
+      },
+      {
+        "page": 683,
+        "text": "Notes declining lobster size under heavy fishing and describes early chilled chambers and refrigerated export."
+      },
+      {
+        "page": 684,
+        "text": "Records the Dunedin voyage carrying frozen meat, discusses thawing and deterioration, then opens the drinks and water section."
+      },
+      {
+        "page": 685,
+        "text": "Mixed contents and body: lists drinks and water subsections, and starts the body account of the discovery that water is a compound."
+      },
+      {
+        "page": 686,
+        "text": "Discusses Cavendish and Lavoisier, hydrogen-to-oxygen mass ratios, water as a solvent and water circulation during cooling."
+      }
+    ],
+    "threads": [
+      {
+        "page": 672,
+        "label": "What a penny bought in nourishment",
+        "text": "The author compares foods by what a penny bought rather than by appearance or social reputation, ranking staples and comparing breakfasts using the period’s carbon and nitrogen measures.",
+        "topic": "victorian-food-budget-mcgregor-1890"
+      },
+      {
+        "page": 675,
+        "label": "William Banting’s dietary experiment",
+        "text": "The text compares Banting’s ordinary food with the regime he credited with losing weight, then debates whether the same restrictions and heavy reliance on animal foods were appropriate for everyone.",
+        "topic": "bantingism-1860s-mcgregor-1890"
+      },
+      {
+        "page": 677,
+        "label": "Liebig’s meat extract and Voit’s test",
+        "text": "The textbook describes why a strongly flavored extract should not be equated with the protein and energy in whole meat. Voit is cited for finding it inadequate as a sole food.",
+        "topic": "liebig-voits-meat-extract-mcgregor-1890"
+      },
+      {
+        "page": 680,
+        "label": "Why canning worked before its theory was settled",
+        "text": "The book traces Saddington and Appert, then argues that exposure to uncontaminated air alone would not make a boiled substance putrefy. It separates practical results from Appert’s explanation.",
+        "topic": "appert-canning-theories-mcgregor-1890"
+      },
+      {
+        "page": 683,
+        "label": "The Dunedin and historical refrigerated shipping",
+        "text": "The book records the Dunedin leaving Port Chalmers in 1882 and uses the voyage to discuss how cold-air equipment made shipping frozen meat practical.",
+        "topic": "dunedin-frozen-meat-mcgregor-1890"
+      }
+    ]
+  },
+  {
+    "id": "mcgregor-robertson-1890-687-716",
+    "book": "mcgregor-robertson-1890",
+    "title": "Water quality, caffeinated drinks and fermentation",
+    "first": 687,
+    "last": 716,
+    "method": "Page-level notes on the edition’s OCR; separated illustrations and pages with missing text where encountered. Historical descriptions do not reproduce hazardous procedures.",
+    "pages": [
+      {
+        "page": 687,
+        "text": "Explains why water’s behavior near freezing matters to lakes and discusses latent heat in evaporation and melting."
+      },
+      {
+        "page": 688,
+        "text": "Relates the heat capacity of water to gradual temperature change, then introduces gases and salts dissolved in natural waters."
+      },
+      {
+        "page": 689,
+        "text": "Compares waters by dissolved solids and describes how lime salts impede lather and affect cooking and taste."
+      },
+      {
+        "page": 690,
+        "text": "Questions whether drinking-water minerals materially contribute to bone formation and introduces dissolved oxygen’s role in oxidizing some organic matter."
+      },
+      {
+        "page": 691,
+        "text": "Distinguishes dissolved and suspended organics and shows how a change in the source of well contamination can matter without a rise in total impurity."
+      },
+      {
+        "page": 692,
+        "text": "Gives a historical milk-distribution example involving typhoid and polluted water, then discusses lead pipes and limits to distillation."
+      },
+      {
+        "page": 693,
+        "text": "Explains why distilled water is not automatically free of substances that evaporate with it and how roofs and storage alter rainwater composition."
+      },
+      {
+        "page": 694,
+        "text": "Distinguishes clear-looking shallow well water from deeper groundwater and uses a water-column analogy for spring flow."
+      },
+      {
+        "page": 695,
+        "text": "Relates intermittent springs to rainfall and groundwater levels and distinguishes clean headwaters, industrial rivers and shallow sewage-exposed wells."
+      },
+      {
+        "page": 696,
+        "text": "Discusses seawater salts, then distinguishes sensory checks from chemical testing for indicators of organic impurity."
+      },
+      {
+        "page": 697,
+        "text": "Explains the difference between free and albuminoid ammonia and the aims of historical Nessler, permanganate and chloride analyses."
+      },
+      {
+        "page": 698,
+        "text": "Discusses chloride and lead testing and distinguishes seeing organisms with a microscope from demonstrating they cause a particular disease."
+      },
+      {
+        "page": 699,
+        "text": "Compares filtering materials and notes historical attempts to clarify water with plant seeds; clarification was not proof of safety."
+      },
+      {
+        "page": 700,
+        "text": "Distinguishes discomfort attributed to dissolved salts from water as a vehicle for illness, and contrasts chemical and biological analyses."
+      },
+      {
+        "page": 701,
+        "text": "Continues his historical distinction between contamination and specific disease agents before introducing carbon dioxide in aerated drinks."
+      },
+      {
+        "page": 702,
+        "text": "Relates dissolved carbon dioxide to pressure and discusses dangerous gas accumulation in wells, distinct from ordinary carbonated drinks."
+      },
+      {
+        "page": 703,
+        "text": "Explains effervescence as pressure falls and distinguishes soda, potash and lithia waters while identifying lead risk from dispensing equipment."
+      },
+      {
+        "page": 704,
+        "text": "Identifies caffeine and theine as the same compound, relates theobromine to them, and finishes discussing lead in aerated water fittings."
+      },
+      {
+        "page": 705,
+        "text": "Discusses tea’s volatile oil, tannin and infusions before tracing cultivation, harvest seasons and types of tea leaves."
+      },
+      {
+        "page": 706,
+        "text": "Follows young and late harvest leaves through historical withering, rolling and repeated heating to change the character of tea."
+      },
+      {
+        "page": 707,
+        "text": "Continues drying and examines composition of tea versus a prepared cup, where milk and sugar supply much of the dissolved solids."
+      },
+      {
+        "page": 708,
+        "text": "Treats tea as a stimulant rather than a meaningful food, recounts Edward Smith’s metabolic observations and mentions tremor from excess."
+      },
+      {
+        "page": 709,
+        "text": "Describes using leaf shape and veins to spot tea adulteration and then introduces maté as another caffeine-containing leaf beverage."
+      },
+      {
+        "page": 710,
+        "text": "Continues maté and its drinking vessel, then opens coffee cultivation and chemistry and compares beverage inputs for a cup."
+      },
+      {
+        "page": 711,
+        "text": "Compares coffee and tea, distinguishes caffeine-free chicory as a flavor and color additive and describes preparation of cocoa seeds."
+      },
+      {
+        "page": 712,
+        "text": "Differentiates cocoa nibs, chocolate and powders, then compares cocoa’s fats, solids and theobromine with the lesser food value of brewed tea."
+      },
+      {
+        "page": 713,
+        "text": "Describes caffeine-bearing guaraná, notes an historical self-experiment with coca and introduces the anesthetic effect of cocaine."
+      },
+      {
+        "page": 714,
+        "text": "Records early local anesthesia, introduces kola, distinguishes various alcohols and opens discussion of yeast in sugar solutions."
+      },
+      {
+        "page": 715,
+        "text": "Connects yeast growth with sugar conversion into carbon dioxide and alcohol and explains why grain starch must first change into a fermentable sugar."
+      },
+      {
+        "page": 716,
+        "text": "Distinguishes malting, fermentation and distillation, describes why grain preparation affects whiskey flavor, and defines the historical proof standard."
+      }
+    ],
+    "threads": [
+      {
+        "page": 691,
+        "label": "Why clear well water could still be dangerous",
+        "text": "A shallow well could look clear after water filtered through a little soil without becoming safe. The author describes pollution from nearby human activity and contrasts appearance with origin and disease evidence.",
+        "topic": "clear-well-water-mcgregor-1890"
+      },
+      {
+        "page": 691,
+        "label": "Typhoid, contaminated water and a milk route",
+        "text": "The author traces a historical route in which polluted water could reach many households through milk when used to wash vessels or mix with the product. Appearance and routine chemical testing could miss the particular danger.",
+        "topic": "typhoid-water-milk-mcgregor-1890"
+      },
+      {
+        "page": 692,
+        "label": "Lead from water pipes and soda siphons",
+        "text": "McGregor-Robertson reports that drinking water can pick up lead from plumbing and from metal fittings inside soda siphons, even when the water itself is otherwise clear.",
+        "topic": "lead-in-siphons-mcgregor-1890"
+      },
+      {
+        "page": 704,
+        "label": "Theine and caffeine are the same substance",
+        "text": "The drinks chapter distinguishes the substance in tea and coffee, once thought different, from the chemically related cocoa constituent theobromine.",
+        "topic": "tea-coffee-same-caffeine-mcgregor-1890"
+      },
+      {
+        "page": 706,
+        "label": "Recognizing adulterated tea by leaf veins",
+        "text": "The author recommends learning the true tea leaf’s serration and the direction of its primary veins so foreign dried leaves can be identified.",
+        "topic": "tea-leaf-counterfeiting-mcgregor-1890"
+      }
+    ]
+  },
+  {
+    "id": "mcgregor-robertson-1890-717-746",
+    "book": "mcgregor-robertson-1890",
+    "title": "Alcohol, atmosphere and Victorian room ventilation",
+    "first": 717,
+    "last": 746,
+    "method": "Page-level notes on the edition’s OCR; separated illustrations and pages with missing text where encountered. Historical descriptions do not reproduce hazardous procedures.",
+    "pages": [
+      {
+        "page": 717,
+        "text": "Explains over-proof and under-proof measures and compares how source wine, grain and sugar by-products shape brandy, whiskey and rum."
+      },
+      {
+        "page": 718,
+        "text": "Describes gin and aromatic liqueurs, including Curaçao, and starts the contemporary disagreement over whether alcohol provides food energy."
+      },
+      {
+        "page": 719,
+        "text": "Compares alcohol detection in sweat, breath and urine with the claim that only part is excreted and recounts a contemporary self-experiment."
+      },
+      {
+        "page": 720,
+        "text": "Distinguishes experimental and observed effects of alcohol on circulation, movement and the nervous system and questions using it to supply energy."
+      },
+      {
+        "page": 721,
+        "text": "Links alcohol-induced flushing to vascular effects and discusses the tissue changes historically called gin-drinkers’ liver."
+      },
+      {
+        "page": 722,
+        "text": "Weighs some limited energetic use of alcohol against drug effects and starts an example from military marching observations."
+      },
+      {
+        "page": 723,
+        "text": "Contrasts transient subjective revival with sustained performance and notes reports that alcohol was unsuitable during exposure to cold."
+      },
+      {
+        "page": 724,
+        "text": "Connects the author’s concern about monotonous food with temperance, then begins grape wine, must and fermentation."
+      },
+      {
+        "page": 725,
+        "text": "Explains wine differences according to the presence of skins and stalks and length of maturation, with tannin and aroma differences."
+      },
+      {
+        "page": 726,
+        "text": "Describes the slow formation of aroma-bearing compounds and discusses plastering wine and how additives and natural sugars affect it."
+      },
+      {
+        "page": 727,
+        "text": "Surveys fortified and reconstructed wines and concerns about their labeling and begins malt liquor and its preparation from grain."
+      },
+      {
+        "page": 728,
+        "text": "Describes hops in wort and links some brewing characteristics to mineral-rich water; compares beer and stout composition."
+      },
+      {
+        "page": 729,
+        "text": "Mixed contents and body: opens air and ventilation and introduces the need for oxygen in the historical explanation of energy release."
+      },
+      {
+        "page": 730,
+        "text": "Discusses pressure changes and altitude’s effect on the body, then uses historical cupping as an illustration of pressure differences."
+      },
+      {
+        "page": 731,
+        "text": "Concludes cupping as a pressure example and gives the approximate oxygen-to-nitrogen proportions and a period climate interpretation."
+      },
+      {
+        "page": 732,
+        "text": "Adds carbon dioxide and variable water vapor to air composition, illustrating oxygen’s support for combustion."
+      },
+      {
+        "page": 733,
+        "text": "Describes oxidation and putrefaction, and explains the historical view of the counterbalance between carbon dioxide production and uptake."
+      },
+      {
+        "page": 734,
+        "text": "Compares carbon dioxide measurements at several outdoor locations and reports particle counts in outdoor air and gas-lit rooms."
+      },
+      {
+        "page": 735,
+        "text": "Discusses Aitken’s particle observations and airborne debris and starts a study comparing airborne germs with weekly disease statistics."
+      },
+      {
+        "page": 736,
+        "text": "Notes that rough infection-death counts did not initially mirror germ counts, discusses different ways of purifying air, and starts a comparative breathing study."
+      },
+      {
+        "page": 737,
+        "text": "Concludes experiments on confined air and introduces carbon dioxide as a measurable marker of air altered by breathing, alongside other changes."
+      },
+      {
+        "page": 738,
+        "text": "Explains that “close” room odor is not itself the smell of carbon dioxide, and works through ventilation using room volume and renewal rates."
+      },
+      {
+        "page": 739,
+        "text": "Distinguishes ventilation from mere room size, describes open-air hospital observations, and compares human respiration with combustion."
+      },
+      {
+        "page": 740,
+        "text": "Uses gas lighting to illustrate ventilation demand and relates humidity capacity to temperature and the water vapor people give off."
+      },
+      {
+        "page": 741,
+        "text": "Estimates how quickly a person can humidify an enclosure and distinguishes natural air movement from a mechanical supply or exhaust."
+      },
+      {
+        "page": 742,
+        "text": "Describes experiments comparing air permeability in building materials, including the effect of the finish on a brick or wall."
+      },
+      {
+        "page": 743,
+        "text": "Discusses different amounts of exposed wall, effects of thickness and damp, and historical construction intended to separate a house from soil air."
+      },
+      {
+        "page": 744,
+        "text": "Describes channels for soil gases and damp as distinct from room air exchange and introduces the positioning of supply and outlet openings."
+      },
+      {
+        "page": 745,
+        "text": "Shows window-sash and dedicated wall inlets for sending air upwards, including the adjustable Sheringham ventilator."
+      },
+      {
+        "page": 746,
+        "text": "Describes slowing and spreading incoming air, then introduces outlet tubes and how larger institutions combined outlets with intentional ventilation inlets."
+      }
+    ],
+    "threads": [
+      {
+        "page": 721,
+        "label": "Alcohol, marching and exposure to cold",
+        "text": "The author compares a brief feeling of revival with the results of longer exertion and the danger of mistaking the sensation of warmth for protection in cold conditions.",
+        "topic": "alcohol-cold-march-mcgregor-1890"
+      },
+      {
+        "page": 737,
+        "label": "Room size was not the same as ventilation",
+        "text": "The text distinguishes the nominal volume of air from the rate at which it is replaced, and considers sources of indoor contaminants such as people and gas lamps.",
+        "topic": "airtight-room-volume-mcgregor-1890"
+      },
+      {
+        "page": 734,
+        "label": "Aitken’s particle counts in gas-lit rooms",
+        "text": "McGregor-Robertson compares early airborne particle measurements in rainy outdoor air and occupied rooms with burning gas, showing that indoor air was not automatically cleaner.",
+        "topic": "aitken-dust-gaslight-mcgregor-1890"
+      },
+      {
+        "page": 742,
+        "label": "Soil air and moisture under buildings",
+        "text": "The book distinguishes air coming through walls from gases or moisture entering from beneath a building, and illustrates contemporary provisions for keeping them separate.",
+        "topic": "soil-air-and-damp-mcgregor-1890"
+      },
+      {
+        "page": 744,
+        "label": "The Sheringham wall ventilator",
+        "text": "The Victorian handbook illustrates an adjustable wall inlet and compares its upward-directed flow with sash inlets and other ways to avoid a strong draft at floor level.",
+        "topic": "sheringham-ventilator-mcgregor-1890"
       }
     ]
   },
