@@ -2,8 +2,8 @@
   {
     "id": "air-ventilation",
     "category": "conditions",
-    "title": "Air, ventilation, and illness",
-    "summary": "King’s first chapter puts air and ventilation alongside broader ideas about health. The running heads on later pages show that ventilation was treated as a household subject, not just a medical one. Gunn’s 1867 book gives ventilation its own place in domestic and sanitary economy; Stout begins his account of the sick room with the placement and opening of windows. Both are evidence of how household authors turned room design into a health subject.",
+    "title": "Ventilation and the nineteenth-century sick room",
+    "summary": "Household manuals treated the room itself as part of nursing. Stout wanted windows that opened from the top and a fireplace to move the air; he also described airing the bedding and separating cooking from the sick room. Compare those concrete arrangements with King’s general discussion of health and Gunn’s later decision to place ventilation under domestic and sanitary economy. The particulars describe nineteenth-century homes, not a modern specification for an isolation room.",
     "refs": [
       {
         "book": "king-1858",
@@ -30,8 +30,8 @@
   {
     "id": "disease-in-the-family-manual",
     "category": "conditions",
-    "title": "How King grouped diseases",
-    "summary": "In the preface, King describes organizing the book by classes of illness, then separating surgery, medicinal substances, and hydropathic material into later divisions. Read the author's outline before trying to map his terms to modern diagnoses.",
+    "title": "How John King organized the American Family Physician",
+    "summary": "Part I groups complaints into feverish, inflammatory, eruptive, fluid-swelling, nervous, skin, urinary, and other classes, with separate attention to bleeding, chronic illness, pregnancy, and children. Part II moves to surgical subjects such as wounds, fractures, and dislocations. Part III separates the descriptions of medicinal substances from the pharmacy that assembles compounds. Dr. W. S. Bush supplied Part IV on hydropathic appliances. A glossary explains terms King could not avoid, and the index closes the book. These are the author’s organizing categories, not modern diagnoses.",
     "refs": [
       {
         "book": "king-1858",
@@ -43,8 +43,8 @@
   {
     "id": "peppermint",
     "category": "botanicals",
-    "title": "Peppermint",
-    "summary": "The 1905 dispensatory gives peppermint its own monograph, just before the separate entry for spearmint. Compare the scientific headings and the description of the plant to see how the authors distinguished the two mints.",
+    "title": "Peppermint (Mentha × piperita)",
+    "summary": "Peppermint’s square, often reddish stems carry dark, toothed leaves on short stalks. Felter and Lloyd distinguish its short, blunt terminal flower spike from the looser, cylindrical spike of spearmint. Their official entry names the leaves and flowering tops, then discusses historic uses for flatulent colic, cramps, and upset stomach and the use of its flavor to mask other medicines. The 1905 headings spell it Mentha piperita; the multiplication sign in the current name identifies it as a hybrid.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -81,8 +81,8 @@
   {
     "id": "echinacea",
     "category": "botanicals",
-    "title": "Echinacea in the 1905 dispensatory",
-    "summary": "Felter and Lloyd’s entry describes Echinacea angustifolia as a prairie plant and discusses its range and growing conditions. The entry is useful for seeing which observations the book treated as botanical description.",
+    "title": "Narrowleaf purple coneflower (Echinacea angustifolia)",
+    "summary": "Felter and Lloyd place this species in the central and western prairies. They explain that the genus name refers to the bristly, hedgehog-like fruiting head and the species name to unusually narrow leaves. The next page’s root cross-section, Fig. 102, illustrates the radiating woody tissue under a wrinkled brown exterior. The editors trace its promotion by H. F. C. Meyer and John King and separately record reports by other practitioners. Those accounts document nineteenth-century practice, not an antidote for venom or a proven treatment for infection.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -93,6 +93,11 @@
         "book": "king-1905-v1",
         "page": 689,
         "label": "Chronic catarrh and ulcers"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 689,
+        "label": "Fig. 102: Root cross-section"
       }
     ],
     "botanical": {
@@ -125,8 +130,8 @@
   {
     "id": "hemlock-spruce",
     "category": "botanicals",
-    "title": "Hemlock spruce and its historical names",
-    "summary": "The first monograph in Volume I gives several scientific names under the heading Abies canadensis, then lists hemlock and hemlock spruce as common names. It is a good example of why a historical botanical index needs aliases. Scudder’s 1870 entry shortens the common name to hemlock. The longer name in the other sources helps distinguish the tree from unrelated plants with the same name.",
+    "title": "Eastern hemlock (hemlock spruce)",
+    "summary": "King’s headings identify a northern forest conifer, not the herb called poison hemlock. Look for short, flat needles set in two rows, paler on the underside, and small hanging cones. King treats the bark and resin as separate materials and gives the older names Abies canadensis and Picea canadensis; the modern name Tsuga canadensis appears among his synonyms. Scudder also distinguishes the bark from the foliage rather than treating the tree as a single medicinal ingredient.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -162,8 +167,8 @@
   {
     "id": "peppermint-spearmint",
     "category": "botanicals",
-    "title": "Peppermint and spearmint",
-    "summary": "Volume II places peppermint and spearmint in separate monographs. Compare the entry headings and botanical source lines rather than treating the two common names as interchangeable.",
+    "title": "How to tell peppermint from spearmint in King’s Dispensatory",
+    "summary": "The peppermint entry describes toothed leaves borne on small stalks and an upper flower cluster that forms a short, blunt spike. The spearmint entry uses Mentha viridis, describes nearly stalkless leaves and loose, cylindrical spikes, and begins directly after the end of the peppermint entry. Read the medical passages separately too: the editors associate peppermint with colic and nausea and give spearmint greater attention for fever and urinary complaints. Both are historical descriptions, not instructions to substitute one mint for the other.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -199,8 +204,8 @@
   {
     "id": "dispensatory-genre",
     "category": "preparations",
-    "title": "What a dispensatory was for",
-    "summary": "The dispensatory was arranged as a reference rather than a continuous narrative. The 1854 abbreviations explain how King credited earlier writers; the 1905 preface explains how pharmaceutical and chemical sections came to be revised. Coxe’s preface shows another purpose of a dispensatory: explaining where named standards disagreed before readers reached the alphabetical entries. In the 1836 Domestic Physician, the authors separate materia medica (properties of substances) from pharmacy (preparation). The two headings give a practical way to find different kinds of evidence in a single volume.",
+    "title": "Dispensatories, materia medica, and pharmacy",
+    "summary": "A dispensatory tells readers what medicinal substances were called and how different published standards described them. A materia medica deals with the substances themselves; the pharmacy section deals with how preparations were made. Gardner and Aylworth put the two under separate headings in 1836. In his revision preface, John Uri Lloyd says the existing pharmaceutical and chemical material needed rewriting rather than simple correction and credits librarian Sigmund Waldbott for tracing foreign chemical and historical sources.",
     "refs": [
       {
         "book": "king-1854",
@@ -238,7 +243,7 @@
     "id": "king-and-revisers",
     "category": "physicians",
     "title": "John King, Harvey Wickes Felter, and John Uri Lloyd",
-    "summary": "John King appears alone on the 1854 title leaf and again on the 1858 family manual. The 1905 title leaf names Felter and Lloyd and identifies their two-volume publication as the nineteenth edition, third revision. These editions keep their own author attribution in the archive.",
+    "summary": "The 1854 American Eclectic Dispensatory and the 1858 household manual name John King as author. The 1905 two-volume dispensatory is the nineteenth edition, third revision, naming Harvey Wickes Felter and John Uri Lloyd. Lloyd explains in the revision preface that he rewrote the pharmacy and chemistry sections; Felter took the medical section, botany, and botanical history and description. The name on an entry’s title page and its particular edition therefore matter when attributing a statement.",
     "refs": [
       {
         "book": "king-1854",
@@ -254,14 +259,19 @@
         "book": "king-1905-v1",
         "page": 7,
         "label": "Felter and Lloyd, 1905 title leaf"
+      },
+      {
+        "book": "king-1905-v1",
+        "page": 9,
+        "label": "How Lloyd and Felter divided the revision"
       }
     ]
   },
   {
     "id": "food-and-household",
     "category": "nutrition",
-    "title": "Food in the domestic medicine manual",
-    "summary": "King’s chapter on food moves from broad observations about diets to separate discussions of quantity and quality. Those headings make sense of the book’s household focus and make it easier to compare specific passages.",
+    "title": "Food quantity, quality, and preparation in King’s household manual",
+    "summary": "King treats portion size and food choice as separate questions. He favors eating slowly enough to notice fullness, rather than applying one fixed portion to every person. His quality section favors plant foods in general but notes that an individual food may suit one person and disagree with another. His theories about animal food, blood and climate reflect 1858 physiology. The pages on cooking and preserved milk show that he was also concerned with what preparation and transport did to household food.",
     "refs": [
       {
         "book": "king-1858",
@@ -299,8 +309,8 @@
   {
     "id": "microscope-and-illustrations",
     "category": "anatomy",
-    "title": "Microscopes and medical illustration",
-    "summary": "King gives the microscope its own chapter in the family manual. Felter and Lloyd separately list their illustration sources, showing which published plates their dispensatory drew on.",
+    "title": "What John King wanted families to see through a microscope",
+    "summary": "King argues that the microscope had become useful outside the laboratory. He describes red blood cells as discs that could stack like coins and illustrates them together and apart in Fig. 12. He also discusses detecting food adulteration, including mixtures passed off as ground coffee or fine arrowroot. Figs. 13 and 14 show contemporary student microscopes by Spencer & Eaton and Grunow. In the later dispensatory, the figure list takes a different role: it tells readers where its borrowed drawings came from.",
     "refs": [
       {
         "book": "king-1858",
@@ -315,17 +325,17 @@
       {
         "book": "king-1858",
         "page": 177,
-        "label": "Compare King’s earlier chapter"
+        "label": "Fig. 12: Red cells and adulteration"
       },
       {
         "book": "king-1858",
         "page": 179,
-        "label": "Compare King’s earlier chapter"
+        "label": "Fig. 13: Spencer & Eaton student microscope"
       },
       {
         "book": "king-1858",
         "page": 180,
-        "label": "Compare King’s earlier chapter"
+        "label": "Fig. 14: Grunow student microscope"
       }
     ]
   },
@@ -333,7 +343,7 @@
     "id": "bigelow-from-field-to-plate",
     "category": "physicians",
     "title": "Jacob Bigelow: From field sketches to colored plates",
-    "summary": "Bigelow lays out three kinds of evidence for his plant entries: botanical history, his own chemical observations where available, and earlier accounts of use. He says the first volume’s plates were based mainly on his own drawings. In Volume II he describes the expense and difficulty of colored botanical engraving and explains why he included results from his own observations rather than making a compilation alone.",
+    "summary": "Bigelow designed each entry to combine botanical description, his chemical observations where available, and a record of medical use from observation or other writers. He criticized writers who recorded successes but suppressed failed experiments. His plants were engraved mostly from his own drawings, with close studies of flower and fruit for students. In Volume II he records that a thousand copies were printed despite the expense of coloring and explains how other researchers sent specimens and observations.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -361,7 +371,7 @@
     "id": "bigelow-bloodroot",
     "category": "botanicals",
     "title": "Bloodroot: A spring flower with several names",
-    "summary": "Bigelow records bloodroot, puccoon, and red root for Sanguinaria canadensis. He distinguishes the white spring flowers from the orange juice he observed in a cut root. The later English index sends “red root” back to the bloodroot entry, a useful example of a historical name cross-reference. Rafinesque gives the names and distinguishing botanical characters in Volume II and illustrates bloodroot in plate 83. The 1836 Gardner and Aylworth entry also uses the Latin name and singles out the reddish-orange juice. Their attributed effects belong to historical pharmacy, not to safe uses of the plant today.",
+    "summary": "Bigelow distinguishes the rhizome’s brownish-red exterior from the bright orange juice it releases when cut. His account describes a white spring flower and one broad, round-lobed leaf; he also notes that the next season’s leaf and flower are already formed inside the bud. Search for bloodroot, puccoon, red root, or Sanguinaria canadensis when comparing the books. Rafinesque’s Plate 83 and the Gardner–Aylworth description give two independent points of comparison; period reports of use are separate from botanical identification.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -428,8 +438,8 @@
   {
     "id": "bigelow-winter-green",
     "category": "botanicals",
-    "title": "Winter green: A name that can mislead",
-    "summary": "Bigelow’s Volume II calls Pyrola umbellata “Winter Green.” On the next page he discusses why other botanists put the plant in Chimaphila and explains why he kept the older name. Reading the scientific heading beside the common name prevents this entry from being confused with another plant simply because it also goes by wintergreen. Scudder filed pipsissewa under Chimaphilla umbellata, with two l’s in the printed genus name. Bigelow used the older Pyrola heading. Both names matter when searching the books. Rafinesque placed Chimaphila inside Pyrola, offering a third comparison for the plant’s names.",
+    "title": "Pipsissewa, the plant Bigelow called “winter green”",
+    "summary": "Bigelow used Linnaeus’s Pyrola umbellata for the plant now called pipsissewa (Chimaphila umbellata). He disputed the proposed separation of the genus, noting that the flower does have a style and that the anthers, like those of Pyrola, release pollen through two pores. Scudder’s printed heading spells the genus Chimaphilla; Rafinesque treats Chimaphila as a subdivision of Pyrola. Those spellings find the same historical subject, but “wintergreen” alone can also turn up the unrelated Gaultheria procumbens.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -491,8 +501,8 @@
   {
     "id": "buckbean-plate",
     "category": "botanicals",
-    "title": "Buckbean and the details hidden in Plate XLVI",
-    "summary": "Bigelow describes buckbean, also called marsh trefoil, growing at the edges of ponds and brooks. The plate shows the whole flowering plant and smaller drawings at the bottom. Its numbered key identifies the calyx, petal, stamen, style, and fruit. The drawings make more sense when read alongside the key rather than on their own. Compare Bigelow with the later entry headed Menyanthes verna in Rafinesque’s Medical Flora.",
+    "title": "Buckbean: Reading Bigelow’s Plate XLVI",
+    "summary": "The wetland plant also called marsh trefoil has three broad leaflets at the end of each leaf stalk. Use Bigelow’s numbered key to read the whole flowering plant as Fig. 1; the studies beneath it show a calyx (the outer floral envelope), individual petal, stamen, style and fruit. Rafinesque’s entry, indexed as Menyanthes verna, and his separate Plate 63 provide a second historical view. The records of fever use are historical and distinct from the two authors’ plant descriptions.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -566,8 +576,8 @@
   {
     "id": "bigelow-index",
     "category": "botanicals",
-    "title": "How to find a plant in Bigelow’s three volumes",
-    "summary": "Bigelow explains that plants went into print when observations and drawings were ready, not in alphabetical order. At the end of the third volume, the English index points readers back to the plate, volume, and printed page. That index makes the three volumes work together as a reference.",
+    "title": "Bigelow’s plant index: names, plates, volumes, and pages",
+    "summary": "Bigelow published entries as suitable specimens were available and the observations and drawings were ready. Consequently, the three volumes are not in alphabetical order. The English index in Volume III supplies the plate number, volume, and printed page; it also redirects alternate names rather than listing the same plant twice. For example, it sends Buttercup to Bulbous Crowfoot and Bone set to Thorough wort. The printed page number in the book need not be the digital reader’s image number.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -584,8 +594,8 @@
   {
     "id": "trall-cookbook-guide",
     "category": "nutrition",
-    "title": "How to read Trall’s 1854 cookbook",
-    "summary": "Trall wrote a book of arguments about food as well as a cookbook. The preface explains his two aims; the contents show where his discussions of ingredients and preservation give way to breads, cakes, vegetables, and fruit. The index is useful for finding a specific ingredient without reading his dietary arguments first. Trall also included a separate dietetics and cookery division in the encyclopedia’s first volume. The 1854 encyclopedia and the separate cookbook now have their own reading records.",
+    "title": "Trall’s Hydropathic Cook-Book: food reform and recipes",
+    "summary": "Trall describes two projects in his preface: condensing the chemistry and physiology he believed relevant to diet, and offering recipes for readers unfamiliar with reform cooking. He explicitly treats food as part of the Water-Cure system, second to no other element, even water. The book’s contents separate discussions of ingredients and preservation from the recipe chapters; the index is the quicker way to find a particular ingredient. His longer encyclopedia includes a separate cookery division and is not the same book.",
     "refs": [
       {
         "book": "trall-1854",
@@ -618,7 +628,7 @@
     "id": "trall-bread-kitchen",
     "category": "nutrition",
     "title": "From potato bread to pumpkin bread",
-    "summary": "Trall treats bread-making as a craft of its own. The chapter begins by comparing household bread with bread bought from a baker. Later pages move from discussion of flour and fermentation to specific bread variations, including potato, rye and corn, apple, pumpkin, and rice. “Indian” in “rye and Indian” refers to cornmeal in this recipe.",
+    "summary": "Trall treats bread as a family of doughs, not a single recipe. The rye-and-corn entry distinguishes stiff, rye-heavy dough that can be molded into loaves from softer, corn-heavy dough baked in a deep vessel. “Indian” here means cornmeal. He also records wheat doughs mixed with potato or cooked apple, a pumpkin version stiffened with cornmeal, and a rice bread that still contains wheat. His earlier page on flour shows why he spent time on the grain itself: he suspected stale or adulterated meal.",
     "refs": [
       {
         "book": "trall-1854",
@@ -641,7 +651,7 @@
     "id": "trall-fruit-table",
     "category": "nutrition",
     "title": "Fruit as food, not just a preserve",
-    "summary": "Trall opens his prepared-fruits chapter by objecting to cookbooks that mainly turn fruit into confectionery, pickles, or preserves. Baked apples are his first counterexample. The contents also list preparations for pears, peaches, and other fruits, making the chapter a useful window into everyday cooking rather than just the preserving cupboard.",
+    "summary": "Trall argues that cookbooks treated fruit largely as the raw material for candy, brandied pickles, jams, and marmalade. He begins his counterexample with baked apples, comparing moderately tart and juicy sweet varieties, then moves to stewed and boiled fruit. The chapter’s point is not to invent an elaborate preserve; it is to show how ordinary fruit could be served directly at the table.",
     "refs": [
       {
         "book": "trall-1854",
@@ -659,7 +669,7 @@
     "id": "dyspepsia",
     "category": "conditions",
     "title": "Indigestion (Dyspepsia)",
-    "summary": "John King uses Indigestion and Dyspepsia as alternate names. His account describes fullness, distension, and changes in appetite. The categories and causes he proposed reflect medicine in 1858.",
+    "summary": "King writes that no two people experience indigestion in exactly the same way. He records heaviness or fullness after eating, a changing appetite, sour belching and ‘water-brash,’ a watery regurgitation. He distinguishes his description from rules for management and discusses several possible contributors rather than identifying one universal cause. His lengthy list belongs to the historical category dyspepsia; individual symptoms do not establish an underlying diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -746,7 +756,7 @@
     "id": "cough",
     "category": "conditions",
     "title": "Cough",
-    "summary": "King pays attention to how a cough sounds and whether it brings up mucus. Compare his bronchitis account with his description of how the cough can sound in croup.",
+    "summary": "King describes a metallic, ringing cough in croup and contrasts it with a subdued wheeze, hoarseness or loss of voice, and painful swallowing in his account of laryngeal inflammation. His bronchitis text tracks the cough as it changes over the course of the illness. The useful historical point is what the physician listened for and recorded, not that a cough sound alone establishes a diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -777,7 +787,7 @@
     "id": "headache",
     "category": "conditions",
     "title": "Headache",
-    "summary": "King makes an early distinction between headache as a primary complaint and headache as a symptom of something else. His examples and remedies belong to the period in which he wrote.",
+    "summary": "King distinguishes headache as its own complaint from headache accompanying another illness. In ‘sick headache’ he describes progressively blurred or doubled vision, then intense forehead pain, nausea and a desire for darkness and quiet; he records that some attacks ended after sleep. He also describes ‘nervous headache’ as intermittent or persistent with periods of relief. His stomach-centered explanations are historical, not a diagnosis for modern readers with similar symptoms.",
     "refs": [
       {
         "book": "king-1858",
@@ -787,7 +797,7 @@
       {
         "book": "gunn-1867",
         "page": 333,
-        "label": "Symptoms described"
+        "label": "Neuralgic pain and opening of the headache discussion"
       },
       {
         "book": "gunn-1867",
@@ -14365,7 +14375,7 @@
     "id": "wine-varieties-king",
     "category": "nutrition",
     "title": "Verjuice, must, and nineteenth-century wines",
-    "summary": "King calls the juice of unripe grapes verjuice and the unfermented juice of ripe grapes must. He reproduces Brande’s comparative table, discusses port, sherry, Madeira, Champagne and claret, and notes that carbonation accounts for Champagne’s sparkle. The table reports period measurements, not current product strengths.",
+    "summary": "King calls juice from unripe grapes verjuice and unfermented juice from ripe grapes must. He compares port, sherry, Madeira, Champagne and claret, reproduces Brande’s period strength table and attributes Champagne’s sparkle to carbonic acid gas. The table does not describe current products.",
     "refs": [
       {
         "book": "king-1858",
@@ -14385,7 +14395,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King calls the juice of unripe grapes verjuice and the unfermented juice of ripe grapes must. He reproduces Brande’s comparative table, discusses port, sherry, Madeira, Champagne and claret, and notes that carbonation accounts for Champagne’s sparkle. The table reports period measurements, not current product strengths.",
+      "meaning": "King calls juice from unripe grapes verjuice and unfermented juice from ripe grapes must. He compares port, sherry, Madeira, Champagne and claret, reproduces Brande’s period strength table and attributes Champagne’s sparkle to carbonic acid gas. The table does not describe current products.",
       "aliases": [
         "verjuice",
         "must",
@@ -14488,7 +14498,7 @@
     "id": "alcohol-habit-king",
     "category": "conditions",
     "title": "How King explained habitual drinking",
-    "summary": "King gives several explanations for how repeated drinking took hold: using liquor for relief after hurried meals, reaching for stimulants when feeling unwell, craving at a customary hour, and pressure from friends. He records faintness, low spirits and confusion while waiting for a customary drink. These observations are embedded in a temperance lecture.",
+    "summary": "King’s temperance lecture describes several ways habitual drinking began or persisted: seeking relief after hurried meals, turning to stimulants when unwell, and feeling pressure from friends. He records faintness, low spirits and confusion before a customary drink, alongside his own explanations of craving.",
     "refs": [
       {
         "book": "king-1858",
@@ -14513,7 +14523,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King gives several explanations for how repeated drinking took hold: using liquor for relief after hurried meals, reaching for stimulants when feeling unwell, craving at a customary hour, and pressure from friends. He records faintness, low spirits and confusion while waiting for a customary drink. These observations are embedded in a temperance lecture.",
+      "meaning": "King’s temperance lecture describes several ways habitual drinking began or persisted: seeking relief after hurried meals, turning to stimulants when unwell, and feeling pressure from friends. He records faintness, low spirits and confusion before a customary drink, alongside his own explanations of craving.",
       "aliases": [
         "craving",
         "habitual drinking",
@@ -14566,7 +14576,7 @@
     "id": "intoxication-palsy-king",
     "category": "conditions",
     "title": "When severe intoxication looked like apoplexy",
-    "summary": "King compares staggering, impaired speech and double vision with the signs he associated with apoplexy and palsy. He describes severe cases with profound unconsciousness, noisy breathing and occasional convulsions. His explanation and response on this page reflect 1858 medicine.",
+    "summary": "King describes severe intoxication with staggering, impaired speech and double vision, and in some cases unconsciousness, noisy breathing or convulsions. He compares that presentation with apoplexy and palsy; the resemblance is why his period account is more than a description of ordinary drunkenness.",
     "refs": [
       {
         "book": "king-1858",
@@ -14576,7 +14586,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares staggering, impaired speech and double vision with the signs he associated with apoplexy and palsy. He describes severe cases with profound unconsciousness, noisy breathing and occasional convulsions. His explanation and response on this page reflect 1858 medicine.",
+      "meaning": "King describes severe intoxication with staggering, impaired speech and double vision, and in some cases unconsciousness, noisy breathing or convulsions. He compares that presentation with apoplexy and palsy; the resemblance is why his period account is more than a description of ordinary drunkenness.",
       "aliases": [
         "apoplexy",
         "palsy",
@@ -14616,6 +14626,12 @@
         "temperance plate",
         "historical illustration"
       ]
+    },
+    "plate": {
+      "book": "king-1858",
+      "page": 103,
+      "label": "Original unnumbered illustration",
+      "view": "plate"
     }
   },
   {
@@ -14808,7 +14824,7 @@
     "id": "standing-desk-king",
     "category": "anatomy",
     "title": "A standing desk for the nineteenth-century writer",
-    "summary": "King suggests a high writing desk and pacing while thinking for people unable to get outdoors. He explicitly says this is better than sitting still but not equivalent to what he calls proper exercise.",
+    "summary": "King proposes a high writing desk and short bouts of pacing while working out ideas indoors. He says both are alternatives to sitting still, not substitutes for the outdoor or sustained activity he calls proper exercise.",
     "refs": [
       {
         "book": "king-1858",
@@ -14818,7 +14834,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King suggests a high writing desk and pacing while thinking for people unable to get outdoors. He explicitly says this is better than sitting still but not equivalent to what he calls proper exercise.",
+      "meaning": "King proposes a high writing desk and short bouts of pacing while working out ideas indoors. He says both are alternatives to sitting still, not substitutes for the outdoor or sustained activity he calls proper exercise.",
       "aliases": [
         "standing desk",
         "sedentary occupations",
@@ -14998,7 +15014,7 @@
     "id": "dreams-mesmerism-king",
     "category": "conditions",
     "title": "Dreams, somnambulism, and King’s vital-force theory",
-    "summary": "King compares dreams and sleepwalking with an altered state described by mesmerists. He names his proposed mechanism nervaura or motive power and tries to connect the mixture of dream images with waking impressions.",
+    "summary": "King links dreams and sleepwalking to a supposed nervous force he calls ‘nervaura’ or ‘motive power.’ He uses impressions from waking life to explain dream imagery and compares the altered state with mesmerism; these are period theories.",
     "refs": [
       {
         "book": "king-1858",
@@ -15013,7 +15029,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares dreams and sleepwalking with an altered state described by mesmerists. He names his proposed mechanism nervaura or motive power and tries to connect the mixture of dream images with waking impressions.",
+      "meaning": "King links dreams and sleepwalking to a supposed nervous force he calls ‘nervaura’ or ‘motive power.’ He uses impressions from waking life to explain dream imagery and compares the altered state with mesmerism; these are period theories.",
       "aliases": [
         "nervaura",
         "mesmerism",
@@ -15063,7 +15079,7 @@
     "id": "sweat-glands-king",
     "category": "anatomy",
     "title": "Sweat glands and evaporation in King’s skin engraving",
-    "summary": "King distinguishes invisible water loss from visible sweat and links humid weather with slower evaporation. Wilson’s pore counts are an explicitly historical estimate extrapolated from parts of the hand and heel.",
+    "summary": "The skin engraving labels ducts, glands, pores and fat. King distinguishes invisible water loss from visible sweat and links humidity with slower evaporation. The pore totals he quotes from Erasmus Wilson were extrapolated from the palm and heel.",
     "refs": [
       {
         "book": "king-1858",
@@ -15078,7 +15094,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes invisible water loss from visible sweat and links humid weather with slower evaporation. Wilson’s pore counts are an explicitly historical estimate extrapolated from parts of the hand and heel.",
+      "meaning": "The skin engraving labels ducts, glands, pores and fat. King distinguishes invisible water loss from visible sweat and links humidity with slower evaporation. The pore totals he quotes from Erasmus Wilson were extrapolated from the palm and heel.",
       "aliases": [
         "sweat pores",
         "sensible perspiration",
@@ -15218,7 +15234,7 @@
     "id": "palmar-psoriasis-bullar-king",
     "category": "conditions",
     "title": "Bullar’s account of psoriasis of the palms",
-    "summary": "King quotes J. Bullar’s account of one person who had palmar psoriasis for more than twenty years. He records the outcome Bullar attributed to washing, separately from Bullar’s proposed explanation for eruptions.",
+    "summary": "King reprints J. Bullar’s case of palmar psoriasis lasting more than twenty years. Bullar reports improvement during a period of washing with soap and water; that single observation does not establish his separate theory that eruptions were outlets for retained waste.",
     "refs": [
       {
         "book": "king-1858",
@@ -15233,7 +15249,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King quotes J. Bullar’s account of one person who had palmar psoriasis for more than twenty years. He records the outcome Bullar attributed to washing, separately from Bullar’s proposed explanation for eruptions.",
+      "meaning": "King reprints J. Bullar’s case of palmar psoriasis lasting more than twenty years. Bullar reports improvement during a period of washing with soap and water; that single observation does not establish his separate theory that eruptions were outlets for retained waste.",
       "aliases": [
         "psoriasis palmaria",
         "palm psoriasis",
@@ -15329,7 +15345,7 @@
     "id": "hair-follicle-king",
     "category": "anatomy",
     "title": "Hair shafts, roots, bulbs, and Coale’s twig analogy",
-    "summary": "Figure 10 labels a magnified hair and its oil ducts. Coale compares its middle, strengthening fibers, and overlapping scales with the pith, wood, and bark of a twig. King gives an adjacent historical interpretation of dandruff.",
+    "summary": "Figure 10 labels the shaft, root, bulb and papilla of a magnified hair, as well as nearby oil ducts. Coale compares its middle, supporting fibers and overlapping scales with the pith, wood and bark of a twig.",
     "refs": [
       {
         "book": "king-1858",
@@ -15344,7 +15360,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 10 labels a magnified hair and its oil ducts. Coale compares its middle, strengthening fibers, and overlapping scales with the pith, wood, and bark of a twig. King gives an adjacent historical interpretation of dandruff.",
+      "meaning": "Figure 10 labels the shaft, root, bulb and papilla of a magnified hair, as well as nearby oil ducts. Coale compares its middle, supporting fibers and overlapping scales with the pith, wood and bark of a twig.",
       "aliases": [
         "hair shaft",
         "hair root",
@@ -15485,7 +15501,7 @@
     "id": "nail-bed-king",
     "category": "anatomy",
     "title": "The nail bed, root, and regrowth after injury",
-    "summary": "Figure 11 shows a magnified transverse nail section and labels the bed and horny layer. King separates thickening from forward growth and compares injuries that detach a nail with damage to the tissue that produces it.",
+    "summary": "Figure 11 shows a cross-section through the nail and labels the bed and horny layer. King distinguishes thickening from forward growth and notes that regrowth depends on whether the injury damages the tissue that makes the nail.",
     "refs": [
       {
         "book": "king-1858",
@@ -15500,7 +15516,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 11 shows a magnified transverse nail section and labels the bed and horny layer. King separates thickening from forward growth and compares injuries that detach a nail with damage to the tissue that produces it.",
+      "meaning": "Figure 11 shows a cross-section through the nail and labels the bed and horny layer. King distinguishes thickening from forward growth and notes that regrowth depends on whether the injury damages the tissue that makes the nail.",
       "aliases": [
         "nail bed",
         "fingernail growth",
@@ -15623,7 +15639,7 @@
     "id": "urine-doctors-king",
     "category": "physicians",
     "title": "Urine doctors versus chemical and microscopic examination",
-    "summary": "King distinguishes the color and apparent deposits of a urine sample from what can be determined by examination. He criticizes practitioners who said they could diagnose any disease by sight alone.",
+    "summary": "King criticizes ‘urine doctors’ who claimed to recognize any disease by looking at a sample. He distinguishes color and visible deposits from what chemical analysis and microscopy might reveal; even similar-looking samples could differ.",
     "refs": [
       {
         "book": "king-1858",
@@ -15643,7 +15659,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes the color and apparent deposits of a urine sample from what can be determined by examination. He criticizes practitioners who said they could diagnose any disease by sight alone.",
+      "meaning": "King criticizes ‘urine doctors’ who claimed to recognize any disease by looking at a sample. He distinguishes color and visible deposits from what chemical analysis and microscopy might reveal; even similar-looking samples could differ.",
       "aliases": [
         "uroscopy",
         "urine doctors",
@@ -15717,7 +15733,7 @@
     "id": "grief-sleep-king",
     "category": "conditions",
     "title": "Grief, appetite, and opposite changes in sleep",
-    "summary": "King associates prolonged grief with poor appetite, loss of weight and disturbance of sleep. He specifically records wakefulness in some people and greater sleepiness in others. He also discusses companionship and how loved ones convey sad news.",
+    "summary": "King associates prolonged grief with poor appetite and weight loss, but not with one fixed sleep pattern: some people stayed awake, while others slept more. The chapter also considers companionship and how loved ones communicate distressing news.",
     "refs": [
       {
         "book": "king-1858",
@@ -15732,7 +15748,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King associates prolonged grief with poor appetite, loss of weight and disturbance of sleep. He specifically records wakefulness in some people and greater sleepiness in others. He also discusses companionship and how loved ones convey sad news.",
+      "meaning": "King associates prolonged grief with poor appetite and weight loss, but not with one fixed sleep pattern: some people stayed awake, while others slept more. The chapter also considers companionship and how loved ones communicate distressing news.",
       "aliases": [
         "bereavement",
         "grief",
@@ -15870,7 +15886,7 @@
     "id": "grain-wood-dust-king",
     "category": "conditions",
     "title": "Dust in mills, cabinet shops, and textile rooms",
-    "summary": "King compares dusty trades rather than treating all coughs as the same. He links mill dust with wheezing and cough, cabinet-shop dust with throat and lung complaints, and dusty, damp weaving rooms with breathing and other symptoms.",
+    "summary": "King describes different work exposures under one heading: mill dust with coughing or wheezing, cabinet-shop dust with throat and lung complaints, and damp, dusty weaving rooms with breathing problems. The accounts are observations by trade, not comparative risk estimates.",
     "refs": [
       {
         "book": "king-1858",
@@ -15890,7 +15906,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares dusty trades rather than treating all coughs as the same. He links mill dust with wheezing and cough, cabinet-shop dust with throat and lung complaints, and dusty, damp weaving rooms with breathing and other symptoms.",
+      "meaning": "King describes different work exposures under one heading: mill dust with coughing or wheezing, cabinet-shop dust with throat and lung complaints, and damp, dusty weaving rooms with breathing problems. The accounts are observations by trade, not comparative risk estimates.",
       "aliases": [
         "millers",
         "cabinet-makers",
@@ -15944,7 +15960,7 @@
     "id": "brewers-fermentation-air-king",
     "category": "conditions",
     "title": "Brewers and fermentation air",
-    "summary": "King singles out carbonic acid gas from fermentation as distinct from the heat changes and alcohol-related problems he also describes among brewers. He places the gas under workplace exposures, not ingredients.",
+    "summary": "In his account of brewing hazards, King singles out ‘carbonic acid gas,’ the older name for carbon dioxide, released during fermentation. He treats this as a workplace-air exposure distinct from the heat changes and habitual drinking he also discusses.",
     "refs": [
       {
         "book": "king-1858",
@@ -15954,7 +15970,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King singles out carbonic acid gas from fermentation as distinct from the heat changes and alcohol-related problems he also describes among brewers. He places the gas under workplace exposures, not ingredients.",
+      "meaning": "In his account of brewing hazards, King singles out ‘carbonic acid gas,’ the older name for carbon dioxide, released during fermentation. He treats this as a workplace-air exposure distinct from the heat changes and habitual drinking he also discusses.",
       "aliases": [
         "breweries",
         "carbon dioxide",
@@ -15967,7 +15983,7 @@
     "id": "frog-blood-rouleaux-king",
     "category": "anatomy",
     "title": "Microscopic blood cells and rouleaux",
-    "summary": "King describes red cells grouping in stacks he compares with coins and distinguishes the white corpuscles by appearance. Figure 12 is captioned as frog blood; it is an illustration, not a modern clinical test.",
+    "summary": "King describes red cells that align like stacks of coins, now called rouleaux, and distinguishes white corpuscles by their appearance. Figure 12 is specifically labeled frog blood; it does not depict a human clinical specimen.",
     "refs": [
       {
         "book": "king-1858",
@@ -15977,7 +15993,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes red cells grouping in stacks he compares with coins and distinguishes the white corpuscles by appearance. Figure 12 is captioned as frog blood; it is an illustration, not a modern clinical test.",
+      "meaning": "King describes red cells that align like stacks of coins, now called rouleaux, and distinguishes white corpuscles by their appearance. Figure 12 is specifically labeled frog blood; it does not depict a human clinical specimen.",
       "aliases": [
         "blood corpuscles",
         "frog blood",
@@ -16237,7 +16253,7 @@
     "id": "tertian-fever-king",
     "category": "conditions",
     "title": "Tertian fever: attacks on alternate days",
-    "summary": "King calls a pattern with attacks every forty-eight hours tertian. He distinguishes it from daily quotidian and every-third-day quartan patterns; he also records double attacks within the same cycle.",
+    "summary": "King’s fever categories describe timing: quotidian attacks recur daily, tertian every other day and quartan every third day, counting the first attack as day one. He also records double attacks; the labels alone do not establish a modern diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -16252,7 +16268,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King calls a pattern with attacks every forty-eight hours tertian. He distinguishes it from daily quotidian and every-third-day quartan patterns; he also records double attacks within the same cycle.",
+      "meaning": "King’s fever categories describe timing: quotidian attacks recur daily, tertian every other day and quartan every third day, counting the first attack as day one. He also records double attacks; the labels alone do not establish a modern diagnosis.",
       "aliases": [
         "tertian",
         "alternate-day chills",
@@ -16482,7 +16498,7 @@
     "id": "typhoid-stage-king",
     "category": "conditions",
     "title": "A typhoid state was not always typhoid fever",
-    "summary": "King uses typhoid state to describe severe prostration or altered awareness during other fevers, not as proof that the patient had typhoid fever. He makes the distinction repeatedly in his general and remittent accounts.",
+    "summary": "King uses ‘typhoid state’ for profound weakness or disturbed awareness that may accompany several fevers. It is not his diagnosis of typhoid fever, which he discusses separately and compares with typhus.",
     "refs": [
       {
         "book": "king-1858",
@@ -16517,7 +16533,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King uses typhoid state to describe severe prostration or altered awareness during other fevers, not as proof that the patient had typhoid fever. He makes the distinction repeatedly in his general and remittent accounts.",
+      "meaning": "King uses ‘typhoid state’ for profound weakness or disturbed awareness that may accompany several fevers. It is not his diagnosis of typhoid fever, which he discusses separately and compares with typhus.",
       "aliases": [
         "typhoid stage",
         "prostration",
@@ -29008,9 +29024,9 @@
   },
   {
     "id": "buchan1825-enclosed-air",
-    "title": "Crowded Rooms, Jails and Enclosed Fires",
+    "title": "Crowded rooms, jails and the danger of enclosed fires",
     "category": "History",
-    "summary": "Buchan discusses air movement, conditions in jails and crowded assembly rooms, and fatal suffocation in small rooms with fires. Some of his explanations reflect the period’s language of unhealthy air.",
+    "summary": "Buchan describes faintness in crowded rooms, the spread of fever from overcrowded jails and fatal suffocation in small rooms with fires. These are different reported dangers that the author grouped under health and the circulation of air.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29035,15 +29051,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan discusses air movement, conditions in jails and crowded assembly rooms, and fatal suffocation in small rooms with fires. Some of his explanations reflect the period’s language of unhealthy air.",
+      "meaning": "Buchan describes faintness in crowded rooms, the spread of fever from overcrowded jails and fatal suffocation in small rooms with fires. These are different reported dangers that the author grouped under health and the circulation of air.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-cleanliness-and-sewers",
-    "title": "Cleanliness and Municipal Sewers",
+    "title": "Cleanliness from the kitchen to the city sewer",
     "category": "History",
-    "summary": "Buchan links public and household sanitation; he cites a historical example of municipal sewerage and discusses cleanliness in the supply of food.",
+    "summary": "Buchan moves between personal washing, clean handling of provisions and city sewerage. He treats cleanliness as a responsibility beyond the individual household, even though he also uses the period’s ideas about infectious air to explain its value.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29068,15 +29084,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan links public and household sanitation; he cites a historical example of municipal sewerage and discusses cleanliness in the supply of food.",
+      "meaning": "Buchan moves between personal washing, clean handling of provisions and city sewerage. He treats cleanliness as a responsibility beyond the individual household, even though he also uses the period’s ideas about infectious air to explain its value.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-household-infection",
-    "title": "Household Infection and Caregiver Exposure",
+    "title": "Infection at home: the people nursing the sick",
     "category": "History",
-    "summary": "The infection chapter discusses crowded sickrooms, visitors, clothing and movement through seaports, and recounts a family in which illness followed a succession of relatives nursing their mother.",
+    "summary": "Buchan recounts illness in a family after relatives took turns nursing their mother. Alongside the story he discusses crowded sickrooms, visitors and clothing, then considers ports and quarantine. The family story shows the timing of illness, not which route transmitted it.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29111,15 +29127,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The infection chapter discusses crowded sickrooms, visitors, clothing and movement through seaports, and recounts a family in which illness followed a succession of relatives nursing their mother.",
+      "meaning": "Buchan recounts illness in a family after relatives took turns nursing their mother. Alongside the story he discusses crowded sickrooms, visitors and clothing, then considers ports and quarantine. The family story shows the timing of illness, not which route transmitted it.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-urine-inspection",
-    "title": "Urine Appearance and Diagnostic Limits",
+    "title": "Why Buchan rejected diagnosis by urine appearance alone",
     "category": "History",
-    "summary": "Buchan acknowledges numerous reasons urine quantity and appearance can change, and criticizes claims that inspection of a sample alone can reliably establish a diagnosis.",
+    "summary": "Buchan notes that both the amount and appearance of urine can vary for many reasons. He argues against declaring the nature of an illness from looking at a single sample without other information about the patient.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29134,15 +29150,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan acknowledges numerous reasons urine quantity and appearance can change, and criticizes claims that inspection of a sample alone can reliably establish a diagnosis.",
+      "meaning": "Buchan notes that both the amount and appearance of urine can vary for many reasons. He argues against declaring the nature of an illness from looking at a single sample without other information about the patient.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-taking-a-history",
-    "title": "Questions Before Treating Illness",
+    "title": "The questions Buchan wanted asked before treatment",
     "category": "History",
-    "summary": "The opening of Part II emphasizes age, diet, lifestyle and bodily functions when trying to understand illness and closes by defending plain language.",
+    "summary": "Buchan separates recognizing an illness from deciding what to do about it. He calls for asking about age, food, habits and changes in bodily functions, and closes by insisting that patients should be able to read and understand the resulting directions.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29172,15 +29188,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The opening of Part II emphasizes age, diet, lifestyle and bodily functions when trying to understand illness and closes by defending plain language.",
+      "meaning": "Buchan separates recognizing an illness from deciding what to do about it. He calls for asking about age, food, habits and changes in bodily functions, and closes by insisting that patients should be able to read and understand the resulting directions.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-fever-classification",
-    "title": "How Buchan Classified Fevers",
+    "title": "Buchan’s fever categories: continuous versus recurring",
     "category": "History",
-    "summary": "Buchan separates continuing fevers, further divided into acute, slow and malignant, from recurring fevers or agues. The categories describe period patterns and do not each map to a single modern diagnosis.",
+    "summary": "Buchan starts with the pattern through time: a continuing fever versus recurring attacks, then divides the continuing type into acute, slow and malignant forms. These headings help readers locate his descriptions; they are not one-to-one names for modern diagnoses.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29210,15 +29226,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan separates continuing fevers, further divided into acute, slow and malignant, from recurring fevers or agues. The categories describe period patterns and do not each map to a single modern diagnosis.",
+      "meaning": "Buchan starts with the pattern through time: a continuing fever versus recurring attacks, then divides the continuing type into acute, slow and malignant forms. These headings help readers locate his descriptions; they are not one-to-one names for modern diagnoses.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-ague-conditions",
-    "title": "Ague: Recurring Fever and Historical Explanations",
+    "title": "Ague: intermittent fever in Buchan’s account",
     "category": "Conditions",
-    "summary": "Ague is presented as a fever with recurring attacks. Buchan relates it to particular places and exposures using the environmental explanations of his time, includes children among those affected, and criticizes unsupported remedies.",
+    "summary": "Buchan uses ague for a fever that comes in recurring attacks and describes phases within a fit. He records that children were affected in places where it was common, considers local environmental explanations and criticizes remedies promoted without support.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29243,15 +29259,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ague is presented as a fever with recurring attacks. Buchan relates it to particular places and exposures using the environmental explanations of his time, includes children among those affected, and criticizes unsupported remedies.",
+      "meaning": "Buchan uses ague for a fever that comes in recurring attacks and describes phases within a fit. He records that children were affected in places where it was common, considers local environmental explanations and criticizes remedies promoted without support.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-fever-regimen",
-    "title": "Fever and Routine Sweating in Historical Care",
+    "title": "Fever and Buchan’s objection to forced sweating",
     "category": "History",
-    "summary": "The author describes thirst and dryness and criticizes making people sweat as an automatic response to fever. The surrounding chapter also records medical practices that have since been superseded.",
+    "summary": "Buchan records thirst and dryness among the features of fever and questions making patients sweat as an automatic response. This is a disagreement within historical fever care, distinct from the descriptive observations in the same chapter.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29276,15 +29292,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author describes thirst and dryness and criticizes making people sweat as an automatic response to fever. The surrounding chapter also records medical practices that have since been superseded.",
+      "meaning": "Buchan records thirst and dryness among the features of fever and questions making patients sweat as an automatic response. This is a disagreement within historical fever care, distinct from the descriptive observations in the same chapter.",
       "aliases": []
     }
   },
   {
     "id": "measles-rash-sequence-north-1830",
     "category": "conditions",
-    "title": "Measles rash and cough in North’s account",
-    "summary": "North describes preceding fever, sharp cough, watery eyes and spots appearing first on the face, spreading downward and rising less than smallpox pustules.",
+    "title": "Measles: the cough and the rash’s order of appearance",
+    "summary": "North describes fever, a sharp cough and watery eyes before the eruption. The spots begin on the face and spread downward. He distinguishes their relatively flat appearance from the more raised pustules of smallpox and notes cough can persist.",
     "refs": [
       {
         "book": "north-1830",
@@ -29304,7 +29320,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes preceding fever, sharp cough, watery eyes and spots appearing first on the face, spreading downward and rising less than smallpox pustules.",
+      "meaning": "North describes fever, a sharp cough and watery eyes before the eruption. The spots begin on the face and spread downward. He distinguishes their relatively flat appearance from the more raised pustules of smallpox and notes cough can persist.",
       "aliases": [
         "Measles",
         "Rubeola"
@@ -29314,8 +29330,8 @@
   {
     "id": "north-cow-pock-north-1830",
     "category": "conditions",
-    "title": "How the book described cow-pock vaccination",
-    "summary": "The handbook describes the expected local change in a cow-pock lesion and reports period attempts to tell whether vaccination had taken; historical challenge procedures are not reproduced.",
+    "title": "Cow-pock vaccination: how the 1830 handbook judged a take",
+    "summary": "North records the sequence of local skin changes that practitioners expected after cow-pock vaccination and describes appearances they regarded as doubtful. The next page discusses a period attempt to verify protection, a different question from whether the local lesion changed.",
     "refs": [
       {
         "book": "north-1830",
@@ -29330,7 +29346,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The handbook describes the expected local change in a cow-pock lesion and reports period attempts to tell whether vaccination had taken; historical challenge procedures are not reproduced.",
+      "meaning": "North records the sequence of local skin changes that practitioners expected after cow-pock vaccination and describes appearances they regarded as doubtful. The next page discusses a period attempt to verify protection, a different question from whether the local lesion changed.",
       "aliases": [
         "Cowpox",
         "Cow-pock",
@@ -29341,8 +29357,8 @@
   {
     "id": "croup-warnings-north-1830",
     "category": "conditions",
-    "title": "Croup’s ringing cough and breathing changes",
-    "summary": "The description starts with hoarse or ringing cough and distinguishes the turn toward dangerous illness with changes such as visible blueness and weak pulse.",
+    "title": "Croup: from a ringing cough to labored breathing",
+    "summary": "The account starts with abrupt illness and a hoarse, ringing cough. North distinguishes those early observations from signs he associates with worsening illness, including blue lips or cheeks and a weakening pulse.",
     "refs": [
       {
         "book": "north-1830",
@@ -29357,7 +29373,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The description starts with hoarse or ringing cough and distinguishes the turn toward dangerous illness with changes such as visible blueness and weak pulse.",
+      "meaning": "The account starts with abrupt illness and a hoarse, ringing cough. North distinguishes those early observations from signs he associates with worsening illness, including blue lips or cheeks and a weakening pulse.",
       "aliases": [
         "Croup",
         "Hoarseness",
@@ -29368,8 +29384,8 @@
   {
     "id": "north-moist-dry-asthma-north-1830",
     "category": "conditions",
-    "title": "Moist and dry asthma",
-    "summary": "North classifies attacks according to whether sputum is regularly brought up, calling the groups humoral and nervous. These terms describe the historical scheme rather than modern causes.",
+    "title": "Moist and dry asthma in North’s classification",
+    "summary": "North divided attacks by whether the patient typically brought up mucus, calling the moist variety humoral and the dry variety nervous. The mucus distinction is a description; the historical names should not be read as proven causes.",
     "refs": [
       {
         "book": "north-1830",
@@ -29389,7 +29405,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North classifies attacks according to whether sputum is regularly brought up, calling the groups humoral and nervous. These terms describe the historical scheme rather than modern causes.",
+      "meaning": "North divided attacks by whether the patient typically brought up mucus, calling the moist variety humoral and the dry variety nervous. The mucus distinction is a description; the historical names should not be read as proven causes.",
       "aliases": [
         "Asthma",
         "Expectoration"
@@ -29399,8 +29415,8 @@
   {
     "id": "lead-workers-colic-north-1830",
     "category": "conditions",
-    "title": "The dry bellyache of lead workers",
-    "summary": "The book associates severe, prolonged colic and constipation with occupations including lead mining, smelting, plumbing, and making white lead. It records a work-related disease pattern independently of the obsolete remedies catalogued alongside it.",
+    "title": "Lead work and the “dry bellyache”",
+    "summary": "North reports persistent painful colic and constipation among people who mined or smelted lead, worked as plumbers, or made white lead. The passage is notable for linking a recognizable symptom pattern to particular occupations.",
     "refs": [
       {
         "book": "north-1830",
@@ -29415,7 +29431,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book associates severe, prolonged colic and constipation with occupations including lead mining, smelting, plumbing, and making white lead. It records a work-related disease pattern independently of the obsolete remedies catalogued alongside it.",
+      "meaning": "North reports persistent painful colic and constipation among people who mined or smelted lead, worked as plumbers, or made white lead. The passage is notable for linking a recognizable symptom pattern to particular occupations.",
       "aliases": [
         "Lead colic",
         "Dry bellyache",
@@ -29426,8 +29442,8 @@
   {
     "id": "consumption-progression-north-1830",
     "category": "conditions",
-    "title": "How North described consumption’s progression",
-    "summary": "The account moves from persistent dry cough to wasting, swollen legs and late loss of strength. North and Thomson supply different pre-microbial causal explanations for signs that the book describes in detail.",
+    "title": "North’s account of consumption: cough, wasting and weakness",
+    "summary": "The book follows a persistent dry cough through later wasting, swelling of the legs and increasing weakness. North and Thomson offer different period explanations, which the account can preserve separately from the symptoms described.",
     "refs": [
       {
         "book": "north-1830",
@@ -29452,7 +29468,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The account moves from persistent dry cough to wasting, swollen legs and late loss of strength. North and Thomson supply different pre-microbial causal explanations for signs that the book describes in detail.",
+      "meaning": "The book follows a persistent dry cough through later wasting, swelling of the legs and increasing weakness. North and Thomson offer different period explanations, which the account can preserve separately from the symptoms described.",
       "aliases": [
         "Consumption",
         "Wasting",
@@ -29463,8 +29479,8 @@
   {
     "id": "north-cholera-morbus-north-1830",
     "category": "conditions",
-    "title": "Cholera morbus in North’s 1830 text",
-    "summary": "North uses the term for sudden violent vomiting and purging with abdominal gripes, explaining it in terms of bile and irritation rather than a bacteriological diagnosis.",
+    "title": "Cholera morbus: a historical name for sudden digestive illness",
+    "summary": "North uses cholera morbus for a pattern of abrupt vomiting, purging and gripping abdominal pain. His explanations invoke bile and irritation; the heading alone does not establish what caused an individual case or identify epidemic cholera.",
     "refs": [
       {
         "book": "north-1830",
@@ -29484,7 +29500,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North uses the term for sudden violent vomiting and purging with abdominal gripes, explaining it in terms of bile and irritation rather than a bacteriological diagnosis.",
+      "meaning": "North uses cholera morbus for a pattern of abrupt vomiting, purging and gripping abdominal pain. His explanations invoke bile and irritation; the heading alone does not establish what caused an individual case or identify epidemic cholera.",
       "aliases": [
         "Cholera morbus",
         "Vomiting"
@@ -29494,8 +29510,8 @@
   {
     "id": "apothecary-units-north-1830",
     "category": "preparations",
-    "title": "Reading North’s apothecaries’ weights",
-    "summary": "The book follows its alphabetical drug list with a weight key, separating historical scruples, drachms and grains. These are useful when reading the source, not modern dosing conventions.",
+    "title": "Apothecaries’ weights in North’s handbook",
+    "summary": "North supplies a key to the old units used in the formulations around it, including the drachm, scruple and grain. Consult it to interpret the terms in the source, not to translate a historical formulation into a modern dose.",
     "refs": [
       {
         "book": "north-1830",
@@ -29510,7 +29526,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book follows its alphabetical drug list with a weight key, separating historical scruples, drachms and grains. These are useful when reading the source, not modern dosing conventions.",
+      "meaning": "North supplies a key to the old units used in the formulations around it, including the drachm, scruple and grain. Consult it to interpret the terms in the source, not to translate a historical formulation into a modern dose.",
       "aliases": [
         "Apothecaries’ weights",
         "Drachm",
@@ -29522,8 +29538,8 @@
   {
     "id": "north-pill-compounding-north-1830",
     "category": "preparations",
-    "title": "Why the pills were compounded",
-    "summary": "The text says a pill could cover an unpleasant taste and be prepared in advance; it describes how powder, gums and mucilage became a form separate from wine, tincture and infusion.",
+    "title": "Pill, tincture or infusion: what changed with the form",
+    "summary": "North explains that pills could disguise disagreeable flavors and carry small quantities. He distinguishes them from wine preparations, spirit-based tinctures and water-based infusions, which differ in how they hold or extract their ingredients.",
     "refs": [
       {
         "book": "north-1830",
@@ -29543,7 +29559,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text says a pill could cover an unpleasant taste and be prepared in advance; it describes how powder, gums and mucilage became a form separate from wine, tincture and infusion.",
+      "meaning": "North explains that pills could disguise disagreeable flavors and carry small quantities. He distinguishes them from wine preparations, spirit-based tinctures and water-based infusions, which differ in how they hold or extract their ingredients.",
       "aliases": [
         "Pills",
         "Mucilage",
@@ -29554,8 +29570,8 @@
   {
     "id": "north-jonas-rishel-north-1830",
     "category": "physicians",
-    "title": "How North compared Rishel and Thomson",
-    "summary": "North introduces a class of preparations from Jonas Rishel’s work on medical plants and says the two men’s steaming approaches were similar. He gives them separate preparation tables rather than treating the entire systems as identical.",
+    "title": "Rishel and Thomson: similar steam methods, separate formulas",
+    "summary": "North explicitly compares Jonas Rishel’s approach to heat and steam with Samuel Thomson’s. The book does not merge the systems: it prints Rishel’s formulas and then opens a separate preparation table modeled on Thomson.",
     "refs": [
       {
         "book": "north-1830",
@@ -29580,7 +29596,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North introduces a class of preparations from Jonas Rishel’s work on medical plants and says the two men’s steaming approaches were similar. He gives them separate preparation tables rather than treating the entire systems as identical.",
+      "meaning": "North explicitly compares Jonas Rishel’s approach to heat and steam with Samuel Thomson’s. The book does not merge the systems: it prints Rishel’s formulas and then opens a separate preparation table modeled on Thomson.",
       "aliases": [
         "Jonas Rishel",
         "Samuel Thomson",
@@ -29591,8 +29607,8 @@
   {
     "id": "patent-coffee-numbering-north-1830",
     "category": "preparations",
-    "title": "The “patent coffee” was Thomson’s No. 3",
-    "summary": "North records a numbered system for Thomson’s preparations. No. 3 was dubbed patent coffee and grouped with an older concept of canker; the name did not indicate a coffee bean preparation.",
+    "title": "Thomson’s No. 3: why the book says “patent coffee”",
+    "summary": "North lists preparations under Thomson’s numbers and calls No. 3 patent coffee. The nickname does not make it a coffee-bean preparation. The passage associates the mixture with Thomson’s broad period concept of canker.",
     "refs": [
       {
         "book": "north-1830",
@@ -29612,7 +29628,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North records a numbered system for Thomson’s preparations. No. 3 was dubbed patent coffee and grouped with an older concept of canker; the name did not indicate a coffee bean preparation.",
+      "meaning": "North lists preparations under Thomson’s numbers and calls No. 3 patent coffee. The nickname does not make it a coffee-bean preparation. The passage associates the mixture with Thomson’s broad period concept of canker.",
       "aliases": [
         "Patent coffee",
         "Thomsonian medicine",
@@ -29623,8 +29639,8 @@
   {
     "id": "north-sinapism-north-1830",
     "category": "preparations",
-    "title": "Sinapism: a mustard poultice",
-    "summary": "The book distinguishes mustard poultices from soothing poultices and discusses their intentionally irritating action. This is a historical pharmaceutical term rather than a recommendation.",
+    "title": "Sinapism: the historical mustard poultice",
+    "summary": "North distinguishes an intentionally irritating mustard poultice, called a sinapism, from soothing or other poultices. The word denotes a form of historical external treatment, not a particular disease.",
     "refs": [
       {
         "book": "north-1830",
@@ -29639,7 +29655,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book distinguishes mustard poultices from soothing poultices and discusses their intentionally irritating action. This is a historical pharmaceutical term rather than a recommendation.",
+      "meaning": "North distinguishes an intentionally irritating mustard poultice, called a sinapism, from soothing or other poultices. The word denotes a form of historical external treatment, not a particular disease.",
       "aliases": [
         "Mustard plaster",
         "Poultice",
@@ -36822,8 +36838,8 @@
   {
     "id": "gunn-foxglove-pulse",
     "category": "botanicals",
-    "title": "The foxglove effect Gunn could feel at the pulse",
-    "summary": "Gunn records a reduction in force and frequency of the pulse and distinguishes dropsy under the skin from fluid in cavities. He explicitly classifies injudicious foxglove use as poisonous.",
+    "title": "Foxglove and a Slower, Weaker Pulse",
+    "summary": "Gunn records that foxglove could reduce both the rate and force felt at the pulse. He describes its use under dropsy and separates fluid under the skin from fluid collected in cavities. Its measurable effects did not make it safe: he warns that injudicious use can poison.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36838,7 +36854,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn records a reduction in force and frequency of the pulse and distinguishes dropsy under the skin from fluid in cavities. He explicitly classifies injudicious foxglove use as poisonous.",
+      "meaning": "Gunn records that foxglove could reduce both the rate and force felt at the pulse. He describes its use under dropsy and separates fluid under the skin from fluid collected in cavities. Its measurable effects did not make it safe: he warns that injudicious use can poison.",
       "aliases": [
         "The foxglove effect Gunn could feel at the pulse"
       ]
@@ -36847,8 +36863,8 @@
   {
     "id": "gunn34-senna-trade",
     "category": "botanicals",
-    "title": "Alexandria senna and the problem of adulteration",
-    "summary": "Gunn traces the commercial name to Mediterranean trade, warns that imports were sometimes mixed with other leaves and compares American senna through natural history and the published example of Benjamin Smith Barton.",
+    "title": "Alexandria Senna and Adulterated Leaves",
+    "summary": "Gunn explains Alexandria senna as a name from trade, not a guarantee of purity. He describes other leaves mixed into imports, and considers the American plant separately with reference to Benjamin Smith Barton’s published account.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36868,7 +36884,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn traces the commercial name to Mediterranean trade, warns that imports were sometimes mixed with other leaves and compares American senna through natural history and the published example of Benjamin Smith Barton.",
+      "meaning": "Gunn explains Alexandria senna as a name from trade, not a guarantee of purity. He describes other leaves mixed into imports, and considers the American plant separately with reference to Benjamin Smith Barton’s published account.",
       "aliases": [
         "Alexandria senna",
         "American senna"
@@ -36878,8 +36894,8 @@
   {
     "id": "gunn34-manna-grades",
     "category": "botanicals",
-    "title": "Why apothecaries graded manna by feel and color",
-    "summary": "The manual describes the best commercial grade as pale, brittle and crumbly, and contrasts it with darker sticky grades. It compares the source with sap from tapped maple trees.",
+    "title": "How Apothecaries Recognized Grades of Manna",
+    "summary": "The manual compares manna obtained from tree sap with syrup tapped from maples. Pale pieces that broke or crumbled were judged differently from darker sticky grades. Color and texture were commercial criteria rather than a test of medical effectiveness.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36894,7 +36910,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual describes the best commercial grade as pale, brittle and crumbly, and contrasts it with darker sticky grades. It compares the source with sap from tapped maple trees.",
+      "meaning": "The manual compares manna obtained from tree sap with syrup tapped from maples. Pale pieces that broke or crumbled were judged differently from darker sticky grades. Color and texture were commercial criteria rather than a test of medical effectiveness.",
       "aliases": [
         "manna",
         "commercial grading"
@@ -36904,8 +36920,8 @@
   {
     "id": "gunn34-domestic-rhubarb",
     "category": "botanicals",
-    "title": "Rhubarb in the Knoxville garden",
-    "summary": "Gunn reports seeing rhubarb flourishing locally and uses that example to argue that North American cultivation could reduce dependence on imported medicinal plants.",
+    "title": "Rhubarb Growing in a Knoxville Garden",
+    "summary": "Gunn recalls seeing rhubarb thrive in Knoxville, a small observation with a commercial implication. He uses the garden example to argue that cultivation in North America might reduce dependence on imported medicinal plants.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36925,7 +36941,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn reports seeing rhubarb flourishing locally and uses that example to argue that North American cultivation could reduce dependence on imported medicinal plants.",
+      "meaning": "Gunn recalls seeing rhubarb thrive in Knoxville, a small observation with a commercial implication. He uses the garden example to argue that cultivation in North America might reduce dependence on imported medicinal plants.",
       "aliases": [
         "rhubarb",
         "Knoxville"
@@ -36935,8 +36951,8 @@
   {
     "id": "gunn34-butterfly-weed",
     "category": "botanicals",
-    "title": "Butterfly weed or pleurisy root in Gunn",
-    "summary": "Gunn distinguishes the plant by conspicuous flowers and downy seeds. The period name pleurisy root also records why historical practitioners discussed it alongside complaints of the chest and lungs.",
+    "title": "Butterfly Weed and the Name Pleurisy Root",
+    "summary": "Gunn recognizes the plant by its conspicuous flowers and downy seeds. The other name, pleurisy root, records an association with chest complaints in older materia medica; it does not itself show that the root treated pleurisy effectively.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36956,7 +36972,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes the plant by conspicuous flowers and downy seeds. The period name pleurisy root also records why historical practitioners discussed it alongside complaints of the chest and lungs.",
+      "meaning": "Gunn recognizes the plant by its conspicuous flowers and downy seeds. The other name, pleurisy root, records an association with chest complaints in older materia medica; it does not itself show that the root treated pleurisy effectively.",
       "aliases": [
         "pleurisy root",
         "butterfly weed"
@@ -36966,8 +36982,8 @@
   {
     "id": "gunn34-arterial-plate",
     "category": "anatomy",
-    "title": "The arm’s arteries in color",
-    "summary": "The original volume interrupts the historical surgery chapter with an illustration color-marking the major vessels of the arm. The digital plate and its blank reverse are preserved in the NLM facsimile.",
+    "title": "The Arm’s Arteries in the Original Color Plate",
+    "summary": "Gunn’s surgery chapter interrupts its prose with a color plate of the major vessels of the arm. It lets readers follow their paths as spatial relationships rather than as a list of names. The blank reverse in the NLM facsimile is not a missing page of surgery text.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36977,7 +36993,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The original volume interrupts the historical surgery chapter with an illustration color-marking the major vessels of the arm. The digital plate and its blank reverse are preserved in the NLM facsimile.",
+      "meaning": "Gunn’s surgery chapter interrupts its prose with a color plate of the major vessels of the arm. It lets readers follow their paths as spatial relationships rather than as a list of names. The blank reverse in the NLM facsimile is not a missing page of surgery text.",
       "aliases": [
         "arteries of the arm",
         "anatomical plate"
@@ -36987,8 +37003,8 @@
   {
     "id": "gunn34-compound-injury",
     "category": "reference",
-    "title": "What Gunn called a compound accident",
-    "summary": "Gunn separates injuries occurring together from simple examples that can be discussed one body part at a time. His example considers a fracture and a dislocation in the same event.",
+    "title": "When Fracture and Dislocation Occurred Together",
+    "summary": "Gunn’s compound accident means several injuries arising from one event. His example combines a fracture and dislocation, which cannot be understood by treating each as if the other were absent. It differs from the book’s simpler descriptions of injury at one site.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -37003,7 +37019,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn separates injuries occurring together from simple examples that can be discussed one body part at a time. His example considers a fracture and a dislocation in the same event.",
+      "meaning": "Gunn’s compound accident means several injuries arising from one event. His example combines a fracture and dislocation, which cannot be understood by treating each as if the other were absent. It differs from the book’s simpler descriptions of injury at one site.",
       "aliases": [
         "compound accident",
         "dislocation",
@@ -37014,8 +37030,8 @@
   {
     "id": "gunn34-cholera-opening",
     "category": "reference",
-    "title": "Gunn's account of the early nineteenth-century cholera epidemic",
-    "summary": "The chapter starts with reports of spread from 1817 and combines patient observations from many countries. Gunn separates geographic comparisons from his survey of the highly disputed period treatments.",
+    "title": "How Gunn Collected Accounts of the Early Cholera Epidemic",
+    "summary": "Gunn opens with reports of spread beginning in 1817 and brings together observations from different countries. Geography and symptom patterns are one strand of the chapter, while the heavily disputed period treatments are another.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -37035,7 +37051,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The chapter starts with reports of spread from 1817 and combines patient observations from many countries. Gunn separates geographic comparisons from his survey of the highly disputed period treatments.",
+      "meaning": "Gunn opens with reports of spread beginning in 1817 and brings together observations from different countries. Geography and symptom patterns are one strand of the chapter, while the heavily disputed period treatments are another.",
       "aliases": [
         "epidemic cholera",
         "cholera epidemic"
@@ -37045,8 +37061,8 @@
   {
     "id": "gunn34-cholera-warning-signs",
     "category": "symptoms",
-    "title": "Early signs and collapse in Gunn’s cholera chapter",
-    "summary": "Gunn distinguishes early bowel trouble from later cramps and circulatory collapse. He notes that quickly fatal cases did not always show the expected sequence, an important detail in the historical description.",
+    "title": "Early Bowel Symptoms and Collapse in Cholera",
+    "summary": "Gunn contrasts early bowel complaints with the cramps and circulatory collapse that might follow. He also notes exceptions: some quickly fatal cases did not go through the expected order. That makes the account richer than a rigid list of successive stages.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -37076,7 +37092,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes early bowel trouble from later cramps and circulatory collapse. He notes that quickly fatal cases did not always show the expected sequence, an important detail in the historical description.",
+      "meaning": "Gunn contrasts early bowel complaints with the cramps and circulatory collapse that might follow. He also notes exceptions: some quickly fatal cases did not go through the expected order. That makes the account richer than a rigid list of successive stages.",
       "aliases": [
         "premonitory symptoms",
         "cholera",
@@ -37087,8 +37103,8 @@
   {
     "id": "gunn34-gunn-tables",
     "category": "reference",
-    "title": "The sideways Tables of Medicines",
-    "summary": "The final numbered leaves are four sideways printed tables. The transcription scrambles some columns; the facsimile establishes that these leaves contain period tabular content, not a printed book index.",
+    "title": "The Sideways Tables of Medicines",
+    "summary": "The last numbered leaves are printed sideways and read as four medicine tables, not a book index. The OCR cuts across columns, so the facsimile is needed to recover the table layout. The tables document period prescribing, not current doses.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -37113,7 +37129,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The final numbered leaves are four sideways printed tables. The transcription scrambles some columns; the facsimile establishes that these leaves contain period tabular content, not a printed book index.",
+      "meaning": "The last numbered leaves are printed sideways and read as four medicine tables, not a book index. The OCR cuts across columns, so the facsimile is needed to recover the table layout. The tables document period prescribing, not current doses.",
       "aliases": [
         "table of medicines",
         "sideways tables"
@@ -37122,9 +37138,9 @@
   },
   {
     "id": "ewell1847-medical-companion-tenth",
-    "title": "The Medical Companion: 1847 tenth edition",
+    "title": "What Identifies Ewell’s 1847 Tenth Edition",
     "category": "History",
-    "summary": "The title page and copyright notice establish the revised edition and its scope; reprinted correspondence elsewhere is substantially earlier and does not date this copy.",
+    "summary": "The title and copyright pages identify this as the revised tenth edition of The Medical Companion. Later printings preserve earlier letters and endorsements, so those dates identify the documents printed inside, not the publication year of this copy.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37144,7 +37160,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The title page and copyright notice establish the revised edition and its scope; reprinted correspondence elsewhere is substantially earlier and does not date this copy.",
+      "meaning": "The title and copyright pages identify this as the revised tenth edition of The Medical Companion. Later printings preserve earlier letters and endorsements, so those dates identify the documents printed inside, not the publication year of this copy.",
       "aliases": [
         "Family Physician",
         "James Ewell"
@@ -37153,9 +37169,9 @@
   },
   {
     "id": "ewell1847-rush-american-manual",
-    "title": "Benjamin Rush’s unrealized family manual",
+    "title": "Benjamin Rush’s Unfinished Idea for an American Family Manual",
     "category": "History",
-    "summary": "Ashton Alexander recalls that Rush wanted a family medicine book adapted to the United States; Caldwell separately highlights locally accessible plant materials for rural readers.",
+    "summary": "Ashton Alexander recalls Rush wanting a family guide suited to the United States rather than imported wholesale from abroad. Caldwell’s separate endorsement supplies a practical reason: rural readers could obtain local plant materials that were hard to replace with imports.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37170,7 +37186,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ashton Alexander recalls that Rush wanted a family medicine book adapted to the United States; Caldwell separately highlights locally accessible plant materials for rural readers.",
+      "meaning": "Ashton Alexander recalls Rush wanting a family guide suited to the United States rather than imported wholesale from abroad. Caldwell’s separate endorsement supplies a practical reason: rural readers could obtain local plant materials that were hard to replace with imports.",
       "aliases": [
         "domestic medicine",
         "rural medicine"
@@ -37179,9 +37195,9 @@
   },
   {
     "id": "ewell1847-jefferson-ewell",
-    "title": "Thomas Jefferson’s letter to James Ewell",
+    "title": "Jefferson’s 1808 Letter to James Ewell",
     "category": "History",
-    "summary": "Read the original dedication alongside Jefferson’s letter of March 1, 1808, which recalls Ewell’s father and comments on the book’s accessible design.",
+    "summary": "The dedication and the reprinted letter are separate documents. In his March 1, 1808 reply, Jefferson recalls Ewell’s father and comments on the book’s accessibility. The letter establishes a contemporary response to the writing, not proof of its remedies.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37201,7 +37217,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Read the original dedication alongside Jefferson’s letter of March 1, 1808, which recalls Ewell’s father and comments on the book’s accessible design.",
+      "meaning": "The dedication and the reprinted letter are separate documents. In his March 1, 1808 reply, Jefferson recalls Ewell’s father and comments on the book’s accessibility. The letter establishes a contemporary response to the writing, not proof of its remedies.",
       "aliases": [
         "Thomas Jefferson",
         "James Ewell"
@@ -37210,9 +37226,9 @@
   },
   {
     "id": "ewell1847-open-knowledge-early-medicine",
-    "title": "The debate over public medical knowledge",
+    "title": "The Debate Over Publishing Medical Knowledge for Families",
     "category": "History",
-    "summary": "The reproduced Medical Repository review contrasts sharing knowledge with secret proprietary remedies, while taking seriously critics’ worries about poorly informed practice.",
+    "summary": "The reprinted Medical Repository review argues that sharing medical knowledge can weaken the appeal of secret commercial remedies. It also acknowledges a serious objection: readers with incomplete knowledge could misapply what they read. Both concerns shaped the argument for a household manual.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37232,7 +37248,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The reproduced Medical Repository review contrasts sharing knowledge with secret proprietary remedies, while taking seriously critics’ worries about poorly informed practice.",
+      "meaning": "The reprinted Medical Repository review argues that sharing medical knowledge can weaken the appeal of secret commercial remedies. It also acknowledges a serious objection: readers with incomplete knowledge could misapply what they read. Both concerns shaped the argument for a household manual.",
       "aliases": [
         "Medical Repository",
         "patent nostrums",
@@ -37242,9 +37258,9 @@
   },
   {
     "id": "ewell1847-ewell-vaccination",
-    "title": "Vaccine material from Jefferson to Savannah",
+    "title": "How Ewell’s Memoir Traces Vaccine Material to Savannah",
     "category": "History",
-    "summary": "The tenth-edition memoir says Jefferson gave Ewell vaccine material received through Waterhouse and attributes Savannah’s first vaccination to Ewell. This is the memoir’s account.",
+    "summary": "The memoir says Jefferson received vaccine material through Waterhouse and gave some to Ewell. It connects that chain with what it calls Savannah’s first vaccination. The path and the priority claim are attributed to the memoir rather than independently confirmed by the book.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37264,7 +37280,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The tenth-edition memoir says Jefferson gave Ewell vaccine material received through Waterhouse and attributes Savannah’s first vaccination to Ewell. This is the memoir’s account.",
+      "meaning": "The memoir says Jefferson received vaccine material through Waterhouse and gave some to Ewell. It connects that chain with what it calls Savannah’s first vaccination. The path and the priority claim are attributed to the memoir rather than independently confirmed by the book.",
       "aliases": [
         "smallpox",
         "Benjamin Waterhouse",
@@ -37274,9 +37290,9 @@
   },
   {
     "id": "ewell1847-family-medicine-chests",
-    "title": "The household manual and medicine chest",
+    "title": "Why Ewell Paired a Household Book With a Medicine Chest",
     "category": "History",
-    "summary": "The memoir joins a portable book and medicine chest to a practical problem: distance from professionally trained help. The preface names both rural and maritime readers.",
+    "summary": "In the memoir and preface, the portable chest and manual solve related problems: readers might have neither a practitioner nearby nor easy access to supplies. Ewell names rural households and people at sea, readers for whom those distances were especially important.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37301,7 +37317,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The memoir joins a portable book and medicine chest to a practical problem: distance from professionally trained help. The preface names both rural and maritime readers.",
+      "meaning": "In the memoir and preface, the portable chest and manual solve related problems: readers might have neither a practitioner nearby nor easy access to supplies. Ewell names rural households and people at sea, readers for whom those distances were especially important.",
       "aliases": [
         "family dispensatory",
         "domestic medicine"
@@ -37310,9 +37326,9 @@
   },
   {
     "id": "ewell1847-edition-layering",
-    "title": "How the tenth edition preserves older material",
+    "title": "How the Tenth Edition Reused Earlier Material",
     "category": "History",
-    "summary": "Earlier correspondence and a preface referring to the eighth edition remain inside a later copy; the memoir names revisers and records that some text from previous editions was omitted.",
+    "summary": "An older preface still refers to the eighth edition, and earlier correspondence sits alongside the newer title page. The memoir identifies people who revised the text and says some material was removed. Those layers explain why not everything in the 1847 copy was written for that edition.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37347,7 +37363,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Earlier correspondence and a preface referring to the eighth edition remain inside a later copy; the memoir names revisers and records that some text from previous editions was omitted.",
+      "meaning": "An older preface still refers to the eighth edition, and earlier correspondence sits alongside the newer title page. The memoir identifies people who revised the text and says some material was removed. Those layers explain why not everything in the 1847 copy was written for that edition.",
       "aliases": [
         "editions",
         "Mason L. Weems"
@@ -37356,9 +37372,9 @@
   },
   {
     "id": "ewell1847-non-naturals",
-    "title": "The non-naturals in Ewell’s hygiene plan",
+    "title": "What Ewell Called the ‘Non-Naturals’",
     "category": "History",
-    "summary": "The term appears in the preface under means of preserving health; the book identifies air, food, exercise, sleep, evacuations and passions as its hygiene topics.",
+    "summary": "Ewell uses an inherited medical term to organize ordinary influences on health: air, food, exercise, sleep, evacuations and passions. Non-naturals here does not mean unnatural substances; it identifies matters of daily life treated separately from the structures of the body.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37378,7 +37394,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The term appears in the preface under means of preserving health; the book identifies air, food, exercise, sleep, evacuations and passions as its hygiene topics.",
+      "meaning": "Ewell uses an inherited medical term to organize ordinary influences on health: air, food, exercise, sleep, evacuations and passions. Non-naturals here does not mean unnatural substances; it identifies matters of daily life treated separately from the structures of the body.",
       "aliases": [
         "hygieine",
         "regimen"
@@ -37387,9 +37403,9 @@
   },
   {
     "id": "ewell1847-selective-cure-reports",
-    "title": "Why success stories are not an impartial record",
+    "title": "Ewell’s Objection to Selective Cure Reports",
     "category": "History",
-    "summary": "Ewell objects to advertising cures without counting deaths and failures, as part of a broader objection to secret remedies used indiscriminately.",
+    "summary": "Ewell asks why secret-remedy advertising lists successes but does not count the deaths and failures. His argument is about the missing part of the record: favorable stories cannot show what happens across everyone who received the remedy.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37414,7 +37430,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell objects to advertising cures without counting deaths and failures, as part of a broader objection to secret remedies used indiscriminately.",
+      "meaning": "Ewell asks why secret-remedy advertising lists successes but does not count the deaths and failures. His argument is about the missing part of the record: favorable stories cannot show what happens across everyone who received the remedy.",
       "aliases": [
         "nostrums",
         "medical evidence",
@@ -37424,9 +37440,9 @@
   },
   {
     "id": "ewell1847-savannah-seamen",
-    "title": "Ewell’s Savannah seamen’s hospital in 1805",
+    "title": "Ventilation and Nursing at Ewell’s Savannah Hospital",
     "category": "History",
-    "summary": "Ewell describes ventilation, clean bedding and nursing as part of his seamen’s hospital, and attributes results to the regimen. His reported experience is not a controlled comparison.",
+    "summary": "Ewell describes clean bedding, nursing and air circulation at the seamen’s hospital in 1805. He connects the regimen with the results he reports. The details reveal his priorities for ward care, but no comparison group establishes which change produced those results.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37446,7 +37462,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes ventilation, clean bedding and nursing as part of his seamen’s hospital, and attributes results to the regimen. His reported experience is not a controlled comparison.",
+      "meaning": "Ewell describes clean bedding, nursing and air circulation at the seamen’s hospital in 1805. He connects the regimen with the results he reports. The details reveal his priorities for ward care, but no comparison group establishes which change produced those results.",
       "aliases": [
         "maritime hygiene",
         "hospital history"
@@ -37455,9 +37471,9 @@
   },
   {
     "id": "ewell1847-human-machine",
-    "title": "Anatomy as the study of the human machine",
+    "title": "Ewell’s Mechanical Analogies for Anatomy",
     "category": "History",
-    "summary": "Ewell moves from poetry and theological framing to anatomical analogies of clockwork, architecture and pulleys for a household audience.",
+    "summary": "Ewell introduces what he calls the human machine through poetry, religious framing, and analogies to architecture, a clock and pulleys. The metaphors make structure and motion accessible to readers without a dissection table; they are not a literal mechanics of the whole body.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37482,7 +37498,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell moves from poetry and theological framing to anatomical analogies of clockwork, architecture and pulleys for a household audience.",
+      "meaning": "Ewell introduces what he calls the human machine through poetry, religious framing, and analogies to architecture, a clock and pulleys. The metaphors make structure and motion accessible to readers without a dissection table; they are not a literal mechanics of the whole body.",
       "aliases": [
         "Galen",
         "Cheselden",
@@ -37492,9 +37508,9 @@
   },
   {
     "id": "ewell1847-tendon-ligament",
-    "title": "Tendons, ligaments and cartilage in Ewell",
+    "title": "Tendons, Ligaments, and Cartilage Have Different Jobs",
     "category": "Anatomy",
-    "summary": "The author compares moving joint surfaces, support between bones and noncontractile cords that transfer force from muscle.",
+    "summary": "Ewell distinguishes a tendon that transfers pull from a muscle, a ligament connecting and supporting bones, and cartilage at moving joint surfaces. These are three separate structures, even though all appear together in the working joint.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37514,7 +37530,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author compares moving joint surfaces, support between bones and noncontractile cords that transfer force from muscle.",
+      "meaning": "Ewell distinguishes a tendon that transfers pull from a muscle, a ligament connecting and supporting bones, and cartilage at moving joint surfaces. These are three separate structures, even though all appear together in the working joint.",
       "aliases": [
         "periosteum",
         "cartilage",
@@ -37525,9 +37541,9 @@
   },
   {
     "id": "ewell1847-pulse-veins",
-    "title": "Pulse and valves in the circulation",
+    "title": "The Pulse in Arteries and Valves in Veins",
     "category": "Anatomy",
-    "summary": "The text contrasts arterial pulsation and venous valves and traces blood away from and back to the heart.",
+    "summary": "Ewell separates the pulsation felt in arteries from the valves found along veins. His account gives readers two distinct features of circulation: the beat transmitted into arteries from the heart, and the structures that limit backward flow in veins.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37542,7 +37558,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The text contrasts arterial pulsation and venous valves and traces blood away from and back to the heart.",
+      "meaning": "Ewell separates the pulsation felt in arteries from the valves found along veins. His account gives readers two distinct features of circulation: the beat transmitted into arteries from the heart, and the structures that limit backward flow in veins.",
       "aliases": [
         "artery",
         "vein",
@@ -37552,9 +37568,9 @@
   },
   {
     "id": "ewell1847-scarf-skin",
-    "title": "Scarf skin and insensible perspiration",
+    "title": "Scarf Skin and Perspiration Too Fine to See",
     "category": "History",
-    "summary": "Ewell describes the superficial skin and sensory structures, then interprets perspiration through a theory of retained humours that belongs to the period.",
+    "summary": "Scarf skin is Ewell’s name for the superficial covering. He distinguishes it from structures involved in sensation and describes insensible perspiration as loss not usually noticed on the surface. His explanation in terms of retaining humours belongs to older physiology.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37574,7 +37590,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes the superficial skin and sensory structures, then interprets perspiration through a theory of retained humours that belongs to the period.",
+      "meaning": "Scarf skin is Ewell’s name for the superficial covering. He distinguishes it from structures involved in sensation and describes insensible perspiration as loss not usually noticed on the surface. His explanation in terms of retaining humours belongs to older physiology.",
       "aliases": [
         "cuticle",
         "cutaneous chimneys",
@@ -37584,9 +37600,9 @@
   },
   {
     "id": "ewell1847-harvey-circulation",
-    "title": "Harvey’s circulation as explained by Ewell",
+    "title": "The Longer Account of Harvey’s Circulation",
     "category": "Anatomy",
-    "summary": "The detailed account follows blood through the right side of the heart, lungs, left side, aorta and systemic veins. It clarifies an inconsistent abbreviated description on the preceding leaf.",
+    "summary": "The detailed passage traces blood through the right heart, lungs, left heart, and aorta before it returns through systemic veins. Follow that sequence rather than relying on a shorter, inconsistent explanation on the preceding leaf.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37601,7 +37617,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The pulmonary and systemic circuits form a continuous path through the heart.",
+      "meaning": "The detailed passage traces blood through the right heart, lungs, left heart, and aorta before it returns through systemic veins. Follow that sequence rather than relying on a shorter, inconsistent explanation on the preceding leaf.",
       "aliases": [
         "William Harvey",
         "circulation",
@@ -37612,8 +37628,8 @@
   {
     "id": "ewell-poisonous-nightshade-berries-ewell-1847",
     "category": "botanicals",
-    "title": "The attractive berries of poisonous nightshade",
-    "summary": "The handbook describes the berries changing color and specifically warns that appealing fruit had led to fatal childhood poisoning. Its historical therapeutic claims are not advice.",
+    "title": "Why Poisonous Nightshade Berries Alarmed Ewell",
+    "summary": "Ewell describes the berries changing color as they ripen and reports fatal poisonings among children drawn to the fruit. The visual attraction is central to his warning. Separately, the period’s medicinal claims do not establish a safe use.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37628,7 +37644,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The handbook describes the berries changing color and specifically warns that appealing fruit had led to fatal childhood poisoning. Its historical therapeutic claims are not advice.",
+      "meaning": "Ewell describes the berries changing color as they ripen and reports fatal poisonings among children drawn to the fruit. The visual attraction is central to his warning. Separately, the period’s medicinal claims do not establish a safe use.",
       "aliases": [
         "Nightshade",
         "Poisonous berries"
@@ -37638,8 +37654,8 @@
   {
     "id": "ewell-lungwort-lichen-ewell-1847",
     "category": "botanicals",
-    "title": "A lichen known as lungwort",
-    "summary": "Ewell records a lichen found on oak bark and associated its name with a lung-like appearance, comparing its traditional use to Iceland moss. The name lungwort can refer to unrelated organisms.",
+    "title": "A Bark-Dwelling Lichen Called Lungwort",
+    "summary": "Ewell describes lungwort growing on oak bark, takes the name from its lung-like look and compares its use with Iceland moss. Here the term describes a lichen; the same common word in another book may refer to an unrelated organism.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37654,7 +37670,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell records a lichen found on oak bark and associated its name with a lung-like appearance, comparing its traditional use to Iceland moss. The name lungwort can refer to unrelated organisms.",
+      "meaning": "Ewell describes lungwort growing on oak bark, takes the name from its lung-like look and compares its use with Iceland moss. Here the term describes a lichen; the same common word in another book may refer to an unrelated organism.",
       "aliases": [
         "Oak lichen",
         "Iceland moss",
@@ -37665,8 +37681,8 @@
   {
     "id": "ewell-lettuce-concentrate-ewell-1847",
     "category": "botanicals",
-    "title": "Garden lettuce sap in Ewell’s materia medica",
-    "summary": "Ewell credits Dr. Duncan and describes a concentrated milky lettuce sap once compared with opium as a sedative, not ordinary lettuce eaten in a meal.",
+    "title": "Why Ewell Distinguished Lettuce Sap From Lettuce as Food",
+    "summary": "Ewell credits Dr. Duncan for the concentrated milky sap discussed in his materia medica. Its historical reputation as a sedative was compared with opium, but that passage concerns a preparation from the plant, not lettuce eaten at the table.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37681,7 +37697,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell credits Dr. Duncan and describes a concentrated milky lettuce sap once compared with opium as a sedative, not ordinary lettuce eaten in a meal.",
+      "meaning": "Ewell credits Dr. Duncan for the concentrated milky sap discussed in his materia medica. Its historical reputation as a sedative was compared with opium, but that passage concerns a preparation from the plant, not lettuce eaten at the table.",
       "aliases": [
         "Lactucarium",
         "Lettuce opium",
@@ -37692,8 +37708,8 @@
   {
     "id": "ewell-lobelia-name-warning-ewell-1847",
     "category": "botanicals",
-    "title": "Ewell warns about a locally misidentified plant",
-    "summary": "Ewell’s historical discussion notes the risk of people calling a different botanical “lobelia.” A vernacular name alone was not enough to establish what source a practitioner was describing.",
+    "title": "Ewell on Plants Mistakenly Called Lobelia",
+    "summary": "Ewell describes a different plant being called lobelia in local use. That matters when comparing old reports: without a secure identification, the same written name does not show that practitioners used the same species.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37703,7 +37719,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell’s historical discussion notes the risk of people calling a different botanical “lobelia.” A vernacular name alone was not enough to establish what source a practitioner was describing.",
+      "meaning": "Ewell describes a different plant being called lobelia in local use. That matters when comparing old reports: without a secure identification, the same written name does not show that practitioners used the same species.",
       "aliases": [
         "Lobelia",
         "Plant identification"
@@ -37712,9 +37728,9 @@
   },
   {
     "id": "ewell1847-food-passage",
-    "title": "Digestive anatomy and the historical use of ‘chyle’",
+    "title": "From the Digestive Tract to the Veins: Ewell’s Account of Chyle",
     "category": "Anatomy",
-    "summary": "The author traces oral intake, stomach, bowel, lacteals and eventual venous entry. The text also uses chyle more broadly than current anatomy.",
+    "summary": "Ewell follows food from the mouth and stomach through the bowel, then describes lacteals carrying absorbed material toward the veins. Chyle is part of that account, though the boundaries of the term in this edition are broader than in current anatomy.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37744,7 +37760,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author traces oral intake, stomach, bowel, lacteals and eventual venous entry. The text also uses chyle more broadly than current anatomy.",
+      "meaning": "Ewell follows food from the mouth and stomach through the bowel, then describes lacteals carrying absorbed material toward the veins. Chyle is part of that account, though the boundaries of the term in this edition are broader than in current anatomy.",
       "aliases": [
         "lacteals",
         "chyle",
