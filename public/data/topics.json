@@ -53174,8 +53174,8 @@
   {
     "id": "gd-obstruction-types-goodenough-1904",
     "category": "conditions",
-    "title": "Mechanical obstruction, intussusception and strangulation",
-    "summary": "Goodenough distinguishes narrowing, twisting, internal hernia and intussusception, in which one segment of bowel enters another. The symptoms can overlap. In this account strangulation means the blood supply is compromised, not merely that contents cannot pass.",
+    "title": "Three ways the bowel could become blocked",
+    "summary": "Goodenough compares an intussusception to turning part of a glove finger into itself: one segment of bowel slides into the next. A volvulus twists, while a hernia can trap bowel in an opening. He uses strangulation for obstruction that also cuts off blood flow and admits pain or vomiting alone might not show which mechanism caused it.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53210,7 +53210,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough distinguishes narrowing, twisting, internal hernia and intussusception, in which one segment of bowel enters another. The symptoms can overlap. In this account strangulation means the blood supply is compromised, not merely that contents cannot pass.",
       "aliases": [
         "Volvulus",
         "Intussusception",
@@ -53221,8 +53220,8 @@
   {
     "id": "gd-hip-referred-pain-goodenough-1904",
     "category": "conditions",
-    "title": "When old hip disease was felt in the knee",
-    "summary": "Goodenough records mild lameness and knee or thigh pain before damage at the hip is obvious. He distinguishes that early presentation from shortening and deformity after structural changes in the joint.",
+    "title": "A painful knee could point back to the hip",
+    "summary": "Goodenough’s first stage of hip disease can be easy to miss: a slight limp and pain felt at the hip, front of the thigh, or knee. Later, he describes a child tilting the pelvis to bear weight on the sound leg. This can make the painful leg look longer even though the bones have not lengthened; late joint destruction can instead shorten it.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53237,7 +53236,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough records mild lameness and knee or thigh pain before damage at the hip is obvious. He distinguishes that early presentation from shortening and deformity after structural changes in the joint.",
       "aliases": [
         "Hip joint disease",
         "Referred pain"
@@ -53247,8 +53245,8 @@
   {
     "id": "gd-white-swelling-goodenough-1904",
     "category": "conditions",
-    "title": "What white swelling meant in 1904",
-    "summary": "Goodenough uses ‘white swelling’ for a chronic joint disease associated in this chapter with tuberculosis of the joint. The pale swelling explains the name; stiffness and deformation are discussed as separate effects of tissue and joint damage.",
+    "title": "‘White swelling’ was a historical name for chronic joint disease",
+    "summary": "Goodenough singles out the knee and uses the name for lasting swelling with stiffness. He associates it with tuberculosis outside the lungs and describes two ways motion could be lost: connective tissue contracted, or the joint’s bone, tendons and ligaments were damaged. The old term does not identify every swollen knee or establish what caused an individual case.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53263,7 +53261,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough uses ‘white swelling’ for a chronic joint disease associated in this chapter with tuberculosis of the joint. The pale swelling explains the name; stiffness and deformation are discussed as separate effects of tissue and joint damage.",
       "aliases": [
         "White swelling",
         "Tuberculous joint"
@@ -53273,8 +53270,8 @@
   {
     "id": "gd-brights-usage-goodenough-1904",
     "category": "conditions",
-    "title": "Bright's disease was not one unambiguous diagnosis",
-    "summary": "Goodenough reviews broad and narrow uses of ‘Bright’s disease’ and disputes treating it as a uniform diagnosis. A small contracted kidney and a large white kidney are contrasted by appearance and tissue changes.",
+    "title": "Why ‘Bright’s disease’ cannot identify one kidney condition",
+    "summary": "Goodenough says some authors used Bright’s disease for nearly any kidney disorder, some reserved it for prolonged illness with structural damage, and others would not use it at all. He describes a shrunken kidney with a thin outer cortex in one discussion and enlarged tissue in another. The name alone does not tell you which changes a historical writer meant.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53294,7 +53291,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough reviews broad and narrow uses of ‘Bright’s disease’ and disputes treating it as a uniform diagnosis. A small contracted kidney and a large white kidney are contrasted by appearance and tissue changes.",
       "aliases": [
         "Bright's disease",
         "Contracted kidney",
@@ -53305,8 +53301,8 @@
   {
     "id": "gd-floating-kidney-goodenough-1904",
     "category": "conditions",
-    "title": "Movable and floating kidney",
-    "summary": "Goodenough says a movable kidney can cause no symptoms. One patient reported feeling a shifting lump that had not been detected on a preoperative examination, illustrating why the book does not give one symptom list for all cases.",
+    "title": "A moving kidney versus a kidney described as ‘floating’",
+    "summary": "At the end of the congestion entry, Goodenough warns that symptoms do not reliably distinguish the two old terms and that some patients reported none. He discusses kidneys that can be displaced and distinguishes that idea from what he calls congenital wandering kidney. Pregnancy, injury and loss of supporting tissue appear among his historical explanations, not as proof of a cause in any one patient.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53321,7 +53317,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough says a movable kidney can cause no symptoms. One patient reported feeling a shifting lump that had not been detected on a preoperative examination, illustrating why the book does not give one symptom list for all cases.",
       "aliases": [
         "Wandering kidney",
         "Dislocated kidney"
@@ -53331,8 +53326,8 @@
   {
     "id": "gd-kidney-gravel-goodenough-1904",
     "category": "conditions",
-    "title": "Gravel, brick dust and kidney stones",
-    "summary": "Goodenough uses ‘gravel’ and ‘brick dust’ for visible urinary deposits, while distinguishing sediment from a moving stone that causes colic and a larger obstruction that can trap urine upstream.",
+    "title": "Why ‘brick dust’ in urine did not necessarily mean a stone",
+    "summary": "In Goodenough’s vocabulary ‘brick dust,’ sediment and gravel can describe material visible in urine. A calculus is a formed stone, which may stay in place or move. He separately explains that urine can back up inside the kidney when a stone or another obstruction blocks its outflow. Visible sediment, a stone, and collecting-system swelling are three different observations.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53357,7 +53352,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough uses ‘gravel’ and ‘brick dust’ for visible urinary deposits, while distinguishing sediment from a moving stone that causes colic and a larger obstruction that can trap urine upstream.",
       "aliases": [
         "Gravel",
         "Renal colic",
@@ -53368,8 +53362,8 @@
   {
     "id": "gd-portal-anatomy-goodenough-1904",
     "category": "anatomy",
-    "title": "Two paths bringing blood to the liver",
-    "summary": "The liver chapter contrasts the artery feeding the organ with blood returning from digestive organs and follows both to lobules. The cirrhosis pages apply this circulation to explain why disease in the liver could be accompanied by changes elsewhere.",
+    "title": "Two vessels carry blood into the liver, and a third route takes it out",
+    "summary": "The anatomy chapter follows the portal vein from the digestive organs and separately describes the artery branching around the same small units of liver tissue. It then follows the hepatic vein away from those units toward the vena cava. The later cirrhosis discussion uses that map to explain why a liver disorder can affect circulation upstream in the stomach and spleen.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53394,7 +53388,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The liver chapter contrasts the artery feeding the organ with blood returning from digestive organs and follows both to lobules. The cirrhosis pages apply this circulation to explain why disease in the liver could be accompanied by changes elsewhere.",
       "aliases": [
         "Liver lobules",
         "Portal circulation",
@@ -53405,8 +53398,8 @@
   {
     "id": "gd-yellow-atrophy-goodenough-1904",
     "category": "conditions",
-    "title": "Acute yellow atrophy and the editors' theory",
-    "summary": "The book associates acute yellow atrophy with rapid jaundice and collapse. Its editors distinguish what they observe from their own proposed mechanism of digestive poisons, which is not a modern explanation.",
+    "title": "The rapid course described as ‘acute yellow atrophy’",
+    "summary": "The entry calls this a rapidly destructive liver illness, sometimes running only about a week to ten days, with jaundice followed by collapse. The editor proposes poisons retained from the digestive tract and invokes the portal circulation to explain how they might reach the liver. That is his theory; it is not established by timing the illness or observing the jaundice.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53421,7 +53414,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book associates acute yellow atrophy with rapid jaundice and collapse. Its editors distinguish what they observe from their own proposed mechanism of digestive poisons, which is not a modern explanation.",
       "aliases": [
         "Yellow atrophy of liver",
         "Rapid jaundice"
@@ -53431,8 +53423,8 @@
   {
     "id": "gd-lockjaw-tetanus-goodenough-1904",
     "category": "conditions",
-    "title": "Lockjaw and the dispute over antitoxin",
-    "summary": "The book connects jaw and neck rigidity with wounds and describes later generalized spasm. It also preserves conflicting early twentieth-century attitudes toward antitoxin; those opinions are historical and not care guidance.",
+    "title": "Lockjaw and an early disagreement over serum",
+    "summary": "Goodenough reports stiffness appearing in the jaw and neck, then difficulty swallowing and involvement of other muscles. Contributors disagreed over antitoxin: the text contains a forceful rejection rather than unanimous agreement on serum. That opinion belongs to the period; current clinical care includes tetanus immune globulin to neutralize toxin not yet bound to nerves.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53452,7 +53444,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book connects jaw and neck rigidity with wounds and describes later generalized spasm. It also preserves conflicting early twentieth-century attitudes toward antitoxin; those opinions are historical and not care guidance.",
       "aliases": [
         "Tetanus",
         "Lockjaw"
@@ -53462,8 +53453,8 @@
   {
     "id": "gd-locomotor-signs-goodenough-1904",
     "category": "conditions",
-    "title": "Three named signs of locomotor ataxia",
-    "summary": "Goodenough’s locomotor-ataxia chapter groups Westphal’s absent knee jerk, the Argyll Robertson pupil sign and instability with the feet together (Romberg). Earlier pages describe shooting pain, an uncertain gait and altered sensation.",
+    "title": "Three tests the book grouped under locomotor ataxia",
+    "summary": "The entries distinguish three observations: the loss of the knee-jerk, a changed pupil reflex, and difficulty standing with the feet together and eyes closed. Goodenough names Westphal, Argyll Robertson and Romberg respectively. The first concerns a tendon reflex, the second the pupil, and the third the effect of taking vision away while standing.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53483,7 +53474,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough’s locomotor-ataxia chapter groups Westphal’s absent knee jerk, the Argyll Robertson pupil sign and instability with the feet together (Romberg). Earlier pages describe shooting pain, an uncertain gait and altered sensation.",
       "aliases": [
         "Locomotor ataxia",
         "Romberg",
@@ -53495,8 +53485,8 @@
   {
     "id": "gd-bronchitis-small-tubes-goodenough-1904",
     "category": "conditions",
-    "title": "Capillary bronchitis and the smallest airways",
-    "summary": "The book calls bronchitis in the smallest airways more dangerous because secretion may block air from reaching the terminal sacs. It contrasts scattered moist sounds with pitched sounds from partially narrowed airways.",
+    "title": "‘Capillary bronchitis’ meant the small breathing tubes",
+    "summary": "Goodenough is using ‘capillary’ to describe the narrow airways, not the tiny blood vessels. The chapter pictures inflammation and mucus descending the branching tubes; an amount of mucus that leaves a large passage open may nearly fill a small one. The next page connects altered breathing sounds with air still moving through partly narrowed passages.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53516,7 +53506,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book calls bronchitis in the smallest airways more dangerous because secretion may block air from reaching the terminal sacs. It contrasts scattered moist sounds with pitched sounds from partially narrowed airways.",
       "aliases": [
         "Capillary bronchitis",
         "Bronchial tubes"
@@ -53526,8 +53515,8 @@
   {
     "id": "gd-pneumonia-rusty-goodenough-1904",
     "category": "conditions",
-    "title": "Rust-colored sputum and stages in the pneumonia account",
-    "summary": "The book follows onset, rusty sputum, consolidation and possible recovery or tissue destruction. Its broader theory of circulating irritants is reported as period reasoning, not a current clinical explanation.",
+    "title": "What rust-colored sputum meant in Goodenough’s pneumonia timeline",
+    "summary": "Goodenough describes sputum becoming ‘rusty’ around the second or third day and attributes the color to small amounts of blood. He then describes later yellowish secretions and worsening signs in some cases. His sequence shows how the book followed change over time. It does not make rust color alone a diagnosis or establish the organism responsible.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53552,7 +53541,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book follows onset, rusty sputum, consolidation and possible recovery or tissue destruction. Its broader theory of circulating irritants is reported as period reasoning, not a current clinical explanation.",
       "aliases": [
         "Rusty sputum",
         "Consolidation",
@@ -53563,8 +53551,8 @@
   {
     "id": "gd-pleura-serous-goodenough-1904",
     "category": "anatomy",
-    "title": "Pleura: why the lining mattered",
-    "summary": "The chapter distinguishes serous membranes, including the pleura, from mucous linings. It describes adhesion and lingering fluid as distinct outcomes of inflammation in the chest lining.",
+    "title": "The pleura is a lining and covering, not the air space inside a lung",
+    "summary": "Goodenough calls the pleura a serous membrane, a thinner, watery-secreting tissue in contrast with the mucous linings of the air passages. The pneumonia pages distinguish inflammation extending to that covering from inflammation limited to the lung itself. They also say the pleura could become inflamed without pneumonia.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53579,7 +53567,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The chapter distinguishes serous membranes, including the pleura, from mucous linings. It describes adhesion and lingering fluid as distinct outcomes of inflammation in the chest lining.",
       "aliases": [
         "Pleuro-pneumonia",
         "Pleurisy",
@@ -53590,8 +53577,8 @@
   {
     "id": "gd-parotid-mumps-goodenough-1904",
     "category": "anatomy",
-    "title": "Parotid glands and the mumps chapter",
-    "summary": "Goodenough follows the parotid gland’s smaller ducts into one larger cheek duct on each side. In the mumps account, swelling is near the ear and cheek and can affect one side or both.",
+    "title": "Why mumps swelling appeared beside the ear",
+    "summary": "Goodenough places the parotid salivary gland below and around the ear and follows its duct across the cheek to an opening opposite an upper molar. He describes swelling in that region in the mumps chapter. This is why a swelling beside the ear can be in a gland whose secretion empties into the mouth, rather than in the ear itself.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53611,7 +53598,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough follows the parotid gland’s smaller ducts into one larger cheek duct on each side. In the mumps account, swelling is near the ear and cheek and can affect one side or both.",
       "aliases": [
         "Mumps",
         "Parotid gland",
@@ -53622,8 +53608,8 @@
   {
     "id": "gd-acute-myelitis-girdle-goodenough-1904",
     "category": "conditions",
-    "title": "Girdle pain and the historical myelitis vocabulary",
-    "summary": "Anterior, lateral, posterior and transverse are named by location in the cord. Goodenough notes constriction around the body alongside early sensory loss and paralysis in its account of acute myelitis.",
+    "title": "The ‘girdle pain’ described in the myelitis chapter",
+    "summary": "Goodenough uses ‘girdle’ for a tight, bandlike sensation around the trunk. He distinguishes it from later loss of feeling and movement in the same spinal-cord discussion. His terse direction to look up paralysis for chronic cases also helps explain why different words can lead to related material without describing identical illnesses.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53638,7 +53624,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Anterior, lateral, posterior and transverse are named by location in the cord. Goodenough notes constriction around the body alongside early sensory loss and paralysis in its account of acute myelitis.",
       "aliases": [
         "Myelitis",
         "Girdle pain",
@@ -53649,8 +53634,8 @@
   {
     "id": "gd-trigeminal-neuralgia-goodenough-1904",
     "category": "conditions",
-    "title": "Mapping facial pain to the fifth cranial nerve",
-    "summary": "Goodenough maps facial tenderness to branches of the fifth cranial (trigeminal) nerve and uses tic douloureux for a painful condition with twitching. The chapter stresses that a pain’s location does not necessarily identify its cause.",
+    "title": "How Goodenough traced pain along the fifth cranial nerve",
+    "summary": "The neuralgia chapter describes tenderness above the eye, under it, and beside the nose, where branches of the fifth cranial nerve emerge. It also notes that the contemporary term tic douloureux was sometimes applied to facial twitching even without pain. Those are useful clues to the vocabulary: one describes the path of pain, the other was used more broadly than a modern diagnosis.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53670,7 +53655,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough maps facial tenderness to branches of the fifth cranial (trigeminal) nerve and uses tic douloureux for a painful condition with twitching. The chapter stresses that a pain’s location does not necessarily identify its cause.",
       "aliases": [
         "Tic douloureux",
         "Hemicrania",
@@ -53682,8 +53666,8 @@
   {
     "id": "gd-peritoneal-rupture-goodenough-1904",
     "category": "conditions",
-    "title": "Peritonitis after rupture or perforation",
-    "summary": "Goodenough separates rupture or perforation inside the abdomen from the other proposed origins of peritonitis. One case in the book involved collapse without the expected pain, a counterexample to relying on that symptom alone.",
+    "title": "Why a ruptured abscess could change an abdominal illness abruptly",
+    "summary": "Goodenough describes the peritoneum as lining the abdominal cavity and covering organs. An abscess that ruptured into that shared space was a different event from a small, enclosed collection. The editor describes abrupt collapse and remembers one case with the other alarming signs but no pain, a counterexample to his own usual pattern.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53703,7 +53687,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough separates rupture or perforation inside the abdomen from the other proposed origins of peritonitis. One case in the book involved collapse without the expected pain, a counterexample to relying on that symptom alone.",
       "aliases": [
         "Peritoneum",
         "Peritonitis",
@@ -53714,8 +53697,8 @@
   {
     "id": "gd-pleural-fluid-goodenough-1904",
     "category": "conditions",
-    "title": "What changed when fluid developed in pleurisy",
-    "summary": "The book describes the normally gliding pleural surfaces, then distinguishes fluid accumulation, fibrous organization and pus. It associates the altered space with changes in heard breath sounds.",
+    "title": "What fluid changed in Goodenough’s account of pleurisy",
+    "summary": "Goodenough first describes two surfaces gliding with respiration. If fluid accumulated between them, he describes less audible breathing over the collection and a change in the shape of the affected chest with position. Later, he distinguishes fluid remaining in that space from fibrous bands binding the surfaces together.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53740,7 +53723,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book describes the normally gliding pleural surfaces, then distinguishes fluid accumulation, fibrous organization and pus. It associates the altered space with changes in heard breath sounds.",
       "aliases": [
         "Pleural effusion",
         "Pleurisy",
@@ -53751,8 +53733,8 @@
   {
     "id": "gd-prostate-frequency-goodenough-1904",
     "category": "conditions",
-    "title": "Frequent urination and retained urine in the old prostate chapter",
-    "summary": "Goodenough describes how enlargement near the bladder outlet could produce both frequent urges and incomplete emptying. These are linked, not opposite findings, in the author's explanation.",
+    "title": "How a full bladder could still produce frequent trips to urinate",
+    "summary": "Goodenough places the prostate around the bladder outlet and describes enlargement restricting the route out. His patient could feel the need to urinate often while leaving a growing amount behind. In this account, frequency does not mean the bladder is emptying well, and complete retention is the extreme rather than the starting point.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53767,7 +53749,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough describes how enlargement near the bladder outlet could produce both frequent urges and incomplete emptying. These are linked, not opposite findings, in the author's explanation.",
       "aliases": [
         "Enlarged prostate",
         "Urinary retention"
@@ -53777,8 +53758,8 @@
   {
     "id": "gd-joint-rheumatism-goodenough-1904",
     "category": "conditions",
-    "title": "Muscular, acute joint, and chronic joint rheumatism",
-    "summary": "Goodenough separates pain of the loins, hot and acutely painful joints, and long-term changes involving cartilage, bone and joint support. These broad historical labels should not be treated as current diagnostic equivalents.",
+    "title": "Three meanings of ‘rheumatism’ in the 1904 manual",
+    "summary": "Goodenough puts some aches under muscular rheumatism, describes a hot swollen joint with fever in the acute form, and follows restricted motion and deformity in the chronic joint form. The longstanding cases are described in terms of damaged cartilage and contraction around the joint. The shared name is broader than one modern disorder; start with the tissue and the time course.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53803,7 +53784,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough separates pain of the loins, hot and acutely painful joints, and long-term changes involving cartilage, bone and joint support. These broad historical labels should not be treated as current diagnostic equivalents.",
       "aliases": [
         "Lumbago",
         "Articular rheumatism",
@@ -53814,8 +53794,8 @@
   {
     "id": "gd-rickets-ribs-goodenough-1904",
     "category": "conditions",
-    "title": "Rickets: rib changes and pain on handling",
-    "summary": "The book puts delayed teeth and poor growth alongside pain on handling, changes where the ribs meet the breastbone, and limb deformity. The card reflects the book's observations rather than its outdated remedies.",
+    "title": "Rickets: what the book noticed where ribs meet the breastbone",
+    "summary": "Goodenough describes raised, palpable thickenings at the ends of the ribs and notes that the child may cry more on being handled, when soft bones are stressed. He also discusses late teething and chest shape. These are observations of growing bones changing over time, rather than an isolated injury or the diagnosis of any child who dislikes being moved.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53835,7 +53815,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book puts delayed teeth and poor growth alongside pain on handling, changes where the ribs meet the breastbone, and limb deformity. The card reflects the book's observations rather than its outdated remedies.",
       "aliases": [
         "Rickets",
         "Pigeon breast"
@@ -53845,8 +53824,8 @@
   {
     "id": "gd-chorea-conduct-goodenough-1904",
     "category": "conditions",
-    "title": "St. Vitus's dance and involuntary movement",
-    "summary": "Goodenough describes involuntary movements beginning in the hands or face and sometimes spreading elsewhere. He tells caregivers not to blame the child for conduct the disorder produces; his list of possible causes reflects the period.",
+    "title": "St. Vitus’s dance in the manual: movements, not a literal dance",
+    "summary": "Goodenough describes involuntary movements ranging from a hand or facial muscle to the trunk and legs, sometimes affecting opposite limbs. He notes that they can ease during sleep and first resemble restlessness or clumsiness. ‘St. Vitus’s dance’ is the period label for this movement pattern, not a description of intentional activity.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53861,7 +53840,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough describes involuntary movements beginning in the hands or face and sometimes spreading elsewhere. He tells caregivers not to blame the child for conduct the disorder produces; his list of possible causes reflects the period.",
       "aliases": [
         "Chorea",
         "St. Vitus's dance"
@@ -53871,8 +53849,8 @@
   {
     "id": "gd-skin-sweat-goodenough-1904",
     "category": "anatomy",
-    "title": "Skin layers, sweat glands and cooling",
-    "summary": "The book distinguishes the living vascular layer from exposed epidermis and separates hair follicles, oil glands and sweat glands. It explains why evaporation of sweat allows the body to withstand warmer air.",
+    "title": "Sweat cools when it can evaporate",
+    "summary": "The skin chapter separates sweat glands from oil glands and hair follicles. Goodenough describes perspiration wetting the skin, and then points out that humid air takes up moisture less readily than dry air. His explanation helps distinguish making sweat from getting the cooling benefit as it evaporates.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53887,7 +53865,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book distinguishes the living vascular layer from exposed epidermis and separates hair follicles, oil glands and sweat glands. It explains why evaporation of sweat allows the body to withstand warmer air.",
       "aliases": [
         "Corium",
         "Epidermis",
@@ -53898,8 +53875,8 @@
   {
     "id": "gd-eczema-erysipelas-goodenough-1904",
     "category": "conditions",
-    "title": "How the book distinguishes eczema from erysipelas",
-    "summary": "Goodenough contrasts eczema and erysipelas by the look of the border, redness, swelling and heat. Longstanding eczema could thicken or harden the skin in his account. Blisters alone do not account for the distinction he draws.",
+    "title": "The edge of the rash in Goodenough’s eczema comparison",
+    "summary": "Goodenough describes eczema as itchy or burning with redness often fading into nearby skin. A case he calls erysipelas can look tense, shiny and more swollen, with heat and fever. The chapter notes that small blisters can occur in both; the edge, swelling and general illness made the comparison more informative than the blister alone.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53914,7 +53891,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough contrasts eczema and erysipelas by the look of the border, redness, swelling and heat. Longstanding eczema could thicken or harden the skin in his account. Blisters alone do not account for the distinction he draws.",
       "aliases": [
         "Salt rheum",
         "Erysipelas",
@@ -53925,8 +53901,8 @@
   {
     "id": "gd-ringworm-favus-goodenough-1904",
     "category": "conditions",
-    "title": "Ringworm, barber's itch and scalp favus",
-    "summary": "The book separates ring-shaped skin patches, lumpy beard involvement and pale cup-shaped crusts around scalp hairs. In the favus account, hair becomes brittle, and lasting loss could follow damage to follicles.",
+    "title": "Ringworm headings differed by location and appearance",
+    "summary": "Goodenough describes the body form as scaly rings that can merge, leaving apparently healthy skin between portions of the rings. The beard form sits under ‘barber’s itch.’ His favus entry instead describes cup-shaped yellow crusts often pierced by hairs and notes possible hair loss. An old label like ‘scald head’ can therefore lead to a different-looking case than a ring on the arm.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53946,7 +53922,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book separates ring-shaped skin patches, lumpy beard involvement and pale cup-shaped crusts around scalp hairs. In the favus account, hair becomes brittle, and lasting loss could follow damage to follicles.",
       "aliases": [
         "Tinea",
         "Favus",
@@ -53957,8 +53932,8 @@
   {
     "id": "gd-zoster-belt-goodenough-1904",
     "category": "conditions",
-    "title": "Shingles and its one-sided belt",
-    "summary": "Goodenough explains the name zoster by its belt-like appearance. He describes groups of spots following a nerve’s course, usually on one side, and distinguishes that pattern from other eruptions he also calls herpes.",
+    "title": "Why shingles was called a girdle",
+    "summary": "Goodenough describes clusters of small blisters on reddened skin running from near the middle of the back around toward the front, usually on only one side. He explains ‘zoster’ as a girdle. This makes the term concrete: the strip may wrap partway around the trunk without making a complete belt.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -53973,7 +53948,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough explains the name zoster by its belt-like appearance. He describes groups of spots following a nerve’s course, usually on one side, and distinguishes that pattern from other eruptions he also calls herpes.",
       "aliases": [
         "Herpes zoster",
         "Shingles"
@@ -53983,8 +53957,8 @@
   {
     "id": "gd-digestion-acts-goodenough-1904",
     "category": "anatomy",
-    "title": "How Goodenough divided digestion into acts",
-    "summary": "Several stages link saliva, acid and pepsin, pancreatic secretion and bile, then the small intestine. The later description of additional digestive work in circulating blood reflects this book's own broader theory.",
+    "title": "From chewing to the intestine: Goodenough’s ‘acts’ of digestion",
+    "summary": "The text tracks a meal through separate acts. It discusses changes to starch before the food leaves the mouth, acid and pepsin acting on protein in the stomach, and bile and pancreatic secretions entering the intestine below it. That division explains why the book gives different substances different roles rather than describing digestion as something that happens only in the stomach.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54004,7 +53978,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Several stages link saliva, acid and pepsin, pancreatic secretion and bile, then the small intestine. The later description of additional digestive work in circulating blood reflects this book's own broader theory.",
       "aliases": [
         "Pepsin",
         "Pancreatin",
@@ -54014,9 +53987,9 @@
   },
   {
     "id": "goodenough1904-menopause-plain-language",
-    "title": "A Plain-Language Menopause Chapter",
+    "title": "Goodenough’s menopause chapter refused to give one timetable",
     "category": "History",
-    "summary": "Goodenough addresses apprehension about menopause, irregular changes and hot flashes directly. He also distinguishes changes readers could observe from uncertainty about what those changes meant for fertility.",
+    "summary": "The chapter calls the period of irregular bleeding the ‘dodging time’ and tells readers that neither its start nor its duration can be predicted exactly. It discusses women who thought a missed period meant pregnancy, and separately challenges the belief that the change itself would bring on every feared tumor or illness. The anecdotes show which questions women brought to the author, not rules for evaluating bleeding now.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54046,15 +54019,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough addresses apprehension about menopause, irregular changes and hot flashes directly. He also distinguishes changes readers could observe from uncertainty about what those changes meant for fertility.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-labor-puerperal-complications",
-    "title": "Distinct Historical Obstetric Emergencies",
+    "title": "Four obstetric emergencies separated by when and what happened",
     "category": "Conditions",
-    "summary": "Goodenough files bleeding attributed to placenta previa separately from bleeding after delivery, and discusses childbed fever and puerperal convulsions under their own headings. These sections distinguish the settings and observations without making period obstetric procedures into instructions.",
+    "summary": "The book uses placenta praevia when the placenta lies at the opening of the uterus and discusses bleeding before delivery. After delivery it gives heavy bleeding its own discussion, separate from fever it associates with remaining placental tissue. It also treats convulsions separately. Those headings identify different events the authors tried to explain; their suggested interventions belong to the 1904 book, not to modern emergency instructions.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54094,15 +54066,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough files bleeding attributed to placenta previa separately from bleeding after delivery, and discusses childbed fever and puerperal convulsions under their own headings. These sections distinguish the settings and observations without making period obstetric procedures into instructions.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-milk-and-commercial-feeding",
-    "title": "Early Infant Feeding and Commercial Milk Products",
+    "title": "What Goodenough’s milk chapters reveal about early infant feeding",
     "category": "History",
-    "summary": "The book discusses nursing, the growing infant-food market and milk preparation and sterilization. Its feeding formulas belong to historical practice, not contemporary infant nutrition guidance.",
+    "summary": "The book explains weaning as a gradual shift in feeds. It then distinguishes condensed milk from ordinary cow’s milk and presents dated tables for changing bottled mixtures as the child grows. Its notes on sterilizing milk and putting prepared bottles on ice make clear that cleanliness and storage were separate problems from judging the food’s composition.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54142,15 +54113,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book discusses nursing, the growing infant-food market and milk preparation and sterilization. Its feeding formulas belong to historical practice, not contemporary infant nutrition guidance.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-uterine-position-and-growth",
-    "title": "Uterine Position, Growth and Tumor Terminology",
+    "title": "Uterine position, size and growth were separate categories",
     "category": "Anatomy",
-    "summary": "The book separates physical changes in uterine position from changes in size and distinguishes tumors by where they arise, alongside historical care.",
+    "summary": "Goodenough uses prolapse for descent and procidentia for what he calls complete prolapse; inversion is described as the wall turning inward, not simply the whole organ sitting lower. He also distinguishes failure to shrink after delivery from thickening due to tissue growth. Tumors are filed by position: within the wall, under the lining, or beneath the outer surface.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54195,15 +54165,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book separates physical changes in uterine position from changes in size and distinguishes tumors by where they arise, alongside historical care.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-infant-mouth-pain",
-    "title": "Infant Mouth Soreness and Nursing",
+    "title": "Why the manual separated several forms of sore mouth in infants",
     "category": "Conditions",
-    "summary": "Goodenough separates thrush and other infant mouth conditions, including a more severe form following general illness. He notes that mouth pain could interrupt nursing, not merely change the appearance of the mouth.",
+    "summary": "Goodenough starts with nursing residue, then classifies small vesicles by whether they break down into ulcers. Under historical ‘thrush’ and ‘canker’ labels it describes feeding discomfort and restlessness and sets a more destructive mouth disease apart. The names in this edition are broader and less consistent than present-day diagnostic terms; ‘thrush’ here does not identify the cause of every sore.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54223,15 +54192,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough separates thrush and other infant mouth conditions, including a more severe form following general illness. He notes that mouth pain could interrupt nursing, not merely change the appearance of the mouth.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-first-aid-historical",
-    "title": "How the Manual Organized Accidents and Emergencies",
+    "title": "How the accident section helped readers choose a heading",
     "category": "History",
-    "summary": "The accident department separates injuries such as burns, fractures, foreign bodies, falls and shock. The source’s nineteenth-century or early twentieth-century intervention advice is not reproduced as guidance.",
+    "summary": "Department III separates falls and fractures from dislocations, burns, suffocation and lodged objects; it puts objects in the airway under a different heading from objects swallowed into the esophagus. It even classifies a dislocation by whether the skin is intact or the joint injury also involves fracture and major bleeding. This is a guide to the book’s organization; some of its proposed first-aid methods have been superseded.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54296,15 +54264,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The accident department separates injuries such as burns, fractures, foreign bodies, falls and shock. The source’s nineteenth-century or early twentieth-century intervention advice is not reproduced as guidance.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-historic-poisons-aliases",
-    "title": "Matching Historical Poison Names to Their Entries",
+    "title": "Cross-references that decode the manual’s old poison names",
     "category": "History",
-    "summary": "The poison section gives alternatives for older names such as blue vitriol, lunar caustic, oil of vitriol, and Paris green. It is useful for reading historic records; its antidote section does not replace modern poison control.",
+    "summary": "The poison chapter often files a substance under one name and sends other names to it. Aqua fortis points to nitric acid; deadly nightshade points to belladonna; prussic acid means hydrocyanic acid. The labels let a reader recognize what the book is discussing without applying its obsolete and sometimes harmful antidote advice.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54364,15 +54331,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The poison section gives alternatives for older names such as blue vitriol, lunar caustic, oil of vitriol, and Paris green. It is useful for reading historic records; its antidote section does not replace modern poison control.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-foxglove-dual-placement",
-    "title": "Foxglove in Both Herbal Illustrations and Poison Listings",
+    "title": "Foxglove appears as both a medicinal plant and a poison",
     "category": "History",
-    "summary": "Goodenough includes digitalis or foxglove in his list of poisons as well as in a labeled illustration near the start of Herb Remedies. Reading both places shows why the plant has both a pharmacy and a toxicity history.",
+    "summary": "The poison index sends ‘Digitalis’ to foxglove. The plate at the front of the herbal praises historical uses for chest disorders but itself says to use caution. The juxtaposition is the lesson: the book taught a plant’s supposed uses and its danger in separate departments; foxglove contains compounds that can dangerously disrupt heart rhythm.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54392,15 +54358,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough includes digitalis or foxglove in his list of poisons as well as in a labeled illustration near the start of Herb Remedies. Reading both places shows why the plant has both a pharmacy and a toxicity history.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-bittersweet-caption",
-    "title": "Bittersweet in the Herbal and Its Illustration",
+    "title": "What the bittersweet plate shows, and what its caption asserts",
     "category": "Botanical",
-    "summary": "Goodenough identifies this bittersweet as Solanum dulcamara. The full-page color plate illustrates the plant discussed in the herbal entry, where he records historical uses for skin complaints and other conditions.",
+    "summary": "Goodenough’s bittersweet entry names Solanum dulcamara and describes a vine woody at the base, with purple flowers and leaves grouped at the joints. The plate caption associates it with scrofula, skin troubles, ulcers and liver complaints. The plant’s identity comes from the features and the Latin name; the caption records what the book’s historical herbal credited it with, not a finding the drawing can prove.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54421,7 +54386,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough identifies this bittersweet as Solanum dulcamara. The full-page color plate illustrates the plant discussed in the herbal entry, where he records historical uses for skin complaints and other conditions.",
       "aliases": []
     },
     "plate": {
@@ -54433,9 +54397,9 @@
   },
   {
     "id": "goodenough1904-american-herbal-entries",
-    "title": "American Botanical Entries and Their Local Names",
+    "title": "How local names led readers to American plants",
     "category": "Botanical",
-    "summary": "Early Herb Remedies pages distinguish American columbo, dittany, sarsaparilla and senna from adjacent entries and supply historical synonyms and plant-part descriptions.",
+    "summary": "The herbal calls American columbo ‘pyramid flower’ and describes its tall cone of crowded pale blossoms. American senna is also ‘wild senna’ or ‘locust plant,’ with yellow flowers and long, flat pods. The same stretch of the book distinguishes the northern evergreen arbor vitae by flattened branchlets. These examples show why a local name is a search clue, while the description and scientific name distinguish plants.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54460,15 +54424,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Early Herb Remedies pages distinguish American columbo, dittany, sarsaparilla and senna from adjacent entries and supply historical synonyms and plant-part descriptions.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-two-bittersweets",
-    "title": "Bittersweet and False Bittersweet Were Separate Entries",
+    "title": "One ‘bittersweet’ has purple flowers, the other yellow-green ones",
     "category": "Botanical",
-    "summary": "The herbal gives the name bittersweet to Solanum dulcamara and false bittersweet to Celastrus scandens. The linked color plate illustrates the former, not the latter.",
+    "summary": "The book’s bittersweet is woody nightshade (Solanum dulcamara), a vine with purple flowers. The separate false bittersweet is Celastrus scandens, with fragrant yellow-green blossoms and fruit clustered on vines that can retain it into winter. The shared common name obscures two separate entries, not grades or preparations of one plant.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54489,7 +54452,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The herbal gives the name bittersweet to Solanum dulcamara and false bittersweet to Celastrus scandens. The linked color plate illustrates the former, not the latter.",
       "aliases": []
     },
     "plate": {
@@ -54501,9 +54463,9 @@
   },
   {
     "id": "goodenough1904-romanchamomile-mayweed",
-    "title": "Roman Chamomile and Wild Chamomile",
+    "title": "Roman chamomile and the book’s ‘wild chamomile’",
     "category": "Botanical",
-    "summary": "The plate accompanies the entry for Roman chamomile (Anthemis nobilis). Elsewhere ‘wild chamomile’ is a name for mayweed (Anthemis cotula). Goodenough treats them as separate plants despite the shared name.",
+    "summary": "Goodenough describes cultivated Roman chamomile with trailing hairy stems, yellow flower centers and white rays. He files wild chamomile separately as mayweed or dog’s fennel, describing an open-field plant with much-branched stems. The botanical headings, Anthemis nobilis and Anthemis cotula in the edition, explain why the names should not be swapped.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54524,7 +54486,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The plate accompanies the entry for Roman chamomile (Anthemis nobilis). Elsewhere ‘wild chamomile’ is a name for mayweed (Anthemis cotula). Goodenough treats them as separate plants despite the shared name.",
       "aliases": []
     },
     "plate": {
@@ -54536,9 +54497,9 @@
   },
   {
     "id": "goodenough1904-hemlock-tree",
-    "title": "Hemlock Tree Is Not the Name of a Poison Hemlock Entry",
+    "title": "The ‘hemlock’ that Goodenough describes as a tall evergreen",
     "category": "Botanical",
-    "summary": "Goodenough’s ‘hemlock tree,’ listed under the older name Pinus canadensis, is a conifer discussed for bark and pith. It is not poison hemlock or water hemlock, which are unrelated plants.",
+    "summary": "The hemlock-tree entry calls its subject ‘hemlock spruce’ and prints the historical name Pinus canadensis. The writer describes a tree seventy to eighty feet tall at maturity with a substantial trunk, not an herb. It refers to eastern hemlock, now Tsuga canadensis, not to poison hemlock; search the tree name to reach the right entry.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54548,7 +54509,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough’s ‘hemlock tree,’ listed under the older name Pinus canadensis, is a conifer discussed for bark and pith. It is not poison hemlock or water hemlock, which are unrelated plants.",
       "aliases": []
     }
   },
