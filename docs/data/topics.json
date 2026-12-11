@@ -56038,7 +56038,7 @@
     "id": "beard-medical-schools",
     "category": "history",
     "title": "Why Beard rejected medical cure-alls",
-    "summary": "Beard compares homeopathy, hydropathy, Eclecticism, botanical medicine and electricity without granting any school a cure for everything. He notes that plant preparations can be poisonous and treats choosing a method for a case as distinct from joining the Eclectic school.",
+    "summary": "Beard found a useful distinction between adopting a remedy and adopting the school that promoted it. A doctor might use water, plant medicines, or small doses when appropriate without accepting that water, herbs, or small doses could cure everything. He also noted that some physicians advertised a school’s name while borrowing freely from its rivals. In that sense he called a judicious physician eclectic without endorsing the Eclectic school.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56068,7 +56068,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author evaluates homeopathy, hydropathy, Eclecticism, herbal treatment, electricity and older heroic methods. He rejects single-system panaceas, warns that ‘herbal’ need not mean safe, and distinguishes a school label from judging an individual treatment.",
       "aliases": [
         "Eclectics",
         "Homeopathy",
@@ -56080,8 +56079,8 @@
   {
     "id": "beard-fracture-callus",
     "category": "anatomy",
-    "title": "Fracture callus: the tissue that forms around a break",
-    "summary": "Beard describes a soft material forming around a fracture and becoming firmer during healing. He distinguishes simpler breaks from open or crushing injuries and separately notes pain, outward turning and possible shortening after a thighbone fracture.",
+    "title": "How fracture callus joins broken bone",
+    "summary": "Beard called the soft material forming at a break callus and likened it to glue that later hardens. Stable alignment mattered because healing in a poor position could leave lasting deformity. His next example makes alignment concrete: in an oblique thigh fracture the ends can slide past each other, leaving the leg shorter even though no length of bone is missing.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56096,7 +56095,6 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "Beard describes a soft material forming around a break and consolidating as healing proceeds. He separates ordinary fractures from crushed and open injuries; his lay setting advice is not reproduced.",
       "aliases": [
         "Bone healing",
         "Callus"
@@ -56106,8 +56104,8 @@
   {
     "id": "beard-radius-ulna",
     "category": "anatomy",
-    "title": "Radius and ulna: how Beard distinguished forearm fractures",
-    "summary": "Beard separates breaks of the radius and ulna, the two forearm bones. His account notes pain with rotation or deformity near the wrist and contrasts isolated breaks with injuries in which both bones are broken.",
+    "title": "One or both bones? Forearm fractures in Beard’s handbook",
+    "summary": "Beard noted that a broken radius might leave little visible distortion unless the break was near the wrist, but turning the forearm could be painful and difficult. In contrast, he described breaks of both radius and ulna with obvious shortening, swelling, and impaired hand movement. A normal-looking outline was therefore not the same as an uninjured forearm.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56122,7 +56120,6 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The manual distinguishes the two forearm bones and reports difficulty rotating the forearm and deformity near the wrist; injuries to both bones may produce greater deformity.",
       "aliases": [
         "Radius",
         "Ulna",
@@ -56133,8 +56130,8 @@
   {
     "id": "beard-trapped-hernia",
     "category": "condition",
-    "title": "Hernia, from changing swelling to strangulation",
-    "summary": "The book describes a swelling that may change with posture or coughing, contrasting it with a trapped swelling. Beard treats hard swelling with severe pain, vomiting or constipation as signs of possible strangulation requiring surgical attention.",
+    "title": "A changing hernia bulge versus a trapped hernia",
+    "summary": "Beard described an abdominal-wall opening that allows bowel to protrude. A bulge might be small while lying down and larger when standing. A bulge that became hard and painful with persistent vomiting and inability to pass stool signaled something more serious. His book uses “strangulated rupture” for a trapped bulge; strangulation specifically means the tissue’s blood supply has been cut off.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56154,7 +56151,6 @@
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book describes a swelling that may vary with position. Severe pain, hard swelling, vomiting and constipation are listed in its discussion of strangulation and need for surgical care.",
       "aliases": [
         "Strangulated hernia",
         "Rupture"
@@ -56164,8 +56160,8 @@
   {
     "id": "beard-surface-deep-bruising",
     "category": "history",
-    "title": "A black eye and the limits of visible bruising",
-    "summary": "Beard uses the familiar black eye to explain surface discoloration after a blow. He contrasts it with bleeding or tissue injury inside the skull, chest or abdomen, where the outside appearance may not reflect the injury underneath.",
+    "title": "Why the biggest bruise isn’t necessarily the worst injury",
+    "summary": "A black eye shows how much blood can spread just under the skin. Beard contrasted that visible stain with blood collecting in the brain, chest, or abdomen after a blow. A smaller amount in a vulnerable place could do much more damage. He also distinguished discoloration from injury to the underlying muscle and other tissues.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56185,7 +56181,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author uses an ordinary black eye to distinguish superficial discoloration from potentially serious bleeding inside the skull, chest or abdomen after a blow.",
       "aliases": [
         "Contusion",
         "Ecchymosis"
@@ -56195,8 +56190,8 @@
   {
     "id": "beard-burn-depth",
     "category": "history",
-    "title": "Beard’s four degrees of burns",
-    "summary": "Beard progresses from surface redness to blistering, destruction of skin and injury to deeper tissues. One important distinction in his account is that a deeper burn need not hurt more; greater pain does not necessarily mean greater depth.",
+    "title": "What the four degrees of burns described in 1869",
+    "summary": "Beard’s sequence starts with red, painful skin, then a blister filled with clear yellowish fluid, then destruction of the skin, and finally injury reaching fat, muscle, or still deeper structures. His most useful observation was that the deepest burn could hurt less at the burned spot. He treated depth, the area involved, and the person’s overall reaction as different parts of the injury.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56211,7 +56206,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The manual describes transient redness, blisters, destruction of skin and deeper tissue involvement, noting that a deeper burn need not hurt more. This is Beard’s historical classification, not a treatment guide.",
       "aliases": [
         "Burns and scalds",
         "Vesicles"
@@ -56221,8 +56215,8 @@
   {
     "id": "beard-collodion-film",
     "category": "history",
-    "title": "Collodion as an early film dressing",
-    "summary": "Beard likens the thin film left as collodion’s solvent evaporates to a replacement epidermis. The entry grows out of his discussion of dressings that stick or stiffen over injured skin.",
+    "title": "Collodion: a dressing that dried into a transparent film",
+    "summary": "The draw of this early film dressing was the barely visible coating it left over a surface injury. Beard contrasted it with ordinary gun-cotton mixtures, which he said might leave a white deposit. A prepared film could shield a surface from dust without hiding it under an opaque layer. The passage shows why the finish mattered as much as the choice of material.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56237,7 +56231,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book describes a solvent evaporating to leave a thin barrier on the skin and compares it to an epidermis. It records a historical material, not a home formulation.",
       "aliases": [
         "Collodion",
         "Wound dressing"
@@ -56247,8 +56240,8 @@
   {
     "id": "beard-old-resuscitation",
     "category": "history",
-    "title": "Why Beard put breathing first in drowning resuscitation",
-    "summary": "Beard recounts the rival approaches associated with Benjamin Howard and Marshall Hall. His argument that restoring breathing took priority over stimulants is historically notable; the nineteenth-century maneuvers and ideas about draining water are obsolete.",
+    "title": "Why an 1869 drowning manual compared breathing to a bellows",
+    "summary": "Beard reprinted Benjamin Howard’s illustrated resuscitation method and used a nearly extinguished stove as an analogy: warming the outside did not restore its draft. The method relied on the chest springing back to draw air in, like a bellows. Its value here is the priority it assigned to restoring breathing, not the obsolete pressure-and-drainage maneuver it illustrated.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56278,7 +56271,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book describes Howard’s and Marshall Hall’s historic approaches and emphasizes supplying air over using stimulants. These methods are obsolete and not current CPR instructions.",
       "aliases": [
         "Benjamin Howard",
         "Marshall Hall",
@@ -56289,8 +56281,8 @@
   {
     "id": "beard-acid-names",
     "category": "history",
-    "title": "Vitriol, aqua fortis and spirits of salts: old names for strong acids",
-    "summary": "The poisoning chapter identifies sulfuric acid as vitriol, nitric acid as aqua fortis and hydrochloric acid as spirits of salts. It also records oxalic acid being mistaken for Epsom salt, illustrating the danger of similar-looking household powders.",
+    "title": "When vitriol meant sulfuric acid and spirits of salts meant muriatic acid",
+    "summary": "Beard’s acid-poisoning chapter pairs sulfuric acid with vitriol, nitric acid with aqua fortis, and muriatic acid with spirits of salts. Elsewhere on the next leaf he calls copper and iron salts blue and green vitriol. The color word and the surrounding passage therefore matter: “vitriol” does not identify one substance in every nineteenth-century text.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56310,7 +56302,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book calls sulfuric acid vitriol, nitric acid aqua fortis and hydrochloric acid spirits of salts, and records an accidental substitution of oxalic acid for a different household powder.",
       "aliases": [
         "Vitriol",
         "Aqua fortis",
@@ -56321,8 +56312,8 @@
   {
     "id": "beard-ergot-appearance",
     "category": "botanical",
-    "title": "Ergot on rye: an account of contaminated grain",
-    "summary": "Beard describes the affected grain as elongated and dark. His account connects ergot-contaminated rye with neurological illness and, in severe cases, tissue death rather than treating the altered grain as merely a crop defect.",
+    "title": "Ergot on rye: what an affected grain looked like",
+    "summary": "Beard describes ergot as a dark violet, pointed structure, slightly curved, with three sides; he associates it with wet seasons and distinguishes it from poisonous mushrooms. His case description connects consumption of affected grain with tingling of the hands and feet and, in severe cases, convulsions. One entry thus records both clues to a contaminated food and a distinct pattern of illness.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56337,7 +56328,6 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author describes the altered dark, elongated grain and records neurological illness and eventual tissue damage in some accounts. The historical illustration and comparison are not a specimen identification protocol.",
       "aliases": [
         "Spurred rye",
         "Blighted rye"
@@ -56347,8 +56337,8 @@
   {
     "id": "beard-perkins-controls",
     "category": "history",
-    "title": "Perkins’s metal tractors and the painted wooden copies",
-    "summary": "A physician Beard cites reported similar effects with Perkins’s metal instruments and painted wooden lookalikes, challenging the claim that the metal itself mattered. Nearby, Woodhouse reports symptoms in people expecting nitrous oxide who instead breathed ordinary air.",
+    "title": "The wooden imitation that challenged Perkins’s metal instruments",
+    "summary": "Perkins attributed reported cures to colored metal instruments applied to patients. Another physician made wooden look-alikes and reportedly got the same result. The comparison held appearance roughly constant while changing the material. It did not prove that every reported improvement was imaginary; it showed that the reports did not establish any special power of the metal.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56363,7 +56353,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard describes a physician reporting similar results with painted wooden copies and Perkins’s metal devices, treating it as a challenge to the metal-specific cure claim. He also records symptoms produced under expectation of a different gas.",
       "aliases": [
         "Perkins tractors",
         "Expectation",
@@ -56374,8 +56363,8 @@
   {
     "id": "beard-abscess-patterns",
     "category": "Conditions",
-    "title": "Acute and chronic abscesses in Beard’s handbook",
-    "summary": "Beard describes acute abscess pain becoming throbbing, followed by a detectable fluid-like movement under the skin. He contrasts that with slow swelling and little heat in some chronic abscesses, and notes that deeper collections may present differently.",
+    "title": "Acute and chronic abscesses: a swelling can form without heat",
+    "summary": "Beard describes an abscess as a pocket of pus. In his acute pattern, a hot, painful swelling throbs, then softens as pus collects; “pointing” is his term for the skin thinning where the pocket approaches the surface. A chronic abscess could form much more slowly, with little pain, redness, or heat. He contrasted an acute course of weeks with deeper chronic collections lasting months.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56400,7 +56389,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "The 1869 reference distinguishes rapid heat and throbbing with later fluctuation from slowly developing swelling with little heat. It also notes that deep sites can behave differently.",
       "aliases": [
         "acute abscess",
         "chronic abscess",
@@ -56411,8 +56399,8 @@
   {
     "id": "beard-ether-history",
     "category": "Medical history",
-    "title": "Ether and nitrous oxide in Beard’s anesthesia history",
-    "summary": "Beard associates Morton with ether and Wells with nitrous oxide. He presents the agents as part of an emerging field in which the choice and use of anesthetics differed between operations and childbirth.",
+    "title": "Ether in anesthesia: unconsciousness versus numbing one spot",
+    "summary": "Beard distinguishes inhaled ether, used to make patients unconscious for surgery, from an ether spray that cooled and numbed a small area as it evaporated. For the history of inhaled anesthesia he points to Horace Wells’s nitrous oxide experiments before William Morton’s demonstrations in 1846. The same chapter contrasts ether’s slower onset and odor with Beard’s concerns about chloroform’s safety.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56427,7 +56415,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "Beard's account associates Morton with ether and Wells with nitrous oxide, then contrasts historical anesthetic agents and settings.",
       "aliases": [
         "anesthesia",
         "Morton",
@@ -56438,8 +56425,8 @@
   {
     "id": "beard-ague-stages",
     "category": "Symptoms",
-    "title": "Ague: chills, heat, sweating and the timing of attacks",
-    "summary": "Beard follows the attack through three stages: cold, heat and sweating. He distinguishes daily, alternate-day and every-third-day recurrences under the historical terms quotidian, tertian and quartan; his theories of what produced malaria belong to the period.",
+    "title": "Ague: three stages within an attack, three patterns between attacks",
+    "summary": "In Beard’s account one attack moved from shivering to hot, dry skin and thirst, then to heavy sweating and temporary relief. He used quotidian, tertian, and quartan for attacks 24, 48, and 72 hours apart, not for the time spent shivering. He ascribed the pattern to vapors from decaying vegetation; the timing observations and his explanation of their cause are separate parts of the historical account.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56459,7 +56446,6 @@
     ],
     "reference": {
       "kind": "Symptoms",
-      "meaning": "Beard describes cold, heat and sweating in the attack and distinguishes recurrence patterns under the terms quotidian, tertian and quartan. The causal explanations belong to the period.",
       "aliases": [
         "intermittent fever",
         "ague",
@@ -56470,8 +56456,8 @@
   {
     "id": "beard-apoplexy-aphasia",
     "category": "Symptoms",
-    "title": "Aphasia after apoplexy",
-    "summary": "Beard discusses loss of speech after what nineteenth-century medicine called apoplexy, often associated with one-sided paralysis. He distinguishes isolated dizziness from this pattern and notes that observers disagreed about where speech was localized in the brain.",
+    "title": "Aphasia after apoplexy: knowing the word but not being able to say it",
+    "summary": "Beard put aphasia after his entry on apoplexy, a historical term used for sudden loss of sense or movement. His telling example is someone who can still say “yes” and “no” but cannot produce the word they mean to say. That is a more specific observation than saying the patient could not speak: some speech remains, while access to the intended words is impaired.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56491,7 +56477,6 @@
     ],
     "reference": {
       "kind": "Symptoms",
-      "meaning": "In Beard's account aphasia can follow apoplexy, while contemporary observers disagreed over localization; he distinguishes the presentation from isolated dizziness.",
       "aliases": [
         "aphasia",
         "apoplexy",
@@ -56502,8 +56487,8 @@
   {
     "id": "beard-asthma-exposure",
     "category": "Conditions",
-    "title": "Asthma, nocturnal wheeze and workplace irritants",
-    "summary": "Beard describes recurrent bouts of tight or labored breathing, often at night and sometimes separated by clear intervals. Among suspected exposures he lists metallic fumes, textile dust and hay; the history also records how responses varied by person and setting.",
+    "title": "Nighttime wheeze and the dust workers breathed",
+    "summary": "Beard describes a patient waking with chest tightness, wheezing, and trouble speaking. He then separates the attack from the things that could set it off, including dust from cotton or wool, metal particles, and irritating gases. One patient reported attacks around cooking buckwheat. These examples describe recurring symptoms in relation to particular exposures, not a single cause shared by everyone.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56528,7 +56513,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "The reference describes recurrent wheeze or constriction and names dust, fumes, textile particles and hay as suspected triggers; responses and affected settings differed.",
       "aliases": [
         "wheeze",
         "textile dust",
@@ -56539,8 +56523,8 @@
   {
     "id": "beard-auscultation-laennec",
     "category": "Medical history",
-    "title": "Laennec’s stethoscope and listening to the chest",
-    "summary": "Beard distinguishes placing the ear directly against the patient from listening through a stethoscope, associated with Laennec. He explains that clinicians used these sounds alongside what they heard when tapping the chest, a separate method called percussion.",
+    "title": "Listening to the chest: direct auscultation and the stethoscope",
+    "summary": "Beard explained that a doctor could listen with an ear against the chest or through Laennec’s stethoscope, which transmitted sounds from the chest wall. He paired listening with percussion, or tapping the chest. His point was not that a stethoscope supplied a diagnosis on its own, but that a trained ear could add information that a patient’s general symptoms did not provide.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56550,7 +56534,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "Beard distinguishes direct listening from stethoscope listening and describes how examination combined auscultation with percussion.",
       "aliases": [
         "stethoscope",
         "percussion",
@@ -56561,8 +56544,8 @@
   {
     "id": "beard-urinary-retention",
     "category": "Symptoms",
-    "title": "Painful urination versus urinary retention",
-    "summary": "Beard separates frequent painful trips that produce only drops from an inability to pass urine with swelling of the lower abdomen. His discussion considers stones, an enlarged prostate, injury and irritation rather than attributing the signs to one cause.",
+    "title": "Painful urination versus a bladder that does not empty",
+    "summary": "Beard’s bladder chapter describes a frequent urge with only a few painful drops, then a more severe pattern in which nothing passes and the lower abdomen swells over the filled bladder. Pain and failure to empty were different observations. In the same chapter he lists stones, prostate enlargement, and irritation from instruments or substances among his proposed explanations for bladder trouble.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56577,7 +56560,6 @@
     ],
     "reference": {
       "kind": "Symptoms",
-      "meaning": "Beard's bladder chapter distinguishes painful frequency and passing only drops from inability to urinate with lower-abdominal swelling. He considered several possible sources, including stones, prostate swelling and irritation.",
       "aliases": [
         "bladder inflammation",
         "urinary retention",
@@ -56588,8 +56570,8 @@
   {
     "id": "beard-concussion-course",
     "category": "Conditions",
-    "title": "Concussion and the danger of assuming recovery",
-    "summary": "Beard describes a fall or blow followed by a range of effects, from brief stunning to confusion and vomiting. The historical chapter notes that a person might appear to improve before the underlying trouble was clear.",
+    "title": "Why looking better after a head injury could be misleading",
+    "summary": "Beard contrasted someone briefly stunned who quickly stood up with someone who remained confused or vomited for hours after a blow. He also warned that an injured person could appear to be recovering when their condition was actually worsening. The entry’s lasting observation is that a single reassuring moment does not describe how a head injury is progressing.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56604,7 +56586,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "Beard uses falls and blows as examples of causes and distinguishes brief stunning from more sustained confusion or vomiting. He warns that seeming improvement was not always durable.",
       "aliases": [
         "head injury",
         "concussion",
@@ -56616,7 +56597,7 @@
     "id": "beard-bronchitis-consumption",
     "category": "Conditions",
     "title": "When bronchitis looked like consumption",
-    "summary": "Beard describes prolonged cough and sputum, often worse on waking, along with breathlessness on exertion. Because bronchitis and consumption shared symptoms, he argues that an apparent cure of consumption could instead reflect a mistaken original diagnosis.",
+    "summary": "A long cough, morning phlegm, and breathlessness could occur in Beard’s account of chronic bronchitis; some patients also had night sweats. That overlap could cause mistakes in both directions. Some supposed cures of consumption, the old name for tuberculosis in this context, came from people who had never had it. Others assumed a persistent cough was only bronchitis when their illness was more serious.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56636,7 +56617,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "The book notes that cough, poor appetite, weakness and night sweats overlapped in the two diagnoses and argues that claims of curing consumption could be based on a mistaken diagnosis.",
       "aliases": [
         "chronic bronchitis",
         "consumption",
@@ -56648,8 +56628,8 @@
   {
     "id": "beard-goitre-bronchocele",
     "category": "Conditions",
-    "title": "Goitre: thyroid enlargement and the name ‘Derbyshire neck’",
-    "summary": "Beard defines goitre, or bronchocele, as enlargement of the thyroid and reports hoarseness or difficulty breathing when the swelling is large. He says the cause was disputed and records both responses and adverse effects in the period’s use of iodine.",
+    "title": "Goitre and “Derbyshire neck” meant an enlarged thyroid",
+    "summary": "Beard used bronchocele, goitre, and the English regional name Derbyshire neck for the same neck swelling. A small one could be smooth and painless. A large one could press on the windpipe and interfere with the voice or breathing. His account confused the thyroid gland with laryngeal cartilage, two separate structures; the swelling he was describing was enlargement of the gland.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56669,7 +56649,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "Beard identifies enlargement of the thyroid and describes how a large swelling might affect voice and breathing. He notes unresolved causal theories and reports the period's experiences with iodine.",
       "aliases": [
         "goiter",
         "bronchocele",
@@ -56681,8 +56660,8 @@
   {
     "id": "beard-flint-expectorants",
     "category": "Medical history",
-    "title": "Austin Flint’s doubts about cough mixtures",
-    "summary": "In material quoted by Beard, Flint worries that opium can become habitual and that quieting a cough may interfere with clearing mucus. He also questions the value of expectorants then intended to stimulate or nauseate the patient.",
+    "title": "When suppressing a cough could make it harder to clear mucus",
+    "summary": "Austin Flint, quoted by Beard, distinguishes coughing that clears mucus from coughing beyond what is needed to clear it. He worried that opium could blunt a weak patient’s impulse to clear secretions and, with repeated use, become a habit. He also doubted routine expectorants that caused nausea and spoiled the appetite. Two opposite remedies could both work against the patient.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56697,7 +56676,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "The chapter quotes Austin Flint's concerns about opium habit and impaired clearing of mucus and records his doubts about nauseating or stimulating expectorants.",
       "aliases": [
         "Austin Flint",
         "expectorants",
@@ -56708,8 +56686,8 @@
   {
     "id": "beard-cancer-secret-cures",
     "category": "Medical history",
-    "title": "Beard’s critique of secret cancer cures",
-    "summary": "Beard opens by condemning vendors who promised secret cures, then describes three different presentations. He notes hard or irregular breast growth, early stomach symptoms that could resemble indigestion, and unexpected bleeding or discharge in what he calls cancer of the womb. The emphasis is on diagnostic uncertainty, not on a shared symptom or cause.",
+    "title": "Secret cancer cures versus relief of symptoms",
+    "summary": "Beard contrasts secret-cure advertisements with the limited aims he assigned to some cancer care in 1869: nourishing a patient who could barely eat and relieving pain. He describes why early stomach symptoms could initially look like indigestion and why uterine bleeding did not point to a single cause. Better sleep or eating offered meaningful relief, but did not in itself show that a tumor was gone.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56749,7 +56727,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "Beard begins his cancer entry by criticizing sellers of supposed secret cures; distinct chapters address breast, stomach and what the book calls cancer of the womb, reflecting the observations and diagnostic limitations of 1869.",
       "aliases": [
         "cancer history",
         "secret cures",
@@ -56760,8 +56737,8 @@
   {
     "id": "beard-canella-wild-cinnamon",
     "category": "Botanicals",
-    "title": "Canella bark: ‘wild cinnamon’ from the West Indies",
-    "summary": "Under canella, Beard records a West Indian aromatic bark called wild cinnamon. He discusses it as an accompaniment to purgatives in nineteenth-century practice, not as the principal agent; the common name is not proof it was the same bark as true cinnamon.",
+    "title": "Canella bark: why wild cinnamon appeared beside bitter purgatives",
+    "summary": "Beard says canella bark was seldom used alone. Its aromatic flavor helped mask preparations made with aloes or senna, and physicians used it in the belief that it reduced the cramping they could cause. He also records a West Indian detail: Dominicans attributed the wood-pigeon’s aromatic, bitter taste to the berries it ate from the tree they called wild cinnamon.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56771,7 +56748,6 @@
     ],
     "reference": {
       "kind": "Botanicals",
-      "meaning": "The 1869 text records an aromatic bark from the West Indies under the local name wild cinnamon and describes its historical role alongside strong purgatives, rather than as a stand-alone treatment.",
       "aliases": [
         "canella",
         "wild cinnamon",
@@ -56781,9 +56757,9 @@
   },
   {
     "id": "beard1869-litharge-wine",
-    "title": "Lead colic and wine adulterated with litharge",
+    "title": "Lead colic from lead compounds in wine",
     "category": "history",
-    "summary": "Beard connects a historical form of colic to lead exposure rather than to wine alone: litharge, a lead compound, had been used to adulterate some wines. This is an example of the poisoning chapter naming a specific source behind a familiar symptom.",
+    "summary": "Beard links severe abdominal pain and stubborn constipation to wines historically adulterated with litharge, a form of lead oxide, or sugar of lead, a different lead compound. He describes a gradual onset: numb hands or feet, poor appetite, and vague discomfort before severe bouts of griping pain. The link was to a hidden ingredient in an ordinary drink, not to colic as an illness with a single cause.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56798,15 +56774,14 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The authors trace a historical source of lead poisoning to the adulteration of wine with litharge. They discuss lead as a particular exposure, not a general synonym for colic.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-aesthesiometer",
-    "title": "The aesthesiometer: measuring whether two touches feel separate",
+    "title": "The aesthesiometer: when do two touches feel like one?",
     "category": "reference",
-    "summary": "Beard describes a graduated instrument used to compare two-point discrimination at different skin sites. Fingertips and tongue were more sensitive than the back or outer thigh; clinicians also tried to track the return of sensation over time.",
+    "summary": "A graduated compass let a physician vary the distance between two points touching the skin and note when the patient could tell them apart. Beard compared fingertips with the back and outer thigh: a spacing that felt like two touches in one place might feel like one in another. That is why he proposed tracking changes in the same area during recovery from paralysis rather than using one threshold for the whole body.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56821,15 +56796,14 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The book illustrates a device for examining tactile sensitivity and notes that different body sites vary, with fingertips and the tip of the tongue particularly sensitive.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-cataract-congenital",
-    "title": "Cataract and glaucoma in Beard’s eye chapter",
+    "title": "Cataract surgery before lens implants",
     "category": "ailment",
-    "summary": "Beard contrasts the generally painless loss of sight described under cataract with the painful progression he discusses under glaucoma, which could be mistaken for neuralgia. These are contrasts in the historical text, not criteria for distinguishing the conditions today.",
+    "summary": "Beard describes children born with cataracts as well as the more familiar clouding of the lens in older people. In his account, surgery removed the lens and patients then wore strong convex glasses to replace its focusing power. He discusses glaucoma separately. His description emphasizes a painful presentation, so it records one historical picture of glaucoma rather than all its forms.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56839,15 +56813,14 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The book distinguishes cataract already present at birth from the much more common occurrence later in life.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-lead-dyes",
-    "title": "Lead in ‘vegetable’ hair restorers",
+    "title": "What analyses found in “vegetable” hair restorers",
     "category": "history",
-    "summary": "Beard reproduces a chemical analysis that identified lead in commercial hair restorers, including one sold as vegetable. He also quotes a distinction between staining by silver nitrate and poisoning from lead; the failure of the marketing label to disclose the contents is the point.",
+    "summary": "Published analyses that Beard reprinted describe a gray-yellow sulfur deposit and a clear liquid carrying acetate of lead. The lead amounts varied considerably across the first three bottles: the second contained much more than the first or third. Another product was advertised as “vegetable” despite containing inorganic substances including lead compounds. The label and the appearance were unreliable guides to what was inside.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56862,15 +56835,14 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The hair-care discussion includes chemical analysis detecting lead compounds in hair preparations. It documents an exposure source rather than validating remedies elsewhere in the chapter.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-bright-gradual",
-    "title": "Bright’s disease and the use of urine examination",
+    "title": "Bright’s disease: what urine revealed that symptoms did not",
     "category": "ailment",
-    "summary": "Beard separates kidney congestion from established disease and considers urine examination alongside the course of illness instead of attributing isolated backache to the kidneys. ‘Bright’s disease’ was a historical umbrella term, not one modern diagnosis.",
+    "summary": "Beard describes chronic kidney illness advancing before a person suspected anything serious. Headache, poor digestion, and blurred vision were shared with too many other illnesses to settle the question. He instead emphasized albumen in the urine and casts, tiny molds of the kidney tubules that could be seen through a microscope. “Bright’s disease” was his name for several forms, not a single modern diagnosis.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56885,15 +56857,14 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The authors distinguish transitory or congested kidney states from a chronic disease that can proceed slowly and insidiously.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-laryngeal-voice",
-    "title": "Hoarseness, loss of voice and the larynx",
+    "title": "How a mirror helped explain the loss of a voice",
     "category": "anatomy",
-    "summary": "Beard starts with diseases of the larynx, illustrates period instruments for seeing it, and considers hoarseness or loss of voice in relation to breathing symptoms. The symptoms and the means used to inspect their source are presented side by side.",
+    "summary": "Beard’s laryngoscope reflected lamplight into the throat and returned an image of the vocal cords in a small mirror. Hoarseness or loss of voice could look similar from the outside but come from an inflamed cord, a growth, or a cord that did not move properly. The new view let the physician compare what the patient sounded like with what the cords actually did.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56913,7 +56884,6 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The account connects hoarseness and voice loss with laryngeal disease and names paralysis of the vocal cords as one distinct possibility.",
       "aliases": []
     }
   },
