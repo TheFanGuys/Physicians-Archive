@@ -8855,6 +8855,21 @@
         "book": "gunn-1863",
         "page": 242,
         "label": "Gunn discusses ports and quarantine"
+      },
+      {
+        "book": "king-1858",
+        "page": 207,
+        "label": "Compare King’s fever chapters"
+      },
+      {
+        "book": "king-1858",
+        "page": 208,
+        "label": "Compare King’s fever chapters"
+      },
+      {
+        "book": "king-1858",
+        "page": 211,
+        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -11383,6 +11398,11 @@
         "book": "king-1858",
         "page": 461,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 216,
+        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -16392,6 +16412,11 @@
         "book": "king-1858",
         "page": 206,
         "label": "King’s original account, printed page 198"
+      },
+      {
+        "book": "king-1858",
+        "page": 207,
+        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -16441,6 +16466,16 @@
         "book": "king-1858",
         "page": 204,
         "label": "King’s original account, printed page 196"
+      },
+      {
+        "book": "king-1858",
+        "page": 215,
+        "label": "Compare King’s fever chapters"
+      },
+      {
+        "book": "king-1858",
+        "page": 217,
+        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -16451,6 +16486,384 @@
         "prostration",
         "low delirium",
         "remittent fever"
+      ]
+    }
+  },
+  {
+    "id": "yellow-fever-lull-king",
+    "category": "conditions",
+    "title": "Yellow fever: the lull King thought could mislead",
+    "summary": "King describes a period when a patient might sit up feeling better even as abdominal tenderness, yellowing, or a slower pulse appeared. He records dark vomit and bleeding in some severe cases, not in all.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 207,
+        "label": "King’s original account, printed page 199"
+      },
+      {
+        "book": "king-1858",
+        "page": 208,
+        "label": "King’s original account, printed page 200"
+      },
+      {
+        "book": "king-1858",
+        "page": 209,
+        "label": "King’s original account, printed page 201"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a period when a patient might sit up feeling better even as abdominal tenderness, yellowing, or a slower pulse appeared. He records dark vomit and bleeding in some severe cases, not in all.",
+      "aliases": [
+        "yellow fever",
+        "remission",
+        "black vomit",
+        "jaundice"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 208,
+        "causePage": 208,
+        "treatmentPage": 210,
+        "observed": "King describes a lull followed in some cases by new jaundice, abdominal tenderness, bleeding, or dark vomit.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King says the cause was not well understood and proposes an atmospheric poison as a period hypothesis.",
+        "approach": "King records multiple stage-dependent historical approaches, including quinine and sickroom care. These are not evidence of efficacy."
+      }
+    ]
+  },
+  {
+    "id": "yellow-fever-port-cities-king",
+    "category": "physicians",
+    "title": "Yellow fever, port cities, and King’s air theory",
+    "summary": "King records late-summer outbreaks in port cities, with examples including Boston, New York, and Philadelphia. He proposes a specific poison in the air but says the cause was poorly understood. He also calls on city authorities to inspect drains, cellars, and ponds.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 207,
+        "label": "King’s original account, printed page 199"
+      },
+      {
+        "book": "king-1858",
+        "page": 208,
+        "label": "King’s original account, printed page 200"
+      },
+      {
+        "book": "king-1858",
+        "page": 211,
+        "label": "King’s original account, printed page 203"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records late-summer outbreaks in port cities, with examples including Boston, New York, and Philadelphia. He proposes a specific poison in the air but says the cause was poorly understood. He also calls on city authorities to inspect drains, cellars, and ponds.",
+      "aliases": [
+        "seaports",
+        "seasonal outbreaks",
+        "urban sanitation",
+        "miasma"
+      ]
+    }
+  },
+  {
+    "id": "typhus-jail-ship-fever-king",
+    "category": "conditions",
+    "title": "Typhus in jails, hospitals, camps, and ships",
+    "summary": "King contrasts slow and sudden forms of what he calls typhus. He notes overcrowded or poorly ventilated settings, treats the cause as uncertain, and advises treating it as contagious despite disagreement among physicians.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 212,
+        "label": "King’s original account, printed page 204"
+      },
+      {
+        "book": "king-1858",
+        "page": 213,
+        "label": "King’s original account, printed page 205"
+      },
+      {
+        "book": "king-1858",
+        "page": 215,
+        "label": "King’s original account, printed page 207"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King contrasts slow and sudden forms of what he calls typhus. He notes overcrowded or poorly ventilated settings, treats the cause as uncertain, and advises treating it as contagious despite disagreement among physicians.",
+      "aliases": [
+        "typhus",
+        "jail fever",
+        "camp fever",
+        "ship fever"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 212,
+        "causePage": 213,
+        "treatmentPage": 213,
+        "observed": "King contrasts a gradual illness with a more abrupt, severe one; he notes headache, weakness, and in some cases spots and delirium.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King says the cause was not well understood. He associates illness with crowded or dirty surroundings and notes disagreement over transmission.",
+        "approach": "King emphasizes preserving strength and describes historical nursing and medicinal approaches."
+      }
+    ]
+  },
+  {
+    "id": "typhoid-enteric-king",
+    "category": "conditions",
+    "title": "Typhoid or enteric fever in King",
+    "summary": "King records gradual onset, early nosebleeds in some cases, and later abdominal tenderness, bowel symptoms, and rose-colored spots. He distinguishes the disease from a typhoid-like state in other fevers.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 215,
+        "label": "King’s original account, printed page 207"
+      },
+      {
+        "book": "king-1858",
+        "page": 216,
+        "label": "King’s original account, printed page 208"
+      },
+      {
+        "book": "king-1858",
+        "page": 217,
+        "label": "King’s original account, printed page 209"
+      },
+      {
+        "book": "king-1858",
+        "page": 218,
+        "label": "King’s original account, printed page 210"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King records gradual onset, early nosebleeds in some cases, and later abdominal tenderness, bowel symptoms, and rose-colored spots. He distinguishes the disease from a typhoid-like state in other fevers.",
+      "aliases": [
+        "enteric fever",
+        "typhoid",
+        "rose spots",
+        "epistaxis",
+        "sudamina"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 216,
+        "causePage": 217,
+        "treatmentPage": 218,
+        "observed": "King describes abdominal swelling and soreness, bowel disturbance, and occasional nosebleeds, with rose spots in his description.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King proposes an unidentified animal miasma and separately lists presumed influences that increased susceptibility.",
+        "approach": "King emphasizes nursing and avoiding excessive depletion, alongside period medicines."
+      }
+    ]
+  },
+  {
+    "id": "typhus-versus-typhoid-king",
+    "category": "physicians",
+    "title": "King’s eleven-point comparison of typhus and typhoid",
+    "summary": "King compares rashes, abdominal symptoms, hearing, and changes in awareness. The age statement in his printed table contradicts his earlier typhoid paragraph; both passages are linked rather than choosing one as his position.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 215,
+        "label": "King’s original account, printed page 207"
+      },
+      {
+        "book": "king-1858",
+        "page": 217,
+        "label": "King’s original account, printed page 209"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares rashes, abdominal symptoms, hearing, and changes in awareness. The age statement in his printed table contradicts his earlier typhoid paragraph; both passages are linked rather than choosing one as his position.",
+      "aliases": [
+        "typhus vs typhoid",
+        "historical differential",
+        "rose spots"
+      ]
+    }
+  },
+  {
+    "id": "spotted-fever-medfield-king",
+    "category": "conditions",
+    "title": "The 1806 Medfield spotted-fever account",
+    "summary": "King quotes Thacher on the abrupt onset, severe shifting pain, and neurologic changes in the New England outbreak. Not every patient had spots, and King explicitly says the cause was unknown. The historical name alone does not identify a modern disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 219,
+        "label": "King’s original account, printed page 211"
+      },
+      {
+        "book": "king-1858",
+        "page": 220,
+        "label": "King’s original account, printed page 212"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King quotes Thacher on the abrupt onset, severe shifting pain, and neurologic changes in the New England outbreak. Not every patient had spots, and King explicitly says the cause was unknown. The historical name alone does not identify a modern disease.",
+      "aliases": [
+        "Medfield",
+        "Thacher",
+        "spotted fever",
+        "New England epidemic"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 219,
+        "causePage": 220,
+        "treatmentPage": 220,
+        "observed": "Thacher describes early severe pain and abrupt weakness; King notes that some patients had no spots.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King explicitly says the cause is unknown. He records an atmospheric explanation as speculation.",
+        "approach": "King recounts sweating treatments used by physicians at the time and refers readers to his congestive fever chapter."
+      }
+    ]
+  },
+  {
+    "id": "infantile-remittent-fever-king",
+    "category": "conditions",
+    "title": "Infantile remittent fever in King’s classification",
+    "summary": "King groups several patterns of fever and digestive symptoms in young children: recurring thirst, disturbed sleep, variable stool and appetite, and quieter intervals. He offers a digestive explanation and records a competing theory without settling the cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 220,
+        "label": "King’s original account, printed page 212"
+      },
+      {
+        "book": "king-1858",
+        "page": 221,
+        "label": "King’s original account, printed page 213"
+      },
+      {
+        "book": "king-1858",
+        "page": 222,
+        "label": "King’s original account, printed page 214"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King groups several patterns of fever and digestive symptoms in young children: recurring thirst, disturbed sleep, variable stool and appetite, and quieter intervals. He offers a digestive explanation and records a competing theory without settling the cause.",
+      "aliases": [
+        "infantile remittent fever",
+        "children",
+        "thirst",
+        "dentition"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 220,
+        "causePage": 221,
+        "treatmentPage": 222,
+        "observed": "King describes thirst, variable bowel symptoms, disturbed sleep, and recurring rises and falls in fever.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King prefers a digestive explanation and notes teething as an association; some contemporaries instead invoked miasma.",
+        "approach": "King describes period sickroom feeding and several obsolete medications. The historical label does not establish one modern diagnosis."
+      }
+    ]
+  },
+  {
+    "id": "hectic-fever-king",
+    "category": "conditions",
+    "title": "Hectic fever: a sign of illness rather than a disease on its own",
+    "summary": "King associates wasting, afternoon flushes, and night sweats with hectic fever. He treats it as secondary to another illness, particularly what he calls tubercular consumption, and distinguishes easing symptoms from addressing the underlying disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 222,
+        "label": "King’s original account, printed page 214"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King associates wasting, afternoon flushes, and night sweats with hectic fever. He treats it as secondary to another illness, particularly what he calls tubercular consumption, and distinguishes easing symptoms from addressing the underlying disease.",
+      "aliases": [
+        "hectic fever",
+        "consumption",
+        "night sweats",
+        "afternoon flush",
+        "wasting"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 222,
+        "causePage": 222,
+        "treatmentPage": 222,
+        "observed": "King records wasting, flushed cheeks, and recurring sweats at night or early morning.",
+        "causeLabel": "Explanation in King’s account",
+        "cause": "King connects it with a pre-existing disease and proposes absorption of pus or irritation from a persistent local condition.",
+        "approach": "King distinguishes treating the underlying disease from easing fever and sweats when that was not possible."
+      }
+    ]
+  },
+  {
+    "id": "blackroot-leptandrin-fevers-king",
+    "category": "botanicals",
+    "title": "Whole blackroot versus leptandrin in King’s fever writing",
+    "summary": "King uses blackroot for Leptandra virginica. He explicitly distinguishes the whole root preparation from the concentrated product leptandrin in his accounts of congestive fever and typhus.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 205,
+        "label": "King’s original account, printed page 197"
+      },
+      {
+        "book": "king-1858",
+        "page": 214,
+        "label": "King’s original account, printed page 206"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King uses blackroot for Leptandra virginica. He explicitly distinguishes the whole root preparation from the concentrated product leptandrin in his accounts of congestive fever and typhus.",
+      "aliases": [
+        "blackroot",
+        "Leptandra virginica",
+        "leptandrin",
+        "Culver’s root"
+      ]
+    }
+  },
+  {
+    "id": "typhoid-rose-spots-sudamina-king",
+    "category": "anatomy",
+    "title": "Rose spots and sudamina in King’s typhoid description",
+    "summary": "King describes the slightly raised rose-colored marks on the abdomen separately from the tiny fluid-filled vesicles called sudamina on the neck and chest. The two observations serve different roles in his description.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 216,
+        "label": "King’s original account, printed page 208"
+      },
+      {
+        "book": "king-1858",
+        "page": 217,
+        "label": "King’s original account, printed page 209"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes the slightly raised rose-colored marks on the abdomen separately from the tiny fluid-filled vesicles called sudamina on the neck and chest. The two observations serve different roles in his description.",
+      "aliases": [
+        "rose spots",
+        "sudamina",
+        "vesicles",
+        "typhoid skin"
       ]
     }
   }
