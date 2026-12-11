@@ -849,7 +849,7 @@
     "id": "constipation",
     "category": "conditions",
     "title": "Constipation",
-    "summary": "King uses Costiveness for constipation. Comparing the old heading with the modern term helps when searching nineteenth-century books.",
+    "summary": "‘Costiveness’ is the period word to search for alongside constipation. King lists irregular bowel habits, some foods, and opium or astringent medicines among possible contributors. He separates constipation that accompanies another disorder from a problem he treats on its own. Trall’s labeled colon illustrates the organs involved; it does not establish why a particular reader is constipated.",
     "refs": [
       {
         "book": "king-1858",
@@ -915,7 +915,7 @@
     "id": "diarrhea",
     "category": "conditions",
     "title": "Diarrhea",
-    "summary": "King calls it Looseness of the Bowels and discusses frequency and consistency in the opening of his entry. His book treats the childhood label Summer Complaint separately.",
+    "summary": "King’s ‘looseness of the bowels’ means bowel movements that are both more frequent and more liquid than usual. He describes rumbling, pressure, and cramping that eased after a movement but often returned before the next one. The text follows changes in strength and appearance with prolonged illness and sets apart the childhood category ‘summer complaint.’ Modern diarrhea can have fever, even though King’s historical definition excludes it.",
     "refs": [
       {
         "book": "king-1858",
@@ -976,7 +976,7 @@
     "id": "palpitations",
     "category": "conditions",
     "title": "Palpitations",
-    "summary": "King describes rapid beating or fluttering and treats palpitation as a symptom deserving its own entry. Scudder’s observations distinguish how often the pulse beats from the wave an examiner feels. That distinction is worth keeping beside King’s description of what the patient notices.",
+    "summary": "King records a sensation ranging from a regular but unusually forceful beat to rapid, confused fluttering. He notes that palpitations could appear with breathlessness, fatigue, ankle swelling, or an irregular pulse; he suspected cardiac, digestive, and nervous causes in different cases. In contrast, Scudder writes from the examiner’s side: count the beats separately from describing how each pulse wave feels. A person’s sensation and an examiner’s pulse finding are not the same observation.",
     "refs": [
       {
         "book": "king-1858",
@@ -1024,7 +1024,7 @@
     "id": "bronchitis",
     "category": "conditions",
     "title": "Bronchitis",
-    "summary": "King separates acute from chronic bronchitis and describes changes in coughing and mucus. He sometimes uses Windpipe more broadly than modern anatomy does.",
+    "summary": "King records a cold-like beginning, soreness behind the upper breastbone, a cough that changes as material is brought up, and faster breathing in some cases. He separates an acute course from longer-lasting bronchial illness. He attributes some cases to cold and wet conditions or inhaled irritants and notes cases accompanying epidemic influenza. His nineteenth-century causes are not equivalent to today's diagnosis; the term refers to inflammation of the bronchial tubes.",
     "refs": [
       {
         "book": "king-1858",
@@ -1069,7 +1069,7 @@
     "id": "digestive-system",
     "category": "anatomy",
     "title": "Digestive system",
-    "summary": "In a cookbook, Trall made room for a chapter on the movement of food through the body. His illustration of the alimentary canal is a useful guide to the anatomy terms in the period text.",
+    "summary": "Follow Trall’s Fig. 93 as a route: food travels from the mouth through the pharynx and esophagus, into the stomach, then through the small and large intestines. The liver, gallbladder and pancreas join the work through ducts rather than by passing food through their own tissue. Trall sometimes called successive portions of the small intestine ‘stomachs’ in a functional sense; the drawing does not show three extra stomach organs.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1112,7 +1112,7 @@
     "id": "stomach",
     "category": "anatomy",
     "title": "Stomach",
-    "summary": "Trall uses drawings of the stomach to identify the pylorus and the beginning of the duodenum. Those landmarks are still useful for reading the older text even where his explanation of physiology has aged.",
+    "summary": "Trall’s drawing names the entrance from the esophagus, the small and large curves of the stomach, and the pylorus where it opens into the duodenum. He illustrates circular and longitudinal muscle fibers and describes their different effects on the shape of the stomach during mixing. In the facing view, the folded stomach lining and the folds of the duodenum are separate landmarks. The figure is useful even where the text incorrectly describes the stomach lining as having villi.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1149,7 +1149,7 @@
     "id": "small-intestine",
     "category": "anatomy",
     "title": "Small intestine",
-    "summary": "Trall draws the alimentary canal and then discusses the jejunum and its folds. “Chyle” and “lacteals” recur in his explanation of absorption.",
+    "summary": "The duodenum starts at the outlet of the stomach; the jejunum and ileum follow it. Trall shows circular folds inside the jejunum in Fig. 94 and lacteal branches on adjacent leaves. Lacteals are lymph vessels that take up much of the digested fat; those terms do not mean all absorbed nutrients go through lymph. The drawings help explain how the small intestine is both a passage and an absorptive surface.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1182,13 +1182,18 @@
         "stomach",
         "large-intestine"
       ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 144,
+      "label": "Trall’s Figure 94: folds inside the jejunum"
     }
   },
   {
     "id": "large-intestine",
     "category": "anatomy",
     "title": "Large intestine",
-    "summary": "Trall places his large-intestine illustration near the end of his nutrition chapter. King’s separately indexed descriptions show how the anatomy vocabulary connects to symptoms.",
+    "summary": "Trall’s Fig. 98 traces the large intestine from the cecum to the ascending, transverse (called its ‘arch’), and descending colon, then the sigmoid and rectum. He explicitly says the sigmoid is not well represented. The plate gives the physical route, while King’s diarrhea and constipation entries show how period observers described changes in stool and bowel habits. Trall’s nearby theory of stool formation is not modern physiology.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1230,7 +1235,7 @@
     "id": "lungs",
     "category": "anatomy",
     "title": "Lungs and airways",
-    "summary": "King discusses respiration in his opening chapters on air and ventilation. He links breathing to the movement of blood through the lungs, though some of his terms and estimates differ from modern ones.",
+    "summary": "King follows blood through the lungs while discussing respiration, then describes bronchial tubes elsewhere in his bronchitis entry. Distinguish the two routes: the branching airways deliver air to tiny lung sacs, while nearby blood vessels carry blood past those sacs so oxygen and carbon dioxide can move between them. This explains why the book's talk of air and its talk of blood both belong to the subject without implying that air travels freely through blood vessels.",
     "refs": [
       {
         "book": "king-1858",
@@ -1269,7 +1274,7 @@
     "id": "infusion",
     "category": "preparations",
     "title": "Infusions",
-    "summary": "King’s pharmacy chapter discusses hot and cold infusions together. Read the terminology alongside his entries on other ways of extracting a plant’s soluble constituents.",
+    "summary": "Infusion is the term for steeping a material in a liquid so soluble constituents pass into it. King discusses hot and cold forms under the same pharmacy heading. The contrast with a decoction is what is done to the ingredient during extraction: pouring heated water over it and then letting it stand is still steeping, not sustained boiling. The preparation word does not identify what plant was present or how strong the result was.",
     "refs": [
       {
         "book": "king-1854",
@@ -1296,7 +1301,7 @@
     "id": "decoction",
     "category": "preparations",
     "title": "Decoctions",
-    "summary": "The pharmacy section groups decoction with other fluid preparations and explains the distinction in the language of mid-nineteenth-century pharmacy.",
+    "summary": "A decoction involves boiling material in liquid to extract some of its constituents. Compare that with an infusion, which steeps the material without sustained boiling. King groups the two among fluid preparations so a reader can tell whether an entry is naming an ingredient or naming what a pharmacist did to it. The term alone says nothing about whether a substance is safe to use.",
     "refs": [
       {
         "book": "king-1854",
@@ -1321,7 +1326,7 @@
     "id": "tincture",
     "category": "preparations",
     "title": "Tinctures",
-    "summary": "The 1854 dispensatory collects tincture entries together. The entries are historical formulas, not modern dosing directions.",
+    "summary": "A tincture is an extract made with alcohol, often diluted with water. It is named by its solvent and form, not simply by the plant in it. Compare King’s grouped tincture entries with his fluid-preparations discussion: an infusion or decoction ordinarily uses water, while the tincture heading brings together extracts that use alcohol. Two preparations named after the same plant cannot be assumed to have the same composition or strength.",
     "refs": [
       {
         "book": "king-1854",
@@ -1347,7 +1352,7 @@
     "id": "heart-and-circulation",
     "category": "anatomy",
     "title": "Heart and circulation",
-    "summary": "King’s glossary puts two routes side by side: the right ventricle sends blood to the lungs, and the left sends it through the body. His chapter on air then follows blood out of the lungs and back again. Read the two passages together for the route, not for his nineteenth-century estimates of blood volume or speed. Howard names the ventricles and auricles, then links arterial pulsation to contraction. That sequence connects the 1832 description of chambers to what a reader can feel as a pulse. Gleason’s lecture opens with a woodcut of the heart and the origin of the large vessels, a useful comparison with the labeled outline in Searle.",
+    "summary": "King’s glossary places the two circuits side by side: the right ventricle sends blood to the lungs, and the left ventricle sends it to the body. Howard calls the upper chambers ‘auricles’ (atria in modern usage) and connects the felt arterial pulse to contraction. Gleason and Searle add the visual landmarks: look for the large vessels emerging from the heart. The route is useful for reading the sources; King’s period estimates of volume and speed are separate matters.",
     "refs": [
       {
         "book": "king-1858",
@@ -1396,7 +1401,7 @@
     "id": "trachea-and-bronchi",
     "category": "anatomy",
     "title": "Trachea and bronchi",
-    "summary": "In Trall’s side view of the throat, the trachea is No. 9 and the esophagus is No. 12. King discusses the bronchial tubes under bronchitis, sometimes using windpipe more broadly than we do today. Searle’s second plate explanation traces the windpipe into its dividing air tubes, separately from the main veins that carry blood back to the heart.",
+    "summary": "Trall’s Fig. 86 distinguishes the trachea, No. 9, from the esophagus, No. 12. The trachea is the front air passage and divides into a main bronchus for each lung; the esophagus behind it carries swallowed material. Searle’s second plate carries the drawing further, showing the branching windpipe apart from nearby blood vessels. King’s looser use of ‘windpipe’ in his bronchitis entry can include these branches.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1442,7 +1447,7 @@
     "id": "diaphragm",
     "category": "anatomy",
     "title": "Diaphragm",
-    "summary": "King’s glossary calls the diaphragm the midriff, a muscular partition between the chest and belly. His chapter on rib fractures names it again when describing breathing with limited movement of the ribs. Howard introduces the division of the trunk before he takes up what individual structures do. Compare this description of the body cavity to King’s use of the term in a symptom chapter. Gardner and Aylworth use “midriff” for the diaphragm and describe it as the partition between the chest and abdomen. Searle makes it a labeled landmark below the heart in his first plate.",
+    "summary": "‘Midriff’ in King and Gardner–Aylworth means the muscular partition now called the diaphragm. Howard uses its position to distinguish the chest from the abdomen; Searle places it directly below the heart in his first plate. King’s rib-fracture account uses it to distinguish movement of the diaphragm from movement of the ribs. Modern anatomy explains the connection: the dome descends as it contracts during inhalation, increasing the space in the chest.",
     "refs": [
       {
         "book": "king-1858",
@@ -1488,7 +1493,7 @@
     "id": "mouth-and-salivary-glands",
     "category": "anatomy",
     "title": "Mouth and salivary glands",
-    "summary": "Trall places a diagram of the salivary glands next to his discussion of chewing. His side view of the mouth names the glands beneath the jaw and tongue. His term submaxillary is usually called submandibular today.",
+    "summary": "Trall’s Fig. 83 identifies three major salivary glands on one side: the parotid near the ear, the submaxillary under the jaw (now submandibular), and the sublingual under the tongue. He draws the first two glands’ ducts separately. Fig. 86 shows the tongue and glands in relation to the throat. Taken together, the figures show how saliva enters the mouth where food is chewed, rather than arriving from the stomach.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1528,7 +1533,7 @@
     "id": "esophagus",
     "category": "anatomy",
     "title": "Esophagus",
-    "summary": "Under the older term deglutition, Trall explains how swallowing directs food away from the airway. His side view sets the esophagus behind the trachea; the alimentary canal drawing then traces it to the stomach.",
+    "summary": "Trall calls swallowing ‘deglutition.’ He distinguishes chewing, which a person can pause at will, from the rapid passage through the pharynx, when openings toward the nose and airway close. His Fig. 86 shows the esophagus behind the trachea; Fig. 93 follows the separate food tube down to the stomach. The figures make the spatial distinction that the older term alone does not explain.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1573,7 +1578,7 @@
     "id": "liver-and-bile",
     "category": "anatomy",
     "title": "Liver and bile",
-    "summary": "Trall’s print labels the underside of the liver and the gallbladder attached to it. In a later passage he weighs competing explanations of bile, treating it mainly as waste. That view differs from today’s understanding of bile’s role in digestion. Howard connects secretion of bile to digestion and the bowel. Trall supplies a fuller anatomical picture, even though the two writers do not use modern physiology to explain every function.",
+    "summary": "Trall’s drawing sets the gallbladder against the underside of the liver. He knew that bile entered the intestine, but much of his discussion asks whether it was merely waste being expelled. He allowed that it might affect fatty material, whereas today bile is understood to help emulsify fats so intestinal enzymes can digest them. Howard’s older account supplies another comparison without implying that either author had modern physiology.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1616,7 +1621,7 @@
     "id": "gallbladder",
     "category": "anatomy",
     "title": "Gallbladder",
-    "summary": "Trall labels the gallbladder separately from the liver. In his digestive apparatus figure it is No. 5, shown with its ducts; the adjacent pancreas is No. 6.",
+    "summary": "Find No. 5 in Trall’s Fig. 98 for the gallbladder and its ducts, and No. 6 for the adjacent pancreas. The gallbladder stores and concentrates bile that the liver makes; it does not make the bile itself. Trall’s Fig. 89 further distinguishes the hepatic duct from the liver and the cystic duct from the gallbladder as the two paths join toward the duodenum.",
     "refs": [
       {
         "book": "trall-1854",
@@ -1654,7 +1659,7 @@
     "id": "pancreas",
     "category": "anatomy",
     "title": "Pancreas",
-    "summary": "Trall identifies the pancreas in his view of the organs around the stomach, and in a later print labels it together with its duct as No. 6. His digestive chapter compares pancreatic fluid with saliva and follows it into the duodenum.",
+    "summary": "Trall puts the pancreas behind the stomach among the organs surrounding the duodenum and labels its duct in Fig. 98. He likens its digestive juice to saliva and locates where it enters the intestine near the bile duct. In modern terms, this is the exocrine function: enzymes and bicarbonate carried in ducts to aid digestion. The gland’s separate hormone-producing function does not send its products through that duct.",
     "refs": [
       {
         "book": "trall-1854",
@@ -17749,7 +17754,7 @@
     "id": "lung-hepatization-king",
     "category": "anatomy",
     "title": "Hepatization: when inflamed lung looked liver-like",
-    "summary": "King describes air spaces lost to a solid, flesh-like consistency in some severe lung inflammation. In King’s account this was one possible outcome of pneumonia, distinct from abscess, gangrene, or adhesions.",
+    "summary": "King uses hepatization for a lung that has become firm and liver-like instead of airy. In his account it is one possible result of pneumonia, distinct from abscess, gangrene and adhesions.",
     "refs": [
       {
         "book": "king-1858",
@@ -17777,7 +17782,7 @@
     "id": "chronic-pleurisy-effusion-king",
     "category": "conditions",
     "title": "Chronic pleurisy and pleural fluid",
-    "summary": "King describes sparse fever, night sweats and, in a greater effusion, enlarged spaces between ribs or displacement of the heart. He says it could follow an acute episode or emerge as a chronic illness.",
+    "summary": "King reports milder fever and night sweats in chronic pleurisy. He says a large fluid collection could spread the spaces between the ribs or displace the heart. Some cases followed an acute attack; others appeared more gradually.",
     "refs": [
       {
         "book": "king-1858",
@@ -17816,7 +17821,7 @@
     "id": "heart-inflammation-king",
     "category": "conditions",
     "title": "Three sites of inflammation around the heart",
-    "summary": "King groups heart muscle, inner lining, and enclosing sac under one heading and describes chest pain, irregular heartbeats and difficulty breathing. He associates cases with acute rheumatism and also records overlap with pleurisy or Bright’s disease.",
+    "summary": "King distinguishes inflammation of the heart muscle, its lining and its outer sac while grouping their overlapping symptoms: chest pain, altered heartbeat and difficulty breathing. He connects some cases with acute rheumatism and notes overlap with pleurisy or Bright’s disease.",
     "refs": [
       {
         "book": "king-1858",
@@ -18104,7 +18109,7 @@
     "id": "puerperal-transmission-king",
     "category": "conditions",
     "title": "Child-bed fever and a warning to birth attendants",
-    "summary": "King describes postpartum pain and fever, distinguishing tenderness on pressure from ordinary after-pains. King records disagreement over whether the illness could be carried between patients and does not establish a single cause.",
+    "summary": "King describes fever and abdominal pain after childbirth, distinguishing tenderness on pressure from ordinary after-pains. He records a dispute over whether attendants could carry the illness between patients, but urges attendants who have treated it to pause other deliveries.",
     "refs": [
       {
         "book": "king-1858",
@@ -18336,7 +18341,7 @@
     "id": "king-acute-hydrocephalus",
     "title": "Acute hydrocephalus in King",
     "category": "conditions",
-    "summary": "King describes a childhood illness with fever, vomiting, light sensitivity, altered pupils, and stupor; some children seemed to improve briefly before deteriorating.",
+    "summary": "King describes childhood ‘acute hydrocephalus’ as an illness involving fever, vomiting, light sensitivity and later stupor. Apparent improvement could precede deterioration. He connects some cases with meningeal inflammation, including tuberculous disease, without assigning a cause to every case.",
     "refs": [
       {
         "book": "king-1858",
@@ -18356,7 +18361,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes a childhood illness with fever, vomiting, light sensitivity, altered pupils, and stupor; some children seemed to improve briefly before deteriorating.",
+      "meaning": "King describes childhood ‘acute hydrocephalus’ as an illness involving fever, vomiting, light sensitivity and later stupor. Apparent improvement could precede deterioration. He connects some cases with meningeal inflammation, including tuberculous disease, without assigning a cause to every case.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18376,7 +18381,7 @@
     "id": "king-chronic-hydrocephalus",
     "title": "Chronic hydrocephalus in King",
     "category": "conditions",
-    "summary": "King reports head enlargement, unsteadiness and sensory changes.",
+    "summary": "King distinguishes chronic hydrocephalus from his acute febrile account. Slowly increasing head size, unsteadiness and sensory changes are among the signs he records. He acknowledges uncertainty about causes and reports mixed outcomes and harms from period interventions.",
     "refs": [
       {
         "book": "king-1858",
@@ -18396,7 +18401,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reports head enlargement, unsteadiness and sensory changes.",
+      "meaning": "King distinguishes chronic hydrocephalus from his acute febrile account. Slowly increasing head size, unsteadiness and sensory changes are among the signs he records. He acknowledges uncertainty about causes and reports mixed outcomes and harms from period interventions.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18416,7 +18421,7 @@
     "id": "king-apoplexy-presentations",
     "title": "Sudden collapse, speech loss, and apoplexy",
     "category": "conditions",
-    "summary": "King gives several presentations, including sudden unconsciousness with noisy breathing and sudden speech loss with one-sided weakness without prolonged stupor.",
+    "summary": "King’s apoplexy does not always mean immediate, prolonged unconsciousness. He contrasts collapse with noisy breathing and an episode of sudden speech loss and one-sided weakness without prolonged stupor. His explanation in terms of pressure or accumulated blood reflects period theory.",
     "refs": [
       {
         "book": "king-1858",
@@ -18436,7 +18441,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King gives several presentations, including sudden unconsciousness with noisy breathing and sudden speech loss with one-sided weakness without prolonged stupor.",
+      "meaning": "King’s apoplexy does not always mean immediate, prolonged unconsciousness. He contrasts collapse with noisy breathing and an episode of sudden speech loss and one-sided weakness without prolonged stupor. His explanation in terms of pressure or accumulated blood reflects period theory.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18456,7 +18461,7 @@
     "id": "king-palsy-distribution",
     "title": "Palsy, hemiplegia, and paraplegia",
     "category": "conditions",
-    "summary": "King distinguishes loss of movement or sensation in one area, one side of the body, or the lower half.",
+    "summary": "King uses palsy broadly for loss of motion or sensation. He distinguishes local involvement from hemiplegia, affecting one side, and paraplegia, affecting the lower body, and considers brain, spinal and local nerve injuries separately.",
     "refs": [
       {
         "book": "king-1858",
@@ -18476,7 +18481,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King distinguishes loss of movement or sensation in one area, one side of the body, or the lower half.",
+      "meaning": "King uses palsy broadly for loss of motion or sensation. He distinguishes local involvement from hemiplegia, affecting one side, and paraplegia, affecting the lower body, and considers brain, spinal and local nerve injuries separately.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18496,7 +18501,7 @@
     "id": "king-falling-sickness",
     "title": "Falling sickness and less visible seizures",
     "category": "conditions",
-    "summary": "King describes convulsions followed by deep sleep and poor recall, but also brief unawareness without falling.",
+    "summary": "Under ‘falling sickness,’ King describes convulsions followed by deep sleep or poor recall. He also records brief episodes of motionless unawareness without falling. He considers head injury and structural disease alongside inherited susceptibility and other period explanations.",
     "refs": [
       {
         "book": "king-1858",
@@ -18516,7 +18521,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes convulsions followed by deep sleep and poor recall, but also brief unawareness without falling.",
+      "meaning": "Under ‘falling sickness,’ King describes convulsions followed by deep sleep or poor recall. He also records brief episodes of motionless unawareness without falling. He considers head injury and structural disease alongside inherited susceptibility and other period explanations.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18536,7 +18541,7 @@
     "id": "king-catalepsy",
     "title": "Catalepsy and retained posture",
     "category": "conditions",
-    "summary": "King describes the loss of voluntary motion with retained posture and senses that may be partly active or suspended.",
+    "summary": "King describes catalepsy as loss of voluntary movement while the person retains a posture, with awareness or sensation sometimes partly preserved. He explicitly says the cause was not well understood.",
     "refs": [
       {
         "book": "king-1858",
@@ -18556,7 +18561,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes the loss of voluntary motion with retained posture and senses that may be partly active or suspended.",
+      "meaning": "King describes catalepsy as loss of voluntary movement while the person retains a posture, with awareness or sensation sometimes partly preserved. He explicitly says the cause was not well understood.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18576,7 +18581,7 @@
     "id": "king-childhood-fits",
     "title": "Childhood convulsions and inward fits",
     "category": "conditions",
-    "summary": "King distinguishes whole-body or partial fits and quieter events with altered eyes and breathing, which he calls inward fits.",
+    "summary": "King distinguishes partial and whole-body childhood convulsions from quieter events he calls ‘inward fits,’ in which the eyes and breathing change. He weighs familial susceptibility and possible triggers, including head injury, without establishing one explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -18596,7 +18601,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King distinguishes whole-body or partial fits and quieter events with altered eyes and breathing, which he calls inward fits.",
+      "meaning": "King distinguishes partial and whole-body childhood convulsions from quieter events he calls ‘inward fits,’ in which the eyes and breathing change. He weighs familial susceptibility and possible triggers, including head injury, without establishing one explanation.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18616,7 +18621,7 @@
     "id": "king-vitus-chorea",
     "title": "Saint Vitus’ dance and involuntary movement",
     "category": "conditions",
-    "summary": "King reports irregular involuntary movements, usually in the young, with severity varying from case to case.",
+    "summary": "King describes Saint Vitus’ dance as irregular, involuntary movements seen chiefly in young people. Severity varied, and he acknowledged that the cause was not well understood.",
     "refs": [
       {
         "book": "king-1858",
@@ -18636,7 +18641,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reports irregular involuntary movements, usually in the young, with severity varying from case to case.",
+      "meaning": "King describes Saint Vitus’ dance as irregular, involuntary movements seen chiefly in young people. Severity varied, and he acknowledged that the cause was not well understood.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18656,7 +18661,7 @@
     "id": "king-wounds-tetanus",
     "title": "Locked jaw and tetanus after injury",
     "category": "conditions",
-    "summary": "King distinguishes jaw stiffness from widespread sustained contractions and notes that awareness may remain.",
+    "summary": "King contrasts local locked jaw with widespread sustained contractions and says awareness can remain. He links some cases to punctures, lacerations and other injuries, while offering other explanations that were unproven.",
     "refs": [
       {
         "book": "king-1858",
@@ -18676,7 +18681,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King distinguishes jaw stiffness from widespread sustained contractions and notes that awareness may remain.",
+      "meaning": "King contrasts local locked jaw with widespread sustained contractions and says awareness can remain. He links some cases to punctures, lacerations and other injuries, while offering other explanations that were unproven.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18696,7 +18701,7 @@
     "id": "king-rabies-hydrophobia",
     "title": "Hydrophobia and rabid animal bites",
     "category": "conditions",
-    "summary": "King describes trouble swallowing and violent spasms brought on by the sight of water, sounds, light or drafts.",
+    "summary": "King records difficulty swallowing and violent spasms provoked by water and sometimes by sound, light or moving air. He links human hydrophobia with bites from rabid animals but does not know how the disease arose in the animals.",
     "refs": [
       {
         "book": "king-1858",
@@ -18716,7 +18721,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes trouble swallowing and violent spasms brought on by the sight of water, sounds, light or drafts.",
+      "meaning": "King records difficulty swallowing and violent spasms provoked by water and sometimes by sound, light or moving air. He links human hydrophobia with bites from rabid animals but does not know how the disease arose in the animals.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18736,7 +18741,7 @@
     "id": "king-mania-uncertainty",
     "title": "Mania: a broad historical category",
     "category": "conditions",
-    "summary": "King stresses how much the reported symptoms and behaviors vary between patients.",
+    "summary": "King’s broad ‘mania’ category includes varied changes in sleep, appetite, fear and behavior. He acknowledges that the underlying cause and exact part of the brain involved were unknown to him.",
     "refs": [
       {
         "book": "king-1858",
@@ -18756,7 +18761,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King stresses how much the reported symptoms and behaviors vary between patients.",
+      "meaning": "King’s broad ‘mania’ category includes varied changes in sleep, appetite, fear and behavior. He acknowledges that the underlying cause and exact part of the brain involved were unknown to him.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18776,7 +18781,7 @@
     "id": "king-delirium-tremens-course",
     "title": "Delirium tremens and alcohol withdrawal",
     "category": "conditions",
-    "summary": "King records tremor, insomnia, agitation, and frightening misperceptions.",
+    "summary": "King describes trembling, insomnia, agitation and frightening misperceptions. He often traces the onset to otherwise habitual drinkers abruptly stopping alcohol, though he also reports some cases during continued drinking.",
     "refs": [
       {
         "book": "king-1858",
@@ -18796,7 +18801,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King records tremor, insomnia, agitation, and frightening misperceptions.",
+      "meaning": "King describes trembling, insomnia, agitation and frightening misperceptions. He often traces the onset to otherwise habitual drinkers abruptly stopping alcohol, though he also reports some cases during continued drinking.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18816,7 +18821,7 @@
     "id": "king-asthma-triggers",
     "title": "Asthma, wheeze, and irritating air",
     "category": "conditions",
-    "summary": "King describes nighttime chest tightness, wheeze, difficult breathing and an inability to lie comfortably during some attacks.",
+    "summary": "King describes attacks featuring nighttime chest tightness, wheeze and difficult breathing out. He proposes bronchial constriction and lists dust, smoke, changes in temperature and other exposures he associates with particular attacks.",
     "refs": [
       {
         "book": "king-1858",
@@ -18836,7 +18841,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes nighttime chest tightness, wheeze, difficult breathing and an inability to lie comfortably during some attacks.",
+      "meaning": "King describes attacks featuring nighttime chest tightness, wheeze and difficult breathing out. He proposes bronchial constriction and lists dust, smoke, changes in temperature and other exposures he associates with particular attacks.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18856,7 +18861,7 @@
     "id": "king-angina-radiating-pain",
     "title": "Angina and pain spreading to the left arm",
     "category": "conditions",
-    "summary": "King reports episodes of chest pain that may spread into the back and left arm, sometimes during exertion and sometimes without it.",
+    "summary": "King describes brief, recurring chest pain that can extend to the back or left arm, with or without exertion. He proposes heart spasm but also notes accompanying structural disease of the heart or arteries.",
     "refs": [
       {
         "book": "king-1858",
@@ -18876,7 +18881,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reports episodes of chest pain that may spread into the back and left arm, sometimes during exertion and sometimes without it.",
+      "meaning": "King describes brief, recurring chest pain that can extend to the back or left arm, with or without exertion. He proposes heart spasm but also notes accompanying structural disease of the heart or arteries.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18896,7 +18901,7 @@
     "id": "king-whooping-cough-contagion",
     "title": "Whooping cough and unknown contagion",
     "category": "conditions",
-    "summary": "King describes recurrent coughing fits with changing secretions and a course that can last weeks or months.",
+    "summary": "King traces whooping cough through repeated fits and evolving secretions over weeks or months. Townwide outbreaks led him to suspect a specific contagion, although he did not know its nature.",
     "refs": [
       {
         "book": "king-1858",
@@ -18916,7 +18921,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes recurrent coughing fits with changing secretions and a course that can last weeks or months.",
+      "meaning": "King traces whooping cough through repeated fits and evolving secretions over weeks or months. Townwide outbreaks led him to suspect a specific contagion, although he did not know its nature.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18936,7 +18941,7 @@
     "id": "king-syncope",
     "title": "Fainting as a symptom of several conditions",
     "category": "conditions",
-    "summary": "King describes pallor, dim sight, and apparent loss of awareness, and notes a deep sigh during recovery.",
+    "summary": "King describes fainting with pallor, dim vision, a weak pulse and brief loss of awareness, sometimes followed by a deep sigh. He considers circumstances such as blood loss, heat and pain along with underlying illnesses; he does not give one cause for all cases.",
     "refs": [
       {
         "book": "king-1858",
@@ -18956,7 +18961,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes pallor, dim sight, and apparent loss of awareness, and notes a deep sigh during recovery.",
+      "meaning": "King describes fainting with pallor, dim vision, a weak pulse and brief loss of awareness, sometimes followed by a deep sigh. He considers circumstances such as blood loss, heat and pain along with underlying illnesses; he does not give one cause for all cases.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19004,7 +19009,7 @@
     "id": "scabies-mite-burrow-king",
     "category": "conditions",
     "title": "Scabies: the mite’s burrow was not every spot",
-    "summary": "King illustrates a mite and distinguishes its burrow from other spots and irritation seen on the skin.",
+    "summary": "The book illustrates the scabies mite and distinguishes its burrow from the other irritated spots accompanying infestation. Those visible changes are not all mite burrows.",
     "refs": [
       {
         "book": "king-1858",
@@ -19019,7 +19024,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King illustrates a mite and distinguishes its burrow from other spots and irritation seen on the skin.",
+      "meaning": "The book illustrates the scabies mite and distinguishes its burrow from the other irritated spots accompanying infestation. Those visible changes are not all mite burrows.",
       "aliases": []
     }
   },
@@ -47180,7 +47185,7 @@
     "id": "gunn-1863-flax-linseed",
     "category": "physicians",
     "title": "Flaxseed mucilage versus linseed oil",
-    "summary": "Gunn identifies the same seed as the source of two distinct preparations and treats mucilage, a historical soothing agent, separately from linseed oil.",
+    "summary": "Gunn describes two materials from the same seed. The slippery, water-based mucilage and the pressed oil are separate preparations with different roles in the book.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47190,7 +47195,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn identifies the same seed as the source of two distinct preparations and treats mucilage, a historical soothing agent, separately from linseed oil.",
+      "meaning": "Gunn describes two materials from the same seed. The slippery, water-based mucilage and the pressed oil are separate preparations with different roles in the book.",
       "aliases": [
         "Flaxseed mucilage versus linseed oil"
       ]
@@ -47309,8 +47314,8 @@
   {
     "id": "gunn-1863-hop-lupuline",
     "category": "physicians",
-    "title": "Hops, lupuline and a folklore sleep pillow",
-    "summary": "Gunn identifies ‘lupuline’ as the yellow powder found in hop heads and records the household tradition of pillows filled with hops.",
+    "title": "Hop pillows and the yellow powder called ‘lupuline’",
+    "summary": "Gunn records the household tradition of stuffing pillows with hops to encourage sleep. He also gives a name to the yellow powder found among the scales of hop heads: ‘lupuline.’",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47320,7 +47325,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn identifies ‘lupuline’ as the yellow powder found in hop heads and records the household tradition of pillows filled with hops.",
+      "meaning": "Gunn records the household tradition of stuffing pillows with hops to encourage sleep. He also gives a name to the yellow powder found among the scales of hop heads: ‘lupuline.’",
       "aliases": [
         "Hops, lupuline and a folklore sleep pillow"
       ]
@@ -47329,8 +47334,8 @@
   {
     "id": "gunn-1863-apocynum-two-species",
     "category": "physicians",
-    "title": "Two Apocynum species under overlapping hemp names",
-    "summary": "Gunn explicitly compares what he calls Indian hemp with bitter root. Even when the plants grow together, he distinguishes them by leaf shape, undersides and pale or reddish-tinged flowers.",
+    "title": "How Gunn distinguished two plants called Indian hemp",
+    "summary": "Gunn compares Indian hemp (Apocynum cannabinum) with Bitter Root (Apocynum androsaemifolium). He says they can grow together but distinguishes them by the shape and undersides of their leaves and by their flowers.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47350,7 +47355,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn explicitly compares what he calls Indian hemp with bitter root. Even when the plants grow together, he distinguishes them by leaf shape, undersides and pale or reddish-tinged flowers.",
+      "meaning": "Gunn compares Indian hemp (Apocynum cannabinum) with Bitter Root (Apocynum androsaemifolium). He says they can grow together but distinguishes them by the shape and undersides of their leaves and by their flowers.",
       "aliases": [
         "Two Apocynum species under overlapping hemp names"
       ]
@@ -47359,8 +47364,8 @@
   {
     "id": "gunn-1863-jalap-xalapa",
     "category": "physicians",
-    "title": "Jalap and its name from Xalapa",
-    "summary": "The book links the powder sold as jalap to a Mexican vine and to Xalapa in Veracruz. It also records what Gunn believed was the newer displacement of jalap by mayapple preparations.",
+    "title": "How a Mexican vine took its drugstore name from Xalapa",
+    "summary": "Gunn links jalap powder to a vine growing near Xalapa in Veracruz. He also says that mayapple preparations had begun to displace it in practice by his time.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47370,7 +47375,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book links the powder sold as jalap to a Mexican vine and to Xalapa in Veracruz. It also records what Gunn believed was the newer displacement of jalap by mayapple preparations.",
+      "meaning": "Gunn links jalap powder to a vine growing near Xalapa in Veracruz. He also says that mayapple preparations had begun to displace it in practice by his time.",
       "aliases": [
         "Jalap and its name from Xalapa"
       ]
@@ -47408,9 +47413,9 @@
   },
   {
     "id": "gunn1863-gunn-cancer-appearance",
-    "title": "Gunn's descriptions of cancerous ulcers",
+    "title": "Cancerous ulcers and a nineteenth-century theory of their cause",
     "category": "history",
-    "summary": "Gunn describes hard edges, changing discharge and pain in lesions he labeled cancerous and notes that progress could be slow or rapid. He also repeats an animalcule theory historically proposed; the excerpt is not evidence of such causation.",
+    "summary": "Gunn describes lesions with hard edges, changes in discharge, and pain. He observes that some progressed slowly and others rapidly, but his suggestion that ‘animalcules’ caused them belongs to a historical theory.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47430,7 +47435,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn describes hard edges, changing discharge and pain in lesions he labeled cancerous and notes that progress could be slow or rapid. He also repeats an animalcule theory historically proposed; the excerpt is not evidence of such causation.",
+      "meaning": "Gunn describes lesions with hard edges, changes in discharge, and pain. He observes that some progressed slowly and others rapidly, but his suggestion that ‘animalcules’ caused them belongs to a historical theory.",
       "aliases": [
         "cancer terminology",
         "rose cancer",
@@ -47472,9 +47477,9 @@
   },
   {
     "id": "gunn1863-gunn-jaundice-bile",
-    "title": "Jaundice, discolored urine, and bile obstruction",
+    "title": "The observations and explanation in Gunn’s jaundice account",
     "category": "symptom",
-    "summary": "Gunn follows changes in urine, stool and taste and distinguishes them from the mechanism of obstructed bile flow he proposes. He separately mentions jaundice seen during pregnancy.",
+    "summary": "Gunn observes changes in urine, stool, and taste. He explains some cases through obstruction of bile flow and discusses jaundice during pregnancy separately.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47494,7 +47499,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn follows changes in urine, stool and taste and distinguishes them from the mechanism of obstructed bile flow he proposes. He separately mentions jaundice seen during pregnancy.",
+      "meaning": "Gunn observes changes in urine, stool, and taste. He explains some cases through obstruction of bile flow and discusses jaundice during pregnancy separately.",
       "aliases": [
         "jaundice",
         "bile ducts",
@@ -47537,8 +47542,8 @@
   {
     "id": "stout-apoplexy-one-sided-stout-1885",
     "category": "conditions",
-    "title": "One-sided paralysis after apparent recovery from apoplexy",
-    "summary": "Stout distinguishes abrupt loss of consciousness from the lingering loss of function observed on one side after some people woke. The historical category was broader than a modern stroke subtype.",
+    "title": "Apoplexy and lasting weakness on one side",
+    "summary": "Stout records that some patients regained consciousness after a sudden collapse yet could not move one side normally. ‘Apoplexy’ was broader than any single modern stroke diagnosis.",
     "refs": [
       {
         "book": "stout-1885",
@@ -47558,7 +47563,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Stout distinguishes abrupt loss of consciousness from the lingering loss of function observed on one side after some people woke. The historical category was broader than a modern stroke subtype.",
+      "meaning": "Stout records that some patients regained consciousness after a sudden collapse yet could not move one side normally. ‘Apoplexy’ was broader than any single modern stroke diagnosis.",
       "aliases": [
         "Apoplexy",
         "Hemiplegia"
@@ -47568,8 +47573,8 @@
   {
     "id": "stout-headache-light-noise-stout-1885",
     "category": "conditions",
-    "title": "A headache made worse by light, sound and movement",
-    "summary": "Within the historical sick-headache account, Stout describes one-sided pain with nausea and marked sensitivity to light, small noises and movement, without making a modern diagnosis.",
+    "title": "When light, sound, and movement worsen a headache",
+    "summary": "In the ‘sick-headache’ entry, Stout describes pain on one side, nausea, and discomfort from light, small noises, or movement. He groups these as observations rather than separating them into distinct diagnoses.",
     "refs": [
       {
         "book": "stout-1885",
@@ -47594,7 +47599,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Within the historical sick-headache account, Stout describes one-sided pain with nausea and marked sensitivity to light, small noises and movement, without making a modern diagnosis.",
+      "meaning": "In the ‘sick-headache’ entry, Stout describes pain on one side, nausea, and discomfort from light, small noises, or movement. He groups these as observations rather than separating them into distinct diagnoses.",
       "aliases": [
         "Sick headache",
         "Photophobia",
@@ -47636,8 +47641,8 @@
   {
     "id": "stout-stye-tear-duct-stout-1885",
     "category": "anatomy",
-    "title": "A stye versus a watering eye",
-    "summary": "The book describes a stye as an abscess in the lid and separately considers tear-duct obstruction in a continually watering eye.",
+    "title": "A stye and a constantly watering eye",
+    "summary": "Stout describes a stye as a small abscess in the eyelid. He discusses obstruction of tear drainage separately as an explanation for an eye that waters continually.",
     "refs": [
       {
         "book": "stout-1885",
@@ -47652,7 +47657,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book describes a stye as an abscess in the lid and separately considers tear-duct obstruction in a continually watering eye.",
+      "meaning": "Stout describes a stye as a small abscess in the eyelid. He discusses obstruction of tear drainage separately as an explanation for an eye that waters continually.",
       "aliases": [
         "Stye",
         "Lacrimal duct",
@@ -47740,8 +47745,8 @@
   {
     "id": "gunn-1863-nutgalls-ink-balls",
     "category": "physicians",
-    "title": "Oak galls, the druggist’s ‘ink balls’",
-    "summary": "Gunn attributes the oak growths to insect activity, describes imported nutgalls in shops and records his observation of similar growths on local oaks.",
+    "title": "Why the druggist’s ‘ink balls’ grew on oak trees",
+    "summary": "Gunn describes the imported nutgalls sold by druggists, credits insects with forming them, and records similar growths he noticed on local oaks.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -47751,7 +47756,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn attributes the oak growths to insect activity, describes imported nutgalls in shops and records his observation of similar growths on local oaks.",
+      "meaning": "Gunn describes the imported nutgalls sold by druggists, credits insects with forming them, and records similar growths he noticed on local oaks.",
       "aliases": [
         "Oak galls, the druggist’s ‘ink balls’"
       ]

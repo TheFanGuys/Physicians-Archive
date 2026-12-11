@@ -796,7 +796,87 @@
     "ewell-tobacco-effects-ewell-1847",
     "ewell-wine-red-white-ewell-1847",
     "ewell-rose-willow-fraud-ewell-1847",
-    "ewell-diaphoretic-sudorific-ewell-1847"
+    "ewell-diaphoretic-sudorific-ewell-1847",
+    "ureter-urethra-king",
+    "chronic-bronchitis-king",
+    "lung-hepatization-king",
+    "chronic-pleurisy-effusion-king",
+    "heart-inflammation-king",
+    "gastritis-dyspepsia-king",
+    "mexico-returning-soldiers-king",
+    "tenesmus-scybala-king",
+    "hepatitis-covering-king",
+    "ague-cake-spleen-king",
+    "nephritis-differential-king",
+    "puerperal-transmission-king",
+    "postpartum-metritis-king",
+    "chronic-cystitis-king",
+    "gleet-after-gonorrhea-king",
+    "lactic-acid-rheumatism-king",
+    "urate-deposits-gout-king",
+    "king-acute-hydrocephalus",
+    "king-chronic-hydrocephalus",
+    "king-apoplexy-presentations",
+    "king-palsy-distribution",
+    "king-falling-sickness",
+    "king-catalepsy",
+    "king-childhood-fits",
+    "king-vitus-chorea",
+    "king-wounds-tetanus",
+    "king-rabies-hydrophobia",
+    "king-mania-uncertainty",
+    "king-delirium-tremens-course",
+    "king-asthma-triggers",
+    "king-angina-radiating-pain",
+    "king-whooping-cough-contagion",
+    "king-syncope",
+    "scurvy-food-vs-salt-king",
+    "scabies-mite-burrow-king",
+    "constipation",
+    "diarrhea",
+    "palpitations",
+    "bronchitis",
+    "digestive-system",
+    "stomach",
+    "small-intestine",
+    "large-intestine",
+    "lungs",
+    "infusion",
+    "decoction",
+    "tincture",
+    "heart-and-circulation",
+    "trachea-and-bronchi",
+    "diaphragm",
+    "mouth-and-salivary-glands",
+    "esophagus",
+    "liver-and-bile",
+    "gallbladder",
+    "pancreas",
+    "gunn-1863-collodion-liquid-cuticle",
+    "gunn-1863-foxglove-digitalis-poison",
+    "gunn-1863-two-elders",
+    "gunn-1863-flax-linseed",
+    "gunn-1863-ginger-preparations",
+    "gunn-1863-goldenseal-and-goldthread",
+    "gunn-1863-american-grape-culture",
+    "gunn-1863-hemlock-pitch-versus-conium",
+    "gunn-1863-hop-lupuline",
+    "gunn-1863-apocynum-two-species",
+    "gunn-1863-jalap-xalapa",
+    "gunn-1863-lobelia-historical-debate",
+    "gunn1863-gunn-cancer-appearance",
+    "gunn1863-gunn-dandelion-liver",
+    "gunn1863-gunn-jaundice-bile",
+    "gunn1863-gunn-asthma-nocturnal",
+    "stout-apoplexy-one-sided-stout-1885",
+    "stout-headache-light-noise-stout-1885",
+    "stout-ptosis-stout-1885",
+    "stout-stye-tear-duct-stout-1885",
+    "stout-myopia-optics-stout-1885",
+    "gunn-1863-butterflyweed-and-milkweed",
+    "gunn-1863-nutmeg-and-mace",
+    "gunn-1863-nutgalls-ink-balls",
+    "gunn-1863-quinine-cinchona"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -1398,7 +1478,58 @@
     "ewell-tobacco-effects-ewell-1847",
     "ewell-wine-red-white-ewell-1847",
     "ewell-rose-willow-fraud-ewell-1847",
-    "ewell-diaphoretic-sudorific-ewell-1847"
+    "ewell-diaphoretic-sudorific-ewell-1847",
+    "lung-hepatization-king",
+    "chronic-pleurisy-effusion-king",
+    "heart-inflammation-king",
+    "puerperal-transmission-king",
+    "king-acute-hydrocephalus",
+    "king-chronic-hydrocephalus",
+    "king-apoplexy-presentations",
+    "king-palsy-distribution",
+    "king-falling-sickness",
+    "king-catalepsy",
+    "king-childhood-fits",
+    "king-vitus-chorea",
+    "king-wounds-tetanus",
+    "king-rabies-hydrophobia",
+    "king-mania-uncertainty",
+    "king-delirium-tremens-course",
+    "king-asthma-triggers",
+    "king-angina-radiating-pain",
+    "king-whooping-cough-contagion",
+    "king-syncope",
+    "scabies-mite-burrow-king",
+    "constipation",
+    "diarrhea",
+    "palpitations",
+    "bronchitis",
+    "digestive-system",
+    "stomach",
+    "small-intestine",
+    "large-intestine",
+    "lungs",
+    "infusion",
+    "decoction",
+    "tincture",
+    "heart-and-circulation",
+    "trachea-and-bronchi",
+    "diaphragm",
+    "mouth-and-salivary-glands",
+    "esophagus",
+    "liver-and-bile",
+    "gallbladder",
+    "pancreas",
+    "gunn-1863-flax-linseed",
+    "gunn-1863-hop-lupuline",
+    "gunn-1863-apocynum-two-species",
+    "gunn-1863-jalap-xalapa",
+    "gunn1863-gunn-cancer-appearance",
+    "gunn1863-gunn-jaundice-bile",
+    "stout-apoplexy-one-sided-stout-1885",
+    "stout-headache-light-noise-stout-1885",
+    "stout-stye-tear-duct-stout-1885",
+    "gunn-1863-nutgalls-ink-balls"
   ],
   "unresolved": [
     {
@@ -1408,6 +1539,18 @@
     {
       "id": "quinsy",
       "reason": "Existing d260 page is a transition leaf; consult next original leaf before attaching a second exact anchor."
+    },
+    {
+      "id": "infusion",
+      "reason": "Check King 1854 actual OCR chunk span and compare d1001 source below the fluid-preparation heading."
+    },
+    {
+      "id": "decoction",
+      "reason": "Check King 1854 actual OCR chunk span and compare d1001 source below the fluid-preparation heading."
+    },
+    {
+      "id": "tincture",
+      "reason": "Confirm d1267 exact tincture heading in 1854 source; preparation definition itself is historical glossary."
     }
   ],
   "excludedInvalidRefs": [],
@@ -2189,6 +2332,81 @@
           "subject": "Paired skunk cabbage and white hellebore plates",
           "why": "The difference between two plants is the subject, so one decorative plant image would be inadequate.",
           "sourceLead": "Compare verified historic Symplocarpus foetidus and Veratrum viride plates in Bigelow or the archive’s botanical section; verify Ewell’s printed species first."
+        }
+      ]
+    },
+    {
+      "start": 485,
+      "end": 519,
+      "sha": "64d074ddab272a4cdaecf97b67874dee3cda4647",
+      "imageNeeds": [
+        {
+          "id": "nephritis-differential-king",
+          "subject": "King’s nephritis urine microscopy",
+          "why": "Shows observations that informed the historical differential, not a home test",
+          "sourceLead": "King 1858 d309–310"
+        },
+        {
+          "id": "chronic-cystitis-king",
+          "subject": "Urinary sediment in chronic cystitis",
+          "why": "An author’s drawing ties the card to his observed material",
+          "sourceLead": "King 1858 d322"
+        },
+        {
+          "id": "scabies-mite-burrow-king",
+          "subject": "Scabies mite",
+          "why": "Shows the distinguishing organism behind the burrow discussion",
+          "sourceLead": "King 1858 d506 (reading pass verifies illustration)"
+        }
+      ]
+    },
+    {
+      "start": 21,
+      "end": 40,
+      "sha": "84a4efef91dd8b50d795916b5c223c8759c9898b",
+      "imageNeeds": [
+        {
+          "id": "heart-and-circulation",
+          "subject": "Labeled heart with pulmonary and systemic paths",
+          "why": "Shows where the two routes separate and where blood returns; source comparison is part of the card.",
+          "sourceLead": "Existing related sources on card: Gleason woodcut and Searle labeled outline; inspect exact figure before attaching."
+        },
+        {
+          "id": "diaphragm",
+          "subject": "Diaphragm below the lungs and heart",
+          "why": "Makes dome position and the separation of chest and abdomen clear.",
+          "sourceLead": "Searle Plate I (see existing refs); compare existing archive atlas respiratory plate."
+        }
+      ]
+    },
+    {
+      "start": 1425,
+      "end": 1449,
+      "sha": "d3de821c9543b955c940218e329f5eeb9b8e529b",
+      "imageNeeds": [
+        {
+          "id": "gunn-1863-goldenseal-and-goldthread",
+          "subject": "Goldenseal rhizome and goldthread root",
+          "why": "The contrast between a thick knobby rhizome and threadlike roots is central.",
+          "sourceLead": "Gunn 1863 or 1867 plate for Goldenseal; source goldthread separately from a verified public-domain labeled Coptis trifolia engraving."
+        },
+        {
+          "id": "gunn-1863-hemlock-pitch-versus-conium",
+          "subject": "Eastern hemlock branch and poison hemlock plant",
+          "why": "Pictures teach why two entries share a common name but are botanically distinct.",
+          "sourceLead": "Gunn Conium labeled plate (corresponding 1867 digital 815); supplement with a verified eastern hemlock historical plate."
+        },
+        {
+          "id": "gunn-1863-nutmeg-and-mace",
+          "subject": "Cut nutmeg fruit with mace around the seed",
+          "why": "Shows which part supplies each spice.",
+          "sourceLead": "Locate a public-domain Myristica fragrans botanical plate showing the mace aril surrounding the seed; verify label and rights."
+        },
+        {
+          "id": "gunn-1863-nutgalls-ink-balls",
+          "subject": "Oak gall on a twig or leaf",
+          "why": "Shows the unfamiliar growth and its relation to the oak.",
+          "sourceLead": "Locate a credited historical entomology/botany plate showing a gall on the plant, rather than a photo of a powder."
         }
       ]
     }
