@@ -1751,28 +1751,18 @@
   {
     "id": "heartburn",
     "category": "conditions",
-    "title": "Heartburn",
-    "summary": "The older word pyrosis can occur around discussion of heartburn and watery regurgitation; it does not make the two symptoms identical. King’s pages also discuss a distinct theory about stomach fermentation, so a reader should not mistake neighboring prose for his definition of heartburn. Trall’s gastric-juice text supplies a different historical comparison. In current usage, heartburn describes burning behind the breastbone and can occur when stomach contents reach the esophagus.",
+    "title": "Heartburn and water-brash in King’s household manual",
+    "summary": "King discusses heartburn under ‘pyrosis,’ and distinguishes burning or distress from fluid brought up. In his dyspepsia chapter he calls an episode of clear fluid ‘water-brash.’ The distinction helps explain why a historical author might describe both symptoms together without treating the sensation of burning and the appearance of fluid as the same thing.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 404,
+        "label": "John King: related symptom passage"
+      },
       {
         "book": "king-1858",
         "page": 417,
         "label": "King’s heartburn entry"
-      },
-      {
-        "book": "trall-1854",
-        "page": 139,
-        "label": "Trall on gastric juice"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 202,
-        "label": "Symptoms described"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 203,
-        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -1818,9 +1808,14 @@
   {
     "id": "vomiting",
     "category": "conditions",
-    "title": "Vomiting",
-    "summary": "King distinguishes vomiting with no clear cause from vomiting he associates with acidity, constipation, an irritable stomach, or the motion of a vessel at sea. Scudder examines what was brought up, turning the same symptom into an observation within a diagnostic account. King’s separate heading for jaundice begins nearby on the page, not as a synonym or explanation for vomiting. His old lists of remedies are separate from the observations.",
+    "title": "Vomiting: a symptom, not King’s name for one disorder",
+    "summary": "King gives vomiting a short entry of its own but repeatedly sends the question back to the surrounding illness. In dyspepsia he describes the clear fluid he called water-brash; in his general entry he considers causes including constipation or what he thought was excess acidity. The glossary gives another search term, ‘emesis.’ These are distinct places to look, not proof that an episode of vomiting has any particular cause.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 404,
+        "label": "John King: related symptom passage"
+      },
       {
         "book": "king-1858",
         "page": 418,
@@ -1830,11 +1825,6 @@
         "book": "king-1858",
         "page": 791,
         "label": "Glossary of technical terms"
-      },
-      {
-        "book": "scudder-1874",
-        "page": 112,
-        "label": "Scudder’s observations on ejections from the stomach"
       }
     ],
     "reference": {
@@ -1869,19 +1859,9 @@
   {
     "id": "nausea",
     "category": "conditions",
-    "title": "Nausea",
-    "summary": "Nausea is what the person feels; vomiting is the visible event of stomach contents being expelled. King mentions nausea among the signs that can accompany jaundice and describes it alongside vomiting in his indigestion account. Elsewhere he files vomiting under its own heading. Searching the symptom across disease chapters therefore retrieves more evidence than looking for a stand-alone title. Neither observation by itself identifies a cause.",
+    "title": "Nausea in King’s dyspepsia and diarrhea chapters",
+    "summary": "King mentions nausea in accounts that otherwise look quite different. In indigestion it belongs with complaints such as fullness and sour belching. In diarrhea it can accompany intestinal cramping and frequent loose stools. That comparison is more useful than taking nausea by itself as the name of a disease.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 291,
-        "label": "Symptoms in the stomach chapter"
-      },
-      {
-        "book": "king-1858",
-        "page": 418,
-        "label": "Separate heading for vomiting"
-      },
       {
         "book": "king-1858",
         "page": 404,
@@ -1889,8 +1869,8 @@
       },
       {
         "book": "king-1858",
-        "page": 419,
-        "label": "Nausea and vomiting in jaundice"
+        "page": 429,
+        "label": "John King: related symptom passage"
       }
     ],
     "reference": {
@@ -1909,33 +1889,18 @@
   {
     "id": "jaundice",
     "category": "conditions",
-    "title": "Jaundice",
-    "summary": "King records yellow eyes and skin together with dark urine, greyish stool and sometimes itching, then distinguishes the period color categories ‘green’ and ‘black’ jaundice. His list of suspected causes includes gallstones, pressure on the bile duct and liver disease as well as theories that have not held up. Howard’s discussion of concretions and Scudder’s attention to urine, stool and the sequence of yellowing add corroborating observations, but the skin color alone does not show whether a stone is present.",
+    "title": "Jaundice: why King compared the eyes, stools and urine",
+    "summary": "The feature King takes as most visible is a deep yellow tinge in the skin and eyes. He also records a contrast: stools could be pale like clay while urine was dark yellow and could stain material. He describes a period chemical test for bile coloring in urine; the interest is that he tried to check a visible sign, not that color identified a single underlying cause.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 419,
-        "label": "Visible changes and period descriptions"
-      },
-      {
-        "book": "king-1858",
-        "page": 419,
-        "label": "King on jaundice and gallstones"
-      },
-      {
-        "book": "howard-1832-v2",
-        "page": 127,
-        "label": "Howard on concretions and jaundice"
-      },
-      {
-        "book": "scudder-1891",
-        "page": 455,
-        "label": "Scudder’s observations of color and other signs"
-      },
       {
         "book": "king-1858",
         "page": 418,
         "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 419,
+        "label": "Visible changes and period descriptions"
       }
     ],
     "reference": {
@@ -1969,8 +1934,8 @@
   {
     "id": "colic",
     "category": "conditions",
-    "title": "Colic",
-    "summary": "King uses colic, or enteralgia, as an umbrella term for severe griping pain. He divides it into common or flatulent colic, bilious colic, and painter’s colic. The last name is an occupational clue to lead exposure and should not be flattened into an entry for ordinary stomachache. These were historical groupings of patterns and proposed causes, not three interchangeable names for one diagnosis.",
+    "title": "Flatulent and ‘bilious’ colic in King’s manual",
+    "summary": "King places ‘flatulent colic’ and ‘bilious colic’ in separate sections even though both include abdominal pain. In the latter he describes constipation, nausea, and pain becoming more cutting and at times extending to the back. The contrast shows how much a broad word like ‘colic’ depended on the adjoining description. The adjectives record King’s categories, not a reliable diagnosis by themselves.",
     "refs": [
       {
         "book": "king-1858",
@@ -1981,11 +1946,6 @@
         "book": "king-1858",
         "page": 413,
         "label": "Continuation and comparison"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 228,
-        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -2029,8 +1989,8 @@
   {
     "id": "fainting",
     "category": "conditions",
-    "title": "Fainting",
-    "summary": "King prints ‘syncope’ and ‘fainting’ together. In his account, color and pulse are things an observer can notice alongside the temporary loss of awareness. The label describes the event, not the trigger; the same visible collapse might have more than one explanation. In modern use, syncope is more specific than collapse: it is brief loss of consciousness with spontaneous recovery due to a temporary fall in blood flow to the brain.",
+    "title": "How King described the approach and recovery of a faint",
+    "summary": "King describes dimming sight, cold extremities and an indistinct sense of distress before a faint. He contrasts someone who remains aware but looks pale, cold and weak with someone who becomes limp and unresponsive. On coming round, he says, the person may draw deep, heavy breaths. His discussion ranges from sudden blood loss to prolonged exertion, showing why he did not treat fainting as a disease with one cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -2041,11 +2001,6 @@
         "book": "king-1858",
         "page": 401,
         "label": "Continuation of King’s account"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 372,
-        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -2116,23 +2071,18 @@
   {
     "id": "hoarseness",
     "category": "conditions",
-    "title": "Hoarseness",
-    "summary": "King distinguishes the acute laryngeal pattern of a hoarse voice, whisper or loss of speech from longer-lasting huskiness. In the chronic section he discusses prolonged voice use and inhaled dust, alongside unsupported period theories. Scudder uses the voice more broadly as an observation when first entering a sickroom. Hoarseness describes how a voice sounds; it does not establish which vocal or airway condition caused the change.",
+    "title": "Hoarseness: how King used the voice to distinguish throat complaints",
+    "summary": "King says the voice in acute laryngeal inflammation can become hoarse, fade to a whisper or disappear. He contrasts that with the ringing cough he associates with croup. In the chronic chapter he links persistent voice trouble with factors such as speaking loudly for long periods or inhaling dust, giving limestone-paved streets as an example of a period exposure.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 265,
-        "label": "Chronic laryngitis, hoarseness, and voice use"
-      },
       {
         "book": "king-1858",
         "page": 263,
         "label": "Acute inflammation of the larynx"
       },
       {
-        "book": "scudder-1874",
-        "page": 173,
-        "label": "Scudder on listening to the voice"
+        "book": "king-1858",
+        "page": 265,
+        "label": "Chronic laryngitis, hoarseness, and voice use"
       }
     ],
     "reference": {
@@ -2151,9 +2101,19 @@
   {
     "id": "breathlessness",
     "category": "conditions",
-    "title": "Shortness of breath",
-    "summary": "King’s glossary defines dyspnoea as oppressed breathing. It names the experience of having trouble breathing, not a single disease or its cause. That makes it useful when reading historical accounts: an author may use dyspnoea to describe what a patient felt while giving a separate name to the illness they believed was responsible.",
+    "title": "Dyspnoea: a word for difficult breathing, not one illness",
+    "summary": "King defines dyspnoea in his glossary as oppressed breathing. In acute bronchitis he describes wheezing and breathing made harder by lying down; in his asthma chapter he describes attacks that often came at night with chest tightness and difficult speech. Searching for the glossary word finds the symptom, while the surrounding signs explain what King thought was happening.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 270,
+        "label": "John King: related symptom passage"
+      },
+      {
+        "book": "king-1858",
+        "page": 394,
+        "label": "John King: related symptom passage"
+      },
       {
         "book": "king-1858",
         "page": 791,
@@ -2177,8 +2137,8 @@
   {
     "id": "edema",
     "category": "conditions",
-    "title": "Edema (dropsy)",
-    "summary": "King begins his general dropsy description with swelling in the feet and ankles, more obvious toward evening after standing; when pressed, he describes a temporary pit. He calls widespread tissue swelling ‘anasarca’ and contrasts it with fluid collected in particular sites. His separate abdominal dropsy entry refers to fluid in a body cavity, not the same finding as edema under the skin.",
+    "title": "‘General dropsy’ versus fluid in one part of the body",
+    "summary": "King uses ‘dropsy’ for fluid-related swelling but does not put every case in the same chapter. His account of abdominal dropsy focuses on the shape of the abdomen and a fluid wave. His separate chapter on general dropsy considers more widespread swelling and mentions disorders of the heart, liver and kidneys among possible explanations. A reader looking up the old word needs to ask where the swelling was.",
     "refs": [
       {
         "book": "king-1858",
@@ -2209,8 +2169,8 @@
   {
     "id": "ascites",
     "category": "conditions",
-    "title": "Ascites",
-    "summary": "Under ‘abdominal dropsy,’ King treats ascites as a collection of fluid in the abdomen rather than generalized swelling in the tissues. The index uses the Latin-derived name; the next leaves deal separately with the author’s proposed causes and with general dropsy. Read across those entries to distinguish where the fluid was understood to be from what King thought made it accumulate.",
+    "title": "Ascites: how King tried to distinguish abdominal fluid from gas",
+    "summary": "King’s index sends ‘ascites’ to ‘dropsy of the abdomen.’ There he compares relatively even swelling and a fluid wave with gas-related distension, which he describes as sounding clearer when tapped. He treats a lopsided enlargement with a less obvious wave separately. The important point is what he was trying to distinguish: free fluid, gas, and a more localized swelling can enlarge the abdomen in different ways.",
     "refs": [
       {
         "book": "king-1858",
@@ -2219,13 +2179,13 @@
       },
       {
         "book": "king-1858",
-        "page": 794,
-        "label": "Index entry for ascites"
+        "page": 348,
+        "label": "King’s proposed cause"
       },
       {
         "book": "king-1858",
-        "page": 348,
-        "label": "King’s proposed cause"
+        "page": 794,
+        "label": "Index entry for ascites"
       }
     ],
     "reference": {
@@ -2256,18 +2216,13 @@
   {
     "id": "muscle-cramps",
     "category": "conditions",
-    "title": "Muscle cramps",
-    "summary": "King calls cramp a sudden, often violent, involuntary contraction and says he commonly saw it in the lower limbs. He extends the term to contraction he attributed to the stomach, a broader use than the modern expression ‘muscle cramp.’ His listed influences include cold exposure and ideas of nervous debility current in the period. The language describes the sensation and believed process without identifying a modern cause.",
+    "title": "Cramp in King’s manual: a painful contraction",
+    "summary": "King defines cramp by what the muscle does: it contracts suddenly and painfully. He gives the legs as the common location but also uses the term for painful episodes involving the neck or stomach. That wider usage matters when searching the old text; a section on ‘cramp’ does not necessarily refer to a modern reader’s familiar calf cramp.",
     "refs": [
       {
         "book": "king-1858",
         "page": 373,
         "label": "Definition and examples of cramp"
-      },
-      {
-        "book": "king-1858",
-        "page": 400,
-        "label": "A different involuntary contraction"
       }
     ],
     "reference": {
@@ -2287,8 +2242,8 @@
   {
     "id": "neuralgia",
     "category": "conditions",
-    "title": "Neuralgia",
-    "summary": "King contrasts brief, intense attacks easily brought on by touch with the more continuous pain he associated with chronic rheumatism. In his acute rheumatism comparison he looked for redness, heat, swelling or fever. He admits that neuralgia’s causes were not well understood, even while proposing a digestive connection. These are historical distinctions based on observations, not a rule for deciding the cause of facial pain or tooth pain today.",
+    "title": "Neuralgia: why King described the timing as well as the pain",
+    "summary": "King compares neuralgic pain to an electric shock or a hot wire and says numbness could follow it. It might come on abruptly or build from a little heat or itching, then return in brief attacks. He uses those intervals to distinguish it from the pain he describes as rheumatic. He admits the cause was poorly understood, even as he proposed a digestive connection.",
     "refs": [
       {
         "book": "king-1858",
@@ -2316,8 +2271,8 @@
   {
     "id": "asthma",
     "category": "conditions",
-    "title": "Asthma",
-    "summary": "King records asthma as a pattern of attacks with an onset, a duration, and intervals between them. He reports hay and smoke among triggers. Howard also describes coughing, difficult breathing, and inability to lie comfortably during an attack. The separate observations matter: a reported trigger, a breathing sensation, and the duration of an attack are not interchangeable, and the authors’ older explanations do not establish how an individual’s asthma works.",
+    "title": "King’s ‘dry’ and ‘humid’ asthma",
+    "summary": "King’s dry form comes on quickly with chest constriction and little mucus; the humid form builds more slowly with harder breathing and more expectoration. He treats an attack and the period between attacks as separate problems. These are nineteenth-century categories based on how attacks looked and felt, not modern asthma subtypes.",
     "refs": [
       {
         "book": "king-1858",
@@ -2328,11 +2283,6 @@
         "book": "king-1858",
         "page": 394,
         "label": "Reported triggers and interval between attacks"
-      },
-      {
-        "book": "howard-1832-v2",
-        "page": 23,
-        "label": "Howard’s description of an attack"
       },
       {
         "book": "king-1858",
