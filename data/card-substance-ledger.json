@@ -2406,6 +2406,212 @@
     {
       "id": "asthma",
       "source": "King 1858 original digital OCR: 393, 394, 395"
+    },
+    {
+      "id": "pneumonia",
+      "source": "King 1858 original digital OCR: 278, 283"
+    },
+    {
+      "id": "pleurisy",
+      "source": "King 1858 original digital OCR: 283, 284"
+    },
+    {
+      "id": "pertussis",
+      "source": "King 1858 original digital OCR: 398, 399"
+    },
+    {
+      "id": "dysentery",
+      "source": "King 1858 original digital OCR: 296, 297, 429"
+    },
+    {
+      "id": "rheumatism",
+      "source": "King 1858 original digital OCR: 328, 329, 330"
+    },
+    {
+      "id": "gout",
+      "source": "King 1858 original digital OCR: 329, 336"
+    },
+    {
+      "id": "urinary-retention",
+      "source": "King 1858 original digital OCR: 447, 448"
+    },
+    {
+      "id": "gravel",
+      "source": "King 1858 original digital OCR: 451, 452, 453"
+    },
+    {
+      "id": "gallstones",
+      "source": "King 1858 original digital OCR: 418, 419"
+    },
+    {
+      "id": "consumption",
+      "source": "King 1858 original digital OCR: 476, 477"
+    },
+    {
+      "id": "scurvy",
+      "source": "King 1858 original digital OCR: 66, 490, 491"
+    },
+    {
+      "id": "rickets",
+      "source": "King 1858 original digital OCR: 487"
+    },
+    {
+      "id": "hemorrhoids",
+      "source": "King 1858 original digital OCR: 603, 604"
+    },
+    {
+      "id": "sprain",
+      "source": "King 1858 original digital OCR: 586, 594"
+    },
+    {
+      "id": "ewell-tenth-edition-biography",
+      "source": "Ewell, The Medical Companion (1847), digital leaf 23, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell-insensible-perspiration",
+      "source": "Ewell, The Medical Companion (1847), digital leaf 49, original OCR; compared King, American Family Physician (1858), digital leaf 134, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-medical-companion-tenth",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 9, 10, 19, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-rush-american-manual",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 12, 13, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-jefferson-ewell",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 16, 21, 22, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-open-knowledge-early-medicine",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 17, 18, 19, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-ewell-vaccination",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 24, 25, 26, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-family-medicine-chests",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 26, 27, 31, 32, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-edition-layering",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 9, 27, 28, 30, 32, 34, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-non-naturals",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 31, 32, 34, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-selective-cure-reports",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 35, 36, 37, 38, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-savannah-seamen",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 41, 42, 43, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-human-machine",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 44, 45, 46, 47, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-tendon-ligament",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 45, 46, 47, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-pulse-veins",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 47, 48, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-scarf-skin",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 49, 50, 51, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-harvey-circulation",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 57, 58, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell-poisonous-nightshade-berries-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 573, 574, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell-lungwort-lichen-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 566, 567, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell-lettuce-concentrate-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 565, 566, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell-lobelia-name-warning-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaf 567, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-food-passage",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 60, 61, 62, 63, 64, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-kidneys-ureters",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 64, 65, 66, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-ventilation-exchange",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 73, 74, 75, 76, 77, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-confined-air",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 76, 79, 80, 81, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-plants-and-air",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 75, 81, 82, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell47-fever-no-advice",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 381, 382, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell47-fever-heat-cold",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 382, 383, 395, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell47-natchez-hill",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 393, 394, 400, 401, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
+    },
+    {
+      "id": "ewell1847-remittent-care",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 183, 185, 187, 188, original OCR",
+      "draft": "fcc6c934ab0ccfeca29204f81f251073f35b5a88"
     }
   ],
   "rewritten": [

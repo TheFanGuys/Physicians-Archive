@@ -2318,8 +2318,8 @@
   {
     "id": "pneumonia",
     "category": "conditions",
-    "title": "Pneumonia",
-    "summary": "King calls pneumonia ‘lung fever’ in some places and defines it as inflammation of the substance of the lung. His opening account describes chill, fever, hurried breathing and a dull chest pain made worse by cough or a deep breath. He treats pleurisy separately as inflammation around the lung and notes that it may accompany pneumonia. The location distinction remains useful even though the historical book could not identify causative organisms with modern tests.",
+    "title": "How King distinguished pneumonia from pleurisy",
+    "summary": "King describes pneumonia as often starting with a chill, followed by fever, hurried breathing and a dry, painful cough. In pneumonia he describes a dull chest pain; in pleurisy it is often sharper, especially on taking a full breath. Both entries mention that coughing can intensify pain. The contrast explains how King separated two chapters whose patients could share several signs.",
     "refs": [
       {
         "book": "king-1858",
@@ -2330,11 +2330,6 @@
         "book": "king-1858",
         "page": 283,
         "label": "Contrast with pleurisy"
-      },
-      {
-        "book": "king-1858",
-        "page": 280,
-        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -2365,8 +2360,8 @@
   {
     "id": "pleurisy",
     "category": "conditions",
-    "title": "Pleurisy",
-    "summary": "King calls pleurisy inflammation of the membrane that lines the chest and covers the lung. He records sharp side pain made worse by deep breathing and distinguishes it from the generally duller pain he associated with pneumonia and the muscular pain he called pleurodynia. That comparison reflects the location and character of pain in his bedside account, not a way to rule out causes from pain alone.",
+    "title": "Pleurisy: why a full breath hurt in King’s account",
+    "summary": "King identifies the pleura as the membrane lining the chest and covering the lungs. He describes a sharp pain that worsens with a deep breath, a cough or movement. He contrasted this with ‘pleurodynia,’ which he put in the muscles between the ribs rather than in the lining, and which in his description usually lacked cough and fever.",
     "refs": [
       {
         "book": "king-1858",
@@ -2406,23 +2401,13 @@
   {
     "id": "pertussis",
     "category": "conditions",
-    "title": "Whooping cough",
-    "summary": "King describes a first phase resembling a cold, with sneezing, nasal discharge, feverishness and a simple cough. As those signs ease, the repeated cough becomes the feature that identifies the next phase, though he saw some children who skipped the early pattern. He inferred a specific contagion from outbreaks without knowing its nature. Modern pertussis identifies a bacterial infection; North’s old terms ‘hooping’ and ‘chin cough’ help locate the same subject in period books.",
+    "title": "Whooping cough before and after the ‘whoop’",
+    "summary": "King divides whooping cough into two recognizable phases. At first a child may have sneezing, a runny nose and ordinary coughing. Later there are repeated bursts of cough followed by a distinctive noisy intake of breath; he acknowledges some children show the second pattern without much warning. He recognized that the disease spread through towns but did not know the agent.",
     "refs": [
       {
         "book": "king-1858",
         "page": 398,
         "label": "Opening and stages of hooping-cough"
-      },
-      {
-        "book": "king-1858",
-        "page": 400,
-        "label": "End of the chapter"
-      },
-      {
-        "book": "north-1830",
-        "page": 172,
-        "label": "The hooping or chin cough chapter"
       },
       {
         "book": "king-1858",
@@ -2457,8 +2442,8 @@
   {
     "id": "dysentery",
     "category": "conditions",
-    "title": "Dysentery",
-    "summary": "King separates dysentery from ordinary diarrhea by what he saw at the bedside. He describes repeated, painful urges to empty the bowels, sometimes producing very little besides bloody mucus, and uses ‘tenesmus’ for the persistent straining sensation. His account appears with inflammation of the colon and rectum; the later diarrhea heading describes more liquid stools without making them synonymous.",
+    "title": "The difference between dysentery and diarrhea in King’s book",
+    "summary": "King’s dysentery chapter records small, frequent discharges with increasing pain and straining, and describes blood or mucus. His separate diarrhea chapter emphasizes looser, often more plentiful stools, with discomfort easing briefly after a bowel movement. King noticed dysentery in crowded settings including camps and hospitals, although his explanation invoked food, dampness and bad air.",
     "refs": [
       {
         "book": "king-1858",
@@ -2467,18 +2452,13 @@
       },
       {
         "book": "king-1858",
-        "page": 429,
-        "label": "Diarrhea as a separate heading"
-      },
-      {
-        "book": "king-1858",
         "page": 297,
         "label": "Treatment described"
       },
       {
         "book": "king-1858",
-        "page": 297,
-        "label": "Bloody mucus, straining, and the range of observed discharges"
+        "page": 429,
+        "label": "Diarrhea as a separate heading"
       }
     ],
     "reference": {
@@ -2513,8 +2493,8 @@
   {
     "id": "rheumatism",
     "category": "conditions",
-    "title": "Rheumatism",
-    "summary": "King opens with a disagreement about whether inflammatory rheumatism began in fibrous and muscular tissue or in the nerves. He groups it with inflammatory disorders because he sees fever, tenderness and swollen joints, sometimes with pain changing location. Howard describes some of the same signs, yet their historical category covered more than one modern diagnosis. King compares the pattern with gout rather than assuming all painful swollen joints are the same disease.",
+    "title": "What King meant by ‘acute rheumatism’",
+    "summary": "King describes fever and soreness followed by pain and stiffness in larger joints, and notes that the location may change during an illness. He uses that pattern to contrast it with the more localized attack he called gout. He also challenges the common explanation of cold or damp exposure: many exposed people never had an attack, and some cases began without that exposure.",
     "refs": [
       {
         "book": "king-1858",
@@ -2525,11 +2505,6 @@
         "book": "king-1858",
         "page": 329,
         "label": "Distinction from gout"
-      },
-      {
-        "book": "howard-1832-v2",
-        "page": 165,
-        "label": "Joint swelling and tenderness in Howard"
       },
       {
         "book": "king-1858",
@@ -2569,18 +2544,18 @@
   {
     "id": "gout",
     "category": "conditions",
-    "title": "Gout",
-    "summary": "King puts ‘Gout, or Podagra’ among inflammatory disorders and reports that an attack might start suddenly or follow symptoms he regarded as warnings, including tingling or unusual coldness of the lower limbs. He divides gout into acute, chronic and ‘nervous’ varieties; those are his historical categories. In current usage, gout involves urate crystals, and podagra refers to an attack at the big-toe joint rather than to every form of gout.",
+    "title": "How King distinguished gout from his broader ‘rheumatism’",
+    "summary": "King contrasts gout’s sudden, localized attack in smaller joints with the larger-joint pain that could shift in his description of acute rheumatism. He also mentions hard deposits around some small joints. His separate gout chapter distinguishes complaints some patients noticed beforehand from cases that began without warning. These were features he used to group cases rather than a laboratory diagnosis.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 336,
-        "label": "Gout or podagra"
-      },
       {
         "book": "king-1858",
         "page": 329,
         "label": "Comparison with rheumatism"
+      },
+      {
+        "book": "king-1858",
+        "page": 336,
+        "label": "Gout or podagra"
       }
     ],
     "reference": {
@@ -2599,8 +2574,8 @@
   {
     "id": "urinary-retention",
     "category": "conditions",
-    "title": "Urinary retention",
-    "summary": "King contrasts a patient who cannot pass urine despite a painful, enlarged bladder with one he believed was failing to produce urine. He also notes that a very full bladder could still dribble, a useful reason not to equate visible drops with successful emptying. His ‘ischuria renalis’ heading describes the second problem; the distinct retention heading begins on the following leaf.",
+    "title": "A full bladder that would not empty: King’s distinction",
+    "summary": "King distinguishes suppression of urine from retention. In retention he describes a strong, repeated urge and an enlarged, painful bladder palpable above the pubic bone, but repeated attempts to urinate fail. His proposed explanations included obstruction at the bladder outlet and inability of the bladder to contract. This distinction explains why two people making little urine could belong in different chapters.",
     "refs": [
       {
         "book": "king-1858",
@@ -2647,8 +2622,8 @@
   {
     "id": "gravel",
     "category": "conditions",
-    "title": "Urinary gravel",
-    "summary": "‘Gravel’ refers to sand-like material observed in urine in King’s account. He distinguishes fine grains that may pass with little discomfort from a larger stone associated with pain that travels from flank toward groin. The uric- or ‘lithic’-acid section includes drawings of crystals. Those drawings show what King regarded as different appearances under magnification; visible sediment alone does not establish a modern stone diagnosis.",
+    "title": "‘Urinary gravel’ in King: deposits, stones and moving pain",
+    "summary": "King traces the sharp pain of a stone from the region of the kidney down toward the groin and upper thigh as it moves toward the bladder. The following leaf turns from pain to types of sediment or material in urine; he gives uric acid its own discussion. ‘Gravel’ in an old book can refer to deposits as well as to the painful movement of a small stone.",
     "refs": [
       {
         "book": "king-1858",
@@ -2657,13 +2632,13 @@
       },
       {
         "book": "king-1858",
-        "page": 453,
-        "label": "Uric or lithic acid gravel"
+        "page": 452,
+        "label": "Symptoms described"
       },
       {
         "book": "king-1858",
-        "page": 452,
-        "label": "Symptoms described"
+        "page": 453,
+        "label": "Uric or lithic acid gravel"
       }
     ],
     "reference": {
@@ -2702,28 +2677,18 @@
   {
     "id": "gallstones",
     "category": "conditions",
-    "title": "Gallstones",
-    "summary": "King lists biliary concretions among several possible explanations for jaundice rather than treating the two as synonyms. Howard describes the shapes of the stones themselves. Trall’s plate provides the map those accounts omit: the gallbladder and liver connect to ducts leading toward the duodenum. A stone may be in the gallbladder or obstruct a duct; jaundice is a separate sign and has other causes.",
+    "title": "Gallstones in King’s explanation of jaundice",
+    "summary": "King lists gallstones and a tumor pressing on the bile duct among possible explanations for jaundice, alongside disorders of the liver itself. He describes dark urine and clay-colored stools in the preceding leaf. The useful distinction is that he suspected either something obstructing the passage of bile or trouble involving the organ, not that every yellow eye meant a stone.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 418,
+        "label": "Original discussion in King"
+      },
       {
         "book": "king-1858",
         "page": 419,
         "label": "Jaundice and gallstones"
-      },
-      {
-        "book": "king-1858",
-        "page": 420,
-        "label": "Period term biliary concretions"
-      },
-      {
-        "book": "trall-1854",
-        "page": 148,
-        "label": "Gallbladder and ducts in Figure 98"
-      },
-      {
-        "book": "howard-1832-v2",
-        "page": 127,
-        "label": "Shapes and descriptions of the concretions"
       }
     ],
     "reference": {
@@ -2742,8 +2707,8 @@
   {
     "id": "consumption",
     "category": "conditions",
-    "title": "Consumption",
-    "summary": "King’s heading pairs consumption with phthisis pulmonalis. He describes a slight, dry cough that can become persistent and productive, breathing difficulty on exertion, occasional blood-streaked sputum, night sweats, and wasting; he discusses those signs as a staged course. He questioned how often it was contagious. Much pulmonary consumption was tuberculosis, now understood to spread through the air; the wider historical label is not an exact modern diagnosis for every case.",
+    "title": "What King described under pulmonary ‘consumption’",
+    "summary": "King groups persistent cough, wasting, weakness and recurring fever under ‘consumption’ and tries to describe its progression in three stages. He ties some later changes in sputum to softening growths he calls tubercles. His discussion is also a record of an error: he downplayed person-to-person spread. The old term points to his chapter on pulmonary phthisis, but his causal account should not be read as a modern explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -2773,9 +2738,14 @@
   {
     "id": "scurvy",
     "category": "conditions",
-    "title": "Scurvy",
-    "summary": "Under ‘Scurvy or Scorbutus,’ King remembers cases in besieged towns, military camps and ships on long voyages, and credits improved diet for its becoming less common. He describes weakness, breathlessness with small exertions, purple spongy gums that bled easily, and loosening teeth. These observations predate identification of vitamin C deficiency as the cause.",
+    "title": "How King separated missing fresh food from salted provisions",
+    "summary": "King describes tender, bleeding gums, loose teeth, weakness and dark patches on the skin. He says earlier writers blamed stale or salted provisions, but emphasizes the lack of certain fresh plant foods. The diet chapter singles out potatoes and guesses their citric acid was the reason; the later scurvy chapter lists citrus and a variety of other foods. His observation about diet and his explanation for it are separate claims.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 66,
+        "label": "Potatoes and sauerkraut in King’s diet chapter"
+      },
       {
         "book": "king-1858",
         "page": 490,
@@ -2785,16 +2755,6 @@
         "book": "king-1858",
         "page": 491,
         "label": "Continuation of the scurvy account"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 479,
-        "label": "Symptoms described"
-      },
-      {
-        "book": "king-1858",
-        "page": 66,
-        "label": "Potatoes and sauerkraut in King’s diet chapter"
       }
     ],
     "reference": {
@@ -2832,18 +2792,13 @@
   {
     "id": "rickets",
     "category": "conditions",
-    "title": "Rickets",
-    "summary": "King’s ‘rickets or rachitis’ description begins with insufficient mineral deposition in childhood bones, then describes slow teething, an unusually prominent chest, curved ribs and spine, and soft bones that deform under pressure. His proposed influences include diet, damp housing and nursing. Modern rickets is impaired mineralization of growing bone and has several possible causes; King did not know the role of vitamin D.",
+    "title": "Rickets in King: soft bones and growing children",
+    "summary": "King describes the bones as becoming too soft to support the body’s weight, with visible bending as the child grows. He also notes teeth coming in late and a prominent abdomen. This gives the old reader more to look for than the name alone, and makes clear why King treated a change in growing bone as different from a sudden broken bone.",
     "refs": [
       {
         "book": "king-1858",
         "page": 487,
         "label": "Rickets heading"
-      },
-      {
-        "book": "king-1858",
-        "page": 488,
-        "label": "Continuation of the chapter"
       }
     ],
     "reference": {
@@ -2862,8 +2817,8 @@
   {
     "id": "hemorrhoids",
     "category": "conditions",
-    "title": "Hemorrhoids",
-    "summary": "King classifies piles in two different ways: internal versus external describes where they are, while ‘bleeding’ versus ‘blind’ describes whether visible blood is present. A fissure is a crack in the adjacent tissue, and he places it under its own heading. His suggested causes include straining and constipation; these observations do not make hemorrhoids the explanation for every episode of rectal bleeding.",
+    "title": "What ‘internal,’ ‘external’ and ‘blind piles’ meant in King’s book",
+    "summary": "King’s internal and external labels refer to location, while ‘blind’ and ‘bleeding’ distinguish whether bleeding is apparent. Those are two different ways to describe the lump, not four separate illnesses. He connects the appearance of some piles to enlarged veins and discusses constipation in the adjoining treatment section.",
     "refs": [
       {
         "book": "king-1858",
@@ -2892,18 +2847,18 @@
   {
     "id": "sprain",
     "category": "conditions",
-    "title": "Sprains",
-    "summary": "King describes pain, tenderness, discoloration and swelling after the region around a joint was forcibly stretched, with wrists and ankles common examples. He cautions that a joint may be partly displaced despite appearances and contrasts his impressions of gradual and immediate loss of movement. A modern sprain injures a ligament, while a dislocation displaces the joint; appearance alone does not reliably distinguish these from fracture.",
+    "title": "A sprain versus a shifted joint in King’s injury chapters",
+    "summary": "King puts gradual swelling and some ability to move the joint early on in his description of sprain. In his wrist dislocation chapter he describes a changed shape and relationship between the bones. He specifically warns against missing a partial dislocation. This is the historical examination he describes, not a rule that movement rules out a serious injury.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 594,
-        "label": "Sprains"
-      },
       {
         "book": "king-1858",
         "page": 586,
         "label": "Wrist dislocation as a separate heading"
+      },
+      {
+        "book": "king-1858",
+        "page": 594,
+        "label": "Sprains"
       }
     ],
     "reference": {
@@ -8304,8 +8259,8 @@
   {
     "id": "ewell-tenth-edition-biography",
     "category": "physicians",
-    "title": "How the 1847 tenth edition introduces James Ewell",
-    "summary": "The biographical sketch before the medical text gives Ewell’s date of birth as February 16, 1773, and names Belle Air in Prince William County as his birthplace. It is the edition’s third-person account, not a passage from Ewell’s memoirs.",
+    "title": "How the tenth edition introduced James Ewell to a new generation",
+    "summary": "The 1847 memoir opens at Belle Air, the Ewell family home in Prince William County, Virginia. It dates James’s birth to February 16, 1773 and names his father Jesse, a militia colonel during the Revolution and a former classmate of Thomas Jefferson. Those are not details the reader learns from the medical chapters. The publishers deliberately included the family background while asking readers to renew their support for the book.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -8320,8 +8275,7 @@
       "view": "plate"
     },
     "reference": {
-      "kind": "Reading the historical books",
-      "meaning": "An edition introduction can tell you whose voice you are reading before you reach the author’s own text."
+      "kind": "Reading the historical books"
     }
   },
   {
@@ -8406,8 +8360,8 @@
   {
     "id": "ewell-insensible-perspiration",
     "category": "anatomy",
-    "title": "‘Insensible perspiration’ before visible beads of sweat",
-    "summary": "Ewell describes moisture leaving skin even when readers cannot see drops, and invokes tiny ‘cutaneous chimneys’ alongside his account of the outer skin and blisters. The comparative page on sweat ducts connects moisture loss with cooling by evaporation; precise-looking nineteenth-century pore counts should be read as historical estimates.",
+    "title": "What “insensible perspiration” meant before sweat formed beads",
+    "summary": "Ewell pictured the skin releasing invisible moisture through tiny “cutaneous chimneys.” King’s 1858 manual used the same term but described coiled tubes and openings visible under a microscope. King made the distinction explicit: moisture ordinarily passed without being seen, while heat or exertion could produce enough to collect as liquid. The two passages preserve the same observation in very different anatomical language.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -8427,8 +8381,7 @@
       "view": "plate"
     },
     "reference": {
-      "kind": "Reading the historical books",
-      "meaning": "“Insensible” meant unnoticed: the moisture was not visible as beads of sweat."
+      "kind": "Reading the historical books"
     }
   },
   {
@@ -37018,9 +36971,9 @@
   },
   {
     "id": "ewell1847-medical-companion-tenth",
-    "title": "What Identifies Ewell’s 1847 Tenth Edition",
+    "title": "How to identify Ewell’s Philadelphia tenth edition",
     "category": "History",
-    "summary": "The title and copyright pages identify this as the revised tenth edition of The Medical Companion. Later printings preserve earlier letters and endorsements, so those dates identify the documents printed inside, not the publication year of this copy.",
+    "summary": "Read the title leaf alongside the copyright leaf. One says “tenth edition,” names Thomas, Cowperthwait & Co. in Philadelphia, and advertises hydropathy, homeopathy, and the chronothermal system. The other spells out 1847 and names E. Kingman in the copyright notice. The volume also reprints a review of the work’s earlier form, so the dates on such front-matter documents do not by themselves date the copy.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37040,7 +36993,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The title and copyright pages identify this as the revised tenth edition of The Medical Companion. Later printings preserve earlier letters and endorsements, so those dates identify the documents printed inside, not the publication year of this copy.",
       "aliases": [
         "Family Physician",
         "James Ewell"
@@ -37049,9 +37001,9 @@
   },
   {
     "id": "ewell1847-rush-american-manual",
-    "title": "Benjamin Rush’s Unfinished Idea for an American Family Manual",
+    "title": "What Benjamin Rush planned but never published",
     "category": "History",
-    "summary": "Ashton Alexander recalls Rush wanting a family guide suited to the United States rather than imported wholesale from abroad. Caldwell’s separate endorsement supplies a practical reason: rural readers could obtain local plant materials that were hard to replace with imports.",
+    "summary": "Ashton Alexander wrote in 1822 that Rush had spoken of writing a family medical book adapted to the climate of the United States. According to Alexander, Rush put it aside for the end of his career and died before he could write it. Alexander argued that Ewell’s sixth edition fulfilled the idea. Other endorsements valued the new book for different reasons, including Caldwell’s praise for its American materia medica for people far from both physicians and shops.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37066,7 +37018,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ashton Alexander recalls Rush wanting a family guide suited to the United States rather than imported wholesale from abroad. Caldwell’s separate endorsement supplies a practical reason: rural readers could obtain local plant materials that were hard to replace with imports.",
       "aliases": [
         "domestic medicine",
         "rural medicine"
@@ -37075,9 +37026,9 @@
   },
   {
     "id": "ewell1847-jefferson-ewell",
-    "title": "Jefferson’s 1808 Letter to James Ewell",
+    "title": "What Jefferson praised in his letter to Ewell",
     "category": "History",
-    "summary": "The dedication and the reprinted letter are separate documents. In his March 1, 1808 reply, Jefferson recalls Ewell’s father and comments on the book’s accessibility. The letter establishes a contemporary response to the writing, not proof of its remedies.",
+    "summary": "Writing from Washington on March 1, 1808, Jefferson thanked Ewell for the book and for recalling his friendship with Ewell’s father. His praise concerned the format: the manual put useful material into a moderate compass and made it understandable to ordinary readers. Ewell’s dedication, reprinted separately, explains the family connection and says he honored Jefferson as the patriot of 1776 rather than simply as the sitting president.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37097,7 +37048,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The dedication and the reprinted letter are separate documents. In his March 1, 1808 reply, Jefferson recalls Ewell’s father and comments on the book’s accessibility. The letter establishes a contemporary response to the writing, not proof of its remedies.",
       "aliases": [
         "Thomas Jefferson",
         "James Ewell"
@@ -37106,9 +37056,9 @@
   },
   {
     "id": "ewell1847-open-knowledge-early-medicine",
-    "title": "The Debate Over Publishing Medical Knowledge for Families",
+    "title": "Why publishing a family medical book was controversial",
     "category": "History",
-    "summary": "The reprinted Medical Repository review argues that sharing medical knowledge can weaken the appeal of secret commercial remedies. It also acknowledges a serious objection: readers with incomplete knowledge could misapply what they read. Both concerns shaped the argument for a household manual.",
+    "summary": "A review reprinted in the front matter describes physicians who objected to publishing the secrets of their art. It turns that charge around by comparing a writer who made the grounds of his advice public with a seller who promised cures while hiding the contents. The reviewer did not ignore the fear that a little knowledge could alarm or mislead readers. He judged Ewell by whether the directions and their limits were understandable.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37128,7 +37078,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The reprinted Medical Repository review argues that sharing medical knowledge can weaken the appeal of secret commercial remedies. It also acknowledges a serious objection: readers with incomplete knowledge could misapply what they read. Both concerns shaped the argument for a household manual.",
       "aliases": [
         "Medical Repository",
         "patent nostrums",
@@ -37138,9 +37087,9 @@
   },
   {
     "id": "ewell1847-ewell-vaccination",
-    "title": "How Ewell’s Memoir Traces Vaccine Material to Savannah",
+    "title": "How Ewell’s memoir traces a vaccine quill to Savannah",
     "category": "History",
-    "summary": "The memoir says Jefferson received vaccine material through Waterhouse and gave some to Ewell. It connects that chain with what it calls Savannah’s first vaccination. The path and the priority claim are attributed to the memoir rather than independently confirmed by the book.",
+    "summary": "The memoir says Jefferson was receiving vaccine material in quills from Dr. Waterhouse and others when Ewell visited Washington in 1801. It connects one quill Jefferson gave him to Ewell's introduction of vaccination in Savannah. It also records Jefferson’s introductions to people in Georgia. The story describes a physical supply and a network of people who moved it, rather than merely saying that vaccination arrived in the city.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37160,7 +37109,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The memoir says Jefferson received vaccine material through Waterhouse and gave some to Ewell. It connects that chain with what it calls Savannah’s first vaccination. The path and the priority claim are attributed to the memoir rather than independently confirmed by the book.",
       "aliases": [
         "smallpox",
         "Benjamin Waterhouse",
@@ -37170,9 +37118,9 @@
   },
   {
     "id": "ewell1847-family-medicine-chests",
-    "title": "Why Ewell Paired a Household Book With a Medicine Chest",
+    "title": "Why Ewell sold a medicine chest alongside the book",
     "category": "History",
-    "summary": "In the memoir and preface, the portable chest and manual solve related problems: readers might have neither a practitioner nearby nor easy access to supplies. Ewell names rural households and people at sea, readers for whom those distances were especially important.",
+    "summary": "The memoir links the manual to plantation visits where people sought directions when a physician could not be reached. Later editions were sold alongside chests prepared under Ewell’s direction and sought in the South and West. The preface explains how the book was meant to help readers find information: a table of common medicines and a glossary accompanied the disease chapters. A printed direction and access to the named item were two different problems.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37197,7 +37145,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In the memoir and preface, the portable chest and manual solve related problems: readers might have neither a practitioner nearby nor easy access to supplies. Ewell names rural households and people at sea, readers for whom those distances were especially important.",
       "aliases": [
         "family dispensatory",
         "domestic medicine"
@@ -37206,9 +37153,9 @@
   },
   {
     "id": "ewell1847-edition-layering",
-    "title": "How the Tenth Edition Reused Earlier Material",
+    "title": "Why an earlier preface appears inside the 1847 tenth edition",
     "category": "History",
-    "summary": "An older preface still refers to the eighth edition, and earlier correspondence sits alongside the newer title page. The memoir identifies people who revised the text and says some material was removed. Those layers explain why not everything in the 1847 copy was written for that edition.",
+    "summary": "The title calls this the tenth edition, but an older preface still announces additions to the eighth, including the discussion of malignant fever. The memoir separately credits Ewell’s nephew Mason L. Weems with revising the eighth and ninth editions. It also notes that an episode about the capture of Washington once appeared under camp fever and was later removed. Identifying which layer a passage belongs to matters when comparing copies.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37243,7 +37190,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "An older preface still refers to the eighth edition, and earlier correspondence sits alongside the newer title page. The memoir identifies people who revised the text and says some material was removed. Those layers explain why not everything in the 1847 copy was written for that edition.",
       "aliases": [
         "editions",
         "Mason L. Weems"
@@ -37252,9 +37198,9 @@
   },
   {
     "id": "ewell1847-non-naturals",
-    "title": "What Ewell Called the ‘Non-Naturals’",
+    "title": "What the “non-naturals” covered in a household health manual",
     "category": "History",
-    "summary": "Ewell uses an inherited medical term to organize ordinary influences on health: air, food, exercise, sleep, evacuations and passions. Non-naturals here does not mean unnatural substances; it identifies matters of daily life treated separately from the structures of the body.",
+    "summary": "The old category concerned ordinary conditions of life that could affect health, not supernatural causes. Ewell’s prefaces distinguish maintaining health from treating a named disease and explain why the book had a separate hygiene section. Air, food and drink, exercise and rest, sleep and waking, bodily evacuations, and the emotions belonged to the older scheme. This helps explain why a book of remedies also spent pages on the room, diet, and daily routines.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37274,7 +37220,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell uses an inherited medical term to organize ordinary influences on health: air, food, exercise, sleep, evacuations and passions. Non-naturals here does not mean unnatural substances; it identifies matters of daily life treated separately from the structures of the body.",
       "aliases": [
         "hygieine",
         "regimen"
@@ -37283,9 +37228,9 @@
   },
   {
     "id": "ewell1847-selective-cure-reports",
-    "title": "Ewell’s Objection to Selective Cure Reports",
+    "title": "What cure advertisements left out, according to Ewell",
     "category": "History",
-    "summary": "Ewell asks why secret-remedy advertising lists successes but does not count the deaths and failures. His argument is about the missing part of the record: favorable stories cannot show what happens across everyone who received the remedy.",
+    "summary": "Ewell’s objection was not that every reported improvement was invented. Sellers publicized the cases they called cures but did not give a corresponding account of failures or deaths, so readers could not weigh the successes against all the outcomes. He also warned against assuming that a potent substance was either harmless in every use or worthless because it could poison. In his argument, what happened across cases mattered more than a carefully chosen testimonial.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37310,7 +37255,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell asks why secret-remedy advertising lists successes but does not count the deaths and failures. His argument is about the missing part of the record: favorable stories cannot show what happens across everyone who received the remedy.",
       "aliases": [
         "nostrums",
         "medical evidence",
@@ -37320,9 +37264,9 @@
   },
   {
     "id": "ewell1847-savannah-seamen",
-    "title": "Ventilation and Nursing at Ewell’s Savannah Hospital",
+    "title": "What Ewell recorded about nursing sick sailors in Savannah",
     "category": "History",
-    "summary": "Ewell describes clean bedding, nursing and air circulation at the seamen’s hospital in 1805. He connects the regimen with the results he reports. The details reveal his priorities for ward care, but no comparison group establishes which change produced those results.",
+    "summary": "Ewell says he opened a private hospital during the summer and autumn fever of 1805. He contrasted the attendance and air there with confinement in boarding rooms or ship steerage. He reported one death among patients brought in early, not necessarily among every patient the hospital ever took. He credited the regimen, but his report was a comparison of different circumstances, not a controlled test of ventilation alone.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37342,7 +37286,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes clean bedding, nursing and air circulation at the seamen’s hospital in 1805. He connects the regimen with the results he reports. The details reveal his priorities for ward care, but no comparison group establishes which change produced those results.",
       "aliases": [
         "maritime hygiene",
         "hospital history"
@@ -37351,9 +37294,9 @@
   },
   {
     "id": "ewell1847-human-machine",
-    "title": "Ewell’s Mechanical Analogies for Anatomy",
+    "title": "Why Ewell compared the body to a clock and a pulley",
     "category": "History",
-    "summary": "Ewell introduces what he calls the human machine through poetry, religious framing, and analogies to architecture, a clock and pulleys. The metaphors make structure and motion accessible to readers without a dissection table; they are not a literal mechanics of the whole body.",
+    "summary": "To explain why household readers ought to learn anatomy, Ewell asks whether someone could keep a clock running without knowing its mechanism. He then gives the analogy a practical use: a muscle’s contraction is like the action of a pulley, and the tendon is like a cord that transmits the pull. The images explain that the place producing movement is not always the part that visibly moves.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37378,7 +37321,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell introduces what he calls the human machine through poetry, religious framing, and analogies to architecture, a clock and pulleys. The metaphors make structure and motion accessible to readers without a dissection table; they are not a literal mechanics of the whole body.",
       "aliases": [
         "Galen",
         "Cheselden",
@@ -37388,9 +37330,9 @@
   },
   {
     "id": "ewell1847-tendon-ligament",
-    "title": "Tendons, Ligaments, and Cartilage Have Different Jobs",
+    "title": "Tendons pull, ligaments connect, and cartilage covers joints",
     "category": "Anatomy",
-    "summary": "Ewell distinguishes a tendon that transfers pull from a muscle, a ligament connecting and supporting bones, and cartilage at moving joint surfaces. These are three separate structures, even though all appear together in the working joint.",
+    "summary": "Ewell explains a tendon by comparing it to a rope that transmits a muscle’s pull to its attachment. The arrangement keeps bulky muscle away from parts such as joints, where space is tight. He discusses ligaments and cartilage separately, as means of holding joints together and providing a smooth contact surface. One set of structures generates or transmits the pull; the others help the joint move without coming apart or rubbing bare bone.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37410,7 +37352,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Ewell distinguishes a tendon that transfers pull from a muscle, a ligament connecting and supporting bones, and cartilage at moving joint surfaces. These are three separate structures, even though all appear together in the working joint.",
       "aliases": [
         "periosteum",
         "cartilage",
@@ -37421,9 +37362,9 @@
   },
   {
     "id": "ewell1847-pulse-veins",
-    "title": "The Pulse in Arteries and Valves in Veins",
+    "title": "Why arteries pulse while veins need valves",
     "category": "Anatomy",
-    "summary": "Ewell separates the pulsation felt in arteries from the valves found along veins. His account gives readers two distinct features of circulation: the beat transmitted into arteries from the heart, and the structures that limit backward flow in veins.",
+    "summary": "Ewell attributes the pulse felt under a finger to blood from the heart expanding an elastic artery, followed by recoil. He then describes veins as thinner and places valves in many of them to help blood return rather than slip backward. The comparison separates a movement the examiner can feel at the surface from a one-way arrangement inside the returning vessels.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37438,7 +37379,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Ewell separates the pulsation felt in arteries from the valves found along veins. His account gives readers two distinct features of circulation: the beat transmitted into arteries from the heart, and the structures that limit backward flow in veins.",
       "aliases": [
         "artery",
         "vein",
@@ -37448,9 +37388,9 @@
   },
   {
     "id": "ewell1847-scarf-skin",
-    "title": "Scarf Skin and Perspiration Too Fine to See",
+    "title": "What Ewell meant by “scarf skin”",
     "category": "History",
-    "summary": "Scarf skin is Ewell’s name for the superficial covering. He distinguishes it from structures involved in sensation and describes insensible perspiration as loss not usually noticed on the surface. His explanation in terms of retaining humours belongs to older physiology.",
+    "summary": "Ewell used “scarf skin” for the thin outer covering, distinguishing it from the sensitive skin beneath. He pictured the outer surface as finely woven enough to let moisture leave without being visible. He then assigned the skin a much larger role in recovery and used that belief to argue for bathing. The distinction between layers is the anatomical point; his claim that every cure depended on the skin reflects his own theory.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37470,7 +37410,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Scarf skin is Ewell’s name for the superficial covering. He distinguishes it from structures involved in sensation and describes insensible perspiration as loss not usually noticed on the surface. His explanation in terms of retaining humours belongs to older physiology.",
       "aliases": [
         "cuticle",
         "cutaneous chimneys",
@@ -37480,9 +37419,9 @@
   },
   {
     "id": "ewell1847-harvey-circulation",
-    "title": "The Longer Account of Harvey’s Circulation",
+    "title": "How Ewell traced Harvey’s circuit through the heart and lungs",
     "category": "Anatomy",
-    "summary": "The detailed passage traces blood through the right heart, lungs, left heart, and aorta before it returns through systemic veins. Follow that sequence rather than relying on a shorter, inconsistent explanation on the preceding leaf.",
+    "summary": "Ewell follows blood from the body into the right side of the heart and through the pulmonary artery to the lungs. It returns through the pulmonary veins to the left side and leaves again through the aorta. The lung vessels are a useful test of the distinction: an artery carries blood away from the heart and a vein brings it back. Their names do not depend on whether the blood has just been through the lungs.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37497,7 +37436,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The detailed passage traces blood through the right heart, lungs, left heart, and aorta before it returns through systemic veins. Follow that sequence rather than relying on a shorter, inconsistent explanation on the preceding leaf.",
       "aliases": [
         "William Harvey",
         "circulation",
@@ -37508,8 +37446,8 @@
   {
     "id": "ewell-poisonous-nightshade-berries-ewell-1847",
     "category": "botanicals",
-    "title": "Why Poisonous Nightshade Berries Alarmed Ewell",
-    "summary": "Ewell describes the berries changing color as they ripen and reports fatal poisonings among children drawn to the fruit. The visual attraction is central to his warning. Separately, the period’s medicinal claims do not establish a safe use.",
+    "title": "Deadly nightshade: why an attractive berry was a warning",
+    "summary": "Ewell gave deadly nightshade its own entry under Atropa belladonna and referred readers from the separate name “American nightshade” to pokeweed. His account warns that the entire belladonna plant is poisonous and that attractive berries had tempted children with fatal results. The following historical anecdotes about medicinal use do not erase the distinction between a named plant in a physician’s text and an unfamiliar berry found outdoors.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37524,7 +37462,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell describes the berries changing color as they ripen and reports fatal poisonings among children drawn to the fruit. The visual attraction is central to his warning. Separately, the period’s medicinal claims do not establish a safe use.",
       "aliases": [
         "Nightshade",
         "Poisonous berries"
@@ -37534,8 +37471,8 @@
   {
     "id": "ewell-lungwort-lichen-ewell-1847",
     "category": "botanicals",
-    "title": "A Bark-Dwelling Lichen Called Lungwort",
-    "summary": "Ewell describes lungwort growing on oak bark, takes the name from its lung-like look and compares its use with Iceland moss. Here the term describes a lichen; the same common word in another book may refer to an unrelated organism.",
+    "title": "Why Ewell’s “lungwort” was a lichen, not a flowering herb",
+    "summary": "This entry describes a thin lichen growing on white oak bark, said to resemble a lung. The name came from the resemblance, not from evidence that it restored lung function. Ewell compared the lichen with Iceland moss and recorded reported use for consumption and whooping cough. The substrate and form are better clues to what he meant than the common name alone.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37550,7 +37487,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell describes lungwort growing on oak bark, takes the name from its lung-like look and compares its use with Iceland moss. Here the term describes a lichen; the same common word in another book may refer to an unrelated organism.",
       "aliases": [
         "Oak lichen",
         "Iceland moss",
@@ -37561,8 +37497,8 @@
   {
     "id": "ewell-lettuce-concentrate-ewell-1847",
     "category": "botanicals",
-    "title": "Why Ewell Distinguished Lettuce Sap From Lettuce as Food",
-    "summary": "Ewell credits Dr. Duncan for the concentrated milky sap discussed in his materia medica. Its historical reputation as a sedative was compared with opium, but that passage concerns a preparation from the plant, not lettuce eaten at the table.",
+    "title": "“Lettuce opium” meant concentrated juice, not salad lettuce",
+    "summary": "In the garden-lettuce entry, Ewell uses “lettuce opium” for the condensed milky juice, named for the sleep-inducing properties he attributed to it. His adjacent entry on wild lettuce gives a separate description and emphasizes a different reported use. The old label compared effects; it did not mean the plant was the opium poppy or that eating an ordinary lettuce leaf was equivalent to using a concentrated preparation.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37577,7 +37513,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell credits Dr. Duncan for the concentrated milky sap discussed in his materia medica. Its historical reputation as a sedative was compared with opium, but that passage concerns a preparation from the plant, not lettuce eaten at the table.",
       "aliases": [
         "Lactucarium",
         "Lettuce opium",
@@ -37588,8 +37523,8 @@
   {
     "id": "ewell-lobelia-name-warning-ewell-1847",
     "category": "botanicals",
-    "title": "Ewell on Plants Mistakenly Called Lobelia",
-    "summary": "Ewell describes a different plant being called lobelia in local use. That matters when comparing old reports: without a secure identification, the same written name does not show that practitioners used the same species.",
+    "title": "The blue lobelia and the saw-wort that shared its name",
+    "summary": "Ewell’s entry describes a blue-flowered lobelia of moist ground and reports Barton’s doubt that it cured the disease reflected in its name. Barton also examined a specimen that western users called “obelia” and thought it was a different plant, spiked saw-wort. The warning is about identity: two people could use almost the same name and mean different plants, so a report about one could not establish the effect of the other.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37599,7 +37534,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell describes a different plant being called lobelia in local use. That matters when comparing old reports: without a secure identification, the same written name does not show that practitioners used the same species.",
       "aliases": [
         "Lobelia",
         "Plant identification"
@@ -37608,9 +37542,9 @@
   },
   {
     "id": "ewell1847-food-passage",
-    "title": "From the Digestive Tract to the Veins: Ewell’s Account of Chyle",
+    "title": "How Ewell traced nourishment from the intestine into a vein",
     "category": "Anatomy",
-    "summary": "Ewell follows food from the mouth and stomach through the bowel, then describes lacteals carrying absorbed material toward the veins. Chyle is part of that account, though the boundaries of the term in this edition are broader than in current anatomy.",
+    "summary": "Ewell follows food through the stomach and into the intestine, then describes tiny vessels called lacteals collecting a milky fluid and carrying it toward a large vein near the heart. His account also uses “chyle” for the gray pulp passing out of the stomach. These are not the same substance: the older book’s shifting terminology makes it especially useful to follow the route and note where the fluid is collected.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37640,7 +37574,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Ewell follows food from the mouth and stomach through the bowel, then describes lacteals carrying absorbed material toward the veins. Chyle is part of that account, though the boundaries of the term in this edition are broader than in current anatomy.",
       "aliases": [
         "lacteals",
         "chyle",
@@ -37650,9 +37583,9 @@
   },
   {
     "id": "ewell1847-kidneys-ureters",
-    "title": "Ureters Carry Urine to the Bladder, Not Out of the Body",
+    "title": "Ureters take urine to the bladder; the urethra carries it out",
     "category": "Anatomy",
-    "summary": "Ewell traces two ureters from the kidneys to the bladder, then distinguishes them from the single urethra that carries urine out. The near-identical names describe different parts of the same route.",
+    "summary": "Ewell places the kidneys behind the abdominal organs near the lower ribs. He traces the two ureters from those kidneys into the bladder, where urine accumulates. When the bladder contracts, the exit he names is the urethra, not a ureter. He also describes the ureters’ entry into the bladder as a valve-like arrangement that helps keep the flow going in the intended direction.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37672,7 +37605,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Ewell traces two ureters from the kidneys to the bladder, then distinguishes them from the single urethra that carries urine out. The near-identical names describe different parts of the same route.",
       "aliases": [
         "urinary tract",
         "ureter",
@@ -37682,9 +37614,9 @@
   },
   {
     "id": "ewell1847-ventilation-exchange",
-    "title": "Moving Air, Rather Than ‘Purifying’ What Stays Still",
+    "title": "How Ewell distinguished moving air from purifying it",
     "category": "History",
-    "summary": "Ewell treats ventilation as exchanging inside and outside air, not as a fire making a closed room’s air harmless. He illustrates how air can move in different directions between rooms at different temperatures.",
+    "summary": "Ewell uses the doorway between a warm and a cold room to illustrate two currents: warm air passes out across the top while cooler air flows in below. He applied the idea to a fireplace, which could draw replacement air through cracks. In his explanation a fire did not simply transform stale air into good air; the improvement came when the old air was displaced.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37714,7 +37646,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell treats ventilation as exchanging inside and outside air, not as a fire making a closed room’s air harmless. He illustrates how air can move in different directions between rooms at different temperatures.",
       "aliases": [
         "air pressure",
         "convection",
@@ -37724,9 +37655,9 @@
   },
   {
     "id": "ewell1847-confined-air",
-    "title": "What Wells, Kilns, and Stoves Taught Ewell About Confined Air",
+    "title": "What mines and stoves taught Ewell about enclosed air",
     "category": "History",
-    "summary": "Reports from wells, kilns and rooms with stove fumes bring different hazards together under confined air. Their common feature is lack of safe ventilation, not a single gas identified in every case. The underlying classifications are Ewell’s period terms.",
+    "summary": "Ewell distinguished the gas he called “fixed air” from the air needed to breathe and discussed its suffocating effects in mines. He also collected reports of fainting around stoves and distress in confined rooms, where air was not being renewed. The book sometimes supplied a single explanation for unlike incidents. Its consistent observation was that an ordinary-looking enclosed space could contain air that was unsafe to breathe.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37751,7 +37682,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Reports from wells, kilns and rooms with stove fumes bring different hazards together under confined air. Their common feature is lack of safe ventilation, not a single gas identified in every case. The underlying classifications are Ewell’s period terms.",
       "aliases": [
         "fixed air",
         "charcoal fumes",
@@ -37761,9 +37691,9 @@
   },
   {
     "id": "ewell1847-plants-and-air",
-    "title": "What Light Changed in Plant-and-Air Experiments",
+    "title": "What sunlight changed in early experiments on plants and air",
     "category": "History",
-    "summary": "Ewell recounts Priestley’s observations that plants could change air and Ingenhousz’s finding that sunlight and green parts mattered to the result. The condition of the experiment helps explain why apparently similar plant trials could give different results.",
+    "summary": "As Ewell recounts it, Ingenhousz found that green parts of plants released what the book calls vital air in sunlight, while the same effect was absent in the dark. The comparison made light and the green parts of the plant important variables. Ewell’s conclusion that spring air must therefore be more wholesome is a broader inference, not something the plant experiment itself demonstrated.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37783,7 +37713,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell recounts Priestley’s observations that plants could change air and Ingenhousz’s finding that sunlight and green parts mattered to the result. The condition of the experiment helps explain why apparently similar plant trials could give different results.",
       "aliases": [
         "photosynthesis",
         "oxygen",
@@ -37794,8 +37723,8 @@
   {
     "id": "ewell47-fever-no-advice",
     "category": "reference",
-    "title": "Why Ewell Declined to Prescribe for an Unfamiliar Fever",
-    "summary": "When asked for help with a serious outbreak, Ewell says he has not seen that disorder himself. He turns instead to published accounts. The correspondence makes a distinction between advice grounded in personal experience and observations borrowed from other writers.",
+    "title": "Why Ewell did not send treatment instructions for a fever he had not seen",
+    "summary": "People in Feliciana, Louisiana, wrote to ask Ewell how to manage a locally fatal illness. He says he refused because he had not seen the disease, was too far away to examine cases, and lacked reports he trusted. In the book he later introduced extracts from an account by Samuel A. Cartwright of Natchez, published in 1826. The preface makes clear which part is Ewell’s decision and which part comes from another observer.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37810,7 +37739,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "When asked for help with a serious outbreak, Ewell says he has not seen that disorder himself. He turns instead to published accounts. The correspondence makes a distinction between advice grounded in personal experience and observations borrowed from other writers.",
       "aliases": [
         "Medical Recorder",
         "malignant fever"
@@ -37820,8 +37748,8 @@
   {
     "id": "ewell47-fever-heat-cold",
     "category": "symptoms",
-    "title": "Feeling Hot When the Skin Feels Cold",
-    "summary": "The fever reports place the patient’s experience of heat or cold alongside what the observer feels by touching the skin. The two do not always agree, and the signs do not consistently appear in the same order from patient to patient.",
+    "title": "When fever patients felt hot but their skin was cold to the touch",
+    "summary": "In the account Ewell reprints, early patients sometimes complained of intense internal heat while pulling blankets over skin that felt cold to the examiner. Cartwright also noted that heat could be uneven, with the head and chest warm while other areas remained cooler. He separated these observations from the more uniformly hot phase. In some cases the phase he expected did not appear at all.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37841,7 +37769,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The fever reports place the patient’s experience of heat or cold alongside what the observer feels by touching the skin. The two do not always agree, and the signs do not consistently appear in the same order from patient to patient.",
       "aliases": [
         "yellow fever",
         "sensation of heat",
@@ -37852,8 +37779,8 @@
   {
     "id": "ewell47-natchez-hill",
     "category": "reference",
-    "title": "Natchez Above and Below the Bluff During a Fever Outbreak",
-    "summary": "Ewell separates the riverbank, the upper town and nearby Washington in comparing outbreaks. Investigators discuss house layout, drainage and nearby waterways as possible explanations. The distinctions show how fine the local geography of an epidemic could be, without proving what caused it.",
+    "title": "Natchez above and below the bluff in the 1825 outbreak",
+    "summary": "The account calls the upper part of town “On the Hill” and the riverfront “Under the Hill.” The observer thought the first resembled the contemporary fever at Washington, Mississippi, but the lower district resembled the 1823 Natchez outbreak. He described river mud exposed after the summer water level dropped and spoiled stock near the landing. Those are observations about place and season; they did not prove his theory that polluted air caused the outbreak.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37878,7 +37805,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell separates the riverbank, the upper town and nearby Washington in comparing outbreaks. Investigators discuss house layout, drainage and nearby waterways as possible explanations. The distinctions show how fine the local geography of an epidemic could be, without proving what caused it.",
       "aliases": [
         "Natchez",
         "Washington Mississippi",
@@ -37888,9 +37814,9 @@
   },
   {
     "id": "ewell1847-remittent-care",
-    "title": "Remittent Fever Between Exacerbations",
+    "title": "Why Ewell changed his regimen when remittent fever eased",
     "category": "ailment",
-    "summary": "While the fever changes in intensity, Ewell keeps track of strength, sleep and whether the illness is abating. Observations about clean bedding, food, and pressure sores sit beside the period’s medicines, making bedside conditions a separate part of the account.",
+    "summary": "Ewell distinguished the period of high fever from intervals when symptoms eased and the patient could eat or drink again. For one prolonged case he describes a second problem: as the overall illness subsided, deep sores still required surgical care. The illness, the return of appetite, and healing of those sores did not proceed at the same pace. His account illustrates why he did not treat a falling fever as the whole recovery.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37915,7 +37841,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "While the fever changes in intensity, Ewell keeps track of strength, sleep and whether the illness is abating. Observations about clean bedding, food, and pressure sores sit beside the period’s medicines, making bedside conditions a separate part of the account.",
       "aliases": [
         "remittent fever",
         "bilious fever"
