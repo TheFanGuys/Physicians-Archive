@@ -11680,22 +11680,17 @@
   {
     "id": "croup",
     "category": "conditions",
-    "title": "Croup",
-    "summary": "King describes a ringing cough, hoarseness, and noisy or labored breathing, often worse at night; Gunn likewise emphasizes nighttime attacks. King also describes cases with a visible false membrane, so his historical category should not be equated automatically with modern viral croup.",
+    "title": "Croup: the night-to-day pattern King described",
+    "summary": "King describes a harsh cough, hoarseness and difficulty drawing breath that worsen at night, ease toward morning and can return more severely the next evening. He calls the daytime improvement an intermission: the patient could still have a fast pulse and imperfect breathing. The historical account distinguishes a temporary lull from the end of the illness.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 267,
-        "label": "Symptoms described"
+        "page": 266,
+        "label": "Original discussion in King"
       },
       {
         "book": "king-1858",
-        "page": 269,
-        "label": "Treatment described"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 663,
+        "page": 267,
         "label": "Symptoms described"
       }
     ],
@@ -11768,8 +11763,8 @@
   {
     "id": "lead-colic",
     "category": "conditions",
-    "title": "Painters’ colic and lead exposure",
-    "summary": "King identifies lead as the source of painters’ colic, linking severe griping and constipation with work in painting, plumbing, mining and type founding. He also records forearm weakness and a blue gum line, plus lead exposure outside work through glazed preserves, water, wine and cosmetics.",
+    "title": "Lead colic: why King named painters, plumbers and type founders",
+    "summary": "King groups people by exposure rather than by trade alone: painters, plumbers, type founders and miners handled lead in different ways. He describes constipation and uneasiness that could build into severe twisting pain near the navel. The occupational pattern is the durable lesson. His subsequent assertion that a chemical conversion made the lead harmless was wrong and is not a remedy.",
     "refs": [
       {
         "book": "king-1858",
@@ -11780,36 +11775,6 @@
         "book": "king-1858",
         "page": 415,
         "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 81,
-        "label": "King on lead glaze and acidic preserves"
-      },
-      {
-        "book": "king-1858",
-        "page": 84,
-        "label": "King on lead in water"
-      },
-      {
-        "book": "king-1858",
-        "page": 97,
-        "label": "King on lead as a wine additive"
-      },
-      {
-        "book": "king-1858",
-        "page": 144,
-        "label": "Lead compounds in nineteenth-century cosmetics"
-      },
-      {
-        "book": "king-1858",
-        "page": 150,
-        "label": "Lead in Twiggs’ historical hair dye"
-      },
-      {
-        "book": "king-1858",
-        "page": 172,
-        "label": "Compare King’s earlier chapter"
       }
     ],
     "reference": {
@@ -11839,18 +11804,13 @@
   {
     "id": "epidemic-cholera-king",
     "category": "conditions",
-    "title": "Epidemic cholera in King’s account",
-    "summary": "King separates early digestive changes, an active phase of watery losses and painful cramps, and collapse with thirst and weak pulse. He acknowledges competing theories and favors an atmospheric explanation; the closing discussion turns to household cleanliness and local boards of health.",
+    "title": "Epidemic cholera: the collapse King saw after severe illness",
+    "summary": "At the collapsed stage, King describes a cold, clammy skin, sunken eyes, a weak voice and a pulse at the wrist that could barely be felt. In the surrounding discussion he mentions impure water but mixes it with guesses about weather, diet and fear. The description of collapse is much more specific than his explanation of why the epidemic happened.",
     "refs": [
       {
         "book": "king-1858",
         "page": 421,
         "label": "Symptoms described"
-      },
-      {
-        "book": "king-1858",
-        "page": 425,
-        "label": "Treatment described"
       },
       {
         "book": "king-1858",
@@ -11885,8 +11845,8 @@
   {
     "id": "cholera-morbus-king",
     "category": "conditions",
-    "title": "Cholera morbus",
-    "summary": "King calls sudden vomiting, purging and abdominal griping ‘cholera morbus.’ He sets it apart from epidemic cholera and dysentery and links it to what he regarded as irritation of the stomach and bowels.",
+    "title": "What King meant by ‘cholera morbus’",
+    "summary": "King gives the term its own chapter and says the stools are usually bilious, without the blood or mucus he describes in dysentery. A severe case could nevertheless resemble the ‘rice-water’ discharges he had described under Asiatic cholera. The resemblance explains why the titles share ‘cholera’; the manual does not treat them as the same illness.",
     "refs": [
       {
         "book": "king-1858",
@@ -11925,8 +11885,8 @@
   {
     "id": "milk-sickness",
     "category": "conditions",
-    "title": "Milk sickness",
-    "summary": "King links milk sickness to affected cattle and describes trembling in the animals, persistent vomiting and weakness in people, and milk or butter that looked normal. He suspected a substance in the cattle’s diet passed into the food, but he did not know what it was.",
+    "title": "Milk sickness: a link to what people ate",
+    "summary": "King’s heading concerns a prolonged or severe illness with repeated retching and vomiting, not simply an intolerance of milk. The account associates it with places where cattle were affected and with consuming products from those animals. His discussion shows how an association between livestock and a household illness could be observed before its cause was established.",
     "refs": [
       {
         "book": "king-1858",
@@ -11965,8 +11925,8 @@
   {
     "id": "summer-complaint",
     "category": "conditions",
-    "title": "Summer complaint of children",
-    "summary": "King treats summer complaint as a separate illness in infants. He describes watery stools, intense thirst, sunken eyes, and rapid loss of strength in severe cases.",
+    "title": "Summer complaint: one old label for several severe bowel symptoms",
+    "summary": "King’s child-health entry can begin with several days of loose stools. In more severe cases he reports vomiting and fever from early on, with stools that could become clear and watery. He especially associates the complaint with the warm season and the age of teething. Those associations explain the old name; they do not establish that teething caused the illness.",
     "refs": [
       {
         "book": "king-1858",
@@ -12005,18 +11965,18 @@
   {
     "id": "tympanites",
     "category": "conditions",
-    "title": "Tympanites (gas distension)",
-    "summary": "King’s term tympanites refers to an unusually tense, gas-distended abdomen with a drum-like note. He contrasts it with ordinary passing of gas and considers distension without passage of gas more serious. His distinction between gas inside the bowel and gas in the abdominal cavity was a separate explanation.",
+    "title": "Tympanites: when King thought gas, rather than fluid, caused swelling",
+    "summary": "King describes a tense, springy, enlarged abdomen that followed rumbling or passing gas. He says it does not produce the fluid wave he looked for in ascites. The two entries illustrate how he tried to tell apart different reasons for the same broad observation, an enlarged abdomen.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 347,
+        "label": "Original discussion in King"
+      },
       {
         "book": "king-1858",
         "page": 436,
         "label": "Symptoms described"
-      },
-      {
-        "book": "king-1858",
-        "page": 437,
-        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -12046,8 +12006,8 @@
   {
     "id": "intestinal-worms-king",
     "category": "conditions",
-    "title": "Intestinal worms",
-    "summary": "King distinguishes findings from causes: seeing an intestinal worm during fever did not prove it caused the fever. His threadworm account emphasizes itching; several other symptoms he associated with worms were not specific to parasites.",
+    "title": "When finding a worm did not prove what caused the illness",
+    "summary": "King warns against an easy conclusion: seeing worms pass during a fever did not prove they caused the fever. He thought illness or a changed diet could alter conditions inside the bowel and cause worms to leave. His explanation is historical, but his main point is clear: something observed during an illness need not have started it.",
     "refs": [
       {
         "book": "king-1858",
@@ -12088,8 +12048,8 @@
   {
     "id": "bright-disease",
     "category": "conditions",
-    "title": "Bright’s disease and albuminuria",
-    "summary": "King distinguished a transient finding of albumen from one persisting on repeated examinations. He describes swelling of the face or body, changes in the urine, and variable pain and fatigue.",
+    "title": "Bright’s disease: looking for albumen in urine",
+    "summary": "King describes looking for an opaque or flaky change in urine as evidence of albumen, a protein. He realized other substances could give superficially similar reactions, so the appearance alone was not always enough. The following leaf admits he did not have one reliable treatment. The entry shows a recognizable laboratory observation alongside a much broader historical disease label.",
     "refs": [
       {
         "book": "king-1858",
@@ -12100,16 +12060,6 @@
         "book": "king-1858",
         "page": 442,
         "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 161,
-        "label": "Compare King’s earlier chapter"
-      },
-      {
-        "book": "king-1858",
-        "page": 162,
-        "label": "Compare King’s earlier chapter"
       }
     ],
     "reference": {
@@ -12140,8 +12090,8 @@
   {
     "id": "diabetes-king",
     "category": "conditions",
-    "title": "Diabetes in King’s 1858 account",
-    "summary": "King singles out unusually large volumes of sweet urine and describes thirst, hunger, waking at night to urinate, and wasting.",
+    "title": "Diabetes in King: why thirst and sugar in urine were different clues",
+    "summary": "King describes patients urinating often, even at night, becoming extremely thirsty and sometimes continuing to eat voraciously. On the next leaf he sets out chemical tests intended to show sugar in the urine by a color change. The symptoms were what brought the case to attention; the test sought a distinct observation rather than just another description of thirst.",
     "refs": [
       {
         "book": "king-1858",
@@ -12182,8 +12132,8 @@
   {
     "id": "urine-suppression",
     "category": "conditions",
-    "title": "Suppression of urine (Ischuria renalis)",
-    "summary": "King describes little or no urine reaching the bladder. His early account notes unease or back pain without the full bladder he describes under retention; his later account describes drowsiness and confusion.",
+    "title": "Suppression of urine versus retention in King’s manual",
+    "summary": "King defines ‘ischuria renalis’ as the kidneys making little or no urine. In the next section, retention instead involves urine that has been made but is not being emptied from the bladder. This is why ‘not passing urine’ can describe two different processes, and why the two headings should not be combined.",
     "refs": [
       {
         "book": "king-1858",
@@ -12192,13 +12142,8 @@
       },
       {
         "book": "king-1858",
-        "page": 447,
-        "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 188,
-        "label": "Compare King’s fever chapters"
+        "page": 448,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -12229,8 +12174,8 @@
   {
     "id": "urinary-incontinence",
     "category": "conditions",
-    "title": "Urinary incontinence and enuresis",
-    "summary": "King uses enuresis for involuntary urination, including nighttime wetting in children and persistent leakage in children or adults. His explanations range from local irritation and reduced bladder function to pressure or spinal-nerve injury; he does not give one cause for all cases.",
+    "title": "Incontinence: why King did not put all leakage under bed-wetting",
+    "summary": "King starts with children passing urine involuntarily at night, then describes cases with nearly continuous leakage and cases in older adults. The proposed explanations include distension of the bladder, inability to contract normally and pressure elsewhere. His examples distinguish the pattern of leakage from the possible cause, rather than making ‘enuresis’ a single mechanism.",
     "refs": [
       {
         "book": "king-1858",
@@ -12270,8 +12215,8 @@
   {
     "id": "uric-acid-gravel",
     "category": "conditions",
-    "title": "Uric-acid gravel",
-    "summary": "King distinguishes crystals that form in a vessel as urine cools from gritty particles already passed in urine. Figure 33 illustrates his uric-acid crystal descriptions. He records an association with gout separately from his theory of deficient ‘oxygenization.’",
+    "title": "Uric-acid gravel: what King saw when urine cooled",
+    "summary": "King describes deposits that might be yellow, pink, red or whitish and that could adhere to the sides of a container after urine cooled. He used the microscope to look for crystal forms. He reserves ‘true uric-acid gravel’ here for fine sand or larger crystals already passed in urine, distinguishing them from material that settled out afterward.",
     "refs": [
       {
         "book": "king-1858",
@@ -12305,8 +12250,8 @@
   {
     "id": "phosphatic-gravel",
     "category": "conditions",
-    "title": "Phosphatic gravel",
-    "summary": "King describes variable cloudy or alkaline urine with white sediment. He separates amorphous calcium phosphate from crystalline ammonium magnesium phosphate and notes mixed deposits.",
+    "title": "Phosphatic gravel: why a pale sample was not enough",
+    "summary": "King says urine with an excess of phosphates was often pale, but its color and specific gravity varied. The chapter moves from that unreliable appearance to the material of the deposit and what the microscope showed. ‘Phosphatic’ describes the composition he was trying to identify, not just the color of the sample.",
     "refs": [
       {
         "book": "king-1858",
@@ -12346,8 +12291,8 @@
   {
     "id": "oxalic-gravel",
     "category": "conditions",
-    "title": "Oxalic gravel (Calcium oxalate)",
-    "summary": "King depicts crystals he describes as octahedral or dumbbell-shaped. He calls the larger rough, dark stones mulberry calculi.",
+    "title": "From small crystals to King’s ‘mulberry calculus’",
+    "summary": "King compares calcium oxalate crystals in urine to tiny octahedrons or dumbbells. Some larger stones were dark, hard and covered in small bumps; that surface gave them the name ‘mulberry calculi.’ The entry moves between things seen through a microscope and the visible surface of a stone. Its two shape names are not synonyms.",
     "refs": [
       {
         "book": "king-1858",
@@ -12358,11 +12303,6 @@
         "book": "king-1858",
         "page": 456,
         "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 70,
-        "label": "Rhubarb leaf-stalks and oxalic acid"
       }
     ],
     "reference": {
@@ -12393,8 +12333,8 @@
   {
     "id": "ammonium-urate-sediment",
     "category": "conditions",
-    "title": "Ammonium urate deposits",
-    "summary": "King describes deposits from pale to purple, often brick red, and notes that the material could settle as urine cooled.",
+    "title": "What King called lithate or urate of ammonia",
+    "summary": "King lists ammonium urate as a common deposit and notes colors from white through pink to reddish purple. He directs readers to two figures to compare its appearances. That range is the important point: the same historical name can appear under sharply different colors in a description or illustration.",
     "refs": [
       {
         "book": "king-1858",
@@ -12429,8 +12369,8 @@
   {
     "id": "hippuric-acid-king",
     "category": "conditions",
-    "title": "Hippuric acid in urine",
-    "summary": "King draws several forms of the crystals, including long prisms and needle-like tufts, and distinguishes observations after benzoic acid from other specimens.",
+    "title": "How King linked hippuric acid to benzoic acid",
+    "summary": "King notes that hippuric acid can be found in the urine of horses and cows. He also describes its appearance in human urine after exposure to benzoic acid. The passage shows that he was not just naming a urinary deposit; he was distinguishing a substance that could appear after something entered the body from the many features of disease he discusses on nearby pages.",
     "refs": [
       {
         "book": "king-1858",
@@ -12465,18 +12405,18 @@
   {
     "id": "cystine-deposits",
     "category": "conditions",
-    "title": "Cystine deposits",
-    "summary": "King describes cystine crystals as rosettes and angled plates, including six-sided forms. His Figure 38 is on the preceding leaf; on the next page he compares them with salt crystals and calls their origin conjectural.",
+    "title": "Cystine: the six-sided plates King illustrated",
+    "summary": "King calls attention to cystine’s plate-like crystals with six sides and describes changes in appearance under different laboratory conditions. Nearby chapters compare differently shaped urinary deposits. The card points to a clue a reader can see in the historic illustration; the chapter’s chemical procedures are not a home identification method.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 459,
-        "label": "Symptoms described"
-      },
       {
         "book": "king-1858",
         "page": 458,
         "label": "Figure 38: cystine"
+      },
+      {
+        "book": "king-1858",
+        "page": 459,
+        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -12506,8 +12446,8 @@
   {
     "id": "hemoptysis",
     "category": "conditions",
-    "title": "Coughing up blood (Hemoptysis)",
-    "summary": "King describes blood brought up with coughing or hawking, sometimes frothy, and distinguishes it from blood brought up by vomiting. He notes a range from speckled mucus to heavy bleeding.",
+    "title": "Blood coughed up: how King tried to locate the source",
+    "summary": "King describes bright, sometimes frothy blood brought up with coughing or hawking from the airway. He discusses chest discomfort and trouble breathing, then compares the pattern with blood brought up from the stomach. What mattered in his account was not color alone but what the person was doing when it appeared and what other signs accompanied it.",
     "refs": [
       {
         "book": "king-1858",
@@ -12518,6 +12458,11 @@
         "book": "king-1858",
         "page": 462,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 463,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -12548,8 +12493,8 @@
   {
     "id": "hematemesis",
     "category": "conditions",
-    "title": "Vomiting blood (Hematemesis)",
-    "summary": "King describes dark, clotted blood often mixed with stomach contents. He notes that swallowed blood from the nose or mouth could also be vomited and mistaken for bleeding from the stomach.",
+    "title": "Blood vomited: the exception King made for swallowed blood",
+    "summary": "King describes blood brought up with vomiting rather than coughing, sometimes dark or clotted and mixed with other stomach contents. He also gives an exception: blood swallowed from another source can later be vomited. The distinction makes the chapter more useful than a simple color comparison, because the place blood appears need not reveal where it started.",
     "refs": [
       {
         "book": "king-1858",
@@ -12589,8 +12534,8 @@
   {
     "id": "hematuria",
     "category": "conditions",
-    "title": "Blood in the urine (Hematuria)",
-    "summary": "King uses the heading bladder hemorrhage broadly for blood that could originate in the kidneys, ureters, bladder, or urethra. He describes red urine after eating beets as a look-alike rather than proof of bleeding.",
+    "title": "Blood in urine: why dark urine did not name the cause",
+    "summary": "King lists a stone passing through the urinary tract and an external injury among very different settings in which blood might appear in urine. He organizes the entry around the finding before turning to possible causes. That is why the heading ‘hematuria’ is not an interchangeable name for a kidney stone or any single disease.",
     "refs": [
       {
         "book": "king-1858",
