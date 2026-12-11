@@ -3296,28 +3296,7 @@
     "gunn1867-later-quickening",
     "breathlessness"
   ],
-  "unresolved": [
-    {
-      "id": "sweetbay-magnolia",
-      "reason": "Scudder d165 unverified after timeout; retain previous cross reference."
-    },
-    {
-      "id": "horehound",
-      "reason": "Scudder d165 unverified after timeout; rewrite limited to existing citation and uncontroversial identification."
-    },
-    {
-      "id": "red-oak",
-      "reason": "Scudder d197 unverified after timeout; no exact Quercus species added."
-    },
-    {
-      "id": "astringent",
-      "reason": "Scudder d136/d197 confirm after intermittent timeout."
-    },
-    {
-      "id": "cathartic",
-      "reason": "Scudder d154/d203 confirm after intermittent timeout."
-    }
-  ],
+  "unresolved": [],
   "excludedInvalidRefs": [],
   "illustrations": [
     {
@@ -5276,6 +5255,31 @@
         {
           "id": "breathlessness",
           "reason": "King’s glossary on digital 791 verifies ‘oppressed breathing’; narrow the card to this supported lead."
+        }
+      ]
+    },
+    {
+      "sha": "f824e4409cd706cbbbb06c6f42af922e4ad74203",
+      "verified": [
+        {
+          "id": "sweetbay-magnolia",
+          "reason": "Scudder d165 opens Magnolia and names Magnolia Glauca and Accuminata in the text."
+        },
+        {
+          "id": "horehound",
+          "reason": "Scudder d165 prints Marrubium vulgare (horehound), followed by respiratory context."
+        },
+        {
+          "id": "red-oak",
+          "reason": "Scudder d197 prints Quercus rubra and explicitly discusses tannic acid."
+        },
+        {
+          "id": "astringent",
+          "reason": "Scudder d136 identifies tannic and gallic acids in cranesbill; d197 directly associates red oak astringency with tannic acid."
+        },
+        {
+          "id": "cathartic",
+          "reason": "Scudder d154 explicitly describes butternut catharsis, and d203 mentions buckthorn as cathartic before the rhubarb heading."
         }
       ]
     }
