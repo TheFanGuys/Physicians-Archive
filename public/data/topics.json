@@ -2222,22 +2222,17 @@
     "id": "breathlessness",
     "category": "conditions",
     "title": "Shortness of breath",
-    "summary": "King’s glossary calls dyspnoea oppressed breathing. His chapter on asthma gives a longer account of interrupted efforts to breathe; the glossary term itself is not confined to asthma.",
+    "summary": "King’s glossary defines dyspnoea as oppressed breathing. It names the experience of having trouble breathing, not a single disease or its cause. That makes it useful when reading historical accounts: an author may use dyspnoea to describe what a patient felt while giving a separate name to the illness they believed was responsible.",
     "refs": [
       {
         "book": "king-1858",
         "page": 791,
         "label": "Dyspnoea in the glossary"
-      },
-      {
-        "book": "king-1858",
-        "page": 393,
-        "label": "King’s account of asthma"
       }
     ],
     "reference": {
       "kind": "Symptom",
-      "meaning": "A feeling of difficulty breathing or not getting enough air. It is not the same thing as an audible wheeze.",
+      "meaning": "King’s glossary defines dyspnoea as oppressed breathing. It names the experience of having trouble breathing, not a single disease or its cause. That makes it useful when reading historical accounts: an author may use dyspnoea to describe what a patient felt while giving a separate name to the illness they believed was responsible.",
       "aliases": [
         "dyspnoea",
         "dyspnea",
@@ -4639,11 +4634,6 @@
         "book": "king-1854",
         "page": 1001,
         "label": "Definitions of fluid preparations"
-      },
-      {
-        "book": "king-1854",
-        "page": 1267,
-        "label": "Digestion in the tincture section"
       }
     ],
     "reference": {

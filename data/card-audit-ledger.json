@@ -3293,33 +3293,10 @@
     "cathartic",
     "scudder-diagnosis-and-medication",
     "scudder-reading-the-pulse",
-    "gunn1867-later-quickening"
+    "gunn1867-later-quickening",
+    "breathlessness"
   ],
   "unresolved": [
-    {
-      "id": "still-fascia-in-history",
-      "reason": "Existing Still d172/d174 refs point to the preceding Liver, Bowels and Kidneys chapter in 100-page chunks; contents d19 places Fascia at printed 161, likely digital 192. Exact source fetch timed out; do not apply the wrong refs."
-    },
-    {
-      "id": "rafinesque-illustrated-handbook",
-      "reason": "Volume II lexicon comparison d339 requires confirming Rafinesque's actual chunk size/offset. The rewritten intro is verified at d11–12; the remaining reference stays untouched."
-    },
-    {
-      "id": "breathlessness",
-      "reason": "Dyspnoea and asthma existing card clear enough; confirm exact King d791 glossary and inspect d393 text below preceding heading to substantively expand."
-    },
-    {
-      "id": "cranesbill",
-      "reason": "Scudder 1870 browser OCR chunk cannot use standard offset: corroborate gallotannins and judgment against exact d136 before adding further technical claims."
-    },
-    {
-      "id": "blue-flag",
-      "reason": "Scudder d152 was not re-read with confirmed chunk alignment; existing ref remains, substantive detail added from Bigelow."
-    },
-    {
-      "id": "goldenseal",
-      "reason": "Scudder exact d145–146 fetch unavailable in this batch; keep the original references and recheck exact headings."
-    },
     {
       "id": "sweetbay-magnolia",
       "reason": "Scudder d165 unverified after timeout; retain previous cross reference."
@@ -3329,20 +3306,8 @@
       "reason": "Scudder d165 unverified after timeout; rewrite limited to existing citation and uncontroversial identification."
     },
     {
-      "id": "sweetgum",
-      "reason": "Scudder d159–160 unverified after timeout; retain existing source locations."
-    },
-    {
       "id": "red-oak",
       "reason": "Scudder d197 unverified after timeout; no exact Quercus species added."
-    },
-    {
-      "id": "maceration",
-      "reason": "King 1854 exact OCR page still pending chunk verification."
-    },
-    {
-      "id": "pharmacy-digestion",
-      "reason": "King 1854 exact OCR pages still pending chunk verification."
     },
     {
       "id": "astringent",
@@ -5270,6 +5235,47 @@
         {
           "id": "spleen",
           "reason": "Read primary Trall OCR d136 and d148: Fig. 91 legend labels No. 5 spleen; Fig. 98 legend labels No. 3 spleen, No. 2 stomach."
+        }
+      ]
+    },
+    {
+      "sha": "e8d8d9c0faece9d774b2670081d8a7aef400dc9b",
+      "verified": [
+        {
+          "id": "still-fascia-in-history",
+          "reason": "The 80-leaf chunks locate Chapter X on digital 172 and the heading The Fascia on 174. Existing refs are correct."
+        },
+        {
+          "id": "rafinesque-illustrated-handbook",
+          "reason": "Digital 339 begins the second-volume introduction; digital 340 explicitly calls it a lexicon of medical plants."
+        },
+        {
+          "id": "cranesbill",
+          "reason": "Scudder digital 136 explicitly names Geranium maculatum, cranesbill, and tannic and gallic acids in relation to astringency."
+        },
+        {
+          "id": "blue-flag",
+          "reason": "Scudder digital 152 names Iris versicolor, quotes the dispensatory, and questions the quality of commercial material."
+        },
+        {
+          "id": "goldenseal",
+          "reason": "Scudder digital 145 prints the Hydrastis canadensis heading, with discussion continued on 146."
+        },
+        {
+          "id": "sweetgum",
+          "reason": "Scudder digital 159 names Liquidambar styraciflua, with follow-up on exudation and fresh bark on 160."
+        },
+        {
+          "id": "maceration",
+          "reason": "King 1854 digital 1001 compares cold maceration, warm digestion, and decoction."
+        },
+        {
+          "id": "pharmacy-digestion",
+          "reason": "King 1854 digital 1001 distinguishes warm digestion from maceration and decoction. The redundant examples leaf is removed."
+        },
+        {
+          "id": "breathlessness",
+          "reason": "King’s glossary on digital 791 verifies ‘oppressed breathing’; narrow the card to this supported lead."
         }
       ]
     }
