@@ -5041,6 +5041,522 @@
     "threads": []
   },
   {
+    "id": "thomson-1802-front-anatomy",
+    "title": "Thomson’s first American edition, anatomy, and the case for observation",
+    "first": 1,
+    "last": 29,
+    "book": "thomson-1802",
+    "method": "Sequential source review; non-text leaves and marks checked in the NLM facsimile.",
+    "pages": [
+      {
+        "page": 1,
+        "text": "Opening cloth-covered scan surface with no readable text."
+      },
+      {
+        "page": 2,
+        "text": "Legible fragment reads Surgeon General’s Office; the surrounding marks are not sufficiently clear to interpret."
+      },
+      {
+        "page": 3,
+        "text": "Unprinted opening leaf in the facsimile."
+      },
+      {
+        "page": 4,
+        "text": "Front leaf with ownership or catalog markings and staining; no body text."
+      },
+      {
+        "page": 5,
+        "text": "Title and New York imprint identify Thomson, the lay household audience, printer James Oram, and the 1802 edition."
+      },
+      {
+        "page": 6,
+        "text": "Unprinted reverse with faint show-through."
+      },
+      {
+        "page": 7,
+        "text": "Publisher’s notice introduces the first American edition; signed testimonials by John R. B. Rodgers and Edward Miller praise plain vocabulary and comparisons between easily confused illnesses."
+      },
+      {
+        "page": 8,
+        "text": "Unprinted leaf with faint show-through."
+      },
+      {
+        "page": 9,
+        "text": "Thomson argues that delay in recognizing an illness or seeking help can matter in both sudden and longstanding conditions; describes his use of a glossary to retain precision."
+      },
+      {
+        "page": 10,
+        "text": "Explains why a proposed medicine-chest list was dropped, why the appendix describes classes of substances, and identifies the sections on medical history, air and food; signed London June 1801."
+      },
+      {
+        "page": 11,
+        "text": "Contents for preliminary subjects and child care distinguish the introductory anatomy from sections on daily habits."
+      },
+      {
+        "page": 12,
+        "text": "Contents outline fever classes and the first inflammation chapters, including brain, eye, ear, throat and chest."
+      },
+      {
+        "page": 13,
+        "text": "Continues the contents through organs, analgesic topics, poisons, nervous disorders and several digestive or systemic complaints."
+      },
+      {
+        "page": 14,
+        "text": "Continues the contents through urine, bleeding, reproductive subjects, senses, and surgery and accidents."
+      },
+      {
+        "page": 15,
+        "text": "Finishes the contents with baths and mineral waters, dubious practitioners, the alphabetical materia medica, preparations, weights, glossary, and index."
+      },
+      {
+        "page": 16,
+        "text": "Blank leaf before the body text, with faint show-through."
+      },
+      {
+        "page": 17,
+        "text": "Introduces the heart’s powers of contraction and the pericardium, framing anatomy through natural theology."
+      },
+      {
+        "page": 18,
+        "text": "Traces blood through the lungs and left heart to the aorta and back, then discusses the diaphragm and its openings."
+      },
+      {
+        "page": 19,
+        "text": "Describes muscular fibers of the gullet, stomach shape and outlet, the liver and gallbladder, and the absorption and waste roles of the intestines."
+      },
+      {
+        "page": 20,
+        "text": "Distinguishes small and large bowel, details the bowel lining and folds, and separates uncertain spleen function from a proposed digestive role for pancreatic juice."
+      },
+      {
+        "page": 21,
+        "text": "Traces urine through ureters and bladder; describes the caul and abdominal lining, then brain divisions and membranes and uncertainty about supposed animal spirits."
+      },
+      {
+        "page": 22,
+        "text": "Describes nerves and sensory organs, then begins digestion with chewing, saliva, gastric fluid and bile."
+      },
+      {
+        "page": 23,
+        "text": "Follows chyle through lacteals into the thoracic duct and left subclavian vein and describes its supposed transformation in circulation."
+      },
+      {
+        "page": 24,
+        "text": "Opens medical history with conjectures about diet, sedentary labor and crowded towns as sources of sickness."
+      },
+      {
+        "page": 25,
+        "text": "Moves from charms and accidental herbal discoveries to the observation associated with Hippocrates."
+      },
+      {
+        "page": 26,
+        "text": "Criticizes competing systems, including the corpuscles and pores of Asclepiades and Galen’s hot, cold, moist and dry qualities."
+      },
+      {
+        "page": 27,
+        "text": "Credits Arabic-language physicians with preserving knowledge and adding remedies; recounts a historical bloodletting controversy and turns to Paracelsus."
+      },
+      {
+        "page": 28,
+        "text": "Compares mechanical, fermentation and spasm systems; contrasts speculation with Harvey’s discovery and calls for repeated trials and testimony."
+      },
+      {
+        "page": 29,
+        "text": "Closes the case for a household reader that distinguishes signs from inaccessible causes and occasions for assistance; begins the air chapter."
+      }
+    ],
+    "threads": [
+      {
+        "page": 5,
+        "topic": "thomson-1802-edition",
+        "label": "The first American edition of Thomson’s Family Physician",
+        "text": "The New York title page names printer James Oram. Local doctors John R. B. Rodgers and Edward Miller praise the book’s distinctions between illnesses and its language for households. Thomson’s preface, written earlier in London, explains the glossary and why a proposed medicine-chest list was replaced by explanations of drug classes."
+      },
+      {
+        "page": 22,
+        "topic": "thomson-1802-thoracic-duct",
+        "label": "Chyle, lacteals, and the thoracic duct in Thomson",
+        "text": "Thomson follows digestion from chewing into the intestines, then describes the lacteals’ one-way valves and traces chyle through the thoracic duct to the left subclavian vein. He distinguishes the observed anatomy from his period account of how chyle became blood."
+      },
+      {
+        "page": 25,
+        "topic": "thomson-1802-trials",
+        "label": "Why Thomson asked for repeated trials",
+        "text": "Thomson contrasts generations of medical systems with Harvey’s discovery of circulation. He says any proposed system should be judged in practice but notes that a single apparent success could be uncertain until supported by several trials and credible testimony."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-air-exercise",
+    "title": "Thomson on public air, excitability, and exercise",
+    "first": 30,
+    "last": 44,
+    "book": "thomson-1802",
+    "method": "Reviewed in sequence from the transcription. Summaries describe historical observations and theories, not current care.",
+    "pages": [
+      {
+        "page": 30,
+        "text": "Compares warm, cold, damp and dry air using period physiological concepts; opens the account of winds."
+      },
+      {
+        "page": 31,
+        "text": "Contrasts winds, city smoke and crowded rooms; highlights the specific hazards of enclosed mines, wells, cellars, hospitals and ships."
+      },
+      {
+        "page": 32,
+        "text": "Discusses plants and light, churches and small bedrooms, airing bedding and changing trapped indoor air."
+      },
+      {
+        "page": 33,
+        "text": "Questions urban burials and attributes illness to putrid air; introduces Garnett’s concept of excitability and the external powers heat, food and air."
+      },
+      {
+        "page": 34,
+        "text": "Uses a return from darkness into ordinary light and altered perception after cold exposure to explain accumulated excitability."
+      },
+      {
+        "page": 35,
+        "text": "Applies the theory to food after deprivation and begins the converse: prolonged excitation reduces sensitivity."
+      },
+      {
+        "page": 36,
+        "text": "Contrasts accumulated, exhausted and intermediate excitability and begins separating breathable vital air from the remainder."
+      },
+      {
+        "page": 37,
+        "text": "Uses combustion observations to discuss vital air and azote; offers a period account of water composition."
+      },
+      {
+        "page": 38,
+        "text": "Discusses plants and the country-city contrast, recounts infant deaths and better ventilation at a Dublin lying-in hospital, then returns to temperature."
+      },
+      {
+        "page": 39,
+        "text": "Uses excitability theory to distinguish cold exposure from later warming in his explanation of ordinary colds."
+      },
+      {
+        "page": 40,
+        "text": "Continues his theory of temperature change, warmth after chilling and local drafts."
+      },
+      {
+        "page": 41,
+        "text": "Closes the temperature argument and opens his case for exercise against inactivity."
+      },
+      {
+        "page": 42,
+        "text": "Contrasts walking, riding on horseback and carriage travel; separates active from passive movement and mentions the pacing of exertion around meals."
+      },
+      {
+        "page": 43,
+        "text": "Considers dancing in crowded rooms, sailing and motion sickness, singing and reading aloud; records his concerns about blowing wind instruments."
+      },
+      {
+        "page": 44,
+        "text": "Considers rubbing the body as passive exercise and compares standing, sitting posture and high desks."
+      }
+    ],
+    "threads": [
+      {
+        "page": 31,
+        "topic": "thomson-1802-air-crowding",
+        "label": "Candles, coal smoke, and ventilation in crowded rooms",
+        "text": "Thomson treats city smoke, indoor fires, candles and human crowding as cumulative problems. He distinguishes familiar indoor stuffiness from the potentially fatal air of long-closed mines, wells and cellars and applies that concern to institutions and ships."
+      },
+      {
+        "page": 33,
+        "topic": "thomson-1802-garnett",
+        "label": "Garnett’s excitability: light and temperature in Thomson",
+        "text": "Thomson borrows Thomas Garnett’s model of accumulated and exhausted excitability. He illustrates it with changing visual sensitivity in darkness and altered perception following heat or cold. His use of the concept to explain ordinary colds was a historical theory."
+      },
+      {
+        "page": 38,
+        "topic": "thomson-1802-dublin-air",
+        "label": "The Dublin maternity hospital ventilation account",
+        "text": "Thomson recounts severe infant mortality in the Dublin lying-in hospital and reports improvement after rooms were ventilated. He uses the account to support his argument about indoor air, not to establish a modern diagnosis or isolate which changes caused the improvement."
+      },
+      {
+        "page": 42,
+        "topic": "thomson-1802-voice-exercise",
+        "label": "Reading aloud and singing as period exercise",
+        "text": "Thomson groups speaking and reading aloud with exercise for people whose work was sedentary, and describes workers who sang at their benches. He contrasts these with the breathing effects he supposed resulted from wind instruments."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-diet-sleep",
+    "title": "Thomson on food fraud, appetite, hot drinks, and sleep",
+    "first": 45,
+    "last": 66,
+    "book": "thomson-1802",
+    "method": "Reviewed in sequence from the transcription. Summaries describe historical observations and theories, not current care.",
+    "pages": [
+      {
+        "page": 45,
+        "text": "Opens diet with portion differences and condemns price-driven hoarding and mixing spoiled provisions into good stock."
+      },
+      {
+        "page": 46,
+        "text": "Discusses meat keeping, diseased or overdriven animals, confinement and the practice of making meat look fuller by blowing it."
+      },
+      {
+        "page": 47,
+        "text": "Compares boiling, roasting, and stewing by what he thought each did to juices and nourishment; starts classifying appetite."
+      },
+      {
+        "page": 48,
+        "text": "Distinguishes natural hunger from appetite stimulated by additions or expected by habit and discusses chewing, season and long fasting."
+      },
+      {
+        "page": 49,
+        "text": "Varies diet by temperament and activity, notes specific digestive complaints, and argues against monotonous diets and very irregular meals."
+      },
+      {
+        "page": 50,
+        "text": "Discusses changing meals gradually, the disputed after-dinner nap, and approaches to the taste and appearance of drinking water."
+      },
+      {
+        "page": 51,
+        "text": "Contrasts strong, weak and stale fermented drinks; argues that thirst, weather and effort complicate fixed food-to-drink ratios."
+      },
+      {
+        "page": 52,
+        "text": "Discusses drink around meals and compares fresh meat, game, stall-fed meat, fats and seasonal vegetables."
+      },
+      {
+        "page": 53,
+        "text": "Compares beef, veal, mutton, lamb, pork and smoked meats; rejects the popular idea that spirits help digest pork."
+      },
+      {
+        "page": 54,
+        "text": "Discusses bacon and venison before comparing mammalian milks and the behavior of milk, cream and butter in a period digestive model."
+      },
+      {
+        "page": 55,
+        "text": "Continues butter and saliva, then compares cheese, birds, eggs and fish, distinguishing texture and degree of heating."
+      },
+      {
+        "page": 56,
+        "text": "Distinguishes fish and shellfish and turns to bread fermentation, fresh versus stale bread, oats, barley and rice."
+      },
+      {
+        "page": 57,
+        "text": "Compares potatoes, fresh versus mature beans and peas, salads, asparagus, cabbage and several roots by qualities he attributes to them."
+      },
+      {
+        "page": 58,
+        "text": "Continues root vegetables, aromatics and fruits, comparing raw and cooked apples and variations with ripeness."
+      },
+      {
+        "page": 59,
+        "text": "Distinguishes green tea from black bohea and reports sleep and tremor associations for strong coffee; briefly discusses chocolate."
+      },
+      {
+        "page": 60,
+        "text": "Connects mental and bodily states without specifying the mechanism, separating desire and aversion and discussing joy and hope."
+      },
+      {
+        "page": 61,
+        "text": "Describes signs he ascribes to fear, prolonged grief and anger, and discusses company and time in recovering from grief."
+      },
+      {
+        "page": 62,
+        "text": "Concludes anger and weighs hope and fear in the physician’s work; opens sleep as a necessary alternation with waking."
+      },
+      {
+        "page": 63,
+        "text": "Discusses bedtime, meals, exertion and the debated notion that early-night sleep is more refreshing; allows different needs in children."
+      },
+      {
+        "page": 64,
+        "text": "Distinguishes voluntary and vital activity during sleep and proposes nervous fluid as an explanation for dreams near morning."
+      },
+      {
+        "page": 65,
+        "text": "Discusses dreams, disturbed sleep, sleep deprivation and excess sleep; opens intemperance and its period physiological interpretation."
+      },
+      {
+        "page": 66,
+        "text": "Distinguishes episodes of intoxication from habitual drinking without visible drunkenness, then opens the chapter on bodily discharges."
+      }
+    ],
+    "threads": [
+      {
+        "page": 45,
+        "topic": "thomson-1802-meat-fraud",
+        "label": "Blown meat and food fraud in Thomson",
+        "text": "Thomson describes butchers making meat look fuller by introducing air into its tissues and condemns the mixing of damaged provisions with good stock after price-driven hoarding. He treats the problems as matters of market practice and oversight, not just kitchen choice."
+      },
+      {
+        "page": 47,
+        "topic": "thomson-1802-appetite",
+        "label": "Natural, artificial, and habitual appetite",
+        "text": "Thomson separates hunger satisfied by ordinary food from appetite stirred by stimulants and appetite that appears at a customary hour. He connects quick eating and inadequate chewing with misleading sensations of fullness in his period account."
+      },
+      {
+        "page": 59,
+        "topic": "thomson-1802-tea-coffee",
+        "label": "Green tea, bohea, and strong coffee in Thomson",
+        "text": "Thomson records competing views about tea and distinguishes green tea from black bohea. He mentions wakefulness after late or strong tea and describes tremor and wakefulness after strong coffee. He discusses chocolate separately."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-evacuations-hygiene",
+    "title": "Thomson on elimination, hygiene, bathing, and clothing",
+    "first": 67,
+    "last": 82,
+    "book": "thomson-1802",
+    "method": "Reviewed in sequence from the transcription. Summaries describe historical observations and theories, not current care.",
+    "pages": [
+      {
+        "page": 67,
+        "text": "Discusses variation in bowel movements, Locke’s regular morning routine and Thomson’s objection to repeated purgatives as a habitual response."
+      },
+      {
+        "page": 68,
+        "text": "Finishes constipation and loose stools, then rejects predictive judgments based on the appearance of urine alone."
+      },
+      {
+        "page": 69,
+        "text": "Discusses prolonged urine holding and bladder overdistension, then describes invisible perspiration and widely varying estimates of its extent."
+      },
+      {
+        "page": 70,
+        "text": "Lists conditions Thomson thought changed perspiration, including pain, salves, weather and wet clothing."
+      },
+      {
+        "page": 71,
+        "text": "Extends the perspiration theory to damp houses and bedding; explicitly notes William Heberden’s contrary view about damp sheets."
+      },
+      {
+        "page": 72,
+        "text": "Connects temperature to drinking in his period model and distinguishes salivary secretions from nasal mucus; discusses tobacco-related staining and gum irritation."
+      },
+      {
+        "page": 73,
+        "text": "Continues tobacco and snuff effects, including nasal irritation and bleeding, and opens personal cleanliness."
+      },
+      {
+        "page": 74,
+        "text": "Extends hygiene to crowded streets and slaughterhouse nuisances, and returns to washing and bathing."
+      },
+      {
+        "page": 75,
+        "text": "Discusses tepid bathing, the belief that it was weakening, and circumstances Thomson thought required caution."
+      },
+      {
+        "page": 76,
+        "text": "Explains cold immersion through contraction and movement of blood in his period theory."
+      },
+      {
+        "page": 77,
+        "text": "Continues the supposed circulation effects and compares external cold applications with full immersion."
+      },
+      {
+        "page": 78,
+        "text": "Compares shower and immersion, mentions domestic shower equipment, and lists circumstances in which Thomson opposed cold bathing."
+      },
+      {
+        "page": 79,
+        "text": "Concludes the shower and washing discussion and opens the chapter on seasonal dress."
+      },
+      {
+        "page": 80,
+        "text": "Compares linen, silk, cotton and flannel next to the skin, emphasizing how each handles moisture after exertion."
+      },
+      {
+        "page": 81,
+        "text": "Replies to objections about flannel warmth, skin irritation and laundering, then compares stocking materials."
+      },
+      {
+        "page": 82,
+        "text": "Discusses tight bandages, footwear, changing seasonal clothing and head coverings; opens longevity."
+      }
+    ],
+    "threads": [
+      {
+        "page": 68,
+        "topic": "thomson-1802-urine-judgments",
+        "label": "Why Thomson rejected predictions from urine color",
+        "text": "Thomson says the appearance of urine can vary with food, perspiration, and temperature. He accepts it as one clue among others, not a reliable way to predict future disease or health."
+      },
+      {
+        "page": 70,
+        "topic": "thomson-1802-damp-sheets",
+        "label": "The dispute over damp sheets",
+        "text": "Thomson recounts fears about damp bedding, identifies Heberden as the dissenting physician, and admits it was difficult to determine whether the belief was correct. The disagreement appears alongside his broader theory of perspiration."
+      },
+      {
+        "page": 73,
+        "topic": "thomson-1802-public-cleanliness",
+        "label": "Street filth and the duties of magistrates",
+        "text": "Thomson moves beyond private washing to abattoirs in the middle of towns, dung heaps, and animal waste left in the street. He argues that cleanliness is a matter for public authorities, although he explains disease through the period concept of putrid air."
+      },
+      {
+        "page": 80,
+        "topic": "thomson-1802-flannel",
+        "label": "Flannel, linen, cotton and perspiration in Thomson",
+        "text": "Thomson compares what happens to damp shirts after activity and replies to objections that flannel irritates the skin or encourages excessive sweating. His observations about fabrics are interwoven with now-historical theories about perspiration and retained humors."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-longevity-nursery",
+    "title": "Thomson on long life and the early nineteenth-century nursery",
+    "first": 83,
+    "last": 90,
+    "book": "thomson-1802",
+    "method": "Reviewed in sequence from the transcription. Summaries describe historical observations and theories, not current care.",
+    "pages": [
+      {
+        "page": 83,
+        "text": "Treats long life as a question of heredity, early care, air and diet; cautions against overreading exceptional survivors."
+      },
+      {
+        "page": 84,
+        "text": "Compares moderate exercise, sleep and tranquility with advertised secrets of long life; discusses climate."
+      },
+      {
+        "page": 85,
+        "text": "Concludes preliminary matter with moderation, stability of climate, and care without excessive anxiety."
+      },
+      {
+        "page": 86,
+        "text": "Opens the children’s book with contrary examples to simple heredity and his interpretation of British childhood mortality."
+      },
+      {
+        "page": 87,
+        "text": "Rejects tight swaddling, excess layers and overheating; discusses contemporary nursery practices, including wine for babies."
+      },
+      {
+        "page": 88,
+        "text": "Continues clothing and cleanliness; condemns squeezing swollen newborn breasts, then introduces early feeding."
+      },
+      {
+        "page": 89,
+        "text": "Argues against delaying breast milk and criticizes attempts to force early stools with purges or to give wine as a cordial."
+      },
+      {
+        "page": 90,
+        "text": "Continues the historical transition from milk to other food, contrasts different ingredients and criticizes giving children strong liquor."
+      }
+    ],
+    "threads": [
+      {
+        "page": 86,
+        "topic": "thomson-1802-infant-clothing",
+        "label": "Thomson’s case against tight swaddling",
+        "text": "Thomson distinguishes keeping an infant warm from compressing the limbs, chest or belly. He criticizes heavy layers and hot rooms and links clothing practices with an overheated nursery."
+      },
+      {
+        "page": 88,
+        "topic": "thomson-1802-infancy-purging",
+        "label": "Thomson challenges delays, cordials and purges after birth",
+        "text": "Thomson argues against unnecessarily delaying breast milk and against giving a newborn wine or laxatives to accelerate the first bowel movement. The surrounding feeding schedules and foods are part of the historical text, not current infant-feeding guidance."
+      }
+    ]
+  },
+  {
     "id": "thomson-1802-childhood-hygiene-disease",
     "title": "Thomson on feeding, newborn symptoms, and childhood illness",
     "book": "thomson-1802",
@@ -5883,6 +6399,1615 @@
         "topic": "thomson-scirrhus-cancer",
         "label": "Scirrhus, occult cancer, and ulcerated cancer",
         "text": "Thomson distinguishes a firm glandular mass, a growing or painful closed tumor, and a broken ulcerated lesion."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-nerves-colic-dropsy-scurvy",
+    "book": "thomson-1802",
+    "title": "Thomson on nervous disease, lead colic, asthma, dropsy, and scurvy",
+    "first": 238,
+    "last": 270,
+    "method": "Digital pages 238–270 (printed pages 234–266), read in order in the transcription. The author’s observations are separated from historical causal interpretations and treatments.",
+    "pages": [
+      {
+        "page": 238,
+        "text": "Closes cancer with wound care and symptom relief, explicitly distinguishing mitigation of pain from removing the disease."
+      },
+      {
+        "page": 239,
+        "text": "Defines apoplexy as sudden loss of sense and voluntary movement; proposes two forms based on blood or watery fluid."
+      },
+      {
+        "page": 240,
+        "text": "Distinguishes historical treatment and prevention by those forms and separately considers stupor after narcotic exposure."
+      },
+      {
+        "page": 241,
+        "text": "Describes warning sensations, loss of awareness, stiffness or jerking, and subsequent fatigue or sleep in falling sickness."
+      },
+      {
+        "page": 242,
+        "text": "Distinguishes historical management during attacks from efforts to prevent recurrence; acknowledges no universally successful medicine."
+      },
+      {
+        "page": 243,
+        "text": "Finishes the epilepsy account with avoidance of settings where a sudden attack would be dangerous and opens the broadly defined hysteric disease."
+      },
+      {
+        "page": 244,
+        "text": "Describes variable movement, speech, emotional and sensory symptoms and the return of awareness after some episodes."
+      },
+      {
+        "page": 245,
+        "text": "Closes the earlier chapter and introduces hypochondriac disease with digestive complaints, sleeplessness and apprehension."
+      },
+      {
+        "page": 246,
+        "text": "Discusses historical diet, agreeable occupation, travel, and various period medical approaches to hypochondriac disease."
+      },
+      {
+        "page": 247,
+        "text": "Presents nervous disorders as a broad historical category, describing bodily and mood symptoms and conjecturing digestive and hereditary contributions."
+      },
+      {
+        "page": 248,
+        "text": "Continues the discussion of diet and exercise before introducing flatulence as a symptom rather than the primary disorder."
+      },
+      {
+        "page": 249,
+        "text": "Defines hiccup through involuntary movement of the diaphragm and upper breathing pathway, with multiple causes."
+      },
+      {
+        "page": 250,
+        "text": "Finishes hiccup, distinguishes painful stomach cramps, and begins the account of night-mare with apparent pressure and difficulty speaking."
+      },
+      {
+        "page": 251,
+        "text": "Discusses the period explanation of night-mare, compares sleepwalking, and relates fainting to fatigue, loss of blood, emotional distress, or crowded rooms."
+      },
+      {
+        "page": 252,
+        "text": "Discusses low spirits as a symptom of the broader nervous category and warns that habitual heavy drinking can aggravate it."
+      },
+      {
+        "page": 253,
+        "text": "Distinguishes loss of motion from loss of sensation and describes local palsy, hemiplegia and paraplegia."
+      },
+      {
+        "page": 254,
+        "text": "Describes varied historical approaches to palsy and reports that local results with arnica did not match foreign accounts."
+      },
+      {
+        "page": 255,
+        "text": "Closes the discussion of palsy and introduces flatulent colic, associating wandering pain with gas and relief on its passage."
+      },
+      {
+        "page": 256,
+        "text": "Finishes the windy colic account and distinguishes bilious colic by often severe pain with bitter taste and yellow or green vomit."
+      },
+      {
+        "page": 257,
+        "text": "Distinguishes the period label hysteric colic and starts the account of nervous or painters’ colic in lead workers and cider drinkers."
+      },
+      {
+        "page": 258,
+        "text": "Associates Devonshire colic with lead from cider vats and describes severe abdominal pain, constipation, and later limb weakness or paralysis."
+      },
+      {
+        "page": 259,
+        "text": "Closes historical treatments for painters’ colic and opens asthma with nighttime tightness, difficult breathing and wheeze."
+      },
+      {
+        "page": 260,
+        "text": "Reports varying asthma triggers, gives a period theory of altered blood passage through the lungs, and presents Floyer’s historical coffee observation."
+      },
+      {
+        "page": 261,
+        "text": "Distinguishes period remedies for dry and moist asthma and considers conditions that he thought could cause similar attacks."
+      },
+      {
+        "page": 262,
+        "text": "Describes yellow eyes and skin, clay-colored stools, stained urine, and several routes by which bile flow might be obstructed."
+      },
+      {
+        "page": 263,
+        "text": "Separates potentially temporary obstruction from longstanding liver disease and describes uncertain prognosis and recurrence."
+      },
+      {
+        "page": 264,
+        "text": "Classifies dropsy by site, distinguishing pitting swelling under the skin and fluid in the abdomen from gas distention."
+      },
+      {
+        "page": 265,
+        "text": "Reports Milman’s criticism of an earlier dry diet and records his observations in patients whose liquids had been restricted."
+      },
+      {
+        "page": 266,
+        "text": "Continues period suggestions for diet, climate, activity, and attempts to increase urine and sweating."
+      },
+      {
+        "page": 267,
+        "text": "Notes variable response to diuretics and distinguishes the temporary relief of removing accumulated fluid from resolving underlying disease."
+      },
+      {
+        "page": 268,
+        "text": "Distinguishes forms of tympany by the proposed location of gas and whether passing it relieved pain or tension."
+      },
+      {
+        "page": 269,
+        "text": "Distinguishes sea-scurvy from unrelated eruptions and records bleeding gums, skin marks and the absence of fresh provisions on long voyages."
+      },
+      {
+        "page": 270,
+        "text": "Continues the historical scurvy diet with citrus and greens and records additional period ideas for weakness, bleeding gums and skin changes."
+      }
+    ],
+    "threads": [
+      {
+        "page": 239,
+        "topic": "thomson-apoplexy-model",
+        "label": "Sanguineous and serous apoplexy",
+        "text": "Thomson describes sudden unresponsiveness and loss of voluntary movement and distinguishes two historical forms."
+      },
+      {
+        "page": 241,
+        "topic": "thomson-epilepsy-description",
+        "label": "Falling sickness and the features of an attack",
+        "text": "Thomson describes sudden collapse, stiffness or jerking, and sleep or absent recall after the spell."
+      },
+      {
+        "page": 253,
+        "topic": "thomson-palsy-distinction",
+        "label": "Different losses of motion and sensation in palsy",
+        "text": "Thomson observes that motion and sensation can be affected separately and classifies involvement by its location."
+      },
+      {
+        "page": 258,
+        "topic": "thomson-painters-colic-cider",
+        "label": "Painters’ colic and the Devonshire cider vats",
+        "text": "Thomson describes severe abdominal pain and constipation followed in some cases by limb weakness or paralysis."
+      },
+      {
+        "page": 259,
+        "topic": "thomson-asthma-dry-moist",
+        "label": "Nighttime wheeze and dry or moist asthma",
+        "text": "Thomson describes nighttime chest tightness, wheeze and difficult breathing and distinguishes dry from moist presentations."
+      },
+      {
+        "page": 262,
+        "topic": "thomson-jaundice-clay-stools",
+        "label": "Jaundice, yellow eyes, and clay-colored stools",
+        "text": "Thomson records yellow eyes and skin, itching, pale stools, and urine that stains linen."
+      },
+      {
+        "page": 264,
+        "topic": "thomson-dropsy-classification",
+        "label": "Dropsy by site and Milman’s diet controversy",
+        "text": "Thomson describes ankle swelling that leaves a depression and abdominal fluid he distinguishes from gas distention."
+      },
+      {
+        "page": 269,
+        "topic": "thomson-sea-scurvy",
+        "label": "Sea-scurvy, bleeding gums, and long voyages",
+        "text": "Thomson distinguishes true sea-scurvy from unrelated eruptions and describes bleeding gums, weakness and bruise-like skin spots."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-271-289",
+    "book": "thomson-1802",
+    "title": "Gout, rheumatism and bowel disorders",
+    "first": 271,
+    "last": 289,
+    "method": "Sequential source review. The facsimile itself repeats printed page 278 and skips printed page 280.",
+    "pages": [
+      {
+        "page": 271,
+        "text": "Gout: considers inherited tendency alongside diet and sedentary habits; describes indigestion followed by sudden night pain, especially in the great toe."
+      },
+      {
+        "page": 272,
+        "text": "Tracks pain returning after evening remissions, shorter intervals between years, movement between joints and chalk-like deposits."
+      },
+      {
+        "page": 273,
+        "text": "Divides gout into regular, atonic, retrocedent and misplaced forms, categories belonging to the book’s medical system."
+      },
+      {
+        "page": 274,
+        "text": "Illustrates atonic gout and defines retrocedent gout as presumed movement from a joint to an internal organ."
+      },
+      {
+        "page": 275,
+        "text": "Discusses stomach, lung and head symptoms attributed to gout and presents Bath waters as offering limited relief."
+      },
+      {
+        "page": 276,
+        "text": "Distinguishes feverish acute rheumatism from chronic rheumatism and identifies cold and damp as supposed triggers."
+      },
+      {
+        "page": 277,
+        "text": "Records red, swollen joints and shifting pain, compares the pattern with gout and debates contemporary bloodletting."
+      },
+      {
+        "page": 278,
+        "text": "Notes periodic remissions, then characterizes chronic rheumatism as more localized and generally less feverish."
+      },
+      {
+        "page": 279,
+        "text": "Ends chronic rheumatism; introduces cholera morbus as sudden vomiting and purging, with spontaneous and accidental varieties."
+      },
+      {
+        "page": 280,
+        "text": "Attributes cholera morbus to excessive or irritating bile and certain foods, a historical explanation."
+      },
+      {
+        "page": 281,
+        "text": "Ends cholera morbus and defines diarrhoea against a person’s usual frequency and stool consistency."
+      },
+      {
+        "page": 282,
+        "text": "Differentiates stool appearances and presumed causes; mentions bad water when looseness spreads widely."
+      },
+      {
+        "page": 283,
+        "text": "Completes recurring looseness, then describes dysentery on ships and in camps, including straining and often bloody stools."
+      },
+      {
+        "page": 284,
+        "text": "The NLM facsimile duplicates printed page 278 here. Printed page 280 is absent between neighboring printed pages 279 and 281; this position is not additional prose."
+      },
+      {
+        "page": 285,
+        "text": "Continues dysentery, then differentiates longer-running bowel disorders under the names lientery and celiac passion."
+      },
+      {
+        "page": 286,
+        "text": "Distinguishes usual and occasional constipation and contrasts dietary habit with dependence on purges."
+      },
+      {
+        "page": 287,
+        "text": "Divides piles into internal and external, bleeding and blind, and associates them with constipation and pregnancy."
+      },
+      {
+        "page": 288,
+        "text": "Records William Cullen’s opposition to deliberately encouraging supposedly beneficial piles bleeding."
+      },
+      {
+        "page": 289,
+        "text": "Concludes the piles discussion with recurrent episodes and differences between the author and Cullen."
+      }
+    ],
+    "threads": [
+      {
+        "page": 272,
+        "label": "Repeated gout attacks",
+        "text": "Joint attacks intensify at night and are associated with chalky concretions.",
+        "topic": "gout-deposits-thomson-1802"
+      },
+      {
+        "page": 282,
+        "label": "Bad water and diarrhoea",
+        "text": "The author observes looseness affecting many people after bad water.",
+        "topic": "bad-water-diarrhoea-thomson-1802"
+      },
+      {
+        "page": 288,
+        "label": "Cullen on bleeding piles",
+        "text": "Cullen dissents from encouraging bleeding as a salutary discharge.",
+        "topic": "cullen-piles-thomson-1802"
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-290-311",
+    "book": "thomson-1802",
+    "title": "Urinary disorders, menstruation and childbirth",
+    "first": 290,
+    "last": 311,
+    "method": "Editorial reading of the edition’s OCR; digital leaf numbers. These notes distinguish observations from period theories and practices.",
+    "pages": [
+      {
+        "page": 290,
+        "text": "Pairs sweet, abundant urine with marked thirst and wasting; considers several unresolved explanations."
+      },
+      {
+        "page": 291,
+        "text": "Continues the diabetes section and distinguishes involuntary dripping from the large urine output he describes in diabetes."
+      },
+      {
+        "page": 292,
+        "text": "Distinguishes low urine without bladder fullness from painful retention and describes pain and difficult passage."
+      },
+      {
+        "page": 293,
+        "text": "Differentiates passed sand or gravel from retained stone; tracks migrating pain and blood in urine."
+      },
+      {
+        "page": 294,
+        "text": "Describes historical sounding and records Robert Whytt’s suggestions about dissolving stone."
+      },
+      {
+        "page": 295,
+        "text": "Registers doubts about caustic alkalis and describes alternative historical plant preparations."
+      },
+      {
+        "page": 296,
+        "text": "Ends gravel and introduces nosebleed, including the historical idea of some bleeding as beneficial."
+      },
+      {
+        "page": 297,
+        "text": "Considers weakness, pallor and the possibility of nasal bleeding going backwards instead of appearing at the nostrils."
+      },
+      {
+        "page": 298,
+        "text": "Concludes nasal bleeding and describes stomach pain or nausea preceding vomiting of blood, distinct from coughing blood."
+      },
+      {
+        "page": 299,
+        "text": "Distinguishes possible sites of urinary bleeding and names stones and irritating medicinal exposure among possibilities."
+      },
+      {
+        "page": 300,
+        "text": "Concludes urinary bleeding and begins a menstrual model based on supposed accumulation of excess blood."
+      },
+      {
+        "page": 301,
+        "text": "Comments on activity, tight-laced clothes, and bodily changes before menstruation."
+      },
+      {
+        "page": 302,
+        "text": "Interprets suppressed menstruation through historical constitutional categories; treats pregnancy separately."
+      },
+      {
+        "page": 303,
+        "text": "Recognizes missed periods can follow preexisting illness; describes heavier, longer or more frequent bleeding."
+      },
+      {
+        "page": 304,
+        "text": "Continues excessive bleeding, then frames the menopausal transition as cessation of a customary evacuation."
+      },
+      {
+        "page": 305,
+        "text": "Finishes menstrual discussion and defines fluor albus as a discharge with several supposed sources."
+      },
+      {
+        "page": 306,
+        "text": "Warns against equating vaginal discharge with gonorrhoea, but observes appearances may overlap."
+      },
+      {
+        "page": 307,
+        "text": "Treats pregnancy as distinct from disease, discusses nausea and introduces miscarriage and its supposed causes."
+      },
+      {
+        "page": 308,
+        "text": "Describes pain and bleeding preceding loss, then opens the discussion of childbirth."
+      },
+      {
+        "page": 309,
+        "text": "Distinguishes postpartum “flooding” from a persistent fever and painful abdomen after delivery."
+      },
+      {
+        "page": 310,
+        "text": "Discusses lochia, milk-fever, and John Clarke’s account of postpartum breast problems."
+      },
+      {
+        "page": 311,
+        "text": "Discusses sore nipples, refers to a separate account of puerperal fever, and turns to infertility."
+      }
+    ],
+    "threads": [
+      {
+        "page": 290,
+        "label": "Sweet urine, thirst and wasting",
+        "text": "Diabetes is sorted by a cluster of observed signs even while the disease mechanism remains unsettled.",
+        "topic": "sweet-urine-diabetes-thomson-1802"
+      },
+      {
+        "page": 309,
+        "label": "Different problems after delivery",
+        "text": "Flooding and fever with abdominal tenderness have separate descriptions.",
+        "topic": "postpartum-flooding-thomson-1802"
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-312-333",
+    "book": "thomson-1802",
+    "title": "The senses, skin, inflammation and wounds",
+    "first": 312,
+    "last": 333,
+    "method": "Editorial reading of the edition’s OCR; digital leaf numbers. These notes distinguish observations from period theories and practices.",
+    "pages": [
+      {
+        "page": 312,
+        "text": "Finishes period explanations for infertility, then introduces sight and occupational eye irritation."
+      },
+      {
+        "page": 313,
+        "text": "Contrasts amaurosis, sometimes with normal outward appearance, with visible lens opacity."
+      },
+      {
+        "page": 314,
+        "text": "Discusses watering eyes and tear drainage, squinting and opposite optical lenses for near and older-age vision."
+      },
+      {
+        "page": 315,
+        "text": "Associates loss of hearing with illness, noise, age and wax, and mentions Ashley Cooper’s historical operation."
+      },
+      {
+        "page": 316,
+        "text": "Rejects a universal remedy for hearing loss, then describes nasal lining and taste papillae."
+      },
+      {
+        "page": 317,
+        "text": "Notes that a cold blunts smell and taste; then begins the anatomy of skin."
+      },
+      {
+        "page": 318,
+        "text": "Distinguishes skin layers, describes finger papillae and gives a period explanation for skin color."
+      },
+      {
+        "page": 319,
+        "text": "Reports why touch can be blunted, then notes contagion and tiny organisms in “the itch.”"
+      },
+      {
+        "page": 320,
+        "text": "Continues the itch and distinguishes it from other rashes, especially in children."
+      },
+      {
+        "page": 321,
+        "text": "Starts the surgery section with historical bloodletting and its rationale."
+      },
+      {
+        "page": 322,
+        "text": "Distinguishes some localized bloodletting instruments and notes persistent bleeding after leeches."
+      },
+      {
+        "page": 323,
+        "text": "Discusses historical cupping and the dressings used around it."
+      },
+      {
+        "page": 324,
+        "text": "Contrasts dry and scarified cupping, then introduces deliberately maintained draining sores called issues."
+      },
+      {
+        "page": 325,
+        "text": "Explains historical issues and classifies inflammatory outcomes as resolution, suppuration or gangrene."
+      },
+      {
+        "page": 326,
+        "text": "Uses throbbing, softening and fluctuation to distinguish developing abscess from subsiding inflammation."
+      },
+      {
+        "page": 327,
+        "text": "Closes abscess and gangrene; argues that protection and cleanliness aid the body’s own healing of wounds."
+      },
+      {
+        "page": 328,
+        "text": "Discusses wound debris, bleeding, and when a case required a professional."
+      },
+      {
+        "page": 329,
+        "text": "Distinguishes shallow and deep wounds, noting the danger of serious blood loss."
+      },
+      {
+        "page": 330,
+        "text": "Describes burns in terms of pain, blistering and historical dressing choices."
+      },
+      {
+        "page": 331,
+        "text": "Continues severe burns and tissue death, then remarks on gunpowder particles leaving dark marks."
+      },
+      {
+        "page": 332,
+        "text": "Distinguishes bruises from ulcers and details ulcer edges and different kinds of discharge."
+      },
+      {
+        "page": 333,
+        "text": "Continues leg ulcers and defines complete versus partial dislocation."
+      }
+    ],
+    "threads": [
+      {
+        "page": 313,
+        "label": "Amaurosis and cataract",
+        "text": "A quiet-looking eye can have serious loss of sight without the opacity described in cataract.",
+        "topic": "amaurosis-cataract-thomson-1802"
+      },
+      {
+        "page": 319,
+        "label": "The itch",
+        "text": "Contagion and organisms under the skin coexist with an obsolete explanation for spontaneous origins.",
+        "topic": "scabies-itch-thomson-1802"
+      },
+      {
+        "page": 327,
+        "label": "Wounds and natural healing",
+        "text": "Thomson emphasizes cleanliness and protection over supposedly active ingredients.",
+        "topic": "wound-cleanliness-thomson-1802"
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-334-360",
+    "book": "thomson-1802",
+    "title": "Injuries, rescue, cosmetics and military health",
+    "first": 334,
+    "last": 360,
+    "method": "Editorial reading of the edition’s OCR; digital leaf numbers. These notes distinguish observations from period theories and practices.",
+    "pages": [
+      {
+        "page": 334,
+        "text": "Discusses joint restraints and a dislocated jaw’s recognizable inability to close."
+      },
+      {
+        "page": 335,
+        "text": "Contrasts historical accounts of jaw, neck and rib displacement and criticizes hazardous lay practices."
+      },
+      {
+        "page": 336,
+        "text": "Describes visible changes in shoulder and elbow position after dislocation."
+      },
+      {
+        "page": 337,
+        "text": "Discusses elbow, wrist and thigh injuries and emphasizes judgment rather than force."
+      },
+      {
+        "page": 338,
+        "text": "Begins fractures and criticizes keeping a fractured limb under sustained stretch for weeks."
+      },
+      {
+        "page": 339,
+        "text": "Describes alignment and support in fractures and compares them with often neglected strains."
+      },
+      {
+        "page": 340,
+        "text": "Lists hernia locations and recognizes bowel obstruction and impaired circulation as serious risks even in small cases."
+      },
+      {
+        "page": 341,
+        "text": "Concludes hernia, then opens the chapter on casualties and apparently lifeless patients."
+      },
+      {
+        "page": 342,
+        "text": "Argues that rescue depends on distinguishing what caused apparent death, including foul air or swallowed obstruction."
+      },
+      {
+        "page": 343,
+        "text": "Distinguishes food blocking the throat from a swallowed sharp object; describes period instruments."
+      },
+      {
+        "page": 344,
+        "text": "Continues historical and improvised efforts to dislodge obstructions in the gullet."
+      },
+      {
+        "page": 345,
+        "text": "Recognizes damage from repeated efforts, and distinguishes blockage of the gullet from blockage of the windpipe."
+      },
+      {
+        "page": 346,
+        "text": "Records the society’s drowning response, including an early attempt to imitate breathing by inflating lungs."
+      },
+      {
+        "page": 347,
+        "text": "Concludes the Society’s approach and introduces “noxious vapours,” linking enclosed fuel combustion to deaths."
+      },
+      {
+        "page": 348,
+        "text": "Identifies brewing cellars and disused wells as hazardous; air tests and rescue practices described here are historical."
+      },
+      {
+        "page": 349,
+        "text": "Discusses cold-related numbness and tissue injury, then introduces collapse during extreme heat."
+      },
+      {
+        "page": 350,
+        "text": "Concludes heat collapse and opens a chapter distinguishing historical types and causes of fainting."
+      },
+      {
+        "page": 351,
+        "text": "Associates fainting with bleeding, aggressive purges or vomiting, and food-related illness."
+      },
+      {
+        "page": 352,
+        "text": "Groups episodes during fever and after childbirth, draws attention to postpartum bleeding, and begins intoxication."
+      },
+      {
+        "page": 353,
+        "text": "Compares severe alcohol intoxication with opium in blunting awareness; notes danger from falls and breathing impairment."
+      },
+      {
+        "page": 354,
+        "text": "Lists illnesses the author formerly attributed to getting wet, then opens cosmetics with a warning about lead pigments."
+      },
+      {
+        "page": 355,
+        "text": "Continues the cosmetics warning, then connects teeth with chewing and criticizes injury to gums from tooth-picking."
+      },
+      {
+        "page": 356,
+        "text": "Warns about abrasive or corrosive tooth powders, connects dental decay with foul breath, and distinguishes pimples and warts."
+      },
+      {
+        "page": 357,
+        "text": "Attributes corns to pressure and tight shoes; introduces Sir John Pringle’s view of enforceable military health measures."
+      },
+      {
+        "page": 358,
+        "text": "Describes food-quality checks, small soldiers’ messes, camp gardens and soups with grains or vegetables."
+      },
+      {
+        "page": 359,
+        "text": "Discusses scurvy linked to scarcity of fresh provisions, dietary responses to bloody flux, and period ration customs."
+      },
+      {
+        "page": 360,
+        "text": "Compares durability of hard biscuits with bread, disputes spirits as a routine ration and critiques restrictive military clothing."
+      }
+    ],
+    "threads": [
+      {
+        "page": 340,
+        "label": "Hernias and obstruction",
+        "text": "The account distinguishes visible size from the danger of an obstructed or strangulated bowel.",
+        "topic": "hernia-obstruction-thomson-1802"
+      },
+      {
+        "page": 346,
+        "label": "Respiration and lifesaving societies",
+        "text": "A period rescue account describes attempts to imitate breathing.",
+        "topic": "drowning-resuscitation-thomson-1802"
+      },
+      {
+        "page": 354,
+        "label": "Lead pigments",
+        "text": "Thomson singles out lead-containing products while explaining their effects in period terms.",
+        "topic": "lead-face-paint-thomson-1802"
+      },
+      {
+        "page": 357,
+        "label": "Military health as organization",
+        "text": "Pringle’s argument links health to duties and regulations instead of medicines alone.",
+        "topic": "military-messes-thomson-1802"
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-ship-spas-empirics",
+    "title": "Thomson on naval health, mineral springs, and quack remedies",
+    "book": "thomson-1802",
+    "first": 361,
+    "last": 380,
+    "method": "Read in digital-leaf order from the source transcription. Historical reasoning and use are described without reproducing procedures or doses.",
+    "pages": [
+      {
+        "page": 361,
+        "text": "Monro weighs cheap wool clothing against sickness and recruiting costs; compares army cleanliness with shipboard hygiene and warns that acid can corrode copper cook vessels."
+      },
+      {
+        "page": 362,
+        "text": "Covers air circulation below decks, ventilation sails, salted versus fresh provisions, and early beliefs about citrus and scurvy."
+      },
+      {
+        "page": 363,
+        "text": "Compares shipboard water sources, visibly muddy water and cleanliness of casks; distinguishes routine from exceptional spirits rations."
+      },
+      {
+        "page": 364,
+        "text": "Closes shipboard precautions with dry clothes, citrus punch and Bligh’s wet-clothing anecdote; opens the cold-bathing chapter."
+      },
+      {
+        "page": 365,
+        "text": "Explains cold immersion through a period theory of circulation and reaction, and compares salt water with inland waters."
+      },
+      {
+        "page": 366,
+        "text": "Discusses seasonal sea temperatures and warns against using sudden cold immersion to harden newborns."
+      },
+      {
+        "page": 367,
+        "text": "Distinguishes historical bath temperatures and adverse reactions, then introduces different classes of mineral water."
+      },
+      {
+        "page": 368,
+        "text": "Describes Malvern’s Holy Well, its reported effects and side effects, and the beginning of Bristol Hot Well’s shipping reputation."
+      },
+      {
+        "page": 369,
+        "text": "Continues Bristol, noting controversy about consumption; describes tepid Matlock springs at intermediate elevations and introduces Buxton."
+      },
+      {
+        "page": 370,
+        "text": "Distinguishes internal and external Buxton uses; introduces the King’s, Cross and Hot Baths and a trace of iron in Bath water."
+      },
+      {
+        "page": 371,
+        "text": "Discusses Bath reactions and observes ordinary water at the same temperature seemed comparable when used externally; introduces Tunbridge’s iron springs."
+      },
+      {
+        "page": 372,
+        "text": "Continues Tunbridge, including nausea and iron-darkened stools, and the period distinction between a tonic effect and tolerability."
+      },
+      {
+        "page": 373,
+        "text": "Completes Tunbridge, then describes Cheltenham as saline and iron-bearing with traces of sulfur; discusses its purgative reputation."
+      },
+      {
+        "page": 374,
+        "text": "Compares two Scarborough springs and starts Hartfell, where bowel effects were inconsistent."
+      },
+      {
+        "page": 375,
+        "text": "Completes Hartfell and compares Harrogate’s chalybeate and sulfur springs, distinguishing bathing springs from the one used for drinking."
+      },
+      {
+        "page": 376,
+        "text": "Completes Harrogate and compares Moffat sulfur water with nearby Hartfell iron water; includes a striking anecdote rather than reliable safety evidence."
+      },
+      {
+        "page": 377,
+        "text": "Treats seawater as a concentrated saline mixture, discusses salinity, and describes historical drinking practices without evidence of modern safety."
+      },
+      {
+        "page": 378,
+        "text": "Attacks patent remedies sold with repeated advertisements and paid endorsements."
+      },
+      {
+        "page": 379,
+        "text": "Distinguishes one apparent recovery from the health of all buyers and discusses how privacy and low price were used to attract them."
+      },
+      {
+        "page": 380,
+        "text": "Rejects diagnosis from inspecting urine alone, charms and animal magnetism; closes with Armstrong’s verse."
+      }
+    ],
+    "threads": [
+      {
+        "page": 361,
+        "topic": "thomson-monro-wool",
+        "label": "Donald Monro’s half-crown clothing argument",
+        "text": "Monro’s recommendation that soldiers be supplied with wool clothing combined humane reasoning with comparison of clothing costs against medicine and recruiting."
+      },
+      {
+        "page": 361,
+        "topic": "thomson-verdigris-coppers",
+        "label": "Verdigris in shipboard cook vessels",
+        "text": "Thomson warns that acid or food liable to turn sour could produce green corrosion in copper cookware and identifies this as a poisoning hazard."
+      },
+      {
+        "page": 371,
+        "topic": "thomson-bath-temperature-comparison",
+        "label": "What was special about Bath water?",
+        "text": "In the account of Bath waters, Thomson reports that external effects seemed no different from ordinary water at the same temperature, even as he lists historical beliefs about the spring's effects."
+      },
+      {
+        "page": 378,
+        "topic": "thomson-nostrum-advertisements",
+        "label": "Why Thomson distrusted advertised cures",
+        "text": "Thomson distinguishes a selected apparent success from evidence about all buyers and describes repeated advertisements, endorsements, privacy and cheapness as selling tools."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-appendix-aloes-nitre",
+    "title": "Thomson’s materia medica: aloes through nitre",
+    "book": "thomson-1802",
+    "first": 381,
+    "last": 413,
+    "method": "Sequential source review. The appendix title’s blank reverse was verified against the scan.",
+    "pages": [
+      {
+        "page": 381,
+        "text": "Appendix title enumerates a materia medica, compounds, acids and salts, medicine chest, weights and measures, and glossary."
+      },
+      {
+        "page": 382,
+        "text": "Unprinted reverse of the appendix title leaf; the appendix body starts on the next leaf."
+      },
+      {
+        "page": 383,
+        "text": "Opens the alphabetical appendix with Socotorine aloes, origin of the name, trade packaging, and gum versus resin."
+      },
+      {
+        "page": 384,
+        "text": "Contrasts Socotorine and hepatic aloes and describes irritation in sensitive groups."
+      },
+      {
+        "page": 385,
+        "text": "Distinguishes alum, gum ammoniac of uncertain botanical origin, and the reputation of Angustura bark."
+      },
+      {
+        "page": 386,
+        "text": "Discusses gum arabic for mixing oil with water; Cullen disputes action beyond the gut. Introduces pungent asafoetida."
+      },
+      {
+        "page": 387,
+        "text": "Covers lemon-scented balm, pale and red Peruvian bark, and common broom tops."
+      },
+      {
+        "page": 388,
+        "text": "Distinguishes broom ash from the plant itself; covers bitter buckbean, burdock roots and camphor."
+      },
+      {
+        "page": 389,
+        "text": "Completes camphor and covers aromatic cardamom and caraway, castor oil and catechu under an uncertain identification."
+      },
+      {
+        "page": 390,
+        "text": "Compares centaury with gentian; quotes Cullen on chamomile for intermittent fever and troublesome laxative effects."
+      },
+      {
+        "page": 391,
+        "text": "Completes chamomile, describes cinnamon inner bark, states disagreement on coltsfoot, and introduces Colombo root under uncertain identity."
+      },
+      {
+        "page": 392,
+        "text": "Completes Colombo; rejects contrayerva as an antidote; discusses irritating cowhage hairs and introduces dandelion."
+      },
+      {
+        "page": 393,
+        "text": "Completes dandelion; contrasts dried elecampane with fresh and slimy inner elm bark with the brittle outer bark."
+      },
+      {
+        "page": 394,
+        "text": "Questions whether elm alone explained outcomes when other remedies were used. Describes the royal purchase of a male fern remedy and doubts about which ingredient mattered; introduces foxglove."
+      },
+      {
+        "page": 395,
+        "text": "Notes that digitalis was dangerous in unskilled hands and its diuretic effects once overlooked; quotes Cullen on fumitory and begins garlic."
+      },
+      {
+        "page": 396,
+        "text": "Notes garlic’s irritation and excessive-use effects; discusses gentian’s intensity and origins."
+      },
+      {
+        "page": 397,
+        "text": "Completes gentian, distinguishes ginger’s persistent pungency from its fragrance, and introduces skeptical ground-ivy coverage."
+      },
+      {
+        "page": 398,
+        "text": "Quotes Cullen’s lack of evidence for ground ivy; discusses guaiac parts and introduces black hellebore as Christmas flower."
+      },
+      {
+        "page": 399,
+        "text": "Describes ancient black-bile reasoning for black hellebore and its decline; begins poison hemlock and reported experiments."
+      },
+      {
+        "page": 400,
+        "text": "Notes lack of direct confirmation for foreign hemlock cancer reports; compares ways of obtaining honey and begins horehound."
+      },
+      {
+        "page": 401,
+        "text": "Questions the reputation of horehound; notes horse-chestnut starch and cleaning uses and introduces horseradish."
+      },
+      {
+        "page": 402,
+        "text": "Discusses the loss of horseradish pungency when dried and quotes Cullen on its strong irritation and other effects."
+      },
+      {
+        "page": 403,
+        "text": "Completes horseradish; contrasts botanical and biblical hyssop and introduces jalap as a resinous purge."
+      },
+      {
+        "page": 404,
+        "text": "Continues jalap, including disagreement over its use in children; compares historical varieties of ipecacuanha and why practitioners used it."
+      },
+      {
+        "page": 405,
+        "text": "Finishes ipecacuanha, separates sweet juniper pulp from bitter seeds and oily portions, and introduces kino."
+      },
+      {
+        "page": 406,
+        "text": "Compares kino and catechu; discusses lavender oil and liquorice cultivation and sweetness."
+      },
+      {
+        "page": 407,
+        "text": "Notes liquorice for masking tastes, maidenhair syrup and manna from ash-like trees; begins wild marjoram."
+      },
+      {
+        "page": 408,
+        "text": "Compares the marjorams; discusses mucilaginous marsh mallow and identifies mezereon as corrosive and poisonous."
+      },
+      {
+        "page": 409,
+        "text": "Continues historical mezereon claims; discusses garden mugwort and animal-derived musk."
+      },
+      {
+        "page": 410,
+        "text": "Completes musk; contrasts black and white mustard in separate colleges and argues for oil rather than volatile alkali as the source of pungency."
+      },
+      {
+        "page": 411,
+        "text": "Covers stinging nettle and begins deadly nightshade, emphasizing poisoning and contradictory reports of medicinal value."
+      },
+      {
+        "page": 412,
+        "text": "Continues variable belladonna response and cautions that excessive nutmeg could cause dangerous sedation."
+      },
+      {
+        "page": 413,
+        "text": "Discusses nitre’s historical chemistry and purported cooling properties; introduces astringent oak bark."
+      }
+    ],
+    "threads": [
+      {
+        "page": 394,
+        "topic": "thomson-male-fern-uncertainty",
+        "label": "The purchased male fern secret and its unanswered question",
+        "text": "Thomson says the French king bought and published a widow’s tapeworm remedy, then asks whether reported results came from the fern or another ingredient."
+      },
+      {
+        "page": 411,
+        "topic": "thomson-belladonna-conflicting-evidence",
+        "label": "Deadly nightshade: contradictory case reports",
+        "text": "Thomson identifies belladonna as a powerful poison and juxtaposes improvement in selected cases with many failures and unpredictable effects."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-appendix-oak-root-collection",
+    "title": "Thomson’s materia medica: oak through root collection",
+    "book": "thomson-1802",
+    "first": 414,
+    "last": 450,
+    "method": "Read in digital-leaf order from the source transcription. Historical reasoning and use are described without reproducing procedures or doses.",
+    "pages": [
+      {
+        "page": 414,
+        "text": "Describes insect-induced oak galls and recounts mixed results comparing them with Peruvian bark; introduces opium."
+      },
+      {
+        "page": 415,
+        "text": "Contrasts temporary relief from opium with varied responses and possible worsening; describes historical clinical uses."
+      },
+      {
+        "page": 416,
+        "text": "Concludes opium poisoning concerns; contrasts pennyroyal and peppermint opinions; begins plantain."
+      },
+      {
+        "page": 417,
+        "text": "Completes plantain and distinguishes the white poppy seed from the potent capsule."
+      },
+      {
+        "page": 418,
+        "text": "Credits Quassi and Rolander in the account of Surinam quassia; considers bitterness distinct from supposed antiseptic effect; introduces rhubarb."
+      },
+      {
+        "page": 419,
+        "text": "Continues rhubarb and discusses uncertainty over rose naming and reports about the fragrance and yield of rose oil."
+      },
+      {
+        "page": 420,
+        "text": "Questions whether dietary changes and outdoor exercise explain results credited to red rose conserve; records rosemary in Hungary water."
+      },
+      {
+        "page": 421,
+        "text": "Rejects an ancient antidote reputation for rue; discusses conflicting accounts of sage and begins St. John’s wort."
+      },
+      {
+        "page": 422,
+        "text": "Notes St. John’s wort lost its place in an Edinburgh pharmacopoeia; explains trade in saltwort soda and notes gallstones remained despite prolonged soap use."
+      },
+      {
+        "page": 423,
+        "text": "Closes soap, then contrasts sarsaparilla’s reputation and divergent European experience, denying that it alone could be relied on."
+      },
+      {
+        "page": 424,
+        "text": "Describes sassafras’s waning reputation and presents the strongly irritating savin, reporting Cullen’s disappointment and caution."
+      },
+      {
+        "page": 425,
+        "text": "Finishes savin and surveys burnet saxifrage and pungent scurvy-grass, with its activity said to fade on drying."
+      },
+      {
+        "page": 426,
+        "text": "Completes scurvy-grass; attributes knowledge of seneka to Indigenous people and notes that reported trials also used bleeding; begins senna."
+      },
+      {
+        "page": 427,
+        "text": "Continues senna trade and Cullen’s criticism of habitual prescribing; introduces simaruba’s dysentery reputation."
+      },
+      {
+        "page": 428,
+        "text": "Quotes Cullen’s failure to confirm simaruba results; distinguishes dark sloe concentrate from Egyptian acacia and notes fruit/dye uses."
+      },
+      {
+        "page": 429,
+        "text": "Distinguishes Virginia snakeroot from seneka and rejects the analogy between fever and venom; discusses two sorrels and an ink-stain salt trade."
+      },
+      {
+        "page": 430,
+        "text": "Covers southernwood’s declining use and spearmint’s differing flavor and reported effects as compared with peppermint."
+      },
+      {
+        "page": 431,
+        "text": "Relates simple milk/curd observations about mint; describes animal spermaceti’s physical properties and begins toxic squill."
+      },
+      {
+        "page": 432,
+        "text": "Describes squill’s reported toxic effects and variability, then introduces tart tamarind fruit."
+      },
+      {
+        "page": 433,
+        "text": "Finishes tamarind, discusses tansy’s older uses, and contrasts enthusiastic and restrained views of tar water."
+      },
+      {
+        "page": 434,
+        "text": "Finishes tar anecdotes, explains cream of tartar’s wine-cask origin, and introduces garden thyme."
+      },
+      {
+        "page": 435,
+        "text": "Opens Cullen’s account of tobacco toxicity, tolerance, and why the power of habit had limits."
+      },
+      {
+        "page": 436,
+        "text": "Records appetite loss and dizziness with snuff, and a case that compared symptoms when snuff stopped and resumed."
+      },
+      {
+        "page": 437,
+        "text": "Continues the case and contrasts snuff with smoking, including saliva and digestive complaints."
+      },
+      {
+        "page": 438,
+        "text": "Rejects tobacco as a specific plague antidote, compares smoking and chewing, and considers how repeated aversive use becomes habitual."
+      },
+      {
+        "page": 439,
+        "text": "Discusses adverse effects in historical medical uses of tobacco and Cullen’s limited success treating dropsy."
+      },
+      {
+        "page": 440,
+        "text": "Concludes tobacco with poisoning from absorption through skin and discusses astringent tormentil root."
+      },
+      {
+        "page": 441,
+        "text": "Compares Chian, Venetian, Strasbourg and common turpentines, distinguishing resinous juices and distilled oil."
+      },
+      {
+        "page": 442,
+        "text": "Separates gravel from formed stones in the turpentine discussion; notes contradictory reported experience with valerian."
+      },
+      {
+        "page": 443,
+        "text": "Completes valerian and discusses grape leaves, verjuice, raisins and currants, and four kinds of wine used in pharmacy."
+      },
+      {
+        "page": 444,
+        "text": "Describes wine fermentation, period theories of digestive effects, and historical uses of various wines."
+      },
+      {
+        "page": 445,
+        "text": "Finishes wine and vinegar, and begins the intensely irritating arum or wake-robin; footnote describes cypress powder."
+      },
+      {
+        "page": 446,
+        "text": "Completes arum; surveys watercress and garden cress; opens toxic wolfsbane and contrasts root and dried plant."
+      },
+      {
+        "page": 447,
+        "text": "Continues wolfsbane poisoning and historical reports, then introduces wormseed from santonicum."
+      },
+      {
+        "page": 448,
+        "text": "Compares historical experiments on wormseed with other bitters; discusses wormwood’s various parts and reported unwanted effects."
+      },
+      {
+        "page": 449,
+        "text": "Continues debate about wormwood and purl, then discusses yarrow’s historical reputation and uses in beer."
+      },
+      {
+        "page": 450,
+        "text": "Opens rules for collecting simples, comparing root life cycles and seasonal changes and noting exceptions to general rules."
+      }
+    ],
+    "threads": [
+      {
+        "page": 414,
+        "topic": "thomson-oak-galls",
+        "label": "Oak galls, insects and a comparison with Peruvian bark",
+        "text": "Thomson connects galls with insects and reports that some intermittent fever cases did not respond to galls but later responded to Peruvian bark, a revealing failure alongside reported successes."
+      },
+      {
+        "page": 418,
+        "topic": "thomson-quassi-rolander",
+        "label": "Quassi, Rolander and the European trade in quassia",
+        "text": "Thomson credits Quassi in Surinam for the fever remedy’s reputation and records that Daniel Rolander brought specimens to Stockholm in 1756. He separates bitterness from claims about slowing putrefaction."
+      },
+      {
+        "page": 422,
+        "topic": "thomson-soap-gallstones",
+        "label": "Gallstones found after months of soap treatment",
+        "text": "Thomson says soap fell from favor for jaundice after gallstones were found after death in patients who had taken it for long periods, evidence against the idea that it dissolved them."
+      },
+      {
+        "page": 426,
+        "topic": "thomson-seneka-confounding",
+        "label": "Seneka: Indigenous origin and competing explanations",
+        "text": "Thomson attributes knowledge of seneka to Indigenous people in his account of John Tennent. He notes that patients in some historical pleurisy cases also underwent bleeding, complicating attribution of outcomes."
+      },
+      {
+        "page": 427,
+        "topic": "thomson-simaruba-cullen-disagreement",
+        "label": "Simaruba’s reputation and Cullen’s contrary experience",
+        "text": "The appendix contrasts historical reports from France with Cullen’s statement that he had not confirmed simaruba’s specific value for dysentery."
+      },
+      {
+        "page": 435,
+        "topic": "thomson-cullen-tobacco-habit",
+        "label": "Cullen on tobacco habit, poisoning, and contrary observations",
+        "text": "Thomson quotes Cullen distinguishing tolerance from safety, following digestive complaints that stopped and resumed with snuff, and rejecting any evidence of tobacco as a specific antidote to plague."
+      },
+      {
+        "page": 450,
+        "topic": "thomson-roots-seasonal-exceptions",
+        "label": "When collectors disagreed with their own seasonal rules",
+        "text": "Thomson separates annual, biennial and perennial roots, compares the strength and storage of spring roots, and uses arum and angelica to show why his rules have exceptions."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-appendix-preparations",
+    "book": "thomson-1802",
+    "title": "Thomson on collecting plants and preparing medicines",
+    "first": 451,
+    "last": 491,
+    "method": "Reviewed the existing searchable digital transcription in page order. Printed references in the index are not digital leaf numbers. Illegible or OCR-empty positions are explicitly identified rather than counted as read.",
+    "pages": [
+      {
+        "page": 451,
+        "text": "Explains why leaf harvest cannot follow one rule: young mallow is more mucilaginous. Separates direct sun exposure from warmth for drying and opens flower collection."
+      },
+      {
+        "page": 452,
+        "text": "Compares plant parts in chamomile, rosemary, saffron and other flowers. Discusses ripe seeds, unripe sloes, oilseed rancidity and the competing seasons for bark harvest."
+      },
+      {
+        "page": 453,
+        "text": "Defines compounded balsams separately from natural balsams and describes preparations sold under the names Bate and Locatelli."
+      },
+      {
+        "page": 454,
+        "text": "Gives several names for vulnerary balsam and cautions against exaggerated praise; distinguishes the firm, single-dose bolus from an electuary."
+      },
+      {
+        "page": 455,
+        "text": "Continues boluses by intended effects and opens cataplasms under the historical purposes of dispersing a swelling or encouraging suppuration."
+      },
+      {
+        "page": 456,
+        "text": "Compares a complex cataplasm with a simpler poultice and describes stimulating sinapisms, noting unwanted irritation and blisters. Introduces clysters."
+      },
+      {
+        "page": 457,
+        "text": "Offers historical categories of clysters by intended effect, including emollient, laxative, carminative, and starch-based preparations."
+      },
+      {
+        "page": 458,
+        "text": "Defines collyria as eye-waters and compares period preparations associated with alum, white vitriol, lead and Goulard."
+      },
+      {
+        "page": 459,
+        "text": "Distinguishes sugar-based conserves from decoctions and explains why boiling was considered unsuitable for volatile constituents; begins marshmallow decoction."
+      },
+      {
+        "page": 460,
+        "text": "Continues marshmallow and compares common decoction, pearl barley-water as a diluent, and Peruvian-bark preparations."
+      },
+      {
+        "page": 461,
+        "text": "Continues the decoctions under logwood, sarsaparilla, Seneka and the white decoction, then introduces burdock."
+      },
+      {
+        "page": 462,
+        "text": "Finishes burdock and mezereon. Describes a draught as for immediate action and distinguishes it from a larger batch kept for recurring use."
+      },
+      {
+        "page": 463,
+        "text": "Defines the semi-solid electuary and explains why fruit pulp was prone to ferment and some astringent preparations were not kept long; gives senna and bark examples."
+      },
+      {
+        "page": 464,
+        "text": "Finishes several electuaries and defines emulsions as milky mixtures that carry oily or resinous substances in water."
+      },
+      {
+        "page": 465,
+        "text": "Explains the bridging role of mucilage in dispersing oils or resins, describes almond and gum emulsions, and opens fomentations."
+      },
+      {
+        "page": 466,
+        "text": "Distinguishes historical soothing and strengthening purposes of fomentation and introduces gargles as local measures for the mouth and throat."
+      },
+      {
+        "page": 467,
+        "text": "Compares categories of gargles and reports Pringle’s objection that acid gargles could worsen the thick secretions in inflammatory quinsy. Introduces infusions."
+      },
+      {
+        "page": 468,
+        "text": "Discusses hot versus cold extraction, distinctions between salts and gums on cooling, and the author’s preference for dried rather than fresh material in infusions."
+      },
+      {
+        "page": 469,
+        "text": "Describes linseed, rose and Spanish infusions in the historical system; defines a julep as a palatable vehicle or auxiliary."
+      },
+      {
+        "page": 470,
+        "text": "Continues juleps by their intended roles and discusses the effervescence of a saline example without treating all juleps as the same preparation."
+      },
+      {
+        "page": 471,
+        "text": "Distinguishes a mixture from a julep because it can hold material that does not dissolve. Starts ointments, liniments and cerates and emphasizes their physical covering role."
+      },
+      {
+        "page": 472,
+        "text": "Lists basilicon, calamine or Turner’s cerate, and other topical preparations, including historical eye and blister dressings."
+      },
+      {
+        "page": 473,
+        "text": "Explains why mercury ointment was intended to deliver mercury through the skin; also contrasts several other ointments and liniments and names Pringle."
+      },
+      {
+        "page": 474,
+        "text": "Completes the liniment section and opens pills; names fetid and mercurial examples illustrating differences in intended use."
+      },
+      {
+        "page": 475,
+        "text": "Continues pills named for Plummer or their intended historical effects, including purgative and jaundice preparations."
+      },
+      {
+        "page": 476,
+        "text": "Finishes pills with squill and strengthening examples; opens the plaster category and acknowledges a hazard in preparation."
+      },
+      {
+        "page": 477,
+        "text": "Distinguishes common, adhesive and blistering plasters by purpose and consistency."
+      },
+      {
+        "page": 478,
+        "text": "Continues gum, mercurial, laudanum and anti-hysteric plasters; demonstrates the broad range of aims attached to this form."
+      },
+      {
+        "page": 479,
+        "text": "Explains why only substances that could be dried and ground were suitable as powders, and gives historical astringent and carminative examples."
+      },
+      {
+        "page": 480,
+        "text": "Lists differently named powders including chalk, aromatic, sudorific and worm powders, documenting a period taxonomy."
+      },
+      {
+        "page": 481,
+        "text": "Presents syrups as chiefly carriers rather than the central remedies they were once considered; then explains spirit as a tincture solvent."
+      },
+      {
+        "page": 482,
+        "text": "Explains why water or diluted spirit might be selected for some constituents, then lists aromatic and other tinctures."
+      },
+      {
+        "page": 483,
+        "text": "Continues tinctures of guaiacum, hellebore and rhubarb, noting color and named historic roles."
+      },
+      {
+        "page": 484,
+        "text": "Names paregoric as a camphorated tincture of opium, and records other period products including Sacred Elixir."
+      },
+      {
+        "page": 485,
+        "text": "Discusses the contemporary theory of vinegar as second fermentation and its historical role before introducing vinegar of litharge."
+      },
+      {
+        "page": 486,
+        "text": "Discusses Goulard’s related preparation and uses of rose and squill vinegars; opens lime-water with a note about limits of extraction."
+      },
+      {
+        "page": 487,
+        "text": "Continues lime-water and describes compound lime-water and styptic water. Qualifies the historical enthusiasm for one of the preparations."
+      },
+      {
+        "page": 488,
+        "text": "Discusses distilled cinnamon, herbal and rose waters; warns about substitution for cinnamon and distinguishes aroma from other claimed uses."
+      },
+      {
+        "page": 489,
+        "text": "Contrasts plain and spirituous distilled waters and opens medicated wheys, including mustard whey."
+      },
+      {
+        "page": 490,
+        "text": "Continues whey under mustard and scorbutic names; opens medicated wines with antimonial and aloetic examples."
+      },
+      {
+        "page": 491,
+        "text": "Finishes historical wines under ipecacuanha, chalybeate or steel, and stomachic names, the latter discussed around intermittent fevers."
+      }
+    ],
+    "threads": [
+      {
+        "page": 451,
+        "topic": "thomson-leaves-harvest",
+        "label": "Why Thomson gave no single harvest rule for leaves",
+        "text": "Young mallow and marshmallow leaves are his counterexample to collecting all leaves near flowering. He also distinguishes chamomile’s central disk from rosemary’s fragrant cups."
+      },
+      {
+        "page": 453,
+        "topic": "thomson-vulnerary-names",
+        "label": "Vulnerary balsam by many names",
+        "text": "The appendix associates Persian balsam, Wade’s balsam, Friar’s balsam, Jesuit’s drops and Turlington’s drops with one historical class, while questioning the extravagant praise it received."
+      },
+      {
+        "page": 454,
+        "topic": "thomson-bolus-electuary",
+        "label": "Bolus versus electuary",
+        "text": "A bolus was firm and prepared as a single portion, whereas an electuary was a softer compounded mass. Thomson notes that certain astringents did not keep well and fruit pulp could ferment."
+      },
+      {
+        "page": 458,
+        "topic": "thomson-collyria-1790s",
+        "label": "Collyria: historical eye-waters",
+        "text": "The appendix names eye-waters made with alum, vitriol and lead, including Goulard’s preparation. The heading preserves the period term; these historical entries are not eye-care instructions."
+      },
+      {
+        "page": 459,
+        "topic": "thomson-infusion-decoction",
+        "label": "Infusion versus decoction in Thomson",
+        "text": "The author preferred boiling for some preparations but not those dependent on aromatic or volatile constituents. He also relates extraction and cooling to the physical behavior of salts and gums."
+      },
+      {
+        "page": 464,
+        "topic": "thomson-emulsions-milks",
+        "label": "Why emulsions were also called milks",
+        "text": "The milky appearance gave the preparations their nickname. Thomson explains the role of mucilage or ground kernels in dispersing oily ingredients in a water-based liquid."
+      },
+      {
+        "page": 469,
+        "topic": "thomson-julep-mixture",
+        "label": "Julep versus mixture",
+        "text": "A julep was understood as a palatable vehicle or auxiliary liquid; the separate category of mixture could contain finely divided substances that did not dissolve."
+      },
+      {
+        "page": 481,
+        "topic": "thomson-syrups-vehicles",
+        "label": "Why Thomson treated syrups chiefly as vehicles",
+        "text": "The appendix contrasts older enthusiasm for syrups as major remedies with their later use for sweetening draughts or carrying other compounds."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-appendix-glossary",
+    "book": "thomson-1802",
+    "title": "Thomson’s historical chemistry, measures and glossary",
+    "first": 492,
+    "last": 502,
+    "method": "Reviewed the existing searchable digital transcription in page order. Printed references in the index are not digital leaf numbers. Illegible or OCR-empty positions are explicitly identified rather than counted as read.",
+    "pages": [
+      {
+        "page": 492,
+        "text": "Opens a lay explanation of acids and distinguishes vegetable and mineral acids by properties and purported effects."
+      },
+      {
+        "page": 493,
+        "text": "Continues acids in historical fever and blood theory, then introduces absorbents as earths intended to take up acidity."
+      },
+      {
+        "page": 494,
+        "text": "Continues the author’s warnings about concretions from absorbents, then introduces alkaline salts and plant-derived terminology."
+      },
+      {
+        "page": 495,
+        "text": "Discusses fixed alkalis and the explanation of effervescence and neutralization, before comparing volatile alkalis."
+      },
+      {
+        "page": 496,
+        "text": "Continues volatile alkalis and introduces neutral salts and their supposed physiological actions."
+      },
+      {
+        "page": 497,
+        "text": "Prints historical age-based dose tables and apothecary weights and English wine measures; categories are historical, not dosing guidance."
+      },
+      {
+        "page": 498,
+        "text": "Opens glossary at abdomen and absorbents and extends through A/B vocabulary and introductory C entries including calculous."
+      },
+      {
+        "page": 499,
+        "text": "Continues glossary with chyle, chronic, circulation, empyema, exacerbation and febrifuge; illustrates meanings used in the manual."
+      },
+      {
+        "page": 500,
+        "text": "Glossary continues with hectic fever, anatomy and symptom language, and defines miliary by resemblance to millet seeds."
+      },
+      {
+        "page": 501,
+        "text": "Glossary covers N through S, including paroxysm, peritoneum, respiration, slough and styptic."
+      },
+      {
+        "page": 502,
+        "text": "Glossary ends with the four historical temperaments, tone, ureter versus urethra, and vulnerary."
+      }
+    ],
+    "threads": [
+      {
+        "page": 493,
+        "topic": "thomson-absorbents-meaning",
+        "label": "What Thomson meant by absorbent medicines",
+        "text": "The term referred to earths intended to take up acidity, not absorption by the body. Thomson also records historical concerns about concretions when there was no acidity for them to act on."
+      },
+      {
+        "page": 500,
+        "topic": "thomson-miliary-millet",
+        "label": "Miliary: a name borrowed from millet",
+        "text": "Thomson’s glossary describes miliary eruptions as resembling small millet seeds. It explains the period descriptive term without assigning a modern condition."
+      }
+    ]
+  },
+  {
+    "id": "thomson-1802-index",
+    "book": "thomson-1802",
+    "title": "How to navigate Thomson’s printed index",
+    "first": 503,
+    "last": 530,
+    "method": "Reviewed the existing searchable digital transcription in page order. Printed references in the index are not digital leaf numbers. Illegible or OCR-empty positions are explicitly identified rather than counted as read.",
+    "pages": [
+      {
+        "page": 503,
+        "text": "Index opens with A, grouping abortion, absorbents, acids and air; the air entry leads to ventilation and fever passages."
+      },
+      {
+        "page": 504,
+        "text": "Index continues air, then directs aliment to diet; includes medicines and terms such as asthma and atmosphere."
+      },
+      {
+        "page": 505,
+        "text": "Index introduces B entries, including artificial balsams, Peruvian bark and bladder topics."
+      },
+      {
+        "page": 506,
+        "text": "Index groups extensive references to bleeding techniques and diseases, followed by injuries and bandage entries."
+      },
+      {
+        "page": 507,
+        "text": "Index cross-links brain, bread, childhood food and surgical or casualty topics; points to diet uses rather than supplying their text."
+      },
+      {
+        "page": 508,
+        "text": "Index continues casualties and names spices, castor oil, chocolate and cholera morbus among entries under C."
+      },
+      {
+        "page": 509,
+        "text": "Index continues cinnamon, cleanliness, and disease clusters; routes readers to hygiene and consumption discussions."
+      },
+      {
+        "page": 510,
+        "text": "Index turns from conditions and convulsions to D and references multiple named decoctions."
+      },
+      {
+        "page": 511,
+        "text": "Index groups diabetes and digestion, then gives an extended diet entry and references drowning and dysentery."
+      },
+      {
+        "page": 512,
+        "text": "Index includes ear disorders, eggs, medicinal plants and eye conditions, with eye-waters linked back to pharmacy."
+      },
+      {
+        "page": 513,
+        "text": "Index opens F with fainting and fasting, then groups multiple forms of fever and introduces flatulency."
+      },
+      {
+        "page": 514,
+        "text": "Index continues F/G, including flatulent colic, fomentations, food, foxglove, and grief."
+      },
+      {
+        "page": 515,
+        "text": "Index links gullet injuries, gums and haemorrhage terminology and closes with Huxham, hydrocephalus, and hypochondriac disease."
+      },
+      {
+        "page": 516,
+        "text": "Index continues hyssop, historical hysteric disease, jalap and jaundice, then groups inflammation by organ."
+      },
+      {
+        "page": 517,
+        "text": "Index continues inflammatory cross-references, then nightmare, infusions, smallpox inoculation and laudanum."
+      },
+      {
+        "page": 518,
+        "text": "Index continues laudanum references, including overdose, then entries for leeches and remedies through maidenhair and magnesia."
+      },
+      {
+        "page": 519,
+        "text": "Index groups manna, marjoram, marshmallow and measles, continuing through medicinal and dietary M terms."
+      },
+      {
+        "page": 520,
+        "text": "Index continues musk, mustard and meat entries, then traces nervous disorders and several oils."
+      },
+      {
+        "page": 521,
+        "text": "Index lists types of ointment together, alongside onion, inflammation and pennyroyal entries."
+      },
+      {
+        "page": 522,
+        "text": "Index references peppermint, lungs, perspiration, pills, plasters and several named powders."
+      },
+      {
+        "page": 523,
+        "text": "Index details smallpox subentries, then names preparations and diet topics through rickets."
+      },
+      {
+        "page": 524,
+        "text": "Index covers roses and rosemary, then S terms including scrofula with links into the body of the book."
+      },
+      {
+        "page": 525,
+        "text": "Index continues scurvy, conditions affecting seamen, and historical herbs including spearmint."
+      },
+      {
+        "page": 526,
+        "text": "Index includes spermaceti, spleen, rectified spirit, sulphur, surgery and swooning."
+      },
+      {
+        "page": 527,
+        "text": "Index groups syrups, tamarinds, tansy, and tobacco by varieties of use or discussion."
+      },
+      {
+        "page": 528,
+        "text": "Index links tongue, toothache, tormentil and sensory injuries, then venereal disease-related headings."
+      },
+      {
+        "page": 529,
+        "text": "Index continues V/W, including ventilation, vinegars and distilled waters; its page numbers refer to printed pagination."
+      },
+      {
+        "page": 530,
+        "text": "Index closes with watercress, children’s complaints, weaning, wheys, wounds, yarrow and zinc."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "thomson-1802-ads-and-binding",
+    "book": "thomson-1802",
+    "title": "Publisher advertisements and the surviving copy",
+    "first": 531,
+    "last": 536,
+    "method": "Sequential source review; non-text leaves and marks checked in the NLM facsimile.",
+    "pages": [
+      {
+        "page": 531,
+        "text": "Publisher’s advertisement for James Oram of New York lists books including a translated Cicero, a Latin grammar and a narrative of shipwreck and imprisonment."
+      },
+      {
+        "page": 532,
+        "text": "Continues the advertisements with Russell’s histories, a practical navigator, Mackenzie’s voyages and a work arranged by Masonic degrees."
+      },
+      {
+        "page": 533,
+        "text": "Unprinted leaf after the publisher’s advertisements."
+      },
+      {
+        "page": 534,
+        "text": "Closing leaf with a handwritten marginal mark; no additional printed 1802 prose."
+      },
+      {
+        "page": 535,
+        "text": "A later conservation report, dated June 2001, identifies Alexander Thomson and the NLM copy, documents reversed boards, failing tape and broken sewing, and describes the new cloth binding."
+      },
+      {
+        "page": 536,
+        "text": "Closing cloth-covered scan surface, with no 1802 text."
+      }
+    ],
+    "threads": [
+      {
+        "page": 531,
+        "topic": "thomson-oram-books",
+        "label": "What Thomson’s New York publisher advertised",
+        "text": "The pages following the index show James Oram’s books at 102 Water Street, from Cicero and Latin grammar to voyage narratives, history and navigation."
+      },
+      {
+        "page": 535,
+        "topic": "thomson-nlm-binding",
+        "label": "The National Library of Medicine copy’s 2001 conservation",
+        "text": "The appended report describes tape repairs, reversed boards, damaged sewing and rebinding in cloth. It belongs to this scanned copy, not the original 1802 text."
       }
     ]
   }
