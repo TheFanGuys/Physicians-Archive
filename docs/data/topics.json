@@ -2481,7 +2481,7 @@
     "id": "pleurisy",
     "category": "conditions",
     "title": "Pleurisy",
-    "summary": "King treats pleurisy as a distinct heading from pneumonia and warns his readers that other chest pains might be mistaken for it. The distinction shows how much the book depends on location and pattern of pain.",
+    "summary": "King calls pleurisy inflammation of the membrane that lines the chest and covers the lung. He records sharp side pain made worse by deep breathing and distinguishes it from the generally duller pain he associated with pneumonia and the muscular pain he called pleurodynia. That comparison reflects the location and character of pain in his bedside account, not a way to rule out causes from pain alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -2522,7 +2522,7 @@
     "id": "pertussis",
     "category": "conditions",
     "title": "Whooping cough",
-    "summary": "King spells it hooping-cough. He describes successive stages, first resembling an ordinary respiratory illness and later distinguished by the pattern of the cough. North puts “hooping or chin cough” alongside cough and cold in a single chapter. That heading helps locate older spellings without treating those illnesses as interchangeable.",
+    "summary": "King describes a first phase resembling a cold, with sneezing, nasal discharge, feverishness and a simple cough. As those signs ease, the repeated cough becomes the feature that identifies the next phase, though he saw some children who skipped the early pattern. He inferred a specific contagion from outbreaks without knowing its nature. Modern pertussis identifies a bacterial infection; North’s old terms ‘hooping’ and ‘chin cough’ help locate the same subject in period books.",
     "refs": [
       {
         "book": "king-1858",
@@ -2573,7 +2573,7 @@
     "id": "dysentery",
     "category": "conditions",
     "title": "Dysentery",
-    "summary": "King discusses dysentery beside inflammation of the colon and rectum. The reader can compare that section to the later independent heading for diarrhea and see why the book does not simply treat them as synonyms.",
+    "summary": "King separates dysentery from ordinary diarrhea by what he saw at the bedside. He describes repeated, painful urges to empty the bowels, sometimes producing very little besides bloody mucus, and uses ‘tenesmus’ for the persistent straining sensation. His account appears with inflammation of the colon and rectum; the later diarrhea heading describes more liquid stools without making them synonymous.",
     "refs": [
       {
         "book": "king-1858",
@@ -2589,6 +2589,11 @@
         "book": "king-1858",
         "page": 297,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 297,
+        "label": "Bloody mucus, straining, and the range of observed discharges"
       }
     ],
     "reference": {
@@ -2624,7 +2629,7 @@
     "id": "rheumatism",
     "category": "conditions",
     "title": "Rheumatism",
-    "summary": "King’s inflammatory account emphasizes joints that become swollen and tender and pain that shifts between them. His own comparison with gout makes the boundaries of the old categories easier to see. Howard also notes tenderness and swelling. The similarity of the symptoms does not guarantee an identical disease category: King marks distinctions from gout that depend on the pattern and distribution of the pain.",
+    "summary": "King opens with a disagreement about whether inflammatory rheumatism began in fibrous and muscular tissue or in the nerves. He groups it with inflammatory disorders because he sees fever, tenderness and swollen joints, sometimes with pain changing location. Howard describes some of the same signs, yet their historical category covered more than one modern diagnosis. King compares the pattern with gout rather than assuming all painful swollen joints are the same disease.",
     "refs": [
       {
         "book": "king-1858",
@@ -2680,7 +2685,7 @@
     "id": "gout",
     "category": "conditions",
     "title": "Gout",
-    "summary": "King prints gout and podagra together and compares gout with what he called inflammatory rheumatism. The older pairing is broader than the way podagra is used in current terminology.",
+    "summary": "King puts ‘Gout, or Podagra’ among inflammatory disorders and reports that an attack might start suddenly or follow symptoms he regarded as warnings, including tingling or unusual coldness of the lower limbs. He divides gout into acute, chronic and ‘nervous’ varieties; those are his historical categories. In current usage, gout involves urate crystals, and podagra refers to an attack at the big-toe joint rather than to every form of gout.",
     "refs": [
       {
         "book": "king-1858",
@@ -2710,7 +2715,7 @@
     "id": "urinary-retention",
     "category": "conditions",
     "title": "Urinary retention",
-    "summary": "King separates retention of urine from ischuria renalis. Although names have changed, the neighboring headings show that the author distinguished a full bladder with difficulty passing urine from a problem of urine production.",
+    "summary": "King contrasts a patient who cannot pass urine despite a painful, enlarged bladder with one he believed was failing to produce urine. He also notes that a very full bladder could still dribble, a useful reason not to equate visible drops with successful emptying. His ‘ischuria renalis’ heading describes the second problem; the distinct retention heading begins on the following leaf.",
     "refs": [
       {
         "book": "king-1858",
@@ -2758,7 +2763,7 @@
     "id": "gravel",
     "category": "conditions",
     "title": "Urinary gravel",
-    "summary": "King observes the color and appearance of deposits after urine cools, then divides his account into different types of gravel. The pages describe what physicians observed, not a way to identify a stone at home.",
+    "summary": "‘Gravel’ refers to sand-like material observed in urine in King’s account. He distinguishes fine grains that may pass with little discomfort from a larger stone associated with pain that travels from flank toward groin. The uric- or ‘lithic’-acid section includes drawings of crystals. Those drawings show what King regarded as different appearances under magnification; visible sediment alone does not establish a modern stone diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -2813,7 +2818,7 @@
     "id": "gallstones",
     "category": "conditions",
     "title": "Gallstones",
-    "summary": "King introduces gallstones in his chapter on the liver and jaundice. Compare that clinical placement with Trall’s diagram of the gallbladder and the ducts that carry bile. Howard describes varying shapes of the concretions, while King places stones among several possible explanations for jaundice. Trall’s plate supplies the anatomical context missing from a bare symptom description.",
+    "summary": "King lists biliary concretions among several possible explanations for jaundice rather than treating the two as synonyms. Howard describes the shapes of the stones themselves. Trall’s plate provides the map those accounts omit: the gallbladder and liver connect to ducts leading toward the duodenum. A stone may be in the gallbladder or obstruct a duct; jaundice is a separate sign and has other causes.",
     "refs": [
       {
         "book": "king-1858",
@@ -2853,7 +2858,7 @@
     "id": "consumption",
     "category": "conditions",
     "title": "Consumption",
-    "summary": "King’s heading explicitly pairs consumption with phthisis pulmonalis. His features include persistent cough, wasting, and fever, but the book predates discovery of the tubercle bacillus and does not classify the illness as modern readers would.",
+    "summary": "King’s heading pairs consumption with phthisis pulmonalis. He describes a slight, dry cough that can become persistent and productive, breathing difficulty on exertion, occasional blood-streaked sputum, night sweats, and wasting; he discusses those signs as a staged course. He questioned how often it was contagious. Much pulmonary consumption was tuberculosis, now understood to spread through the air; the wider historical label is not an exact modern diagnosis for every case.",
     "refs": [
       {
         "book": "king-1858",
@@ -2884,7 +2889,7 @@
     "id": "scurvy",
     "category": "conditions",
     "title": "Scurvy",
-    "summary": "King describes scurvy in terms available in 1858, describing the changes in gums, skin, and strength that he associated with it. Compare the clinical account with the alphabetical index rather than expecting it under the modern heading vitamin deficiency.",
+    "summary": "Under ‘Scurvy or Scorbutus,’ King remembers cases in besieged towns, military camps and ships on long voyages, and credits improved diet for its becoming less common. He describes weakness, breathlessness with small exertions, purple spongy gums that bled easily, and loosening teeth. These observations predate identification of vitamin C deficiency as the cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -2943,7 +2948,7 @@
     "id": "rickets",
     "category": "conditions",
     "title": "Rickets",
-    "summary": "King treats rickets as a recognizable disorder of childhood and discusses living conditions. His chapter is useful as a pre-vitamin-era account, not as a reliable explanation of why rickets occurs.",
+    "summary": "King’s ‘rickets or rachitis’ description begins with insufficient mineral deposition in childhood bones, then describes slow teething, an unusually prominent chest, curved ribs and spine, and soft bones that deform under pressure. His proposed influences include diet, damp housing and nursing. Modern rickets is impaired mineralization of growing bone and has several possible causes; King did not know the role of vitamin D.",
     "refs": [
       {
         "book": "king-1858",
@@ -2973,7 +2978,7 @@
     "id": "hemorrhoids",
     "category": "conditions",
     "title": "Hemorrhoids",
-    "summary": "King gives piles and hemorrhoids under a single heading, next to his account of anal fissure. His distinction between blind and bleeding piles is a period description and does not match every modern classification.",
+    "summary": "King classifies piles in two different ways: internal versus external describes where they are, while ‘bleeding’ versus ‘blind’ describes whether visible blood is present. A fissure is a crack in the adjacent tissue, and he places it under its own heading. His suggested causes include straining and constipation; these observations do not make hemorrhoids the explanation for every episode of rectal bleeding.",
     "refs": [
       {
         "book": "king-1858",
@@ -3003,7 +3008,7 @@
     "id": "sprain",
     "category": "conditions",
     "title": "Sprains",
-    "summary": "King describes pain and swelling following a joint being forcibly stretched and specifically separates sprain from dislocation. The wrist and ankle are his familiar examples.",
+    "summary": "King describes pain, tenderness, discoloration and swelling after the region around a joint was forcibly stretched, with wrists and ankles common examples. He cautions that a joint may be partly displaced despite appearances and contrasts his impressions of gradual and immediate loss of movement. A modern sprain injures a ligament, while a dislocation displaces the joint; appearance alone does not reliably distinguish these from fracture.",
     "refs": [
       {
         "book": "king-1858",
@@ -3033,7 +3038,7 @@
     "id": "american-ginseng",
     "category": "botanicals",
     "title": "American ginseng",
-    "summary": "Bigelow opens with travel and missionary accounts of a root valued in China and the subsequent search for a similar American plant. His plate key distinguishes the umbel, flowers, and developing fruit, giving readers something to compare beyond the famous root.",
+    "summary": "Bigelow starts with accounts of the root’s high value in Chinese trade. He discusses the missionary Jartoux’s drawing and description as evidence used in the later search for a similar American plant. Plate XXIX puts the root beside much smaller botanical features: a magnified flower, an umbel with flowers and developing fruit, and a close view of the ovary, calyx and styles. The picture shows why the plant cannot be identified by the traded root alone.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3075,7 +3080,7 @@
     "id": "mayapple",
     "category": "botanicals",
     "title": "Mayapple",
-    "summary": "Bigelow introduces the plant under its American common names. Scudder later applies Podophyllum to a medicinal entry in which the root is the material under discussion. Reading the two side by side separates a plant monograph from an apothecary entry.",
+    "summary": "Bigelow describes colonies of May apple in low shade and links their spreading habit to the underground stems. His heading gives the scientific name Podophyllum peltatum and notes the American name ‘mandrake,’ not a reference to the European Mandragora. Scudder uses Podophyllum as a pharmacy heading where it is the underground material, not the whole plant, that is being discussed. Older cathartic uses are distinct from identification; the historical preparations are not safe home recipes.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3131,7 +3136,7 @@
     "id": "cranesbill",
     "category": "botanicals",
     "title": "Wild geranium (cranesbill)",
-    "summary": "Bigelow opens by contrasting botanical Geranium with the much broader everyday use of geranium. Scudder approaches it from a different angle, discussing tannins and questioning whether some contemporary claims for it were overstated.",
+    "summary": "Under Geranium maculatum, Bigelow starts with the familiar beaked seed vessel and explains why the older broad Geranium group had been divided into Geranium, Pelargonium and Erodium. Many familiar cultivated ‘geraniums’ were placed in Pelargonium. Scudder’s separate entry deals with tannin-bearing material in the pharmacy and questions its reputation. Same common word, different botanical or medical question.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3179,7 +3184,7 @@
     "id": "blue-flag",
     "category": "botanicals",
     "title": "Northern blue flag",
-    "summary": "Bigelow compares figures in an earlier botanical work as part of sorting out which iris he is describing. Scudder, decades later, calls attention to the poor state of dried material being sold under the name.",
+    "summary": "Bigelow calls Iris versicolor ‘Blue Flag’ or ‘Flower de luce.’ He compares two older Dillenius figures with differently shaped styles and notes that flower color and stigma shape varied enough to muddy the distinction from Iris virginica. Scudder’s separate concern is the quality of material sold dried under the name. The illustrations help a reader see why a loose trade name and a particular iris species are not equivalent.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3222,7 +3227,7 @@
     "id": "butternut",
     "category": "botanicals",
     "title": "Butternut",
-    "summary": "Bigelow starts by noting uses of the tree beyond lumber. Scudder remembers butternut extract as an old Eclectic preparation and describes how pronounced its effects could be, an example of why period records should not be read as recipes.",
+    "summary": "Bigelow’s Juglans cinerea chapter treats butternut as more than a timber tree: he discusses the fruit, bark and juices and describes its range in northern, middle and western country. The historical dispensary passages focus on bark extract as an old laxative, separating that use from the tree’s other products. Scudder’s recollection shows how strong some preparations were; these medicinal records are not interchangeable with ordinary use of the nuts.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3272,7 +3277,7 @@
     "id": "sassafras",
     "category": "botanicals",
     "title": "Sassafras",
-    "summary": "Bigelow opens with how widely the tree was found in the United States. Scudder follows the older Latin heading and discusses uses known in his day. The shared name allows the reader to trace the tree across works with different purposes.",
+    "summary": "Bigelow files sassafras under Laurus Sassafras, an older name for the tree now called Sassafras albidum. He describes the distinctive leaves and spicy bark and notes that its former medical reputation helped make it costly. Later in the entry he rejects the idea of a specific cure for syphilis. Scudder’s use of the same older heading helps a reader trace the word without perpetuating the earlier reputation.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3315,7 +3320,7 @@
     "id": "seneca-snakeroot",
     "category": "botanicals",
     "title": "Seneca snakeroot",
-    "summary": "Bigelow notes how much attention the root had already received from physicians. Scudder indexes the same subject as Senega, illustrating why the names in different books may not match even when the Latin heading does.",
+    "summary": "Bigelow identifies Seneca snakeroot as Polygala senega and says the specimen for Plate XXX came from Lake Champlain. One identifying feature is the five-part calyx with two colored, winglike pieces. He describes the root as a regular article of trade, but his account of historical use includes reservations about irritation. Scudder files the same plant as ‘Senega.’ The word ‘snakeroot’ is not enough by itself to identify a plant.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -41605,9 +41610,9 @@
   },
   {
     "id": "gunn1863-witch-hazel",
-    "title": "Witch Hazel in Gunn’s Medical Flora",
+    "title": "Witch Hazel Bark and Leaves in Gunn’s Flora",
     "category": "Botanical",
-    "summary": "The source names Hamamelis virginica and discusses both bark and leaves in its historical account of astringency and uses.",
+    "summary": "Gunn identifies the plant as Hamamelis virginica and considers both bark and leaves. He groups its historical uses around astringency, the tightening or drying effect older practitioners sought, rather than treating witch hazel as one uniform prepared product.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41617,15 +41622,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The source names Hamamelis virginica and discusses both bark and leaves in its historical account of astringency and uses.",
+      "meaning": "Gunn identifies the plant as Hamamelis virginica and considers both bark and leaves. He groups its historical uses around astringency, the tightening or drying effect older practitioners sought, rather than treating witch hazel as one uniform prepared product.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-compound-catalogue",
-    "title": "How Gunn Organized His Medical Compounds",
+    "title": "What Gunn Meant by a Medical Recipe",
     "category": "History",
-    "summary": "The appendix sorts historic preparations by form and intended use, from powders and pills to syrups, gargles, liniments and salves. It shows how broadly the book uses the word ‘recipe.’",
+    "summary": "The appendix orders preparations by what form they take and what they were meant to do. Powders, pills and syrups share the catalogue with gargles, liniments and salves. A recipe in this book can therefore concern something applied externally as readily as something swallowed.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41670,15 +41675,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The appendix sorts historic preparations by form and intended use, from powders and pills to syrups, gargles, liniments and salves. It shows how broadly the book uses the word ‘recipe.’",
+      "meaning": "The appendix orders preparations by what form they take and what they were meant to do. Powders, pills and syrups share the catalogue with gargles, liniments and salves. A recipe in this book can therefore concern something applied externally as readily as something swallowed.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-apparent-death",
-    "title": "Historical Categories of Apparent Death",
+    "title": "What Gunn Grouped Under ‘Apparent Death’",
     "category": "History",
-    "summary": "Gunn groups several historical emergency scenarios under apparent death. The chapter records nineteenth-century attempts to revive apparently lifeless patients; its procedures are not reproduced as instructions.",
+    "summary": "The heading brings together situations in which a person appeared lifeless and the writer considered whether revival was possible. It describes a nineteenth-century emergency category, not a diagnosis of death or a source of current resuscitation instructions.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41698,15 +41703,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn groups several historical emergency scenarios under apparent death. The chapter records nineteenth-century attempts to revive apparently lifeless patients; its procedures are not reproduced as instructions.",
+      "meaning": "The heading brings together situations in which a person appeared lifeless and the writer considered whether revival was possible. It describes a nineteenth-century emergency category, not a diagnosis of death or a source of current resuscitation instructions.",
       "aliases": []
     }
   },
   {
     "id": "gleason75-1875-edition",
     "category": "reference",
-    "title": "Why Gleason’s copyright and catalog years differ",
-    "summary": "The undated Ninth Thousand title displays the impression and publisher. The surviving copy has a copyright notice dated 1874 and a Library of Congress catalog date of 1875.",
+    "title": "Why Gleason’s Copy Has an 1874 Copyright and an 1875 Catalog Date",
+    "summary": "Ninth Thousand is the impression on the undated title, not a year of publication. This copy separately carries an 1874 copyright notice and an 1875 Library of Congress catalog date. Keeping those facts distinct prevents a dating discrepancy that is only apparent.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41721,7 +41726,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The undated Ninth Thousand title displays the impression and publisher. The surviving copy has a copyright notice dated 1874 and a Library of Congress catalog date of 1875.",
+      "meaning": "Ninth Thousand is the impression on the undated title, not a year of publication. This copy separately carries an 1874 copyright notice and an 1875 Library of Congress catalog date. Keeping those facts distinct prevents a dating discrepancy that is only apparent.",
       "aliases": [
         "Caxton Press",
         "Ninth Thousand"
@@ -41731,8 +41736,8 @@
   {
     "id": "gleason75-model-cabinet",
     "category": "reference",
-    "title": "An anatomy lecture built around the author’s cabinet",
-    "summary": "The title advertises engravings taken from models in Gleason’s private cabinet. In the digestive lectures, diagrams introduce glands and help show the distinct paths of food and air.",
+    "title": "Anatomy Lectures Illustrated From Gleason’s Private Cabinet",
+    "summary": "The title advertises engravings derived from models in the author’s cabinet. The digestive lectures demonstrate the approach: a reader can see where glands lie and where food and air part company, rather than learning each part only by name.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41752,7 +41757,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The title advertises engravings taken from models in Gleason’s private cabinet. In the digestive lectures, diagrams introduce glands and help show the distinct paths of food and air.",
+      "meaning": "The title advertises engravings derived from models in the author’s cabinet. The digestive lectures demonstrate the approach: a reader can see where glands lie and where food and air part company, rather than learning each part only by name.",
       "aliases": [
         "anatomical illustrations",
         "private cabinet"
@@ -41762,8 +41767,8 @@
   {
     "id": "gleason75-swallowing",
     "category": "anatomy",
-    "title": "Food and air take different turns at the throat",
-    "summary": "Gleason’s neighboring pages describe the tongue and the closing of the airway entrance briefly during swallowing, distinguishing it from the route through the oesophagus.",
+    "title": "Where the Paths for Swallowed Food and Inhaled Air Separate",
+    "summary": "The tongue and the airway entrance are treated in neighboring figures and text. During a swallow, movement briefly closes the entrance to the airway while food enters the esophagus. Gleason draws attention to how two paths meet without serving the same function.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41778,7 +41783,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gleason’s neighboring pages describe the tongue and the closing of the airway entrance briefly during swallowing, distinguishing it from the route through the oesophagus.",
+      "meaning": "The tongue and the airway entrance are treated in neighboring figures and text. During a swallow, movement briefly closes the entrance to the airway while food enters the esophagus. Gleason draws attention to how two paths meet without serving the same function.",
       "aliases": [
         "epiglottis",
         "swallowing"
@@ -41788,8 +41793,8 @@
   {
     "id": "gleason75-lacteals",
     "category": "anatomy",
-    "title": "How Gleason illustrated the route of chyle",
-    "summary": "The book follows the products of digestion from the small intestine through illustrated lacteals and describes the position of the thoracic duct. The drawing preserves a period account of chyle formation.",
+    "title": "Lacteals and the Thoracic Duct in Gleason’s Digestion Figures",
+    "summary": "Gleason follows fatty material absorbed in the small intestine into vessels called lacteals and onward through the lymphatic route. The drawing conveys this route, while the book’s wider account of how chyle forms reflects the physiology of its period.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41809,7 +41814,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book follows the products of digestion from the small intestine through illustrated lacteals and describes the position of the thoracic duct. The drawing preserves a period account of chyle formation.",
+      "meaning": "Gleason follows fatty material absorbed in the small intestine into vessels called lacteals and onward through the lymphatic route. The drawing conveys this route, while the book’s wider account of how chyle forms reflects the physiology of its period.",
       "aliases": [
         "lacteal",
         "thoracic duct",
@@ -41820,8 +41825,8 @@
   {
     "id": "gleason75-digestibility-table",
     "category": "reference",
-    "title": "A caution built into an old food digestion table",
-    "summary": "The lecture presents relative times for digesting different food but limits what can be inferred from individual observations. A new page distinguishes kinds of food from the condition of the stomach itself.",
+    "title": "What Gleason’s Digestion-Time Table Could and Could Not Show",
+    "summary": "The lecture compares digestion times for different foods, then limits what a reader should infer. In the next discussion, the condition of the stomach itself can matter as much as what was eaten. A ranked table describes observations, not a universal rule of tolerance.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41836,7 +41841,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The lecture presents relative times for digesting different food but limits what can be inferred from individual observations. A new page distinguishes kinds of food from the condition of the stomach itself.",
+      "meaning": "The lecture compares digestion times for different foods, then limits what a reader should infer. In the next discussion, the condition of the stomach itself can matter as much as what was eaten. A ranked table describes observations, not a universal rule of tolerance.",
       "aliases": [
         "digestibility",
         "diet table"
@@ -41846,8 +41851,8 @@
   {
     "id": "gleason75-commercial-pepsin",
     "category": "reference",
-    "title": "Gleason questions a commercial digestive product",
-    "summary": "The author explains why he connected gastric juice with digestion, then questions the reliability of some commercial pepsin preparations available to his readers.",
+    "title": "Gleason’s Doubts About Commercial Pepsin",
+    "summary": "Gleason distinguishes the role assigned to gastric juice from his reservations about some products sold as pepsin. Showing an action of the body’s own secretion was not, in his view, the same as demonstrating that a commercial preparation would reproduce it.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41862,7 +41867,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author explains why he connected gastric juice with digestion, then questions the reliability of some commercial pepsin preparations available to his readers.",
+      "meaning": "Gleason distinguishes the role assigned to gastric juice from his reservations about some products sold as pepsin. Showing an action of the body’s own secretion was not, in his view, the same as demonstrating that a commercial preparation would reproduce it.",
       "aliases": [
         "pepsin",
         "gastric juice"
@@ -41872,8 +41877,8 @@
   {
     "id": "gleason75-circulatory-course",
     "category": "anatomy",
-    "title": "A circulation map with two routes",
-    "summary": "The figures and neighboring text separate the lung circuit from the arterial route through the body and follow vessels down to tiny branches before the return.",
+    "title": "Two Circulatory Routes: Through the Lungs and Through the Body",
+    "summary": "The lecture separates the flow to and from the lungs from the route out through major arteries to the body. Neighboring figures trace progressively smaller branches and return flow, so the diagrams read as circuits rather than as isolated vessel names.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41898,7 +41903,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The figures and neighboring text separate the lung circuit from the arterial route through the body and follow vessels down to tiny branches before the return.",
+      "meaning": "The lecture separates the flow to and from the lungs from the route out through major arteries to the body. Neighboring figures trace progressively smaller branches and return flow, so the diagrams read as circuits rather than as isolated vessel names.",
       "aliases": [
         "systemic circulation",
         "pulmonary circulation"
@@ -41908,8 +41913,8 @@
   {
     "id": "gleason75-sunlight-observations",
     "category": "reference",
-    "title": "What a sunny hospital meant to Gleason",
-    "summary": "The author uses fruit grown in sunlight as an analogy and cites observations of buildings in different locations. The account shows the kinds of evidence used to promote light and fresh air, without establishing the causation he inferred.",
+    "title": "How Gleason Argued for Sunlight in Hospitals",
+    "summary": "Gleason puts observations about light and buildings beside an analogy to fruit ripening in the sun. The comparison shows why he considered light and fresh air important, but the building observations alone cannot isolate sunlight from other differences.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41924,7 +41929,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author uses fruit grown in sunlight as an analogy and cites observations of buildings in different locations. The account shows the kinds of evidence used to promote light and fresh air, without establishing the causation he inferred.",
+      "meaning": "Gleason puts observations about light and buildings beside an analogy to fruit ripening in the sun. The comparison shows why he considered light and fresh air important, but the building observations alone cannot isolate sunlight from other differences.",
       "aliases": [
         "hospital setting",
         "sunlight"
@@ -41934,8 +41939,8 @@
   {
     "id": "gleason75-tear-passages",
     "category": "anatomy",
-    "title": "How tear passages and nasal surfaces are connected",
-    "summary": "The lecture moves from the nerves of smell to the surfaces around the tear ducts and nose. The sequence helps readers navigate structures that Gleason treated together in the illustrated anatomy.",
+    "title": "How Tear Drainage Reaches the Nose",
+    "summary": "Gleason moves from smell to the tissues around the nasal passages and tear ducts. The anatomical point is that drainage from the eye connects with the nose, even though the description begins in his lecture on smell.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41950,7 +41955,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The lecture moves from the nerves of smell to the surfaces around the tear ducts and nose. The sequence helps readers navigate structures that Gleason treated together in the illustrated anatomy.",
+      "meaning": "Gleason moves from smell to the tissues around the nasal passages and tear ducts. The anatomical point is that drainage from the eye connects with the nose, even though the description begins in his lecture on smell.",
       "aliases": [
         "tear duct",
         "nasal cavity",
@@ -41961,8 +41966,8 @@
   {
     "id": "gleason75-bellows-diaphragm",
     "category": "anatomy",
-    "title": "Why Gleason compared the chest to bellows",
-    "summary": "An illustration locates the diaphragm and ribs, then the author compares their effect on chest size to opening a pair of bellows, making the relationship between volume and moving air easy to picture.",
+    "title": "Why Gleason Compared Breathing to Bellows",
+    "summary": "The illustration locates the ribs and diaphragm. Gleason then links movement of these structures to a change in chest volume and air movement, using a pair of bellows to explain the mechanical relationship.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -41977,7 +41982,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "An illustration locates the diaphragm and ribs, then the author compares their effect on chest size to opening a pair of bellows, making the relationship between volume and moving air easy to picture.",
+      "meaning": "The illustration locates the ribs and diaphragm. Gleason then links movement of these structures to a change in chest volume and air movement, using a pair of bellows to explain the mechanical relationship.",
       "aliases": [
         "diaphragm",
         "breathing"
@@ -41987,8 +41992,8 @@
   {
     "id": "gleason75-corsetry-plates",
     "category": "reference",
-    "title": "Corsetry as a nineteenth-century anatomy argument",
-    "summary": "Several drawings compare silhouettes, chest dimensions and supposed displacement beneath tight garments. These pages are a visual record of the medical campaign against tight lacing.",
+    "title": "What Gleason’s Corsetry Plates Tried to Prove",
+    "summary": "The plates compare silhouettes, chest dimensions and proposed changes under tight garments. Their contrast records how nineteenth-century dress reformers argued about anatomy. It does not establish that every pictured displacement occurred as shown.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42018,7 +42023,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Several drawings compare silhouettes, chest dimensions and supposed displacement beneath tight garments. These pages are a visual record of the medical campaign against tight lacing.",
+      "meaning": "The plates compare silhouettes, chest dimensions and proposed changes under tight garments. Their contrast records how nineteenth-century dress reformers argued about anatomy. It does not establish that every pictured displacement occurred as shown.",
       "aliases": [
         "corsets",
         "tight lacing",
@@ -42029,8 +42034,8 @@
   {
     "id": "gleason75-airspace-figures",
     "category": "anatomy",
-    "title": "From large bronchi to the small air spaces",
-    "summary": "The author first illustrates the branching air tubes, then compares the lung’s smaller groupings to a cluster and turns to gas exchange.",
+    "title": "From Bronchial Branches to the Small Air Sacs",
+    "summary": "Gleason first gives the branching air tubes a figure, then compares groups of smaller terminal spaces to a cluster. Putting the images together helps separate the conducting branches from the region the lecture associates with exchange of gases.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42050,7 +42055,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author first illustrates the branching air tubes, then compares the lung’s smaller groupings to a cluster and turns to gas exchange.",
+      "meaning": "Gleason first gives the branching air tubes a figure, then compares groups of smaller terminal spaces to a cluster. Putting the images together helps separate the conducting branches from the region the lecture associates with exchange of gases.",
       "aliases": [
         "bronchi",
         "air cells",
@@ -42061,8 +42066,8 @@
   {
     "id": "gleason75-consumption-cavities",
     "category": "conditions",
-    "title": "What a Victorian illustration showed inside diseased lungs",
-    "summary": "Gleason’s clinical plates depict nodules and cavities observed in advanced disease. His accompanying explanation of why tubercles formed reflects obsolete nineteenth-century ideas, separable from the pictured pathology.",
+    "title": "Nodules and Cavities in Gleason’s Pictures of Diseased Lungs",
+    "summary": "The plates portray nodules and hollowed areas seen in advanced lung disease. That visual record is distinct from the obsolete causal account of how tubercles formed. A reader can compare the structures without adopting the explanation around the plates.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42087,7 +42092,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gleason’s clinical plates depict nodules and cavities observed in advanced disease. His accompanying explanation of why tubercles formed reflects obsolete nineteenth-century ideas, separable from the pictured pathology.",
+      "meaning": "The plates portray nodules and hollowed areas seen in advanced lung disease. That visual record is distinct from the obsolete causal account of how tubercles formed. A reader can compare the structures without adopting the explanation around the plates.",
       "aliases": [
         "consumption",
         "tubercles",
@@ -42098,8 +42103,8 @@
   {
     "id": "gleason-respirometer",
     "category": "history",
-    "title": "Respirometer in nineteenth-century exercise",
-    "summary": "The lecturer uses a respirometer to compare breathing in two postures and as a tool for chest development. He links his observations to consumption prevention, an inference the narrative does not establish.",
+    "title": "How Gleason Used a Respirometer to Compare Postures",
+    "summary": "Gleason uses the instrument to compare breathing in two positions and then treats it as a way to develop the chest. His additional claim about preventing consumption does not follow from the posture comparison.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42119,7 +42124,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The lecturer uses a respirometer to compare breathing in two postures and as a tool for chest development. He links his observations to consumption prevention, an inference the narrative does not establish.",
+      "meaning": "Gleason uses the instrument to compare breathing in two positions and then treats it as a way to develop the chest. His additional claim about preventing consumption does not follow from the posture comparison.",
       "aliases": [
         "Weak lungs",
         "Posture"
@@ -42129,8 +42134,8 @@
   {
     "id": "gleason-dress-reform",
     "category": "history",
-    "title": "Corsets and dress reform",
-    "summary": "Breathlessness and side pain are attributed to waist loading and constriction. Fig. 101 shows the alternative shoulder-supported garment; figs. 102–104 illustrate the argument through contrast and satire.",
+    "title": "The Shoulder-Supported Garment in Gleason’s Dress Reform",
+    "summary": "Gleason attributes some breathing discomfort and side pain to constriction and garments supported at the waist. Figure 101 shows his shoulder-supported alternative. The following figures combine comparison and satire to make a reform argument.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42150,7 +42155,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Breathlessness and side pain are attributed to waist loading and constriction. Fig. 101 shows the alternative shoulder-supported garment; figs. 102–104 illustrate the argument through contrast and satire.",
+      "meaning": "Gleason attributes some breathing discomfort and side pain to constriction and garments supported at the waist. Figure 101 shows his shoulder-supported alternative. The following figures combine comparison and satire to make a reform argument.",
       "aliases": [
         "Under-vest",
         "Skirt supporter",
@@ -42161,8 +42166,8 @@
   {
     "id": "gleason-ventilation",
     "category": "history",
-    "title": "Ventilation in schools, homes and ships",
-    "summary": "The lecture ties poorly ventilated spaces to respiratory discomfort and outbreaks of fever, preferring fireplace and low-flue exhaust. Its reasoning combines confinement observations with period assumptions about foul air and disease.",
+    "title": "Ventilation in Gleason’s Schools, Homes, and Ships",
+    "summary": "Gleason uses rooms and ships to discuss what happens when air is not exchanged and describes the exhaust arrangements he preferred. His observations of confinement are more direct than his period theory connecting foul air with specific fevers.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42192,7 +42197,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The lecture ties poorly ventilated spaces to respiratory discomfort and outbreaks of fever, preferring fireplace and low-flue exhaust. Its reasoning combines confinement observations with period assumptions about foul air and disease.",
+      "meaning": "Gleason uses rooms and ships to discuss what happens when air is not exchanged and describes the exhaust arrangements he preferred. His observations of confinement are more direct than his period theory connecting foul air with specific fevers.",
       "aliases": [
         "Foul air",
         "Air chimney"
@@ -42202,8 +42207,8 @@
   {
     "id": "gleason-meningeal-layers",
     "category": "anatomy",
-    "title": "The three membranes around the brain",
-    "summary": "The lecture orders the membranes from tough outer dura, to web-like arachnoid, to delicate inner pia. Fig. 106 shows their relation to the scalp and skull.",
+    "title": "Dura, Arachnoid, and Pia: Three Layers Around the Brain",
+    "summary": "The lecture orders the coverings from tough outer dura to web-like arachnoid and the delicate pia lying against the brain. Figure 106 places them under scalp and skull, showing that the three names are layers rather than different parts of the skull itself.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42213,7 +42218,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The lecture orders the membranes from tough outer dura, to web-like arachnoid, to delicate inner pia. Fig. 106 shows their relation to the scalp and skull.",
+      "meaning": "The lecture orders the coverings from tough outer dura to web-like arachnoid and the delicate pia lying against the brain. Figure 106 places them under scalp and skull, showing that the three names are layers rather than different parts of the skull itself.",
       "aliases": [
         "Meninges",
         "Dura mater",
@@ -42225,8 +42230,8 @@
   {
     "id": "gleason-gyrus-sulcus",
     "category": "anatomy",
-    "title": "Convolutions and sulci",
-    "summary": "The lecture names the prominent cerebral folds convolutions and the intervening grooves sulci. It then speculates beyond anatomy about folds and moral or mental abilities.",
+    "title": "What a Gyrus and a Sulcus Are in Gleason’s Lecture",
+    "summary": "Gleason calls the raised folds convolutions and the grooves between them sulci. This distinction describes the surface; his further claims relating the folds to moral or mental ability are nineteenth-century speculation.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42241,7 +42246,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The lecture names the prominent cerebral folds convolutions and the intervening grooves sulci. It then speculates beyond anatomy about folds and moral or mental abilities.",
+      "meaning": "Gleason calls the raised folds convolutions and the grooves between them sulci. This distinction describes the surface; his further claims relating the folds to moral or mental ability are nineteenth-century speculation.",
       "aliases": [
         "Gyri",
         "Cerebral folds"
@@ -42251,8 +42256,8 @@
   {
     "id": "gleason-tamping-iron",
     "category": "history",
-    "title": "The Vermont railroad tamping-iron case",
-    "summary": "Fig. 108 retells Bigelow’s report of a worker surviving an iron rod through the head. The book uses the case to argue for functional reserve from paired cerebral hemispheres; it is not a complete account of later function.",
+    "title": "Phineas Gage’s Injury in Gleason’s Tamping-Iron Illustration",
+    "summary": "Gleason reproduces the case of a Vermont railroad worker who survived an iron rod passing through his head, referring to Bigelow’s report. His use of the case to argue for a reserve in paired hemispheres should not be confused with a full account of Gage’s later life or function.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42262,7 +42267,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Fig. 108 retells Bigelow’s report of a worker surviving an iron rod through the head. The book uses the case to argue for functional reserve from paired cerebral hemispheres; it is not a complete account of later function.",
+      "meaning": "Gleason reproduces the case of a Vermont railroad worker who survived an iron rod passing through his head, referring to Bigelow’s report. His use of the case to argue for a reserve in paired hemispheres should not be confused with a full account of Gage’s later life or function.",
       "aliases": [
         "Phineas Gage",
         "Bigelow"
@@ -42272,8 +42277,8 @@
   {
     "id": "gleason-lateral-ventricle-horns",
     "category": "anatomy",
-    "title": "Lateral ventricles and their horns",
-    "summary": "The lecture describes the paired lateral chambers, distinguishing anterior, middle and posterior horns, and begins locating the third ventricle between the hemispheres. Fig. 110 is the related section drawing.",
+    "title": "The Lateral Ventricles and Their Horns",
+    "summary": "Gleason separates the paired lateral spaces from the third ventricle and describes named extensions or horns. The section drawing is especially helpful because a single cut can otherwise make connected spaces look like isolated holes.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42283,7 +42288,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The lecture describes the paired lateral chambers, distinguishing anterior, middle and posterior horns, and begins locating the third ventricle between the hemispheres. Fig. 110 is the related section drawing.",
+      "meaning": "Gleason separates the paired lateral spaces from the third ventricle and describes named extensions or horns. The section drawing is especially helpful because a single cut can otherwise make connected spaces look like isolated holes.",
       "aliases": [
         "Cornua",
         "Third ventricle"
@@ -42293,8 +42298,8 @@
   {
     "id": "gleason-arbor-vitae",
     "category": "anatomy",
-    "title": "Arbor vitae of the cerebellum",
-    "summary": "The lecture describes the branching pattern of cerebellar white matter and assigns the region a role coordinating motion, alongside less reliable historical anatomical speculation.",
+    "title": "The Cerebellum’s Tree-Like White Matter",
+    "summary": "In section, the central white matter of the cerebellum has branches that explain the name arbor vitae, or tree of life. Gleason couples that visual feature with an account of coordinated movement, alongside speculations that can be read separately from the landmark.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42304,7 +42309,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The lecture describes the branching pattern of cerebellar white matter and assigns the region a role coordinating motion, alongside less reliable historical anatomical speculation.",
+      "meaning": "In section, the central white matter of the cerebellum has branches that explain the name arbor vitae, or tree of life. Gleason couples that visual feature with an account of coordinated movement, alongside speculations that can be read separately from the landmark.",
       "aliases": [
         "Tree of life"
       ]
@@ -42313,8 +42318,8 @@
   {
     "id": "gleason-brain-phosphorus",
     "category": "history",
-    "title": "Phosphorus as a nineteenth-century theory of thought",
-    "summary": "The author imagines phosphorus burning in the brain during thought and uses urinary phosphates as supposed evidence. This combustion explanation and its related claims about national intelligence are historical speculation.",
+    "title": "Why Gleason Thought Phosphorus Mattered to Thought",
+    "summary": "Gleason uses urinary phosphates to support an analogy of phosphorus burning during mental activity. The argument shows him applying the language of combustion to physiology. It does not establish his mechanism or the conclusions he drew about groups of people.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42334,7 +42339,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author imagines phosphorus burning in the brain during thought and uses urinary phosphates as supposed evidence. This combustion explanation and its related claims about national intelligence are historical speculation.",
+      "meaning": "Gleason uses urinary phosphates to support an analogy of phosphorus burning during mental activity. The argument shows him applying the language of combustion to physiology. It does not establish his mechanism or the conclusions he drew about groups of people.",
       "aliases": [
         "Brain food",
         "Phosphates"
@@ -42344,8 +42349,8 @@
   {
     "id": "gleason-cranial-nerve-names",
     "category": "anatomy",
-    "title": "Historical names for the cranial nerves",
-    "summary": "Fig. 111 and the following leaves pair cranial numbers with older terms, including patheticus (IV), portio dura (VII), portio mollis (VIII) and pneumogastric (X). The book’s function descriptions are not uniformly accurate.",
+    "title": "Patheticus, Pneumogastric, and Other Old Cranial Nerve Names",
+    "summary": "The lecture pairs numbers with names readers may find in older books: patheticus for IV, portio dura for VII, portio mollis for VIII, and pneumogastric for X. The historical mapping helps with terminology without treating every function in the lecture as current anatomy.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42365,7 +42370,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "Fig. 111 and the following leaves pair cranial numbers with older terms, including patheticus (IV), portio dura (VII), portio mollis (VIII) and pneumogastric (X). The book’s function descriptions are not uniformly accurate.",
+      "meaning": "The lecture pairs numbers with names readers may find in older books: patheticus for IV, portio dura for VII, portio mollis for VIII, and pneumogastric for X. The historical mapping helps with terminology without treating every function in the lecture as current anatomy.",
       "aliases": [
         "Patheticus",
         "Portio dura",
@@ -42377,8 +42382,8 @@
   {
     "id": "gleason-pneumogastric",
     "category": "anatomy",
-    "title": "Pneumogastric nerve in fig. 112",
-    "summary": "The vagus is pictured running toward thoracic and digestive organs. In the accompanying text the author moves from anatomy into a speculative explanation of stomach, heart, lung and brain symptoms.",
+    "title": "From the ‘Pneumogastric’ Nerve to the Vagus",
+    "summary": "Figure 112 shows the nerve extending toward structures in the chest and digestive tract. Gleason uses that reach to speculate about symptoms involving heart, lung, stomach and brain. The path in the illustration is distinct from the proposed explanations.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42403,7 +42408,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The vagus is pictured running toward thoracic and digestive organs. In the accompanying text the author moves from anatomy into a speculative explanation of stomach, heart, lung and brain symptoms.",
+      "meaning": "Figure 112 shows the nerve extending toward structures in the chest and digestive tract. Gleason uses that reach to speculate about symptoms involving heart, lung, stomach and brain. The path in the illustration is distinct from the proposed explanations.",
       "aliases": [
         "Vagus nerve",
         "Cranial nerve X"
@@ -42413,8 +42418,8 @@
   {
     "id": "gleason-spinal-roots",
     "category": "anatomy",
-    "title": "Motor and sensory filaments in the spinal nerve",
-    "summary": "Figs. 113–114 illustrate the spinal cord and joining roots. The motor–sensory root contrast is more useful than the author’s oversimplified claim about two whole halves of the cord.",
+    "title": "How Motor and Sensory Roots Join a Spinal Nerve",
+    "summary": "Figures 113 and 114 show roots joining before the nerve travels away from the cord. Gleason’s distinction between motor and sensory root functions is useful, while his claim about entire halves of the cord oversimplifies their organization.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42429,7 +42434,7 @@
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "Figs. 113–114 illustrate the spinal cord and joining roots. The motor–sensory root contrast is more useful than the author’s oversimplified claim about two whole halves of the cord.",
+      "meaning": "Figures 113 and 114 show roots joining before the nerve travels away from the cord. Gleason’s distinction between motor and sensory root functions is useful, while his claim about entire halves of the cord oversimplifies their organization.",
       "aliases": [
         "Anterior root",
         "Posterior root"
@@ -42439,8 +42444,8 @@
   {
     "id": "gleason-soothing-syrups",
     "category": "history",
-    "title": "Infant soothing syrups criticized",
-    "summary": "The author satirizes force-feeding and criticizes the use of paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup when an infant is uncomfortable.",
+    "title": "Why Gleason Criticized Infant Soothing Syrups",
+    "summary": "Gleason directs his satire at attempts to force feeding or quiet a distressed infant with proprietary products. He names paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup, giving a contemporary critique of products that could otherwise look routine from their popularity.",
     "refs": [
       {
         "book": "gleason-1875",
@@ -42455,7 +42460,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author satirizes force-feeding and criticizes the use of paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup when an infant is uncomfortable.",
+      "meaning": "Gleason directs his satire at attempts to force feeding or quiet a distressed infant with proprietary products. He names paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup, giving a contemporary critique of products that could otherwise look routine from their popularity.",
       "aliases": [
         "Paregoric",
         "Godfrey’s cordial",
@@ -42465,9 +42470,9 @@
   },
   {
     "id": "gunn1863-gunn-tight-lacing-anatomy",
-    "title": "Tight lacing and chest expansion",
+    "title": "Tight Lacing, Chest Expansion, and a Single Fashionable Waist Size",
     "category": "history",
-    "summary": "Gunn argues that external compression can limit breathing and change posture. He discusses ribs and shoulder and chest bones, and criticizes imposing one fashionable waist size on people with different builds.",
+    "summary": "Gunn links constriction to reduced chest expansion and altered posture, and discusses the ribs, shoulders and chest together. He objects to imposing one fashionable waist size across bodies with different builds.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -42492,7 +42497,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn argues that external compression can limit breathing and change posture. He discusses ribs and shoulder and chest bones, and criticizes imposing one fashionable waist size on people with different builds.",
+      "meaning": "Gunn links constriction to reduced chest expansion and altered posture, and discusses the ribs, shoulders and chest together. He objects to imposing one fashionable waist size across bodies with different builds.",
       "aliases": [
         "corset",
         "tight lacing"

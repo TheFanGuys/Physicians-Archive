@@ -1528,7 +1528,57 @@
     "buchan1825-potatoes-turnips",
     "buchan1825-broths-economy",
     "buchan1825-conserves-preserves",
-    "buchan1825-medicine-mixtures"
+    "buchan1825-medicine-mixtures",
+    "gunn1863-witch-hazel",
+    "gunn1863-compound-catalogue",
+    "gunn1863-apparent-death",
+    "gleason75-1875-edition",
+    "gleason75-model-cabinet",
+    "gleason75-swallowing",
+    "gleason75-lacteals",
+    "gleason75-digestibility-table",
+    "gleason75-commercial-pepsin",
+    "gleason75-circulatory-course",
+    "gleason75-sunlight-observations",
+    "gleason75-tear-passages",
+    "gleason75-bellows-diaphragm",
+    "gleason75-corsetry-plates",
+    "gleason75-airspace-figures",
+    "gleason75-consumption-cavities",
+    "gleason-respirometer",
+    "gleason-dress-reform",
+    "gleason-ventilation",
+    "gleason-meningeal-layers",
+    "gleason-gyrus-sulcus",
+    "gleason-tamping-iron",
+    "gleason-lateral-ventricle-horns",
+    "gleason-arbor-vitae",
+    "gleason-brain-phosphorus",
+    "gleason-cranial-nerve-names",
+    "gleason-pneumogastric",
+    "gleason-spinal-roots",
+    "gleason-soothing-syrups",
+    "gunn1863-gunn-tight-lacing-anatomy",
+    "pleurisy",
+    "pertussis",
+    "dysentery",
+    "rheumatism",
+    "gout",
+    "urinary-retention",
+    "gravel",
+    "gallstones",
+    "consumption",
+    "scurvy",
+    "rickets",
+    "hemorrhoids",
+    "sprain",
+    "american-ginseng",
+    "mayapple",
+    "cranesbill",
+    "blue-flag",
+    "butternut",
+    "sassafras",
+    "seneca-snakeroot"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -2708,7 +2758,57 @@
     "buchan1825-potatoes-turnips",
     "buchan1825-broths-economy",
     "buchan1825-conserves-preserves",
-    "buchan1825-medicine-mixtures"
+    "buchan1825-medicine-mixtures",
+    "gunn1863-witch-hazel",
+    "gunn1863-compound-catalogue",
+    "gunn1863-apparent-death",
+    "gleason75-1875-edition",
+    "gleason75-model-cabinet",
+    "gleason75-swallowing",
+    "gleason75-lacteals",
+    "gleason75-digestibility-table",
+    "gleason75-commercial-pepsin",
+    "gleason75-circulatory-course",
+    "gleason75-sunlight-observations",
+    "gleason75-tear-passages",
+    "gleason75-bellows-diaphragm",
+    "gleason75-corsetry-plates",
+    "gleason75-airspace-figures",
+    "gleason75-consumption-cavities",
+    "gleason-respirometer",
+    "gleason-dress-reform",
+    "gleason-ventilation",
+    "gleason-meningeal-layers",
+    "gleason-gyrus-sulcus",
+    "gleason-tamping-iron",
+    "gleason-lateral-ventricle-horns",
+    "gleason-arbor-vitae",
+    "gleason-brain-phosphorus",
+    "gleason-cranial-nerve-names",
+    "gleason-pneumogastric",
+    "gleason-spinal-roots",
+    "gleason-soothing-syrups",
+    "gunn1863-gunn-tight-lacing-anatomy",
+    "pleurisy",
+    "pertussis",
+    "dysentery",
+    "rheumatism",
+    "gout",
+    "urinary-retention",
+    "gravel",
+    "gallstones",
+    "consumption",
+    "scurvy",
+    "rickets",
+    "hemorrhoids",
+    "sprain",
+    "american-ginseng",
+    "mayapple",
+    "cranesbill",
+    "blue-flag",
+    "butternut",
+    "sassafras",
+    "seneca-snakeroot"
   ],
   "unresolved": [
     {
@@ -2810,6 +2910,14 @@
     {
       "id": "breathlessness",
       "reason": "Dyspnoea and asthma existing card clear enough; confirm exact King d791 glossary and inspect d393 text below preceding heading to substantively expand."
+    },
+    {
+      "id": "cranesbill",
+      "reason": "Scudder 1870 browser OCR chunk cannot use standard offset: corroborate gallotannins and judgment against exact d136 before adding further technical claims."
+    },
+    {
+      "id": "blue-flag",
+      "reason": "Scudder d152 was not re-read with confirmed chunk alignment; existing ref remains, substantive detail added from Bigelow."
     }
   ],
   "excludedInvalidRefs": [],
@@ -4155,6 +4263,140 @@
           "subject": "Villus and lacteal enlargement",
           "why": "Show how a lacteal fits among the blood vessels",
           "sourceLead": "McGregor-Robertson d175–176"
+        }
+      ]
+    },
+    {
+      "start": 1245,
+      "end": 1274,
+      "sha": "d61728fe05ceafacda94722b9676bf7a9d4319c3",
+      "imageNeeds": [
+        {
+          "id": "gleason75-swallowing",
+          "subject": "Gleason’s swallowing cross-section",
+          "why": "Shows the airway and esophagus together, the exact distinction taught by the text.",
+          "sourceLead": "Gleason 1875 d34–35."
+        },
+        {
+          "id": "gleason75-lacteals",
+          "subject": "Gleason’s lacteals illustration",
+          "why": "Shows the route from bowel toward the thoracic duct.",
+          "sourceLead": "Gleason 1875 d45–47."
+        },
+        {
+          "id": "gleason75-circulatory-course",
+          "subject": "Gleason systemic and pulmonary circulation engravings",
+          "why": "Pair the related diagrams so the two circuits can be followed rather than using a generic heart.",
+          "sourceLead": "Gleason 1875 d93–94 and d99–100."
+        },
+        {
+          "id": "gleason75-bellows-diaphragm",
+          "subject": "Gleason’s rib-and-diaphragm engraving",
+          "why": "Anchors the bellows analogy to the actual relative position of ribs and diaphragm.",
+          "sourceLead": "Gleason 1875 d144–145."
+        },
+        {
+          "id": "gleason75-corsetry-plates",
+          "subject": "Gleason’s comparative corsetry engravings",
+          "why": "Use as historical argument with caption, not present-day proof of the depicted organ displacement.",
+          "sourceLead": "Gleason 1875 d146,148–151."
+        },
+        {
+          "id": "gleason75-airspace-figures",
+          "subject": "Gleason’s branching-airway and air-cell figures",
+          "why": "Shows the structural transition, not just a generic lung image.",
+          "sourceLead": "Gleason 1875 d158,161–162."
+        },
+        {
+          "id": "gleason75-consumption-cavities",
+          "subject": "Gleason’s original diseased-lung pathology illustrations",
+          "why": "The actual illustrated nodules and cavities are the substance of the card.",
+          "sourceLead": "Gleason 1875 d163–166."
+        },
+        {
+          "id": "gleason-dress-reform",
+          "subject": "Fig. 101 shoulder-supported garment",
+          "why": "Shows exactly where the garment shifts support.",
+          "sourceLead": "Gleason 1875 d174–176."
+        },
+        {
+          "id": "gleason-meningeal-layers",
+          "subject": "Fig. 106 meningeal layers",
+          "why": "Shows all three coverings relative to skull and scalp.",
+          "sourceLead": "Gleason 1875 d182."
+        },
+        {
+          "id": "gleason-lateral-ventricle-horns",
+          "subject": "Fig. 110 sectional view",
+          "why": "Shows depth and relation of the chambers and their extensions.",
+          "sourceLead": "Gleason 1875 d185."
+        },
+        {
+          "id": "gleason-pneumogastric",
+          "subject": "Fig. 112 course of the vagus",
+          "why": "Directly illustrates why one nerve is discussed across multiple organs.",
+          "sourceLead": "Gleason 1875 d190–193."
+        },
+        {
+          "id": "gleason-spinal-roots",
+          "subject": "Figs. 113–114 motor and sensory roots",
+          "why": "Makes root joining visible.",
+          "sourceLead": "Gleason 1875 d198–199."
+        }
+      ]
+    },
+    {
+      "start": 61,
+      "end": 80,
+      "sha": "e21a3ce016ee2c4353ff05609a4610b81d79a062",
+      "imageNeeds": [
+        {
+          "id": "gravel",
+          "subject": "King’s uric-acid crystal studies",
+          "why": "Allows readers to distinguish the photographed or drawn crystals from the plain-language idea of sediment.",
+          "sourceLead": "King 1858 d453 diagram and signposted Figs. 21, 23, 26, 33."
+        },
+        {
+          "id": "american-ginseng",
+          "subject": "Plate XXIX: American ginseng",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 86, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "mayapple",
+          "subject": "Plate XXII: Mayapple",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 32, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "cranesbill",
+          "subject": "Plate VIII: Wild geranium",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 82, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "blue-flag",
+          "subject": "Plate XVI: Northern blue flag",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 160, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "butternut",
+          "subject": "Plate XXXII: Butternut",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 121, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "sassafras",
+          "subject": "Plate XXXV: Sassafras",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 150, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
+        },
+        {
+          "id": "seneca-snakeroot",
+          "subject": "Plate XXX: Seneca snakeroot",
+          "why": "Original botanical studies make the identification landmarks visible.",
+          "sourceLead": "The source for the adjacent Bigelow monograph; likely digital 103, from the in-app 60-plate inventory. Verify exact plate catalog before assigning."
         }
       ]
     }
