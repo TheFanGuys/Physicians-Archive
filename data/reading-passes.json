@@ -7,55 +7,408 @@
     "last": 439,
     "method": "Continuous reading of the Archive transcription. King’s digestive section starts after the nightmare discussion on page 403 and finishes at the top of page 440. The original wording has not been proofread against every scan.",
     "threads": [
-      {"page":404,"label":"Indigestion was not one pattern","text":"King opens by saying patients rarely had exactly the same symptoms. He then gives Avery room to distinguish acid complaints, complaints he assigned to the liver, and complaints he linked to irritation. Read Avery’s classification across pages 404–406, not as a modern diagnosis.","topic":"dyspepsia"},
-      {"page":408,"label":"Why King sometimes withheld medicine","text":"After listing medicines he thought useful for acidity, King argues that a doctor ought to know what effect is wanted before giving one. On pages 410–411 he treats unhurried eating, ordinary movement, and sleep as part of management, not afterthoughts.","topic":"dyspepsia"},
-      {"page":414,"label":"Paint work and lead exposure","text":"King connects painters’ colic with work in paint, plumbing, type founding, and mining. His next page describes keeping workplace contamination away from food and the home, separate from his now-obsolete attempts to treat poisoning.","topic":"lead-colic"},
-      {"page":417,"label":"Water brash versus heartburn","text":"King distinguishes watery regurgitation from the burning he calls heartburn. He calls relief from antacids temporary, an important difference from his claims about preventing recurrence.","topic":"heartburn"},
-      {"page":418,"label":"One symptom, different situations","text":"In the vomiting chapter, King separates stomach complaints from motion at sea and vomiting during pregnancy. He says there is no single specific remedy for the latter.","topic":"vomiting"},
-      {"page":420,"label":"Two illnesses called cholera","text":"King explicitly separates epidemic cholera from the warm-season vomiting and diarrhea he calls cholera morbus. In the epidemic chapter he describes profound thirst and collapse, discusses possible causes, and ends with the role of local health boards.","topic":"epidemic-cholera-king"},
-      {"page":427,"label":"When food looked normal but caused illness","text":"King distinguishes milk sickness from the preceding illness and suspects something eaten by cows affected their milk and butter. He notes that the food need not look spoiled.","topic":"milk-sickness"},
-      {"page":431,"label":"Why summer complaint got a section of its own","text":"The text separates ordinary and chronic diarrhea, then gives a separate account of summer complaint in infants, with descriptions of thirst, watery stools, and rapid loss of strength.","topic":"summer-complaint"},
-      {"page":435,"label":"What King meant by sick headache","text":"King describes recognizable changes in vision before the pain, nausea, and retreat from light and noise. The term tells you what he observed; it is not a retrospective diagnosis for all his patients.","topic":"headache"},
-      {"page":438,"label":"Finding worms did not settle the cause","text":"King explicitly warns that finding worms during another illness did not prove they caused that illness. He gives more weight to particular findings than to the very broad list of symptoms in his chapter.","topic":"intestinal-worms-king"}
+      {
+        "page": 404,
+        "label": "Indigestion was not one pattern",
+        "text": "King opens by saying patients rarely had exactly the same symptoms. He then gives Avery room to distinguish acid complaints, complaints he assigned to the liver, and complaints he linked to irritation. Read Avery’s classification across pages 404–406, not as a modern diagnosis.",
+        "topic": "dyspepsia"
+      },
+      {
+        "page": 408,
+        "label": "Why King sometimes withheld medicine",
+        "text": "After listing medicines he thought useful for acidity, King argues that a doctor ought to know what effect is wanted before giving one. On pages 410–411 he treats unhurried eating, ordinary movement, and sleep as part of management, not afterthoughts.",
+        "topic": "dyspepsia"
+      },
+      {
+        "page": 414,
+        "label": "Paint work and lead exposure",
+        "text": "King connects painters’ colic with work in paint, plumbing, type founding, and mining. His next page describes keeping workplace contamination away from food and the home, separate from his now-obsolete attempts to treat poisoning.",
+        "topic": "lead-colic"
+      },
+      {
+        "page": 417,
+        "label": "Water brash versus heartburn",
+        "text": "King distinguishes watery regurgitation from the burning he calls heartburn. He calls relief from antacids temporary, an important difference from his claims about preventing recurrence.",
+        "topic": "heartburn"
+      },
+      {
+        "page": 418,
+        "label": "One symptom, different situations",
+        "text": "In the vomiting chapter, King separates stomach complaints from motion at sea and vomiting during pregnancy. He says there is no single specific remedy for the latter.",
+        "topic": "vomiting"
+      },
+      {
+        "page": 420,
+        "label": "Two illnesses called cholera",
+        "text": "King explicitly separates epidemic cholera from the warm-season vomiting and diarrhea he calls cholera morbus. In the epidemic chapter he describes profound thirst and collapse, discusses possible causes, and ends with the role of local health boards.",
+        "topic": "epidemic-cholera-king"
+      },
+      {
+        "page": 427,
+        "label": "When food looked normal but caused illness",
+        "text": "King distinguishes milk sickness from the preceding illness and suspects something eaten by cows affected their milk and butter. He notes that the food need not look spoiled.",
+        "topic": "milk-sickness"
+      },
+      {
+        "page": 431,
+        "label": "Why summer complaint got a section of its own",
+        "text": "The text separates ordinary and chronic diarrhea, then gives a separate account of summer complaint in infants, with descriptions of thirst, watery stools, and rapid loss of strength.",
+        "topic": "summer-complaint"
+      },
+      {
+        "page": 435,
+        "label": "What King meant by sick headache",
+        "text": "King describes recognizable changes in vision before the pain, nausea, and retreat from light and noise. The term tells you what he observed; it is not a retrospective diagnosis for all his patients.",
+        "topic": "headache"
+      },
+      {
+        "page": 438,
+        "label": "Finding worms did not settle the cause",
+        "text": "King explicitly warns that finding worms during another illness did not prove they caused that illness. He gives more weight to particular findings than to the very broad list of symptoms in his chapter.",
+        "topic": "intestinal-worms-king"
+      }
     ],
     "pages": [
-      {"page":403,"text":"The nightmare discussion closes; the digestive section opens with indigestion, its gradual onset, and its variable presentation."},
-      {"page":404,"text":"The main symptom list includes fullness, erratic appetite, sour belching, water brash, and other complaints. The author then gives Avery’s first digestive pattern."},
-      {"page":405,"text":"Avery’s second and third patterns distinguish symptoms he associated with bile and those he attributed to irritability; the text links appetite and mood in period terms."},
-      {"page":406,"text":"The discussion turns to urinary deposits and illustrations of crystals. King acknowledges that he sometimes saw one such finding without recognizable disease."},
-      {"page":407,"text":"Hasty chewing and sedentary habits appear among his proposed causes. King divides care into medical and hygienic measures and says patients did not respond uniformly."},
-      {"page":408,"text":"After listing approaches to bowel function and acidity, King challenges giving medicine without a definite intended effect."},
-      {"page":409,"text":"King separates the main problem from accompanying gas, urinary discomfort, nausea, and pain. He cross-references his separate water-brash and headache entries."},
-      {"page":410,"text":"The dietary discussion gives more weight to food the individual tolerates, pace of eating, and meal size than to a single menu shared by everyone."},
-      {"page":411,"text":"The lifestyle discussion ends with exercise and sleep. King introduces three different kinds of colic and describes the flatulent form as shifting, griping pain."},
-      {"page":412,"text":"The infant-colic passage names several possible feeding and bowel factors and describes distress. The heading for bilious colic begins near the end."},
-      {"page":413,"text":"King describes bilious colic as increasingly severe pain with tenderness, vomiting, and obstinate constipation, separating signs he considered favorable from signs of decline."},
-      {"page":414,"text":"The subject changes to painters’ colic. King identifies lead exposure, names occupations where he saw risk, and discusses forearm weakness and a blue line at the gum."},
-      {"page":415,"text":"Workplace hygiene and keeping contaminated work clothes away from home appear in the lead section. Water brash starts below it."},
-      {"page":416,"text":"King describes the recurring watery discharge and lists circumstances he linked to it. He distinguishes watery regurgitation from a frothy material he examined microscopically."},
-      {"page":417,"text":"The microscope description ends. King calls burning that rises toward the throat heartburn and separates temporary antacid relief from preventing recurrence."},
-      {"page":418,"text":"The vomiting entry considers motion at sea and pregnancy separately. Jaundice opens with changes in skin, eyes, stool, and urine."},
-      {"page":419,"text":"King lists several explanations for jaundice, including gallstones and pressure on the bile duct, and distinguishes what he thought were unfavorable signs."},
-      {"page":420,"text":"Jaundice ends; epidemic cholera begins with the features of the illness and its arrival in North America as recorded by King."},
-      {"page":421,"text":"King describes three stages: early digestive changes, repeated watery losses with painful cramps, and severe collapse."},
-      {"page":422,"text":"He records signs of returning strength and warmth among survivors and catalogs competing theories of cholera’s cause."},
-      {"page":423,"text":"King gives different aims for the early and active stages, focusing on the frequent losses and vomiting. His medicines here reflect his era."},
-      {"page":424,"text":"The account shifts to nursing the collapsed patient, warmth, and recovery. King mentions treating a small group of patients in 1849–50, an account from his own practice."},
-      {"page":425,"text":"The epidemic section closes with household cleanliness and local boards of health. The different heading, cholera morbus, begins below."},
-      {"page":426,"text":"King describes sudden vomiting, griping, and watery or bilious stools; he explains how he tried to distinguish this syndrome from dysentery and ordinary diarrhea."},
-      {"page":427,"text":"King moves from convalescence to milk sickness. He connects it with affected cattle and says milk or butter might look normal."},
-      {"page":428,"text":"The milk-sickness account expands on persistent vomiting and severe weakness. King wanted someone to examine the vomited material with a microscope."},
-      {"page":429,"text":"Diarrhea is classified by what was passed. King distinguishes his categories by observations such as visible food, mucus, color, and consistency."},
-      {"page":430,"text":"King describes diet during bowel illness. The named foods include rice, barley water, arrowroot, and toast water; he describes reintroducing some foods as appetite returned."},
-      {"page":431,"text":"Chronic diarrhea receives a separate treatment discussion, including astringents such as blackberry root and wild geranium. The infant section begins at the bottom."},
-      {"page":432,"text":"Summer complaint is described as an infant illness with watery stools, thirst, sunken eyes, and rapid loss of strength, especially in warm months."},
-      {"page":433,"text":"King’s nursing account includes room air and cleanliness alongside period medicines. Constipation begins near the end of the page."},
-      {"page":434,"text":"The author distinguishes relieving constipation from addressing an underlying illness and warns against making a regular habit of strong purgatives."},
-      {"page":435,"text":"King describes visual disturbance, intense pain, nausea, and light and noise sensitivity in his account of sick headache."},
-      {"page":436,"text":"After additional headache observations, King describes tympanites: an unusually tense, gas-distended abdomen and the drum-like sound he associated with some cases."},
-      {"page":437,"text":"The distension chapter ends. The worms chapter begins with distinctions between types and where he understood them to occur."},
-      {"page":438,"text":"King distinguishes observation of worms from proof that they caused the accompanying illness, even though he interprets many nonspecific symptoms as possible signs."},
-      {"page":439,"text":"King summarizes two goals in his worm treatment: removing parasites and what he called restoring tone. The final lines of that section continue onto the next page."}
+      {
+        "page": 403,
+        "text": "The nightmare discussion closes; the digestive section opens with indigestion, its gradual onset, and its variable presentation."
+      },
+      {
+        "page": 404,
+        "text": "The main symptom list includes fullness, erratic appetite, sour belching, water brash, and other complaints. The author then gives Avery’s first digestive pattern."
+      },
+      {
+        "page": 405,
+        "text": "Avery’s second and third patterns distinguish symptoms he associated with bile and those he attributed to irritability; the text links appetite and mood in period terms."
+      },
+      {
+        "page": 406,
+        "text": "The discussion turns to urinary deposits and illustrations of crystals. King acknowledges that he sometimes saw one such finding without recognizable disease."
+      },
+      {
+        "page": 407,
+        "text": "Hasty chewing and sedentary habits appear among his proposed causes. King divides care into medical and hygienic measures and says patients did not respond uniformly."
+      },
+      {
+        "page": 408,
+        "text": "After listing approaches to bowel function and acidity, King challenges giving medicine without a definite intended effect."
+      },
+      {
+        "page": 409,
+        "text": "King separates the main problem from accompanying gas, urinary discomfort, nausea, and pain. He cross-references his separate water-brash and headache entries."
+      },
+      {
+        "page": 410,
+        "text": "The dietary discussion gives more weight to food the individual tolerates, pace of eating, and meal size than to a single menu shared by everyone."
+      },
+      {
+        "page": 411,
+        "text": "The lifestyle discussion ends with exercise and sleep. King introduces three different kinds of colic and describes the flatulent form as shifting, griping pain."
+      },
+      {
+        "page": 412,
+        "text": "The infant-colic passage names several possible feeding and bowel factors and describes distress. The heading for bilious colic begins near the end."
+      },
+      {
+        "page": 413,
+        "text": "King describes bilious colic as increasingly severe pain with tenderness, vomiting, and obstinate constipation, separating signs he considered favorable from signs of decline."
+      },
+      {
+        "page": 414,
+        "text": "The subject changes to painters’ colic. King identifies lead exposure, names occupations where he saw risk, and discusses forearm weakness and a blue line at the gum."
+      },
+      {
+        "page": 415,
+        "text": "Workplace hygiene and keeping contaminated work clothes away from home appear in the lead section. Water brash starts below it."
+      },
+      {
+        "page": 416,
+        "text": "King describes the recurring watery discharge and lists circumstances he linked to it. He distinguishes watery regurgitation from a frothy material he examined microscopically."
+      },
+      {
+        "page": 417,
+        "text": "The microscope description ends. King calls burning that rises toward the throat heartburn and separates temporary antacid relief from preventing recurrence."
+      },
+      {
+        "page": 418,
+        "text": "The vomiting entry considers motion at sea and pregnancy separately. Jaundice opens with changes in skin, eyes, stool, and urine."
+      },
+      {
+        "page": 419,
+        "text": "King lists several explanations for jaundice, including gallstones and pressure on the bile duct, and distinguishes what he thought were unfavorable signs."
+      },
+      {
+        "page": 420,
+        "text": "Jaundice ends; epidemic cholera begins with the features of the illness and its arrival in North America as recorded by King."
+      },
+      {
+        "page": 421,
+        "text": "King describes three stages: early digestive changes, repeated watery losses with painful cramps, and severe collapse."
+      },
+      {
+        "page": 422,
+        "text": "He records signs of returning strength and warmth among survivors and catalogs competing theories of cholera’s cause."
+      },
+      {
+        "page": 423,
+        "text": "King gives different aims for the early and active stages, focusing on the frequent losses and vomiting. His medicines here reflect his era."
+      },
+      {
+        "page": 424,
+        "text": "The account shifts to nursing the collapsed patient, warmth, and recovery. King mentions treating a small group of patients in 1849–50, an account from his own practice."
+      },
+      {
+        "page": 425,
+        "text": "The epidemic section closes with household cleanliness and local boards of health. The different heading, cholera morbus, begins below."
+      },
+      {
+        "page": 426,
+        "text": "King describes sudden vomiting, griping, and watery or bilious stools; he explains how he tried to distinguish this syndrome from dysentery and ordinary diarrhea."
+      },
+      {
+        "page": 427,
+        "text": "King moves from convalescence to milk sickness. He connects it with affected cattle and says milk or butter might look normal."
+      },
+      {
+        "page": 428,
+        "text": "The milk-sickness account expands on persistent vomiting and severe weakness. King wanted someone to examine the vomited material with a microscope."
+      },
+      {
+        "page": 429,
+        "text": "Diarrhea is classified by what was passed. King distinguishes his categories by observations such as visible food, mucus, color, and consistency."
+      },
+      {
+        "page": 430,
+        "text": "King describes diet during bowel illness. The named foods include rice, barley water, arrowroot, and toast water; he describes reintroducing some foods as appetite returned."
+      },
+      {
+        "page": 431,
+        "text": "Chronic diarrhea receives a separate treatment discussion, including astringents such as blackberry root and wild geranium. The infant section begins at the bottom."
+      },
+      {
+        "page": 432,
+        "text": "Summer complaint is described as an infant illness with watery stools, thirst, sunken eyes, and rapid loss of strength, especially in warm months."
+      },
+      {
+        "page": 433,
+        "text": "King’s nursing account includes room air and cleanliness alongside period medicines. Constipation begins near the end of the page."
+      },
+      {
+        "page": 434,
+        "text": "The author distinguishes relieving constipation from addressing an underlying illness and warns against making a regular habit of strong purgatives."
+      },
+      {
+        "page": 435,
+        "text": "King describes visual disturbance, intense pain, nausea, and light and noise sensitivity in his account of sick headache."
+      },
+      {
+        "page": 436,
+        "text": "After additional headache observations, King describes tympanites: an unusually tense, gas-distended abdomen and the drum-like sound he associated with some cases."
+      },
+      {
+        "page": 437,
+        "text": "The distension chapter ends. The worms chapter begins with distinctions between types and where he understood them to occur."
+      },
+      {
+        "page": 438,
+        "text": "King distinguishes observation of worms from proof that they caused the accompanying illness, even though he interprets many nonspecific symptoms as possible signs."
+      },
+      {
+        "page": 439,
+        "text": "King summarizes two goals in his worm treatment: removing parasites and what he called restoring tone. The final lines of that section continue onto the next page."
+      }
+    ]
+  },
+  {
+    "id": "king-1858-urinary-bleeding",
+    "book": "king-1858",
+    "title": "King on kidney disease, urinary symptoms, and bleeding",
+    "first": 440,
+    "last": 466,
+    "method": "Digital pages 440–466 (printed pages 432–458), reviewed in order from the body text. These notes distinguish King’s observations from his explanations and historical treatments.",
+    "threads": [
+      {
+        "page": 441,
+        "label": "A finding was not always a diagnosis",
+        "text": "King distinguishes a temporary finding of albumen from persistent findings and uses Bright’s disease as an umbrella term for several kidney changes.",
+        "topic": "bright-disease"
+      },
+      {
+        "page": 444,
+        "label": "The urine sugar and the explanation are separate",
+        "text": "King describes thirst, wasting, and sugar in urine. The next page gives his speculative explanation, not a cause demonstrated by the urine test.",
+        "topic": "diabetes-king"
+      },
+      {
+        "page": 446,
+        "label": "Not making urine vs. not emptying the bladder",
+        "text": "Compare pages 446–447, where King describes scant output without a full bladder, with 448–449, where he describes a bladder that does not empty.",
+        "topic": "urine-suppression"
+      },
+      {
+        "page": 448,
+        "label": "When a full bladder would not empty",
+        "text": "King distinguishes blockage from loss of bladder function and names several plausible mechanisms rather than supplying one answer for all cases.",
+        "topic": "urinary-retention"
+      },
+      {
+        "page": 450,
+        "label": "Nighttime wetting and persistent leakage",
+        "text": "King discusses both under enuresis but treats age and persistent leakage as relevant differences.",
+        "topic": "urinary-incontinence"
+      },
+      {
+        "page": 452,
+        "label": "When ‘gravel’ became a stone",
+        "text": "Gravel could describe fine material that passed or deposits that accumulated. King opens separate accounts for uric acid, phosphates, and calcium oxalate.",
+        "topic": "gravel"
+      },
+      {
+        "page": 455,
+        "label": "Different-looking crystals and stones",
+        "text": "Compare the white phosphate deposits with the dark, rough calcium oxalate stones King calls mulberry calculi.",
+        "topic": "oxalic-gravel"
+      },
+      {
+        "page": 459,
+        "label": "A cause King said was conjectural",
+        "text": "The cystine account shows how a recognizable crystal form could coexist with uncertainty about its origin.",
+        "topic": "cystine-deposits"
+      },
+      {
+        "page": 460,
+        "label": "A nosebleed could be local or accompany illness",
+        "text": "King discusses a direct injury to the nose separately from bleeding he associated with a broader illness.",
+        "topic": "nosebleed"
+      },
+      {
+        "page": 462,
+        "label": "Blood coughed up vs. blood vomited",
+        "text": "King compares the act that brings up blood and what comes with it. On page 464 he notes a confounder: swallowed blood from the nose or mouth.",
+        "topic": "hemoptysis"
+      },
+      {
+        "page": 464,
+        "label": "Swallowed blood can confuse the account",
+        "text": "King explicitly considers bleeding from the gums, mouth, or nose that was mistaken for bleeding from the stomach.",
+        "topic": "hematemesis"
+      },
+      {
+        "page": 465,
+        "label": "Red urine was not always blood",
+        "text": "King lists beet color among the possible look-alikes and discusses comparing several urinary sources when blood was present.",
+        "topic": "hematuria"
+      }
+    ],
+    "pages": [
+      {
+        "page": 440,
+        "text": "Closes the discussion of intestinal worms, then opens the urinary chapter. King points elsewhere for kidney and bladder inflammation and for blood in urine. Figure 29 shows residue from healthy urine."
+      },
+      {
+        "page": 441,
+        "text": "King describes the period albumen tests, their possible interferences, and the difference between a transient finding and persistent albumen. He then gives his symptom list and possible causes of Bright’s disease."
+      },
+      {
+        "page": 442,
+        "text": "King states that he could not rely on one specific treatment and outlines two aims: relieving irritation and addressing changes he saw in the blood. The carpenter’s case begins at the bottom of the page."
+      },
+      {
+        "page": 443,
+        "text": "The carpenter recounts longstanding symptoms and an injury while lifting timber. King records a urine test and follows vomiting, sleep, and albumen across several visits. He also records that a plaster left a large sore."
+      },
+      {
+        "page": 444,
+        "text": "The carpenter’s record continues through a later follow-up. King then begins diabetes, describing thirst, nocturnal urination, wasting, and sugar in urine, before introducing the first laboratory tests."
+      },
+      {
+        "page": 445,
+        "text": "Continues the discussion of sugar tests and fermentation, then turns to what King thought caused diabetes and the tonics and other measures recorded in 1858."
+      },
+      {
+        "page": 446,
+        "text": "Finishes King’s diabetes diet and a single case he reported. The next chapter defines suppression as a fall in output by the kidneys, not inability to empty a full bladder. Figure 31 shows forms of salt crystals."
+      },
+      {
+        "page": 447,
+        "text": "King follows suppression from apparently mild signs to confusion and coma. He explicitly says the cause is unclear, offers several possibilities, and records how he and contemporaries responded."
+      },
+      {
+        "page": 448,
+        "text": "King moves from suppression to retention. A hard, enlarged bladder, urgency, and occasional dribbling are important clues in his account. He distinguishes painful flow, flow by drops, and inability to void."
+      },
+      {
+        "page": 449,
+        "text": "Continues the distinctions between inflammatory and paralytic retention. In one case King describes impacted stool; he also warns that rough catheter attempts can injure the urethra."
+      },
+      {
+        "page": 450,
+        "text": "Closes the retention discussion with painful flow and urinary complaints in children. The enuresis section begins here and separates possible causes of leakage from its appearance."
+      },
+      {
+        "page": 451,
+        "text": "Finishes enuresis, including King’s discussion of bedtime routines and protecting skin from persistent leakage. Starts gravel with the distinction between deposits in a vessel and deposits within the urinary tract."
+      },
+      {
+        "page": 452,
+        "text": "Discusses variation between urine specimens and historical explanations of urea. For gravel, King follows traveling pain from loin to groin and contrasts fine grains that pass with layered stones that remain."
+      },
+      {
+        "page": 453,
+        "text": "Uric or lithic acid gravel begins with colored deposits and Figure 33’s crystal shapes. King lists associations such as gout, then separates those observations from his own oxygenization theory."
+      },
+      {
+        "page": 454,
+        "text": "Finishes uric-acid gravel and starts phosphate gravel. King distinguishes amorphous calcium phosphate, crystalline triple phosphate, and mixed deposits, and gives his theories for their appearance."
+      },
+      {
+        "page": 455,
+        "text": "Records King’s historical approach to phosphate gravel and his observation that phosphate and uric-acid findings could alternate. Introduces calcium oxalate shapes and the rough, dark ‘mulberry’ stone."
+      },
+      {
+        "page": 456,
+        "text": "Continues the oxalate account, including King’s theories about digestion and oxygenization and the changes in his approach when the sediment changed."
+      },
+      {
+        "page": 457,
+        "text": "Closes the oxalate discussion and introduces ammonium urate sediment. King describes dark or brick-red deposits that can appear on cooling and distinguishes these from deposits he thought had formed inside the bladder."
+      },
+      {
+        "page": 458,
+        "text": "Figures 36 and 37 show hippuric-acid forms, including long prisms and needle-like tufts. King distinguishes observations after benzoic acid from his other theories. Figure 38 introduces cystine."
+      },
+      {
+        "page": 459,
+        "text": "Compares cystine plates and rosettes with salt crystals, says their origin is conjectural, and concludes the discussion of gravel. Then begins hemorrhage and King’s historical division into active and passive bleeding."
+      },
+      {
+        "page": 460,
+        "text": "Finishes King’s description of red and white blood corpuscles and directs readers elsewhere for heavy menstrual bleeding. Opens epistaxis with onset, quantity, recurrence, and possible causes."
+      },
+      {
+        "page": 461,
+        "text": "Finishes the nosebleed discussion, including pressure and historical packing. Begins bleeding from the lungs, describing coughing or hawking, froth, and amounts from flecks to large discharges."
+      },
+      {
+        "page": 462,
+        "text": "King lists possible sources and triggers for coughing up blood, compares it with vomiting blood, and turns to the measures recorded in the period to control it."
+      },
+      {
+        "page": 463,
+        "text": "Closes King’s lung-bleeding discussion, then introduces hematemesis: dark or clotted blood mixed with stomach contents and preceded in some examples by nausea or fullness."
+      },
+      {
+        "page": 464,
+        "text": "King notes that nose or mouth blood could be swallowed and then vomited. He discusses historical management, then defines hematuria broadly rather than treating the bladder as the only source."
+      },
+      {
+        "page": 465,
+        "text": "Compares King’s descriptions of bleeding from the kidneys, ureters, bladder, and urethra. Beets and other colorants are described as look-alikes. The page lists possible causes and begins the treatment section."
+      },
+      {
+        "page": 466,
+        "text": "Closes hematuria with cases associated with stones, cases of uncertain origin, and obstruction by clots. The bottom of the page opens a new section, constitutional diseases, and introduces cancer."
+      }
     ]
   }
 ]

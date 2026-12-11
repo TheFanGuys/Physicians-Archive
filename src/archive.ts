@@ -327,7 +327,7 @@ function bookCards(id=''){
 const conditionGroups=[
  ['breathing','Breathing and throat'],['digestion','Digestion'],['rash','Fevers and rashes'],
  ['skin','Skin and injuries'],['pain','Pain, mobility and injury'],['eyes','Eyes, ears and mouth'],
- ['circulation','Heart and circulation'],['other','Other ailments']
+ ['circulation','Heart and circulation'],['urinary','Kidneys and urinary tract'],['other','Other ailments']
 ] as const;
 function ailmentDesk(group='',query=''){
  const label=conditionGroups.find(([k])=>k===group)?.[1];
