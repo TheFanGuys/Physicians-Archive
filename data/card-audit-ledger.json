@@ -1498,7 +1498,37 @@
     "kneipp-my-will-imprint",
     "purinton-publication-leaves",
     "jones-scudder-joint-title",
-    "jack-in-the-pulpit"
+    "jack-in-the-pulpit",
+    "mr1890-arsenic-wallpaper",
+    "mr1890-megrim",
+    "mr1890-somnambulism",
+    "mr1890-spinal-myelitis",
+    "mr1890-hemiplegia",
+    "mr1890-face-palsy",
+    "mr1890-locomotor-ataxy",
+    "mr1890-lead-palsy",
+    "mr1890-epileptic-aura",
+    "mr1890-chorea",
+    "mr1890-tetanus-tetany",
+    "mr1890-tic-douloureux",
+    "mr1890-alimentary-canal",
+    "mr1890-peritoneum-mesentery",
+    "mr1890-abdominal-regions",
+    "mr1890-dental-structure",
+    "mr1890-salivary-glands",
+    "mr1890-intestinal-villi",
+    "mr1890-osmotic-experiment",
+    "buchan-scrofula-glands-buchan-1825",
+    "buchan-itch-laundry-buchan-1825",
+    "buchan-asthma-metal-fumes-buchan-1825",
+    "buchan-apoplexy-case-buchan-1825",
+    "buchan-heartburn-name-buchan-1825",
+    "buchan1825-mineral-waters-chemistry",
+    "buchan1825-common-diet",
+    "buchan1825-potatoes-turnips",
+    "buchan1825-broths-economy",
+    "buchan1825-conserves-preserves",
+    "buchan1825-medicine-mixtures"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -2648,7 +2678,37 @@
     "kneipp-my-will-imprint",
     "purinton-publication-leaves",
     "jones-scudder-joint-title",
-    "jack-in-the-pulpit"
+    "jack-in-the-pulpit",
+    "mr1890-arsenic-wallpaper",
+    "mr1890-megrim",
+    "mr1890-somnambulism",
+    "mr1890-spinal-myelitis",
+    "mr1890-hemiplegia",
+    "mr1890-face-palsy",
+    "mr1890-locomotor-ataxy",
+    "mr1890-lead-palsy",
+    "mr1890-epileptic-aura",
+    "mr1890-chorea",
+    "mr1890-tetanus-tetany",
+    "mr1890-tic-douloureux",
+    "mr1890-alimentary-canal",
+    "mr1890-peritoneum-mesentery",
+    "mr1890-abdominal-regions",
+    "mr1890-dental-structure",
+    "mr1890-salivary-glands",
+    "mr1890-intestinal-villi",
+    "mr1890-osmotic-experiment",
+    "buchan-scrofula-glands-buchan-1825",
+    "buchan-itch-laundry-buchan-1825",
+    "buchan-asthma-metal-fumes-buchan-1825",
+    "buchan-apoplexy-case-buchan-1825",
+    "buchan-heartburn-name-buchan-1825",
+    "buchan1825-mineral-waters-chemistry",
+    "buchan1825-common-diet",
+    "buchan1825-potatoes-turnips",
+    "buchan1825-broths-economy",
+    "buchan1825-conserves-preserves",
+    "buchan1825-medicine-mixtures"
   ],
   "unresolved": [
     {
@@ -4064,6 +4124,37 @@
           "subject": "Thornton’s ginger wood engraving",
           "why": "A specific original illustration explains the Henderson and Bewick credits.",
           "sourceLead": "Thornton 1810 digital 19"
+        }
+      ]
+    },
+    {
+      "start": 943,
+      "end": 972,
+      "sha": "2ef561fc20a83e8944940fbaf286d6d29547436b",
+      "imageNeeds": [
+        {
+          "id": "mr1890-alimentary-canal",
+          "subject": "Figure 86: digestive canal",
+          "why": "Follow the digestive route and distinguish side structures",
+          "sourceLead": "McGregor-Robertson d165–166"
+        },
+        {
+          "id": "mr1890-abdominal-regions",
+          "subject": "Figure 87: nine abdominal regions",
+          "why": "Show exact positions of the nine labels",
+          "sourceLead": "McGregor-Robertson d167"
+        },
+        {
+          "id": "mr1890-dental-structure",
+          "subject": "Longitudinal tooth section",
+          "why": "Show enamel, dentine, pulp and cementum in relation",
+          "sourceLead": "McGregor-Robertson d172–173"
+        },
+        {
+          "id": "mr1890-intestinal-villi",
+          "subject": "Villus and lacteal enlargement",
+          "why": "Show how a lacteal fits among the blood vessels",
+          "sourceLead": "McGregor-Robertson d175–176"
         }
       ]
     }
