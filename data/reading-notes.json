@@ -1710,9 +1710,9 @@
   },
   {
     "id": "scudder-specific-medication",
-    "title": "Scudder’s “specific medication”",
+    "title": "Scudder’s specific medication: why a fast pulse was not enough",
     "category": "conditions",
-    "summary": "Scudder’s method began with the particular function he thought was disturbed, rather than with the disease name. For him, a fast pulse alone was not enough: he looked separately at its strength, circulation in small vessels, and signs he attributed to the nervous system. His example shows how the Eclectic physician tried to match patterns rather than prescribe by symptom name. The pairings he proposed are historical, not a present-day way to select a medicine.",
+    "summary": "For Scudder, two patients with equally fast pulses might be in different states: one had a strong beat, another a feeble one. He also considered whether blood was moving freely through small vessels and whether the nervous system appeared excited. He applied the same reasoning to the tongue, distinguishing a white coat over pale tissue from a brown coat over deep-red tissue. These examples show what he meant by ‘specific’: the choice depended on a group of signs, not a disease label. They describe his diagnostic theory, not validated prescribing rules.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -1728,9 +1728,9 @@
   },
   {
     "id": "scudder-office-pharmacy",
-    "title": "The nineteenth-century office pharmacy",
+    "title": "Inside a country doctor's office pharmacy",
     "category": "preparations",
-    "summary": "Scudder argued that a country physician who knew how a preparation was made could judge a seller’s stock and supervise work instead of relying on the label. His orderly office image is concrete: a cupboard with tin percolators, a mortar, and separately stocked liquid and crude material. He preferred a tidy working setup to an office full of discarded roots and barks. The chapter treats pharmacy as a practical part of training, not a demand to make every medicine on site.",
+    "summary": "Scudder pictured a cupboard holding six tin percolators and a large mortar. A country doctor might stock alcohol, gather local material when it was in season, and order other supplies from a wholesaler. But he did not expect a doctor to make every preparation. His point was that knowing what good workmanship looked like helped physicians and students judge purchases as well as prepare their own stock.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -3562,8 +3562,8 @@
   {
     "id": "goldenseal",
     "category": "botanicals",
-    "title": "Goldenseal",
-    "summary": "Goldenseal is Hydrastis canadensis, the yellow-rooted plant in Scudder’s Hydrastis entry. Bigelow’s goldthread is Coptis trifolia, a different plant of northern bogs. Scudder writes briefly because he expected readers to know his material; his brevity is evidence for how the handbook was written, not for how well a remedy worked. Use both Latin names when checking records that only say ‘yellow root.’",
+    "title": "Goldenseal (Hydrastis canadensis)",
+    "summary": "Scudder gave goldenseal only a short entry because he assumed readers already knew it as a tonic. He associated it with appetite, digestion and irritation of the digestive tract, and preferred the powdered root for that use to a costlier product he called Hydrastine. His distinction matters when reading a nineteenth-century recipe: the name of the plant and the name of a pharmacy product were not interchangeable.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -3961,8 +3961,8 @@
   {
     "id": "horehound",
     "category": "botanicals",
-    "title": "White horehound",
-    "summary": "Scudder’s horehound entry concerns white horehound (Marrubium vulgare), not an unnamed category of bitter herbs. He writes about a familiar plant while separating what he thought he observed from what still called for study. Read this with his discussion of how he grouped remedies: knowing an ingredient by sight or by reputation did not settle the proposed medical action.",
+    "title": "White horehound (Marrubium vulgare)",
+    "summary": "Scudder assigned white horehound two possible effects: stimulation of the lining of the larynx and bronchi, and a separate effect on breathing itself. He said he had noticed the latter in some cases but asked readers to test it more thoroughly. His classification chapter explains why: he put in alphabetical order both materials he valued and candidates whose action remained to be worked out. Being listed was not the same as being established.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -3998,8 +3998,8 @@
   {
     "id": "sweetgum",
     "category": "botanicals",
-    "title": "American sweetgum",
-    "summary": "Scudder places favorable Southern reports about sweetgum beside unfavorable experiments he reviewed in the North. He also distinguishes the sticky exudate from the bark, so the substance identified as ‘sweetgum’ is not automatically the same in each account. The passage preserves the disagreement instead of treating a report from one place as proof.",
+    "title": "Sweetgum: why reports on asthma differed",
+    "summary": "Southern cases had been cited as evidence that the gum from Liquidambar styraciflua cured asthma. Scudder says Northern experiments were not favorable. He then raises a narrower question: might fresh bark or fresh exudate have properties worth testing? This is a record of conflicting results plus a proposal for more research, not a demonstration that sweetgum worked for asthma.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4036,8 +4036,8 @@
   {
     "id": "red-oak",
     "category": "botanicals",
-    "title": "Red oak",
-    "summary": "Scudder groups red oak bark with astringent materials and links that character to tannins. Compare his cranesbill discussion: similar astringency did not mean the plants belonged to the same botanical group or that their preparations were interchangeable. The record concerns the bark and historical pharmacy, not the identity of any oak identified solely by the English term ‘red oak.’",
+    "title": "Red oak bark in Scudder’s pharmacy",
+    "summary": "Scudder attributed red oak’s drying, puckering effect to tannic acid. On the same page he reports using it with dock (Rumex) for chronic eczema; that account cannot tell the reader what the oak did by itself. Compare his cranesbill entry: he also attributed its astringency to plant acids, yet thought its broader reputation was overstated. ‘Astringent’ was a shared property, not a verdict on a treatment.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4654,8 +4654,8 @@
   {
     "id": "percolation",
     "category": "preparations",
-    "title": "Percolation and displacement",
-    "summary": "In percolation the liquid moves through a packed bed of material; in maceration the material soaks in the liquid. Scudder expects readers to recognize a tin percolator and a mortar as distinct office tools. Comparing the operation with King’s fluid-preparation terms lets readers tell whether a source is describing the movement of the extracting liquid or simply saying to let the contents stand.",
+    "title": "Percolation: why the first liquid was stronger",
+    "summary": "King calls percolation ‘displacement’: liquid moves through a cylinder packed with plant material, carrying dissolved substances out as it drains. He says the first portion is strongest and later portions get weaker. Maceration instead means leaving material to soak. Scudder’s tin office percolators show the sort of tool the first process used; the two words tell you different things about how an old preparation was made.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4686,8 +4686,8 @@
   {
     "id": "astringent",
     "category": "preparations",
-    "title": "Astringents",
-    "summary": "An astringent was a material described as making tissues contract or feel dry. Scudder discusses tannin-bearing cranesbill and oak bark in that vocabulary. A shared class tells readers what property the author noticed, not that the two materials had the same composition, indications, or safety.",
+    "title": "Astringents: what red oak and cranesbill had in common",
+    "summary": "Scudder attributed cranesbill’s astringency to tannic and gallic acids and red oak’s to tannic acid. In this vocabulary an astringent produced the tightening or puckering effect associated with tannins. Scudder still questioned other effects attributed to cranesbill and judged one preparation of it weak and expensive. The category describes one property, not the strength or medical value of everything in it.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4747,8 +4747,8 @@
   {
     "id": "cathartic",
     "category": "preparations",
-    "title": "Cathartics and purgatives",
-    "summary": "Older dispensatories use ‘cathartic’ and ‘purgative’ for preparations intended to empty the bowel; ‘laxative’ commonly suggests a milder effect in these passages. Scudder’s butternut and buckthorn sections show why authors discussed strength as well as purpose. These old classes do not give an equivalent dose or make separate preparations interchangeable.",
+    "title": "Cathartics: older accounts of butternut and buckthorn",
+    "summary": "Scudder describes contrasting bowel effects from butternut: milder loosening in some preparations or amounts, but days of purging in an older practice for ague. He also records why buckthorn berries fell out of favor as a purgative: nausea, thirst, dry throat and abdominal cramps. In these entries ‘cathartic’ names the intended bowel effect, while the accompanying symptoms tell you how harsh the historical practice could be.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -8878,8 +8878,8 @@
   {
     "id": "zymotic-disease",
     "category": "conditions",
-    "title": "Zymotic disease",
-    "summary": "Scudder says the supposed causes were poorly understood. In his writing on epidemics, he explicitly distinguishes the word from contagious: he calls contagious illnesses one group within a broader category. Do not read that broad category as the name of a specific modern disease.",
+    "title": "Zymotic disease: a category broader than contagion",
+    "summary": "In 1870 Scudder used ‘zymotic’ for disorders he linked to a supposed poison acting in the blood, even as he admitted little was known about the causes. In 1874 he said not every illness in that class was contagious. He used erysipelas in a surgical ward as an example where spread between patients and nurses could not be ignored, even when disease was more common in certain years or places. His classification separates the observation of spread from his theory of what caused it.",
     "refs": [
       {
         "book": "scudder-1870",
