@@ -3337,18 +3337,6 @@
       "reason": "Scudder d197 unverified after timeout; no exact Quercus species added."
     },
     {
-      "id": "alexander-and-samuel-thomson",
-      "reason": "Baseline card mentions Samuel’s 1835 Narrative and Guide but its refs contain only Alexander’s 1802 pages and Day d13. Keep current refs; companion card thomson-two-parts provides exact Samuel links if integration supports association."
-    },
-    {
-      "id": "bigelow-two-reference-books",
-      "reason": "Baseline compares the earlier illustrated Medical Botany but refs only give Materia Medica 1822. No invented exact plate reference; collection-level association or a source exact leaf can be added separately."
-    },
-    {
-      "id": "spleen",
-      "reason": "Check anatomical plate figure number against facsimile: d136 OCR names neighboring view Fig. 91 but the spleen is under the preceding vascular-connections legend (Fig. 90); location d136 is certain."
-    },
-    {
       "id": "maceration",
       "reason": "King 1854 exact OCR page still pending chunk verification."
     },
@@ -5265,6 +5253,23 @@
         {
           "id": "gunn1867-later-quickening",
           "reason": "Verified in original source OCR; see source-check bundle."
+        }
+      ]
+    },
+    {
+      "sha": "e7213e9a66fa1863e81f49a4a28366175f6aa193",
+      "verified": [
+        {
+          "id": "alexander-and-samuel-thomson",
+          "reason": "Read primary 1835 OCR d233: title page explicitly credits Samuel Thomson, in addition to Alexander's and Day's existing references."
+        },
+        {
+          "id": "bigelow-two-reference-books",
+          "reason": "Read primary 1817 OCR d9–10: Bigelow announces colored engravings, names the three-part botanical/chemical/medical approach and credits his own original drawings; this now anchors the comparison."
+        },
+        {
+          "id": "spleen",
+          "reason": "Read primary Trall OCR d136 and d148: Fig. 91 legend labels No. 5 spleen; Fig. 98 legend labels No. 3 spleen, No. 2 stomach."
         }
       ]
     }

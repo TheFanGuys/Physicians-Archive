@@ -4357,18 +4357,18 @@
   {
     "id": "spleen",
     "category": "anatomy",
-    "title": "Spleen",
-    "summary": "Trall places the spleen next to the stomach and pancreas in his diagram of their blood supply, and labels it No. 3 in the broader Fig. 98. It shares the region but is not part of the route food travels. In modern anatomy it is an immune and blood-filtering organ; its position in Trall’s drawing does not imply it secretes a digestive juice.",
+    "title": "The Spleen Beside the Stomach in Trall’s Anatomical Plates",
+    "summary": "Trall’s Figure 91 identifies the spleen at No. 5 among the stomach’s neighboring organs and blood vessels. Figure 98 identifies it at No. 3 next to the stomach. Its appearance in the digestive-region drawing locates the organ; it does not mean food passes through the spleen.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 136,
-        "label": "Figure 90: spleen and neighboring vessels"
+        "label": "Figure 91: spleen labeled No. 5"
       },
       {
         "book": "trall-1854",
         "page": 148,
-        "label": "Figure 98, spleen beside stomach"
+        "label": "Figure 98: spleen labeled No. 3"
       }
     ],
     "reference": {
@@ -4381,11 +4381,6 @@
         "stomach",
         "heart-and-circulation"
       ]
-    },
-    "plate": {
-      "book": "trall-1854",
-      "page": 136,
-      "label": "Trall’s Figure 90: spleen, No. 5, beside the stomach"
     }
   },
   {
@@ -5818,7 +5813,7 @@
     "id": "alexander-and-samuel-thomson",
     "category": "physicians",
     "title": "Alexander Thomson and Samuel Thomson Were Different Authors",
-    "summary": "Alexander’s New York edition includes James Oram’s publisher advertisement and an opening chapter on the human body. Day’s later manual explicitly credits Samuel Thomson, whose own book is organized as a personal narrative and guide. Given names are needed to keep the two projects separate.",
+    "summary": "Alexander’s New York edition includes James Oram’s publisher advertisement and opens with a chapter on the human body. Day’s later manual explicitly credits Samuel Thomson, who is named on the separate title page of the 1835 New Guide to Health. Given names are needed to keep the two writers and books apart.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -5834,11 +5829,16 @@
         "book": "day-1833",
         "page": 13,
         "label": "Day names Samuel Thomson"
+      },
+      {
+        "book": "thomson-1835",
+        "page": 233,
+        "label": "Samuel Thomson named on the Guide title page"
       }
     ],
     "reference": {
       "kind": "People and books",
-      "meaning": "Alexander’s New York edition includes James Oram’s publisher advertisement and an opening chapter on the human body. Day’s later manual explicitly credits Samuel Thomson, whose own book is organized as a personal narrative and guide. Given names are needed to keep the two projects separate.",
+      "meaning": "These similar author names refer to two different medical writers, not two editions of one book.",
       "aliases": [
         "Alexander Thomson",
         "Samuel Thomson",
@@ -5891,7 +5891,7 @@
     "id": "bigelow-two-reference-books",
     "category": "physicians",
     "title": "Bigelow’s Materia Medica and Medical Botany Serve Different Purposes",
-    "summary": "In Materia Medica Bigelow explains why a standard name helps establish what readers are discussing. Latin headings organize the body of the work and the English index gives another entry route. His earlier illustrated Medical Botany is a different book, rather than another title for that lookup system.",
+    "summary": "Bigelow’s 1822 Materia Medica explains why standard names matter; Latin headings organize the entries, and the English index offers another way in. In his 1817 American Medical Botany preface he instead promises colored engravings, botanical descriptions, and accounts of his own chemical observations and earlier uses. He explains that Volume I’s illustrations were engraved principally from his own drawings.",
     "refs": [
       {
         "book": "bigelow-1822",
@@ -5907,11 +5907,21 @@
         "book": "bigelow-1822",
         "page": 419,
         "label": "English index"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 9,
+        "label": "Medical Botany: plan and intended illustrations"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 10,
+        "label": "Medical Botany: originals and botanical details"
       }
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "In Materia Medica Bigelow explains why a standard name helps establish what readers are discussing. Latin headings organize the body of the work and the English index gives another entry route. His earlier illustrated Medical Botany is a different book, rather than another title for that lookup system.",
+      "meaning": "Bigelow’s 1822 manual follows the United States Pharmacopoeia; his three-volume botany is an illustrated account of individual plants.",
       "aliases": [
         "Jacob Bigelow",
         "American Medical Botany",
