@@ -15777,28 +15777,28 @@
   {
     "id": "fever-stages-king",
     "category": "conditions",
-    "title": "Chill, heat, and sweating in King’s fever descriptions",
-    "summary": "King separates an early period of fatigue and aches from the chill, the hot phase, and later abatement or sweating. He notes that not all cases followed this pattern and that some instead developed profound prostration.",
+    "title": "How King Followed a Fever From Chill to Heat to Abatement",
+    "summary": "King begins before the chill, with weariness and aching. As a chill comes on he notes pale skin and goose pimples even while the patient seeks warmth. He then describes the skin growing hot and thirst continuing, followed in some cases by moist skin, sweating or return of appetite. He explicitly allows exceptions: the period of heat might include sweating, and severe cases could sink into profound weakness rather than progress neatly through all the stages.",
     "refs": [
       {
         "book": "king-1858",
         "page": 181,
-        "label": "King’s original account, printed page 173"
+        "label": "Early aches, chills and surface changes"
       },
       {
         "book": "king-1858",
         "page": 182,
-        "label": "King’s original account, printed page 174"
+        "label": "Hot stage, abatement and exceptions"
       },
       {
         "book": "king-1858",
         "page": 194,
-        "label": "King’s original account, printed page 186"
+        "label": "Periodic fever as a worked example"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King separates an early period of fatigue and aches from the chill, the hot phase, and later abatement or sweating. He notes that not all cases followed this pattern and that some instead developed profound prostration.",
+      "meaning": "The stages are a way of describing a course of illness, not a single diagnosis.",
       "aliases": [
         "fever stages",
         "gooseflesh",
@@ -15810,28 +15810,28 @@
   {
     "id": "fever-cause-model-king",
     "category": "physicians",
-    "title": "Why King thought fevers produced both chills and heat",
-    "summary": "King acknowledges that the nature of fever was unsettled, then proposes retained waste or introduced noxious matter acting on what he called vital, chemical, and electrical forces. His sequence of cold followed by heat is an attempt at explanation, not a demonstrated mechanism.",
+    "title": "What King Thought Changed a Chill Into Fever Heat",
+    "summary": "King introduces his own theory only after noting that physicians disagreed about fever. He proposes that retained waste or something harmful introduced from outside could interfere with processes he calls vital, chemical and electrical action. He then imagines chemical changes releasing heat and electricity as the system reacts. The book’s recurring observations of cold followed by heat are separate from that proposed explanation, which records what King thought might produce them.",
     "refs": [
       {
         "book": "king-1858",
         "page": 182,
-        "label": "King’s original account, printed page 174"
+        "label": "Fever’s changing course and opening discussion of its nature"
       },
       {
         "book": "king-1858",
         "page": 183,
-        "label": "King’s original account, printed page 175"
+        "label": "Vital, chemical and electrical actions"
       },
       {
         "book": "king-1858",
         "page": 184,
-        "label": "King’s original account, printed page 176"
+        "label": "Proposed explanation of heat and different time patterns"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King acknowledges that the nature of fever was unsettled, then proposes retained waste or introduced noxious matter acting on what he called vital, chemical, and electrical forces. His sequence of cold followed by heat is an attempt at explanation, not a demonstrated mechanism.",
+      "meaning": "The observed fever pattern and King’s proposed mechanism are different kinds of evidence.",
       "aliases": [
         "morbific matter",
         "vital force",
@@ -15843,38 +15843,33 @@
   {
     "id": "fever-evacuation-debate-king",
     "category": "preparations",
-    "title": "Fever care: evacuation versus stopping the next attack",
-    "summary": "King contrasts purging or sweating with attempts to interrupt a fever’s pattern using quinine. He cautions against indiscriminate repeated purging and rejects venesection in intermittent fever, while still recording other now-obsolete interventions.",
+    "title": "Why King Didn’t Equate Purging With Breaking a Fever",
+    "summary": "King records the use of emetics, purges and measures to promote sweating, but says that purging alone could give no lasting benefit if the process producing the fever continued. He discusses quinine separately as a way physicians tried to interrupt recurring attacks. The intermittent-fever chapter also rejects bleeding at any stage. The comparison shows a disagreement about the purpose of treatment, not just a list of remedies: producing an evacuation was not the same result as stopping the periodic attack.",
     "refs": [
       {
         "book": "king-1858",
         "page": 184,
-        "label": "King’s original account, printed page 176"
+        "label": "Quinine and historical attempts to interrupt fever"
       },
       {
         "book": "king-1858",
         "page": 185,
-        "label": "King’s original account, printed page 177"
-      },
-      {
-        "book": "king-1858",
-        "page": 186,
-        "label": "King’s original account, printed page 178"
+        "label": "Limits of purgatives alone"
       },
       {
         "book": "king-1858",
         "page": 187,
-        "label": "King’s original account, printed page 179"
+        "label": "Period rationale for promoting perspiration"
       },
       {
         "book": "king-1858",
         "page": 196,
-        "label": "King’s original account, printed page 188"
+        "label": "Rejection of venesection in intermittent fever"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King contrasts purging or sweating with attempts to interrupt a fever’s pattern using quinine. He cautions against indiscriminate repeated purging and rejects venesection in intermittent fever, while still recording other now-obsolete interventions.",
+      "meaning": "Nineteenth-century ‘evacuation’ meant provoking a discharge, such as from the bowels or skin.",
       "aliases": [
         "purgatives",
         "quinia",
@@ -15888,28 +15883,28 @@
   {
     "id": "fever-tongue-king",
     "category": "conditions",
-    "title": "What King thought the tongue showed in fever",
-    "summary": "King examines not just color but moisture, edge redness, and changing coatings. He describes disagreements about whether a dark coating was ominous. The classifications document his bedside interpretation rather than a dependable diagnosis.",
+    "title": "Why King Looked Past the Color of a Coated Tongue",
+    "summary": "King compares a pale, moist tongue with one whose sides are red and whose surface has dried. He follows changes in texture and coating as well as color, and remarks that he did not share every physician’s bleak interpretation of a persistently dark coating. That disagreement is part of the lesson: practitioners could compare the same visible feature and disagree about what it meant. It is most useful here as a record of how the examination was made.",
     "refs": [
       {
         "book": "king-1858",
         "page": 182,
-        "label": "King’s original account, printed page 174"
+        "label": "Changes from the chill to the hot stage"
       },
       {
         "book": "king-1858",
         "page": 190,
-        "label": "King’s original account, printed page 182"
+        "label": "Comparing moisture, color and edges"
       },
       {
         "book": "king-1858",
         "page": 191,
-        "label": "King’s original account, printed page 183"
+        "label": "Disagreement over a dark coating"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King examines not just color but moisture, edge redness, and changing coatings. He describes disagreements about whether a dark coating was ominous. The classifications document his bedside interpretation rather than a dependable diagnosis.",
+      "meaning": "Tongue appearance was a bedside observation, not sufficient by itself to identify an illness.",
       "aliases": [
         "tongue coat",
         "white fur",
@@ -15921,33 +15916,28 @@
   {
     "id": "fever-nursing-king",
     "category": "physicians",
-    "title": "Nursing work, rural delays, and recovery after fever",
-    "summary": "King gives the nurse responsibility for food, drink, bedding, quiet, and ventilation. He argues that some farm families waited until their workday ended to send for a physician, and discusses the difference between initial improvement and full recovery.",
+    "title": "What a Fever Nurse Was Expected to Notice and Do",
+    "summary": "King assigns the nurse everyday tasks that could not wait for a physician’s next visit: changing the linen and bedclothes, attending to food and drink, keeping visitors out and ventilating the room. He criticizes the custom he had seen in farm households of waiting until the day’s work was done to send for help. In the convalescence passage, he also makes clear that a quieter sickroom did not mean the patient had fully regained strength.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 191,
-        "label": "King’s original account, printed page 183"
-      },
-      {
-        "book": "king-1858",
         "page": 192,
-        "label": "King’s original account, printed page 184"
+        "label": "Nursing duties and the sickroom"
       },
       {
         "book": "king-1858",
         "page": 193,
-        "label": "King’s original account, printed page 185"
+        "label": "Delay until after the farm workday"
       },
       {
         "book": "king-1858",
         "page": 203,
-        "label": "King’s original account, printed page 195"
+        "label": "Visitors and convalescence"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King gives the nurse responsibility for food, drink, bedding, quiet, and ventilation. He argues that some farm families waited until their workday ended to send for a physician, and discusses the difference between initial improvement and full recovery.",
+      "meaning": "The nurse managed the room and the patient’s day between medical visits.",
       "aliases": [
         "home nursing",
         "convalescence",
@@ -15959,23 +15949,23 @@
   {
     "id": "tertian-fever-king",
     "category": "conditions",
-    "title": "Tertian fever: attacks on alternate days",
-    "summary": "King’s fever categories describe timing: quotidian attacks recur daily, tertian every other day and quartan every third day, counting the first attack as day one. He also records double attacks; the labels alone do not establish a modern diagnosis.",
+    "title": "Why a ‘Third-Day’ Fever Returned Every Other Day",
+    "summary": "King counts the day of the first attack as day one. Under that convention a bout on day one and another on day three is tertian, an interval of 48 hours. Quotidian attacks are daily and quartan attacks recur at 72-hour intervals. He also describes cases with two bouts in a single day. This is a timetable for attacks and the intervening breaks, not a laboratory identification of the illness.",
     "refs": [
       {
         "book": "king-1858",
         "page": 193,
-        "label": "King’s original account, printed page 185"
+        "label": "Recurring attacks and the counting convention"
       },
       {
         "book": "king-1858",
         "page": 194,
-        "label": "King’s original account, printed page 186"
+        "label": "Course within an attack"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King’s fever categories describe timing: quotidian attacks recur daily, tertian every other day and quartan every third day, counting the first attack as day one. He also records double attacks; the labels alone do not establish a modern diagnosis.",
+      "meaning": "Tertian describes a recurring attack every other day, not an interval of three full days.",
       "aliases": [
         "tertian",
         "alternate-day chills",
@@ -15987,23 +15977,23 @@
   {
     "id": "masked-ague-king",
     "category": "conditions",
-    "title": "Masked ague, dumb ague, and periodic pain",
-    "summary": "King reports examples he called masked or dumb ague in which recurring pain, sometimes in the head, face or teeth, was more conspicuous than the chill. The timing is central to his historical reasoning but does not establish a present-day diagnosis.",
+    "title": "What King Meant by ‘Dumb Ague’ When Pain Was the Main Sign",
+    "summary": "In the ordinary description of an intermittent fever, shaking draws attention. King also records cases with severe pain on one side of the head, in the face or even in one or more teeth, and only a slight chill. He looks for the pain returning on a schedule before applying the label ‘masked’ or ‘dumb’ ague. The useful historical point is how he weighed a symptom’s timing against its location, not that recurring tooth pain now identifies a particular fever.",
     "refs": [
       {
         "book": "king-1858",
         "page": 194,
-        "label": "King’s original account, printed page 186"
+        "label": "Examples of head, facial and tooth pain"
       },
       {
         "book": "king-1858",
         "page": 199,
-        "label": "King’s original account, printed page 191"
+        "label": "Alternate names used again in the treatment chapter"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reports examples he called masked or dumb ague in which recurring pain, sometimes in the head, face or teeth, was more conspicuous than the chill. The timing is central to his historical reasoning but does not establish a present-day diagnosis.",
+      "meaning": "The author used these names when an obvious chill was absent or less conspicuous than recurring pain.",
       "aliases": [
         "masked ague",
         "dumb ague",
@@ -16027,33 +16017,33 @@
   {
     "id": "quinine-and-ague-cake-king",
     "category": "preparations",
-    "title": "Quinine and the argument over ague-cake",
-    "summary": "King records a dispute over hard or enlarged spleens after repeated chills. He attributes the finding to repeated disease rather than to genuine quinine and separately raises concerns about adulterated medicine. He distinguishes stopping an episode from preventing renewed exposure.",
+    "title": "Why King Blamed Repeated Ague, Not Quinine, for ‘Ague Cake’",
+    "summary": "King reports that some readers blamed quinine for the hard or enlarged spleen they observed after repeated fever and chills. He argues that those changes could occur after repeated disease regardless of the medicine used. He separately mentions adulterated quinine, which he would not treat as equivalent to the genuine preparation. His account gives three different questions: what repeated illness can do, what was actually in the medicine, and whether interrupting an attack prevents later ones.",
     "refs": [
       {
         "book": "king-1858",
         "page": 195,
-        "label": "King’s original account, printed page 187"
+        "label": "Enlarged liver or spleen after difficult cases"
       },
       {
         "book": "king-1858",
         "page": 197,
-        "label": "King’s original account, printed page 189"
+        "label": "The dispute over ague cake"
       },
       {
         "book": "king-1858",
         "page": 198,
-        "label": "King’s original account, printed page 190"
+        "label": "Repeated illness and adulterated quinine"
       },
       {
         "book": "king-1858",
         "page": 199,
-        "label": "King’s original account, printed page 191"
+        "label": "Renewed attacks and enlarged organs"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King records a dispute over hard or enlarged spleens after repeated chills. He attributes the finding to repeated disease rather than to genuine quinine and separately raises concerns about adulterated medicine. He distinguishes stopping an episode from preventing renewed exposure.",
+      "meaning": "Ague cake was a historical name for enlargement or hardening of the spleen seen in recurrent ague.",
       "aliases": [
         "ague-cake",
         "quinia",
@@ -16065,38 +16055,28 @@
   {
     "id": "remittent-fever-king",
     "category": "conditions",
-    "title": "Remittent or bilious fever: between attacks, still ill",
-    "summary": "In King’s account a remittent fever eases but does not leave a symptom-free interval. He distinguishes it from intermittent fever and rejects the implication that disrupted bile is its cause.",
+    "title": "Why Remittent Fever Eases Without Fully Going Away",
+    "summary": "King distinguishes the falling part of a remittent fever from a complete break. A new attack may intensify the symptoms after a dip so slight that the person scarcely notices it. He also objects to the old label ‘bilious fever’ if it suggests that disturbed bile actually caused the illness. The label remittent instead answers what the observer can see: how far the symptoms fall before the next rise.",
     "refs": [
       {
         "book": "king-1858",
         "page": 199,
-        "label": "King’s original account, printed page 191"
+        "label": "How remittent and intermittent patterns differ"
       },
       {
         "book": "king-1858",
         "page": 200,
-        "label": "King’s original account, printed page 192"
+        "label": "Slight remissions and objections to ‘bilious fever’"
       },
       {
         "book": "king-1858",
         "page": 201,
-        "label": "King’s original account, printed page 193"
-      },
-      {
-        "book": "king-1858",
-        "page": 202,
-        "label": "King’s original account, printed page 194"
-      },
-      {
-        "book": "king-1858",
-        "page": 203,
-        "label": "King’s original account, printed page 195"
+        "label": "What severe episodes can develop into"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "In King’s account a remittent fever eases but does not leave a symptom-free interval. He distinguishes it from intermittent fever and rejects the implication that disrupted bile is its cause.",
+      "meaning": "Remission is an easing of symptoms; in an intermission they disappear between attacks.",
       "aliases": [
         "bilious fever",
         "remission",
@@ -16120,28 +16100,23 @@
   {
     "id": "congestive-fever-king",
     "category": "conditions",
-    "title": "Congestive fever and disturbed awareness",
-    "summary": "King describes sluggish responses, drowsiness or low delirium that can persist through a remission. He notes variable pulse and temperature and says bleeding or livid spots were ominous in his account.",
+    "title": "When Restlessness and Drowsiness Appeared Together in ‘Congestive Fever’",
+    "summary": "King describes a patient restless in bed yet difficult to rouse or slow to answer. In his account that impaired response can persist even when other signs ease between bouts. He notes variation in pulse and skin temperature and weighs bleeding or dark livid spots as especially troubling findings. The combination matters to the historical portrait more than the word congestive, which does not establish a modern cause.",
     "refs": [
       {
         "book": "king-1858",
         "page": 203,
-        "label": "King’s original account, printed page 195"
+        "label": "Opening of the congestive-fever chapter"
       },
       {
         "book": "king-1858",
         "page": 204,
-        "label": "King’s original account, printed page 196"
-      },
-      {
-        "book": "king-1858",
-        "page": 205,
-        "label": "King’s original account, printed page 197"
+        "label": "Mental response through remission and ominous signs"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes sluggish responses, drowsiness or low delirium that can persist through a remission. He notes variable pulse and temperature and says bleeding or livid spots were ominous in his account.",
+      "meaning": "Congestive fever is King’s historical grouping for a severe fever pattern.",
       "aliases": [
         "congestive bilious fever",
         "typhoid state",
@@ -16165,23 +16140,23 @@
   {
     "id": "pernicious-fever-king",
     "category": "conditions",
-    "title": "Pernicious fever: cold extremities and worsening attacks",
-    "summary": "King describes a severe periodic fever in which the extremities may feel cold even when the trunk is hot. He records marked restlessness, weak pulse, vomiting, and attacks that worsen; the historical label does not identify a single present-day diagnosis.",
+    "title": "Why ‘Pernicious Fever’ Could Mean Cold Hands With a Hot Trunk",
+    "summary": "King highlights an apparent contradiction: the head and extremities could feel almost marble-cold while the trunk was very hot. He also records a feeble or nearly imperceptible wrist pulse and episodes that became worse with each return. These details show what earned this pattern its ominous name in the manual. Neither the temperature contrast nor the word pernicious is specific enough to translate the whole category into one present-day illness.",
     "refs": [
       {
         "book": "king-1858",
         "page": 206,
-        "label": "King’s original account, printed page 198"
+        "label": "Temperature contrast, weak pulse and worsening bouts"
       },
       {
         "book": "king-1858",
         "page": 207,
-        "label": "Compare King’s fever chapters"
+        "label": "End of the pernicious-fever account"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes a severe periodic fever in which the extremities may feel cold even when the trunk is hot. He records marked restlessness, weak pulse, vomiting, and attacks that worsen; the historical label does not identify a single present-day diagnosis.",
+      "meaning": "Pernicious describes the severity of the pattern as King understood it, not an identified organism.",
       "aliases": [
         "pernicious fever",
         "cold limbs",
@@ -16204,43 +16179,33 @@
   {
     "id": "typhoid-stage-king",
     "category": "conditions",
-    "title": "A typhoid state was not always typhoid fever",
-    "summary": "King uses ‘typhoid state’ for profound weakness or disturbed awareness that may accompany several fevers. It is not his diagnosis of typhoid fever, which he discusses separately and compares with typhus.",
+    "title": "Why King’s ‘Typhoid State’ Did Not Mean Typhoid Fever",
+    "summary": "King uses ‘typhoid condition’ for a stage of deep weakness and altered awareness that he could see during a different fever. In his remittent chapter, a patient might mutter, pick at the bedclothes or fail to respond normally. He objects when observers rename the whole illness typhoid just because those signs appear late. In a separate chapter he names typhoid fever itself and gives a table contrasting it with typhus.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 182,
-        "label": "King’s original account, printed page 174"
-      },
-      {
-        "book": "king-1858",
         "page": 200,
-        "label": "King’s original account, printed page 192"
+        "label": "Objection to naming remittent illness from late signs"
       },
       {
         "book": "king-1858",
         "page": 201,
-        "label": "King’s original account, printed page 193"
-      },
-      {
-        "book": "king-1858",
-        "page": 204,
-        "label": "King’s original account, printed page 196"
+        "label": "What he means by a typhoid condition"
       },
       {
         "book": "king-1858",
         "page": 215,
-        "label": "Compare King’s fever chapters"
+        "label": "Separate opening of the typhoid chapter"
       },
       {
         "book": "king-1858",
         "page": 217,
-        "label": "Compare King’s fever chapters"
+        "label": "Comparison of typhoid and typhus"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King uses ‘typhoid state’ for profound weakness or disturbed awareness that may accompany several fevers. It is not his diagnosis of typhoid fever, which he discusses separately and compares with typhus.",
+      "meaning": "In this book a ‘typhoid state’ describes a patient’s condition, not the diagnosis typhoid fever.",
       "aliases": [
         "typhoid stage",
         "prostration",
@@ -16252,28 +16217,28 @@
   {
     "id": "yellow-fever-lull-king",
     "category": "conditions",
-    "title": "Yellow fever: the lull King thought could mislead",
-    "summary": "King describes a period when a patient might sit up feeling better even as abdominal tenderness, yellowing, or a slower pulse appeared. He records dark vomit and bleeding in some severe cases, not in all.",
+    "title": "Why Sitting Up Could Be a False Sign of Recovery in Yellow Fever",
+    "summary": "King describes a lull after the early heat and pain in which a patient might sit up and say they felt well again. He says he still looked at other developments, including new yellowing of the eyes and face, tenderness over the stomach and changes in the pulse. Dark vomit and bleeding appear in severe cases, but not in every one. The lull matters because the patient’s experience and the later physical findings could point in different directions.",
     "refs": [
       {
         "book": "king-1858",
         "page": 207,
-        "label": "King’s original account, printed page 199"
+        "label": "The varied onset of yellow fever"
       },
       {
         "book": "king-1858",
         "page": 208,
-        "label": "King’s original account, printed page 200"
+        "label": "The lull, returning signs and dark vomit"
       },
       {
         "book": "king-1858",
         "page": 209,
-        "label": "King’s original account, printed page 201"
+        "label": "Possible outcomes and signs of a severe course"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes a period when a patient might sit up feeling better even as abdominal tenderness, yellowing, or a slower pulse appeared. He records dark vomit and bleeding in some severe cases, not in all.",
+      "meaning": "A lull in symptoms is a change in the course, not evidence on its own that the illness has resolved.",
       "aliases": [
         "yellow fever",
         "remission",
@@ -16297,28 +16262,28 @@
   {
     "id": "yellow-fever-port-cities-king",
     "category": "physicians",
-    "title": "Yellow fever, port cities, and King’s air theory",
-    "summary": "King places several yellow-fever outbreaks in late-summer port cities, including Boston, New York and Philadelphia. He proposes a poison in the air yet admits uncertainty about the cause. His call for drain, cellar and pond inspection is the historical municipal response he drew from that theory.",
+    "title": "Why King Connected Yellow Fever With Summer Port Cities",
+    "summary": "King lists Boston, New York and Philadelphia as temperate ports that had experienced epidemics, and relates their severity in his account to the season’s heat. He thought a local poison in the air might explain the pattern but wrote with uncertainty about the actual cause. His resulting proposals included inspecting drains, cellars and standing water. The geographic observation and the explanation he drew from it belong on the same card without being mistaken for each other.",
     "refs": [
       {
         "book": "king-1858",
         "page": 207,
-        "label": "King’s original account, printed page 199"
+        "label": "Temperate-port examples and season"
       },
       {
         "book": "king-1858",
-        "page": 208,
-        "label": "King’s original account, printed page 200"
+        "page": 209,
+        "label": "Historical explanation and uncertainty"
       },
       {
         "book": "king-1858",
         "page": 211,
-        "label": "King’s original account, printed page 203"
+        "label": "Municipal measures and the marsh-air theory"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King places several yellow-fever outbreaks in late-summer port cities, including Boston, New York and Philadelphia. He proposes a poison in the air yet admits uncertainty about the cause. His call for drain, cellar and pond inspection is the historical municipal response he drew from that theory.",
+      "meaning": "The book’s port-city observations record where outbreaks occurred; they do not establish King’s air theory.",
       "aliases": [
         "seaports",
         "seasonal outbreaks",
@@ -16330,28 +16295,28 @@
   {
     "id": "typhus-jail-ship-fever-king",
     "category": "conditions",
-    "title": "Typhus in jails, hospitals, camps, and ships",
-    "summary": "King contrasts slow and sudden forms of what he calls typhus. He notes overcrowded or poorly ventilated settings, treats the cause as uncertain, and advises treating it as contagious despite disagreement among physicians.",
+    "title": "Why Typhus Appeared Under ‘Jail Fever’ and ‘Ship Fever’",
+    "summary": "The names record where physicians often encountered the illness: prisons, hospitals, ships and other badly ventilated settings. King compares slowly developing symptoms such as fatigue and confusion with much more severe episodes, and notes that the dark spots he describes were not always present. He also reports a dispute over how readily it spread and favors treating it as contagious. On the next pages he makes a separate entry for typhoid, despite similarities in some severely ill patients.",
     "refs": [
       {
         "book": "king-1858",
         "page": 212,
-        "label": "King’s original account, printed page 204"
+        "label": "Alternative names, crowded settings and the clinical description"
       },
       {
         "book": "king-1858",
         "page": 213,
-        "label": "King’s original account, printed page 205"
+        "label": "Severity and the dispute over contagiousness"
       },
       {
         "book": "king-1858",
         "page": 215,
-        "label": "King’s original account, printed page 207"
+        "label": "Separate heading for typhoid fever"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King contrasts slow and sudden forms of what he calls typhus. He notes overcrowded or poorly ventilated settings, treats the cause as uncertain, and advises treating it as contagious despite disagreement among physicians.",
+      "meaning": "Jail fever and ship fever were historical names associated with typhus, not alternative names for typhoid.",
       "aliases": [
         "typhus",
         "jail fever",
