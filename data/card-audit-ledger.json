@@ -1765,7 +1765,27 @@
     "beard-family-medical-education",
     "scudder-three-reference-books",
     "fyfe-and-scudder",
-    "webster-clinical-index"
+    "webster-clinical-index",
+    "virginia-snakeroot",
+    "skunk-cabbage",
+    "wax-myrtle",
+    "goldthread",
+    "goldenseal",
+    "tulip-tree",
+    "sweetbay-magnolia",
+    "eastern-redcedar",
+    "common-juniper",
+    "flowering-dogwood",
+    "poison-sumac",
+    "poison-hemlock-names",
+    "boneset",
+    "horehound",
+    "sweetgum",
+    "red-oak",
+    "eastern-teaberry",
+    "kidneys",
+    "ureters",
+    "bladder"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -3174,7 +3194,27 @@
     "beard-family-medical-education",
     "scudder-three-reference-books",
     "fyfe-and-scudder",
-    "webster-clinical-index"
+    "webster-clinical-index",
+    "virginia-snakeroot",
+    "skunk-cabbage",
+    "wax-myrtle",
+    "goldthread",
+    "goldenseal",
+    "tulip-tree",
+    "sweetbay-magnolia",
+    "eastern-redcedar",
+    "common-juniper",
+    "flowering-dogwood",
+    "poison-sumac",
+    "poison-hemlock-names",
+    "boneset",
+    "horehound",
+    "sweetgum",
+    "red-oak",
+    "eastern-teaberry",
+    "kidneys",
+    "ureters",
+    "bladder"
   ],
   "unresolved": [
     {
@@ -3284,6 +3324,26 @@
     {
       "id": "blue-flag",
       "reason": "Scudder d152 was not re-read with confirmed chunk alignment; existing ref remains, substantive detail added from Bigelow."
+    },
+    {
+      "id": "goldenseal",
+      "reason": "Scudder exact d145–146 fetch unavailable in this batch; keep the original references and recheck exact headings."
+    },
+    {
+      "id": "sweetbay-magnolia",
+      "reason": "Scudder d165 unverified after timeout; retain previous cross reference."
+    },
+    {
+      "id": "horehound",
+      "reason": "Scudder d165 unverified after timeout; rewrite limited to existing citation and uncontroversial identification."
+    },
+    {
+      "id": "sweetgum",
+      "reason": "Scudder d159–160 unverified after timeout; retain existing source locations."
+    },
+    {
+      "id": "red-oak",
+      "reason": "Scudder d197 unverified after timeout; no exact Quercus species added."
     }
   ],
   "excludedInvalidRefs": [],
@@ -4932,6 +4992,37 @@
           "subject": "Barker nerve-cell plate",
           "why": "The card’s teaching is scale and should show the cells it names.",
           "sourceLead": "Thurston 1900 d259; use plate index d429 to cross-check subject and attribution."
+        }
+      ]
+    },
+    {
+      "start": 81,
+      "end": 100,
+      "sha": "65b8b07c68b44fdfa42ede32f7986d5200312757",
+      "imageNeeds": [
+        {
+          "id": "goldthread",
+          "subject": "Original goldthread plate including yellow rhizome",
+          "why": "Shows the feature that makes its misleading common name memorable.",
+          "sourceLead": "Bigelow vol. I Plate V, exact monograph digital 56."
+        },
+        {
+          "id": "poison-hemlock-names",
+          "subject": "Poison hemlock and spotted water hemlock plate pair",
+          "why": "Supports distinguishing the two dangerous herbs by showing both historical portraits rather than one generic hemlock.",
+          "sourceLead": "Bigelow vol. I Plates XI and XII, headings d114/d127."
+        },
+        {
+          "id": "boneset",
+          "subject": "Original Thorough wort plate",
+          "why": "Shows the perfoliate leaf shape named in the revised text.",
+          "sourceLead": "Bigelow vol. I Plate II, heading d29."
+        },
+        {
+          "id": "ureters",
+          "subject": "Urinary tract diagram",
+          "why": "Distinguishes the two ureters from the urethra at a glance.",
+          "sourceLead": "Existing anatomy atlas; use accurate kidney–ureter–bladder diagram if available."
         }
       ]
     }

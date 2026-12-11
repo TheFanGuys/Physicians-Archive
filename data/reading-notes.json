@@ -3369,7 +3369,7 @@
     "id": "virginia-snakeroot",
     "category": "botanicals",
     "title": "Virginia snakeroot",
-    "summary": "Bigelow’s text explains what earlier writers attributed to the root. Compare the Latin heading with the Seneca snakeroot entry: the shared common name conceals two different plants that were entered under different botanical genera.",
+    "summary": "Virginia snakeroot is Bigelow’s Aristolochia serpentaria, whereas Seneca snakeroot is Polygala senega. The English term ‘snakeroot’ attached to both does not make them relatives or interchangeable ingredients. Read the historical root-use reports under each Latin heading; do not use the old remedy name to choose a plant.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -3411,7 +3411,7 @@
     "id": "skunk-cabbage",
     "category": "botanicals",
     "title": "Eastern skunk cabbage",
-    "summary": "Bigelow remarks on its conspicuous early appearance and gives a plate key showing the flower structure. Scudder calls it Symplocarpus and acknowledges that the reports he had did not isolate the plant’s effects well.",
+    "summary": "Bigelow’s eastern skunk cabbage appears early enough for the flowering structure to be a better initial clue than mature foliage. The illustrated key distinguishes the enclosing hood (spathe) from the flower-bearing head inside it. Scudder’s Symplocarpus entry records how poorly some older reports separated the plant’s effects; the figure helps with identification, not with judging effectiveness.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3459,7 +3459,7 @@
     "id": "wax-myrtle",
     "category": "botanicals",
     "title": "Wax myrtle",
-    "summary": "Bigelow’s index directs bayberry and candleberry to wax myrtle, and his plate key shows both flowering and fruiting branches. Scudder uses Bayberry as the English heading and puts the bark, rather than the wax, at the center of his entry.",
+    "summary": "In Bigelow’s English index, both bayberry and candleberry lead to wax myrtle. The plate shows separate flowering and fruiting structures, helping explain why the wax-bearing fruit gave the shrub one common name. In Scudder’s Bayberry entry the subject is the bark. These pages concern different parts and uses of the plant, so the index redirect is a name equivalence, not an ingredient equivalence.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -3515,7 +3515,7 @@
     "id": "goldthread",
     "category": "botanicals",
     "title": "Goldthread",
-    "summary": "Bigelow opens by describing dark sphagnum swamps shaded by firs. His account shows how location could be part of a botanist’s description rather than merely a note on where a drug was collected.",
+    "summary": "Bigelow describes goldthread (Coptis trifolia) as a small evergreen of damp sphagnum bogs shaded by northern conifers. He also records finding it in watery rock crevices on exposed mountains, including Ascutney and the White Mountains. The thin yellow underground stems give it its English name. That feature is not enough to identify it as goldenseal, a plant treated separately under Hydrastis.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3558,7 +3558,7 @@
     "id": "goldenseal",
     "category": "botanicals",
     "title": "Goldenseal",
-    "summary": "Scudder’s account is brief precisely because the material was already familiar to his own readership. That is an editorial choice, not evidence of effectiveness. Compare Bigelow’s goldthread chapter to see why searching only for a yellow root can lead to the wrong plant.",
+    "summary": "Goldenseal is Hydrastis canadensis, the yellow-rooted plant in Scudder’s Hydrastis entry. Bigelow’s goldthread is Coptis trifolia, a different plant of northern bogs. Scudder writes briefly because he expected readers to know his material; his brevity is evidence for how the handbook was written, not for how well a remedy worked. Use both Latin names when checking records that only say ‘yellow root.’",
     "refs": [
       {
         "book": "scudder-1870",
@@ -3596,7 +3596,7 @@
     "id": "tulip-tree",
     "category": "botanicals",
     "title": "Tulip tree",
-    "summary": "Bigelow starts with the tree’s stature, then moves through the botanical description. His common-name index directs poplar back to tulip tree, an example of an older index knowingly preferring a different sense of a familiar word.",
+    "summary": "Bigelow’s Liriodendron tulipifera combines a tall timber tree with conspicuous foliage, large variegated flowers and aromatic bark. He emphasizes its importance in forests of the Middle and Western States and records a more limited range in New England. His index uses ‘poplar’ for tulip tree, a historical common name that does not make it a true Populus. The scientific heading and flower figure are the clearer identifiers.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3640,7 +3640,7 @@
     "id": "sweetbay-magnolia",
     "category": "botanicals",
     "title": "Sweetbay magnolia",
-    "summary": "Bigelow places the subject among a family he admired for its trees. Scudder distinguishes Glauca from another magnolia in his short entry and asks readers to test the locally available bark rather than claiming the question settled.",
+    "summary": "Bigelow’s ‘Small Magnolia’ and Scudder’s Magnolia glauca point readers to the plant now called sweetbay magnolia (Magnolia virginiana). Scudder explicitly distinguishes it from another magnolia rather than assuming that one species’ bark represents all of them. Read the Latin heading, not just ‘magnolia,’ when tracing the old observations.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3684,7 +3684,7 @@
     "id": "eastern-redcedar",
     "category": "botanicals",
     "title": "Eastern redcedar",
-    "summary": "Bigelow describes the size the tree reaches and indexes savin to red cedar. Compare the adjacent common-juniper entry to see two distinctly named historical subjects rather than combining the pages under cedar.",
+    "summary": "Bigelow’s red cedar is Juniperus virginiana. His index sends ‘savin’ to this tree, but the neighboring Juniperus communis chapter is deliberately separate. The shared genus explains part of the resemblance; the English ‘cedar’ and ‘savin’ labels are less exact and were not used uniformly across old herbals.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -3732,7 +3732,7 @@
     "id": "common-juniper",
     "category": "botanicals",
     "title": "Common juniper",
-    "summary": "Bigelow starts with the low, prostrate form found in America. His plate key separates a fruiting branch from a pollen-bearing twig, a useful detail often lost when readers encounter only the word juniper in a formula.",
+    "summary": "Under Juniperus communis, Bigelow describes the low, spreading form he knew in America. The figure’s key puts a fruiting branch beside a separate pollen-bearing twig; the berry-like structures are juniper cones. This chapter and the subsequent red cedar chapter depict separate species even when an older formula calls both ‘juniper’ or ‘savin.’",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -3774,7 +3774,7 @@
     "id": "flowering-dogwood",
     "category": "botanicals",
     "title": "Flowering dogwood",
-    "summary": "Bigelow’s dogwood account begins by comparing the forms found in Cornus. In his index, poison dogwood is redirected to poison sumach. Keeping the two terms separate is essential to finding the intended page.",
+    "summary": "Bigelow’s flowering dogwood is Cornus florida. The index’s ‘poison dogwood,’ however, sends readers to poison sumach, a completely different plant. Bigelow himself calls out that ambiguity in the sumach chapter. Searching Cornus makes the intended tree easier to find than relying on ‘dogwood’ by itself.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -3790,6 +3790,11 @@
         "book": "bigelow-1818-v2",
         "page": 84,
         "label": "An alternative to cinchona"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 97,
+        "label": "Bigelow distinguishes poison ‘dogwood’ from Cornus florida"
       }
     ],
     "reference": {
@@ -3817,7 +3822,7 @@
     "id": "poison-sumac",
     "category": "botanicals",
     "title": "Poison sumac",
-    "summary": "Bigelow gives the names Poison Sumach and Dogwood in the same heading and describes the foliage. The index adds Swamp Sumach as another name. Scientific names resolve the ambiguity better than the book’s English names do.",
+    "summary": "Bigelow describes smooth foliage and swamp habitat under Rhus vernix, now Toxicodendron vernix. He records poison tree, poison wood and poison ash, and says it was called ‘dogwood’ in Massachusetts. He immediately contrasts that local usage with Cornus florida. The name ‘poison sumach’ is not a cue to handle the plant for identification; the historical plate and habitat are better ways to understand the entry.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3861,7 +3866,7 @@
     "id": "poison-hemlock-names",
     "category": "botanicals",
     "title": "Poison hemlock and water hemlock",
-    "summary": "In successive monographs Bigelow calls Conium simply Hemlock and gives Cicuta the heading American Hemlock. The separate chapters prevent a potentially serious mistake when the word hemlock turns up out of context.",
+    "summary": "Bigelow labels poison hemlock Conium maculatum and spotted water hemlock Cicuta maculata (‘American Hemlock’). He introduces the former through its historical reputation as a poison and discusses the latter beside an allied European water species. Both are poisonous flowering herbs, not the eastern hemlock conifer Tsuga canadensis. The three headings show why plain ‘hemlock’ is not a usable identification.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3909,7 +3914,7 @@
     "id": "boneset",
     "category": "botanicals",
     "title": "Boneset",
-    "summary": "Bigelow treats the leaf arrangement as the easiest visible character to recognize. His index sends readers from Boneset to Thoroughwort, so searching for the familiar name alone would miss the original heading.",
+    "summary": "Bigelow calls the plant Thorough wort (Eupatorium perfoliatum) and lists boneset and crosswort among its names. Opposite leaves join at their bases, so the stem looks as if it passes through a single leaf. He records it flowering from midsummer into September in boggy meadows. Volume III’s English index points ‘Bone set’ to ‘Thorough wort’ rather than listing a second plant.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
@@ -3952,7 +3957,7 @@
     "id": "horehound",
     "category": "botanicals",
     "title": "White horehound",
-    "summary": "Scudder comments on how ordinary the plant was, then separates what he thought it did from what he wanted readers to study further. The paragraph is a record of an open question, not a completed clinical finding.",
+    "summary": "Scudder’s horehound entry concerns white horehound (Marrubium vulgare), not an unnamed category of bitter herbs. He writes about a familiar plant while separating what he thought he observed from what still called for study. Read this with his discussion of how he grouped remedies: knowing an ingredient by sight or by reputation did not settle the proposed medical action.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -3989,7 +3994,7 @@
     "id": "sweetgum",
     "category": "botanicals",
     "title": "American sweetgum",
-    "summary": "Scudder recounts favorable reports from the South and unfavorable experiments in the North. He does not present the conflicting results as confirmation. That makes this entry especially useful for comparing how claims were reported and tested in the period.",
+    "summary": "Scudder places favorable Southern reports about sweetgum beside unfavorable experiments he reviewed in the North. He also distinguishes the sticky exudate from the bark, so the substance identified as ‘sweetgum’ is not automatically the same in each account. The passage preserves the disagreement instead of treating a report from one place as proof.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4027,7 +4032,7 @@
     "id": "red-oak",
     "category": "botanicals",
     "title": "Red oak",
-    "summary": "Scudder associates the bark with tannins and astringency while also recording other period uses. His cranesbill entry attributes a similar astringency to tannins, despite the two plants being unrelated.",
+    "summary": "Scudder groups red oak bark with astringent materials and links that character to tannins. Compare his cranesbill discussion: similar astringency did not mean the plants belonged to the same botanical group or that their preparations were interchangeable. The record concerns the bark and historical pharmacy, not the identity of any oak identified solely by the English term ‘red oak.’",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4064,7 +4069,7 @@
     "id": "eastern-teaberry",
     "category": "botanicals",
     "title": "Eastern teaberry (wintergreen)",
-    "summary": "Bigelow’s title and plate key establish which plant the chapter means even when the English name is misleading. The adjacent Winter Green chapter concerns pipsissewa, not this species.",
+    "summary": "Bigelow’s teaberry is Gaultheria procumbens, the species often called eastern wintergreen. His nearby ‘Winter Green’ entry is pipsissewa (historically Pyrola umbellata and now Chimaphila umbellata). Use the Latin heading with the plate when borrowing a name from either entry. A single historical term points to two different low evergreen plants.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
@@ -4112,7 +4117,7 @@
     "id": "kidneys",
     "category": "anatomy",
     "title": "Kidneys",
-    "summary": "King’s kidney section distinguishes the kidney tissue from its lining in his description of inflammation. Nearby chapters on low urine production and urinary retention show why a kidney chapter and a bladder chapter are not interchangeable.",
+    "summary": "King’s kidney chapter separates inflammation in the tissue of a kidney from inflammation of its lining and recognizes that one kidney may be affected without the other. His later ‘ischuria renalis’ account treats suppression of urine separately from retention in a full bladder. Today’s anatomy explains the route: each kidney makes urine, which drains through its own ureter to the bladder.",
     "refs": [
       {
         "book": "king-1858",
@@ -4149,7 +4154,7 @@
     "id": "ureters",
     "category": "anatomy",
     "title": "Ureters",
-    "summary": "King places ureters and urethra next to one another in the glossary. Read the entries alongside the chapter on retention to follow the path from the kidney to the outside of the body.",
+    "summary": "King’s glossary distinguishes the plural ureters, which carry urine from the two kidneys to the bladder, from the urethra, which carries it out of the body. The similar names sit in the same alphabetical neighborhood but describe opposite sides of the bladder. His retention chapter helps show why saying simply that urine ‘will not pass’ could hide different anatomical problems.",
     "refs": [
       {
         "book": "king-1858",
@@ -4180,7 +4185,7 @@
     "id": "bladder",
     "category": "anatomy",
     "title": "Urinary bladder",
-    "summary": "King’s urinary-retention chapter describes a bladder that holds urine but does not empty normally. His kidney chapter and glossary provide the upstream and downstream anatomy.",
+    "summary": "The bladder is a muscular reservoir downstream of the kidneys and ureters and upstream of the urethra. King describes it becoming painful and enlarged when it fails to empty and notes that a very full bladder can still dribble. That bedside description differs from his historical category of suppression, where he suspected the kidneys were not producing urine.",
     "refs": [
       {
         "book": "king-1858",
