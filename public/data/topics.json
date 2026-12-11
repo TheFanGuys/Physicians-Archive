@@ -41665,5 +41665,3136 @@
       "meaning": "Gunn groups several historical emergency scenarios under apparent death. The chapter records nineteenth-century attempts to revive apparently lifeless patients; its procedures are not reproduced as instructions.",
       "aliases": []
     }
+  },
+  {
+    "id": "gleason75-1875-edition",
+    "category": "reference",
+    "title": "Why Gleason’s copyright and catalog years differ",
+    "summary": "The undated Ninth Thousand title displays the impression and publisher. The surviving copy has a copyright notice dated 1874 and a Library of Congress catalog date of 1875.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 9,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 10,
+        "label": "Open the 1875-cataloged digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The undated Ninth Thousand title displays the impression and publisher. The surviving copy has a copyright notice dated 1874 and a Library of Congress catalog date of 1875.",
+      "aliases": [
+        "Caxton Press",
+        "Ninth Thousand"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-model-cabinet",
+    "category": "reference",
+    "title": "An anatomy lecture built around the author’s cabinet",
+    "summary": "The title advertises engravings taken from models in Gleason’s private cabinet. In the digestive lectures, diagrams introduce glands and help show the distinct paths of food and air.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 9,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 26,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 35,
+        "label": "Open the 1875-cataloged digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The title advertises engravings taken from models in Gleason’s private cabinet. In the digestive lectures, diagrams introduce glands and help show the distinct paths of food and air.",
+      "aliases": [
+        "anatomical illustrations",
+        "private cabinet"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-swallowing",
+    "category": "anatomy",
+    "title": "Food and air take different turns at the throat",
+    "summary": "Gleason’s neighboring pages describe the tongue and the closing of the airway entrance briefly during swallowing, distinguishing it from the route through the oesophagus.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 34,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 35,
+        "label": "Open the 1875-cataloged digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gleason’s neighboring pages describe the tongue and the closing of the airway entrance briefly during swallowing, distinguishing it from the route through the oesophagus.",
+      "aliases": [
+        "epiglottis",
+        "swallowing"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-lacteals",
+    "category": "anatomy",
+    "title": "How Gleason illustrated the route of chyle",
+    "summary": "The book follows the products of digestion from the small intestine through illustrated lacteals and describes the position of the thoracic duct. The drawing preserves a period account of chyle formation.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 45,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 46,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 47,
+        "label": "Open the 1875-cataloged digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book follows the products of digestion from the small intestine through illustrated lacteals and describes the position of the thoracic duct. The drawing preserves a period account of chyle formation.",
+      "aliases": [
+        "lacteal",
+        "thoracic duct",
+        "chyle"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-digestibility-table",
+    "category": "reference",
+    "title": "A caution built into an old food digestion table",
+    "summary": "The lecture presents relative times for digesting different food but limits what can be inferred from individual observations. A new page distinguishes kinds of food from the condition of the stomach itself.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 68,
+        "label": "Open the 1875-cataloged digitized edition"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 69,
+        "label": "Open the 1875-cataloged digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The lecture presents relative times for digesting different food but limits what can be inferred from individual observations. A new page distinguishes kinds of food from the condition of the stomach itself.",
+      "aliases": [
+        "digestibility",
+        "diet table"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-commercial-pepsin",
+    "category": "reference",
+    "title": "Gleason questions a commercial digestive product",
+    "summary": "The author explains why he connected gastric juice with digestion, then questions the reliability of some commercial pepsin preparations available to his readers.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 88,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 89,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author explains why he connected gastric juice with digestion, then questions the reliability of some commercial pepsin preparations available to his readers.",
+      "aliases": [
+        "pepsin",
+        "gastric juice"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-circulatory-course",
+    "category": "anatomy",
+    "title": "A circulation map with two routes",
+    "summary": "The figures and neighboring text separate the lung circuit from the arterial route through the body and follow vessels down to tiny branches before the return.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 93,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 94,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 99,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 100,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The figures and neighboring text separate the lung circuit from the arterial route through the body and follow vessels down to tiny branches before the return.",
+      "aliases": [
+        "systemic circulation",
+        "pulmonary circulation"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-sunlight-observations",
+    "category": "reference",
+    "title": "What a sunny hospital meant to Gleason",
+    "summary": "The author uses fruit grown in sunlight as an analogy and cites observations of buildings in different locations. The account shows the kinds of evidence used to promote light and fresh air, without establishing the causation he inferred.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 125,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 126,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author uses fruit grown in sunlight as an analogy and cites observations of buildings in different locations. The account shows the kinds of evidence used to promote light and fresh air, without establishing the causation he inferred.",
+      "aliases": [
+        "hospital setting",
+        "sunlight"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-tear-passages",
+    "category": "anatomy",
+    "title": "How tear passages and nasal surfaces are connected",
+    "summary": "The lecture moves from the nerves of smell to the surfaces around the tear ducts and nose. The sequence helps readers navigate structures that Gleason treated together in the illustrated anatomy.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 132,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 133,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The lecture moves from the nerves of smell to the surfaces around the tear ducts and nose. The sequence helps readers navigate structures that Gleason treated together in the illustrated anatomy.",
+      "aliases": [
+        "tear duct",
+        "nasal cavity",
+        "olfaction"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-bellows-diaphragm",
+    "category": "anatomy",
+    "title": "Why Gleason compared the chest to bellows",
+    "summary": "An illustration locates the diaphragm and ribs, then the author compares their effect on chest size to opening a pair of bellows, making the relationship between volume and moving air easy to picture.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 144,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 145,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "An illustration locates the diaphragm and ribs, then the author compares their effect on chest size to opening a pair of bellows, making the relationship between volume and moving air easy to picture.",
+      "aliases": [
+        "diaphragm",
+        "breathing"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-corsetry-plates",
+    "category": "reference",
+    "title": "Corsetry as a nineteenth-century anatomy argument",
+    "summary": "Several drawings compare silhouettes, chest dimensions and supposed displacement beneath tight garments. These pages are a visual record of the medical campaign against tight lacing.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 146,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 148,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 149,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 150,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 151,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Several drawings compare silhouettes, chest dimensions and supposed displacement beneath tight garments. These pages are a visual record of the medical campaign against tight lacing.",
+      "aliases": [
+        "corsets",
+        "tight lacing",
+        "chest measurements"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-airspace-figures",
+    "category": "anatomy",
+    "title": "From large bronchi to the small air spaces",
+    "summary": "The author first illustrates the branching air tubes, then compares the lung’s smaller groupings to a cluster and turns to gas exchange.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 158,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 161,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 162,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author first illustrates the branching air tubes, then compares the lung’s smaller groupings to a cluster and turns to gas exchange.",
+      "aliases": [
+        "bronchi",
+        "air cells",
+        "gas exchange"
+      ]
+    }
+  },
+  {
+    "id": "gleason75-consumption-cavities",
+    "category": "conditions",
+    "title": "What a Victorian illustration showed inside diseased lungs",
+    "summary": "Gleason’s clinical plates depict nodules and cavities observed in advanced disease. His accompanying explanation of why tubercles formed reflects obsolete nineteenth-century ideas, separable from the pictured pathology.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 163,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 164,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 165,
+        "label": "Open the Gleason facsimile"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 166,
+        "label": "Open the Gleason facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gleason’s clinical plates depict nodules and cavities observed in advanced disease. His accompanying explanation of why tubercles formed reflects obsolete nineteenth-century ideas, separable from the pictured pathology.",
+      "aliases": [
+        "consumption",
+        "tubercles",
+        "lung cavities"
+      ]
+    }
+  },
+  {
+    "id": "gleason-respirometer",
+    "category": "history",
+    "title": "Respirometer in nineteenth-century exercise",
+    "summary": "The lecturer uses a respirometer to compare breathing in two postures and as a tool for chest development. He links his observations to consumption prevention, an inference the narrative does not establish.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 171,
+        "label": "Gleason, 1875, digital leaf 171"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 172,
+        "label": "Gleason, 1875, digital leaf 172"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 173,
+        "label": "Gleason, 1875, digital leaf 173"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The lecturer uses a respirometer to compare breathing in two postures and as a tool for chest development. He links his observations to consumption prevention, an inference the narrative does not establish.",
+      "aliases": [
+        "Weak lungs",
+        "Posture"
+      ]
+    }
+  },
+  {
+    "id": "gleason-dress-reform",
+    "category": "history",
+    "title": "Corsets and dress reform",
+    "summary": "Breathlessness and side pain are attributed to waist loading and constriction. Fig. 101 shows the alternative shoulder-supported garment; figs. 102–104 illustrate the argument through contrast and satire.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 174,
+        "label": "Gleason, 1875, digital leaf 174"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 175,
+        "label": "Gleason, 1875, digital leaf 175"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 176,
+        "label": "Gleason, 1875, digital leaf 176"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Breathlessness and side pain are attributed to waist loading and constriction. Fig. 101 shows the alternative shoulder-supported garment; figs. 102–104 illustrate the argument through contrast and satire.",
+      "aliases": [
+        "Under-vest",
+        "Skirt supporter",
+        "Long waist"
+      ]
+    }
+  },
+  {
+    "id": "gleason-ventilation",
+    "category": "history",
+    "title": "Ventilation in schools, homes and ships",
+    "summary": "The lecture ties poorly ventilated spaces to respiratory discomfort and outbreaks of fever, preferring fireplace and low-flue exhaust. Its reasoning combines confinement observations with period assumptions about foul air and disease.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 177,
+        "label": "Gleason, 1875, digital leaf 177"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 178,
+        "label": "Gleason, 1875, digital leaf 178"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 179,
+        "label": "Gleason, 1875, digital leaf 179"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 180,
+        "label": "Gleason, 1875, digital leaf 180"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 181,
+        "label": "Gleason, 1875, digital leaf 181"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The lecture ties poorly ventilated spaces to respiratory discomfort and outbreaks of fever, preferring fireplace and low-flue exhaust. Its reasoning combines confinement observations with period assumptions about foul air and disease.",
+      "aliases": [
+        "Foul air",
+        "Air chimney"
+      ]
+    }
+  },
+  {
+    "id": "gleason-meningeal-layers",
+    "category": "anatomy",
+    "title": "The three membranes around the brain",
+    "summary": "The lecture orders the membranes from tough outer dura, to web-like arachnoid, to delicate inner pia. Fig. 106 shows their relation to the scalp and skull.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 182,
+        "label": "Gleason, 1875, digital leaf 182"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The lecture orders the membranes from tough outer dura, to web-like arachnoid, to delicate inner pia. Fig. 106 shows their relation to the scalp and skull.",
+      "aliases": [
+        "Meninges",
+        "Dura mater",
+        "Arachnoid",
+        "Pia mater"
+      ]
+    }
+  },
+  {
+    "id": "gleason-gyrus-sulcus",
+    "category": "anatomy",
+    "title": "Convolutions and sulci",
+    "summary": "The lecture names the prominent cerebral folds convolutions and the intervening grooves sulci. It then speculates beyond anatomy about folds and moral or mental abilities.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 183,
+        "label": "Gleason, 1875, digital leaf 183"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 184,
+        "label": "Gleason, 1875, digital leaf 184"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The lecture names the prominent cerebral folds convolutions and the intervening grooves sulci. It then speculates beyond anatomy about folds and moral or mental abilities.",
+      "aliases": [
+        "Gyri",
+        "Cerebral folds"
+      ]
+    }
+  },
+  {
+    "id": "gleason-tamping-iron",
+    "category": "history",
+    "title": "The Vermont railroad tamping-iron case",
+    "summary": "Fig. 108 retells Bigelow’s report of a worker surviving an iron rod through the head. The book uses the case to argue for functional reserve from paired cerebral hemispheres; it is not a complete account of later function.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 184,
+        "label": "Gleason, 1875, digital leaf 184"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Fig. 108 retells Bigelow’s report of a worker surviving an iron rod through the head. The book uses the case to argue for functional reserve from paired cerebral hemispheres; it is not a complete account of later function.",
+      "aliases": [
+        "Phineas Gage",
+        "Bigelow"
+      ]
+    }
+  },
+  {
+    "id": "gleason-lateral-ventricle-horns",
+    "category": "anatomy",
+    "title": "Lateral ventricles and their horns",
+    "summary": "The lecture describes the paired lateral chambers, distinguishing anterior, middle and posterior horns, and begins locating the third ventricle between the hemispheres. Fig. 110 is the related section drawing.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 185,
+        "label": "Gleason, 1875, digital leaf 185"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The lecture describes the paired lateral chambers, distinguishing anterior, middle and posterior horns, and begins locating the third ventricle between the hemispheres. Fig. 110 is the related section drawing.",
+      "aliases": [
+        "Cornua",
+        "Third ventricle"
+      ]
+    }
+  },
+  {
+    "id": "gleason-arbor-vitae",
+    "category": "anatomy",
+    "title": "Arbor vitae of the cerebellum",
+    "summary": "The lecture describes the branching pattern of cerebellar white matter and assigns the region a role coordinating motion, alongside less reliable historical anatomical speculation.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 186,
+        "label": "Gleason, 1875, digital leaf 186"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The lecture describes the branching pattern of cerebellar white matter and assigns the region a role coordinating motion, alongside less reliable historical anatomical speculation.",
+      "aliases": [
+        "Tree of life"
+      ]
+    }
+  },
+  {
+    "id": "gleason-brain-phosphorus",
+    "category": "history",
+    "title": "Phosphorus as a nineteenth-century theory of thought",
+    "summary": "The author imagines phosphorus burning in the brain during thought and uses urinary phosphates as supposed evidence. This combustion explanation and its related claims about national intelligence are historical speculation.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 186,
+        "label": "Gleason, 1875, digital leaf 186"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 187,
+        "label": "Gleason, 1875, digital leaf 187"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 188,
+        "label": "Gleason, 1875, digital leaf 188"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author imagines phosphorus burning in the brain during thought and uses urinary phosphates as supposed evidence. This combustion explanation and its related claims about national intelligence are historical speculation.",
+      "aliases": [
+        "Brain food",
+        "Phosphates"
+      ]
+    }
+  },
+  {
+    "id": "gleason-cranial-nerve-names",
+    "category": "anatomy",
+    "title": "Historical names for the cranial nerves",
+    "summary": "Fig. 111 and the following leaves pair cranial numbers with older terms, including patheticus (IV), portio dura (VII), portio mollis (VIII) and pneumogastric (X). The book’s function descriptions are not uniformly accurate.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 189,
+        "label": "Gleason, 1875, digital leaf 189"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 190,
+        "label": "Gleason, 1875, digital leaf 190"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 191,
+        "label": "Gleason, 1875, digital leaf 191"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "Fig. 111 and the following leaves pair cranial numbers with older terms, including patheticus (IV), portio dura (VII), portio mollis (VIII) and pneumogastric (X). The book’s function descriptions are not uniformly accurate.",
+      "aliases": [
+        "Patheticus",
+        "Portio dura",
+        "Portio mollis",
+        "Pneumogastric"
+      ]
+    }
+  },
+  {
+    "id": "gleason-pneumogastric",
+    "category": "anatomy",
+    "title": "Pneumogastric nerve in fig. 112",
+    "summary": "The vagus is pictured running toward thoracic and digestive organs. In the accompanying text the author moves from anatomy into a speculative explanation of stomach, heart, lung and brain symptoms.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 190,
+        "label": "Gleason, 1875, digital leaf 190"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 191,
+        "label": "Gleason, 1875, digital leaf 191"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 192,
+        "label": "Gleason, 1875, digital leaf 192"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 193,
+        "label": "Gleason, 1875, digital leaf 193"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "The vagus is pictured running toward thoracic and digestive organs. In the accompanying text the author moves from anatomy into a speculative explanation of stomach, heart, lung and brain symptoms.",
+      "aliases": [
+        "Vagus nerve",
+        "Cranial nerve X"
+      ]
+    }
+  },
+  {
+    "id": "gleason-spinal-roots",
+    "category": "anatomy",
+    "title": "Motor and sensory filaments in the spinal nerve",
+    "summary": "Figs. 113–114 illustrate the spinal cord and joining roots. The motor–sensory root contrast is more useful than the author’s oversimplified claim about two whole halves of the cord.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 198,
+        "label": "Gleason, 1875, digital leaf 198"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 199,
+        "label": "Gleason, 1875, digital leaf 199"
+      }
+    ],
+    "reference": {
+      "kind": "anatomy",
+      "meaning": "Figs. 113–114 illustrate the spinal cord and joining roots. The motor–sensory root contrast is more useful than the author’s oversimplified claim about two whole halves of the cord.",
+      "aliases": [
+        "Anterior root",
+        "Posterior root"
+      ]
+    }
+  },
+  {
+    "id": "gleason-soothing-syrups",
+    "category": "history",
+    "title": "Infant soothing syrups criticized",
+    "summary": "The author satirizes force-feeding and criticizes the use of paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup when an infant is uncomfortable.",
+    "refs": [
+      {
+        "book": "gleason-1875",
+        "page": 194,
+        "label": "Gleason, 1875, digital leaf 194"
+      },
+      {
+        "book": "gleason-1875",
+        "page": 195,
+        "label": "Gleason, 1875, digital leaf 195"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author satirizes force-feeding and criticizes the use of paregoric, Godfrey’s cordial and Mrs. Winslow’s soothing syrup when an infant is uncomfortable.",
+      "aliases": [
+        "Paregoric",
+        "Godfrey’s cordial",
+        "Mrs. Winslow’s soothing syrup"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-gunn-tight-lacing-anatomy",
+    "title": "Tight lacing and chest expansion",
+    "category": "history",
+    "summary": "Gunn argues that external compression can limit breathing and change posture. He discusses ribs and shoulder and chest bones, and criticizes imposing one fashionable waist size on people with different builds.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 287,
+        "label": "Opening criticism"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 288,
+        "label": "Chest expansion"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 291,
+        "label": "Bony landmarks"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 293,
+        "label": "Differences in body shape"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Gunn argues that external compression can limit breathing and change posture. He discusses ribs and shoulder and chest bones, and criticizes imposing one fashionable waist size on people with different builds.",
+      "aliases": [
+        "corset",
+        "tight lacing"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-gunn-consumption-suspicion",
+    "title": "Gunn on why cough alone did not establish consumption",
+    "category": "ailment",
+    "summary": "Gunn describes dry hoarse coughing and gradual wasting but notes that some people long convinced they had consumption were mistaken. He treats chest examination as a distinct source of information.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 305,
+        "label": "Cough and wasting"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 306,
+        "label": "Examination and errors about diagnosis"
+      }
+    ],
+    "reference": {
+      "kind": "ailment",
+      "meaning": "Gunn describes dry hoarse coughing and gradual wasting but notes that some people long convinced they had consumption were mistaken. He treats chest examination as a distinct source of information.",
+      "aliases": [
+        "consumption",
+        "chest examination"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-ventilation-city-health",
+    "title": "Crowding and ventilation in Gunn's city-health chapter",
+    "category": "history",
+    "summary": "The author links indoor breathing and air exchange to city health and addresses crowding in buildings as well as outdoor pollution or sanitation. His numerical claims about consumption are historical estimates.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 315,
+        "label": "Air exchange"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 316,
+        "label": "Crowding and poor ventilation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 317,
+        "label": "Urban air and building conditions"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author links indoor breathing and air exchange to city health and addresses crowding in buildings as well as outdoor pollution or sanitation. His numerical claims about consumption are historical estimates.",
+      "aliases": [
+        "city health",
+        "ventilation",
+        "crowding"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-cholera-hospital-inference",
+    "title": "What Gunn inferred from cholera hospital attendants",
+    "category": "history",
+    "summary": "Gunn uses the observation that some hospital workers remained well to argue cholera was not contagious. This documents the nineteenth-century debate; it does not distinguish waterborne transmission from every other explanation.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 322,
+        "label": "Hospital staff observations"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 323,
+        "label": "Further hospital reports"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 325,
+        "label": "Relocation and environment"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Gunn uses the observation that some hospital workers remained well to argue cholera was not contagious. This documents the nineteenth-century debate; it does not distinguish waterborne transmission from every other explanation.",
+      "aliases": [
+        "cholera transmission",
+        "historical evidence"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-longstanding-rheumatism",
+    "title": "Chronic rheumatism and historic spring resorts",
+    "category": "history",
+    "summary": "Gunn gives chronic rheumatism its own category and links it with reports of relief after visits to the Hot Sulphur Springs of Arkansas. Those reports are historical rather than a measure of efficacy.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 337,
+        "label": "Chronic category"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 339,
+        "label": "Longstanding rheumatism"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 340,
+        "label": "Arkansas springs"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Gunn gives chronic rheumatism its own category and links it with reports of relief after visits to the Hot Sulphur Springs of Arkansas. Those reports are historical rather than a measure of efficacy.",
+      "aliases": [
+        "rheumatism",
+        "hot springs"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-gunn-dysentery-urgency",
+    "title": "Gunn on urgency in bloody flux",
+    "category": "symptom",
+    "summary": "Gunn distinguishes frequent painful urges with little passed from diarrhea defined simply as looseness. He names this persistent sensation tenesmus and relates it to the symptoms of bloody flux.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 343,
+        "label": "Bloody flux and scant stools"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 347,
+        "label": "Meaning of tenesmus"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "Gunn distinguishes frequent painful urges with little passed from diarrhea defined simply as looseness. He names this persistent sensation tenesmus and relates it to the symptoms of bloody flux.",
+      "aliases": [
+        "dysentery",
+        "tenesmus",
+        "bloody flux"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-braid-mesmer",
+    "title": "Braid and the explanation of magnetic sleep",
+    "category": "history",
+    "summary": "Gunn contrasts the earlier movement traced to Mesmer with Braid's account of fixed attention and eye strain after observing Lafontaine. This records a change in proposed explanation, distinct from the book's extraordinary claims.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 356,
+        "label": "Braid and Lafontaine"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 357,
+        "label": "Fixation hypothesis"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 360,
+        "label": "Mesmer background"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Gunn contrasts the earlier movement traced to Mesmer with Braid's account of fixed attention and eye strain after observing Lafontaine. This records a change in proposed explanation, distinct from the book's extraordinary claims.",
+      "aliases": [
+        "James Braid",
+        "Mesmer",
+        "hypnotism"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-galvanism-expectation",
+    "title": "Galvanism and expectation in early clinical reports",
+    "category": "history",
+    "summary": "Gunn records demonstrations and cites a Middlesex Hospital case, then explicitly allows for a patient's imagination or expectation when an unfamiliar remedy is used.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 365,
+        "label": "Physical demonstrations"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 368,
+        "label": "Reported hospital case"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 369,
+        "label": "Expectation caveat"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Gunn records demonstrations and cites a Middlesex Hospital case, then explicitly allows for a patient's imagination or expectation when an unfamiliar remedy is used.",
+      "aliases": [
+        "galvanism",
+        "medical electricity",
+        "historical testimony"
+      ]
+    }
+  },
+  {
+    "id": "gunn-obsolete-gestational-impressions-gunn-1863",
+    "category": "physicians",
+    "title": "The maternal-impression theory in Gunn’s text",
+    "summary": "Gunn attributes children’s habits partly to what parents saw, felt or did around conception and pregnancy. This was a speculative nineteenth-century theory, not a causal finding.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 483,
+        "label": "Gunn 1863, digital leaf 483"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 484,
+        "label": "Gunn 1863, digital leaf 484"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 485,
+        "label": "Gunn 1863, digital leaf 485"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 486,
+        "label": "Gunn 1863, digital leaf 486"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 487,
+        "label": "Gunn 1863, digital leaf 487"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn attributes children’s habits partly to what parents saw, felt or did around conception and pregnancy. This was a speculative nineteenth-century theory, not a causal finding.",
+      "aliases": [
+        "Maternal impressions",
+        "History of heredity"
+      ]
+    }
+  },
+  {
+    "id": "gunn-first-second-dentition-gunn-1863",
+    "category": "conditions",
+    "title": "Childhood stages defined by dentition",
+    "summary": "The children’s chapter divides infancy around the beginning and completion of the first teeth and uses the second dentition as a later boundary.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 506,
+        "label": "Gunn 1863, digital leaf 506"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 507,
+        "label": "Gunn 1863, digital leaf 507"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The children’s chapter divides infancy around the beginning and completion of the first teeth and uses the second dentition as a later boundary.",
+      "aliases": [
+        "First dentition",
+        "Second dentition",
+        "Stages of childhood"
+      ]
+    }
+  },
+  {
+    "id": "gunn-gradual-weaning-gunn-1863",
+    "category": "nutrition",
+    "title": "Historical weaning and the nursing relationship",
+    "summary": "The book argues against unnecessarily abrupt changes in infant feeding and describes a gradual transfer after an infant was taking prepared foods.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 489,
+        "label": "Gunn 1863, digital leaf 489"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 490,
+        "label": "Gunn 1863, digital leaf 490"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 491,
+        "label": "Gunn 1863, digital leaf 491"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 495,
+        "label": "Gunn 1863, digital leaf 495"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 496,
+        "label": "Gunn 1863, digital leaf 496"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book argues against unnecessarily abrupt changes in infant feeding and describes a gradual transfer after an infant was taking prepared foods.",
+      "aliases": [
+        "Weaning",
+        "Nursing",
+        "Infant feeding"
+      ]
+    }
+  },
+  {
+    "id": "gunn-no-rod-gunn-1863",
+    "category": "physicians",
+    "title": "Gunn’s advice on reasoning rather than punishment",
+    "summary": "The author urges parents to avoid anger, argues for setting a good example, and calls reasoning and tender regret better than the rod.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 504,
+        "label": "Gunn 1863, digital leaf 504"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 505,
+        "label": "Gunn 1863, digital leaf 505"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author urges parents to avoid anger, argues for setting a good example, and calls reasoning and tender regret better than the rod.",
+      "aliases": [
+        "Parenting",
+        "Discipline",
+        "Childhood education"
+      ]
+    }
+  },
+  {
+    "id": "gunn-city-milk-adulteration-gunn-1863",
+    "category": "nutrition",
+    "title": "City milk and infant feeding in Gunn’s account",
+    "summary": "The handbook contrasts accessible fresh milk outside town with the risk of diluted or adulterated milk sold in cities. Its dairy feeding recommendations are historical, not current infant practice.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 512,
+        "label": "Gunn 1863, digital leaf 512"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 513,
+        "label": "Gunn 1863, digital leaf 513"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 515,
+        "label": "Gunn 1863, digital leaf 515"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The handbook contrasts accessible fresh milk outside town with the risk of diluted or adulterated milk sold in cities. Its dairy feeding recommendations are historical, not current infant practice.",
+      "aliases": [
+        "Milk adulteration",
+        "Nursing"
+      ]
+    }
+  },
+  {
+    "id": "gunn-flannel-insulation-gunn-1863",
+    "category": "anatomy",
+    "title": "Why Gunn preferred loose flannel in cold weather",
+    "summary": "Gunn distinguishes retaining warmth and absorbing moisture from restraining a child’s movement. The clothing chapter compares flannel with cotton and flax and objects to tight wrapping.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 517,
+        "label": "Gunn 1863, digital leaf 517"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 518,
+        "label": "Gunn 1863, digital leaf 518"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 519,
+        "label": "Gunn 1863, digital leaf 519"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 520,
+        "label": "Gunn 1863, digital leaf 520"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn distinguishes retaining warmth and absorbing moisture from restraining a child’s movement. The clothing chapter compares flannel with cotton and flax and objects to tight wrapping.",
+      "aliases": [
+        "Flannel",
+        "Insulation",
+        "Infant clothing"
+      ]
+    }
+  },
+  {
+    "id": "gunn-pure-air-coal-gunn-1863",
+    "category": "conditions",
+    "title": "Coal gas and crowded rooms as air hazards",
+    "summary": "Gunn links young children’s confinement to polluted air and warns about gas leaking from coal systems. He distinguishes exchanging air from directing a cold draft at the child.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 523,
+        "label": "Gunn 1863, digital leaf 523"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 524,
+        "label": "Gunn 1863, digital leaf 524"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 525,
+        "label": "Gunn 1863, digital leaf 525"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 526,
+        "label": "Gunn 1863, digital leaf 526"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn links young children’s confinement to polluted air and warns about gas leaking from coal systems. He distinguishes exchanging air from directing a cold draft at the child.",
+      "aliases": [
+        "Indoor air",
+        "Coal gas",
+        "Ventilation"
+      ]
+    }
+  },
+  {
+    "id": "gunn-fright-reassurance-gunn-1863",
+    "category": "physicians",
+    "title": "A child could understand the danger was absent and still feel afraid",
+    "summary": "The author distinguishes the reasoned judgment that an object is harmless from a persistent fear response and suggests patient company rather than repeated fright.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 535,
+        "label": "Gunn 1863, digital leaf 535"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 536,
+        "label": "Gunn 1863, digital leaf 536"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 537,
+        "label": "Gunn 1863, digital leaf 537"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 538,
+        "label": "Gunn 1863, digital leaf 538"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author distinguishes the reasoned judgment that an object is harmless from a persistent fear response and suggests patient company rather than repeated fright.",
+      "aliases": [
+        "Childhood fear",
+        "Education"
+      ]
+    }
+  },
+  {
+    "id": "gunn-thrush-feeding-gunn-1863",
+    "category": "conditions",
+    "title": "Thrush, painful feeding and oral patches",
+    "summary": "Gunn distinguishes visible oral change and painful suckling from irritated skin, and lists drooling or fever among signs that could occur alongside mouth lesions.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 542,
+        "label": "Gunn 1863, digital leaf 542"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 543,
+        "label": "Gunn 1863, digital leaf 543"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 544,
+        "label": "Gunn 1863, digital leaf 544"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn distinguishes visible oral change and painful suckling from irritated skin, and lists drooling or fever among signs that could occur alongside mouth lesions.",
+      "aliases": [
+        "Thrush",
+        "Sore mouth",
+        "Feeding"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-painters-colic",
+    "category": "physicians",
+    "title": "Painters’ colic and exposure to lead",
+    "summary": "Gunn identifies painters’ colic (lead colic, or Colica Pictonum) with handling or inhaling emissions from lead preparations. He distinguishes its severe abdominal spasms and obstinate constipation from his category of bilious colic.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 685,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 686,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 687,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn identifies painters’ colic (lead colic, or Colica Pictonum) with handling or inhaling emissions from lead preparations. He distinguishes its severe abdominal spasms and obstinate constipation from his category of bilious colic.",
+      "aliases": [
+        "Painters’ colic and exposure to lead"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-gravel-location",
+    "category": "physicians",
+    "title": "Urinary “gravel”: kidney, ureter and bladder",
+    "summary": "Gunn uses location to organize his description of stones: fixed pain in the kidney region, severe pain when passing through the ureter, and irritation or interruption of the urine stream in the bladder.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 689,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 690,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn uses location to organize his description of stones: fixed pain in the kidney region, severe pain when passing through the ureter, and irritation or interruption of the urine stream in the bladder.",
+      "aliases": [
+        "Urinary “gravel”: kidney, ureter and bladder"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-signs-of-diabetes",
+    "category": "physicians",
+    "title": "Diabetes: thirst, weight loss and sugary urine",
+    "summary": "Gunn brings together sugary urine, frequent nighttime urination, intense thirst, increased appetite and wasting. He explicitly says the causes were not well understood and speculates about kidney action.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 691,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 692,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn brings together sugary urine, frequent nighttime urination, intense thirst, increased appetite and wasting. He explicitly says the causes were not well understood and speculates about kidney action.",
+      "aliases": [
+        "Diabetes: thirst, weight loss and sugary urine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-scurvy-victuals",
+    "category": "physicians",
+    "title": "Scurvy and the sailor’s provisions",
+    "summary": "Among several explanations rooted in period theory, Gunn connects sailors’ scurvy with prolonged reliance on salted meat and lack of vegetables. The account records bleeding gums, loose teeth and skin changes.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 693,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 694,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Among several explanations rooted in period theory, Gunn connects sailors’ scurvy with prolonged reliance on salted meat and lack of vegetables. The account records bleeding gums, loose teeth and skin changes.",
+      "aliases": [
+        "Scurvy and the sailor’s provisions"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-smallpox-and-varioloid",
+    "category": "physicians",
+    "title": "Smallpox, vaccination and “varioloid”",
+    "summary": "Gunn calls severe smallpox with merging lesions “confluent,” distinguishes it from the more scattered eruption and describes “varioloid” as a modified form associated with vaccination.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 697,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 698,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 701,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn calls severe smallpox with merging lesions “confluent,” distinguishes it from the more scattered eruption and describes “varioloid” as a modified form associated with vaccination.",
+      "aliases": [
+        "Smallpox, vaccination and “varioloid”"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-merc-salivation",
+    "category": "physicians",
+    "title": "Mercurial disease after calomel or blue pill",
+    "summary": "Gunn describes the sore and ulcerated mouth, loose teeth and abundant saliva he attributed to mercury medicines, particularly calomel and blue pill. He also records deeper aches, weakness and wasting in long-standing cases.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 701,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 702,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes the sore and ulcerated mouth, loose teeth and abundant saliva he attributed to mercury medicines, particularly calomel and blue pill. He also records deeper aches, weakness and wasting in long-standing cases.",
+      "aliases": [
+        "Mercurial disease after calomel or blue pill"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-goitre-big-neck",
+    "category": "physicians",
+    "title": "Goitre, bronchocele and “big-neck”",
+    "summary": "Gunn identifies the enlarged gland as the thyroid and records “bronchocele,” “big-neck” and “Derbyshire-neck” as alternate historical names. His description also shows limits of the period’s understanding.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 703,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 704,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn identifies the enlarged gland as the thyroid and records “bronchocele,” “big-neck” and “Derbyshire-neck” as alternate historical names. His description also shows limits of the period’s understanding.",
+      "aliases": [
+        "Goitre, bronchocele and “big-neck”"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-poison-rhus",
+    "category": "physicians",
+    "title": "Wild ivy or poison vine",
+    "summary": "Gunn calls wild ivy “poison Rhus” and records individual differences in sensitivity. Swollen or blistered hands and face are central to his description; his proposed remedies are not modern guidance.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 705,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 706,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn calls wild ivy “poison Rhus” and records individual differences in sensitivity. Swollen or blistered hands and face are central to his description; his proposed remedies are not modern guidance.",
+      "aliases": [
+        "Wild ivy or poison vine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-mad-stone-hydrophobia",
+    "category": "physicians",
+    "title": "The Mad Stone and older rabies folklore",
+    "summary": "Gunn records stories about a supposed worm under a dog’s tongue and the celebrated “Mad Stone.” He acknowledges contemporary skepticism about the worm and states that he had not used the stone himself.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 709,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 710,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 711,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn records stories about a supposed worm under a dog’s tongue and the celebrated “Mad Stone.” He acknowledges contemporary skepticism about the worm and states that he had not used the stone himself.",
+      "aliases": [
+        "The Mad Stone and older rabies folklore"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-wound-first-intention",
+    "category": "physicians",
+    "title": "Healing by “first intention”",
+    "summary": "Gunn applies the phrase to healing without suppuration or the formation of matter, says an incised wound is the usual example, and distinguishes it from the more troublesome healing of punctures and lacerations.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 712,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 713,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 714,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn applies the phrase to healing without suppuration or the formation of matter, says an incised wound is the usual example, and distinguishes it from the more troublesome healing of punctures and lacerations.",
+      "aliases": [
+        "Healing by “first intention”"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-varicose-ulcer",
+    "category": "physicians",
+    "title": "Varicose ulcers and the old sore leg",
+    "summary": "Gunn connects the label with swollen veins around a lower-leg or ankle sore. He also describes differences in tenderness, wound margins and discharge using the older “irritable” and “indolent” terms.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 717,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 718,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 719,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 720,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn connects the label with swollen veins around a lower-leg or ankle sore. He also describes differences in tenderness, wound margins and discharge using the older “irritable” and “indolent” terms.",
+      "aliases": [
+        "Varicose ulcers and the old sore leg"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-syphilis-nineteenth-century-stages",
+    "category": "physicians",
+    "title": "Syphilis: primary, secondary and congenital descriptions",
+    "summary": "Gunn distinguishes the chancre and sometimes a bubo from skin and throat changes in what he calls the constitutional form. He also recognizes transmission from a pregnant person to the fetus. The account reflects nineteenth-century classifications and moral assumptions.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 721,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 722,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 723,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 724,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes the chancre and sometimes a bubo from skin and throat changes in what he calls the constitutional form. He also recognizes transmission from a pregnant person to the fetus. The account reflects nineteenth-century classifications and moral assumptions.",
+      "aliases": [
+        "Syphilis: primary, secondary and congenital descriptions"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-mercury-and-secret-disease-advertising",
+    "category": "physicians",
+    "title": "Mercury, salivation and “secret disease” advertising",
+    "summary": "Gunn criticizes remedies advertised as harmless and entirely plant-based when they contained mercury compounds. He describes loose teeth, swollen mouth and excessive saliva and distinguishes harmful salivation from benefit claimed by some physicians.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 725,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 726,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 728,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 731,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn criticizes remedies advertised as harmless and entirely plant-based when they contained mercury compounds. He describes loose teeth, swollen mouth and excessive saliva and distinguishes harmful salivation from benefit claimed by some physicians.",
+      "aliases": [
+        "Mercury, salivation and “secret disease” advertising"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-gonorrhea-distinction",
+    "category": "physicians",
+    "title": "Why Gunn distinguished gonorrhea from syphilis",
+    "summary": "He separates gonorrhea from syphilis and connects its early presentation to burning, discharge and urinary urgency. His discussion records quieter presentations and discusses intermittent or obstructed urination in long-standing stricture.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 733,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 734,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "He separates gonorrhea from syphilis and connects its early presentation to burning, discharge and urinary urgency. His discussion records quieter presentations and discusses intermittent or obstructed urination in long-standing stricture.",
+      "aliases": [
+        "Why Gunn distinguished gonorrhea from syphilis"
+      ]
+    }
+  },
+  {
+    "id": "gunn1863-diphtheria-pellicle",
+    "title": "Diphtheria and the Throat Pellicle",
+    "category": "Conditions",
+    "summary": "Gunn distinguishes a throat illness by its characteristic coating and describes how he thought the membrane changed. The source’s treatment claims and comparisons belong to nineteenth-century medicine.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 973,
+        "label": "Diphtheria and the Throat Pellicle"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 974,
+        "label": "Diphtheria and the Throat Pellicle"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes a throat illness by its characteristic coating and describes how he thought the membrane changed. The source’s treatment claims and comparisons belong to nineteenth-century medicine.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-headache-classification",
+    "title": "Gunn’s Headache Categories and Descriptions",
+    "category": "History",
+    "summary": "The appendix treats headache as usually a symptom and distinguishes continuing, intermittent and illness-associated patterns. It describes recurrent facial pain, watering eyes and light sensitivity under the name ague in the face or megrims; the period categories do not map neatly onto modern diagnoses.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 975,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 976,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 977,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 978,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 979,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 980,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 981,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 982,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 983,
+        "label": "Gunn’s Headache Categories and Descriptions"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The appendix treats headache as usually a symptom and distinguishes continuing, intermittent and illness-associated patterns. It describes recurrent facial pain, watering eyes and light sensitivity under the name ague in the face or megrims; the period categories do not map neatly onto modern diagnoses.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-delirium-tremens",
+    "title": "Delirium Tremens and Interruption of Habitual Drinking",
+    "category": "Conditions",
+    "summary": "Gunn describes severe restlessness and delirium and recognizes that an attack can follow abrupt interruption of habitual heavy drinking. The period medications are not repeated as treatment.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 990,
+        "label": "Delirium Tremens and Interruption of Habitual Drinking"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 991,
+        "label": "Delirium Tremens and Interruption of Habitual Drinking"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 992,
+        "label": "Delirium Tremens and Interruption of Habitual Drinking"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes severe restlessness and delirium and recognizes that an attack can follow abrupt interruption of habitual heavy drinking. The period medications are not repeated as treatment.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-skeletal-views",
+    "title": "Front and Back Views of the Human Skeleton",
+    "category": "Anatomy",
+    "summary": "The anatomy appendix places two labeled views of the skeleton between its bone list and its accounts of the vertebrae and knee.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1016,
+        "label": "Front and Back Views of the Human Skeleton"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1017,
+        "label": "Front and Back Views of the Human Skeleton"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1018,
+        "label": "Front and Back Views of the Human Skeleton"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1019,
+        "label": "Front and Back Views of the Human Skeleton"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1020,
+        "label": "Front and Back Views of the Human Skeleton"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The anatomy appendix places two labeled views of the skeleton between its bone list and its accounts of the vertebrae and knee.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-muscle-views",
+    "title": "Front and Back Views of the Muscles",
+    "category": "Anatomy",
+    "summary": "The numbered plates show anterior and posterior muscles, paired with a table of names and actions for movements including finger extension.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1025,
+        "label": "Front and Back Views of the Muscles"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1026,
+        "label": "Front and Back Views of the Muscles"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1027,
+        "label": "Front and Back Views of the Muscles"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1028,
+        "label": "Front and Back Views of the Muscles"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1029,
+        "label": "Front and Back Views of the Muscles"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The numbered plates show anterior and posterior muscles, paired with a table of names and actions for movements including finger extension.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-heart-chambers",
+    "title": "Four Chambers and Blood Vessels in the Heart Figure",
+    "category": "Anatomy",
+    "summary": "Figure 5 labels the right and left auricles and ventricles. The surrounding text follows veins toward the heart and arteries away from it and introduces capillaries.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1030,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1031,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1032,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1033,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1034,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1035,
+        "label": "Four Chambers and Blood Vessels in the Heart Figure"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Figure 5 labels the right and left auricles and ventricles. The surrounding text follows veins toward the heart and arteries away from it and introduces capillaries.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-airways-physiology",
+    "title": "Bronchial Branching and the Mechanics of Breathing",
+    "category": "Anatomy",
+    "summary": "Gunn follows the branching airways to air cells and explains changes in the chest associated with downward movement of the diaphragm.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1036,
+        "label": "Bronchial Branching and the Mechanics of Breathing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1037,
+        "label": "Bronchial Branching and the Mechanics of Breathing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1038,
+        "label": "Bronchial Branching and the Mechanics of Breathing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1039,
+        "label": "Bronchial Branching and the Mechanics of Breathing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn follows the branching airways to air cells and explains changes in the chest associated with downward movement of the diaphragm.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-abdominal-organs",
+    "title": "Abdominal Organs and Intestines in the Illustrated Appendix",
+    "category": "Anatomy",
+    "summary": "The abdominal figure and adjacent descriptions identify small and large bowel and relate the salivary glands, liver, gallbladder and pancreas to alimentary anatomy.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1040,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1041,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1042,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1043,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1044,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1045,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1046,
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The abdominal figure and adjacent descriptions identify small and large bowel and relate the salivary glands, liver, gallbladder and pancreas to alimentary anatomy.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-harvey-circulation",
+    "title": "The Blood Circuit and William Harvey",
+    "category": "Anatomy",
+    "summary": "Gunn credits Harvey and traces blood through the lungs, body and returning veins. The color observation and circuit are separable from some outdated chemical language used to explain the change.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1056,
+        "label": "The Blood Circuit and William Harvey"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1057,
+        "label": "The Blood Circuit and William Harvey"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1058,
+        "label": "The Blood Circuit and William Harvey"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1059,
+        "label": "The Blood Circuit and William Harvey"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1060,
+        "label": "The Blood Circuit and William Harvey"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn credits Harvey and traces blood through the lungs, body and returning veins. The color observation and circuit are separable from some outdated chemical language used to explain the change.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-historic-digestion",
+    "title": "Chewing, the Pylorus and Chyle",
+    "category": "Anatomy",
+    "summary": "The physiology section connects chewing and salivation to digestion, calls the pylorus a gatekeeper, and explains intestinal uptake using the period's word chyle.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1061,
+        "label": "Chewing, the Pylorus and Chyle"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1062,
+        "label": "Chewing, the Pylorus and Chyle"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1063,
+        "label": "Chewing, the Pylorus and Chyle"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1064,
+        "label": "Chewing, the Pylorus and Chyle"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The physiology section connects chewing and salivation to digestion, calls the pylorus a gatekeeper, and explains intestinal uptake using the period's word chyle.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-vital-heat",
+    "title": "Breathing, Ventilation and Animal Heat",
+    "category": "History",
+    "summary": "Gunn describes inhalation and exhalation and argues for room ventilation before comparing nineteenth-century explanations of heat production, including oxidation and possible nervous influence.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1071,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1072,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1073,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1074,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1075,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1076,
+        "label": "Breathing, Ventilation and Animal Heat"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1078,
+        "label": "Breathing, Ventilation and Animal Heat"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes inhalation and exhalation and argues for room ventilation before comparing nineteenth-century explanations of heat production, including oxidation and possible nervous influence.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-perspiration-skin",
+    "title": "Visible and Invisible Perspiration",
+    "category": "Anatomy",
+    "summary": "The book distinguishes perspiration that evaporates without being noticed from perspiration that accumulates visibly and also discusses sebaceous material and the skin’s role as a barrier.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1081,
+        "label": "Visible and Invisible Perspiration"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1082,
+        "label": "Visible and Invisible Perspiration"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1083,
+        "label": "Visible and Invisible Perspiration"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1084,
+        "label": "Visible and Invisible Perspiration"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1085,
+        "label": "Visible and Invisible Perspiration"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1086,
+        "label": "Visible and Invisible Perspiration"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book distinguishes perspiration that evaporates without being noticed from perspiration that accumulates visibly and also discusses sebaceous material and the skin’s role as a barrier.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-nursing-ventilation",
+    "title": "Sickroom Air, Warmth, Light and Sanitation",
+    "category": "History",
+    "summary": "The nursing chapters discuss a balance between ventilation and comfort, question whether smoke or strong smells purify air, and connect dampness, light and cleanliness with room management.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1097,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1098,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1099,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1100,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1102,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1106,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1107,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1108,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1109,
+        "label": "Sickroom Air, Warmth, Light and Sanitation"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The nursing chapters discuss a balance between ventilation and comfort, question whether smoke or strong smells purify air, and connect dampness, light and cleanliness with room management.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-nursing-quiet-rest",
+    "title": "Quiet, Rest and Visitors in the Sickroom",
+    "category": "History",
+    "summary": "Gunn distinguishes ordinary familiar sounds from abrupt noises, criticizes whispering around a patient and visitors who prolong farewells, and asks caregivers to protect rest and keep promises about returning.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1110,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1111,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1112,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1113,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1114,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1115,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1116,
+        "label": "Quiet, Rest and Visitors in the Sickroom"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes ordinary familiar sounds from abrupt noises, criticizes whispering around a patient and visitors who prolong farewells, and asks caregivers to protect rest and keep promises about returning.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-nursing-appetite",
+    "title": "Appetite and Individual Preferences in Historical Nursing",
+    "category": "History",
+    "summary": "Gunn criticizes forcing patients to eat and notes that appetite and tolerance may vary from the previous day. His practical observations are distinguishable from outdated feeding rules elsewhere in the chapter.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1119,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1120,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1121,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1122,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1124,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1125,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1128,
+        "label": "Appetite and Individual Preferences in Historical Nursing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn criticizes forcing patients to eat and notes that appetite and tolerance may vary from the previous day. His practical observations are distinguishable from outdated feeding rules elsewhere in the chapter.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-nursing-bedding",
+    "title": "Clean Linens, Bedding and Patient Comfort",
+    "category": "History",
+    "summary": "The nursing chapter discusses airing linen, making fully fresh bedding available, positioning the bed and avoiding excessive pressure from coverings or piled pillows.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1129,
+        "label": "Clean Linens, Bedding and Patient Comfort"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1130,
+        "label": "Clean Linens, Bedding and Patient Comfort"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1131,
+        "label": "Clean Linens, Bedding and Patient Comfort"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1132,
+        "label": "Clean Linens, Bedding and Patient Comfort"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 1133,
+        "label": "Clean Linens, Bedding and Patient Comfort"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The nursing chapter discusses airing linen, making fully fresh bedding available, positioning the bed and avoiding excessive pressure from coverings or piled pillows.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1863-family-book-notices",
+    "title": "How Gunn’s Home Book Reached Families",
+    "category": "History",
+    "summary": "The final Notices page reproduces promotional testimonials from newspapers and physicians, emphasizing ordinary language and household access. This is contemporary reception and marketing, not independent confirmation of safety or efficacy.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 1178,
+        "label": "How Gunn’s Home Book Reached Families"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The final Notices page reproduces promotional testimonials from newspapers and physicians, emphasizing ordinary language and household access. This is contemporary reception and marketing, not independent confirmation of safety or efficacy.",
+      "aliases": [
+        "Notices",
+        "Home Book of Health"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-warren-rhythm",
+    "category": "physicians",
+    "title": "A Boston report on rhythm and stammering",
+    "summary": "Gunn reproduces an account of Dr. Warren’s experiment with rhythm, mentioning Dr. Gould’s observation that some people who stammer can sing a sentence fluently. The writers offered competing theories involving attention and coordinated movement.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 737,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn reproduces an account of Dr. Warren’s experiment with rhythm, mentioning Dr. Gould’s observation that some people who stammer can sing a sentence fluently. The writers offered competing theories involving attention and coordinated movement.",
+      "aliases": [
+        "A Boston report on rhythm and stammering"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-socotrine-aloes",
+    "category": "physicians",
+    "title": "Cape aloes sold as Socotrine",
+    "summary": "Gunn describes the commercial names Cape, Barbados and Socotrine aloes, and argues that South African Cape aloes commonly appeared in shops under the more prized Socotrine name.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 741,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 742,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes the commercial names Cape, Barbados and Socotrine aloes, and argues that South African Cape aloes commonly appeared in shops under the more prized Socotrine name.",
+      "aliases": [
+        "Cape aloes sold as Socotrine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-bayberry-wax-and-bark",
+    "category": "physicians",
+    "title": "Bayberry wax and bark",
+    "summary": "Gunn keeps two parts separate: berry wax used in household goods such as candles, and root bark used in the period’s botanic practice. He notes the latter was part of Thomsonian Composition Powders.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 747,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 748,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn keeps two parts separate: berry wax used in household goods such as candles, and root bark used in the period’s botanic practice. He notes the latter was part of Thomsonian Composition Powders.",
+      "aliases": [
+        "Bayberry wax and bark"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-black-cohosh-blue-cohosh",
+    "category": "physicians",
+    "title": "Black cohosh and blue cohosh: two different plants",
+    "summary": "Gunn gives the two plants separate entries and names distinct concentrated drugstore products, macrotin and caulophyllin. Their traditional uses also differed; the plant names are not interchangeable.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 750,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 751,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 752,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn gives the two plants separate entries and names distinct concentrated drugstore products, macrotin and caulophyllin. Their traditional uses also differed; the plant names are not interchangeable.",
+      "aliases": [
+        "Black cohosh and blue cohosh: two different plants"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-boneset-leaves",
+    "category": "physicians",
+    "title": "Boneset’s distinctive joined leaves",
+    "summary": "Gunn describes white flowers and leaves joined so the stalk appears to run through them. The book gives several alternate names and associates the herb with the historical category of fever and ague.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 752,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes white flowers and leaves joined so the stalk appears to run through them. The book gives several alternate names and associates the herb with the historical category of fever and ague.",
+      "aliases": [
+        "Boneset’s distinctive joined leaves"
+      ]
+    }
+  },
+  {
+    "id": "gunn-croup-night-gunn-1863",
+    "category": "conditions",
+    "title": "The unusual cough that woke a household",
+    "summary": "Gunn describes croup beginning at night with a recurrent, unfamiliar cough. The period’s hazardous remedies are separate from that observation.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 553,
+        "label": "Gunn 1863, digital leaf 553"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 554,
+        "label": "Gunn 1863, digital leaf 554"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 555,
+        "label": "Gunn 1863, digital leaf 555"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn describes croup beginning at night with a recurrent, unfamiliar cough. The period’s hazardous remedies are separate from that observation.",
+      "aliases": [
+        "Croup",
+        "Nocturnal cough"
+      ]
+    }
+  },
+  {
+    "id": "gunn-whooping-intervals-gunn-1863",
+    "category": "conditions",
+    "title": "Whooping fits and the quieter intervals",
+    "summary": "Gunn contrasts repeated attacks with the child seeming well between them and records concern about complications when breathing or fever worsened.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 557,
+        "label": "Gunn 1863, digital leaf 557"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 558,
+        "label": "Gunn 1863, digital leaf 558"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 559,
+        "label": "Gunn 1863, digital leaf 559"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn contrasts repeated attacks with the child seeming well between them and records concern about complications when breathing or fever worsened.",
+      "aliases": [
+        "Whooping cough",
+        "Pertussis"
+      ]
+    }
+  },
+  {
+    "id": "gunn-scarlet-contagion-gunn-1863",
+    "category": "conditions",
+    "title": "Scarlet fever: a timed rash and precautions against spread",
+    "summary": "The author describes a rash fading and peeling, differentiates severe throat involvement, and advocates precautions while acknowledging that the cause was still disputed.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 564,
+        "label": "Gunn 1863, digital leaf 564"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 565,
+        "label": "Gunn 1863, digital leaf 565"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 566,
+        "label": "Gunn 1863, digital leaf 566"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 567,
+        "label": "Gunn 1863, digital leaf 567"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author describes a rash fading and peeling, differentiates severe throat involvement, and advocates precautions while acknowledging that the cause was still disputed.",
+      "aliases": [
+        "Scarlatina",
+        "Contagion"
+      ]
+    }
+  },
+  {
+    "id": "gunn-philadelphia-vaccination-record-gunn-1863",
+    "category": "conditions",
+    "title": "Philadelphia orphan-asylum smallpox observations",
+    "summary": "The volume cites records from an orphan asylum and distinguishes vaccination reducing the danger of smallpox from the stronger claim that it prevented every case.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 569,
+        "label": "Gunn 1863, digital leaf 569"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 570,
+        "label": "Gunn 1863, digital leaf 570"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The volume cites records from an orphan asylum and distinguishes vaccination reducing the danger of smallpox from the stronger claim that it prevented every case.",
+      "aliases": [
+        "Smallpox vaccination",
+        "Edward Jenner",
+        "Philadelphia"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-blackberry-root-and-berry",
+    "category": "physicians",
+    "title": "Blackberry root and ripe berry in domestic practice",
+    "summary": "Gunn quotes Professor Chapman on historical use of blackberry as an astringent and distinguishes root syrup from the ripe-berry cordial. The entries also document how childhood summer bowel complaints were discussed.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 753,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 754,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn quotes Professor Chapman on historical use of blackberry as an astringent and distinguishes root syrup from the ripe-berry cordial. The entries also document how childhood summer bowel complaints were discussed.",
+      "aliases": [
+        "Blackberry root and ripe berry in domestic practice"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-two-bittersweets",
+    "category": "physicians",
+    "title": "Two plants called bittersweet",
+    "summary": "Gunn distinguishes woody American bittersweet (Celastrus scandens), with orange capsules and exposed red fruit, from poisonous woody nightshade (Solanum dulcamara), with purple flowers and juicy red berries.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 757,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 758,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes woody American bittersweet (Celastrus scandens), with orange capsules and exposed red fruit, from poisonous woody nightshade (Solanum dulcamara), with purple flowers and juicy red berries.",
+      "aliases": [
+        "Two plants called bittersweet"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-beechdrops-cancer-root",
+    "category": "physicians",
+    "title": "Beechdrops and the old name ‘cancer root’",
+    "summary": "Gunn describes the brown, scale-bearing plant beneath beeches and records its historical nickname and purported uses. The nickname is a record of historical practice, not evidence of effectiveness.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 759,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 760,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes the brown, scale-bearing plant beneath beeches and records its historical nickname and purported uses. The nickname is a record of historical practice, not evidence of effectiveness.",
+      "aliases": [
+        "Beechdrops and the old name ‘cancer root’"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-benne-leaves",
+    "category": "physicians",
+    "title": "Benne leaves in Southern household medicine",
+    "summary": "Gunn identifies benne as sesame and compares the mucilage from the leaves to slippery elm. He records a tradition of use in the southern United States and West Indies for bowel complaints.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 760,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn identifies benne as sesame and compares the mucilage from the leaves to slippery elm. He records a tradition of use in the southern United States and West Indies for bowel complaints.",
+      "aliases": [
+        "Benne leaves in Southern household medicine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-blind-bleeding-piles-gunn-1863",
+    "category": "conditions",
+    "title": "“Blind” and “bleeding” piles",
+    "summary": "Gunn separates lesions without a discharge from those with bleeding, then distinguishes their pain and tenderness from a prolapse that could occur in the same setting.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 577,
+        "label": "Gunn 1863, digital leaf 577"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 578,
+        "label": "Gunn 1863, digital leaf 578"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 579,
+        "label": "Gunn 1863, digital leaf 579"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 585,
+        "label": "Gunn 1863, digital leaf 585"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn separates lesions without a discharge from those with bleeding, then distinguishes their pain and tenderness from a prolapse that could occur in the same setting.",
+      "aliases": [
+        "Hemorrhoids",
+        "Blind piles"
+      ]
+    }
+  },
+  {
+    "id": "gunn-fistula-opening-types-gunn-1863",
+    "category": "conditions",
+    "title": "How Gunn classified an anal fistula",
+    "summary": "He uses separate terms for a tract with an external opening only, one with an internal opening only, or one with both. The anatomical description is distinct from his obsolete interventions.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 586,
+        "label": "Gunn 1863, digital leaf 586"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 587,
+        "label": "Gunn 1863, digital leaf 587"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "He uses separate terms for a tract with an external opening only, one with an internal opening only, or one with both. The anatomical description is distinct from his obsolete interventions.",
+      "aliases": [
+        "Fistula in ano",
+        "Anal fistula"
+      ]
+    }
+  },
+  {
+    "id": "gunn-polypus-obstruction-gunn-1863",
+    "category": "conditions",
+    "title": "A nasal polyp could grow inward, not just outward",
+    "summary": "Gunn records that a growth extending toward the throat could interfere with swallowing and associates polyps with changes in smell, breathing and occasionally hearing.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 589,
+        "label": "Gunn 1863, digital leaf 589"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 590,
+        "label": "Gunn 1863, digital leaf 590"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn records that a growth extending toward the throat could interfere with swallowing and associates polyps with changes in smell, breathing and occasionally hearing.",
+      "aliases": [
+        "Nasal polyp",
+        "Polypus"
+      ]
+    }
+  },
+  {
+    "id": "gunn-tic-douloureux-sciatica-gunn-1863",
+    "category": "anatomy",
+    "title": "Two different routes of nerve pain",
+    "summary": "The book relates facial attacks to nerve branches above and below the eye and in the jaw, distinguishing them from pain along the large nerve behind the hip and thigh.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 591,
+        "label": "Gunn 1863, digital leaf 591"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 597,
+        "label": "Gunn 1863, digital leaf 597"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 598,
+        "label": "Gunn 1863, digital leaf 598"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book relates facial attacks to nerve branches above and below the eye and in the jaw, distinguishing them from pain along the large nerve behind the hip and thigh.",
+      "aliases": [
+        "Trigeminal neuralgia",
+        "Tic douloureux",
+        "Sciatica"
+      ]
+    }
+  },
+  {
+    "id": "gunn-nervous-telegraph-gunn-1863",
+    "category": "anatomy",
+    "title": "Nerves described as telegraph wires",
+    "summary": "Gunn uses contemporary telegraphy to explain how commands and sensations travel between the brain and body, and discusses what injury might interrupt.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 600,
+        "label": "Gunn 1863, digital leaf 600"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 601,
+        "label": "Gunn 1863, digital leaf 601"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn uses contemporary telegraphy to explain how commands and sensations travel between the brain and body, and discusses what injury might interrupt.",
+      "aliases": [
+        "Nerves",
+        "Sensation",
+        "Motor control"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-buchu-south-africa",
+    "category": "physicians",
+    "title": "Buchu leaves and ‘Buchu Brandy’",
+    "summary": "Gunn records buchu as a South African shrub and describes a historically distilled preparation. In his own practice he categorizes the leaves as a diuretic and associates them with urinary complaints.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 777,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn records buchu as a South African shrub and describes a historically distilled preparation. In his own practice he categorizes the leaves as a diuretic and associates them with urinary complaints.",
+      "aliases": [
+        "Buchu leaves and ‘Buchu Brandy’"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-bloodroot-red-puccoon",
+    "category": "physicians",
+    "title": "Bloodroot, red puccoon and sanguinarin",
+    "summary": "Gunn describes the bright reddish-orange root and juice that gave bloodroot its name. He links the crude plant to a powdered concentrate called sanguinarin and notes marked effects of excessive exposure.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 761,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 779,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 780,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 781,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes the bright reddish-orange root and juice that gave bloodroot its name. He links the crude plant to a powdered concentrate called sanguinarin and notes marked effects of excessive exposure.",
+      "aliases": [
+        "Bloodroot, red puccoon and sanguinarin"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-belladonna-observed-effects",
+    "category": "physicians",
+    "title": "Deadly nightshade: a historical account of poisoning signs",
+    "summary": "Gunn calls belladonna a narcotic poison and records dilated pupils, dry mouth, confusion and delirium. His descriptions of proposed uses elsewhere in the entry are historical.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 781,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 782,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn calls belladonna a narcotic poison and records dilated pupils, dry mouth, confusion and delirium. His descriptions of proposed uses elsewhere in the entry are historical.",
+      "aliases": [
+        "Deadly nightshade: a historical account of poisoning signs"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1863-balsams-peru-tolu-copaiva",
+    "category": "physicians",
+    "title": "Three balsams on a nineteenth-century druggist’s shelf",
+    "summary": "Gunn differentiates balsams of Peru, Tolu and Copaiva by physical qualities and extent of trade. Tolu’s aroma and flavor made it attractive in cough preparations, while he associates Copaiva chiefly with urinary complaints.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 783,
+        "label": "Open Gunn’s account"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 784,
+        "label": "Open Gunn’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn differentiates balsams of Peru, Tolu and Copaiva by physical qualities and extent of trade. Tolu’s aroma and flavor made it attractive in cough preparations, while he associates Copaiva chiefly with urinary complaints.",
+      "aliases": [
+        "Three balsams on a nineteenth-century druggist’s shelf"
+      ]
+    }
+  },
+  {
+    "id": "gunn-apoplexy-palsy-gunn-1863",
+    "category": "conditions",
+    "title": "Apoplexy and palsy in Gunn’s terminology",
+    "summary": "Gunn describes apoplexy as sudden loss of consciousness and movement, while his palsy account concerns impaired movement or sensation and can involve pressure at the cord or a nerve. The labels do not map one-to-one to modern diagnoses.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 613,
+        "label": "Gunn 1863, digital leaf 613"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 614,
+        "label": "Gunn 1863, digital leaf 614"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 615,
+        "label": "Gunn 1863, digital leaf 615"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 616,
+        "label": "Gunn 1863, digital leaf 616"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn describes apoplexy as sudden loss of consciousness and movement, while his palsy account concerns impaired movement or sensation and can involve pressure at the cord or a nerve. The labels do not map one-to-one to modern diagnoses.",
+      "aliases": [
+        "Apoplexy",
+        "Paralysis",
+        "Palsy"
+      ]
+    }
+  },
+  {
+    "id": "gunn-chorea-swallowing-gunn-1863",
+    "category": "conditions",
+    "title": "Chorea was more than limb motion",
+    "summary": "The book describes an often gradual buildup with involuntary movement, and notes that severe cases could also affect swallowing, breath and speech.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 617,
+        "label": "Gunn 1863, digital leaf 617"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 618,
+        "label": "Gunn 1863, digital leaf 618"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 619,
+        "label": "Gunn 1863, digital leaf 619"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book describes an often gradual buildup with involuntary movement, and notes that severe cases could also affect swallowing, breath and speech.",
+      "aliases": [
+        "Chorea",
+        "St. Vitus’ dance"
+      ]
+    }
+  },
+  {
+    "id": "gunn-epilepsy-aura-memory-gunn-1863",
+    "category": "conditions",
+    "title": "Warning experiences and memory after a fit",
+    "summary": "Gunn records flashing lights, ringing and altered attention before some seizures, and tiredness and absent recollection afterward. He distinguishes these observations from his obsolete drugs.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 620,
+        "label": "Gunn 1863, digital leaf 620"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 621,
+        "label": "Gunn 1863, digital leaf 621"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 622,
+        "label": "Gunn 1863, digital leaf 622"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Gunn records flashing lights, ringing and altered attention before some seizures, and tiredness and absent recollection afterward. He distinguishes these observations from his obsolete drugs.",
+      "aliases": [
+        "Aura",
+        "Epilepsy",
+        "Falling sickness"
+      ]
+    }
+  },
+  {
+    "id": "gunn-bleeding-source-gunn-1863",
+    "category": "conditions",
+    "title": "Blood from the lungs, stomach or nose",
+    "summary": "The book describes these in separate accounts, distinguishing coughing or lung-associated cases from vomiting blood and from bleeding visible at the nose.",
+    "refs": [
+      {
+        "book": "gunn-1863",
+        "page": 628,
+        "label": "Gunn 1863, digital leaf 628"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 629,
+        "label": "Gunn 1863, digital leaf 629"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 630,
+        "label": "Gunn 1863, digital leaf 630"
+      },
+      {
+        "book": "gunn-1863",
+        "page": 631,
+        "label": "Gunn 1863, digital leaf 631"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book describes these in separate accounts, distinguishing coughing or lung-associated cases from vomiting blood and from bleeding visible at the nose.",
+      "aliases": [
+        "Hemoptysis",
+        "Hematemesis",
+        "Epistaxis"
+      ]
+    }
   }
 ]

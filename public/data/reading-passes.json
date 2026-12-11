@@ -8183,6 +8183,1049 @@
     "method": "Checked directly against the original library scan."
   },
   {
+    "id": "gleason-1875-opening",
+    "book": "gleason-1875",
+    "title": "Binding, preface and contents",
+    "first": 1,
+    "last": 16,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 1,
+        "text": "Exterior brown cloth front cover, confirmed in the original Library of Congress scan."
+      },
+      {
+        "page": 2,
+        "text": "Front pastedown bears a printed eagle library bookplate with handwritten class and book markings."
+      },
+      {
+        "page": 3,
+        "text": "Unprinted front leaf, facsimile verified."
+      },
+      {
+        "page": 4,
+        "text": "Unprinted front leaf with a visible binding edge, facsimile verified."
+      },
+      {
+        "page": 5,
+        "text": "Unprinted front leaf, facsimile verified."
+      },
+      {
+        "page": 6,
+        "text": "Unprinted front leaf, facsimile verified."
+      },
+      {
+        "page": 7,
+        "text": "Unprinted front leaf, facsimile verified."
+      },
+      {
+        "page": 8,
+        "text": "Unprinted front leaf immediately preceding the title, facsimile verified."
+      },
+      {
+        "page": 9,
+        "text": "Title page identifies Gleason, the Ninth Thousand impression, and teaching illustrations engraved from models in his private cabinet; the LOC catalogs this undated imprint as 1875."
+      },
+      {
+        "page": 10,
+        "text": "Caxton Press copyright leaf names the year 1874, distinct from the catalog date assigned to the holding."
+      },
+      {
+        "page": 11,
+        "text": "Preface frames the manual as a reference for families needing to act before a physician arrives and appeals to Gleason’s reputation as a lecturer."
+      },
+      {
+        "page": 12,
+        "text": "Contents begins with self-knowledge and lays out the early lectures on digestion, nutrition and diseases of the digestive organs."
+      },
+      {
+        "page": 13,
+        "text": "Contents continues into the heart, circulation, respiration and neighboring lectures, listing illustration subjects and practical topics."
+      },
+      {
+        "page": 14,
+        "text": "Contents links the brain and nervous system with separate discussions of vision, hearing and related illnesses."
+      },
+      {
+        "page": 15,
+        "text": "Contents introduces the skin and the uses and abuses of bathing, followed by the lectures indexed afterward."
+      },
+      {
+        "page": 16,
+        "text": "Contents ends with historical subjects including reproduction, comparing several forms of plants and animals in its outline."
+      }
+    ],
+    "threads": [
+      {
+        "page": 9,
+        "topic": "gleason75-1875-edition",
+        "label": "Why Gleason’s copyright and catalog years differ",
+        "text": "The undated Ninth Thousand title displays the impression and publisher. The surviving copy has a copyright notice dated 1874 and a Library of Congress catalog date of 1875."
+      },
+      {
+        "page": 9,
+        "topic": "gleason75-model-cabinet",
+        "label": "An anatomy lecture built around the author’s cabinet",
+        "text": "The title advertises engravings taken from models in Gleason’s private cabinet. In the digestive lectures, diagrams introduce glands and help show the distinct paths of food and air."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-introductory",
+    "book": "gleason-1875",
+    "title": "The case for knowing how one’s body works",
+    "first": 17,
+    "last": 25,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 17,
+        "text": "Opens Lecture I by uniting classical calls to know oneself with the modern poet’s claim that human beings are the proper study of humanity."
+      },
+      {
+        "page": 18,
+        "text": "Contrasts knowledge of physical forces and industrial arts with public familiarity with the organs on which health was said to depend."
+      },
+      {
+        "page": 19,
+        "text": "Uses an unseaworthy vessel as an analogy for exposing a body to risks its owner does not understand and links this to moral responsibility."
+      },
+      {
+        "page": 20,
+        "text": "Cites lightning and electricity to argue that understanding natural laws need not conflict with a belief in divine order."
+      },
+      {
+        "page": 21,
+        "text": "Tells a story about a Pennsylvania deacon and his doctor to contrast explanations invoking providence with ordinary observable causes."
+      },
+      {
+        "page": 22,
+        "text": "Warns that illness or physical difficulty can restrict the roles a person is able to take on; its moral and gender terminology reflects the period."
+      },
+      {
+        "page": 23,
+        "text": "Extends the argument to civic life, placing prevention among the responsibilities of healthy people as well as of those already ill."
+      },
+      {
+        "page": 24,
+        "text": "Uses beauty and disease as opposites in period rhetoric before advocating familiarity with natural science as a lively subject."
+      },
+      {
+        "page": 25,
+        "text": "Mentions the vogue for cod-liver oil and a quarrel over indiscriminate remedies; closes the introductory lecture on the limits of treating blindly."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gleason-1875-digestion-organs",
+    "book": "gleason-1875",
+    "title": "The illustrated digestive organs",
+    "first": 26,
+    "last": 44,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 26,
+        "text": "Begins digestive anatomy with the length of the canal, organs attached to it and an introduction to the salivary glands."
+      },
+      {
+        "page": 27,
+        "text": "Identifies the ducts, the location of salivary glands around tongue and jaw and their relation to the food entering the mouth."
+      },
+      {
+        "page": 28,
+        "text": "Uses a horse alternating dry fodder and water as an analogy for moistening and chewing, then discusses habits of drinking at meals."
+      },
+      {
+        "page": 29,
+        "text": "Contrasts the stimulating properties ascribed to tea and coffee with the effect of preparation and with other beverages."
+      },
+      {
+        "page": 30,
+        "text": "Distinguishes incisors, canines and grinding teeth by their different positions and functions."
+      },
+      {
+        "page": 31,
+        "text": "Explains how adjacent teeth meet and advances a period contrast between diet in a supposed natural state and decay under civilized conditions."
+      },
+      {
+        "page": 32,
+        "text": "Discusses dental decay and the effects the author attributed to keeping damaged teeth in place."
+      },
+      {
+        "page": 33,
+        "text": "Connects clean teeth with period social judgments and transitions from dentition into the next structures of mouth and throat."
+      },
+      {
+        "page": 34,
+        "text": "Uses an illustration to compare the tongue and nearby structures and discusses its extraordinary range of ordinary movement."
+      },
+      {
+        "page": 35,
+        "text": "Distinguishes the food and air routes during swallowing by describing the epiglottis and the momentary closing of the airway."
+      },
+      {
+        "page": 36,
+        "text": "The illustrated stomach and liver page locates the two organs below opposite sides of the diaphragm and describes where patients might feel tenderness."
+      },
+      {
+        "page": 37,
+        "text": "Describes the continuity of the stomach’s lining with other digestive surfaces and comments on variation in healthy stomach size."
+      },
+      {
+        "page": 38,
+        "text": "Links stomach size and digestive habits to social stereotypes in a period argument rather than to measured anatomy alone."
+      },
+      {
+        "page": 39,
+        "text": "Identifies follicles secreting gastric juice and draws attention to the large nerves reaching the stomach."
+      },
+      {
+        "page": 40,
+        "text": "Uses grief and cheerfulness to discuss what Gleason considered an observable influence of emotion on digestion."
+      },
+      {
+        "page": 41,
+        "text": "Continues the discussion of eating habits and describes the remarkable variety of dishes seen in well-supplied civilized kitchens."
+      },
+      {
+        "page": 42,
+        "text": "Locates the duodenum where bile and pancreatic juice enter and contrasts the different ways the author said they influence food."
+      },
+      {
+        "page": 43,
+        "text": "Argues that readers often misunderstand how bile enters the intestine and uses the point to criticize “antibilious” sales pitches."
+      },
+      {
+        "page": 44,
+        "text": "Distinguishes the pancreatic secretion from bile and sets their period-described functions alongside the transition to nutrition."
+      }
+    ],
+    "threads": [
+      {
+        "page": 34,
+        "topic": "gleason75-swallowing",
+        "label": "Food and air take different turns at the throat",
+        "text": "Gleason’s neighboring pages describe the tongue and the closing of the airway entrance briefly during swallowing, distinguishing it from the route through the oesophagus."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-nutrition",
+    "book": "gleason-1875",
+    "title": "Nutrition, lacteals and historical bowel complaints",
+    "first": 45,
+    "last": 54,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 45,
+        "text": "Begins nutrition by tracing semiliquid digestive contents from the stomach into the small intestine and locating the intestinal sections."
+      },
+      {
+        "page": 46,
+        "text": "Traces the thoracic duct along the body and links the movement of intestinal fluids to small glands shown in the illustrations."
+      },
+      {
+        "page": 47,
+        "text": "Illustrates a lacteal gland and captions a proposed process of chyle formation in nineteenth-century terminology."
+      },
+      {
+        "page": 48,
+        "text": "Contrasts a meal that has been digested with the separate question of whether the products pass normally into the circulation, explaining how the author associated obstruction with wasting."
+      },
+      {
+        "page": 49,
+        "text": "Connects underfeeding and inability to digest food with wasting in children, in a passage framed by class and material living conditions."
+      },
+      {
+        "page": 50,
+        "text": "Introduces piles using enlarged vessels at the lower rectum and visuals distinguishing internal and external positions."
+      },
+      {
+        "page": 51,
+        "text": "Discusses contrasting symptoms and reports what other neighboring organs the author associated with cases of piles."
+      },
+      {
+        "page": 52,
+        "text": "Distinguishes palliative measures from cures in the author’s discussion and records his view that an internal disorder could be missed by external observation."
+      },
+      {
+        "page": 53,
+        "text": "Relates retained stools to abdominal and mental complaints under the author’s historically broad concept of constipation."
+      },
+      {
+        "page": 54,
+        "text": "Closes nutrition with a short note on regular habits and supplements then grouped with the discussion of constipation."
+      }
+    ],
+    "threads": [
+      {
+        "page": 45,
+        "topic": "gleason75-lacteals",
+        "label": "How Gleason illustrated the route of chyle",
+        "text": "The book follows the products of digestion from the small intestine through illustrated lacteals and describes the position of the thoracic duct. The drawing preserves a period account of chyle formation."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-digestion-habits",
+    "book": "gleason-1875",
+    "title": "Gleason’s practical lecture on digestibility",
+    "first": 55,
+    "last": 74,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 55,
+        "text": "Opens Lecture V by contrasting knowledge of anatomy with the practical question of what food does in the body."
+      },
+      {
+        "page": 56,
+        "text": "Cites a British armed-services diet scale as a contemporary example the author used to connect food choices and physical labor."
+      },
+      {
+        "page": 57,
+        "text": "Compares heavy meals with intellectual work and argues in period terms that digestion competes for bodily energy."
+      },
+      {
+        "page": 58,
+        "text": "Continues the food-and-thought argument through humorous examples of wit, gluttony and social habits at meals."
+      },
+      {
+        "page": 59,
+        "text": "Uses a child and a heavily eaten meal as examples when discussing how appetite and irritability could be misread."
+      },
+      {
+        "page": 60,
+        "text": "Discusses gaseous and acid products of fermentation to explain what Gleason believed occurred in dough and in the stomach."
+      },
+      {
+        "page": 61,
+        "text": "Compares newly baked and older bread through the author’s theory of fermentation and its effects on digestion."
+      },
+      {
+        "page": 62,
+        "text": "Returns to household labor and the economic burden of eating and illness in a short transitional page."
+      },
+      {
+        "page": 63,
+        "text": "Opens animal food and argues that individuals do not all tolerate the same balance of plant and animal foods."
+      },
+      {
+        "page": 64,
+        "text": "Compares several forms of egg preparation using the properties the author attributed to albumen."
+      },
+      {
+        "page": 65,
+        "text": "Compares methods of cooking meat and discusses historical opinions about texture and digestibility."
+      },
+      {
+        "page": 66,
+        "text": "Relates temperature during cooking to texture, then draws a contrast between the craft of the cook and the expectations of the diner."
+      },
+      {
+        "page": 67,
+        "text": "Discusses soups and liquid meals and disputes the simple assumption that a liquid was always easy to digest."
+      },
+      {
+        "page": 68,
+        "text": "Presents comparisons of the time taken to digest different foods as evidence drawn from an individual stomach, with qualifications about generalizing."
+      },
+      {
+        "page": 69,
+        "text": "Notes that even a simple meal can cause discomfort when a stomach is already irritated and distinguishes this from looking for a single universally unsuitable food."
+      },
+      {
+        "page": 70,
+        "text": "Contrasts the response to different foods made from milk and uses severe anecdotes to emphasize individual tolerance."
+      },
+      {
+        "page": 71,
+        "text": "Stresses how individual capacity, bodily occupation, and meal type interact in the author’s interpretation of diet."
+      },
+      {
+        "page": 72,
+        "text": "Uses a comic picture of overindulgence at a large table to illustrate behavior that the author thought preceded indigestion."
+      },
+      {
+        "page": 73,
+        "text": "Argues that digestion alternates between work and recovery and connects regular meal spacing to his historical model."
+      },
+      {
+        "page": 74,
+        "text": "Continues the rest analogy and ties it back to the larger aim of using physiology to explain everyday habits."
+      }
+    ],
+    "threads": [
+      {
+        "page": 68,
+        "topic": "gleason75-digestibility-table",
+        "label": "A caution built into an old food digestion table",
+        "text": "The lecture presents relative times for digesting different food but limits what can be inferred from individual observations. A new page distinguishes kinds of food from the condition of the stomach itself."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-indigestion",
+    "book": "gleason-1875",
+    "title": "Inflammation and the author’s explanations for indigestion",
+    "first": 75,
+    "last": 92,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 75,
+        "text": "Opens disorders of digestion, transitioning from anatomy to what Gleason assigns to causes, prevention and recognition."
+      },
+      {
+        "page": 76,
+        "text": "Contrasts former habits of exercise, sunlight and sleep with modern occupations and begins inflammation of the stomach."
+      },
+      {
+        "page": 77,
+        "text": "Describes a pattern in which food aggravates pain or produces nausea rather than easing an already irritated stomach."
+      },
+      {
+        "page": 78,
+        "text": "Compares resting the stomach with resting an injured arm and acknowledges that excessive rest also has limits."
+      },
+      {
+        "page": 79,
+        "text": "Extends the author’s discussion to prolonged irritation and its association with more persistent changes in tissues."
+      },
+      {
+        "page": 80,
+        "text": "Discusses how the upper intestinal lining and the entries of bile and pancreatic juice relate to symptoms that the author thought accompanied chronic inflammation."
+      },
+      {
+        "page": 81,
+        "text": "Closes the historical stomach and liver treatment subsection with a reference to acid-based preparations, without restating their directions."
+      },
+      {
+        "page": 82,
+        "text": "Begins a distinct lecture on wider disorders the author ascribed to digestive irritation and distinguishes variations by extent and duration."
+      },
+      {
+        "page": 83,
+        "text": "Uses a plant’s roots as an analogy for digestion and warns that symptoms elsewhere in the body could be misleading in his explanatory framework."
+      },
+      {
+        "page": 84,
+        "text": "Connects perceived blood impurities to waste that should be eliminated, in a period model of illness."
+      },
+      {
+        "page": 85,
+        "text": "Presents a progression from stomach inflammation through the pylorus into the duodenum, emphasizing the local anatomy."
+      },
+      {
+        "page": 86,
+        "text": "Contrasts a visible secondary symptom with the changes beneath it and uses red cheeks as an example."
+      },
+      {
+        "page": 87,
+        "text": "Turns to the author’s historical ideas about foods tolerated after an illness, explicitly discussing difference in tolerance when the stomach is impaired."
+      },
+      {
+        "page": 88,
+        "text": "Attributes some digestive trouble to inadequate gastric juice and separates irritation produced by medicines from correction of the proposed cause."
+      },
+      {
+        "page": 89,
+        "text": "Discusses digestion of albumen and questions the reliability of commercial pepsin preparations then on the market."
+      },
+      {
+        "page": 90,
+        "text": "Distinguishes amount from quality of food and notes that eating more did not, in Gleason’s view, guarantee strength in people whose digestion remained weak."
+      },
+      {
+        "page": 91,
+        "text": "Sets lists of foods the author classified as easier or harder to digest beside each other, a historical system reflecting contemporary household foods."
+      },
+      {
+        "page": 92,
+        "text": "Closes the digestive lecture through an appeal to understand the laws of physiology, with moral terminology characteristic of the text."
+      }
+    ],
+    "threads": [
+      {
+        "page": 88,
+        "topic": "gleason75-commercial-pepsin",
+        "label": "Gleason questions a commercial digestive product",
+        "text": "The author explains why he connected gastric juice with digestion, then questions the reliability of some commercial pepsin preparations available to his readers."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-circulation",
+    "book": "gleason-1875",
+    "title": "Circulation, in Gleason’s figures and text",
+    "first": 93,
+    "last": 104,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 93,
+        "text": "The opening circulation leaf is dominated by an illustrated figure rather than ordinary prose, mapping the circulatory apparatus."
+      },
+      {
+        "page": 94,
+        "text": "Distinguishes transport away from the heart from return through visibly blue veins and links return flow to the lungs."
+      },
+      {
+        "page": 95,
+        "text": "Uses anatomical, rather than literary, meanings of “two hearts” to distinguish functionally distinct chambers and identifies the large returning veins."
+      },
+      {
+        "page": 96,
+        "text": "Illustrates how smaller superficial veins unite into larger vessels and begins comparing their internal structures and direction of flow."
+      },
+      {
+        "page": 97,
+        "text": "Associates venous enlargement with leg discomfort and discusses the appearance of enlarged veins in the author’s era."
+      },
+      {
+        "page": 98,
+        "text": "Discusses venous pressure differences and notes a period surgical concern about air entering large vessels."
+      },
+      {
+        "page": 99,
+        "text": "Connects circulating blood with exchange at the lung surface and starts tracing its route into the larger arterial circuit."
+      },
+      {
+        "page": 100,
+        "text": "Combines a circulation illustration with prose tracking vessels from large arteries to tiny branches and the return towards the heart."
+      },
+      {
+        "page": 101,
+        "text": "Illustrates inflammation and fibrous changes around heart structures, recording nineteenth-century names for several kinds of valve change."
+      },
+      {
+        "page": 102,
+        "text": "Describes alternating contraction and dilation and moves to everyday sites at which an arterial pulse can be noticed."
+      },
+      {
+        "page": 103,
+        "text": "Names palpable branches around the head and jaw and shows that what can be felt at the surface changes by location."
+      },
+      {
+        "page": 104,
+        "text": "Continues the relation between anatomical position, palpable vessels and different historical approaches to bleeding."
+      }
+    ],
+    "threads": [
+      {
+        "page": 93,
+        "topic": "gleason75-circulatory-course",
+        "label": "A circulation map with two routes",
+        "text": "The figures and neighboring text separate the lung circuit from the arterial route through the body and follow vessels down to tiny branches before the return."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-heart-health",
+    "book": "gleason-1875",
+    "title": "The heart in work and illness",
+    "first": 105,
+    "last": 117,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 105,
+        "text": "Introduces influences including posture and muscular action that Gleason thought changed the activity of heart and circulation."
+      },
+      {
+        "page": 106,
+        "text": "Cites poetry and the example of physical labor to set out the author’s historical views on work, rest and modern longevity."
+      },
+      {
+        "page": 107,
+        "text": "Discusses a case narrative involving strong emotion and symptoms, and asks how an anaesthetic might affect heart or lung disease."
+      },
+      {
+        "page": 108,
+        "text": "Relates moral emotions, sociability and the period ideal of strengthening the body through habits of feeling."
+      },
+      {
+        "page": 109,
+        "text": "Turns from the lessons of emotion to tight dress and the mechanical restriction the author believed could affect circulation and breathing."
+      },
+      {
+        "page": 110,
+        "text": "Closes the lecture with period theories of inheritance and an appeal to consider the future consequences of health habits."
+      },
+      {
+        "page": 111,
+        "text": "Begins a separate heart-disease lecture and introduces the old label “inertia” with dizziness and weakness in its report."
+      },
+      {
+        "page": 112,
+        "text": "Separates signs the author thought originated in the heart from ones historically attributed to influence of stomach, liver, or the pneumogastric nerve."
+      },
+      {
+        "page": 113,
+        "text": "Illustrates and compares period descriptions of a weakened or enlarged heart muscle and names some presumed contributors."
+      },
+      {
+        "page": 114,
+        "text": "Relates nutrition to the wider muscular system, and then to the heart in the author's historical account."
+      },
+      {
+        "page": 115,
+        "text": "Explains the author's now-historical concept of “impure blood,” listing retained waste and absorption of undesirable material as possible sources."
+      },
+      {
+        "page": 116,
+        "text": "Records the author's objections to heavily medicating the stomach for supposed blood disorders, despite also describing obsolete applications."
+      },
+      {
+        "page": 117,
+        "text": "Closes heart disease by relating changes in general health to the author’s theory of circulation and “impure blood.”"
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gleason-1875-blood",
+    "book": "gleason-1875",
+    "title": "Gleason’s historical model of diseases of the blood",
+    "first": 118,
+    "last": 128,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 118,
+        "text": "Begins diseases of the blood by associating nourishment with the author’s account of how blood cells form."
+      },
+      {
+        "page": 119,
+        "text": "Uses microscopy to describe what appeared to the author as tubercular material and draws an obsolete causal inference from the appearance."
+      },
+      {
+        "page": 120,
+        "text": "Compares gray and yellow forms of tubercular matter and argues that similar changes were seen in animals as well as in humans."
+      },
+      {
+        "page": 121,
+        "text": "Uses farm animals and feeding as analogies for the author’s view of general nutrition and disease."
+      },
+      {
+        "page": 122,
+        "text": "Cites Samuel Johnson on beer and thought in a broader argument connecting food with bodily and mental activity."
+      },
+      {
+        "page": 123,
+        "text": "Uses regional comparisons of food commerce and diet in a historical argument that cannot by itself establish differences in disease incidence."
+      },
+      {
+        "page": 124,
+        "text": "Cites Hutchinson while discussing a pattern of digestive complaints associated in the text with wasting illness."
+      },
+      {
+        "page": 125,
+        "text": "Uses ripening fruit and intense sunlight as a botanical analogy for what the author regarded as proper development."
+      },
+      {
+        "page": 126,
+        "text": "Describes contrasting hospital or household locations and the association the author saw between sunlight and usual health."
+      },
+      {
+        "page": 127,
+        "text": "Closes with the period environmental approach to scrofula and wasting, considering sea air, weather and fatigue."
+      },
+      {
+        "page": 128,
+        "text": "Finishes the discussion with an account of gland swelling and period local applications that are not presented here as treatments."
+      }
+    ],
+    "threads": [
+      {
+        "page": 125,
+        "topic": "gleason75-sunlight-observations",
+        "label": "What a sunny hospital meant to Gleason",
+        "text": "The author uses fruit grown in sunlight as an analogy and cites observations of buildings in different locations. The account shows the kinds of evidence used to promote light and fresh air, without establishing the causation he inferred."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-catarrh",
+    "book": "gleason-1875",
+    "title": "Nose and throat: anatomy, catarrh and its historical apparatus",
+    "first": 129,
+    "last": 143,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 129,
+        "text": "Begins the nose and throat lecture by distinguishing its bony and cartilaginous support from the soft structures that line it."
+      },
+      {
+        "page": 130,
+        "text": "Uses a nearby illustration to locate the upper jaw and the small openings the author associated with access to adjoining nasal cavities."
+      },
+      {
+        "page": 131,
+        "text": "Moves from occupational exposure among people working around snuff to a patient account in which long enlargement was initially normalized."
+      },
+      {
+        "page": 132,
+        "text": "Relates the sense of smell to nerves in the nose and to the passage of air through the cavity."
+      },
+      {
+        "page": 133,
+        "text": "Traces the continuity of the lining near the nose, tear passages and neighboring structures, emphasizing that local anatomy does not stop at an external opening."
+      },
+      {
+        "page": 134,
+        "text": "Compares a healthy pictured oral cavity with a description of inflammation spreading among adjacent mucous surfaces."
+      },
+      {
+        "page": 135,
+        "text": "Distinguishes the appearance of a healthy lining from color, coating or discharge used as signs in historical examination."
+      },
+      {
+        "page": 136,
+        "text": "Describes how thickened mucus, profuse discharge and hoarseness could occur together in the author's account."
+      },
+      {
+        "page": 137,
+        "text": "Introduces the old term ozena by contrasting foul-smelling nasal changes with less severe forms of catarrh."
+      },
+      {
+        "page": 138,
+        "text": "Discusses how prolonged irritation or exposure to abrupt temperature changes was understood to affect the course of nasal complaints."
+      },
+      {
+        "page": 139,
+        "text": "Turns to the period problem of removing adherent mucus and frames it separately from the challenge of reducing underlying inflammation."
+      },
+      {
+        "page": 140,
+        "text": "Illustrates a nineteenth-century nasal douche and distinguishes it from instruments applied through the mouth."
+      },
+      {
+        "page": 141,
+        "text": "Continues the apparatus discussion with the intended reach within the nasal cavity and throat, without restating directions."
+      },
+      {
+        "page": 142,
+        "text": "Describes several historical compounds used for local irritation, including one proprietary antiseptic, as objects of period practice."
+      },
+      {
+        "page": 143,
+        "text": "Shows another historical device or apparatus for delivering vapor and mentions the broad claims made for it in period practice."
+      }
+    ],
+    "threads": [
+      {
+        "page": 132,
+        "topic": "gleason75-tear-passages",
+        "label": "How tear passages and nasal surfaces are connected",
+        "text": "The lecture moves from the nerves of smell to the surfaces around the tear ducts and nose. The sequence helps readers navigate structures that Gleason treated together in the illustrated anatomy."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-respiration",
+    "book": "gleason-1875",
+    "title": "Chest, diaphragm and the larynx",
+    "first": 144,
+    "last": 157,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 144,
+        "text": "Begins respiratory anatomy and introduces an illustration locating the diaphragm, ribs and lungs."
+      },
+      {
+        "page": 145,
+        "text": "Uses a bellows analogy to explain how changing the size of the chest moves air in and out."
+      },
+      {
+        "page": 146,
+        "text": "Relates chest expansion to restrictive clothes and uses measurement to turn that concern into a demonstrable comparison."
+      },
+      {
+        "page": 147,
+        "text": "Continues the critique of bodily restriction by tight fashion and discusses the author's period idea of fully developed chests."
+      },
+      {
+        "page": 148,
+        "text": "Uses illustrations of chest shape and silhouette to make his argument about development and constriction visible."
+      },
+      {
+        "page": 149,
+        "text": "Discusses the role attributed to whalebone and the health complaints the author blamed on waist compression."
+      },
+      {
+        "page": 150,
+        "text": "Contrasts what is labeled a naturally developed shape with a fashion-shaped one and offers arguments about cultural standards of appearance."
+      },
+      {
+        "page": 151,
+        "text": "Continues the comparison through an illustration of internal displacement attributed to dress."
+      },
+      {
+        "page": 152,
+        "text": "Distinguishes larynx as an organ of sound from structures used in swallowing and includes a comic story about obstructing air with food."
+      },
+      {
+        "page": 153,
+        "text": "Turns the choking anecdote into a critique of hurried eating and adds period views on thirst, stimulants and social custom."
+      },
+      {
+        "page": 154,
+        "text": "Uses a railway analogy to discuss prolonged mechanical stress on the airway and location of sensitive surfaces."
+      },
+      {
+        "page": 155,
+        "text": "Links inflammation near the glottis to altered voice and to the harsh respiration the text associates with severe obstruction."
+      },
+      {
+        "page": 156,
+        "text": "Continues the period account of childhood croup, including noisy breathing and changes observers were taught to notice."
+      },
+      {
+        "page": 157,
+        "text": "Distinguishes temporary throat irritation from persistent cough and ulceration as discussed in the same local disease chapter."
+      }
+    ],
+    "threads": [
+      {
+        "page": 144,
+        "topic": "gleason75-bellows-diaphragm",
+        "label": "Why Gleason compared the chest to bellows",
+        "text": "An illustration locates the diaphragm and ribs, then the author compares their effect on chest size to opening a pair of bellows, making the relationship between volume and moving air easy to picture."
+      },
+      {
+        "page": 146,
+        "topic": "gleason75-corsetry-plates",
+        "label": "Corsetry as a nineteenth-century anatomy argument",
+        "text": "Several drawings compare silhouettes, chest dimensions and supposed displacement beneath tight garments. These pages are a visual record of the medical campaign against tight lacing."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-air-tubes",
+    "book": "gleason-1875",
+    "title": "Bronchi, air spaces and the period account of consumption",
+    "first": 158,
+    "last": 170,
+    "method": "Reviewed digital source pages, separating original observations, historical explanations and illustrations from present-day treatment instruction.",
+    "pages": [
+      {
+        "page": 158,
+        "text": "Begins the air-tube section by illustrating the branching bronchi and describing rings and their connecting tissues."
+      },
+      {
+        "page": 159,
+        "text": "Describes the combination of cough, white mucus and changes over time the author considered in historical bronchitis."
+      },
+      {
+        "page": 160,
+        "text": "Covers continued bronchial complaints and contrasts symptoms in the chest with discomfort or tenderness elsewhere."
+      },
+      {
+        "page": 161,
+        "text": "Introduces the small air cells by comparing the lung’s subdivisions to a cluster and ties nasal anatomy to conditions of inhaled air."
+      },
+      {
+        "page": 162,
+        "text": "Discusses the repeated breaths required over a day and the exchange of gases attributed to these small air spaces."
+      },
+      {
+        "page": 163,
+        "text": "Associates the air cells with gas exchange, then transitions to a historical lecture on consumption and its reported toll."
+      },
+      {
+        "page": 164,
+        "text": "Shows images described as healthy blood cells and uses them to develop an obsolete theory of how tubercles formed."
+      },
+      {
+        "page": 165,
+        "text": "Continues the author's obsolete theories of tubercle formation and distinguishes tissue appearance and nutritional conjecture."
+      },
+      {
+        "page": 166,
+        "text": "Illustrates lungs with tubercular deposits and cavities as examples of severe disease reported in the text."
+      },
+      {
+        "page": 167,
+        "text": "Closes the chapter with historic food theories and observations Gleason considered relevant during prolonged respiratory illness."
+      },
+      {
+        "page": 168,
+        "text": "Opens the lecture on “weak lungs” by connecting respiration to exchange at the lungs and contrasting gases used by plants and animals."
+      },
+      {
+        "page": 169,
+        "text": "Compares the respiratory anatomy of humans and birds, drawing attention to the association of air spaces in birds with other parts of the body."
+      },
+      {
+        "page": 170,
+        "text": "Continues the period account of exercise and lung expansion, using longevity examples to support the author’s broader argument."
+      }
+    ],
+    "threads": [
+      {
+        "page": 158,
+        "topic": "gleason75-airspace-figures",
+        "label": "From large bronchi to the small air spaces",
+        "text": "The author first illustrates the branching air tubes, then compares the lung’s smaller groupings to a cluster and turns to gas exchange."
+      },
+      {
+        "page": 163,
+        "topic": "gleason75-consumption-cavities",
+        "label": "What a Victorian illustration showed inside diseased lungs",
+        "text": "Gleason’s clinical plates depict nodules and cavities observed in advanced disease. His accompanying explanation of why tubercles formed reflects obsolete nineteenth-century ideas, separable from the pictured pathology."
+      }
+    ]
+  },
+  {
+    "id": "gleason-1875-d171-185",
+    "book": "gleason-1875",
+    "title": "Weak lungs, dress reform, ventilation and the brain",
+    "first": 171,
+    "last": 185,
+    "method": "Full OCR body read; exact digital leaf references; not scan proofread.",
+    "pages": [
+      {
+        "page": 171,
+        "text": "Recommends active outdoor exercise and recounts rowing and carriage journeys as evidence of recovery or reduced predisposition to consumption. These are anecdotes, not verified effects on tuberculosis."
+      },
+      {
+        "page": 172,
+        "text": "Continues Parrish’s recovery story with a reported scar in the left lung. Introduces a respirometer as an exercise device and compares erect and stooped breathing; his reported magnitude is not a universal measurement."
+      },
+      {
+        "page": 173,
+        "text": "Contrasts stooping with erect posture (fig. 100), criticizes sedentary occupations, and makes unsupported claims that posture and breathing drills could prevent consumption."
+      },
+      {
+        "page": 174,
+        "text": "Fig. 101 shows the under-vest and skirt supporter. The lecture connects unsupported skirts fastened at the waist to side pain and breathlessness and describes rigid long-waisted garments."
+      },
+      {
+        "page": 175,
+        "text": "Figs. 102–103 contrast corseted and uncorseted waists. The lecture likens compression to a serpent’s constriction and treats dress reform as a health as well as an aesthetic issue."
+      },
+      {
+        "page": 176,
+        "text": "Fig. 104 extends the constricting-serpent metaphor. References Venus de Medici and European art to argue that fashionable corseting conflicts with the natural lines praised by artists."
+      },
+      {
+        "page": 177,
+        "text": "Blames fashion and social approval for waist reduction, then shifts to ventilation in schools, transit, churches and homes."
+      },
+      {
+        "page": 178,
+        "text": "Uses period estimates of breathing and exhalation, followed by airtight-enclosure comparisons, a ferry disaster story and an account of the Calcutta prison, to argue for ventilation."
+      },
+      {
+        "page": 179,
+        "text": "Advocates low exhaust vents, chimneys and grates from a theory that exhaled carbon dioxide settles after cooling. The historical flame-based confined-space test on this leaf is unsafe and cannot verify breathable air."
+      },
+      {
+        "page": 180,
+        "text": "Cites Orfila on progression from dizziness and drowsiness to loss of consciousness in severe foul-air exposure. The lecture’s charcoal and lighting-gas examples cannot be treated as exposure to carbon dioxide alone; it also links crowded schools and ships to fever."
+      },
+      {
+        "page": 181,
+        "text": "Relates headaches, dizziness and indigestion in teachers and others to indoor confinement. Contrasts enclosed factories and hospitals with open-air living, using sweeping social generalizations."
+      },
+      {
+        "page": 182,
+        "text": "Lecture XVII opens with a brain-in-skull illustration (fig. 106) and describes the dura mater, arachnoid and pia mater in outside-to-inside order."
+      },
+      {
+        "page": 183,
+        "text": "Fig. 107 labels cerebrum, cerebellum and upper spinal cord; distinguishes brain convolutions from sulci and advances unsupported correlations with intellect and moral character."
+      },
+      {
+        "page": 184,
+        "text": "Describes paired cerebral hemispheres and recounts Bigelow’s Vermont railroad tamping-iron case (Phineas Gage, fig. 108); the lecturer’s account reports little intellectual or moral change and should not be treated as a complete outcome record."
+      },
+      {
+        "page": 185,
+        "text": "Distinguishes outer gray cortex from internal white matter (fig. 110), names the lateral ventricles and their horns, and starts describing the third ventricle."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gleason-1875-d186-200",
+    "book": "gleason-1875",
+    "title": "Cranial and spinal nerves and theories of nervous irritability",
+    "first": 186,
+    "last": 200,
+    "method": "Read each available OCR page body; links use digital numbering; not scan proofread.",
+    "pages": [
+      {
+        "page": 186,
+        "text": "Describes the pineal body and the old speculation that it housed the soul; calls the septal cavity the fifth chamber and identifies the cerebellar arbor vitae and a coordinating role."
+      },
+      {
+        "page": 187,
+        "text": "Attempts to explain thought as literal phosphorus combustion and reads urinary phosphates as residue of study and excitement; a historical theory, not established biology."
+      },
+      {
+        "page": 188,
+        "text": "Lists bread, pulses, milk, eggs and fish as phosphorus-rich brain food, then uses an analogy between digestion and a plant’s roots to explain supposed nervous debility. Sweeping claims about populations and morality are unsupported."
+      },
+      {
+        "page": 189,
+        "text": "Counts twelve cranial and thirty-one spinal nerve pairs, depicts the first two cranial pairs for smell and vision, and captions numbered nerves in the section drawing (fig. 111)."
+      },
+      {
+        "page": 190,
+        "text": "Catalogs III–X with older names for several; explains facial asymmetry in Bell’s paralysis. Some individual roles, including the described direction of the trochlear nerve’s movement, are inaccurate."
+      },
+      {
+        "page": 191,
+        "text": "Closes cranial list with accessory and hypoglossal nerves; describes vagus branches and connections shown in fig. 112."
+      },
+      {
+        "page": 192,
+        "text": "Uses vagus anatomy to connect distress and nausea, then vastly overextends the model by attributing convulsions, apoplexy and sudden death to ordinary foods."
+      },
+      {
+        "page": 193,
+        "text": "Uses vapors, blues and hypochondriasis for varied discomfort attributed to sensitive stomach nerves and treats dietary regulation as central to his explanation."
+      },
+      {
+        "page": 194,
+        "text": "Connects infant colic, diarrhea and distress to feeding and nursing, but reduces infant needs to sleeping and eating and presents unsupported blame of mothers."
+      },
+      {
+        "page": 195,
+        "text": "Criticizes force-feeding, repeat feeding in response to cries from discomfort, and the era’s soothing syrups; supplies a moralized caricature rather than neutral medical evidence."
+      },
+      {
+        "page": 196,
+        "text": "Frames delayed response to hunger and deception over sugar as lessons in crying and dishonesty, moving from digestion into moral education."
+      },
+      {
+        "page": 197,
+        "text": "Opposes corporal punishment and inducements with rich foods, then uses racist colonial stereotypes as alleged evidence for dietary effects on temperament. Those characterizations do not establish a diet–behavior relationship."
+      },
+      {
+        "page": 198,
+        "text": "Lecture XVIII opens with fig. 113; describes thirty-one pairs of spinal nerves and contrasts gray matter within the cord with gray matter on the brain surface."
+      },
+      {
+        "page": 199,
+        "text": "Fig. 114 shows anterior motor and posterior sensory filaments converging in a spinal nerve. The text oversimplifies the division into wholly motor and solely sensitive halves of the cord."
+      },
+      {
+        "page": 200,
+        "text": "Presents pain as both protective sensation and divine punishment; cough after smoke and eye discomfort after strain are illustrations, not proof that all disease or pain arises from wrongdoing."
+      }
+    ],
+    "unresolved": [],
+    "threads": []
+  },
+  {
     "id": "gunn1834-1-20",
     "title": "Title, early index and introduction",
     "book": "gunn-1834",
@@ -12672,6 +13715,444 @@
     "book": "gunn-1863"
   },
   {
+    "id": "gunn1863-283-327",
+    "title": "Outdoor exercise, restrictive dress, consumption and cholera history",
+    "first": 283,
+    "last": 327,
+    "pages": [
+      {
+        "page": 283,
+        "text": "Discusses horseback travel and other varied recreation as ways to combine movement, fresh air and ongoing interest."
+      },
+      {
+        "page": 284,
+        "text": "Compares methods of friction or massage and favors the hand for both general rubbing and more local use in the period treatment system."
+      },
+      {
+        "page": 285,
+        "text": "Gunn considers how repetitive indoor work and sedentary life may influence chest expansion and breathing."
+      },
+      {
+        "page": 286,
+        "text": "Recommends historical attempts to encourage chest expansion and fresh air indoors; instruments described are not presented as medical devices for readers."
+      },
+      {
+        "page": 287,
+        "text": "Opens an extended critique of tight lacing and what Gunn considers its effects on shape and health."
+      },
+      {
+        "page": 288,
+        "text": "Cites a historical report associating restrictions in chest expansion with disease. The reported population estimate is not independently verified."
+      },
+      {
+        "page": 289,
+        "text": "Connects the position and movement of organs in the chest and abdomen to external compression."
+      },
+      {
+        "page": 290,
+        "text": "Discusses changes to posture and weakening that the author links to sustained restriction, not to an isolated episode."
+      },
+      {
+        "page": 291,
+        "text": "Identifies affected ribs, shoulder or chest bones and spine in the author's anatomical case against tight lacing."
+      },
+      {
+        "page": 292,
+        "text": "Discusses behaviors the author associates with corseting, including the historical use of perfumes or other stimulants."
+      },
+      {
+        "page": 293,
+        "text": "Criticizes forcing daughters of different body types to fit one fashionable waist size."
+      },
+      {
+        "page": 294,
+        "text": "Continues critique of dress and fashion as shaping posture, then turns toward risks he ascribes to cold and damp."
+      },
+      {
+        "page": 295,
+        "text": "Distinguishes atmospheric moisture from visible rain and describes Gunn's historical concern about cold and damp together."
+      },
+      {
+        "page": 296,
+        "text": "Connects skin function with respiration and discharge in Gunn's nineteenth-century physiological reasoning."
+      },
+      {
+        "page": 297,
+        "text": "The author argues that his three named functions of the skin are closely linked; his account contextualizes the discussion of warm or dry clothing."
+      },
+      {
+        "page": 298,
+        "text": "Criticizes choosing fashionable clothes over protection from damp or cold and ties the issue to ordinary household habits."
+      },
+      {
+        "page": 299,
+        "text": "A notice on hoarseness records horseradish as a period remedy; consumption begins afterward."
+      },
+      {
+        "page": 300,
+        "text": "Introduces consumption as common and severe, and distinguishes controlling what he regarded as contributing causes from relying on a medicine."
+      },
+      {
+        "page": 301,
+        "text": "Gunn associates weakening of the lungs with poor air, digestive disturbance and excess. Many theories are historical rather than established causes."
+      },
+      {
+        "page": 302,
+        "text": "Discusses family predisposition and related constitutional ideas, reflecting nineteenth-century medical and social beliefs."
+      },
+      {
+        "page": 303,
+        "text": "The author emphasizes regular exercise, air, and clothing suitable to changes in weather as preventive principles in his period account."
+      },
+      {
+        "page": 304,
+        "text": "Reflects on repeated coughing as something that can aggravate the discomfort of already-injured airways, apart from what initiated the disease."
+      },
+      {
+        "page": 305,
+        "text": "Lists a dry hoarse cough and gradual wasting among signs of consumption and gives a period account of air exchange."
+      },
+      {
+        "page": 306,
+        "text": "Discusses instrumental chest examination as offering more information than a patient’s suspicion, including some people who wrongly believed they had consumption."
+      },
+      {
+        "page": 307,
+        "text": "Reports a case involving changes in fixed pain, sleep and appetite after a delay; the case narrative is not independent evidence of therapeutic efficacy."
+      },
+      {
+        "page": 308,
+        "text": "Describes historical surgery in serious chest illness and its purported rationale. Invasive steps and technical particulars are not reproduced."
+      },
+      {
+        "page": 309,
+        "text": "Records cod-liver oil and substitute fish oils as intended nourishment, distinguishing nourishment from the author's claims about recovery."
+      },
+      {
+        "page": 310,
+        "text": "Combines additional consumption remedy material with comments on community charity and nursing."
+      },
+      {
+        "page": 311,
+        "text": "The author strongly advocates historical use of emetics for early consumption. The page is indexed as an account of obsolete practice, not directions."
+      },
+      {
+        "page": 312,
+        "text": "Distinguishes the throat symptoms experienced by public speakers from lung complaints and quotes a period newspaper recommendation."
+      },
+      {
+        "page": 313,
+        "text": "Returns to cod-liver oil and taste, and compares fish-oil preparations in a historical tolerability discussion."
+      },
+      {
+        "page": 314,
+        "text": "Gunn urges patients not to keep delaying a change of air; closes the chapter with observations on climate and advanced suffering."
+      },
+      {
+        "page": 315,
+        "text": "City health opens with an explanation of air lost or altered in breathing and why occupied interiors need ventilation."
+      },
+      {
+        "page": 316,
+        "text": "Quotes a period estimate linking consumption to crowded poorly ventilated public buildings, which is a historical attribution rather than a verified estimate."
+      },
+      {
+        "page": 317,
+        "text": "Continues sources of bad air in towns and contrasts building design or sanitation with personal habits."
+      },
+      {
+        "page": 318,
+        "text": "Connects washing and clothing to child care, then transitions into the next chapter at the boundary of city health."
+      },
+      {
+        "page": 319,
+        "text": "Opens cholera with religious framing and an older narrative of the epidemic's origins and movement."
+      },
+      {
+        "page": 320,
+        "text": "Describes reported cholera arrival in Benares and Calcutta; includes period mortality and place names that need verification before numerical reuse."
+      },
+      {
+        "page": 321,
+        "text": "Continues the geographic account with Orenburg and the Ural River as reported by the author."
+      },
+      {
+        "page": 322,
+        "text": "Gunn treats hospitals where some attendants escaped illness as evidence against contagion, a historical inference rather than a valid modern transmission conclusion."
+      },
+      {
+        "page": 323,
+        "text": "Provides further hospital staff observations and reports on cases whose treatment required repeated close contact."
+      },
+      {
+        "page": 324,
+        "text": "Continues the argument that atmospheric conditions influence epidemic outbreaks; modern cholera causation is not established by these observations."
+      },
+      {
+        "page": 325,
+        "text": "Compares outbreaks in encampments and a reported decline after relocation to high ground, followed by an Orenburg account."
+      },
+      {
+        "page": 326,
+        "text": "Discusses chemical disinfection credited in period accounts and acknowledges inhalation risks; no process abstracted."
+      },
+      {
+        "page": 327,
+        "text": "Records social conditions associated with the illness in Gunn's historical interpretation, alongside dated judgments about the populations involved."
+      }
+    ],
+    "threads": [
+      {
+        "page": 287,
+        "topic": "gunn1863-gunn-tight-lacing-anatomy",
+        "label": "Tight lacing and chest expansion",
+        "text": "Gunn argues that external compression can limit breathing and change posture. He discusses ribs and shoulder and chest bones, and criticizes imposing one fashionable waist size on people with different builds."
+      },
+      {
+        "page": 305,
+        "topic": "gunn1863-gunn-consumption-suspicion",
+        "label": "Gunn on why cough alone did not establish consumption",
+        "text": "Gunn describes dry hoarse coughing and gradual wasting but notes that some people long convinced they had consumption were mistaken. He treats chest examination as a distinct source of information."
+      },
+      {
+        "page": 315,
+        "topic": "gunn1863-ventilation-city-health",
+        "label": "Crowding and ventilation in Gunn's city-health chapter",
+        "text": "The author links indoor breathing and air exchange to city health and addresses crowding in buildings as well as outdoor pollution or sanitation. His numerical claims about consumption are historical estimates."
+      },
+      {
+        "page": 322,
+        "topic": "gunn1863-cholera-hospital-inference",
+        "label": "What Gunn inferred from cholera hospital attendants",
+        "text": "Gunn uses the observation that some hospital workers remained well to argue cholera was not contagious. This documents the nineteenth-century debate; it does not distinguish waterborne transmission from every other explanation."
+      }
+    ],
+    "book": "gunn-1863"
+  },
+  {
+    "id": "gunn1863-328-374",
+    "title": "Cholera, rheumatism, bowel disorders, and historical magnetism",
+    "first": 328,
+    "last": 374,
+    "pages": [
+      {
+        "page": 328,
+        "text": "Cites a rise in cases after Riga holiday gatherings as support for one of his theories about exciting causes; not proof of a specific route of transmission."
+      },
+      {
+        "page": 329,
+        "text": "Acknowledges outbreaks despite cleanliness or sturdy health and describes the possibility of swift collapse."
+      },
+      {
+        "page": 330,
+        "text": "Presents period mixtures credited with relief during cholera. No formulations, instructions or certainty claims are carried forward."
+      },
+      {
+        "page": 331,
+        "text": "Relays a Dutch physician's measles observation in the midst of cholera treatment testimony and explicitly frames confirmation as still needed."
+      },
+      {
+        "page": 332,
+        "text": "Quotes another physician's historical warming and stimulant approach to severe cholera; no specific recipe or treatment regimen abstracted."
+      },
+      {
+        "page": 333,
+        "text": "Discusses historic differences about bleeding and cold liquids. The author's own interpretation is distinct from those quoted."
+      },
+      {
+        "page": 334,
+        "text": "Keeps intense thirst, vomiting and changing stomach symptoms in view during the late cholera care account."
+      },
+      {
+        "page": 335,
+        "text": "Warns against a sudden change in the diet of an otherwise well household merely because of cholera alarm, then opens rheumatism."
+      },
+      {
+        "page": 336,
+        "text": "Describes age and sex patterns the author associated with rheumatism and opens historical care, including sweating."
+      },
+      {
+        "page": 337,
+        "text": "Compares acute gout and rheumatism as related in the author's framework, and distinguishes chronic rheumatism from acute illness."
+      },
+      {
+        "page": 338,
+        "text": "Presents historical liniment preparations for chronic rheumatism; proportions and hazardous substances not reproduced."
+      },
+      {
+        "page": 339,
+        "text": "Continues rheumatism treatment with a historical account of colchicum and different care in longstanding disease."
+      },
+      {
+        "page": 340,
+        "text": "Mentions Hot Sulphur Springs in Arkansas among sites credited with relieving obstinate rheumatic complaints; evidence presented as period testimony."
+      },
+      {
+        "page": 341,
+        "text": "Describes colic with pain around the navel, bloating, thirst, belching and constipation; colic is a sign pattern with multiple potential origins."
+      },
+      {
+        "page": 342,
+        "text": "Discusses persistent constipation as a recurring complaint and starts the author's historical means of addressing it."
+      },
+      {
+        "page": 343,
+        "text": "Bloody flux and dysentery are identified by painful repeated urges and scant stools, sometimes with blood."
+      },
+      {
+        "page": 344,
+        "text": "The author compares medications used in the period and notes that the choice depended on what symptoms persisted. Hazardous remedies not copied."
+      },
+      {
+        "page": 345,
+        "text": "Describes children with dysentery who did not improve under several old treatment methods and records the author's subsequent choices."
+      },
+      {
+        "page": 346,
+        "text": "Lists recommended nineteenth-century household medicine supplies for dysentery and other illnesses. Not an inventory for current use."
+      },
+      {
+        "page": 347,
+        "text": "Highlights tenesmus as repeated urgent feeling even with little passed. Historical injections and techniques are not abstracted."
+      },
+      {
+        "page": 348,
+        "text": "Concludes dysentery care with competing historical applications and gives the author's views on monitoring during the course."
+      },
+      {
+        "page": 349,
+        "text": "Summer complaint of children is discussed with a period distinction between feeding and other care; no infant dietary directions reproduced."
+      },
+      {
+        "page": 350,
+        "text": "Continues period feeding and remedy examples for childhood bowel illness; the preparations are not transcribed."
+      },
+      {
+        "page": 351,
+        "text": "Continues childhood or ordinary diarrhea treatment with a historical emetic approach, and then discusses general irritability of the bowel."
+      },
+      {
+        "page": 352,
+        "text": "Presents a historical mixture for aggravated diarrhea; its ingredients and administration are not summarized."
+      },
+      {
+        "page": 353,
+        "text": "Discusses gum as a historical soothing ingredient and relates an individual case of prolonged diarrhea."
+      },
+      {
+        "page": 354,
+        "text": "Relays examples labeled Mexican or California diarrhea and reports a friend's claimed relief. Neither label nor testimony identifies a proven cause or remedy."
+      },
+      {
+        "page": 355,
+        "text": "Closes digestive remedies and opens animal magnetism as a nineteenth-century subject separate from material remedies."
+      },
+      {
+        "page": 356,
+        "text": "Discusses James Braid and the performances of Lafontaine as a turning point in the historical explanation."
+      },
+      {
+        "page": 357,
+        "text": "Braid's suggested attention and eye-muscle account is reported as distinct from the fluid or force associated with earlier magnetism."
+      },
+      {
+        "page": 358,
+        "text": "Differentiates conscious suggestibility from purported magnetic sleep states in the vocabulary of the period."
+      },
+      {
+        "page": 359,
+        "text": "The author attempts to explain impressions or sudden feelings by magnetic influence; these are historically held ideas."
+      },
+      {
+        "page": 360,
+        "text": "Attributes the movement to Mesmer and offers a short survey prompted by public interest."
+      },
+      {
+        "page": 361,
+        "text": "Presents the magnetizers' theory that conditions of isolation changed their supposed influence, not established physiology."
+      },
+      {
+        "page": 362,
+        "text": "Describes recorded sensations in subjects, including light-like appearances and tingling, without treating them as objective proof of magnetism."
+      },
+      {
+        "page": 363,
+        "text": "Discusses a reported sensitivity to metals and magnets among subjects, as understood by proponents."
+      },
+      {
+        "page": 364,
+        "text": "The author describes purported higher stages or 'internal clearness', reflecting extraordinary period claims rather than measured effects."
+      },
+      {
+        "page": 365,
+        "text": "Transitions to galvanism and recounts physical demonstrations involving electricity, light, metals and decomposition."
+      },
+      {
+        "page": 366,
+        "text": "Discusses galvanic explanations proposed for perceived differences with metal utensils and materials."
+      },
+      {
+        "page": 367,
+        "text": "Continues the early history of galvanism and surveys historical hopes for medical application."
+      },
+      {
+        "page": 368,
+        "text": "Quotes a Middlesex Hospital case from The Lancet as an example of investigating galvanism in practice, rather than as conclusive evidence for general claims."
+      },
+      {
+        "page": 369,
+        "text": "Gunn distinguishes favorable galvanism testimony from the influence of expectation, then opens the tobacco discussion."
+      },
+      {
+        "page": 370,
+        "text": "Criticizes tobacco and distinguishes its historical medicinal use from its potentially poisonous effects."
+      },
+      {
+        "page": 371,
+        "text": "Records a snuff user's experience and describes effects Gunn attributed to habitual tobacco use."
+      },
+      {
+        "page": 372,
+        "text": "Discusses what the author believed tobacco did to mental function and bodily recovery, in contrast to merely providing a habit."
+      },
+      {
+        "page": 373,
+        "text": "Notes that different users may appear to tolerate tobacco differently and proposes variation in constitutional susceptibility."
+      },
+      {
+        "page": 374,
+        "text": "Closes the author's argument about tobacco with a particular concern for children and adolescents; causal and moral judgments remain historical."
+      }
+    ],
+    "threads": [
+      {
+        "page": 337,
+        "topic": "gunn1863-longstanding-rheumatism",
+        "label": "Chronic rheumatism and historic spring resorts",
+        "text": "Gunn gives chronic rheumatism its own category and links it with reports of relief after visits to the Hot Sulphur Springs of Arkansas. Those reports are historical rather than a measure of efficacy."
+      },
+      {
+        "page": 343,
+        "topic": "gunn1863-gunn-dysentery-urgency",
+        "label": "Gunn on urgency in bloody flux",
+        "text": "Gunn distinguishes frequent painful urges with little passed from diarrhea defined simply as looseness. He names this persistent sensation tenesmus and relates it to the symptoms of bloody flux."
+      },
+      {
+        "page": 356,
+        "topic": "gunn1863-braid-mesmer",
+        "label": "Braid and the explanation of magnetic sleep",
+        "text": "Gunn contrasts the earlier movement traced to Mesmer with Braid's account of fixed attention and eye strain after observing Lafontaine. This records a change in proposed explanation, distinct from the book's extraordinary claims."
+      },
+      {
+        "page": 365,
+        "topic": "gunn1863-galvanism-expectation",
+        "label": "Galvanism and expectation in early clinical reports",
+        "text": "Gunn records demonstrations and cites a Middlesex Hospital case, then explicitly allows for a patient's imagination or expectation when an unfamiliar remedy is used."
+      }
+    ],
+    "book": "gunn-1863"
+  },
+  {
     "book": "gunn-1863",
     "id": "gunn-1863-421-450",
     "title": "Childbirth, midwifery, pregnancy and menstrual history",
@@ -12978,6 +14459,802 @@
     ]
   },
   {
+    "book": "gunn-1863",
+    "id": "gunn-1863-481-510",
+    "title": "Gestation essays, early feeding and the childhood chapter opening",
+    "first": 481,
+    "last": 510,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 481,
+        "text": "Concludes the leucorrhea case and turns to light activity and to the author’s view that distress could be overlooked as a cause of illness."
+      },
+      {
+        "page": 482,
+        "text": "Argues against excessive inactivity and presents the book’s view of activity and physical education for women."
+      },
+      {
+        "page": 483,
+        "text": "Continues the author’s essay on preventive rules, linking health education and physical laws with religious duty."
+      },
+      {
+        "page": 484,
+        "text": "Advances historical arguments about parental habits and children’s constitution and cites a case of compulsive drinking."
+      },
+      {
+        "page": 485,
+        "text": "Continues the alcoholism narrative and distinguishes Gunn’s historical beliefs about parental influence before and after conception."
+      },
+      {
+        "page": 486,
+        "text": "Elaborates the obsolete theory that a parent's psychological impressions shape unborn children and mixes it with moral and religious claims."
+      },
+      {
+        "page": 487,
+        "text": "Cites Coleridge and speculates on inherited mental impressions; concludes with the author’s religious view of moral restraint."
+      },
+      {
+        "page": 488,
+        "text": "Finishes the theological essay and opens advice to mothers by addressing infant illness and parents’ delegation of infant care."
+      },
+      {
+        "page": 489,
+        "text": "Criticizes untrained nursery attendants and recognizes risks of abruptly changing a feeding or nursing arrangement."
+      },
+      {
+        "page": 490,
+        "text": "Discusses nursing, infant feeding demands, maternal health and historical expectations about an infant’s relationship to its mother’s milk."
+      },
+      {
+        "page": 491,
+        "text": "Discusses gradual weaning and stresses dry infant clothing and what the text regards as appropriate warmth."
+      },
+      {
+        "page": 492,
+        "text": "Separates head coverings from the warmth of the rest of the body and questions the practice of keeping an infant’s head heavily covered."
+      },
+      {
+        "page": 493,
+        "text": "Argues against forcing early standing and criticizes how infants were lifted, before turning to appetite and food habits."
+      },
+      {
+        "page": 494,
+        "text": "Warns against habitual sweets for children and discusses the mother’s meals and fluids during nursing."
+      },
+      {
+        "page": 495,
+        "text": "Discusses exercise, emotional distress and nursing, concluding with the text’s preference for breast milk when available."
+      },
+      {
+        "page": 496,
+        "text": "Summarizes selected early feeding principles, then changes to a reflective essay on the wife and loss."
+      },
+      {
+        "page": 497,
+        "text": "Continues the wife essay, addressing bereavement and how a widower should honor a lost spouse’s memory."
+      },
+      {
+        "page": 498,
+        "text": "Continues the devotional essay, with scriptural argument for enduring relationships beyond death."
+      },
+      {
+        "page": 499,
+        "text": "Elaborates the reunion theme with references to Abraham, Isaac, Jacob and an excerpted poem."
+      },
+      {
+        "page": 500,
+        "text": "Ends the devotional prose about bereavement and divine fellowship; no clinical account on this leaf."
+      },
+      {
+        "page": 501,
+        "text": "Section-divider OCR only: “Diseases of Children”; no medical discussion."
+      },
+      {
+        "page": 502,
+        "text": "Poem, “A Mother to Her First Born”; infant sleep and hopes for the child, not medical instructions."
+      },
+      {
+        "page": 503,
+        "text": "Opens general remarks on diseases of children with a devotional reflection on the role of mothers."
+      },
+      {
+        "page": 504,
+        "text": "Discusses the parent's example and counsels against anger and the rod in favor of reasoning."
+      },
+      {
+        "page": 505,
+        "text": "Warns against favoritism and describes early instruction and emotional experiences as lasting influences."
+      },
+      {
+        "page": 506,
+        "text": "Turns from reflection on infancy to definitions of infancy, childhood and boyhood or girlhood using milestones."
+      },
+      {
+        "page": 507,
+        "text": "Continues age stages by first and second dentition and explains why the author separated them in the discussion."
+      },
+      {
+        "page": 508,
+        "text": "Starts diet and nursing of children and emphasizes how family routines and feeding habits affect health in the author's view."
+      },
+      {
+        "page": 509,
+        "text": "Identifies breast milk as the preferred food, compares historical feeding alternatives and discusses early milk and the newborn’s first bowel evacuation."
+      },
+      {
+        "page": 510,
+        "text": "Continues old infant bowel remedies and advances period views of newborn senses and feeding behavior."
+      }
+    ],
+    "threads": [
+      {
+        "page": 483,
+        "label": "The maternal-impression theory in Gunn’s text",
+        "text": "Gunn attributes children’s habits partly to what parents saw, felt or did around conception and pregnancy. This was a speculative nineteenth-century theory, not a causal finding.",
+        "topic": "gunn-obsolete-gestational-impressions-gunn-1863"
+      },
+      {
+        "page": 506,
+        "label": "Childhood stages defined by dentition",
+        "text": "The children’s chapter divides infancy around the beginning and completion of the first teeth and uses the second dentition as a later boundary.",
+        "topic": "gunn-first-second-dentition-gunn-1863"
+      },
+      {
+        "page": 489,
+        "label": "Historical weaning and the nursing relationship",
+        "text": "The book argues against unnecessarily abrupt changes in infant feeding and describes a gradual transfer after an infant was taking prepared foods.",
+        "topic": "gunn-gradual-weaning-gunn-1863"
+      },
+      {
+        "page": 504,
+        "label": "Gunn’s advice on reasoning rather than punishment",
+        "text": "The author urges parents to avoid anger, argues for setting a good example, and calls reasoning and tender regret better than the rod.",
+        "topic": "gunn-no-rod-gunn-1863"
+      }
+    ]
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-511-544",
+    "title": "Nursing, clothing, ventilation, sleep and early childhood symptoms",
+    "first": 511,
+    "last": 544,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 511,
+        "text": "Establishes the book’s preference for early breastfeeding and discusses first milk and historical alternatives when feeding is difficult."
+      },
+      {
+        "page": 512,
+        "text": "Discusses household substitutes and advancing food texture in the nineteenth century, then criticizes adulteration of city milk."
+      },
+      {
+        "page": 513,
+        "text": "Continues the difference between fresh and adulterated milk and warns against repeatedly giving foods the infant cannot digest."
+      },
+      {
+        "page": 514,
+        "text": "Emphasizes small amounts of simple food in the historical feeding scheme and notes the preference for a wet nurse over hand feeding."
+      },
+      {
+        "page": 515,
+        "text": "Continues wet nursing and describes the unequal availability of fresh milk inside and outside towns."
+      },
+      {
+        "page": 516,
+        "text": "Discusses feeding periods and first teeth, then begins infant clothes and restriction of movement."
+      },
+      {
+        "page": 517,
+        "text": "Argues for room to move and clothes that are easy to remove rather than tight or fashionable dress."
+      },
+      {
+        "page": 518,
+        "text": "Criticizes constricting long skirts and starchy fabrics and differentiates support from pressure."
+      },
+      {
+        "page": 519,
+        "text": "Associates compression with discomfort and constipation and compares flannel with flax or cotton as an insulator."
+      },
+      {
+        "page": 520,
+        "text": "Continues sheep wool and clothing material discussion and considers odor, moisture and temperature at the skin."
+      },
+      {
+        "page": 521,
+        "text": "Starts cleanliness and identifies temperature regulation as a function of skin while warning against an abrupt change in temperature at birth."
+      },
+      {
+        "page": 522,
+        "text": "Discusses adapting bathing temperature and handling infants gently to avoid making cleanliness frightening."
+      },
+      {
+        "page": 523,
+        "text": "Continues drying and warming after washing and opens fresh air as a component of infant health."
+      },
+      {
+        "page": 524,
+        "text": "Contrasts confined city air with open countryside and identifies gas leaking from coal systems as a hazard."
+      },
+      {
+        "page": 525,
+        "text": "Lists air, light, food, warmth and sleep and distinguishes ventilation from a cold draft directly over the child."
+      },
+      {
+        "page": 526,
+        "text": "Discusses recurring concerns about indoor air and attempts to show significance using the number of breaths each day."
+      },
+      {
+        "page": 527,
+        "text": "Uses an overcrowding illustration to explain why vitiated air may undermine health, then concludes the environmental chapter."
+      },
+      {
+        "page": 528,
+        "text": "Introduces infant sleep and discusses the author’s preferred bedding and posture, which do not reflect modern safe-sleep guidance."
+      },
+      {
+        "page": 529,
+        "text": "Continues sleep and distinguishes gentle calming from violent rocking or swinging and resultant injury concerns."
+      },
+      {
+        "page": 530,
+        "text": "Favors stable sleep conditions and notes differences when children share a bed and remove or displace covers."
+      },
+      {
+        "page": 531,
+        "text": "Distinguishes crying, jerking or unusual sleep from calm sleep and describes an unclean cradle saturated with urine."
+      },
+      {
+        "page": 532,
+        "text": "Opens child management and explains how example, speech and manner are transmitted through ordinary contact."
+      },
+      {
+        "page": 533,
+        "text": "Discusses speaking kindly without allowing indulgence to turn every frustration into anger."
+      },
+      {
+        "page": 534,
+        "text": "Argues against both overindulgence and severe punishment and criticizes teachers who rely on flogging."
+      },
+      {
+        "page": 535,
+        "text": "Continues criticism of extreme punishment and records a child’s death after being shut in darkness."
+      },
+      {
+        "page": 536,
+        "text": "Continues the narrative illustrating childhood fear and warns that repeatedly frightening a child can deepen the response."
+      },
+      {
+        "page": 537,
+        "text": "Distinguishes understanding an object as harmless from overcoming the automatic feeling of fright and discusses gradual reassurance."
+      },
+      {
+        "page": 538,
+        "text": "Examines early emotional influences and criticizes teaching revenge by striking the object that accidentally hurt a child."
+      },
+      {
+        "page": 539,
+        "text": "Continues the fright topic with several historical case accounts, not proof of direct causation."
+      },
+      {
+        "page": 540,
+        "text": "Continues a reported hearing-loss case, advises against humiliating children in public, and opens early bodily complaints."
+      },
+      {
+        "page": 541,
+        "text": "Identifies feeding and irritation as concerns in childhood and reiterates the book’s role for early milk in first stool passage."
+      },
+      {
+        "page": 542,
+        "text": "Introduces thrush and describes oral lesions, drooling, painful suckling, slight fever and other possible accompanying signs."
+      },
+      {
+        "page": 543,
+        "text": "Continues mouth and bowel complaints and distinguishes chafed areas associated with dampness from thrush or other eruptions."
+      },
+      {
+        "page": 544,
+        "text": "Describes red gum as clusters of tiny pimples, distinguishing it from the illness discussed on the following leaf."
+      }
+    ],
+    "threads": [
+      {
+        "page": 512,
+        "label": "City milk and infant feeding in Gunn’s account",
+        "text": "The handbook contrasts accessible fresh milk outside town with the risk of diluted or adulterated milk sold in cities. Its dairy feeding recommendations are historical, not current infant practice.",
+        "topic": "gunn-city-milk-adulteration-gunn-1863"
+      },
+      {
+        "page": 517,
+        "label": "Why Gunn preferred loose flannel in cold weather",
+        "text": "Gunn distinguishes retaining warmth and absorbing moisture from restraining a child’s movement. The clothing chapter compares flannel with cotton and flax and objects to tight wrapping.",
+        "topic": "gunn-flannel-insulation-gunn-1863"
+      },
+      {
+        "page": 523,
+        "label": "Coal gas and crowded rooms as air hazards",
+        "text": "Gunn links young children’s confinement to polluted air and warns about gas leaking from coal systems. He distinguishes exchanging air from directing a cold draft at the child.",
+        "topic": "gunn-pure-air-coal-gunn-1863"
+      },
+      {
+        "page": 535,
+        "label": "A child could understand the danger was absent and still feel afraid",
+        "text": "The author distinguishes the reasoned judgment that an object is harmless from a persistent fear response and suggests patient company rather than repeated fright.",
+        "topic": "gunn-fright-reassurance-gunn-1863"
+      },
+      {
+        "page": 542,
+        "label": "Thrush, painful feeding and oral patches",
+        "text": "Gunn distinguishes visible oral change and painful suckling from irritated skin, and lists drooling or fever among signs that could occur alongside mouth lesions.",
+        "topic": "gunn-thrush-feeding-gunn-1863"
+      }
+    ]
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-545-574",
+    "title": "Childhood croup, coughing, worms and eruptive illnesses",
+    "first": 545,
+    "last": 574,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 545,
+        "text": "Distinguishes infant vomiting attributed to overfeeding from scalp disorders and early scald-head lesions around hair roots."
+      },
+      {
+        "page": 546,
+        "text": "Concludes scald head and describes sudden infant vomiting, loose bowels and stomach distress."
+      },
+      {
+        "page": 547,
+        "text": "Continues bowel illness and begins colic, marked by crying, kicking and drawing up the legs."
+      },
+      {
+        "page": 548,
+        "text": "Continues colic and distinguishes constipation or wind from an episode of delayed urine."
+      },
+      {
+        "page": 549,
+        "text": "Describes teething through tender gums, chewing objects and drooling while distinguishing severely abnormal stools."
+      },
+      {
+        "page": 550,
+        "text": "Separates teeth by functions including cutting and grinding and attributes a broad range of symptoms to dentition."
+      },
+      {
+        "page": 551,
+        "text": "Continues teething and contrasts less severe cases with children the author thought required intervention."
+      },
+      {
+        "page": 552,
+        "text": "Discusses timing of weaning, normal developmental changes and concerns about introducing different foods."
+      },
+      {
+        "page": 553,
+        "text": "Finishes food advice and describes croup as often announcing itself with an unusual nocturnal cough."
+      },
+      {
+        "page": 554,
+        "text": "Continues croup and the author's extensive use of now obsolete emetics."
+      },
+      {
+        "page": 555,
+        "text": "Continues croup distinctions, discusses ventilation or clothing and introduces another historical plant claim."
+      },
+      {
+        "page": 556,
+        "text": "Describes historical bloodroot use, then turns to convulsions and the former belief that teething caused many cases."
+      },
+      {
+        "page": 557,
+        "text": "Distinguishes intermittent whooping fits from the child’s comparatively ordinary appearance between attacks."
+      },
+      {
+        "page": 558,
+        "text": "Discusses whooping cough as epidemic with serious respiratory complications, then records black cohosh as a period remedy."
+      },
+      {
+        "page": 559,
+        "text": "Emphasizes greater whooping cough danger when the lungs are affected and opens intestinal worms."
+      },
+      {
+        "page": 560,
+        "text": "Differentiates roundworm, pinworm and tapeworm by form and location as then understood."
+      },
+      {
+        "page": 561,
+        "text": "Records a historical tapeworm case and discusses wormseed and other obsolete preparations."
+      },
+      {
+        "page": 562,
+        "text": "Distinguishes suspected pinworm symptoms from those assigned to longer worms."
+      },
+      {
+        "page": 563,
+        "text": "Concludes tapeworm and introduces mumps with painful swelling by the angle of the jaw."
+      },
+      {
+        "page": 564,
+        "text": "Concludes mumps and starts scarlet fever with a rash fading over several days."
+      },
+      {
+        "page": 565,
+        "text": "Distinguishes milder scarlet fever from severe throat illness and cases where an abscess near the ear affected hearing."
+      },
+      {
+        "page": 566,
+        "text": "Continues the rash account and argues for precautions against spreading what the author believed contagious."
+      },
+      {
+        "page": 567,
+        "text": "Discusses epidemic appearance and period uncertainty about the cause of scarlet fever, alongside unverified treatment claims."
+      },
+      {
+        "page": 568,
+        "text": "Continues historical scarlet fever care and contrasts simple measures with more intensive treatment."
+      },
+      {
+        "page": 569,
+        "text": "Closes scarlet fever and credits Jenner in the vaccination account, referring to Philadelphia institutional observations."
+      },
+      {
+        "page": 570,
+        "text": "Uses an orphan asylum record to argue vaccination reduced smallpox severity even when it did not prevent every case."
+      },
+      {
+        "page": 571,
+        "text": "Describes historic signs and preservation of smallpox vaccination material; handling details are omitted."
+      },
+      {
+        "page": 572,
+        "text": "Closes vaccination and describes measles with sneezing, watery eyes, fever and rash; objects to heating measures to force an eruption."
+      },
+      {
+        "page": 573,
+        "text": "Continues measles, warning against hot medicines to force an eruption and reporting unsupported prevention anecdotes."
+      },
+      {
+        "page": 574,
+        "text": "Ends the contagious measles topic and transitions to parental authority and learning."
+      }
+    ],
+    "threads": [
+      {
+        "page": 553,
+        "label": "The unusual cough that woke a household",
+        "text": "Gunn describes croup beginning at night with a recurrent, unfamiliar cough. The period’s hazardous remedies are separate from that observation.",
+        "topic": "gunn-croup-night-gunn-1863"
+      },
+      {
+        "page": 557,
+        "label": "Whooping fits and the quieter intervals",
+        "text": "Gunn contrasts repeated attacks with the child seeming well between them and records concern about complications when breathing or fever worsened.",
+        "topic": "gunn-whooping-intervals-gunn-1863"
+      },
+      {
+        "page": 564,
+        "label": "Scarlet fever: a timed rash and precautions against spread",
+        "text": "The author describes a rash fading and peeling, differentiates severe throat involvement, and advocates precautions while acknowledging that the cause was still disputed.",
+        "topic": "gunn-scarlet-contagion-gunn-1863"
+      },
+      {
+        "page": 569,
+        "label": "Philadelphia orphan-asylum smallpox observations",
+        "text": "The volume cites records from an orphan asylum and distinguishes vaccination reducing the danger of smallpox from the stronger claim that it prevented every case.",
+        "topic": "gunn-philadelphia-vaccination-record-gunn-1863"
+      }
+    ]
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-575-602",
+    "title": "Piles, anal fistula, nasal polyps and neuralgia",
+    "first": 575,
+    "last": 602,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 575,
+        "text": "Continues the education essay and argues that forcing precocious learning can injure children rather than hasten healthy development."
+      },
+      {
+        "page": 576,
+        "text": "Distinguishes encouragement from promotion of precocity and introduces a case of excessive praise and book work."
+      },
+      {
+        "page": 577,
+        "text": "Ends the case and identifies bleeding and blind piles, with differences in discharge and pain."
+      },
+      {
+        "page": 578,
+        "text": "Details swollen tender lesions and stool bleeding and distinguishes an associated protrusion called prolapsus ani."
+      },
+      {
+        "page": 579,
+        "text": "Associates piles with constipation, inactivity and uterine pressure in pregnancy and describes difficulty when bowel tissue protrudes."
+      },
+      {
+        "page": 580,
+        "text": "Continues a historical pressure hypothesis and distinguishes the author’s food advice from stronger interventions."
+      },
+      {
+        "page": 581,
+        "text": "Continues procedures and topical preparations historically used for piles; unsafe administration details omitted."
+      },
+      {
+        "page": 582,
+        "text": "Records historical wild lettuce and other botanical remedies for piles, with a mixture described separately as an astringent."
+      },
+      {
+        "page": 583,
+        "text": "Continues period applications, distinguishes bleeding and less painful cases, and opens procedural discussion."
+      },
+      {
+        "page": 584,
+        "text": "Cites a contemporary surgeon for persistent piles and contrasts his advice with Gunn’s suggestions for people without access to a surgeon."
+      },
+      {
+        "page": 585,
+        "text": "Defines prolapsus ani as bowel protrusion and notes that it can exist independently of piles."
+      },
+      {
+        "page": 586,
+        "text": "Discusses whether a protrusion persists or returns and introduces fistula with different internal and external openings."
+      },
+      {
+        "page": 587,
+        "text": "Distinguishes blind internal, blind external and complete fistulas, then describes historical treatment categories."
+      },
+      {
+        "page": 588,
+        "text": "Continues fistula intervention discussion, including caustic treatment and a separate surgical approach, not reproduced here."
+      },
+      {
+        "page": 589,
+        "text": "Closes fistula and introduces nasal polyp, including possible obstruction behind the nose and difficulty swallowing."
+      },
+      {
+        "page": 590,
+        "text": "Continues polyp symptoms including reduced smell, breathing obstruction and possible hearing effects; discusses historical removal."
+      },
+      {
+        "page": 591,
+        "text": "Defines neuralgia as nerve pain and describes sudden severe facial attacks termed tic douloureux."
+      },
+      {
+        "page": 592,
+        "text": "Presents hereditary and constitutional theories of nervous disease and begins the author’s obsolete temperament typology."
+      },
+      {
+        "page": 593,
+        "text": "Continues the historical classification of temperaments and includes unsupported claims about the biology of populations."
+      },
+      {
+        "page": 594,
+        "text": "Continues the unsupported temperament categories before discussing several circumstances he associated with neuralgic pain."
+      },
+      {
+        "page": 595,
+        "text": "Describes anxiety, changing symptoms, and the author’s concern about habitual stimulant use."
+      },
+      {
+        "page": 596,
+        "text": "Notes perceived changes with winds and weather and separates sensitivity from his historical care suggestions."
+      },
+      {
+        "page": 597,
+        "text": "Distinguishes facial pain along branches near the eye and jaw from other localized nerve symptoms."
+      },
+      {
+        "page": 598,
+        "text": "Distinguishes facial neuralgia or tic douloureux from pain along the large nerve passing behind the hip and thigh, called sciatica."
+      },
+      {
+        "page": 599,
+        "text": "Lists historical topical and internal techniques for nerve pain; excludes drug and application details."
+      },
+      {
+        "page": 600,
+        "text": "Introduces causes of nervous symptoms using the analogy of the brain as a telegraph station and nerves as wires."
+      },
+      {
+        "page": 601,
+        "text": "Continues the telegraph metaphor, noting impaired movement after nerve injury and slower repair in palsied limbs."
+      },
+      {
+        "page": 602,
+        "text": "Discusses habitual alcohol and tobacco use within the author’s period moral and hereditary theory."
+      }
+    ],
+    "threads": [
+      {
+        "page": 577,
+        "label": "“Blind” and “bleeding” piles",
+        "text": "Gunn separates lesions without a discharge from those with bleeding, then distinguishes their pain and tenderness from a prolapse that could occur in the same setting.",
+        "topic": "gunn-blind-bleeding-piles-gunn-1863"
+      },
+      {
+        "page": 586,
+        "label": "How Gunn classified an anal fistula",
+        "text": "He uses separate terms for a tract with an external opening only, one with an internal opening only, or one with both. The anatomical description is distinct from his obsolete interventions.",
+        "topic": "gunn-fistula-opening-types-gunn-1863"
+      },
+      {
+        "page": 589,
+        "label": "A nasal polyp could grow inward, not just outward",
+        "text": "Gunn records that a growth extending toward the throat could interfere with swallowing and associates polyps with changes in smell, breathing and occasionally hearing.",
+        "topic": "gunn-polypus-obstruction-gunn-1863"
+      },
+      {
+        "page": 591,
+        "label": "Two different routes of nerve pain",
+        "text": "The book relates facial attacks to nerve branches above and below the eye and in the jaw, distinguishing them from pain along the large nerve behind the hip and thigh.",
+        "topic": "gunn-tic-douloureux-sciatica-gunn-1863"
+      },
+      {
+        "page": 600,
+        "label": "Nerves described as telegraph wires",
+        "text": "Gunn uses contemporary telegraphy to explain how commands and sensations travel between the brain and body, and discusses what injury might interrupt.",
+        "topic": "gunn-nervous-telegraph-gunn-1863"
+      }
+    ]
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-603-631",
+    "title": "Nervous disease, paralysis, seizures, fainting and bleeding",
+    "first": 603,
+    "last": 631,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 603,
+        "text": "Criticizes chronic tobacco and stimulant use, explaining dependence and nervous effects in nineteenth-century terms."
+      },
+      {
+        "page": 604,
+        "text": "Uses the author’s examples of tea and coffee to discuss pulse and links their use to his moral view of health."
+      },
+      {
+        "page": 605,
+        "text": "Continues circulation estimates and relates prolonged mental work and inactivity to digestion and the pneumogastric nerve."
+      },
+      {
+        "page": 606,
+        "text": "Develops a historical account of emotion and digestion and returns to the unsupported theory of maternal impressions."
+      },
+      {
+        "page": 607,
+        "text": "Elaborates heredity and maternal influence claims; then describes broad historical overlap between mental and physical symptoms."
+      },
+      {
+        "page": 608,
+        "text": "Distinguishes nervous complaints as primary or accompanying other illness, and describes some abrupt changes in mood and behavior."
+      },
+      {
+        "page": 609,
+        "text": "Continues variations in historical descriptions and points to muscles being activated by nerves from the brain or spinal cord."
+      },
+      {
+        "page": 610,
+        "text": "Starts the author’s nervous-disease regimen and connects dietary recommendations with differing historical body types and strength."
+      },
+      {
+        "page": 611,
+        "text": "Criticizes stimulating hot drinks and compares the author’s dietary and bathing advice; modern treatment recommendations are not inferred."
+      },
+      {
+        "page": 612,
+        "text": "Continues cold bathing and varied activity as period responses and stresses scenery and conversation in recovery."
+      },
+      {
+        "page": 613,
+        "text": "Concludes regimen then defines apoplexy by sudden collapse, loss of sensation and movement, and persisting heart action."
+      },
+      {
+        "page": 614,
+        "text": "Notes apoplexy could occur outside the physical type the author thought susceptible; obsolete emergency measures omitted."
+      },
+      {
+        "page": 615,
+        "text": "Ends apoplexy and opens palsy as loss of movement or sensation, noting tingling associated with return of function in the historical observations."
+      },
+      {
+        "page": 616,
+        "text": "Considers a tumor pressing on the spinal cord or displaced bone as a cause of paralysis, alongside obsolete theories of nervous fluid."
+      },
+      {
+        "page": 617,
+        "text": "Continues paralysis, explains some proprietary botanical terms, and opens chorea as a problem that often develops gradually."
+      },
+      {
+        "page": 618,
+        "text": "Describes involuntary movement as well as altered swallowing, breath and speech in severe chorea."
+      },
+      {
+        "page": 619,
+        "text": "Continues historical management of chorea, not reproducing emetics, compounds or other procedural details."
+      },
+      {
+        "page": 620,
+        "text": "Defines epilepsy by recurring convulsions and temporary loss of awareness and lists warning experiences preceding a fit."
+      },
+      {
+        "page": 621,
+        "text": "Describes fatigue and loss of memory after seizures and emphasizes trying to prevent injury rather than forcing medicine during a fit."
+      },
+      {
+        "page": 622,
+        "text": "Continues the period’s epilepsy drugs, separating the historical formulations from observed signs."
+      },
+      {
+        "page": 623,
+        "text": "Introduces catalepsy as a state of altered awareness and an apparently fixed posture, distinct from his preceding convulsive account."
+      },
+      {
+        "page": 624,
+        "text": "Describes how some patients recalled nothing and others reported head pain or weariness afterward; includes obsolete treatments not reproduced here."
+      },
+      {
+        "page": 625,
+        "text": "Lists suffocation sensations, rumbling and occasional decreased awareness under the old category of hysteria and separates perceived fit symptoms from later soreness."
+      },
+      {
+        "page": 626,
+        "text": "Continues the author’s historical hysteria regimen and distinguishes reported physical signs from cultural and medical assumptions."
+      },
+      {
+        "page": 627,
+        "text": "Defines vertigo and names it as a symptom possibly accompanying other disorders, then opens fainting as distinct from dizziness."
+      },
+      {
+        "page": 628,
+        "text": "Discusses recurrent unexplained fainting as possibly related to serious underlying illness and opens bleeding from the lungs."
+      },
+      {
+        "page": 629,
+        "text": "Continues triggers attributed to pulmonary bleeding and distinguishes amounts in milder and severe cases."
+      },
+      {
+        "page": 630,
+        "text": "Separates vomiting blood from bleeding from the lungs and introduces nosebleed, including when it comes from one or both nostrils."
+      },
+      {
+        "page": 631,
+        "text": "Continues nosebleed triggers, then introduces the urinary organs and distinguishes obstruction affecting the kidney, ureter or bladder."
+      }
+    ],
+    "threads": [
+      {
+        "page": 613,
+        "label": "Apoplexy and palsy in Gunn’s terminology",
+        "text": "Gunn describes apoplexy as sudden loss of consciousness and movement, while his palsy account concerns impaired movement or sensation and can involve pressure at the cord or a nerve. The labels do not map one-to-one to modern diagnoses.",
+        "topic": "gunn-apoplexy-palsy-gunn-1863"
+      },
+      {
+        "page": 617,
+        "label": "Chorea was more than limb motion",
+        "text": "The book describes an often gradual buildup with involuntary movement, and notes that severe cases could also affect swallowing, breath and speech.",
+        "topic": "gunn-chorea-swallowing-gunn-1863"
+      },
+      {
+        "page": 620,
+        "label": "Warning experiences and memory after a fit",
+        "text": "Gunn records flashing lights, ringing and altered attention before some seizures, and tiredness and absent recollection afterward. He distinguishes these observations from his obsolete drugs.",
+        "topic": "gunn-epilepsy-aura-memory-gunn-1863"
+      },
+      {
+        "page": 628,
+        "label": "Blood from the lungs, stomach or nose",
+        "text": "The book describes these in separate accounts, distinguishing coughing or lung-associated cases from vomiting blood and from bleeding visible at the nose.",
+        "topic": "gunn-bleeding-source-gunn-1863"
+      }
+    ]
+  },
+  {
     "id": "gunn-1863-d661",
     "title": "Gunn: Nervous, respiratory and eruptive disorders",
     "book": "gunn-1863",
@@ -13080,6 +15357,440 @@
       {
         "page": 684,
         "text": "Links milk sickness in western and southern districts to milk and foods made from affected cows. Compares vegetation and mineral-vapor theories, favors the latter only as opinion, and describes severe vomiting and obstinate constipation."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d685",
+    "title": "Gunn: occupational illness, urinary disorders and communicable disease",
+    "book": "gunn-1863",
+    "first": 685,
+    "last": 704,
+    "method": "Full source transcriptions read in digital-leaf order and summarized as historical observations.",
+    "pages": [
+      {
+        "page": 685,
+        "text": "Closes milk sickness with period purgative and sweating methods; introduces bilious colic as severe pain near the navel, bitter taste, vomiting and constipation."
+      },
+      {
+        "page": 686,
+        "text": "Separates painters’ colic from ordinary bilious colic, associating the more severe spasms and constipation with occupational handling of lead compounds."
+      },
+      {
+        "page": 687,
+        "text": "Concludes historical lead-colic management and opens urinary retention, distinguishing bladder-neck inflammation, prostate problems, stones and urethral stricture as proposed explanations."
+      },
+      {
+        "page": 688,
+        "text": "Continues urinary retention and specifically mentions calling an experienced practitioner for catheter use in suspected obstruction; contrasts retention with involuntary urine loss, especially during sleep."
+      },
+      {
+        "page": 689,
+        "text": "Concludes Gunn’s theory of nighttime incontinence and introduces urinary ‘gravel,’ distinguishing stones by location and describing painful movement through the ureters."
+      },
+      {
+        "page": 690,
+        "text": "Describes darker urine, sediment, nausea, pain and an intermittently stopped stream in his account of urinary stones; notes that Gunn had no direct knowledge of a plant called gravel root."
+      },
+      {
+        "page": 691,
+        "text": "Describes diabetes through abundant sugary urine, thirst, frequent nighttime urination, increased appetite and weight loss; acknowledges that the cause was poorly understood."
+      },
+      {
+        "page": 692,
+        "text": "Describes diabetes-associated weakness, wasting and swelling in his account, then sets out outdated restorative preparations and restrictive diet."
+      },
+      {
+        "page": 693,
+        "text": "Associates scurvy in sailors with long dependence on salted provisions and exclusion of vegetables, and describes gum bleeding, loosened teeth and skin discoloration in a wider humoral framework."
+      },
+      {
+        "page": 694,
+        "text": "Closes symptom-specific scurvy practices, then describes rickets in children as insufficient earthy deposit in growing bones, with bowed limbs and changes to spine, chest and head."
+      },
+      {
+        "page": 695,
+        "text": "Concludes rickets under historical ‘scrofulous’ treatment and opens lockjaw, distinguishing generalized muscle contractions from its striking involvement of the jaw."
+      },
+      {
+        "page": 696,
+        "text": "Associates lockjaw with puncture wounds, especially nail wounds, and describes neck stiffness, swallowing difficulty and eventual jaw closure. The proposed wound practices are historical and hazardous."
+      },
+      {
+        "page": 697,
+        "text": "Concludes historical lockjaw measures and opens smallpox, distinguishing separate pustules from confluent lesions and discussing vaccination after exposure in period practice."
+      },
+      {
+        "page": 698,
+        "text": "Follows historical smallpox from early chills and back pain to spreading rash, pustule formation and scabbing. Distinguishes recognized exposure from the nonspecific early fever."
+      },
+      {
+        "page": 699,
+        "text": "Describes a period aim of encouraging the rash without excessive perspiration and links the account to directions in the household medicine table."
+      },
+      {
+        "page": 700,
+        "text": "Gunn favors Macrotys (black cohosh, or battle root) for established smallpox rash and discusses fever, pitting, swelling and pulmonary complications in period practice."
+      },
+      {
+        "page": 701,
+        "text": "Distinguishes varioloid as vaccine-modified smallpox, then opens mercurial disease caused in his account by calomel and blue pill, with painful mouth, excess saliva and constitutional effects."
+      },
+      {
+        "page": 702,
+        "text": "Continues mercury-related symptoms and period interventions; begins ‘nursing sore mouth,’ describing whitish sores in mothers and a similar appearance to infant thrush."
+      },
+      {
+        "page": 703,
+        "text": "Concludes historical nursing-sore-mouth theory and defines goitre or bronchocele as thyroid enlargement, giving alternate names ‘big-neck’ and ‘Derbyshire-neck.’"
+      },
+      {
+        "page": 704,
+        "text": "Continues the historical discussion of iodine compounds in goitre, then opens tetter or salt rheum with itchy, fluid-filled eruptions often on the hands or face."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d705",
+    "title": "Gunn: Poisoning, wounds, and chronic ulcers",
+    "book": "gunn-1863",
+    "first": 705,
+    "last": 720,
+    "method": "Full source transcriptions read in digital-leaf order and summarized as historical observations.",
+    "pages": [
+      {
+        "page": 705,
+        "text": "Lists dry, pustulous, miliary and corroding variants of tetter; then identifies wild ivy as poison Rhus or poison vine and remarks on differences in sensitivity."
+      },
+      {
+        "page": 706,
+        "text": "Describes wild-ivy swelling and blistering, often affecting the face and hands, and opens the account of venomous bites with nausea and swelling."
+      },
+      {
+        "page": 707,
+        "text": "Describes spreading swelling and bleeding after bites and records the author’s dangerous nineteenth-century theories about stopping venom from circulating."
+      },
+      {
+        "page": 708,
+        "text": "Finishes the period snakebite measures, then defines hydrophobia in connection with bites from rabid animals and begins the historical preventive measures."
+      },
+      {
+        "page": 709,
+        "text": "Records period ash-bark and skullcap remedies and the erroneous theory of telltale pustules beneath the tongue after a suspect animal bite."
+      },
+      {
+        "page": 710,
+        "text": "Recounts a neighborhood superstition about a supposed worm in a dog’s tongue, acknowledges contemporary skeptics and begins purported treatment after reported symptoms."
+      },
+      {
+        "page": 711,
+        "text": "Attributes an ammonia remedy to Professor King in Cincinnati and explicitly says he has no personal experience with the celebrated Mad Stone."
+      },
+      {
+        "page": 712,
+        "text": "Classifies wounds according to how they happened: cut, puncture, tear, bruise, gunshot or poisoned wound. Distinguishes arterial bleeding from lesser bleeding."
+      },
+      {
+        "page": 713,
+        "text": "Contrasts spurting bright blood with a darker steady flow; defines healing by first intention as closure without suppuration and compares historical dressings."
+      },
+      {
+        "page": 714,
+        "text": "Distinguishes puncture and tear behavior from that of clean cuts, and credits former military surgeon Dr. Gourrier for a period chemical treatment."
+      },
+      {
+        "page": 715,
+        "text": "Calls arnica a homeopathic remedy in the setting of bruises, discusses gunshot wounds and defines concussion after head trauma by stupor, insensibility and possible vomiting."
+      },
+      {
+        "page": 716,
+        "text": "Defines synovial fluid as joint water and compound fracture as both a broken bone and breached surrounding tissue. Discusses “proud flesh” as an overgrowth in a sore."
+      },
+      {
+        "page": 717,
+        "text": "Lists five historical ulcer classes and describes the tender, easily bleeding “irritable” form with ragged, overhanging edges."
+      },
+      {
+        "page": 718,
+        "text": "Contrasts the older “indolent” ulcer with the irritable variety by rounded everted edges, pale granulation and thicker discharge, especially around the legs and ankles."
+      },
+      {
+        "page": 719,
+        "text": "Links “varicose ulcer” to visibly swollen veins and tenderness around the ankle and lower leg, and says it can share features of the irritable or indolent types."
+      },
+      {
+        "page": 720,
+        "text": "Continues the historical association between leg ulcers and vein engorgement. Records the use of a roller bandage and refers readers to the book’s all-healing salve entry."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d721",
+    "title": "Gunn: venereal disease terminology and mercury controversies",
+    "book": "gunn-1863",
+    "first": 721,
+    "last": 736,
+    "method": "Full source transcriptions read in digital-leaf order and summarized as historical observations.",
+    "pages": [
+      {
+        "page": 721,
+        "text": "Introduces syphilis under the period labels “pox” and “secret diseases”; organizes it as primary/local and secondary/constitutional, intermingled with moral condemnation."
+      },
+      {
+        "page": 722,
+        "text": "Recognizes transmission during pregnancy, describes the characteristic hard-based chancre and its historical variants, and criticizes mercury for worsening serious ulcers."
+      },
+      {
+        "page": 723,
+        "text": "Defines bubo as an enlarged groin gland that need not accompany primary symptoms, and describes when throat sores or skin eruption appeared in his observations."
+      },
+      {
+        "page": 724,
+        "text": "Follows the period description of throat and nasal lesions, voice changes, cutaneous findings and bone involvement; concludes in explicitly moral and biblical language."
+      },
+      {
+        "page": 725,
+        "text": "Quotes Proverbs 5, then argues that some constitutional illness resulted from mercury and criticizes advertised remedies presented as entirely vegetable."
+      },
+      {
+        "page": 726,
+        "text": "Describes severe salivation and other consequences of overuse of mercury, and notes the split between doctors who regarded mercury as essential and those who rejected it."
+      },
+      {
+        "page": 727,
+        "text": "Continues the anatomical locations of chancres and presents historical chemical applications and medicines; distinguishes preparations containing mercury from alternatives."
+      },
+      {
+        "page": 728,
+        "text": "Describes progression of the groin bubo and identifies coppery taste, sore gums and increased saliva as early manifestations of mercury effects in the course of his approach."
+      },
+      {
+        "page": 729,
+        "text": "Records period intervention for a suppurating swelling and shifts to constitutional illness, where syphilitic throat disease could be confused by appearance with ordinary sore throat."
+      },
+      {
+        "page": 730,
+        "text": "Describes whitish tonsillar patches, copper-colored skin lesions and painful bony nodes as features in the historical account of advanced syphilis."
+      },
+      {
+        "page": 731,
+        "text": "Calls deliberate mercury salivation injurious and presents a range of historical plant materials under the category of alteratives."
+      },
+      {
+        "page": 732,
+        "text": "Discusses botanic drugstore preparations, including compound syrup of stillingia and sarsaparilla; retains an option for mercury in his historical approach."
+      },
+      {
+        "page": 733,
+        "text": "Concludes discussion of historical management of bone swellings and opens gonorrhea with burning, discharge, urinary urgency and period terminology for complications."
+      },
+      {
+        "page": 734,
+        "text": "Distinguishes gonorrhea from syphilis and discusses variable presentation including less noticeable symptoms in women and an interrupted urinary stream in chronic stricture."
+      },
+      {
+        "page": 735,
+        "text": "Records period medicinal preparations including cubebs and copaiva after noting inflammation could extend around the groin or testicles."
+      },
+      {
+        "page": 736,
+        "text": "Separates his period approach to chronic gonorrhea from the early-stage approach and identifies a proprietary-style “great French remedy.”"
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d737",
+    "title": "Gunn: household observations and opening Medical Flora",
+    "book": "gunn-1863",
+    "first": 737,
+    "last": 752,
+    "method": "Full source transcriptions read in digital-leaf order and summarized as historical observations.",
+    "pages": [
+      {
+        "page": 737,
+        "text": "Defines “gleet” as lingering discharge after inflammation and records inexpensive copaiva capsules; reports Dr. Warren’s rhythm-and-speech observation and several suggested mechanisms for it."
+      },
+      {
+        "page": 738,
+        "text": "Argues against tight corsets and chest constriction, linking dress and sitting posture to breathing and digestion in the period’s framework. Opens daily foot care and footwear fit."
+      },
+      {
+        "page": 739,
+        "text": "Continues footwear with room for the toes and suggestions for wet boots, and records outdated practices for freezing injury. Closes with short entries on boils and costiveness."
+      },
+      {
+        "page": 740,
+        "text": "Opens Medical Flora with the author’s religious framing of botanical practice, his critique of mineral medicines and frequent dosing, and his reliance on nature."
+      },
+      {
+        "page": 741,
+        "text": "Opens the aloes monograph, describing Cape, Barbados and Socotrine designations, reporting that Cape material was commonly sold under the Socotrine name, and identifying the drug as hardened leaf juice."
+      },
+      {
+        "page": 742,
+        "text": "Continues historical aloes use as a cathartic and its place in patent remedies. Names the Persian source of asafoetida and describes its distinct onion-like smell."
+      },
+      {
+        "page": 743,
+        "text": "Closes asafoetida, separates agrimony’s name “cocklebur” from the common plant of that name, and records anise seed as an aromatic used in digestive complaints and as a flavoring."
+      },
+      {
+        "page": 744,
+        "text": "Records Jamaica as a principal allspice source and associates the name with cinnamon, nutmeg and cloves. Covers garden angelica for flatulence and begins ornamental amaranth."
+      },
+      {
+        "page": 745,
+        "text": "Describes red amaranth and its period astringent uses, then distinguishes monkshood or aconite as a narcotic poison that appeared in historical fever practice."
+      },
+      {
+        "page": 746,
+        "text": "Describes arnica flowers and their historical association with bruises, then identifies arrowroot as West Indian starch used in convalescent foods and after weaning."
+      },
+      {
+        "page": 747,
+        "text": "Describes wax myrtle or bayberry, regional variation, household uses for its wax and historical uses of its root bark in ulcers and bowel complaints."
+      },
+      {
+        "page": 748,
+        "text": "Identifies bayberry in Thomsonian composition powders, profiles the wetland snakehead or balmony as a bitter and opens flowering borage."
+      },
+      {
+        "page": 749,
+        "text": "Records borage’s reputation as a cooling beverage and former uses for nervous or febrile disorders; begins burdock with purple flowers and clothing-catching burs."
+      },
+      {
+        "page": 750,
+        "text": "Continues burdock roots, seeds and chronic-use traditions, then identifies the white flowers, dark root and overlapping common names of black cohosh."
+      },
+      {
+        "page": 751,
+        "text": "Identifies macrotin as the historical black cohosh preparation and contrasts blue cohosh by berry, root and the role attributed to it in nineteenth-century obstetric practice."
+      },
+      {
+        "page": 752,
+        "text": "Concludes blue cohosh with caulophyllin, then identifies boneset by opposite leaves joined across the stalk and records its period association with fever and ague."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d753",
+    "title": "Gunn: Medical Flora, B entries and illustration captions",
+    "book": "gunn-1863",
+    "first": 753,
+    "last": 767,
+    "method": "Read complete body transcriptions through 760 and inspected the digitized OCR for the succeeding illustration captions. Digital 762, 764, 766 and 768 have no extracted text and are not marked as read.",
+    "pages": [
+      {
+        "page": 753,
+        "text": "Finishes boneset as a historical ingredient in ague pills, then begins blackberry, citing Professor Chapman and describing root and fruit in nineteenth-century bowel practice."
+      },
+      {
+        "page": 754,
+        "text": "Distinguishes blackberry root syrup from a ripe-berry cordial, then opens black alder or winterberry, a marsh shrub with red berries; gives bark uses in period practice."
+      },
+      {
+        "page": 755,
+        "text": "Profiles black root or Culver’s physic by whorled leaves and white spikes. Describes the historical Eclectic concentrate leptandrin and comparisons with blue mass for liver complaints."
+      },
+      {
+        "page": 756,
+        "text": "Closes leptandrin, then distinguishes bitter root (Apocynum androsaemifolium) by reddish stems, milky sap and slender paired pods, and introduces apocynin."
+      },
+      {
+        "page": 757,
+        "text": "Finishes apocynin and describes American bittersweet as a woody, climbing vine with orange capsules exposing red fruit. Separates it from poisonous woody nightshade with purple flowers."
+      },
+      {
+        "page": 758,
+        "text": "Continues bittersweet use in period practice, then records butternut or white walnut as a Revolutionary War-era substitute purgative, and opens wetland bugleweed."
+      },
+      {
+        "page": 759,
+        "text": "Closes bugleweed and profiles blue flag (Iris versicolor), including the Eclectic preparation iridin; begins leafless beechdrops growing beneath beeches."
+      },
+      {
+        "page": 760,
+        "text": "Finishes beechdrops and its misleading historical name cancer root, then covers fragrant garden balm and benne or sesame leaves used for mucilage."
+      },
+      {
+        "page": 761,
+        "text": "Illustration caption identifies bloodroot as Sanguinaria canadensis and points to printed page 764."
+      },
+      {
+        "page": 763,
+        "text": "Illustration caption identifies poison hemlock (Conium maculatum) and points to printed page 782."
+      },
+      {
+        "page": 765,
+        "text": "Illustration caption identifies American columba (Frasera caroliniensis)."
+      },
+      {
+        "page": 767,
+        "text": "Illustration caption identifies Jerusalem oak or wormseed and points to printed page 812."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1863-d769",
+    "title": "Gunn: botanical plates and druggist’s preparations",
+    "book": "gunn-1863",
+    "first": 769,
+    "last": 784,
+    "method": "Read full body transcriptions 777–784 and separately record extracted plate captions. Leaves 770,772,774,776 have no extracted text and are not marked read.",
+    "pages": [
+      {
+        "page": 769,
+        "text": "Caption identifies yellow dock (Rumex crispus)."
+      },
+      {
+        "page": 771,
+        "text": "Caption identifies plantain (Plantago major) and points to printed page 837."
+      },
+      {
+        "page": 773,
+        "text": "Caption names water plantain with the historical printed name Plantago cordata and points to printed page 873; this is a label transcription, not an identification endorsement."
+      },
+      {
+        "page": 775,
+        "text": "Caption identifies milkweed (Asclepias syriaca) and points to printed page 828."
+      },
+      {
+        "page": 777,
+        "text": "Closes benne, mentions Louisville florist Mr. Wilson, and introduces South African buchu use including “Buchu Brandy.” Opens black pepper with cultivation and imports."
+      },
+      {
+        "page": 778,
+        "text": "Cites Dr. Jordan’s historical pepper remedy, describes blessed thistle as a bitter tonic, and opens barberry with yellow bark and tart berries."
+      },
+      {
+        "page": 779,
+        "text": "Continues historic barberry uses, distinguishes Sanicula marilandica under the overlapping name blacksnakeroot, and opens bloodroot or red puccoon."
+      },
+      {
+        "page": 780,
+        "text": "Explains bloodroot’s name through the orange-red juice and records period respiratory, liver and external uses; notes that larger amounts depressed the pulse and provoked vomiting."
+      },
+      {
+        "page": 781,
+        "text": "Identifies the concentrate sanguinarin; opens deadly nightshade as narcotic poison with dilated pupils, dry mouth, confusion and delirium."
+      },
+      {
+        "page": 782,
+        "text": "Closes belladonna, describes fragrant buds sold as Balm of Gilead and distinguishes the pale balsam of fir resin physically from the bud preparation."
+      },
+      {
+        "page": 783,
+        "text": "Compares thick dark balsam of Peru with fragrant balsam of Tolu and explains why Tolu was used to make historical cough mixtures more agreeable."
+      },
+      {
+        "page": 784,
+        "text": "Names multiple Copaifera sources and Brazilian trade, distinguishes copaiba’s historical use in urinary and mucous disorders, and opens Burgundy pitch from Norway spruce."
       }
     ],
     "threads": []
@@ -13435,6 +16146,1089 @@
         "topic": "gunn1863-apparent-death",
         "label": "Historical Categories of Apparent Death",
         "text": "Gunn groups several historical emergency scenarios under apparent death. The chapter records nineteenth-century attempts to revive apparently lifeless patients; its procedures are not reproduced as instructions."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-970-996",
+    "title": "Additional conditions and foreign bodies",
+    "book": "gunn-1863",
+    "first": 970,
+    "last": 996,
+    "method": "Digital body OCR and figure captions; absence of OCR is not an image verification. Historical hazardous practice not repeated.",
+    "pages": [
+      {
+        "page": 970,
+        "text": "Opens additional diseases with sprains and distinguishes the author's use of hives from chickenpox."
+      },
+      {
+        "page": 971,
+        "text": "Continues the discussion of childhood eruptions and introduces herpes zoster."
+      },
+      {
+        "page": 972,
+        "text": "Continues shingles and discusses what the book calls dropsy of the brain, mainly in children."
+      },
+      {
+        "page": 973,
+        "text": "Continues historical treatment, then introduces diphtheria and a coating unlike those in other sore throats."
+      },
+      {
+        "page": 974,
+        "text": "Describes the diphtheritic pellicle and its historical course; old management is not reproduced."
+      },
+      {
+        "page": 975,
+        "text": "Introduces headache as usually a symptom and considers possible sites and processes involved."
+      },
+      {
+        "page": 976,
+        "text": "Discusses a category called plethoric headache, based on historical theories about excess blood at the head."
+      },
+      {
+        "page": 977,
+        "text": "Continues plethoric headache and describes a persistent, less sharp nervous or ‘stupid’ headache."
+      },
+      {
+        "page": 978,
+        "text": "Continues nervous headache and distinguishes inflammatory or rheumatic headache in the author's scheme."
+      },
+      {
+        "page": 979,
+        "text": "Describes chronic headache and its persistence or changing location."
+      },
+      {
+        "page": 980,
+        "text": "Continues chronic headache, then opens sick headache and the author's stomach-related hypothesis."
+      },
+      {
+        "page": 981,
+        "text": "Continues sick headache, including reports of repeated episodes and periods of disability."
+      },
+      {
+        "page": 982,
+        "text": "Distinguishes headache Gunn attributes to constipation and introduces ague in the face or megrims."
+      },
+      {
+        "page": 983,
+        "text": "Describes recurring facial pain, tearing and light sensitivity and introduces nervous weakness."
+      },
+      {
+        "page": 984,
+        "text": "Continues nervous weakness under a broad nineteenth-century term that includes emotional and physical features."
+      },
+      {
+        "page": 985,
+        "text": "Introduces atrophy or marasmus as progressive wasting and discusses several proposed contributors."
+      },
+      {
+        "page": 986,
+        "text": "Continues wasting and introduces obesity as a contrasting historical category."
+      },
+      {
+        "page": 987,
+        "text": "Discusses obesity, physical inconvenience and period assumptions about diet and activity."
+      },
+      {
+        "page": 988,
+        "text": "Closes obesity, then introduces infantile remittent fever and its proposed association with teething."
+      },
+      {
+        "page": 989,
+        "text": "Continues historical infant fever and teething management without reproducing dangerous procedures."
+      },
+      {
+        "page": 990,
+        "text": "Closes the prior account and introduces delirium tremens, beginning with restlessness and nervous irritation."
+      },
+      {
+        "page": 991,
+        "text": "Notes that severe delirium may follow sudden interruption of habitual alcohol use and presents obsolete therapies."
+      },
+      {
+        "page": 992,
+        "text": "Continues historical delirium care and opens a moralized section on masturbation and purported disease."
+      },
+      {
+        "page": 993,
+        "text": "Continues Gunn's nineteenth-century moralized account, not evidence of the asserted medical harms."
+      },
+      {
+        "page": 994,
+        "text": "Describes ganglion under the name weeping sinew, then introduces bunions and callus."
+      },
+      {
+        "page": 995,
+        "text": "Continues callus and describes foreign objects in the ear, eye and throat as distinct problems."
+      },
+      {
+        "page": 996,
+        "text": "Continues foreign bodies in the throat and turns to the nose; obsolete removal instructions are not restated."
+      }
+    ],
+    "threads": [
+      {
+        "page": 973,
+        "topic": "gunn1863-diphtheria-pellicle",
+        "label": "Diphtheria and the Throat Pellicle",
+        "text": "Gunn distinguishes a throat illness by its characteristic coating and describes how he thought the membrane changed. The source’s treatment claims and comparisons belong to nineteenth-century medicine."
+      },
+      {
+        "page": 975,
+        "topic": "gunn1863-headache-classification",
+        "label": "Gunn’s Headache Categories and Descriptions",
+        "text": "The appendix treats headache as usually a symptom and distinguishes continuing, intermittent and illness-associated patterns. It describes recurrent facial pain, watering eyes and light sensitivity under the name ague in the face or megrims; the period categories do not map neatly onto modern diagnoses."
+      },
+      {
+        "page": 990,
+        "topic": "gunn1863-delirium-tremens",
+        "label": "Delirium Tremens and Interruption of Habitual Drinking",
+        "text": "Gunn describes severe restlessness and delirium and recognizes that an attack can follow abrupt interruption of habitual heavy drinking. The period medications are not repeated as treatment."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-997-1010",
+    "title": "Historical formulary, poison listings, and appendix divider",
+    "book": "gunn-1863",
+    "first": 997,
+    "last": 1010,
+    "method": "Digital body OCR and figure captions; absence of OCR is not an image verification. Historical hazardous practice not repeated.",
+    "pages": [
+      {
+        "page": 997,
+        "text": "Introduces apothecary measurements and the old practice of scaling medicines by age."
+      },
+      {
+        "page": 998,
+        "text": "Contains a historical child-dose table and offers period commentary on differences between preparations."
+      },
+      {
+        "page": 999,
+        "text": "Begins the historical adult drug catalogue with names, attributed properties and dosage columns."
+      },
+      {
+        "page": 1000,
+        "text": "Continues the adult catalogue through early B and C entries including balsams, burdock and castor oil."
+      },
+      {
+        "page": 1001,
+        "text": "Continues through C and D entries, including Dover’s powder and dandelion."
+      },
+      {
+        "page": 1002,
+        "text": "Continues the formulary through fruits, guaiacum and other historical entries."
+      },
+      {
+        "page": 1003,
+        "text": "Continues the catalogue through lead, lime water, linseed and liquorice among other entries."
+      },
+      {
+        "page": 1004,
+        "text": "Continues oils, peppermint, pennyroyal, paregoric and other entries."
+      },
+      {
+        "page": 1005,
+        "text": "Lists historical syrups, including poppy, buckthorn and ginger, and related preparations."
+      },
+      {
+        "page": 1006,
+        "text": "Concludes the catalogue with valerian and vinegar and includes a historical weight reference."
+      },
+      {
+        "page": 1007,
+        "text": "Opens the period poison-antidote listing; these obsolete practices are not emergency guidance."
+      },
+      {
+        "page": 1008,
+        "text": "Concludes the historic poison section with supposed general remedies not reproduced as instructions."
+      },
+      {
+        "page": 1009,
+        "text": "Divider leaf announces the appendix on anatomy, physiology and the laws of health."
+      },
+      {
+        "page": 1010,
+        "text": "No OCR was extracted immediately after the anatomy divider."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn1863-1011-1029",
+    "title": "Anatomy appendix: skeleton and muscles",
+    "book": "gunn-1863",
+    "first": 1011,
+    "last": 1029,
+    "method": "Digital body OCR and figure captions; absence of OCR is not an image verification. Historical hazardous practice not repeated.",
+    "pages": [
+      {
+        "page": 1011,
+        "text": "Preliminary remarks distinguish anatomy as structure from physiology as function."
+      },
+      {
+        "page": 1012,
+        "text": "Argues for anatomy and health education alongside other learning."
+      },
+      {
+        "page": 1013,
+        "text": "Continues the educational rationale and announces observations on hygiene."
+      },
+      {
+        "page": 1014,
+        "text": "Introduces the body's divisions and opens the structure of bones."
+      },
+      {
+        "page": 1015,
+        "text": "Distinguishes mineral and organic constituents of bones and describes friction between surfaces at joints."
+      },
+      {
+        "page": 1016,
+        "text": "Lists skull and other bones and introduces the regions of the spine."
+      },
+      {
+        "page": 1017,
+        "text": "Figure 1 caption identifies the front view of the human skeleton."
+      },
+      {
+        "page": 1018,
+        "text": "Figure 2 caption identifies the back view of the human skeleton."
+      },
+      {
+        "page": 1019,
+        "text": "Continues the spine and names appendicular bones including the patella."
+      },
+      {
+        "page": 1020,
+        "text": "Continues the knee and other bones and opens cartilage and its joint functions."
+      },
+      {
+        "page": 1021,
+        "text": "Describes cushions between vertebrae and turns to membranes and their surfaces."
+      },
+      {
+        "page": 1022,
+        "text": "Continues membranes and introduces muscles and their bundles of fibers."
+      },
+      {
+        "page": 1023,
+        "text": "Explains connective tissue between muscular bundles and groups muscles by body area."
+      },
+      {
+        "page": 1024,
+        "text": "Continues the groups and discusses coordinated movement and the rapid work of muscles for speech."
+      },
+      {
+        "page": 1025,
+        "text": "Continues contraction and relaxation and introduces numbered muscle plates."
+      },
+      {
+        "page": 1026,
+        "text": "Names principal muscles in the numbered front-view figure and gives their actions."
+      },
+      {
+        "page": 1027,
+        "text": "The caption identifies the front view of the muscles."
+      },
+      {
+        "page": 1028,
+        "text": "Figure 4 caption identifies the back view of the muscles."
+      },
+      {
+        "page": 1029,
+        "text": "Continues the named-muscled table and discusses posture and habitual exercise."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1016,
+        "topic": "gunn1863-skeletal-views",
+        "label": "Front and Back Views of the Human Skeleton",
+        "text": "The anatomy appendix places two labeled views of the skeleton between its bone list and its accounts of the vertebrae and knee."
+      },
+      {
+        "page": 1025,
+        "topic": "gunn1863-muscle-views",
+        "label": "Front and Back Views of the Muscles",
+        "text": "The numbered plates show anterior and posterior muscles, paired with a table of names and actions for movements including finger extension."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1030-1052",
+    "title": "Anatomy appendix: heart, lungs, digestion, and nerves",
+    "book": "gunn-1863",
+    "first": 1030,
+    "last": 1052,
+    "method": "Digital body OCR and figure captions; absence of OCR is not an image verification. Historical hazardous practice not repeated.",
+    "pages": [
+      {
+        "page": 1030,
+        "text": "Continues muscular movement and introduces the heart and the connections of its auricles."
+      },
+      {
+        "page": 1031,
+        "text": "Figure 5 labels the heart’s atria and ventricles, and the text describes their positions and functions."
+      },
+      {
+        "page": 1032,
+        "text": "Continues heart chambers and valves and begins the anatomical description of arteries."
+      },
+      {
+        "page": 1033,
+        "text": "Describes arterial layers and introduces the aorta and its branching."
+      },
+      {
+        "page": 1034,
+        "text": "Follows the arch and branches of the aorta and opens the capillaries."
+      },
+      {
+        "page": 1035,
+        "text": "Continues the capillary network and gives labeled venous structures in a figure."
+      },
+      {
+        "page": 1036,
+        "text": "Describes converging veins and turns to chest anatomy and respiratory structures."
+      },
+      {
+        "page": 1037,
+        "text": "Describes the shape of lungs and the branching of the air passages."
+      },
+      {
+        "page": 1038,
+        "text": "Continues air cells and describes the beginning of chest expansion during breathing."
+      },
+      {
+        "page": 1039,
+        "text": "Continues breathing mechanics and opens the position of the stomach."
+      },
+      {
+        "page": 1040,
+        "text": "Describes the stomach and the general arrangement of small and large intestines."
+      },
+      {
+        "page": 1041,
+        "text": "Continues intestinal lengths and labels a figure that includes parts of the colon."
+      },
+      {
+        "page": 1042,
+        "text": "Continues the abdominal figure and introduces major intestinal subdivisions."
+      },
+      {
+        "page": 1043,
+        "text": "Describes the colon and begins salivary glands and chewing."
+      },
+      {
+        "page": 1044,
+        "text": "Continues salivary glands and describes the bile-storage relationship of gallbladder and liver."
+      },
+      {
+        "page": 1045,
+        "text": "Follows the author's description of liver and bile and turns to the spleen."
+      },
+      {
+        "page": 1046,
+        "text": "Describes the pancreas and introduces absorption."
+      },
+      {
+        "page": 1047,
+        "text": "Continues absorption and introduces brain anatomy and its membranes."
+      },
+      {
+        "page": 1048,
+        "text": "Describes the falx and other internal structures and introduces the medulla oblongata."
+      },
+      {
+        "page": 1049,
+        "text": "Continues the medulla, spinal structures and nerves, mentioning nerve centers."
+      },
+      {
+        "page": 1050,
+        "text": "Discusses ganglia and links between brain, spinal cord and nerves for movement."
+      },
+      {
+        "page": 1051,
+        "text": "Distinguishes voluntary and involuntary nerve functions in the author’s classification."
+      },
+      {
+        "page": 1052,
+        "text": "Traces nerves toward tissues and discusses connections with internal organs."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1030,
+        "topic": "gunn1863-heart-chambers",
+        "label": "Four Chambers and Blood Vessels in the Heart Figure",
+        "text": "Figure 5 labels the right and left auricles and ventricles. The surrounding text follows veins toward the heart and arteries away from it and introduces capillaries."
+      },
+      {
+        "page": 1036,
+        "topic": "gunn1863-airways-physiology",
+        "label": "Bronchial Branching and the Mechanics of Breathing",
+        "text": "Gunn follows the branching airways to air cells and explains changes in the chest associated with downward movement of the diaphragm."
+      },
+      {
+        "page": 1040,
+        "topic": "gunn1863-abdominal-organs",
+        "label": "Abdominal Organs and Intestines in the Illustrated Appendix",
+        "text": "The abdominal figure and adjacent descriptions identify small and large bowel and relate the salivary glands, liver, gallbladder and pancreas to alimentary anatomy."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1053-1078",
+    "title": "Physiology: nutrition, circulation, digestion and respiration",
+    "book": "gunn-1863",
+    "first": 1053,
+    "last": 1078,
+    "method": "Exact digital OCR leaves; historic health theories distinguished from current practice.",
+    "pages": [
+      {
+        "page": 1053,
+        "text": "Opens physiology with the turnover of bodily materials and the need for supply to match waste."
+      },
+      {
+        "page": 1054,
+        "text": "Continues the author’s explanation of replacement and how needs differ with growth."
+      },
+      {
+        "page": 1055,
+        "text": "Defines nutrition as renewal of the body’s materials and introduces the blood."
+      },
+      {
+        "page": 1056,
+        "text": "Describes circulating blood and introduces the historical discovery of its circulation."
+      },
+      {
+        "page": 1057,
+        "text": "Credits William Harvey and follows circulation to the lungs."
+      },
+      {
+        "page": 1058,
+        "text": "Continues the description of color change in the lungs and introduces the supply of tissues."
+      },
+      {
+        "page": 1059,
+        "text": "Discusses capillaries and the return of blood through progressively larger vessels."
+      },
+      {
+        "page": 1060,
+        "text": "Concludes the circuit at the right atrium and transitions to digestion."
+      },
+      {
+        "page": 1061,
+        "text": "Opens digestion with chewing, saliva and the author’s views on drinking at meals."
+      },
+      {
+        "page": 1062,
+        "text": "Follows passage into the stomach and explains the pylorus as a gatekeeper."
+      },
+      {
+        "page": 1063,
+        "text": "Describes separation of what the period called chyle from digested food."
+      },
+      {
+        "page": 1064,
+        "text": "Continues intestinal uptake and introduces time required for digestion."
+      },
+      {
+        "page": 1065,
+        "text": "Discusses the author’s view of drinks and soups consumed with meals."
+      },
+      {
+        "page": 1066,
+        "text": "Considers how food, drinking and growth influence appetite and quantity."
+      },
+      {
+        "page": 1067,
+        "text": "Distinguishes energy needs according to activity and discusses effects of excessive quantity."
+      },
+      {
+        "page": 1068,
+        "text": "Continues quantity and timing of meals and lists complaints the author associates with late eating."
+      },
+      {
+        "page": 1069,
+        "text": "Discusses meal regularity and the author’s explanation of indigestion after poor habits."
+      },
+      {
+        "page": 1070,
+        "text": "Continues the author's theory of habits learned in childhood and emphasizes chewing."
+      },
+      {
+        "page": 1071,
+        "text": "Continues chewing and opens the physiology of respiration."
+      },
+      {
+        "page": 1072,
+        "text": "Introduces the importance of breathing and compares fresh and repeatedly breathed air."
+      },
+      {
+        "page": 1073,
+        "text": "Discusses crowded rooms and explains inspiration and expiration."
+      },
+      {
+        "page": 1074,
+        "text": "Continues breathing mechanics and discusses the author's explanation of changes in air and blood."
+      },
+      {
+        "page": 1075,
+        "text": "Makes a case for ventilation, especially in sleeping rooms, and gives a historical oxygen estimate."
+      },
+      {
+        "page": 1076,
+        "text": "Introduces competing explanations of animal heat."
+      },
+      {
+        "page": 1077,
+        "text": "Continues the period comparison of biological heat with oxidation."
+      },
+      {
+        "page": 1078,
+        "text": "Considers temperature and the competing claims for oxygen and nervous influence."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1056,
+        "topic": "gunn1863-harvey-circulation",
+        "label": "The Blood Circuit and William Harvey",
+        "text": "Gunn credits Harvey and traces blood through the lungs, body and returning veins. The color observation and circuit are separable from some outdated chemical language used to explain the change."
+      },
+      {
+        "page": 1061,
+        "topic": "gunn1863-historic-digestion",
+        "label": "Chewing, the Pylorus and Chyle",
+        "text": "The physiology section connects chewing and salivation to digestion, calls the pylorus a gatekeeper, and explains intestinal uptake using the period's word chyle."
+      },
+      {
+        "page": 1071,
+        "topic": "gunn1863-vital-heat",
+        "label": "Breathing, Ventilation and Animal Heat",
+        "text": "Gunn describes inhalation and exhalation and argues for room ventilation before comparing nineteenth-century explanations of heat production, including oxidation and possible nervous influence."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1079-1094",
+    "title": "Absorption, skin, bathing and nursing divider",
+    "book": "gunn-1863",
+    "first": 1079,
+    "last": 1094,
+    "method": "Exact digital OCR leaves; historic health theories distinguished from current practice.",
+    "pages": [
+      {
+        "page": 1079,
+        "text": "Opens absorption and gives examples from digestion and historical concerns about exposure."
+      },
+      {
+        "page": 1080,
+        "text": "Continues examples of exposure through wounds and other routes."
+      },
+      {
+        "page": 1081,
+        "text": "Discusses how potentially harmful material may enter through respiration and the surface of the body."
+      },
+      {
+        "page": 1082,
+        "text": "Describes the true skin as supplied with vessels and nerves, and distinguishes visible from invisible perspiration."
+      },
+      {
+        "page": 1083,
+        "text": "Continues the distinction and describes effects attributed to perspiration."
+      },
+      {
+        "page": 1084,
+        "text": "Discusses inhaled substances and turns to skin secretions and protection."
+      },
+      {
+        "page": 1085,
+        "text": "Continues skin protection and the author’s views on the importance of perspiration."
+      },
+      {
+        "page": 1086,
+        "text": "Discusses sebaceous material and historical observations of skin changes during illness."
+      },
+      {
+        "page": 1087,
+        "text": "Distinguishes fever-related sweating from the author's idea of healthy perspiration."
+      },
+      {
+        "page": 1088,
+        "text": "Opens bathing for health after discussing interruptions in sweating."
+      },
+      {
+        "page": 1089,
+        "text": "Introduces sponge bathing and compares its convenience with shower bathing."
+      },
+      {
+        "page": 1090,
+        "text": "Continues the historical shower apparatus and compares forms of bathing."
+      },
+      {
+        "page": 1091,
+        "text": "Discusses wetting only part of the body versus wider immersion in the period account."
+      },
+      {
+        "page": 1092,
+        "text": "Closes the bathing section and refers readers to hydropathy for fuller historical discussion."
+      },
+      {
+        "page": 1093,
+        "text": "Divider for Nursing the Sick and the Management of the Sick Room."
+      },
+      {
+        "page": 1094,
+        "text": "No OCR was extracted after the nursing divider."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1081,
+        "topic": "gunn1863-perspiration-skin",
+        "label": "Visible and Invisible Perspiration",
+        "text": "The book distinguishes perspiration that evaporates without being noticed from perspiration that accumulates visibly and also discusses sebaceous material and the skin’s role as a barrier."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1095-1118",
+    "title": "Nursing: air, temperature, sanitation and rest",
+    "book": "gunn-1863",
+    "first": 1095,
+    "last": 1118,
+    "method": "Exact digital OCR leaves; historic health theories distinguished from current practice.",
+    "pages": [
+      {
+        "page": 1095,
+        "text": "Opens the nursing section by arguing that good nursing is more than sitting with a patient."
+      },
+      {
+        "page": 1096,
+        "text": "Distinguishes routine tasks from judgment and attentive observation."
+      },
+      {
+        "page": 1097,
+        "text": "Introduces pure air and ventilation in the sickroom."
+      },
+      {
+        "page": 1098,
+        "text": "Continues ventilation and explains the writer's view of fireplace draft."
+      },
+      {
+        "page": 1099,
+        "text": "Discusses patient position, room temperature and avoiding discomfort from drafts."
+      },
+      {
+        "page": 1100,
+        "text": "Continues the care environment and contrasts changes of warmth with ventilation needs."
+      },
+      {
+        "page": 1101,
+        "text": "Discusses fluctuations in comfort through the day and opens fumigation."
+      },
+      {
+        "page": 1102,
+        "text": "Criticizes the assumption that strong-smelling smoke purifies a room."
+      },
+      {
+        "page": 1103,
+        "text": "Connects nursing ventilation with the earlier explanation of circulation and breathing."
+      },
+      {
+        "page": 1104,
+        "text": "Continues the room-management argument and discusses constraints on arrangements in housing."
+      },
+      {
+        "page": 1105,
+        "text": "Contrasts urban and rural control over building arrangement and introduces household ventilation examples."
+      },
+      {
+        "page": 1106,
+        "text": "Discusses free air circulation and introduces the importance of light."
+      },
+      {
+        "page": 1107,
+        "text": "Continues sickroom light and opens drainage."
+      },
+      {
+        "page": 1108,
+        "text": "Continues damp-cellar and drainage concerns and turns to sanitary cleanliness."
+      },
+      {
+        "page": 1109,
+        "text": "Distinguishes house and personal cleanliness and opens concerns about interruptions."
+      },
+      {
+        "page": 1110,
+        "text": "Illustrates disruptive entries to the room, including a visitor startled into interrupting sleep."
+      },
+      {
+        "page": 1111,
+        "text": "Discusses how a nurse can prepare other people to help without disturbing the patient."
+      },
+      {
+        "page": 1112,
+        "text": "Distinguishes avoidable irregular noise from familiar sounds."
+      },
+      {
+        "page": 1113,
+        "text": "Discusses whispered conversation and its tendency to unsettle the patient."
+      },
+      {
+        "page": 1114,
+        "text": "Protects sleep from sudden noise and begins punctuality and decision-making."
+      },
+      {
+        "page": 1115,
+        "text": "Continues punctuality and criticizes extended conversations when visitors are leaving."
+      },
+      {
+        "page": 1116,
+        "text": "Discusses conversation within the patient's view and ways to make company less tiring."
+      },
+      {
+        "page": 1117,
+        "text": "Discusses a change in position or something pleasant to look at as sources of comfort."
+      },
+      {
+        "page": 1118,
+        "text": "Discusses scented flowers and introduces suitable changes in activity or occupation."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1097,
+        "topic": "gunn1863-nursing-ventilation",
+        "label": "Sickroom Air, Warmth, Light and Sanitation",
+        "text": "The nursing chapters discuss a balance between ventilation and comfort, question whether smoke or strong smells purify air, and connect dampness, light and cleanliness with room management."
+      },
+      {
+        "page": 1110,
+        "topic": "gunn1863-nursing-quiet-rest",
+        "label": "Quiet, Rest and Visitors in the Sickroom",
+        "text": "Gunn distinguishes ordinary familiar sounds from abrupt noises, criticizes whispering around a patient and visitors who prolong farewells, and asks caregivers to protect rest and keep promises about returning."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1119-1142",
+    "title": "Nursing: food and bedding, followed by household entries",
+    "book": "gunn-1863",
+    "first": 1119,
+    "last": 1142,
+    "method": "Exact digital OCR leaves; historic health theories distinguished from current practice.",
+    "pages": [
+      {
+        "page": 1119,
+        "text": "Discusses light activities for patients who want them and turns to food."
+      },
+      {
+        "page": 1120,
+        "text": "Begins food and appetite and criticizes feeding people as though they were well."
+      },
+      {
+        "page": 1121,
+        "text": "Continues criticism of coercive feeding and recognizes that appetite varies."
+      },
+      {
+        "page": 1122,
+        "text": "Illustrates how tolerance can change between one meal and the next."
+      },
+      {
+        "page": 1123,
+        "text": "Continues timing, amount and historic lighter foods for patients with limited appetite."
+      },
+      {
+        "page": 1124,
+        "text": "Discusses what the sight and smell of food can do to appetite."
+      },
+      {
+        "page": 1125,
+        "text": "Distinguishes how general condition and type of illness influenced the author's feeding choices."
+      },
+      {
+        "page": 1126,
+        "text": "Continues foods for the sick and discusses milk as a versatile ingredient."
+      },
+      {
+        "page": 1127,
+        "text": "Discusses cultural habits around tea and other drinks."
+      },
+      {
+        "page": 1128,
+        "text": "Continues refreshments and comments on accommodating preferences."
+      },
+      {
+        "page": 1129,
+        "text": "Continues broth advice and introduces cleanliness and airing of bedding."
+      },
+      {
+        "page": 1130,
+        "text": "Discusses exchanging and airing linen rather than concealing old bedding."
+      },
+      {
+        "page": 1131,
+        "text": "Discusses single beds and arrangements to help reposition or move a patient."
+      },
+      {
+        "page": 1132,
+        "text": "Continues bed placement, temperature and comfortable light coverings."
+      },
+      {
+        "page": 1133,
+        "text": "Discourages piling pillows too high and discusses cleanliness."
+      },
+      {
+        "page": 1134,
+        "text": "Continues the author's last comments on nursing and opens preparations for the sickroom."
+      },
+      {
+        "page": 1135,
+        "text": "Continues panada and introduces cornmeal gruel."
+      },
+      {
+        "page": 1136,
+        "text": "Lists oatmeal gruel and related soft or drinkable historical foods."
+      },
+      {
+        "page": 1137,
+        "text": "Continues starch and jelly preparations and their place in the sickroom."
+      },
+      {
+        "page": 1138,
+        "text": "Lists mulled wine and additional cookery entries, including a dish cooked with or without a crust."
+      },
+      {
+        "page": 1139,
+        "text": "Opens miscellaneous household recipes with perspiration odor and pest-related topics."
+      },
+      {
+        "page": 1140,
+        "text": "Continues household pest and waterproofing preparations; older chemical practices are not reproduced."
+      },
+      {
+        "page": 1141,
+        "text": "Continues practical household mixtures and storage."
+      },
+      {
+        "page": 1142,
+        "text": "No OCR was extracted immediately before the glossary."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1119,
+        "topic": "gunn1863-nursing-appetite",
+        "label": "Appetite and Individual Preferences in Historical Nursing",
+        "text": "Gunn criticizes forcing patients to eat and notes that appetite and tolerance may vary from the previous day. His practical observations are distinguishable from outdated feeding rules elsewhere in the chapter."
+      },
+      {
+        "page": 1129,
+        "topic": "gunn1863-nursing-bedding",
+        "label": "Clean Linens, Bedding and Patient Comfort",
+        "text": "The nursing chapter discusses airing linen, making fully fresh bedding available, positioning the bed and avoiding excessive pressure from coverings or piled pillows."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-1143-1150",
+    "title": "Glossary of medical and botanical terms",
+    "book": "gunn-1863",
+    "first": 1143,
+    "last": 1150,
+    "method": "Exact digital OCR leaves; historic health theories distinguished from current practice.",
+    "pages": [
+      {
+        "page": 1143,
+        "text": "Opens the glossary from abdomen to anasarca."
+      },
+      {
+        "page": 1144,
+        "text": "Continues the glossary through anomalous vessel and joint terms to botanical form, including campanulate."
+      },
+      {
+        "page": 1145,
+        "text": "Continues from capillary and capsule to terms for skin and the removal of carbon."
+      },
+      {
+        "page": 1146,
+        "text": "Continues from decoction through digestive and other physiologic terms to exotic."
+      },
+      {
+        "page": 1147,
+        "text": "Covers expectoration, urinary or intestinal terms and the historical nightmare term incubus."
+      },
+      {
+        "page": 1148,
+        "text": "Continues from indigenous and indurated through infection to paroxysm."
+      },
+      {
+        "page": 1149,
+        "text": "Covers pathology, pectoral and additional medical terms through spasm."
+      },
+      {
+        "page": 1150,
+        "text": "Closes the glossary with such entries as spleen, stimulant and vulnerary."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn1863-1151-1177",
+    "title": "Original General Index",
+    "book": "gunn-1863",
+    "first": 1151,
+    "last": 1177,
+    "method": "Original OCR index noted as a locator, not reviewed body evidence; no-text closing positions are not called blank.",
+    "pages": [
+      {
+        "page": 1151,
+        "text": "General index opens at A with abdominal conditions, organs and a range of botanical and formula entries."
+      },
+      {
+        "page": 1152,
+        "text": "Continues A entries through amaranth, ambition and related headings and begins balsam references."
+      },
+      {
+        "page": 1153,
+        "text": "Continues B with balsams, botanical names and compounding references."
+      },
+      {
+        "page": 1154,
+        "text": "Continues B and C entries and gives early references to the body’s waste and supply."
+      },
+      {
+        "page": 1155,
+        "text": "Continues C through cardamom and carrot to respiratory complaints and diarrhea cross-references."
+      },
+      {
+        "page": 1156,
+        "text": "Continues C with chronic diseases and entries for several Cornus names."
+      },
+      {
+        "page": 1157,
+        "text": "Continues C entries including corseting and Corydalis, then enters D."
+      },
+      {
+        "page": 1158,
+        "text": "Lists D entries including dentition and moves into treatment, dress and early E references."
+      },
+      {
+        "page": 1159,
+        "text": "Continues E entries including elder and moves into varieties of fever."
+      },
+      {
+        "page": 1160,
+        "text": "Continues F through fever categories and entries including fungus and full bath."
+      },
+      {
+        "page": 1161,
+        "text": "Continues F and G, with sickroom fumigation, gallbladder and wounds among the locator entries."
+      },
+      {
+        "page": 1162,
+        "text": "Begins H entries including hair, hydragogue and hydrocephalus."
+      },
+      {
+        "page": 1163,
+        "text": "Continues H through hydrophobia and related historical remedies into entries beginning with I."
+      },
+      {
+        "page": 1164,
+        "text": "Continues I and lists terms from invalids and inverted nail through L entries."
+      },
+      {
+        "page": 1165,
+        "text": "Continues L and moves into M, including locators for collecting and preparing medicines."
+      },
+      {
+        "page": 1166,
+        "text": "Continues medicine tables, names and references into N."
+      },
+      {
+        "page": 1167,
+        "text": "Continues N with nerve locators and moves into O topics including early rising and health."
+      },
+      {
+        "page": 1168,
+        "text": "Continues O topics including sleep, then P botanical and other headings."
+      },
+      {
+        "page": 1169,
+        "text": "Continues P from pipsissewa and pills to preventive headings."
+      },
+      {
+        "page": 1170,
+        "text": "Continues preventive cross-references and moves into R topics."
+      },
+      {
+        "page": 1171,
+        "text": "Lists R headings through rheumatism and moves to S."
+      },
+      {
+        "page": 1172,
+        "text": "Continues S including Seneca snakeroot and senna, then spleen and kidneys."
+      },
+      {
+        "page": 1173,
+        "text": "Continues S, including sponge bath and spotted fever, through the start of T."
+      },
+      {
+        "page": 1174,
+        "text": "Continues T from tannic acid and tansy to child-disease treatment locators."
+      },
+      {
+        "page": 1175,
+        "text": "Continues T and later locators, including delirium tremens, trefoil and pregnancy-related cross-references."
+      },
+      {
+        "page": 1176,
+        "text": "Reaches W entries including botanical common names, wakefulness and womb disorders."
+      },
+      {
+        "page": 1177,
+        "text": "Concludes index with women, youth and a Z botanical entry."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn1863-1178-1182",
+    "title": "Publisher notices and closing leaves",
+    "book": "gunn-1863",
+    "first": 1178,
+    "last": 1182,
+    "method": "Original OCR index noted as a locator, not reviewed body evidence; no-text closing positions are not called blank.",
+    "pages": [
+      {
+        "page": 1178,
+        "text": "Publisher end notice reproduces newspaper and physician endorsements of this book as family reading and health reference. Historical promotional language is not an independent safety assessment."
+      },
+      {
+        "page": 1179,
+        "text": "No OCR was extracted after the final notices; leaf type unverified."
+      },
+      {
+        "page": 1180,
+        "text": "No OCR was extracted at this closing position; leaf type unverified."
+      },
+      {
+        "page": 1181,
+        "text": "Stray marks only, with no legible continuous book text."
+      },
+      {
+        "page": 1182,
+        "text": "No OCR was extracted at the final digital position; leaf type unverified."
+      }
+    ],
+    "threads": [
+      {
+        "page": 1178,
+        "topic": "gunn1863-family-book-notices",
+        "label": "How Gunn’s Home Book Reached Families",
+        "text": "The final Notices page reproduces promotional testimonials from newspapers and physicians, emphasizing ordinary language and household access. This is contemporary reception and marketing, not independent confirmation of safety or efficacy."
       }
     ]
   },
