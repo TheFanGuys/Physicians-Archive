@@ -160,6 +160,204 @@
     ]
   },
   {
+    "id": "king-1858-food-teeth",
+    "book": "king-1858",
+    "title": "King on meals, teeth, cookery, and animal foods",
+    "first": 29,
+    "last": 55,
+    "method": "Digital pages 29–55 (printed pages 23–49), reviewed in sequence from the body text. The range follows Chapters II and III between their opening and closing leaves.",
+    "pages": [
+      {
+        "page": 29,
+        "text": "King gives an autobiographical diet anecdote and a separate story about a man who reacted to custard. His point is that general diet rules did not account for all individual differences."
+      },
+      {
+        "page": 30,
+        "text": "Distinguishes appetite induced by habit or stimulants from what King calls natural hunger. He qualifies his argument about foregoing food by discussing prolonged lack of appetite and then turns to labor, age, climate and food quantity."
+      },
+      {
+        "page": 31,
+        "text": "King moves from estimating amounts to describing the feeling he thinks should mark a moderate meal. He compares breakfast, dinner and supper for people with different hours and workloads."
+      },
+      {
+        "page": 32,
+        "text": "Continues supper and lunches, distinguishing extra physical work from eating by habit. He associates excess food with fullness, lassitude and drowsiness and begins his comparison of animal and vegetable foods."
+      },
+      {
+        "page": 33,
+        "text": "Compares meat and vegetable foods, adults and children, and different climates. He proposes period explanations involving oxygen, carbon, and body heat, alongside advice to note individual tolerance."
+      },
+      {
+        "page": 34,
+        "text": "King continues on animal foods, seasons, and what he believed predisposed people to illness. He turns to condiments and criticizes hurried eating at hotels and on steamboats."
+      },
+      {
+        "page": 35,
+        "text": "Continues the scene of rushed public meals and describes King’s preferred quiet, social meal. He attributes digestive effects to exercise, drink temperature, and excitement as well as eating speed."
+      },
+      {
+        "page": 36,
+        "text": "King connects chewing with breaking food up and mixing it with saliva. He discusses teeth and dentures and disagrees with the texture of foods served at some water-cure institutions."
+      },
+      {
+        "page": 37,
+        "text": "Closes the chewing discussion with King’s observations on indigestion, then sets out his three proposed explanations for dental decay and his account of food collecting between teeth."
+      },
+      {
+        "page": 38,
+        "text": "King describes waxed thread, brushing, and removal of stubborn tartar by a dentist. He connects deposits with gum changes and begins listing period tooth preparations."
+      },
+      {
+        "page": 39,
+        "text": "Records period tooth washes and King’s concern that charcoal powders could irritate gums. He distinguishes temporary efforts to relieve toothache from having a dentist attend to it."
+      },
+      {
+        "page": 40,
+        "text": "Finishes the treatment list and records King’s historical view on wisdom teeth. Begins cookery with texture, preservation, and boiling."
+      },
+      {
+        "page": 41,
+        "text": "Compares boiling and simmering, hard and soft water, and the effect of heat on meat and vegetables. The page also discusses roasting and broiling and contrasts them with boiling."
+      },
+      {
+        "page": 42,
+        "text": "Closes the cooking chapter by comparing baking, stewing, and frying. Chapter III then opens with animal foods: meats, poultry, fish, eggs, milk and butter."
+      },
+      {
+        "page": 43,
+        "text": "King distinguishes fresh beef from dried, salted, and smoked forms, discusses texture and fat, and describes a strained beef tea for the sickroom."
+      },
+      {
+        "page": 44,
+        "text": "Compares mutton and venison, includes a mutton tea with optional barley, and begins a polemic about pork that combines observations of diseased animals with larger theories."
+      },
+      {
+        "page": 45,
+        "text": "Figure 1 shows a magnified organism from what King calls measly pork. He then compares fresh pork, bacon, ham and sausages in his terms of digestibility."
+      },
+      {
+        "page": 46,
+        "text": "King quotes the Journal of Organic and Medical Chemistry on lard and pork. The excerpt mixes chemical vocabulary with arguments about scrofula and broader health effects."
+      },
+      {
+        "page": 47,
+        "text": "Concludes the quoted polemic and turns to veal, calves’ feet jelly, lamb, salted meats, game and poultry, separating plain preparations from heavily dressed ones."
+      },
+      {
+        "page": 48,
+        "text": "After discussing lean chicken soup, King compares fish and describes reactions some people experienced after fish, crabs and lobsters, including nettle-rash after the latter."
+      },
+      {
+        "page": 49,
+        "text": "Compares turtle, mussels, oysters and clams, then separates soup from broth and the white from the yolk of an egg in his cookery discussion."
+      },
+      {
+        "page": 50,
+        "text": "Figure 2 gives a microscope view labelled good milk. King discusses city milk supplies and then quotes a report on concentrating milk into a solid commercial product."
+      },
+      {
+        "page": 51,
+        "text": "Completes the solidified-milk report with tablets and potential uses at sea. King then discusses suspected adulteration and illustrates another milk sample."
+      },
+      {
+        "page": 52,
+        "text": "Continues alleged adulteration and period laboratory tests before arguing for accountability. Ends with cream, skim milk, and ice cream as a period sickroom food."
+      },
+      {
+        "page": 53,
+        "text": "Finishes the ice-cream discussion, then covers cheese, suspected adulteration, and the difference between milk and buttermilk after churning."
+      },
+      {
+        "page": 54,
+        "text": "Defines butter and compares milk from different animals. King discusses rancidity and selling old or diluted butter as fresh and calls for inspectors of staple foods."
+      },
+      {
+        "page": 55,
+        "text": "Finishes the fats discussion by noting exceptions to generalizations about digestion. Chapter IV begins on the same leaf with cereal grains and gluten."
+      }
+    ],
+    "threads": [
+      {
+        "page": 29,
+        "label": "Why King distrusted a one-size-fits-all diet",
+        "text": "King distinguishes appetite felt as hunger from appetite he believed was prompted by stimulants or fixed mealtimes. His explanations of what happened in the stomach are distinct from his observation that the same dish could affect different people differently.",
+        "topic": "appetite-king"
+      },
+      {
+        "page": 31,
+        "label": "What breakfast, dinner and supper meant in this guide",
+        "text": "King describes how he varied his suggested meals with physical work, age, and climate. He uses breakfast, dinner and supper in their nineteenth-century sense and distinguishes people who dined early from those who worked late or did heavier labor.",
+        "topic": "meals-king"
+      },
+      {
+        "page": 36,
+        "label": "Chewing and rushed public meals",
+        "text": "King connects chewing with breaking up food and mixing it with saliva. He contrasts his preferred leisurely meal with hurried steamship or hotel meals and ascribes more illness to haste than his observations establish.",
+        "topic": "mastication-king"
+      },
+      {
+        "page": 37,
+        "label": "What King thought caused tooth decay",
+        "text": "King distinguishes dental decay from the debris and tartar readers could see around the teeth. His chapter argues for cleaning between teeth and having a dentist examine persistent problems.",
+        "topic": "dental-decay-king"
+      },
+      {
+        "page": 38,
+        "label": "Waxed thread and tartar",
+        "text": "King describes a hard deposit on the teeth, then discusses gum recession, exposure of the tooth neck, spongy gums and foul breath. He separates removal of persistent tartar from ordinary cleaning.",
+        "topic": "dental-tartar-king"
+      },
+      {
+        "page": 40,
+        "label": "Six ways of cooking the same food",
+        "text": "King compares the same food prepared by boiling, roasting, broiling, baking, stewing and frying. His commentary on cookery relies on nineteenth-century views of digestibility rather than measured nutritional outcomes.",
+        "topic": "cooking-methods-king"
+      },
+      {
+        "page": 43,
+        "label": "Meat tea as a sickroom food",
+        "text": "Beef tea and mutton tea are strained meat preparations, not leaves steeped like ordinary tea. King writes about them as sickroom foods; mutton tea can include barley in his description.",
+        "topic": "meat-teas-king"
+      },
+      {
+        "page": 45,
+        "label": "An illustrated observation and a wider theory",
+        "text": "A plate shows a magnified organism with hooklets, illustrating what the book calls measly pork. King discusses this observation alongside much broader and unproven theories about pork and disease.",
+        "topic": "measly-pork-king"
+      },
+      {
+        "page": 48,
+        "label": "A pattern after eating shellfish",
+        "text": "King records that crab or lobster could be followed by nettle-rash, throat discomfort, digestive symptoms or vomiting in some people, even though others ate them without difficulty.",
+        "topic": "shellfish-reactions-king"
+      },
+      {
+        "page": 49,
+        "label": "Broth, soup and eggs",
+        "text": "King distinguishes strained broth from soups containing vegetables or grain and compares the white and yolk in his discussion of eggs and cookery. These notes record the place of ordinary food in nineteenth-century convalescence.",
+        "topic": "broth-eggs-king"
+      },
+      {
+        "page": 50,
+        "label": "Milk made into tablets",
+        "text": "King reproduces an American Medical Monthly account of a commercial milk product concentrated and pressed into tablets. Its reported selling points included transport by sea and substitution for fresh milk in cooking.",
+        "topic": "solidified-milk-king"
+      },
+      {
+        "page": 51,
+        "label": "What King suspected was in city milk",
+        "text": "King distinguishes suspected adulteration with water, starch or chalk from his concerns about milk from unhealthy cattle. He describes contemporary color tests and compares microscope illustrations; the results he describes are not a present-day inspection protocol.",
+        "topic": "milk-adulteration-king"
+      },
+      {
+        "page": 54,
+        "label": "Butter and the case for inspectors",
+        "text": "King describes churning and discusses degraded butter sold as fresh or extended with lard. He argues that towns should appoint inspectors for basic foods, not leave buyers to determine quality on their own.",
+        "topic": "butter-inspection-king"
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",

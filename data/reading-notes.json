@@ -277,8 +277,24 @@
         "book": "king-1858",
         "page": 33,
         "label": "Quality of food"
+      },
+      {
+        "book": "king-1858",
+        "page": 40,
+        "label": "King compares cooking methods"
+      },
+      {
+        "book": "king-1858",
+        "page": 50,
+        "label": "Preserved milk and transport"
       }
-    ]
+    ],
+    "reference": {
+      "related": [
+        "cooking-methods-king",
+        "solidified-milk-king"
+      ]
+    }
   },
   {
     "id": "microscope-and-illustrations",
@@ -654,6 +670,16 @@
         "book": "king-1858",
         "page": 410,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 36,
+        "label": "Earlier discussion of chewing and digestion"
+      },
+      {
+        "book": "king-1858",
+        "page": 29,
+        "label": "Earlier discussion of appetite and food tolerance"
       }
     ],
     "reference": {
@@ -672,7 +698,9 @@
       "related": [
         "stomach",
         "digestive-system",
-        "constipation"
+        "constipation",
+        "mastication-king",
+        "appetite-king"
       ]
     },
     "conditionGroup": "Digestion",
@@ -12634,6 +12662,471 @@
         "Schönbein",
         "ozone paper",
         "epidemic air"
+      ]
+    }
+  },
+  {
+    "id": "appetite-king",
+    "title": "Natural and “artificial” appetite",
+    "category": "nutrition",
+    "summary": "King distinguishes appetite felt as hunger from appetite he believed was prompted by stimulants or fixed mealtimes. His explanations of what happened in the stomach are distinct from his observation that the same dish could affect different people differently.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 29,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 30,
+        "label": "Stimulants and quantity of food"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes appetite felt as hunger from appetite he believed was prompted by stimulants or fixed mealtimes. His explanations of what happened in the stomach are distinct from his observation that the same dish could affect different people differently.",
+      "aliases": [
+        "hunger",
+        "artificial appetite",
+        "meal habits"
+      ]
+    }
+  },
+  {
+    "id": "meals-king",
+    "title": "Meals and portions in King’s 1858 guide",
+    "category": "nutrition",
+    "summary": "King describes how he varied his suggested meals with physical work, age, and climate. He uses breakfast, dinner and supper in their nineteenth-century sense and distinguishes people who dined early from those who worked late or did heavier labor.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 31,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 30,
+        "label": "How he judged quantity"
+      },
+      {
+        "book": "king-1858",
+        "page": 32,
+        "label": "Supper, lunch and fullness"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes how he varied his suggested meals with physical work, age, and climate. He uses breakfast, dinner and supper in their nineteenth-century sense and distinguishes people who dined early from those who worked late or did heavier labor.",
+      "aliases": [
+        "breakfast",
+        "dinner",
+        "supper",
+        "luncheon",
+        "meal timing"
+      ]
+    }
+  },
+  {
+    "id": "mastication-king",
+    "title": "Mastication, saliva, and hurried meals",
+    "category": "nutrition",
+    "summary": "King connects chewing with breaking up food and mixing it with saliva. He contrasts his preferred leisurely meal with hurried steamship or hotel meals and ascribes more illness to haste than his observations establish.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 36,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 34,
+        "label": "Public dining and haste"
+      },
+      {
+        "book": "king-1858",
+        "page": 35,
+        "label": "The social meal"
+      },
+      {
+        "book": "king-1858",
+        "page": 37,
+        "label": "Chewing and weak digestion"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King connects chewing with breaking up food and mixing it with saliva. He contrasts his preferred leisurely meal with hurried steamship or hotel meals and ascribes more illness to haste than his observations establish.",
+      "aliases": [
+        "mastication",
+        "chewing",
+        "saliva",
+        "hurried eating"
+      ]
+    }
+  },
+  {
+    "id": "dental-decay-king",
+    "title": "Tooth decay in King’s domestic guide",
+    "category": "conditions",
+    "summary": "King distinguishes dental decay from the debris and tartar readers could see around the teeth. His chapter argues for cleaning between teeth and having a dentist examine persistent problems.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 37,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 38,
+        "label": "Waxed silk, toothbrushing and dental inspection"
+      },
+      {
+        "book": "king-1858",
+        "page": 39,
+        "label": "Temporary relief and dentist referral"
+      },
+      {
+        "book": "king-1858",
+        "page": 40,
+        "label": "Wisdom teeth"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes dental decay from the debris and tartar readers could see around the teeth. His chapter argues for cleaning between teeth and having a dentist examine persistent problems.",
+      "aliases": [
+        "caries",
+        "dental caries",
+        "toothache",
+        "tooth decay",
+        "dental hygiene"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 37,
+        "causePage": 37,
+        "causeLabel": "King’s proposed causes",
+        "cause": "King lists neglect of teeth and gums, mercury medicines of his day, and a supposed constitutional predisposition. He also attributes decay to acids from retained food.",
+        "treatmentPage": 38,
+        "observed": "The text discusses decayed teeth, retained debris, and foul breath, with a separate description of gum changes around tartar on the next page.",
+        "approach": "King describes waxed silk or linen thread and brushing; he distinguishes temporary toothache measures from a dentist’s care on page 39."
+      }
+    ]
+  },
+  {
+    "id": "dental-tartar-king",
+    "title": "Tartar and the gums",
+    "category": "conditions",
+    "summary": "King describes a hard deposit on the teeth, then discusses gum recession, exposure of the tooth neck, spongy gums and foul breath. He separates removal of persistent tartar from ordinary cleaning.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 38,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes a hard deposit on the teeth, then discusses gum recession, exposure of the tooth neck, spongy gums and foul breath. He separates removal of persistent tartar from ordinary cleaning.",
+      "aliases": [
+        "tartar",
+        "dental calculus",
+        "spongy gums",
+        "receding gums"
+      ]
+    },
+    "conditionGroup": "Eyes, ears and mouth",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 38,
+        "causePage": 38,
+        "causeLabel": "Author’s explanation",
+        "cause": "King describes tartar as a deposit from fluids in the mouth, mainly phosphate of lime in his description. He associates buildup with inadequate cleaning.",
+        "treatmentPage": 38,
+        "observed": "King describes tartar alongside retracted or spongy gums, an exposed tooth neck and foul breath.",
+        "approach": "He refers readers to a dentist when the deposit could not be removed with brushing."
+      }
+    ]
+  },
+  {
+    "id": "cooking-methods-king",
+    "title": "Cooking methods in King’s diet chapter",
+    "category": "nutrition",
+    "summary": "King compares the same food prepared by boiling, roasting, broiling, baking, stewing and frying. His commentary on cookery relies on nineteenth-century views of digestibility rather than measured nutritional outcomes.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 40,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 41,
+        "label": "Boiling, roasting and broiling"
+      },
+      {
+        "book": "king-1858",
+        "page": 42,
+        "label": "Baking, stewing and frying"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares the same food prepared by boiling, roasting, broiling, baking, stewing and frying. His commentary on cookery relies on nineteenth-century views of digestibility rather than measured nutritional outcomes.",
+      "aliases": [
+        "boiling",
+        "roasting",
+        "broiling",
+        "baking",
+        "stewing",
+        "frying",
+        "empyreuma"
+      ]
+    }
+  },
+  {
+    "id": "meat-teas-king",
+    "title": "Beef tea and mutton tea",
+    "category": "nutrition",
+    "summary": "Beef tea and mutton tea are strained meat preparations, not leaves steeped like ordinary tea. King writes about them as sickroom foods; mutton tea can include barley in his description.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 43,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 44,
+        "label": "Mutton tea and barley"
+      },
+      {
+        "book": "king-1858",
+        "page": 47,
+        "label": "Veal and calves’ feet jelly"
+      },
+      {
+        "book": "king-1858",
+        "page": 49,
+        "label": "Soup versus broth"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Beef tea and mutton tea are strained meat preparations, not leaves steeped like ordinary tea. King writes about them as sickroom foods; mutton tea can include barley in his description.",
+      "aliases": [
+        "beef tea",
+        "mutton tea",
+        "meat tea",
+        "convalescent food"
+      ]
+    }
+  },
+  {
+    "id": "measly-pork-king",
+    "title": "“Measly pork” in King’s food chapter",
+    "category": "nutrition",
+    "summary": "A plate shows a magnified organism with hooklets, illustrating what the book calls measly pork. King discusses this observation alongside much broader and unproven theories about pork and disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 45,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 44,
+        "label": "King’s discussion of pork"
+      },
+      {
+        "book": "king-1858",
+        "page": 46,
+        "label": "The journal passage cited by King"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "A plate shows a magnified organism with hooklets, illustrating what the book calls measly pork. King discusses this observation alongside much broader and unproven theories about pork and disease.",
+      "aliases": [
+        "measly pork",
+        "measles in pork",
+        "hooklets",
+        "bacon",
+        "ham",
+        "sausage"
+      ]
+    }
+  },
+  {
+    "id": "shellfish-reactions-king",
+    "title": "Nettle-rash and other reactions after shellfish",
+    "category": "conditions",
+    "summary": "King records that crab or lobster could be followed by nettle-rash, throat discomfort, digestive symptoms or vomiting in some people, even though others ate them without difficulty.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 48,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 49,
+        "label": "Related observations about mussels and oysters"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records that crab or lobster could be followed by nettle-rash, throat discomfort, digestive symptoms or vomiting in some people, even though others ate them without difficulty.",
+      "aliases": [
+        "crab",
+        "lobster",
+        "nettle-rash",
+        "urticaria",
+        "shellfish",
+        "food reactions"
+      ]
+    },
+    "conditionGroup": "Skin and injuries",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 48,
+        "causePage": 48,
+        "causeLabel": "Food association reported by King",
+        "cause": "King describes symptoms recurring after certain shellfish in some individuals. He does not establish a mechanism.",
+        "treatmentPage": 48,
+        "observed": "Throat discomfort, nausea, stomach pain, giddiness, and nettle-rash are among the reactions he lists.",
+        "approach": "King mentions a supposed food antidote as hearsay rather than establishing that it treated the reactions."
+      }
+    ]
+  },
+  {
+    "id": "solidified-milk-king",
+    "title": "Solidified milk for ships and sickrooms",
+    "category": "nutrition",
+    "summary": "King reproduces an American Medical Monthly account of a commercial milk product concentrated and pressed into tablets. Its reported selling points included transport by sea and substitution for fresh milk in cooking.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 50,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 51,
+        "label": "Tablet form and suggested uses"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King reproduces an American Medical Monthly account of a commercial milk product concentrated and pressed into tablets. Its reported selling points included transport by sea and substitution for fresh milk in cooking.",
+      "aliases": [
+        "solidified milk",
+        "pressed milk",
+        "milk tablets",
+        "American Medical Monthly"
+      ]
+    }
+  },
+  {
+    "id": "milk-adulteration-king",
+    "title": "Milk adulteration in King’s account",
+    "category": "nutrition",
+    "summary": "King distinguishes suspected adulteration with water, starch or chalk from his concerns about milk from unhealthy cattle. He describes contemporary color tests and compares microscope illustrations; the results he describes are not a present-day inspection protocol.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 51,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 50,
+        "label": "Good milk illustration and city supply"
+      },
+      {
+        "book": "king-1858",
+        "page": 52,
+        "label": "Tests and public accountability"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes suspected adulteration with water, starch or chalk from his concerns about milk from unhealthy cattle. He describes contemporary color tests and compares microscope illustrations; the results he describes are not a present-day inspection protocol.",
+      "aliases": [
+        "milk adulteration",
+        "slop milk",
+        "milk inspection",
+        "sugar of lead",
+        "chalk"
+      ]
+    }
+  },
+  {
+    "id": "butter-inspection-king",
+    "title": "Butter, rancidity, and food inspection",
+    "category": "nutrition",
+    "summary": "King describes churning and discusses degraded butter sold as fresh or extended with lard. He argues that towns should appoint inspectors for basic foods, not leave buyers to determine quality on their own.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 54,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 55,
+        "label": "Fats and rancidity"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes churning and discusses degraded butter sold as fresh or extended with lard. He argues that towns should appoint inspectors for basic foods, not leave buyers to determine quality on their own.",
+      "aliases": [
+        "butter",
+        "lard",
+        "rancidity",
+        "food inspection",
+        "adulteration"
+      ]
+    }
+  },
+  {
+    "id": "broth-eggs-king",
+    "title": "Broth, soup, and eggs in the sickroom",
+    "category": "nutrition",
+    "summary": "King distinguishes strained broth from soups containing vegetables or grain and compares the white and yolk in his discussion of eggs and cookery. These notes record the place of ordinary food in nineteenth-century convalescence.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 49,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 48,
+        "label": "Chicken soup"
+      },
+      {
+        "book": "king-1858",
+        "page": 47,
+        "label": "Calves’ feet jelly"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes strained broth from soups containing vegetables or grain and compares the white and yolk in his discussion of eggs and cookery. These notes record the place of ordinary food in nineteenth-century convalescence.",
+      "aliases": [
+        "broth",
+        "soup",
+        "eggs",
+        "albumen",
+        "yolk",
+        "convalescence"
       ]
     }
   }
