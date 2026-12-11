@@ -1,5 +1,16 @@
 ---
 const base=import.meta.env.BASE_URL;
+const tiles=[
+ ['#plant-uses','plants','Medicinal','Plants'],
+ ['#category/conditions','lungs','Diseases &','Treatments'],
+ ['#category/preparations','bottle','Formulas &','Preparations'],
+ ['#catalog/household','house','Home &','Family Medicine'],
+];
+const links=[
+ ['#catalog','Library'],['#category/all','Encyclopedia'],['#category/anatomy','Anatomy'],
+ ['#az','A–Z Index'],['#reading-notes','Reading Notes'],['#reading-trails','Reading Trails'],
+ ['#notebook','Notebook'],
+];
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#12251b"/><title>The Physician’s Archive · 1909</title><link rel="icon" href={base + 'assets/seal.svg'}/></head><body>
@@ -10,22 +21,37 @@ const base=import.meta.env.BASE_URL;
 <a href="#category/anatomy">Anatomy</a><a href="#notebook">Notebook</a>
 </nav></header>
 <main id="main">
-<section id="landing" class="archive-home">
-  <div class="home-mast">
-    <div class="home-intro"><p class="home-eyebrow">The Physician’s Archive</p><h1>Find what the old medical books say.</h1><p>Look up a plant, an old medical term, or a book. Follow the answer to the original page.</p></div>
-    <form id="search" role="search"><label class="sr" for="q">Search the archive</label><input id="q" type="search" placeholder="Plant, term, or book" autocomplete="off"/><button>Search</button></form>
-    <nav class="home-examples" aria-label="Example searches"><span>Try:</span><a href="#search/peppermint">Peppermint</a><a href="#search/dropsy">Dropsy</a><a href="#search/Bigelow/books">Bigelow</a></nav>
-  </div>
-  <section class="home-paths" aria-labelledby="home-browse">
-    <h2 id="home-browse">What are you looking for?</h2>
-    <div class="home-path-grid">
-      <a href="#plant-uses"><img src={base+'assets/shelves/botanicals.webp'} alt="" width="74" height="92"><div><strong>Find a plant and its uses</strong><span>See what each author recorded, with the passage beside it.</span></div><b aria-hidden="true">›</b></a>
-      <a href="#category/conditions"><img src={base+'assets/shelves/conditions.webp'} alt="" width="74" height="92"><div><strong>Find symptoms and treatments</strong><span>See what doctors noticed and how they treated it.</span></div><b aria-hidden="true">›</b></a>
-      <a href="#category/anatomy"><img src={base+'assets/shelves/anatomy.webp'} alt="" width="74" height="92"><div><strong>Explore human anatomy</strong><span>Look at original plates by body system.</span></div><b aria-hidden="true">›</b></a>
-      <a href="#catalog"><img src={base+'assets/shelves/schools.webp'} alt="" width="74" height="92"><div><strong>Read or download a book</strong><span>Find a title, browse shelves, or open a whole-book guide.</span></div><b aria-hidden="true">›</b></a>
+<section id="landing" class="botanical-home" aria-labelledby="home-title">
+  <div class="botanical-cover">
+    <div class="botanical-art" aria-hidden="true"><img src={base+'assets/home/botanical-cover.webp'} alt="" width="1536" height="1024" fetchpriority="high"/></div>
+    <div class="cover-toolbar">
+      <details class="cover-menu">
+        <summary class="cover-icon" aria-label="Browse the archive"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary>
+        <nav aria-label="Archive menu">{links.map(([url,label])=><a href={url}>{label}</a>)}</nav>
+      </details>
+      <div class="cover-actions">
+        <button id="cover-search" class="cover-icon" aria-label="Focus search" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></button>
+        <a class="cover-icon" href="#notebook" aria-label="Open research notebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg></a>
+      </div>
     </div>
-    <nav class="home-secondary" aria-label="More ways to browse"><a href="#category/all">All topics</a><a href="#az">A–Z index</a><a href="#reading-trails">Reading trails</a></nav>
-  </section>
+    <div class="cover-content">
+      <header class="cover-heading">
+        <h1 id="home-title">The Physician’s Archive</h1>
+        <div class="cover-rule" aria-hidden="true"><span>❧</span></div>
+        <p>Herbal, domestic &amp; family medicine<br/>from the original sources</p>
+      </header>
+      <form id="search" role="search">
+        <label class="sr" for="q">Search the archive</label>
+        <button type="submit" aria-label="Search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></button>
+        <input id="q" type="search" placeholder="Search plants, remedies, or conditions…" autocomplete="off"/>
+      </form>
+      <div class="cover-rule cover-vine" aria-hidden="true"><span>❧</span></div>
+      <nav class="cover-tiles" aria-label="Featured sections">
+        {tiles.map(([url,art,one,two])=><a href={url}><img src={base+'assets/home/'+art+'.webp'} alt="" width="160" height="96"/><strong>{one}<br/>{two}</strong></a>)}
+      </nav>
+    </div>
+  </div>
+  <nav class="cover-index" aria-label="More ways to browse">{links.slice(0,5).map(([url,label])=><a href={url}>{label}</a>)}</nav>
 </section>
 <section id="view" hidden tabindex="-1"></section>
 </main>
@@ -34,4 +60,5 @@ const base=import.meta.env.BASE_URL;
 </body></html>
 <style is:global>
 @import '../archive.css';
+@import '../botanical-home.css';
 </style>

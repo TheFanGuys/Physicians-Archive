@@ -28,6 +28,10 @@ const catName:Record<string,string>=Object.fromEntries(categories.map(c=>[c[0],c
 catName.anatomy='Human Anatomy';
 const catTerms:Record<string,string[]>={conditions:['disease','symptom','pathology'],botanicals:['herbal','botanic','plant','materia medica'],preparations:['dispensatory','pharmac','preparation','formul'],physicians:[],nutrition:['food','diet','nutrition','cook','hygiene'],anatomy:['anatom','physiology','surgery']};
 $('#search').addEventListener('submit',e=>{e.preventDefault();const q=$<HTMLInputElement>('#q').value.trim();location.hash=q?'search/'+encodeURIComponent(q):'catalog';});
+document.querySelector('#cover-search')?.addEventListener('click',()=>$<HTMLInputElement>('#q').focus());
+const coverMenu=document.querySelector<HTMLDetailsElement>('.cover-menu');
+coverMenu?.addEventListener('keydown',e=>{if(e.key==='Escape'&&coverMenu.open){coverMenu.open=false;coverMenu.querySelector('summary')?.focus();}});
+document.addEventListener('click',e=>{if(coverMenu?.open&&!coverMenu.contains(e.target as Node))coverMenu.open=false;});
 const embedded=document.querySelector('#archive-data');
 function installAsset(name:string,fallback:string){if(!getComputedStyle(document.documentElement).getPropertyValue(name).trim())document.documentElement.style.setProperty(name,'url("'+asset(fallback)+'")');}
 installAsset('--plates','assets/approved-art-reference.jpeg');installAsset('--hero','assets/hero.webp');
@@ -518,7 +522,10 @@ function notebook(){
 function route(){
  const [section,arg,arg2,arg3,mode]=location.hash.slice(1).split('/');
  const decode=(value:string)=>{try{return decodeURIComponent(value||'')}catch{return ''}};
- if(!section||section==='home'){ $('#landing').hidden=false;$('#view').hidden=true;window.scrollTo(0,0);return; }
+ const isHome=!section||section==='home';
+ document.body.classList.toggle('show-botanical-home',isHome);
+ if(coverMenu)coverMenu.open=false;
+ if(isHome){ $('#landing').hidden=false;$('#view').hidden=true;window.scrollTo(0,0);return; }
  if(section==='search')search(decode(arg),arg2);
  else if(section==='catalog'||section==='timeline')catalog(section,arg);
  else if(section==='az')category('all',true,arg,arg2);
