@@ -1737,6 +1737,46 @@
     "threads": []
   },
   {
+    "id": "beard-1869-d346-352",
+    "book": "beard-1869",
+    "title": "Facsimile check: printed occupation-table pages 336–342",
+    "first": 346,
+    "last": 352,
+    "method": "Read each available OCR page body; links use digital numbering; not scan proofread.",
+    "pages": [
+      {
+        "page": 346,
+        "text": "Sideways facsimile table headed OCCUPATIONS. Its columns give the number of registered deaths with stated occupations among persons over twenty, together with aggregate and average ages, for nine eastern and five western counties in 1866 and statewide for 23 years and 8 months ending December 31, 1866. Counts are not occupational mortality rates."
+      },
+      {
+        "page": 347,
+        "text": "Continues the rotated occupational registration table with detailed groups such as millwrights; the original table is present but the OCR does not reliably preserve its numbers."
+      },
+      {
+        "page": 348,
+        "text": "Continues the same sideways table, with the county and statewide blocks and the number, aggregate age and average age columns repeated."
+      },
+      {
+        "page": 349,
+        "text": "Continues rows for specific trades including basket makers, bookbinders, cigar makers and glass cutters; registration figures should be checked against the original image."
+      },
+      {
+        "page": 350,
+        "text": "Continues the county and statewide table with example occupations such as butchers, engineers and firemen, expressmen and lighthouse keepers."
+      },
+      {
+        "page": 351,
+        "text": "Continues the table into the merchants, financiers and agents grouping, including entries such as agents, boarding-house keepers, booksellers and druggists."
+      },
+      {
+        "page": 352,
+        "text": "The rotated table concludes on printed page 342; last rows include musicians, physicians, public officers and students. Original columns are present; raw OCR cannot be used as a numeric transcript."
+      }
+    ],
+    "unresolved": [],
+    "threads": []
+  },
+  {
     "id": "beard-1869-d357-384",
     "book": "beard-1869",
     "title": "Occupational exposure, selection effects, and longevity",
@@ -2584,11 +2624,11 @@
       },
       {
         "page": 546,
-        "text": "Describes copious thin, rice-water-like discharges in epidemic cholera."
+        "text": "Discusses Pettenkofer’s waste and water hypothesis and a separate conjecture about dust."
       },
       {
         "page": 547,
-        "text": "Presents household sanitation and historical disinfectant proposals; methods omitted."
+        "text": "Names contaminated drinking and cooking water among risks in the cholera discussion."
       },
       {
         "page": 548,
@@ -2596,7 +2636,7 @@
       },
       {
         "page": 549,
-        "text": "Lists historical medicinal compounds for cholera; no recipes abstracted."
+        "text": "Prioritizes sanitation and then distinguishes the pediatric summer complaint from epidemic cholera."
       },
       {
         "page": 550,
@@ -2624,7 +2664,7 @@
       },
       {
         "page": 556,
-        "text": "Introduces or continues mechanical and medicinal attempts to empty the stomach, now obsolete."
+        "text": "Discusses occupational lead colic and possible exposure from adulterated drinks."
       },
       {
         "page": 557,
@@ -2632,7 +2672,7 @@
       },
       {
         "page": 558,
-        "text": "Continues historical lead colic treatments without dosing."
+        "text": "Criticizes the cycle of repeatedly giving infants purgatives and soothing cordials."
       },
       {
         "page": 559,
@@ -2664,7 +2704,8 @@
       }
     ],
     "threads": [],
-    "book": "beard-1869"
+    "book": "beard-1869",
+    "method": "Source checked from the full page transcription, with historical interpretations separately attributed. Illustrations and verified blank reverses are identified where relevant. This is not a proofread transcription."
   },
   {
     "id": "beard1869-566-625",
@@ -2678,7 +2719,7 @@
       },
       {
         "page": 567,
-        "text": "Discusses protecting surrounding skin during historical corn care."
+        "text": "Describes Banting’s personal results alongside harm in imitators, and discusses lead cosmetics."
       },
       {
         "page": 568,
@@ -2698,7 +2739,7 @@
       },
       {
         "page": 572,
-        "text": "Describes recurrence and weakness."
+        "text": "Continues the contrast between membranous croup and the glottic spasm he calls false croup."
       },
       {
         "page": 573,
@@ -2714,7 +2755,7 @@
       },
       {
         "page": 576,
-        "text": "Records historical belladonna application without directions."
+        "text": "Records failed historical scarlatina-prevention claims and turns to illness after abruptly stopping habitual drinking."
       },
       {
         "page": 577,
@@ -2750,7 +2791,7 @@
       },
       {
         "page": 585,
-        "text": "Explains the naming of diphtheria."
+        "text": "Explains diphtheria terminology, argues membrane alone is not conclusive, and describes systemic illness and later paralysis."
       },
       {
         "page": 586,
@@ -2802,7 +2843,7 @@
       },
       {
         "page": 598,
-        "text": "Notes pulse may be less disturbed in chronic dysentery."
+        "text": "Discusses contaminated water, crowding and other period explanations for dysentery."
       },
       {
         "page": 599,
@@ -2826,7 +2867,7 @@
       },
       {
         "page": 604,
-        "text": "Discusses possible neurologic associations in older patients."
+        "text": "Warns not to mistake effects for causes in dyspepsia and considers alternative causal directions."
       },
       {
         "page": 605,
@@ -2842,7 +2883,7 @@
       },
       {
         "page": 608,
-        "text": "Continues historical local medicines and bathing."
+        "text": "Discusses the Eustachian tube, middle-ear pressure and hearing in the ear account."
       },
       {
         "page": 609,
@@ -2850,71 +2891,72 @@
       },
       {
         "page": 610,
-        "text": "Opens electricity as a form of treatment."
+        "text": "Traces the Leyden jar and Voltaic pile to Faraday’s induction and notes uncertainty in applying electricity in medicine."
       },
       {
         "page": 611,
-        "text": "Distinguishes several historical electrical procedures by name only."
+        "text": "Names Hasson and Duchenne in the history of localized electrization and distinguishes it from general use; the accompanying figure illustrates one period instrument."
       },
       {
         "page": 612,
-        "text": "Introduces the aesthesiometer as a sensory measurement device."
+        "text": "Defines the aesthesiometer by two-point discrimination, which varies by skin site. The authors report tracking return of sensation in paralyzed parts and illustrate a graduated tool."
       },
       {
         "page": 613,
-        "text": "Compares sensation on fingertips and tongue."
+        "text": "Contrasts tactile sensitivity at the fingertips and tongue with back and outer thigh. Epilepsy opens with variable warning signs, including tingling, and traces the order of fall, convulsions and breathing changes."
       },
       {
         "page": 614,
-        "text": "Describes involuntary signs and facial color during epilepsy."
+        "text": "Follows convulsive attacks into stupor, fatigue, sleep and amnesia. The text also gives period claims about long-term course and famous supposed cases; these are not independently verified."
       },
       {
         "page": 615,
-        "text": "Gives period causal theories and stigmatizing language concerning epilepsy."
+        "text": "Records obsolete social and moral theories of epilepsy causation and distinguishes treatment during attacks from historical prescription between them. Bromides are noted as the era's standard without doses."
       },
       {
         "page": 616,
-        "text": "Discusses bromide and alternatives historically used for epilepsy."
+        "text": "Closes epilepsy with the difference between fewer attacks or permanent relief and a cure, admitting uncertainty about the disorder. The Epsom salt entry separates it from look-alike oxalic acid."
       },
       {
         "page": 617,
-        "text": "Describes historical chemical tests or identifications."
+        "text": "Continues the oxalic-acid distinction, describes ergot in terms of contraction of the uterus and stresses that its use could cause harm outside the circumstances judged appropriate. Opens Canadian fleabane."
       },
       {
         "page": 618,
-        "text": "Lists historical uses of a drug for bowel and uterine bleeding."
+        "text": "Completes Canadian fleabane and defines erysipelas or St. Anthony's fire; describes early fever, burning skin and redness that fades under pressure, then distinguishes deeper phlegmonous inflammation."
       },
       {
         "page": 619,
-        "text": "Distinguishes tender swelling from surrounding skin."
+        "text": "Describes swelling that may persist even as superficial pain, fever and redness ease, with deeper pus and tissue injury in severe cases. Records observations around hospitals and skin wounds alongside the authors' historical causal theories."
       },
       {
         "page": 620,
-        "text": "Describes severe forms involving deeper inflammation; no surgery retained."
+        "text": "Closes severe erysipelas, then opens eye disease. Distinguishes catarrhal and purulent conjunctivitis by severity while observing grit sensation, glued lids and discharge in both."
       },
       {
         "page": 621,
-        "text": "Lists historical topical eye preparations without recipes."
+        "text": "Discusses purulent conjunctivitis of newborns and danger from corneal ulceration or opacity; warns that sight may be lost rapidly. Distinguishes chronic eyelid thickening and morning adhesion."
       },
       {
         "page": 622,
-        "text": "Discusses older scrofulous ophthalmia terminology."
+        "text": "Prefers pustular ophthalmia over the old name scrofulous ophthalmia, since it occurs without scrofula. Separates light sensitivity and visible spots from iritis, tear-passage inflammation and true lens opacity."
       },
       {
         "page": 623,
-        "text": "Distinguishes congenital and later cataract."
+        "text": "Distinguishes frequently painless cataract from painful progressive sight loss called glaucoma, which the book says can be mistaken for neuralgia. Discusses difficulty with close work under muscular affections."
       },
       {
         "page": 624,
-        "text": "Discusses ventilation and diet among eye-health concerns."
+        "text": "Advises against unknown eye preparations and emphasizes competent help for embedded material. Quotes Stellwag on potential lead deposits in corneal ulcers and inconsistency of some historical washes."
       },
       {
         "page": 625,
-        "text": "Warns against lay experimentation on diseased eyes."
+        "text": "Closes eye care with a warning against unknown preparations, then defines fainting as a symptom rather than a diagnosis. Distinguishes common triggers from serious causes including blood loss and heart disease."
       }
     ],
     "threads": [],
-    "book": "beard-1869"
+    "book": "beard-1869",
+    "method": "Source checked from the full page transcription, with historical interpretations separately attributed. Illustrations and verified blank reverses are identified where relevant. This is not a proofread transcription."
   },
   {
     "id": "beard1869-626-700",
@@ -2924,103 +2966,103 @@
     "pages": [
       {
         "page": 626,
-        "text": "Prioritizes avoiding exhaustion during the clinical episode described."
+        "text": "First names faradaization and contrasts the two historical electrical currents. Defines postpartum flooding and distinguishes retained placenta from failure of the uterus to contract after delivery of the placenta."
       },
       {
         "page": 627,
-        "text": "Includes historical obstetric ergot use, with all instructions omitted."
+        "text": "Distinguishes visible hemorrhage from blood collecting internally, and describes pallor, weak pulse, giddiness and fainting in the more serious scenario. Period procedures omitted."
       },
       {
         "page": 628,
-        "text": "Considers sleep followed by nourishment in supportive care."
+        "text": "Closes postpartum hemorrhage with a note on lasting headache after heavy blood loss. Opens foxglove and distinguishes claimed effects on circulation and urine from dangerous toxicity and variable strength."
       },
       {
         "page": 629,
-        "text": "Discusses the author’s concerns about adjusting medication during changing illness."
+        "text": "Finishes foxglove warning against indiscriminate use. Compares Faradaic and galvanic terminology and national preferences, then describes gamboge as a powerful historical purgative."
       },
       {
         "page": 630,
-        "text": "Continues an obsolete medication entry without dosage."
+        "text": "Closes gamboge, then calls gelsemin unestablished and describes bad results after overdose. Introduces the author's term general electrization and contrasts a proposed tonic effect with the claim that it was a specific remedy."
       },
       {
         "page": 631,
-        "text": "Compares general and localized electrical methods historically."
+        "text": "Continues comparison of general and localized electrization, then introduces gentian and Glauber's salt. Gonorrhea opens with a distinction between contagion and nonidentical causes of similar-looking discharge."
       },
       {
         "page": 632,
-        "text": "Describes changes at the urethral opening."
+        "text": "Tracks urethral irritation through thickening discharge and painful urination, then distinguishes chordee, bladder irritation, groin swellings, testicular involvement and constriction of the foreskin."
       },
       {
         "page": 633,
-        "text": "Distinguishes foreskin constriction and warns of serious complications."
+        "text": "Contrasts symptoms as reported in women with the preceding section in men, defines gleet as a persistent discharge and condemns unqualified practitioners and indiscriminate self-treatment."
       },
       {
         "page": 634,
-        "text": "Opens a historical home-treatment discussion not reproduced as advice."
+        "text": "Describes barriers to medical care for seamen and documents period copaiva and local treatment practices, without reproducing hazardous interventions."
       },
       {
         "page": 635,
-        "text": "Describes retained discharge and local complications."
+        "text": "Distinguishes symptoms relating to the foreskin, urethral bleeding, painful erections, bladder urgency, groin nodes and testicular swelling. Historical prescriptions and procedures are not abstracted."
       },
       {
         "page": 636,
-        "text": "Defines gleet as symptoms persisting after the acute pain of gonorrhea."
+        "text": "Defines gleet as persistent urethral discharge after the pain of gonorrhoea subsides, with yellow giving way to greenish and then clear fluid, and reports persistence for months or years. Describes historical local instrumentation and general tonic care, then contrasts microscopic examination with the mistaken identification of discharge as semen and criticizes quackery."
       },
       {
         "page": 637,
-        "text": "Identifies glycerine and its relation to fats."
+        "text": "Introduces glycerine as a by-product of soap manufacture used as a vehicle and application to skin and mucous membranes; redirects Goulard Water to Lead and Opium Wash. Opens acute gout with digestive symptoms, sleep disturbance and variable sensations in the feet before sudden night pain centered often at the great toe."
       },
       {
         "page": 638,
-        "text": "Describes painful gout with shivering."
+        "text": "Describes acute gout as recurrent nightly pain with shivering, fever, shiny red swelling and later itching and scaling. Contrasts brief first attacks with later fits involving multiple joints, rates recurrence as variable, and notes historical observations of dark urine and sediment."
       },
       {
         "page": 639,
-        "text": "Describes white chalk-like material in association with gout."
+        "text": "Completes the urine description and contrasts irregular or chronic gout with acute attacks: longer-lasting, often less feverish, with residual stiffness, swelling and deformity. Discusses chalk-stones, cites Wollaston's identification of urate of soda, and introduces the period idea of retrocedent gout."
       },
       {
         "page": 640,
-        "text": "Explains retrocedent gout in period terminology."
+        "text": "Describes the historical idea of gout shifting to internal organs but expressly warns against assuming that every coexisting stomach or bowel disorder is gout. Discusses inheritance, age, habits, alcohol and inactivity through class- and sex-based assumptions of the period."
       },
       {
         "page": 641,
-        "text": "Reports historical comparisons of occurrence by sex."
+        "text": "Continues the period discussion of sex and alcohol and recounts a patient's association between champagne and joint pain. Describes historical colchicum, external applications and approaches for supposed internal gout, followed by the beginning of preventive diet advice."
       },
       {
         "page": 642,
-        "text": "Considers habitual exercise in the period gout account."
+        "text": "Continues historical gout prevention with dietary moderation, exercise, warmth, regular sleep and avoidance of abrupt changes in daily habits. Cross-refers rheumatic gout to Rheumatism, then identifies guaiac with the West Indian lignum-vitae tree and lists its reported uses."
       },
       {
         "page": 643,
-        "text": "Records an old tincture without directions."
+        "text": "Finishes guaiac and distinguishes Persian gum ammoniac, discussed as a historical expectorant, from gum arabic, a demulcent and pharmaceutical vehicle. Opens gum-boil with a spoiled tooth as the usual stated cause and describes historical attention to the abscess."
       },
       {
         "page": 644,
-        "text": "Includes a historical astringent mouthwash, not transcribed."
+        "text": "Finishes gum-boil with subsequent dental attention to the decayed tooth. Introduces Beigel's microscope section of human skin and names its epidermis, corium, sweat ducts, gland openings, oil glands, root papillae, hair sheath, bulbs and shafts."
       },
       {
         "page": 645,
-        "text": "Describes pores in a discussion of skin structure."
+        "text": "Quotes historical estimates of sweat pores and total duct length; summarizes Beigel's account of hair color through cortical cells, pigment and air spaces. Opens a selective discussion of dandruff, baldness and premature grayness rather than a full disease catalog."
       },
       {
         "page": 646,
-        "text": "Introduces common scalp complaints."
+        "text": "Describes dandruff as common scalp scurf, and records historical cleansing and stimulating washes. Opens baldness with congenital and hereditary cases, rejects weakness as a general explanation, and speculates about heavy hats and mental overwork."
       },
       {
         "page": 647,
-        "text": "Discusses alopecia under the name baldness."
+        "text": "Quotes an account distinguishing hair loss as a consequence from its underlying cause and recounts the return of hair in an undernourished child after general care without topical treatment. Continues with period views on cleansing, oils, pomades and hair fixatives."
       },
       {
         "page": 648,
-        "text": "Records historical preparations for hair styling or care."
+        "text": "Completes historical fixative and scented hair-oil preparations, then turns to warnings about poisonous commercial dyes. Identifies lead compounds and silver nitrate and begins reproducing a published chemical analysis of commercial hair restorers."
       },
       {
         "page": 649,
-        "text": "Reports chemical analyses identifying lead in certain hair preparations."
+        "text": "Continues chemical analyses identifying lead in commercial restorers, including one marketed as vegetable; quotes Beigel's distinction between silver nitrate staining and lead poisoning. Introduces unusual hair growth and its contemporary framing."
       },
       {
         "page": 650,
-        "text": "Cross-references scalp disease and scald head."
+        "text": "Shows illustrations of unusual growth on body, face and scalp. Introduces hay fever or rose-cold as recurring seasonal rhinitis, reports variation in timing, records period remedies, and starts a translated discussion of hay as a possible trigger."
       },
       {
         "page": 651,
@@ -3032,7 +3074,7 @@
       },
       {
         "page": 653,
-        "text": "Characterizes a recurrent nervous complaint as common and troublesome."
+        "text": "Beard describes sick headache from personal experience and argues that nausea and vomiting may follow the headache rather than explain it."
       },
       {
         "page": 654,
@@ -3068,7 +3110,7 @@
       },
       {
         "page": 662,
-        "text": "Argues that treatment should be directed to the organ actually implicated."
+        "text": "Considers hectic fever as a sign of underlying illness and discusses poison hemlock in a context distinct from the conifer."
       },
       {
         "page": 663,
@@ -3076,7 +3118,7 @@
       },
       {
         "page": 664,
-        "text": "Relates extension of a limb to joint pressure in historical orthopedics."
+        "text": "Describes an early ordinary cough before the spasmodic phase of whooping cough and distinguishes it from the previous hip-joint discussion."
       },
       {
         "page": 665,
@@ -3164,7 +3206,7 @@
       },
       {
         "page": 686,
-        "text": "Discusses distribution and immediate cause of the itch."
+        "text": "Identifies the scabies mite and distinguishes the end of a furrow from an adjacent blister. Opens jaundice as a sign with different possible origins."
       },
       {
         "page": 687,
@@ -3188,7 +3230,7 @@
       },
       {
         "page": 692,
-        "text": "Describes the slow and insidious course of chronic Bright's disease."
+        "text": "Uses urine examination to support his discussion of Bright’s disease, rather than relying on isolated backache."
       },
       {
         "page": 693,
@@ -3208,7 +3250,7 @@
       },
       {
         "page": 697,
-        "text": "Names vocal-cord paralysis among causes of altered voice."
+        "text": "Illustrates historical instruments for examination of the larynx and discusses voice change in the adjoining prose."
       },
       {
         "page": 698,
@@ -3224,7 +3266,8 @@
       }
     ],
     "threads": [],
-    "book": "beard-1869"
+    "book": "beard-1869",
+    "method": "Source checked from the full page transcription, with historical interpretations separately attributed. Illustrations and verified blank reverses are identified where relevant. This is not a proofread transcription."
   },
   {
     "id": "beard1869-701-810",
@@ -3246,7 +3289,7 @@
       },
       {
         "page": 704,
-        "text": "Emphasizes recognition of these symptoms by patients."
+        "text": "Discusses why vague ‘biliousness’ and chronic right-side pain were not sufficient to establish liver disease."
       },
       {
         "page": 705,
@@ -3274,7 +3317,7 @@
       },
       {
         "page": 711,
-        "text": "Describes how the eruption progresses and clears."
+        "text": "Notes that serious chest complications may occur in a child with measles even when cough is not prominent."
       },
       {
         "page": 712,
@@ -3298,7 +3341,7 @@
       },
       {
         "page": 717,
-        "text": "Discusses bowel regulation before a historical restorative course."
+        "text": "Associated chlorosis with pallor, exertional symptoms and unusual cravings; records contemporary observations about iron."
       },
       {
         "page": 718,
@@ -3354,7 +3397,7 @@
       },
       {
         "page": 731,
-        "text": "Describes whitish oral patches and spots associated with thrush."
+        "text": "Names a fungus in the historical thrush account, distinguishing it from other oral lesions; turns to movement exercises."
       },
       {
         "page": 732,
@@ -3406,7 +3449,7 @@
       },
       {
         "page": 744,
-        "text": "Discusses acceptance of an idea by physicians and the public."
+        "text": "Gives historical categories of nervous disorders and discusses variation in their relation to pain, fatigue and digestive symptoms."
       },
       {
         "page": 745,
@@ -3426,7 +3469,7 @@
       },
       {
         "page": 749,
-        "text": "Introduces what later readers recognize as the author's nervous-exhaustion account."
+        "text": "Quotes Reynolds’s seven groups of neuralgia, including trigeminal and sciatic, and cautions that prognosis varies by cause."
       },
       {
         "page": 750,
@@ -3474,7 +3517,7 @@
       },
       {
         "page": 761,
-        "text": "Describes how differences in sound can help infer the physical properties of an object in a historical clinical examination explanation."
+        "text": "Links the chest-percussion analogy with the limits and uses of other examination methods; turns to the contemporary transition from cinchona bark to quinine."
       },
       {
         "page": 762,
@@ -3518,7 +3561,7 @@
       },
       {
         "page": 772,
-        "text": "No extracted OCR on this digital leaf after the illustration plate."
+        "text": "Blank reverse of the biting animals and insects illustration, verified in the original Library of Congress facsimile."
       },
       {
         "page": 773,
@@ -3534,7 +3577,7 @@
       },
       {
         "page": 776,
-        "text": "Discusses historical nursing precautions for an affected infant."
+        "text": "Introduces the varied course of pulmonary consumption, including relatively quiet and rapidly progressive presentations."
       },
       {
         "page": 777,
@@ -3582,11 +3625,11 @@
       },
       {
         "page": 788,
-        "text": "Quotes an account of unequal geographic distribution of consumption in New England."
+        "text": "Continues contrasting reports on the geographic distribution of consumption and changes in opinion about whether it could spread."
       },
       {
         "page": 789,
-        "text": "Acknowledges historical disagreement over contagion in consumption."
+        "text": "Finishes a debate about whether consumption spread and reports an occupational exposure vignette in the following section."
       },
       {
         "page": 790,
@@ -3622,7 +3665,7 @@
       },
       {
         "page": 798,
-        "text": "Separates chronic rheumatism by severity and duration."
+        "text": "Describes rheumatic fever affecting successive large joints and links some cases with cardiac valve complications."
       },
       {
         "page": 799,
@@ -3646,7 +3689,7 @@
       },
       {
         "page": 804,
-        "text": "Describes clustered small yellow pustules in a skin disorder."
+        "text": "Discusses transmission of scalp ringworm through shared items, and differentiates it from bald-scall without eruption."
       },
       {
         "page": 805,
@@ -3658,7 +3701,7 @@
       },
       {
         "page": 807,
-        "text": "Notes difficulty with speech and swallowing in the historical symptom entry."
+        "text": "Gives an example of trouble holding a cup during chorea and discusses recurrence and historical observations of cardiac complications."
       },
       {
         "page": 808,
@@ -3674,7 +3717,8 @@
       }
     ],
     "threads": [],
-    "book": "beard-1869"
+    "book": "beard-1869",
+    "method": "Source checked from the full page transcription, with historical interpretations separately attributed. Illustrations and verified blank reverses are identified where relevant. This is not a proofread transcription."
   },
   {
     "id": "beard-1869-scarlatina-scurvy",
@@ -15746,51 +15790,51 @@
     "pages": [
       {
         "page": 1,
-        "text": "Front matter image or cover artifacts only; no readable OCR."
+        "text": "Dark exterior front cover."
       },
       {
         "page": 2,
-        "text": "Front matter copyright-deposit notation, not medical text."
+        "text": "Library of Congress armorial bookplate."
       },
       {
         "page": 3,
-        "text": "Title fragment identifies Josephus Goodenough and the advertised collection from physicians and nurses."
+        "text": "Illustrated dated title leaf."
       },
       {
         "page": 4,
-        "text": "Copyright and Library of Congress deposit page; printed copyright and received dates are distinct."
+        "text": "Copyright with a later stamp."
       },
       {
         "page": 5,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 6,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 7,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 8,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 9,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 10,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 11,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 12,
-        "text": "Portrait or identifying caption only, “Josephus Goodenough, M.D.”"
+        "text": "Printed photographic portrait of Josephus Goodenough."
       },
       {
         "page": 13,
@@ -15810,11 +15854,11 @@
       },
       {
         "page": 17,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted facing leaf with show-through."
       },
       {
         "page": 18,
-        "text": "Plate caption and anatomical key identifying aorta, diaphragm, pancreas, appendix and other organs."
+        "text": "Color anatomy plate No. 1 showing opened trunk and major vessels."
       },
       {
         "page": 19,
@@ -15990,11 +16034,11 @@
       },
       {
         "page": 53,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 54,
-        "text": "Anatomical plate key for arteries, vein, ureter, bladder and nerves."
+        "text": "Plate No. 11, pelvic and lower abdominal vessels, ureter and bladder."
       },
       {
         "page": 55,
@@ -16054,7 +16098,7 @@
       },
       {
         "page": 69,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 70,
@@ -16178,11 +16222,11 @@
       },
       {
         "page": 91,
-        "text": "Illustration caption: numbered arteries, tendons and nerves; no prose body."
+        "text": "Plate No. 16, arteries, tendons and nerves of the hand."
       },
       {
         "page": 92,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 93,
@@ -16366,7 +16410,7 @@
       },
       {
         "page": 129,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 130,
@@ -16450,11 +16494,11 @@
       },
       {
         "page": 141,
-        "text": "Illustration caption identifying arteries, vein, muscle and salivary gland, not body prose."
+        "text": "Plate No. 13, side of neck and salivary gland."
       },
       {
         "page": 142,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 143,
@@ -16522,11 +16566,11 @@
       },
       {
         "page": 159,
-        "text": "Anatomical plate caption for arteries, veins and neck muscles."
+        "text": "Plate No. 6, anterior neck vessels and muscles."
       },
       {
         "page": 160,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       }
     ],
     "threads": [
@@ -16724,11 +16768,11 @@
       },
       {
         "page": 193,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 194,
-        "text": "Anatomical plate caption identifying arteries, veins and nerves."
+        "text": "Plate No. 15, vessels and nerves of the arm and forearm."
       },
       {
         "page": 195,
@@ -16772,7 +16816,7 @@
       },
       {
         "page": 205,
-        "text": "No OCR; scan leaf not verified blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 206,
@@ -16980,11 +17024,11 @@
       },
       {
         "page": 239,
-        "text": "Anatomical plate caption only: muscles moving the foot, calf muscles, arteries, veins and tendons including the tendon of the heel are identified."
+        "text": "Plate No. 14, lower leg and foot."
       },
       {
         "page": 240,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 241,
@@ -17016,7 +17060,7 @@
       },
       {
         "page": 248,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 249,
@@ -17174,7 +17218,7 @@
       },
       {
         "page": 277,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 278,
@@ -17450,7 +17494,7 @@
       },
       {
         "page": 322,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 323,
@@ -17682,7 +17726,7 @@
       },
       {
         "page": 368,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 369,
@@ -17906,7 +17950,7 @@
       },
       {
         "page": 403,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 404,
@@ -18002,11 +18046,11 @@
       },
       {
         "page": 427,
-        "text": "Portrait or illustration caption only: Helen F. Warner, M.D."
+        "text": "Labeled photograph of Helen F. Warner, MD."
       },
       {
         "page": 428,
-        "text": "No source text in OCR; this does not establish that the physical leaf is blank."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 429,
@@ -18460,11 +18504,11 @@
       },
       {
         "page": 513,
-        "text": "No OCR was extracted between printed pages 464 and 465."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 514,
-        "text": "Scattered OCR marks are present, but no body text can be recovered."
+        "text": "Sideways color anatomy plate of chest, shoulder and upper arm vessels."
       },
       {
         "page": 515,
@@ -18646,7 +18690,7 @@
       },
       {
         "page": 555,
-        "text": "No OCR at the digital position before the foxglove illustration caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 556,
@@ -18746,7 +18790,7 @@
       },
       {
         "page": 574,
-        "text": "No OCR was extracted at this digital position."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 575,
@@ -18758,11 +18802,11 @@
       },
       {
         "page": 577,
-        "text": "The caption names bittersweet and records conditions for which it was historically discussed."
+        "text": "Full-page color botanical illustration of bittersweet."
       },
       {
         "page": 578,
-        "text": "No OCR was extracted after the bittersweet caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 579,
@@ -18798,7 +18842,7 @@
     "pages": [
       {
         "page": 581,
-        "text": "No OCR was extracted immediately before the bloodroot caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 582,
@@ -18854,11 +18898,11 @@
       },
       {
         "page": 595,
-        "text": "Caption identifies chamomile and records historically attributed uses."
+        "text": "Full-page color botanical illustration of chamomile."
       },
       {
         "page": 596,
-        "text": "No OCR was extracted after the chamomile caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 597,
@@ -18878,7 +18922,7 @@
       },
       {
         "page": 601,
-        "text": "No OCR was extracted immediately before the crowfoot caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 602,
@@ -18962,7 +19006,7 @@
       },
       {
         "page": 616,
-        "text": "No OCR was extracted following the yellow gentian caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 617,
@@ -18990,11 +19034,11 @@
       },
       {
         "page": 623,
-        "text": "No OCR was extracted immediately before the henbane caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 624,
-        "text": "Caption identifies henbane and states historical external uses; no procedures reproduced."
+        "text": "Full-page color botanical illustration of henbane."
       },
       {
         "page": 625,
@@ -19014,11 +19058,11 @@
       },
       {
         "page": 629,
-        "text": "Caption identifies Indian turnip and records old uses."
+        "text": "Full-page color botanical illustration of Indian turnip."
       },
       {
         "page": 630,
-        "text": "No OCR was extracted after the Indian turnip caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 631,
@@ -19046,7 +19090,7 @@
       },
       {
         "page": 637,
-        "text": "No OCR was extracted immediately before the lobelia caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 638,
@@ -19062,7 +19106,7 @@
       },
       {
         "page": 641,
-        "text": "No OCR was extracted immediately before the marshmallow caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 642,
@@ -19098,7 +19142,7 @@
       },
       {
         "page": 650,
-        "text": "No OCR was extracted at this position following the disordered leaf."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       }
     ],
     "threads": [
@@ -19164,7 +19208,7 @@
       },
       {
         "page": 657,
-        "text": "No extractable text; scan contents not determined."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 658,
@@ -19226,7 +19270,7 @@
       },
       {
         "page": 670,
-        "text": "No extractable OCR immediately after the senega plate caption."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 671,
@@ -19248,7 +19292,7 @@
     "pages": [
       {
         "page": 673,
-        "text": "No extractable OCR; digital leaf lies immediately before the Snake Head plate text."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 674,
@@ -19282,7 +19326,7 @@
       },
       {
         "page": 679,
-        "text": "No extractable OCR; scan contents not independently confirmed."
+        "text": "Unprinted leaf or reverse of an illustration, inspected in the Library of Congress facsimile."
       },
       {
         "page": 680,
@@ -29336,27 +29380,27 @@
     "pages": [
       {
         "page": 1,
-        "text": "No OCR was extracted at this opening position."
+        "text": "Decorated exterior front cover."
       },
       {
         "page": 2,
-        "text": "Contains ownership and institutional marks, including Frank Merritt Barnes and the National Library of Medicine."
+        "text": "Marbled front pastedown with former-owner and National Library of Medicine labels."
       },
       {
         "page": 3,
-        "text": "No OCR text was extracted; leaf type unverified."
+        "text": "Marbled facing endpaper."
       },
       {
         "page": 4,
-        "text": "No OCR text was extracted; leaf type unverified."
+        "text": "Blank beginning leaf."
       },
       {
         "page": 5,
-        "text": "A later donor memorial from Frank Merritt Barnes describes family provenance and identifies the book's medicinal-plant illustrations."
+        "text": "Inserted provenance material with two typescript notes, one signed Frank M. Barnes."
       },
       {
         "page": 6,
-        "text": "No OCR text was extracted between the memorial and title leaf."
+        "text": "Engraved portrait of J. C. Gunn."
       },
       {
         "page": 7,
@@ -29632,11 +29676,11 @@
       },
       {
         "page": 63,
-        "text": "No OCR was extracted between affection and fear at this position."
+        "text": "Printed illustration of a seated figure."
       },
       {
         "page": 64,
-        "text": "No OCR was extracted at the second intervening position."
+        "text": "Blank reverse of the illustration."
       },
       {
         "page": 65,
@@ -29893,11 +29937,11 @@
       },
       {
         "page": 121,
-        "text": "No OCR was extracted at this digital position between printed pages 114 and 115."
+        "text": "Illustrated portrait of a woman."
       },
       {
         "page": 122,
-        "text": "No OCR was extracted at the next intervening digital position."
+        "text": "Blank reverse of the portrait."
       },
       {
         "page": 123,
@@ -30253,7 +30297,7 @@
       },
       {
         "page": 196,
-        "text": "No OCR was extracted directly after the medical divider."
+        "text": "Unprinted reverse of the medical division title."
       }
     ],
     "threads": [
@@ -32094,6 +32138,14 @@
         "text": "Describes spousal bereavement from the perspective of a widowed husband and child, then introduces a Christian account of grief and reunion."
       },
       {
+        "page": 607,
+        "text": "Full-page engraving of a woman in a landscape."
+      },
+      {
+        "page": 608,
+        "text": "Blank reverse of the engraving."
+      },
+      {
         "page": 609,
         "text": "Continues “The Wife,” describing faith as consolatory, remembrance of the departed spouse and whether friends recognize one another after death."
       },
@@ -32928,6 +32980,607 @@
     "threads": []
   },
   {
+    "id": "gunn-1867-d781",
+    "title": "Gunn: mixtures, household miscellany and poultices",
+    "book": "gunn-1867",
+    "first": 781,
+    "last": 794,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 781,
+        "text": "Dysentery mixtures numbered five through nine distinguish summer complaint, chronic diarrhea and flux, with blackberry root appearing in one and hazardous peach kernels in another."
+      },
+      {
+        "page": 782,
+        "text": "Finishes dysentery and turns to emmenagogues, including Gunn’s explicit pregnancy warning; miscellaneous mixtures open with a syrup historically labeled for gravel."
+      },
+      {
+        "page": 783,
+        "text": "Miscellaneous mixtures distinguish a sudorific, an antispasmodic, an expectorant and an ‘Improved No. 6’; ‘Elixir of Life’ begins."
+      },
+      {
+        "page": 784,
+        "text": "Finishes Elixir of Life and lists gargles for sore throat, scarlet fever, quinsy and elongation of the uvula; then a uterine astringent and a senna infusion."
+      },
+      {
+        "page": 785,
+        "text": "Finishes senna, lists Parturient Balm, anodyne, alterative and scrofulous preparations, and a tonic for ‘whites’; introduces collyrium."
+      },
+      {
+        "page": 786,
+        "text": "Finishes the three eye waters, lists a rheumatism tincture and two beer-like preparations, then croup and Living Drops."
+      },
+      {
+        "page": 787,
+        "text": "Finishes Living Drops, numbers three whooping-cough entries and three worm preparations (including vermifuge candy), then names Golden Tincture and Red Drops."
+      },
+      {
+        "page": 788,
+        "text": "Finishes Red Drops; describes chalk mixture and Dr. Jordan’s cholera remedy; a miscellaneous section opens with hoarseness and pulmonary bleeding."
+      },
+      {
+        "page": 789,
+        "text": "Pulmonary bleeding, consumption, dyspeptic lye, black wash, itch lotion, and several historical practices for diarrhea share this leaf; it includes corrosive or poisonous substances."
+      },
+      {
+        "page": 790,
+        "text": "Continues diarrhea before wen and scurvy preparations, a grease-spot cleaner and two nervous-disease entries; domestic cleaning and medicine sit side by side."
+      },
+      {
+        "page": 791,
+        "text": "Continues nervous disorders and adds dysentery, jaundice, itch, cough, croup and toothache; closes with a hair tonic and the General Twiggs formula behind a named commercial restorative."
+      },
+      {
+        "page": 792,
+        "text": "Finishes hair preparations, explicitly labels an old lice preparation poisonous, and opens poultices by distinguishing cooling, stimulating, discutient, suppurative and emollient aims."
+      },
+      {
+        "page": 793,
+        "text": "The facsimile explicitly identifies printed pages 783–784 as missing. This inserted notice is not substitute text."
+      },
+      {
+        "page": 794,
+        "text": "Dose tables follow the missing printed leaves. Gunn advocates measured quantities but supplies unsafe pediatric mercury/opiate examples; a footnote rejects internal mercury use despite those examples."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d795",
+    "title": "Gunn: apothecary notation and Medical Flora A–B",
+    "book": "gunn-1867",
+    "first": 795,
+    "last": 809,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 795,
+        "text": "Closes household dose discussion with graduated glass and apothecary weights; Medical Signs glosses historical scruple, dram, ounce and pound notations."
+      },
+      {
+        "page": 796,
+        "text": "Printed Medical Flora / Vegetable Materia Medica section title."
+      },
+      {
+        "page": 797,
+        "text": "Introduction places botanicals in a providential framework, rejects overmedication and portrays aggressive mineral medicines as harmful; this is Gunn’s therapeutic worldview."
+      },
+      {
+        "page": 798,
+        "text": "Aconite opens the flora. Gunn calls it a narcotic poison, describes blue flowering spikes and discusses its dual presence in ordinary and homeopathic practice."
+      },
+      {
+        "page": 799,
+        "text": "Finishes aconite’s poison warning. Agrimony is distinguished from the common cocklebur; allspice entry explains the name from three familiar spice flavors and notes Jamaica as a major source."
+      },
+      {
+        "page": 800,
+        "text": "Finishes allspice and discusses commercial provenance of aloes, asserting that Cape material was commonly sold as Socotrine; describes the historical drug as dried leaf exudate."
+      },
+      {
+        "page": 801,
+        "text": "Concludes aloes, describes ornamental Amaranth and contrasts American Sarsaparilla (Aralia nudicaulis) with imported Smilax."
+      },
+      {
+        "page": 802,
+        "text": "Finishes American Sarsaparilla; garden angelica and anise are discussed as aromatic carminatives, and arnica is introduced as leopard’s bane and a poison."
+      },
+      {
+        "page": 803,
+        "text": "Finishes arnica and covers West Indian arrowroot as convalescent food, then introduces asafoetida as strongly scented inspissated juice associated with Persia."
+      },
+      {
+        "page": 804,
+        "text": "Finishes asafoetida; distinguishes herb balm, balsam-bearing poplar buds called Balm of Gilead, and the streamside snakehead or Balmony."
+      },
+      {
+        "page": 805,
+        "text": "Concludes Balmony’s New England reputation as bitter tonic/laxative and describes South American Copaifera resin, its trade sources and historically reported mucous indications."
+      },
+      {
+        "page": 806,
+        "text": "Finishes Copaiva and distinguishes Canada balsam from balsam of Peru, introducing balsam of Tolu at the end."
+      },
+      {
+        "page": 807,
+        "text": "Describes Tolu balsam’s flavor and use in historical cough compounds, then barberry’s yellow bark and red, acidic fruit in distinct historical uses."
+      },
+      {
+        "page": 808,
+        "text": "Finishes barberry and describes bayberry growth by climate, wax/tallow uses in candles and wares, and the historically medicinal root bark."
+      },
+      {
+        "page": 809,
+        "text": "Connects bayberry to Thomsonian Composition Powder, describes leafless beech drops below beech trees, and opens deadly nightshade with a notable portrait of poisoning."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-scan-810",
+    "book": "gunn-1867",
+    "title": "Original scan leaf 810",
+    "first": 810,
+    "last": 810,
+    "pages": [
+      {
+        "page": 810,
+        "text": "Green printed title for Illustrations of Gunn’s Medical Flora."
+      }
+    ],
+    "threads": [],
+    "method": "Inspected directly against the original library scan."
+  },
+  {
+    "id": "gunn-1867-d810",
+    "title": "Gunn: botanical plates and return to the Medical Flora",
+    "book": "gunn-1867",
+    "first": 811,
+    "last": 826,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 811,
+        "text": "Botanical illustration captions, including Aloe, Aconite, Bayberry, Belladonna and Beth Root, with English/German labels; not a prose leaf."
+      },
+      {
+        "page": 812,
+        "text": "Botanical illustration captions: Black and Blue Cohosh, Bitter Root, Bitter Sweet, Black Root and Blackberry."
+      },
+      {
+        "page": 813,
+        "text": "Botanical illustration captions include Barberry, Blue Flag, Boneset, Wild Carrot and Catnip; first label partly lost in OCR."
+      },
+      {
+        "page": 814,
+        "text": "Botanical illustration captions include Centaury and Cotton Plant; several nearby labels are not reliably transcribed."
+      },
+      {
+        "page": 815,
+        "text": "Green six-figure botanical plate with bilingual labels."
+      },
+      {
+        "page": 816,
+        "text": "Botanical illustration captions include Dandelion, Digitalis, Elder, Erigeron, Gamboge and Geranium."
+      },
+      {
+        "page": 817,
+        "text": "Botanical illustration captions include Ginseng, Golden Seal and Grape-vine; some labels and numbers are clipped or garbled."
+      },
+      {
+        "page": 818,
+        "text": "Botanical illustration captions include Hyoscyamus, Indian Arrow, Indian Turnip, Ipecacuanha, Jalap and Jerusalem Oak."
+      },
+      {
+        "page": 819,
+        "text": "Botanical illustration captions include Lady’s Slipper, Laurel, Blue Lobelia and Marsh-Mallow; several captions only survive as corrupted German OCR."
+      },
+      {
+        "page": 820,
+        "text": "Botanical illustration captions include Opium and Pennyroyal; OCR is incomplete and not reliable for all English labels."
+      },
+      {
+        "page": 821,
+        "text": "Botanical illustration captions include Peppermint, Plantain, Pleurisy Root, Prickly Ash, Pink Root and Poke Root."
+      },
+      {
+        "page": 822,
+        "text": "Botanical illustration captions include Rhubarb, Rose Willow, Sarsaparilla, Sassafras, Seneca Snake Root and Senna."
+      },
+      {
+        "page": 823,
+        "text": "Botanical illustration captions include Slippery Elm, Skunk Cabbage, Giant Solomon’s Seal and Spearmint; several labels are missing or garbled."
+      },
+      {
+        "page": 824,
+        "text": "Botanical illustration captions include Vervain, Sumach and Virginia Snake Root; OCR captures only some of the numbered captions."
+      },
+      {
+        "page": 825,
+        "text": "Botanical illustration captions include Valerian, Veratrum, Water Plantain, White Pond Lily, Wild Indigo and Wild Ipecacuanha."
+      },
+      {
+        "page": 826,
+        "text": "Resumes the interrupted belladonna monograph, then Benne leaves and their Southern/Caribbean context, and starts Beth Root."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d827",
+    "title": "Gunn: Medical Flora from Bitter Root through Blood Root",
+    "book": "gunn-1867",
+    "first": 827,
+    "last": 836,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 827,
+        "text": "Concludes Beth Root’s catalog and describes milky Bitter Root (Apocynum), its root bark, and the Eclectic concentrate Apocynin."
+      },
+      {
+        "page": 828,
+        "text": "Distinguishes the American woody Bitter Sweet from poisonous woody nightshade, sharing a common name; historic uses are assigned to the former."
+      },
+      {
+        "page": 829,
+        "text": "Finishes Bitter Sweet’s external uses; introduces wetland winterberry under Black Alder and begins Black Cohosh under Macrotrys."
+      },
+      {
+        "page": 830,
+        "text": "Continues Black Cohosh and labels its concentrate Macrotin; introduces Black Haw, distinguishing fruit and bark with historical miscarriage-related claims."
+      },
+      {
+        "page": 831,
+        "text": "Lists Black Locust’s shade/timber value and hazardous historical uses, then describes black pepper’s Asian cultivation and mentions fever and digestive complaints."
+      },
+      {
+        "page": 832,
+        "text": "Concludes Jordan’s unsubstantiated cholera claim and describes Black Root/Culver’s Physic and the Eclectic concentrate Leptandrin, which Gunn presents as an alternative to mercury-based Blue Mass."
+      },
+      {
+        "page": 833,
+        "text": "Concludes Leptandrin and discusses black walnut leaves in Dr. Negrier’s historical account of scrofula; Gunn distinguishes green leaves from green nuts and makes an argument for local materia medica."
+      },
+      {
+        "page": 834,
+        "text": "Finishes Black Walnut, gives willow bark as the source of salicine and introduces blackberry’s root-versus-fruit distinction."
+      },
+      {
+        "page": 835,
+        "text": "Quotes Prof. Chapman on historical bowel use of blackberry, distinguishes root syrup from fruit cordial, and opens Sanicle under Blacksnake Root."
+      },
+      {
+        "page": 836,
+        "text": "Continues sanicle with nerve, bleeding and other historical claims; describes Blessed Thistle’s European origins and opens the Red Puccoon/Blood Root identification."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d837",
+    "title": "Gunn: Medical Flora from Blood Root through Cayenne",
+    "book": "gunn-1867",
+    "first": 837,
+    "last": 850,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 837,
+        "text": "Blood Root takes its name from its orange-red juice; Gunn describes effects on the pulse, nausea and vomiting, and historical lung, liver and topical uses."
+      },
+      {
+        "page": 838,
+        "text": "Finishes Blood Root and describes Sanguinarin as a concentrated red powder he does not generally prefer; introduces Blue Cohosh and recounts historical childbirth claims."
+      },
+      {
+        "page": 839,
+        "text": "Concludes Blue Cohosh with its extract Caulophyllin, then describes wetland Blue Flag iris and its historical use as a proposed replacement for mercury in glandular complaints."
+      },
+      {
+        "page": 840,
+        "text": "Finishes Blue Flag’s concentrate Iridin then distinguishes Boneset’s historical reputation by preparation temperature and intended use; plant name relates to the leaves surrounding the stem."
+      },
+      {
+        "page": 841,
+        "text": "Finishes Boneset extract, describes blue-flowered Borage as a historical cooling drink and introduces South African Buchu leaves."
+      },
+      {
+        "page": 842,
+        "text": "Continues Buchu with urinary ‘gravel’ and uric acid, describes Bugle Weed (water hoarhound), then introduces Burdock and its burrs."
+      },
+      {
+        "page": 843,
+        "text": "Finishes Burdock, distinguishing leaves, seeds and root; introduces Burgundy Pitch as spruce resin and conflates that resin with biblical frankincense."
+      },
+      {
+        "page": 844,
+        "text": "Finishes Pitch plasters; identifies Butternut as White Walnut and mentions Revolutionary War use; then Sweet Flag/Calamus and Camphor trade through Canton."
+      },
+      {
+        "page": 845,
+        "text": "Camphor’s reported historical uses appear alongside a poison warning; Caraway’s culinary and flavoring roles precede an introduction to Cardamom."
+      },
+      {
+        "page": 846,
+        "text": "Finishes Cardamom’s flavoring and carminative uses, describes the square stalk underlying Carpenter’s Square, and starts cultivated carrot."
+      },
+      {
+        "page": 847,
+        "text": "Contrasts cultivated and wild carrot and historical urinary uses; introduces castor oil and its castor-bean source."
+      },
+      {
+        "page": 848,
+        "text": "Finishes castor oil, then discusses Catechu gum from an East Indian tree as a historical astringent and Catnip as a naturalized European plant."
+      },
+      {
+        "page": 849,
+        "text": "Finishes Catnip, then describes commercial/adulterated Cayenne and attributes historic scarlet-fever use to Dr. Stephens."
+      },
+      {
+        "page": 850,
+        "text": "Continues Cayenne through a quote from Parkinson’s 1640 herbal; discusses circulation and historical cholera and obstetric claims without establishing their validity."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d851",
+    "title": "Gunn: Medical Flora from Touch-me-not through Cotton",
+    "book": "gunn-1867",
+    "first": 851,
+    "last": 860,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 851,
+        "text": "Concludes cayenne; ‘Celandine’ here means touch-me-not, named for bursting seedpods; American Centaury and Roman Chamomile follow."
+      },
+      {
+        "page": 852,
+        "text": "Continues chamomile flowers, then discusses hardwood charcoal as an absorbent, historic antiseptic and dentifrice ingredient."
+      },
+      {
+        "page": 853,
+        "text": "Describes Checkerberry as Mitchella repens and credits Dr. Smith for an account of historical Indigenous childbirth use; contrasts Ceylon and Chinese cinnamon."
+      },
+      {
+        "page": 854,
+        "text": "Finishes Cinnamon; Cleavers/Goosegrass is associated with urinary complaints, and cloves are identified as dried unopened flower buds."
+      },
+      {
+        "page": 855,
+        "text": "Concludes cloves, records a nonbotanical cobweb entry, and distinguishes Colchicum/Meadow Saffron as a historically used poison."
+      },
+      {
+        "page": 856,
+        "text": "Finishes Colchicum; introduces collodion as ‘Liquid Cuticle,’ and describes Colocynth or Bitter Apple, including serious gastrointestinal harm."
+      },
+      {
+        "page": 857,
+        "text": "Finishes Colocynth; compares African and American Colombo as historically used bitter tonics with different geographical and botanical origins."
+      },
+      {
+        "page": 858,
+        "text": "Finishes American Colombo and discusses garden Comfrey; begins Conium under Poison Hemlock and Poison Parsley."
+      },
+      {
+        "page": 859,
+        "text": "Continues poisonous Conium extracts, describes coriander’s differing odor when fresh versus dried, and starts Corn Snake Root/Rattlesnake’s Master."
+      },
+      {
+        "page": 860,
+        "text": "Continues Corn Snake Root’s false historical antidote reputation; opens cotton as a late addition to the materia medica and records historical reproductive claims."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d861",
+    "title": "Gunn: Medical Flora from Cowhage through Erigeron",
+    "book": "gunn-1867",
+    "first": 861,
+    "last": 870,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 861,
+        "text": "Finishes Cotton, describes the severe itching from Cowhage pod hairs and its unsafe historical use for worms, then starts Cow Parsnep or Masterwort."
+      },
+      {
+        "page": 862,
+        "text": "Continues Cow Parsnep; warns that Croton Oil is exceptionally drastic and irritant, then opens the Cubebs/Java Pepper entry."
+      },
+      {
+        "page": 863,
+        "text": "Finishes Cubebs with Gunn’s clinical opinions and observed flushing; introduces Cutting Almond/Nephritic Plant, named for the abruptly ending roots."
+      },
+      {
+        "page": 864,
+        "text": "Finishes Cutting Almond’s urinary associations. Distinguishes dandelion leaves served as greens from root in historical liver preparations."
+      },
+      {
+        "page": 865,
+        "text": "Concludes Dandelion; lists the aliases Devil’s Bit/Backache Root/Gay Feather and compares dewberry or creeping blackberry with higher-growing blackberry."
+      },
+      {
+        "page": 866,
+        "text": "Foxglove toxicity and its historically described pulse-slowing appear with Dittany/Stone Mint and the opening of Dogtooth Violet."
+      },
+      {
+        "page": 867,
+        "text": "Finishes mottled-leaf, nodding-flowered Dogtooth Violet and treats flowering Dogwood as a historical substitute for imported cinchona; Dragon’s Claw begins."
+      },
+      {
+        "page": 868,
+        "text": "Dragon’s Claw is described as leafless and hard to find outside Eclectic retailers; Dwarf Elder is printed as Aralia hispida, and the true elder entry begins separately."
+      },
+      {
+        "page": 869,
+        "text": "Records elder pith’s nonmedical uses and distinctions among flower, berry and bark; Elecampane precedes an introduction to Ergot or spurred rye."
+      },
+      {
+        "page": 870,
+        "text": "Finishes Ergot’s historically managed labor role and severe reproductive dangers; introduces Canada Fleabane/Erigeron, in which Gunn emphasizes volatile oil."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d871",
+    "title": "Gunn: Medical Flora from Erigeron through Grapevine",
+    "book": "gunn-1867",
+    "first": 871,
+    "last": 878,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 871,
+        "text": "Finishes Canada Fleabane and its oil, distinguishes common and sweet fennel, and opens feverfew with historical claims about chorea."
+      },
+      {
+        "page": 872,
+        "text": "Finishes feverfew; Fire Weed’s name is linked to burned ground and Gunn connects it to a then-popular patent medicine; starts Five-finger/Cinquefoil."
+      },
+      {
+        "page": 873,
+        "text": "Finishes Five-finger; distinguishes flaxseed mucilage and linseed oil; Gamboge resin and its severe purgative effects precede garlic."
+      },
+      {
+        "page": 874,
+        "text": "Continues historically wide-ranging garlic claims, some unsafe, then opens Gunn’s Gentian entry as Triosteum perfoliatum rather than true gentian."
+      },
+      {
+        "page": 875,
+        "text": "Finishes Horse Ginseng/Yellow Gentian and describes Geranium maculatum as Crane’s Bill or Alum Root; opens common Ginger."
+      },
+      {
+        "page": 876,
+        "text": "Continues Ginger’s role in Thomsonian Composition and its flavoring use, including Ginger Pop; describes American ginseng’s appearance and historical uses."
+      },
+      {
+        "page": 877,
+        "text": "Contrasts Golden Seal from the previous Ginseng by root color and form; names Hydrastin, then introduces distinct Golden Thread with thin yellow roots."
+      },
+      {
+        "page": 878,
+        "text": "Finishes Golden Thread and begins Grapevine, including comments on adulterated wine and a detailed, attributed Louisville dropsy anecdote."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d879",
+    "title": "Gunn: American viticulture, old trade resins, and Medical Flora G–I",
+    "book": "gunn-1867",
+    "first": 879,
+    "last": 886,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 879,
+        "text": "Concludes the dropsy anecdote and presents a long economic argument for growing Catawba, naming Western states, quoted prices and contemporary viticulture manuals."
+      },
+      {
+        "page": 880,
+        "text": "Continues bibliography and profiles American varieties Catawba, Isabella, Alexander, Elsinburg, Bland/Powell, Ohio and Horton’s Virginia Seedling; describes Cincinnati wine production."
+      },
+      {
+        "page": 881,
+        "text": "Concludes variety list with Missouri, Lenoir and White Scuppernong; returns to plants with Ground Ivy or Gill-over-the-ground and gum arabic."
+      },
+      {
+        "page": 882,
+        "text": "Finishes gum arabic as a demulcent and pill binder, explains West Indian Gum Guaiac/Lignum Vitae, and opens Red Sea Gum Myrrh."
+      },
+      {
+        "page": 883,
+        "text": "Finishes myrrh as the main ingredient in Number Six; distinguishes North American hemlock tree resin and oil before introducing Hoarhound."
+      },
+      {
+        "page": 884,
+        "text": "Concludes Hoarhound; compares Hollyhock roots with marsh-mallow and discusses hops and the yellow granular substance Lupuline."
+      },
+      {
+        "page": 885,
+        "text": "Finishes Horsemint; describes Black Henbane as a narcotic poison, then Hyssop and the start of Iceland Moss."
+      },
+      {
+        "page": 886,
+        "text": "Completes Iceland Moss as a historical nourishing material, describes white Monotropa called Ice Plant or Fit Plant, and opens Indian Arrow/Wahoo."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1867-d887",
+    "title": "Gunn: Medical Flora from Wahoo through Lobelia",
+    "book": "gunn-1867",
+    "first": 887,
+    "last": 900,
+    "method": "Read all available page prose; indexed historical topics without reproducing hazardous formula directions.",
+    "pages": [
+      {
+        "page": 887,
+        "text": "Finishes Wahoo’s red fruit and root bark; explains the paired leaves forming a cup in Silphium and distinguishes the related Rosin Weed."
+      },
+      {
+        "page": 888,
+        "text": "Finishes Silphium; compares Indian Hemp (Apocynum cannabinum) with Bitter Root, then opens Wake Robin/Indian Turnip."
+      },
+      {
+        "page": 889,
+        "text": "Finishes Indian Turnip with Gunn’s reservations about the dried root; ipecac’s South American provenance and multiple historical roles precede Iron Weed."
+      },
+      {
+        "page": 890,
+        "text": "Concludes Iron Weed; records ironwood’s hard white sapwood uses and heartwood medicine, then introduces Mexican Jalap and its place-name origin."
+      },
+      {
+        "page": 891,
+        "text": "Finishes Jalap with Gunn’s account of its decline after Podophyllin; describes Jerusalem Oak/Worm Seed and opens fragrant yellow Jessamine."
+      },
+      {
+        "page": 892,
+        "text": "Describes the historical fever claims for Gelsemium and dangerous effects such as double vision, drooping eyelids and prostration."
+      },
+      {
+        "page": 893,
+        "text": "Distinguishes juniper berries from their oil; compares Kino with Catechu and describes the moccasin-shaped Lady’s Slipper and its aliases."
+      },
+      {
+        "page": 894,
+        "text": "Finishes Lady’s Slipper as a historical Valerian substitute; opens potentially toxic Larkspur and Mountain Laurel, with a warning about sheep."
+      },
+      {
+        "page": 895,
+        "text": "Continues Mountain Laurel’s toxic effects and names that signal livestock harms; opens Life Root or ‘Female Regulator’ under Senecio gracilis."
+      },
+      {
+        "page": 896,
+        "text": "Finishes Life Root; links liquorice to flavoring and cough candy; identifies Hepatica in the Liverwort entry and begins Lobelia’s description."
+      },
+      {
+        "page": 897,
+        "text": "Continues Lobelia: disputes discovery by Samuel Thomson, relates Penobscot use according to Gunn, and quotes the reputation of lobelia in British practice."
+      },
+      {
+        "page": 898,
+        "text": "Continues Lobelia with accounts attributed to Cutler and Eberle and describes significant adverse effects despite Gunn’s historical defense."
+      },
+      {
+        "page": 899,
+        "text": "Continues Lobelia with dangerous and unsupported snakebite/rabies claims as well as historical croup and cough roles."
+      },
+      {
+        "page": 900,
+        "text": "Closes discussion of Lobelia in asthma and of leaves/seeds as historical preparations, before starting a distinct Lobelia cardinalis entry."
+      }
+    ],
+    "threads": []
+  },
+  {
     "id": "gunn1867-901-961",
     "title": "Revised Medical Flora and historical preparation",
     "book": "gunn-1867",
@@ -33215,7 +33868,7 @@
       },
       {
         "page": 963,
-        "text": "Only isolated OCR marks after the nursing divider; leaf type unverified."
+        "text": "Blank reverse of the nursing division title."
       },
       {
         "page": 964,
@@ -33455,7 +34108,7 @@
       },
       {
         "page": 1017,
-        "text": "Only an isolated OCR mark after the anatomy divider."
+        "text": "Unprinted back of the anatomy division title."
       }
     ],
     "threads": [
@@ -33501,11 +34154,11 @@
       },
       {
         "page": 1024,
-        "text": "No OCR was extracted immediately before the Figure 2 leaf; confirm figure from imagery if available."
+        "text": "Figure 1: anterior view of the labeled skeleton."
       },
       {
         "page": 1025,
-        "text": "Figure 2 caption fragment is recoverable; adjacent text identifies the two skeleton diagrams."
+        "text": "Figure 2: posterior view of the labeled skeleton."
       },
       {
         "page": 1026,
@@ -33541,11 +34194,11 @@
       },
       {
         "page": 1034,
-        "text": "Figure 3 caption identifies front view of the muscles."
+        "text": "Figure 3: anterior view of the muscles."
       },
       {
         "page": 1035,
-        "text": "Figure 4 caption identifies back view of the muscles."
+        "text": "Figure 4: posterior view of the muscles."
       },
       {
         "page": 1036,
@@ -33823,7 +34476,7 @@
       },
       {
         "page": 1097,
-        "text": "No OCR was extracted at this intervening position."
+        "text": "Unprinted reverse before Domestic and Sanitary Economy."
       }
     ],
     "threads": []
@@ -34175,7 +34828,7 @@
       },
       {
         "page": 1169,
-        "text": "No OCR after the Royce divider; leaf type unverified."
+        "text": "Blank reverse of the Physical Culture division title."
       },
       {
         "page": 1170,
@@ -34557,35 +35210,35 @@
       },
       {
         "page": 1250,
-        "text": "No OCR was extracted after the publisher's catalogue."
+        "text": "Blank rear leaf."
       },
       {
         "page": 1251,
-        "text": "No OCR was extracted at this end position."
+        "text": "Blank rear leaf."
       },
       {
         "page": 1252,
-        "text": "A small glyph only was extracted; no continuous text."
+        "text": "Blank rear leaf with a small mark."
       },
       {
         "page": 1253,
-        "text": "No OCR was extracted at this end position."
+        "text": "Blank rear leaf."
       },
       {
         "page": 1254,
-        "text": "No OCR was extracted at this end position."
+        "text": "Blank rear leaf."
       },
       {
         "page": 1255,
-        "text": "No OCR was extracted at this end position."
+        "text": "Marbled rear endpaper."
       },
       {
         "page": 1256,
-        "text": "No OCR was extracted at this end position."
+        "text": "Marbled rear pastedown."
       },
       {
         "page": 1257,
-        "text": "No OCR was extracted at the final position."
+        "text": "Decorated exterior back cover."
       }
     ],
     "threads": [

@@ -58457,5 +58457,949 @@
         "Discutient in Gunn’s formulary"
       ]
     }
+  },
+  {
+    "id": "beard-occupational-death-table",
+    "category": "Medical history",
+    "title": "How Beard's historical occupation table counts deaths",
+    "summary": "The 1866 registration table and its longer statewide series tabulate recorded deaths among adults over twenty whose occupation was stated. They report counts and aggregate or average ages, not occupation-specific death rates. Digital pages 346–352 preserve the sideways table, but unrestricted OCR garbles individual figures.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 346,
+        "label": "Beard, 1869, digital leaf 346"
+      },
+      {
+        "book": "beard-1869",
+        "page": 347,
+        "label": "Beard, 1869, digital leaf 347"
+      },
+      {
+        "book": "beard-1869",
+        "page": 348,
+        "label": "Beard, 1869, digital leaf 348"
+      },
+      {
+        "book": "beard-1869",
+        "page": 349,
+        "label": "Beard, 1869, digital leaf 349"
+      },
+      {
+        "book": "beard-1869",
+        "page": 350,
+        "label": "Beard, 1869, digital leaf 350"
+      },
+      {
+        "book": "beard-1869",
+        "page": 351,
+        "label": "Beard, 1869, digital leaf 351"
+      },
+      {
+        "book": "beard-1869",
+        "page": 352,
+        "label": "Beard, 1869, digital leaf 352"
+      }
+    ],
+    "reference": {
+      "kind": "Medical history",
+      "meaning": "The 1866 registration table and its longer statewide series tabulate recorded deaths among adults over twenty whose occupation was stated. They report counts and aggregate or average ages, not occupation-specific death rates. Digital pages 346–352 preserve the sideways table, but unrestricted OCR garbles individual figures.",
+      "aliases": [
+        "occupational health",
+        "historical statistics",
+        "registered deaths",
+        "Massachusetts"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-collyrium-eye-water",
+    "title": "Collyrium: historical eye waters",
+    "summary": "‘Collyrium’ is the formulary’s label for eye water. Gunn’s entries illustrate hazardous nineteenth-century eye preparations, including one containing lead and another containing opium.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 785,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 786,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "‘Collyrium’ is the formulary’s label for eye water. Gunn’s entries illustrate hazardous nineteenth-century eye preparations, including one containing lead and another containing opium.",
+      "aliases": [
+        "Collyrium: historical eye waters"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-poultice-purpose",
+    "title": "Poultices and their historical classifications",
+    "summary": "Gunn describes a poultice as a soft external application and categorizes preparations by intended effect: cooling, stimulating, dispersing a swelling, promoting suppuration, or softening tissue.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 792,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes a poultice as a soft external application and categorizes preparations by intended effect: cooling, stimulating, dispersing a swelling, promoting suppuration, or softening tissue.",
+      "aliases": [
+        "Poultices and their historical classifications"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-mercury-footnote",
+    "title": "Gunn’s internal mercury disclaimer",
+    "summary": "Gunn’s pediatric dose chapter gives calomel as a familiar historical example, yet the footnote expressly rejects internal use of calomel and Blue Pill. The juxtaposition is important when interpreting what his manual describes versus endorses.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 794,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn’s pediatric dose chapter gives calomel as a familiar historical example, yet the footnote expressly rejects internal use of calomel and Blue Pill. The juxtaposition is important when interpreting what his manual describes versus endorses.",
+      "aliases": [
+        "Gunn’s internal mercury disclaimer"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-flora-intro",
+    "title": "Gunn’s defense of vegetable medicines",
+    "summary": "Gunn introduces his flora by contrasting plant remedies with aggressive mineral drugging and by grounding his argument in providence and reliance on nature. This is the book’s historical philosophy rather than evidence that plants are uniformly safe.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 796,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 797,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 798,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn introduces his flora by contrasting plant remedies with aggressive mineral drugging and by grounding his argument in providence and reliance on nature. This is the book’s historical philosophy rather than evidence that plants are uniformly safe.",
+      "aliases": [
+        "Gunn’s defense of vegetable medicines"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-aloes-trade-provenance",
+    "title": "Cape, Socotrine and Barbados aloes",
+    "summary": "Gunn distinguishes the trade labels and argues that Cape aloes were commonly sold under the more desirable Socotrine name. The entry concerns a hardened leaf exudate, not modern aloe gel.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 800,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 801,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes the trade labels and argues that Cape aloes were commonly sold under the more desirable Socotrine name. The entry concerns a hardened leaf exudate, not modern aloe gel.",
+      "aliases": [
+        "Cape, Socotrine and Barbados aloes"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-balsams-four-trade-names",
+    "title": "Four balsams in Gunn’s Materia Medica",
+    "summary": "Gunn distinguishes Copaiva, Canada balsam or balsam of fir, balsam of Peru, and balsam of Tolu by source, trade and physical characteristics. He notes that Tolu’s flavor helped make it a common historical cough-mixture ingredient.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 805,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 806,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 807,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn distinguishes Copaiva, Canada balsam or balsam of fir, balsam of Peru, and balsam of Tolu by source, trade and physical characteristics. He notes that Tolu’s flavor helped make it a common historical cough-mixture ingredient.",
+      "aliases": [
+        "Four balsams in Gunn’s Materia Medica"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-bayberry-wax",
+    "title": "Bayberry wax and root bark",
+    "summary": "Gunn separates wax from the berries, used in candles, shaving soap and sealing wax, from the root bark in historical medicines. He identifies bayberry as a principal ingredient in Thomsonian Composition Powder.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 808,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 809,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn separates wax from the berries, used in candles, shaving soap and sealing wax, from the root bark in historical medicines. He identifies bayberry as a principal ingredient in Thomsonian Composition Powder.",
+      "aliases": [
+        "Bayberry wax and root bark"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-benne-sesame-leaves",
+    "title": "Benne leaves in Gunn’s Medical Flora",
+    "summary": "Gunn identifies benne as sesame and documents the use of the mucilaginous leaves, rather than the familiar seeds, in nineteenth-century Southern and West Indian practice for summer bowel complaints.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 826,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn identifies benne as sesame and documents the use of the mucilaginous leaves, rather than the familiar seeds, in nineteenth-century Southern and West Indian practice for summer bowel complaints.",
+      "aliases": [
+        "Benne leaves in Gunn’s Medical Flora"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-bittersweet-name-confusion",
+    "title": "Two plants historically called Bitter Sweet",
+    "summary": "Gunn’s Bitter Sweet entry names the North American staff-tree vine; its explicit warning distinguishes woody nightshade, Solanum dulcamara, which shared the vernacular name. The page is useful for interpreting historical names, not identifying edible plants.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 828,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn’s Bitter Sweet entry names the North American staff-tree vine; its explicit warning distinguishes woody nightshade, Solanum dulcamara, which shared the vernacular name. The page is useful for interpreting historical names, not identifying edible plants.",
+      "aliases": [
+        "Two plants historically called Bitter Sweet"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gunn-concentrated-remedies",
+    "title": "From roots to named Eclectic extracts",
+    "summary": "Three entries pair plants with named concentrated preparations: Apocynin with Bitter Root, Macrotin with Black Cohosh, and Leptandrin with Black Root. Gunn describes Leptandrin as a precipitated resin and favored it over Blue Mass, giving a concrete example of Eclectic drug substitution.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 827,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 830,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 832,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Three entries pair plants with named concentrated preparations: Apocynin with Bitter Root, Macrotin with Black Cohosh, and Leptandrin with Black Root. Gunn describes Leptandrin as a precipitated resin and favored it over Blue Mass, giving a concrete example of Eclectic drug substitution.",
+      "aliases": [
+        "From roots to named Eclectic extracts"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-blackberry-root-vs-fruit",
+    "title": "Blackberry root and fruit in Gunn’s account",
+    "summary": "Gunn attributes astringent historical uses to blackberry and distinguishes two separate preparations: a syrup from the root and a cordial from the ripe fruit. He quotes Philadelphia physician Nathaniel Chapman on the timing of use in dysentery.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 834,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 835,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn attributes astringent historical uses to blackberry and distinguishes two separate preparations: a syrup from the root and a cordial from the ripe fruit. He quotes Philadelphia physician Nathaniel Chapman on the timing of use in dysentery.",
+      "aliases": [
+        "Blackberry root and fruit in Gunn’s account"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-three-named-plant-extracts",
+    "title": "Sanguinarin, Caulophyllin and Iridin",
+    "summary": "Gunn names an Eclectic concentrate for each successive plant: Blood Root, Blue Cohosh and Blue Flag. He explicitly prefers no routine concentration for Blood Root because the historical material was already considered powerful.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 838,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 839,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 840,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn names an Eclectic concentrate for each successive plant: Blood Root, Blue Cohosh and Blue Flag. He explicitly prefers no routine concentration for Blood Root because the historical material was already considered powerful.",
+      "aliases": [
+        "Sanguinarin, Caulophyllin and Iridin"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-parkins-cayenne-1640",
+    "title": "A seventeenth-century voice in Gunn’s Cayenne entry",
+    "summary": "Gunn explicitly reproduces an old passage he attributes to botanist John Parkinson’s 1640 work, drawing attention to its quaint language. The entry illustrates how a nineteenth-century botanical manual incorporated earlier claims as historical testimony.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 849,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 850,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn explicitly reproduces an old passage he attributes to botanist John Parkinson’s 1640 work, drawing attention to its quaint language. The entry illustrates how a nineteenth-century botanical manual incorporated earlier claims as historical testimony.",
+      "aliases": [
+        "A seventeenth-century voice in Gunn’s Cayenne entry"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gunn-butternut-revolution",
+    "title": "Butternut in Revolutionary War medicine",
+    "summary": "Gunn calls Butternut White Walnut and recounts army physicians substituting its inner bark for other cathartics in the Revolutionary War. This is Gunn’s historical report rather than independently documented military use.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 844,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn calls Butternut White Walnut and recounts army physicians substituting its inner bark for other cathartics in the Revolutionary War. This is Gunn’s historical report rather than independently documented military use.",
+      "aliases": [
+        "Butternut in Revolutionary War medicine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gunn-celandine-touch-me-not",
+    "title": "Which plant did Gunn call Celandine?",
+    "summary": "Gunn’s Celandine heading explicitly names Impatiens pallida and the vernacular Touch-me-not, explained by the pods that scatter their seeds. That is not the same plant as greater celandine (Chelidonium majus).",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 851,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn’s Celandine heading explicitly names Impatiens pallida and the vernacular Touch-me-not, explained by the pods that scatter their seeds. That is not the same plant as greater celandine (Chelidonium majus).",
+      "aliases": [
+        "Which plant did Gunn call Celandine?"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-liquid-cuticle",
+    "title": "Collodion, or liquid cuticle",
+    "summary": "Gunn records ‘Liquid Cuticle’ as a surgical nickname for collodion; he describes its transparent, flexible film as an artificial skin. The item appears in a flora beside plant entries even though it is a manufactured material.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 856,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn records ‘Liquid Cuticle’ as a surgical nickname for collodion; he describes its transparent, flexible film as an artificial skin. The item appears in a flora beside plant entries even though it is a manufactured material.",
+      "aliases": [
+        "Collodion, or liquid cuticle"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-colombo-two-roots",
+    "title": "African and American Colombo roots",
+    "summary": "Gunn separates marketed African Colombo (historically Cocculus palmatus and called Kalumb) from American Colombo (Frasera caroliniensis). He says dried slices look similar but questions whether the imported material is better.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 857,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 858,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn separates marketed African Colombo (historically Cocculus palmatus and called Kalumb) from American Colombo (Frasera caroliniensis). He says dried slices look similar but questions whether the imported material is better.",
+      "aliases": [
+        "African and American Colombo roots"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-cowhage-bristles",
+    "title": "Why Cowhage pod hairs mattered",
+    "summary": "Gunn separates the irritating hairs from the rest of the Cowhage pod and describes the intense itching from contact. The hairs also entered an obsolete worm remedy in his text; the historical mechanism and safety assertions are not a recommendation.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 861,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn separates the irritating hairs from the rest of the Cowhage pod and describes the intense itching from contact. The hairs also entered an obsolete worm remedy in his text; the historical mechanism and safety assertions are not a recommendation.",
+      "aliases": [
+        "Why Cowhage pod hairs mattered"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-croton-oil-dramatic-effects",
+    "title": "Croton oil as a drastic purgative",
+    "summary": "Gunn classifies imported Croton Oil by how violently it affects the bowel and notes it could raise a blister on the skin. The entry helps distinguish the historical term ‘drastic’ from a mild laxative.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 862,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn classifies imported Croton Oil by how violently it affects the bowel and notes it could raise a blister on the skin. The entry helps distinguish the historical term ‘drastic’ from a mild laxative.",
+      "aliases": [
+        "Croton oil as a drastic purgative"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-foxglove-toxic-description",
+    "title": "Foxglove poisoning in Gunn’s account",
+    "summary": "Gunn’s Digitalis entry describes a slowing, weakening pulse and severe symptoms including delirium and convulsions. This is a historical recognition of toxicity, not guidance for handling overdose or for homemade foxglove preparations.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 866,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn’s Digitalis entry describes a slowing, weakening pulse and severe symptoms including delirium and convulsions. This is a historical recognition of toxicity, not guidance for handling overdose or for homemade foxglove preparations.",
+      "aliases": [
+        "Foxglove poisoning in Gunn’s account"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-elder-pith-spiles",
+    "title": "Elder pith, sugar tapping and popguns",
+    "summary": "Gunn notes that the jointed elder stalk contains soft pith and had nonmedical uses, as spiles for tapping sugar trees and in children’s popguns. The detail sits beside the flora’s usual descriptions of flowers, berries and roots.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 868,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 869,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn notes that the jointed elder stalk contains soft pith and had nonmedical uses, as spiles for tapping sugar trees and in children’s popguns. The detail sits beside the flora’s usual descriptions of flowers, berries and roots.",
+      "aliases": [
+        "Elder pith, sugar tapping and popguns"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-fireweed-kennedy",
+    "title": "Fire Weed and a nineteenth-century patent medicine",
+    "summary": "Gunn derives the common name from the herb’s appearance in burned areas and guesses it was the basis of the commercial product ‘Kennedy’s Medical Discovery.’ The recipe is not independently confirmed by his assertion.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 872,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn derives the common name from the herb’s appearance in burned areas and guesses it was the basis of the commercial product ‘Kennedy’s Medical Discovery.’ The recipe is not independently confirmed by his assertion.",
+      "aliases": [
+        "Fire Weed and a nineteenth-century patent medicine"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gentian-horse-ginseng",
+    "title": "Gunn’s historical Yellow Gentian was Horse Ginseng",
+    "summary": "Gunn applies Yellow Gentian, Horse Ginseng and Feverwort to Triosteum perfoliatum in this entry. The name does not identify true Gentiana, nor is this the American Ginseng described separately two leaves later.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 874,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 875,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 876,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn applies Yellow Gentian, Horse Ginseng and Feverwort to Triosteum perfoliatum in this entry. The name does not identify true Gentiana, nor is this the American Ginseng described separately two leaves later.",
+      "aliases": [
+        "Gunn’s historical Yellow Gentian was Horse Ginseng"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-golden-root-name-distinctions",
+    "title": "Golden Seal, Golden Thread and Hydrastin",
+    "summary": "The consecutive headings distinguish Golden Seal (Hydrastis canadensis) from Golden Thread (Coptis trifolia); both had bitter yellow roots in the account, but ‘Hydrastin’ names the concentrated Golden Seal preparation.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 877,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 878,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The consecutive headings distinguish Golden Seal (Hydrastis canadensis) from Golden Thread (Coptis trifolia); both had bitter yellow roots in the account, but ‘Hydrastin’ names the concentrated Golden Seal preparation.",
+      "aliases": [
+        "Golden Seal, Golden Thread and Hydrastin"
+      ]
+    }
+  },
+  {
+    "id": "beard1869-erysipelas-depth",
+    "title": "Erysipelas: simple and deeper inflammation",
+    "category": "ailment",
+    "summary": "The authors distinguish redness and burning of the skin from a deeper process in which swelling can persist after fever or surface redness begins to ease. They describe the possibility of pus and tissue damage and distinguish skin injury as a possible antecedent from their older causal theories.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 618,
+        "label": "Simple versus phlegmonous erysipelas"
+      },
+      {
+        "book": "beard-1869",
+        "page": 619,
+        "label": "Persistent swelling and deeper complications"
+      }
+    ],
+    "reference": {
+      "kind": "ailment",
+      "meaning": "Historical description of superficial and deeper inflammation.",
+      "aliases": [
+        "St. Anthony's fire",
+        "phlegmonous erysipelas"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gunn-catawba-cincinnati",
+    "title": "Catawba and early Cincinnati winegrowing",
+    "summary": "Gunn turns his Grapevine article into a short survey of Western viticulture. He records Cincinnati wine figures for 1847, recommends regional manuals, and concludes that Catawba, Isabella and Alexander were the leading varieties in his estimation.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 879,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 880,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 881,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn turns his Grapevine article into a short survey of Western viticulture. He records Cincinnati wine figures for 1847, recommends regional manuals, and concludes that Catawba, Isabella and Alexander were the leading varieties in his estimation.",
+      "aliases": [
+        "Catawba and early Cincinnati winegrowing"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gum-arabic-binder",
+    "title": "Gum arabic as a historical pill binder",
+    "summary": "Gunn describes gum arabic hardening on exposure to air, dissolving into mucilage, and lending cohesion to pill masses. This explains why it recurs in the formulary without always being the main historical medicinal ingredient.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 881,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 882,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn describes gum arabic hardening on exposure to air, dissolving into mucilage, and lending cohesion to pill masses. This explains why it recurs in the formulary without always being the main historical medicinal ingredient.",
+      "aliases": [
+        "Gum arabic as a historical pill binder"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-hemlock-tree-vs-conium",
+    "title": "Hemlock tree is not poison hemlock",
+    "summary": "Gunn’s Hemlock article on bark for tanning and Canada pitch concerns a North American conifer. His distinct Conium article names poison hemlock or poison parsley and expressly calls it poisonous. The shared historical name is not a basis for substitution.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 858,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 859,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 883,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn’s Hemlock article on bark for tanning and Canada pitch concerns a North American conifer. His distinct Conium article names poison hemlock or poison parsley and expressly calls it poisonous. The shared historical name is not a basis for substitution.",
+      "aliases": [
+        "Hemlock tree is not poison hemlock"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-indian-hemp-name",
+    "title": "Which plant was Gunn’s Indian Hemp?",
+    "summary": "Gunn means Apocynum cannabinum here, not Cannabis. He compares it closely with Apocynum androsaemifolium, his Bitter Root, setting out differences in leaf and flower form and the historical tendency to use overlapping names.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 827,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 888,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn means Apocynum cannabinum here, not Cannabis. He compares it closely with Apocynum androsaemifolium, his Bitter Root, setting out differences in leaf and flower form and the historical tendency to use overlapping names.",
+      "aliases": [
+        "Which plant was Gunn’s Indian Hemp?"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-jalap-xalapa",
+    "title": "Jalap and the city of Xalapa",
+    "summary": "Gunn links the nineteenth-century name Jalap to Xalapa in Veracruz, where he says the vine grew. He then reports that May Apple Root and Podophyllin had largely displaced it in his practice context.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 890,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 891,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn links the nineteenth-century name Jalap to Xalapa in Veracruz, where he says the vine grew. He then reports that May Apple Root and Podophyllin had largely displaced it in his practice context.",
+      "aliases": [
+        "Jalap and the city of Xalapa"
+      ]
+    }
+  },
+  {
+    "id": "gunn-1867-gunn-lobelia-history",
+    "title": "Lobelia, Penobscot attribution and Thomsonian practice",
+    "summary": "Gunn credits Penobscot tradition and says Samuel Thomson brought wider attention to lobelia rather than discovering it. He criticizes applying it indiscriminately as an emetic, while also repeating unsafe claims about it. The entry preserves Gunn’s attributions rather than independently verifying them.",
+    "category": "physicians",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 896,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 897,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 898,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 899,
+        "label": "Read the source page"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 900,
+        "label": "Read the source page"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn credits Penobscot tradition and says Samuel Thomson brought wider attention to lobelia rather than discovering it. He criticizes applying it indiscriminately as an emetic, while also repeating unsafe claims about it. The entry preserves Gunn’s attributions rather than independently verifying them.",
+      "aliases": [
+        "Lobelia, Penobscot attribution and Thomsonian practice"
+      ]
+    }
+  },
+  {
+    "id": "beard-gleet",
+    "title": "Gleet (historical term)",
+    "category": "Conditions",
+    "summary": "Beard uses gleet for a persistent urethral discharge after the pain of gonorrhoea subsides. He describes its changing color, microscopy to distinguish urethral discharge from semen, and historical local and general approaches.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 636,
+        "label": "Gleet: signs, microscopy and historical care"
+      }
+    ],
+    "reference": {
+      "kind": "Historical condition",
+      "meaning": "Beard uses gleet for a persistent urethral discharge after the pain of gonorrhoea subsides. He describes its changing color, microscopy to distinguish urethral discharge from semen, and historical local and general approaches.",
+      "aliases": [
+        "Chronic urethral discharge"
+      ]
+    }
+  },
+  {
+    "id": "beard-gout-fits-chalk-stones",
+    "title": "Gout fits and chalk-stones",
+    "category": "Conditions",
+    "summary": "Beard contrasts sudden painful nocturnal attacks, often starting at the great toe, with longer-lasting stiffness and joint deformity. He cites Wollaston's identification of chalk-stones as urate of soda. His discussion of supposed internal gout also warns against misattributing unrelated symptoms.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 637,
+        "label": "Onset of acute gout"
+      },
+      {
+        "book": "beard-1869",
+        "page": 638,
+        "label": "Course and recurrent fits"
+      },
+      {
+        "book": "beard-1869",
+        "page": 639,
+        "label": "Chronic form and chalk-stones"
+      },
+      {
+        "book": "beard-1869",
+        "page": 640,
+        "label": "Cautions on supposed retrocedent gout"
+      },
+      {
+        "book": "beard-1869",
+        "page": 641,
+        "label": "Historical treatment"
+      },
+      {
+        "book": "beard-1869",
+        "page": 642,
+        "label": "Historical prevention"
+      }
+    ],
+    "reference": {
+      "kind": "Historical condition",
+      "meaning": "Beard contrasts sudden painful nocturnal attacks, often starting at the great toe, with longer-lasting stiffness and joint deformity. He cites Wollaston's identification of chalk-stones as urate of soda. His discussion of supposed internal gout also warns against misattributing unrelated symptoms.",
+      "aliases": [
+        "Acute gout",
+        "Irregular gout",
+        "Tophi"
+      ]
+    }
+  },
+  {
+    "id": "beard-hair-dye-lead",
+    "title": "Lead in nineteenth-century hair restorers",
+    "category": "Treatments",
+    "summary": "Beard reproduces chemical analyses of hair restorers that contained lead compounds, even in a preparation marketed as vegetable. He distinguishes their toxicity from silver nitrate's staining of the skin.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 648,
+        "label": "Hair dyes and first chemical analysis"
+      },
+      {
+        "book": "beard-1869",
+        "page": 649,
+        "label": "Further analyses and lead toxicity"
+      }
+    ],
+    "reference": {
+      "kind": "Historical product safety",
+      "meaning": "Beard reproduces chemical analyses of hair restorers that contained lead compounds, even in a preparation marketed as vegetable. He distinguishes their toxicity from silver nitrate's staining of the skin.",
+      "aliases": [
+        "Sugar of lead",
+        "Acetate of lead"
+      ]
+    }
+  },
+  {
+    "id": "beard-beigel-skin-microscopy",
+    "title": "Beigel's skin section under the microscope",
+    "category": "Anatomy",
+    "summary": "The book reproduces a diagram attributed to Beigel with labeled sweat ducts and surface pores, oil glands emptying into the hair sheath, and the hair bulb, shaft and root papilla. The following leaf separates descriptions of pore counts and hair color.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 644,
+        "label": "Labeled microscope section"
+      },
+      {
+        "book": "beard-1869",
+        "page": 645,
+        "label": "Pore estimates and hair color"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical illustration",
+      "meaning": "The book reproduces a diagram attributed to Beigel with labeled sweat ducts and surface pores, oil glands emptying into the hair sheath, and the hair bulb, shaft and root papilla. The following leaf separates descriptions of pore counts and hair color.",
+      "aliases": [
+        "Skin section",
+        "Hair root",
+        "Sweat ducts"
+      ]
+    }
   }
 ]
