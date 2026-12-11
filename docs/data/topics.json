@@ -5802,8 +5802,8 @@
   {
     "id": "alexander-and-samuel-thomson",
     "category": "physicians",
-    "title": "Alexander Thomson and Samuel Thomson Were Different Authors",
-    "summary": "Alexander’s New York edition includes James Oram’s publisher advertisement and opens with a chapter on the human body. Day’s later manual explicitly credits Samuel Thomson, who is named on the separate title page of the 1835 New Guide to Health. Given names are needed to keep the two writers and books apart.",
+    "title": "Alexander Thomson and Samuel Thomson wrote different handbooks",
+    "summary": "Alexander Thomson’s Family Physician names him on the 1802 title leaf, followed by James Oram’s New York imprint. Its first chapter uses the structure of the body and circulation to prepare readers for the disease chapters. Day’s manual and the 1835 New Guide to Health belong to the separate Samuel Thomson line.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -5824,11 +5824,16 @@
         "book": "thomson-1835",
         "page": 233,
         "label": "Samuel Thomson named on the Guide title page"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 5,
+        "label": "1802 title leaf naming Alexander Thomson"
       }
     ],
     "reference": {
       "kind": "People and books",
-      "meaning": "These similar author names refer to two different medical writers, not two editions of one book.",
+      "meaning": "Check the given name and title leaf before attributing a passage to either Thomson.",
       "aliases": [
         "Alexander Thomson",
         "Samuel Thomson",
@@ -8475,8 +8480,8 @@
   {
     "id": "publisher-testimonials",
     "category": "physicians",
-    "title": "The testimonials that opened Thomson’s first American edition",
-    "summary": "The publisher thanks subscribers and introduces letters from American physicians, including John R. B. Rodgers and Edward Miller. These endorsements praise accessible language and contrasts between similar complaints; they document how the edition was promoted, not whether a treatment worked.",
+    "title": "Two New York physicians introduced Thomson to American readers",
+    "summary": "In letters to printer James Oram dated March 29 and April 2, 1802, John R. B. Rodgers praises the book’s variety and readable presentation. Edward Miller singles out its opening explanation of basic principles and its contrasts between diseases apt to be confused. Both letters sit in the publisher’s advertisement, not the medical text.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -8492,14 +8497,14 @@
     },
     "reference": {
       "kind": "Reading the historical books",
-      "meaning": "A subscriber helped support publication; a certificate in this context is a printed endorsement."
+      "meaning": "A ‘certificate’ on this leaf is a recommendation printed to promote the edition."
     }
   },
   {
     "id": "medical-glossaries",
     "category": "preparations",
-    "title": "How Alexander Thomson explained technical words",
-    "summary": "Thomson’s glossary near the back brings together body parts, terms about disease and vocabulary for historical preparations. Entries such as abdomen, absorbents and acrimony show the mix of ordinary anatomy and concepts readers would otherwise need to infer from the prose.",
+    "title": "What ‘acrimony’ and ‘acute’ meant in Thomson’s glossary",
+    "summary": "Thomson defines abdomen simply as the belly. He explains acrimony as a corrosive sharpness and calls an illness acute if it is violent and tends to end quickly. The same page labels an alexipharmic as a medicine supposed to expel poisons through the skin, preserving one of the theories behind his vocabulary.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -8515,7 +8520,7 @@
     },
     "reference": {
       "kind": "Reading the historical books",
-      "meaning": "A historical glossary explains what the author meant, not what a word must mean in a modern clinical setting."
+      "meaning": "Glossaries can define both ordinary body terms and explanatory concepts that no longer carry the same medical meaning."
     }
   },
   {
@@ -19536,9 +19541,9 @@
   },
   {
     "id": "thomson-common-cough",
-    "title": "Common cough: what Thomson listened for",
+    "title": "How Thomson distinguished common coughs",
     "category": "conditions",
-    "summary": "In 1802 Alexander Thomson sorted coughs by how they sounded, whether they brought up mucus, and whether that mucus was thin or hard to clear. He also knew that some coughs persisted for years and became more noticeable during exertion. His explanation of cough after sweating stopped reflects a medical theory of the time.",
+    "summary": "Thomson notes that a cough can persist for years and become troublesome chiefly during hard exercise or overheating. He distinguishes a ‘moist’ cough from a ‘dry’ one and separately discusses irritation felt in the throat. His attempt to link some coughs with gout through blocked sweating shows how he reasoned, not an established cause.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19558,7 +19563,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "In 1802 Alexander Thomson sorted coughs by how they sounded, whether they brought up mucus, and whether that mucus was thin or hard to clear. He also knew that some coughs persisted for years and became more noticeable during exertion. His explanation of cough after sweating stopped reflects a medical theory of the time.",
+      "meaning": "Moist and dry are descriptions of the cough, not names for its underlying disease.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19576,9 +19581,9 @@
   },
   {
     "id": "thomson-pleurisy-stitch",
-    "title": "Pleurisy: a sharp stitch when breathing in",
+    "title": "Pleurisy: a sharp stitch that worsened on breathing in",
     "category": "conditions",
-    "summary": "Thomson described a sharp pain in one side of the chest that made a deep breath difficult, often with a short cough. He used the word pleurisy for inflammation of the membrane lining the chest. His separate explanation involving cold and interrupted sweating belongs to his period.",
+    "summary": "Thomson’s typical sequence starts with chills and then heat and thirst. He describes a sharp stitch on one side of the chest that increases on drawing breath; a short cough may start dry and later bring up yellowish or blood-streaked mucus. The claim that cold interrupted sweating and thereby caused the illness reflects his model.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19598,7 +19603,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson described a sharp pain in one side of the chest that made a deep breath difficult, often with a short cough. He used the word pleurisy for inflammation of the membrane lining the chest. His separate explanation involving cold and interrupted sweating belongs to his period.",
+      "meaning": "The pleura is the membrane associated with the lungs and the lining of the chest; ‘stitch’ describes the quality of the pain.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19616,9 +19621,9 @@
   },
   {
     "id": "thomson-peripneumony",
-    "title": "Peripneumony: when the lung, not its lining, was thought inflamed",
+    "title": "Peripneumony was Thomson’s term for inflammation within the lungs",
     "category": "conditions",
-    "summary": "Thomson called inflammation of the substance of the lungs peripneumony. He distinguished its wetter cough and less sharply localized pain from pleurisy. He also treated a collection inside the lung as different from one in the chest cavity around it.",
+    "summary": "Thomson describes pressure in the chest and difficult breathing with fever. In his comparison, the cough was wetter, the pain less acute and the pulse less strong than in pleurisy. He separately distinguishes a collection inside the lung (vomica in the text) from one in the surrounding chest cavity (empyema).",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19638,7 +19643,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson called inflammation of the substance of the lungs peripneumony. He distinguished its wetter cough and less sharply localized pain from pleurisy. He also treated a collection inside the lung as different from one in the chest cavity around it.",
+      "meaning": "The key distinction is location: lung substance versus the surrounding pleural membrane.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19656,9 +19661,9 @@
   },
   {
     "id": "thomson-spitting-blood",
-    "title": "Coughing up blood versus vomiting blood",
+    "title": "Coughing, vomiting and tracing the source of blood",
     "category": "conditions",
-    "summary": "Thomson described bright, frothy blood brought up by coughing and contrasted it with darker blood mixed with stomach contents. He also considered bleeding from the mouth or upper throat. These were clues in his account, not definitive tests of where bleeding began.",
+    "summary": "Thomson describes chest discomfort, a salty taste and bright, somewhat frothy blood brought up with throat-clearing or coughing. He considers bleeding from the mouth or back of the throat separately and contrasts blood mixed with stomach contents. He says the order of coughing and vomiting could sometimes suggest a source, not settle it.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19678,7 +19683,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson described bright, frothy blood brought up by coughing and contrasted it with darker blood mixed with stomach contents. He also considered bleeding from the mouth or upper throat. These were clues in his account, not definitive tests of where bleeding began.",
+      "meaning": "‘Spitting blood’ in this chapter is an initial observation, not proof of where the bleeding originated.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19696,9 +19701,9 @@
   },
   {
     "id": "thomson-pulmonary-consumption",
-    "title": "Pulmonary consumption: wasting, cough and the question of contagion",
+    "title": "Pulmonary consumption: from dry cough to club-shaped fingertips",
     "category": "conditions",
-    "summary": "Thomson’s description includes weight loss, sweats, cough, sometimes blood in the sputum, and club-shaped fingertips. He considered exposure to fumes, confinement and family susceptibility. He reported contagion as a disputed explanation rather than an established cause.",
+    "summary": "Thomson records dry cough and chest discomfort at the beginning, weakening sweats and lost appetite, and later sputum that could contain blood. He also describes fingertips becoming club-like and nails more convex. Arsenic fumes, damp air, inheritance and contagion are among very different explanations he reports.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19718,7 +19723,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson’s description includes weight loss, sweats, cough, sometimes blood in the sputum, and club-shaped fingertips. He considered exposure to fumes, confinement and family susceptibility. He reported contagion as a disputed explanation rather than an established cause.",
+      "meaning": "‘Consumption’ was a historical label for wasting illness; an old account cannot by itself establish tuberculosis in an individual case.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19736,9 +19741,9 @@
   },
   {
     "id": "thomson-hectic-heberden",
-    "title": "Hectic fever: why the intervals mattered to Heberden",
+    "title": "When hectic fever did not keep a regular schedule",
     "category": "conditions",
-    "summary": "In the account quoted by Thomson, William Heberden distinguishes the erratic chills and sweats of hectic fever from the pattern of an intermittent fever. In particular, fever could remain between episodes. The discussion treats it as a pattern occurring in different illnesses, rather than a single disease with one remedy.",
+    "summary": "Heberden, quoted by Thomson, says a true intermittent fever has clearer stages of cold, heat and sweat and more complete intervals. In hectic fever, chills could pass straight into sweating and an unusually quick pulse could persist between episodes. Heberden also records exceptions in which serious wasting occurred without a consistently fast pulse.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19758,7 +19763,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "In the account quoted by Thomson, William Heberden distinguishes the erratic chills and sweats of hectic fever from the pattern of an intermittent fever. In particular, fever could remain between episodes. The discussion treats it as a pattern occurring in different illnesses, rather than a single disease with one remedy.",
+      "meaning": "A remission is a lessening of symptoms, not necessarily a symptom-free interval.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19776,9 +19781,9 @@
   },
   {
     "id": "thomson-nervous-consumption",
-    "title": "Nervous consumption: wasting without the usual lung symptoms",
+    "title": "‘Nervous consumption’ meant wasting without a marked cough",
     "category": "conditions",
-    "summary": "Thomson used this term for progressive wasting with weakness or poor appetite but little fever, cough or difficulty breathing. He considered inadequate nourishment, drinking and digestive problems, while acknowledging cases without an obvious cause.",
+    "summary": "Thomson calls this condition atrophy or tabes. He describes pallor, dislike of solid food, poor digestion and weakness without remarkable fever, cough or trouble breathing. Lack of nourishment and heavy drinking are among causes he considered, but he acknowledges cases that began without an evident explanation.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19798,7 +19803,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson used this term for progressive wasting with weakness or poor appetite but little fever, cough or difficulty breathing. He considered inadequate nourishment, drinking and digestive problems, while acknowledging cases without an obvious cause.",
+      "meaning": "Tabes describes wasting in this entry; it does not identify one modern disease or its cause.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19816,9 +19821,9 @@
   },
   {
     "id": "thomson-enteritis",
-    "title": "Enteritis and the severe illness called ‘iliac passion’",
+    "title": "Enteritis and what Thomson called ‘iliac passion’",
     "category": "conditions",
-    "summary": "Thomson described intestinal inflammation with intense abdominal pain, tenderness, swelling and vomiting. He used ‘iliac passion’ for a particularly severe presentation and listed physical explanations such as a tumor or one section of bowel slipping into another, alongside period theories.",
+    "summary": "Thomson describes very sharp abdominal pain that varies with the area affected, swelling, vomiting and tenderness even to a light touch around the navel. Alongside period explanations involving cold or food, he names tumors and one loop of bowel telescoping into another. He reserves ‘iliac passion’ for the extreme vomiting presentation in this chapter.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19838,7 +19843,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson described intestinal inflammation with intense abdominal pain, tenderness, swelling and vomiting. He used ‘iliac passion’ for a particularly severe presentation and listed physical explanations such as a tumor or one section of bowel slipping into another, alongside period theories.",
+      "meaning": "Intussusception is the telescoping of one segment of bowel into the next; it is the physical explanation Thomson calls introssusception.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19856,9 +19861,9 @@
   },
   {
     "id": "thomson-ague-cake",
-    "title": "Ague-cake: a swelling that outlasted bouts of fever",
+    "title": "Why an ‘ague-cake’ could mean spleen or liver",
     "category": "conditions",
-    "summary": "Thomson used ‘ague-cake’ for a hard enlargement that persisted after bouts of intermittent or remittent fever. The name could refer to the spleen or liver. His account records the sequence but does not demonstrate how the swelling developed.",
+    "summary": "Thomson describes a spleen that could remain enlarged and hard long after some bouts of intermittent or remittent fever. He calls this an ague-cake, then adds that writers used the same name for a hard swelling of the liver after intermittent fever.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19878,7 +19883,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson used ‘ague-cake’ for a hard enlargement that persisted after bouts of intermittent or remittent fever. The name could refer to the spleen or liver. His account records the sequence but does not demonstrate how the swelling developed.",
+      "meaning": "‘Ague’ names recurring fever here; the word ‘cake’ describes the persistent firm swelling, not a separate kind of fever.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19896,9 +19901,9 @@
   },
   {
     "id": "thomson-kidney-inflammation",
-    "title": "Kidney inflammation versus back pain from movement",
+    "title": "Kidney pain versus lumbago in Thomson’s comparison",
     "category": "conditions",
-    "summary": "Thomson contrasted pain following the course of the ureter, accompanied by changes in urination, with lumbago, in which moving the trunk made the pain worse. He also noted that urine could be dark in some cases and colorless in others.",
+    "summary": "Thomson notes pain shooting along the ureter and frequent scant urination, often deep red in his account but sometimes colorless. He says moving the trunk worsened what he called rheumatic pain of the loins more than kidney pain. He associates pain radiating along the urinary tract particularly with a stone.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19918,7 +19923,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson contrasted pain following the course of the ureter, accompanied by changes in urination, with lumbago, in which moving the trunk made the pain worse. He also noted that urine could be dark in some cases and colorless in others.",
+      "meaning": "Lumbago denotes pain of the loins or lower back; the ureter carries urine from a kidney to the bladder.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19936,9 +19941,9 @@
   },
   {
     "id": "thomson-hemicrania",
-    "title": "Hemicrania: Thomson’s name for one-sided headache",
+    "title": "Hemicrania described how much of the head hurt",
     "category": "conditions",
-    "summary": "Thomson classified headache by where and how extensively it hurt. Hemicrania occupied one side of the head; he distinguished it from more widespread pain and pain fixed to a small spot. His list of possible causes was separate from this description.",
+    "summary": "Thomson names hemicrania for pain on one side. His other labels cover less considerable pain (cephalalgia), more severe pain extending over the whole head (cephalaea), and pain confined to a tiny spot on one side of the forehead (clavus hystericus). He then classifies headaches separately as primary or symptomatic.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19958,7 +19963,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson classified headache by where and how extensively it hurt. Hemicrania occupied one side of the head; he distinguished it from more widespread pain and pain fixed to a small spot. His list of possible causes was separate from this description.",
+      "meaning": "The historical term hemicrania describes location; its use in the book is not proof of a migraine diagnosis.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -19976,9 +19981,9 @@
   },
   {
     "id": "thomson-water-brash",
-    "title": "Water-brash: watery fluid with upper stomach pain",
+    "title": "Water-brash: the clear fluid that accompanied stomach pain",
     "category": "conditions",
-    "summary": "Thomson used ‘water-brash’ for watery fluid brought up in association with upper stomach discomfort. The surrounding chapter offers several explanations for stomach pain but does not demonstrate one cause for water-brash.",
+    "summary": "In the chapter on what was commonly called heartburn, Thomson describes upper stomach heat, faintness or nausea. He uses water-brash more specifically when the discomfort is accompanied by a discharge of clear watery fluid that might be tasteless or acrid. The chapter lists multiple proposed causes of stomach pain without establishing a single cause for this particular sign.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -19998,7 +20003,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson used ‘water-brash’ for watery fluid brought up in association with upper stomach discomfort. The surrounding chapter offers several explanations for stomach pain but does not demonstrate one cause for water-brash.",
+      "meaning": "In this 1802 text, water-brash names the watery accompaniment to the discomfort, not every case of heartburn.",
       "aliases": []
     },
     "historicalAccounts": [
