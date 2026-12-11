@@ -30164,8 +30164,8 @@
   {
     "id": "mcg-panada",
     "category": "reference",
-    "title": "Panada and other soft foods for the Victorian sick-room",
-    "summary": "McGregor-Robertson groups panada with soft foods and simple liquids intended for sick-room meals. It belongs to the cookery section, distinct from the medical formulary that follows.",
+    "title": "Water panada and milk panada in the Victorian sickroom",
+    "summary": "The cookery chapter gives two foods under one name. Water panada starts with dry bread softened by boiling and is finished with an egg yolk. Milk panada starts by softening stale crumbs, then combines them with milk. This was a way of making a smooth food from bread that was already on hand, not the name of a proprietary medicine.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30180,7 +30180,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson groups panada with soft foods and simple liquids intended for sick-room meals. It belongs to the cookery section, distinct from the medical formulary that follows.",
       "aliases": [
         "panada",
         "sick-room food"
@@ -30190,8 +30189,8 @@
   {
     "id": "mcg-chalybeate",
     "category": "reference",
-    "title": "Chalybeate: the old term for iron-containing water",
-    "summary": "The glossary defines chalybeate by its iron content. The spring chapter compares waters using chemical analyses, which show that springs carrying the same broad label could differ in composition.",
+    "title": "What “chalybeate” told a Victorian reader about water",
+    "summary": "The glossary translates the word simply as containing iron. The mineral-water table then compares iron springs by the amount of carbonate of iron and lists other salts and carbon dioxide separately. That is why two waters could both be chalybeate and still have quite different analyses. The term identifies a constituent, not a uniform spring or formula.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30211,7 +30210,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The glossary defines chalybeate by its iron content. The spring chapter compares waters using chemical analyses, which show that springs carrying the same broad label could differ in composition.",
       "aliases": [
         "chalybeate",
         "iron waters"
@@ -30221,8 +30219,8 @@
   {
     "id": "mcg-tormina",
     "category": "reference",
-    "title": "Tormina: a historical word for griping abdominal pain",
-    "summary": "The glossary uses tormina for griping pains. It names a sensation encountered in older descriptions of bowel illness, not a diagnosis of what caused it.",
+    "title": "How to read “tormina” in an old bowel case",
+    "summary": "The glossary derives tormina from a Latin word meaning griping and points readers to the discussion of bowel illness. It is a name for the griping pain itself. If an older doctor listed tormina with other symptoms, the word does not supply an additional diagnosis or establish the cause of the cramps.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30232,7 +30230,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The glossary uses tormina for griping pains. It names a sensation encountered in older descriptions of bowel illness, not a diagnosis of what caused it.",
       "aliases": [
         "tormina",
         "griping pains"
@@ -31185,9 +31182,9 @@
   },
   {
     "id": "mr1890-delirium-tremens",
-    "title": "Delirium tremens can appear after drinking stops",
+    "title": "Why delirium tremens might begin after the drinking ended",
     "category": "Conditions",
-    "summary": "The book links the episode to cessation after habitual drinking rather than assuming it occurs during intoxication. It records tremor, fear, sleeplessness and hallucinations among the signs.",
+    "summary": "The 1890 manual notices that a person might develop trembling, sleeplessness, extreme fear, or alarming perceptions after the bout of drinking was over, even after several days of abstaining. It distinguishes that timing from being visibly intoxicated. The contrast is why a sober appearance did not rule out the connection the author was making with previous heavy drinking.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31202,7 +31199,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book links the episode to cessation after habitual drinking rather than assuming it occurs during intoxication. It records tremor, fear, sleeplessness and hallucinations among the signs.",
       "aliases": [
         "alcohol withdrawal",
         "tremor"
@@ -31211,9 +31207,9 @@
   },
   {
     "id": "mr1890-pinel-mental-care",
-    "title": "Pinel and the Victorian argument for humane care",
+    "title": "How Pinel’s example changed the question of mental care",
     "category": "History",
-    "summary": "McGregor-Robertson invokes the historical account of Pinel freeing patients from chains. The passage uses that example to argue for sympathy and care and against equating mental illness with wrongdoing or possession.",
+    "summary": "The manual uses the story of Pinel removing chains from patients to challenge the idea that people with mental illness should be treated chiefly as offenders or as possessed. The issue was not whether the patients’ distress was real, but whether restraint and punishment were the proper response. The argument asks household readers to see an illness requiring care where earlier systems had seen a person deserving confinement.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31233,7 +31229,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson invokes the historical account of Pinel freeing patients from chains. The passage uses that example to argue for sympathy and care and against equating mental illness with wrongdoing or possession.",
       "aliases": [
         "Philippe Pinel",
         "history of psychiatry"
@@ -31242,9 +31237,9 @@
   },
   {
     "id": "mr1890-hallucination-illusion-delusion",
-    "title": "Illusion, hallucination and delusion: perception versus belief",
+    "title": "Why an illusion, a hallucination, and a delusion were different observations",
     "category": "Reference",
-    "summary": "In the book’s distinction, an illusion misperceives something present, a hallucination is a perception without a corresponding external stimulus, and a delusion concerns belief rather than sensation. The terms answer different questions about what a person experiences.",
+    "summary": "The manual gives shadows mistaken for beasts as an example of misreading something present. It calls a voice heard without an external speaker a hallucination. Its examples of delusion concern what the person believes, such as being made of glass. The distinction helps a reader describe whether someone misinterpreted a stimulus, perceived something without one, or held a particular belief.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31259,7 +31254,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In the book’s distinction, an illusion misperceives something present, a hallucination is a perception without a corresponding external stimulus, and a delusion concerns belief rather than sensation. The terms answer different questions about what a person experiences.",
       "aliases": [
         "illusion",
         "hallucination",
@@ -31269,9 +31263,9 @@
   },
   {
     "id": "mr1890-general-paralysis",
-    "title": "General paralysis in McGregor-Robertson’s 1890 classification",
+    "title": "What made “general paralysis” a specific Victorian category",
     "category": "Conditions",
-    "summary": "The book groups gradual problems with movement and speech together with changes in memory and behavior. This was a historical syndrome description; its use of general paralysis is not simply a synonym for any loss of movement.",
+    "summary": "The author separates the category from a generic loss of movement by following weakness that creeps into different muscles. Indistinct speech and changes in the movement of the lips are early clues in one description; changes of mind or behavior may accompany the physical signs. The progression, not simply whether paralysis was present, is what made the author group the cases together.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31286,7 +31280,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book groups gradual problems with movement and speech together with changes in memory and behavior. This was a historical syndrome description; its use of general paralysis is not simply a synonym for any loss of movement.",
       "aliases": [
         "general paresis",
         "historical psychiatry"
@@ -31295,9 +31288,9 @@
   },
   {
     "id": "mr1890-arsenic-wallpaper",
-    "title": "Arsenical wallpaper: illness reported in papered rooms",
+    "title": "Why wallpaper entered the Victorian headache chapter",
     "category": "History",
-    "summary": "McGregor-Robertson recounts households in which headaches and nausea tracked time spent in rooms with green wallpaper. He attributes the illness to arsenic in the paper; his account of how heat affected exposure reflects the period.",
+    "summary": "The author describes people waking unrefreshed in papered bedrooms and others getting headaches after hours in a drawing room. He connects the pattern to arsenic used in some green pigments, and warns that a seller’s reassurance is not an analysis. He also thought winter fires released arsenic from the paper. That was his explanation of the seasonal pattern, separate from the reported association with the rooms.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31312,7 +31305,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson recounts households in which headaches and nausea tracked time spent in rooms with green wallpaper. He attributes the illness to arsenic in the paper; his account of how heat affected exposure reflects the period.",
       "aliases": [
         "green pigment",
         "environmental exposure"
@@ -31321,9 +31313,9 @@
   },
   {
     "id": "mr1890-megrim",
-    "title": "Megrim and brow ague: recurrent headaches in the 1890 manual",
+    "title": "What “megrim” and “brow ague” meant in a Victorian headache discussion",
     "category": "Conditions",
-    "summary": "The author records recurrent pain aggravated by movement, sometimes with nausea and changes in vision or speech. Megrim and brow ague are names used in the historical nervous-headache discussion, not interchangeable modern diagnoses.",
+    "summary": "The book puts these names among headaches that return and can interfere with work. Its surrounding examples consider how a noise or slight excitement could bring on pain and how a case might include nausea or disturbance of vision. The labels are part of its effort to distinguish types of headache; neither word on its own supplies a modern diagnosis.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31343,7 +31335,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author records recurrent pain aggravated by movement, sometimes with nausea and changes in vision or speech. Megrim and brow ague are names used in the historical nervous-headache discussion, not interchangeable modern diagnoses.",
       "aliases": [
         "migraine",
         "cephalalgia"
@@ -31352,9 +31343,9 @@
   },
   {
     "id": "mr1890-somnambulism",
-    "title": "Sleepwalking and memory",
+    "title": "Why sleepwalking challenged the idea that sleepers were entirely inactive",
     "category": "History",
-    "summary": "The book contrasts people recalling a dream with people carrying out actions during sleep and having no memory of them later. It considers several explanations and uses remarkable stories as reported examples, not established mechanisms.",
+    "summary": "The author describes sleep talking at one end of a range and getting out of bed, dressing, or moving about at the other. His examples distinguish a convincing account of a dream from actions whose performer could not remember them when fully awake. The stories are offered in a debate about mental activity during sleep, not as proof that every sleepwalker behaves the same way.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31379,7 +31370,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book contrasts people recalling a dream with people carrying out actions during sleep and having no memory of them later. It considers several explanations and uses remarkable stories as reported examples, not established mechanisms.",
       "aliases": [
         "sleepwalking",
         "dreaming",
@@ -31390,9 +31380,9 @@
   },
   {
     "id": "mr1890-spinal-myelitis",
-    "title": "Spinal meningitis versus myelitis",
+    "title": "Where the inflammation lay in spinal meningitis and myelitis",
     "category": "Conditions",
-    "summary": "One term refers to inflammation of the membranes around the spinal cord; the other refers to inflammation of the cord itself. The author discusses overlap in pain and paralysis and warns that those signs alone are not enough to identify which structure is involved.",
+    "summary": "The anatomy chapter describes the spinal cord with several layers around it, including an outer tough covering. The disease chapter distinguishes inflammation of the membranes from inflammation of the cord itself. Pain and loss of power may appear in both discussions. The words therefore identify different tissues, even when they do not give a reader different outward signs to rely on.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31412,7 +31402,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "One term refers to inflammation of the membranes around the spinal cord; the other refers to inflammation of the cord itself. The author discusses overlap in pain and paralysis and warns that those signs alone are not enough to identify which structure is involved.",
       "aliases": [
         "myelitis",
         "spinal meningitis"
@@ -31421,9 +31410,9 @@
   },
   {
     "id": "mr1890-hemiplegia",
-    "title": "Hemiplegia, crossed paralysis and paraplegia",
+    "title": "How a problem on one side of the brain could weaken the other side",
     "category": "Conditions",
-    "summary": "The book classifies weakness partly by which regions are involved: one side of the body, different sides in different regions, or both lower limbs. It uses crossing nerve pathways to explain why brain injury on one side may affect movement on the other.",
+    "summary": "The author traces motor fibers crossing in the medulla to explain why a problem in one hemisphere may affect the opposite half of the body. He calls paralysis of one side hemiplegia and distinguishes paraplegia, involving both lower limbs. The location of weakness is evidence about the path of a signal, not necessarily the place where the damage began.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31448,7 +31437,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book classifies weakness partly by which regions are involved: one side of the body, different sides in different regions, or both lower limbs. It uses crossing nerve pathways to explain why brain injury on one side may affect movement on the other.",
       "aliases": [
         "paralysis",
         "paresis",
@@ -31458,9 +31446,9 @@
   },
   {
     "id": "mr1890-face-palsy",
-    "title": "Facial palsy: the forehead, eyelid and mouth",
+    "title": "Why the forehead and eyelid mattered in facial palsy",
     "category": "Conditions",
-    "summary": "The author compares how much of the face is affected in different patterns of weakness. He looks at the forehead, ability to close the eye and mouth movement rather than treating every uneven smile as the same presentation.",
+    "summary": "The text ties local facial palsy to the seventh cranial nerve. Rather than only noting an uneven mouth, it asks what happens when the person moves the forehead or tries to close the eye. Those muscles are far enough apart to show how widely facial movements share a nerve, and why two people with a similar-looking smile may not have the same pattern of weakness.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31485,7 +31473,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author compares how much of the face is affected in different patterns of weakness. He looks at the forehead, ability to close the eye and mouth movement rather than treating every uneven smile as the same presentation.",
       "aliases": [
         "facial nerve",
         "facial paralysis"
@@ -31494,9 +31481,9 @@
   },
   {
     "id": "mr1890-locomotor-ataxy",
-    "title": "Locomotor ataxy: poor coordination despite retained strength",
+    "title": "Why strong legs could still be poorly coordinated",
     "category": "Conditions",
-    "summary": "The book describes an unsteady walk even when the legs retain force, with the person using sight to guide foot placement. It preserves uncertainty about the causes instead of assuming weakness explains every gait change.",
+    "summary": "The description of locomotor ataxy follows a person who has enough force to lift a foot but places it with a high, jerky motion. Watching the feet helps, while closing the eyes or walking in darkness removes that aid. The account uses this contrast to separate coordination and position sense from the simple ability to contract a muscle.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31506,7 +31493,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes an unsteady walk even when the legs retain force, with the person using sight to guide foot placement. It preserves uncertainty about the causes instead of assuming weakness explains every gait change.",
       "aliases": [
         "locomotor ataxia",
         "coordination",
@@ -31516,9 +31502,9 @@
   },
   {
     "id": "mr1890-lead-palsy",
-    "title": "Lead palsy: wrist drop and sources of exposure",
+    "title": "Why wrist drop led the author to ask about lead",
     "category": "Conditions",
-    "summary": "McGregor-Robertson describes wrist drop, abdominal colic and gum changes in the historical lead-poisoning account. He considers work exposures alongside plumbing and contamination of food, drink or cosmetics.",
+    "summary": "The manual describes weakness concentrated in the muscles that extend the wrist or fingers rather than in every muscle of the arm. It discusses exposure in occupations but also names soft water passing through lead pipes, cider made in lead vessels, and lead-containing cosmetics. The pattern led the author to consider what a person had handled or consumed, not merely where the weakness appeared.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31533,7 +31519,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson describes wrist drop, abdominal colic and gum changes in the historical lead-poisoning account. He considers work exposures alongside plumbing and contamination of food, drink or cosmetics.",
       "aliases": [
         "wrist drop",
         "lead poisoning",
@@ -31544,9 +31529,9 @@
   },
   {
     "id": "mr1890-epileptic-aura",
-    "title": "Epilepsy in 1890: warning sensations and brief lapses",
+    "title": "What Victorian observers noticed besides convulsions in epilepsy",
     "category": "Conditions",
-    "summary": "The author distinguishes sensations that can precede an episode, convulsive attacks and brief interruptions of awareness without a dramatic fall. The passage matters because it records different presentations under one broad subject.",
+    "summary": "The author describes a warning sensation before some episodes and a brief arrest of awareness in others. A lecturer in one example stops in mid-sentence with eyes fixed and hands still in place. In another story, a worker moves about without subsequently remembering what happened. Those examples show why the manual did not require an obvious fall or violent movements for every episode it discussed as epilepsy.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31561,7 +31546,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes sensations that can precede an episode, convulsive attacks and brief interruptions of awareness without a dramatic fall. The passage matters because it records different presentations under one broad subject.",
       "aliases": [
         "epilepsy",
         "seizure",
@@ -31572,9 +31556,9 @@
   },
   {
     "id": "mr1890-chorea",
-    "title": "St. Vitus’ dance: involuntary motion in children",
+    "title": "What made “St. Vitus’ dance” different from deliberate fidgeting",
     "category": "Conditions",
-    "summary": "The book describes jerky movements and grimacing that could look deliberate even when they were not. It associates the syndrome with acute rheumatism and heart disease, and uses St. Vitus’ dance as its historical name.",
+    "summary": "The text describes a child whose hand may jerk during an attempted task and whose walk becomes uncertain because the legs move abruptly. Speech may be interrupted in a similar way. The effort to control a movement did not make it more orderly. The chapter also associates the pattern historically with rheumatic illness, giving the reader more than a resemblance to a dance.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31589,7 +31573,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes jerky movements and grimacing that could look deliberate even when they were not. It associates the syndrome with acute rheumatism and heart disease, and uses St. Vitus’ dance as its historical name.",
       "aliases": [
         "chorea",
         "Sydenham chorea"
@@ -31598,9 +31581,9 @@
   },
   {
     "id": "mr1890-tetanus-tetany",
-    "title": "Tetanus and tetany: different patterns of muscle contraction",
+    "title": "Tetanus and tetany: what the muscles did differently",
     "category": "Conditions",
-    "summary": "The author contrasts jaw and trunk rigidity with spasms triggered by stimuli against the predominantly hand and foot contractions he calls tetany. The similarity in the names does not make them the same condition.",
+    "summary": "For tetanus the author describes a fixed jaw and persistent rigidity, with more forceful spasms over that background. He contrasts tetany with painful contraction in the wrist, forearm, and sometimes foot, without the characteristic jaw and back involvement. The similar words refer to different distributions and timing of muscle contraction in his account.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31620,7 +31603,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author contrasts jaw and trunk rigidity with spasms triggered by stimuli against the predominantly hand and foot contractions he calls tetany. The similarity in the names does not make them the same condition.",
       "aliases": [
         "lockjaw",
         "tonic spasm",
@@ -31630,9 +31612,9 @@
   },
   {
     "id": "mr1890-tic-douloureux",
-    "title": "Tic douloureux: mapping pain to the trigeminal nerve",
+    "title": "How the author mapped facial pain to the fifth cranial nerve",
     "category": "Conditions",
-    "summary": "The three branches of the fifth cranial nerve supply territories roughly corresponding to the forehead, cheek and jaw. McGregor-Robertson uses that map to organize the pain and considers several possible sources of irritation.",
+    "summary": "The manual follows three branches to the forehead, cheek and upper jaw, and lower jaw. It explains why pain around lower teeth or the chin could follow the lower branch, while pain near the eye or forehead follows a different territory. This is a map of where irritation can be felt, not proof that the painful spot itself is the source.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31657,7 +31639,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The three branches of the fifth cranial nerve supply territories roughly corresponding to the forehead, cheek and jaw. McGregor-Robertson uses that map to organize the pain and considers several possible sources of irritation.",
       "aliases": [
         "trigeminal neuralgia",
         "facial pain"
@@ -31666,9 +31647,9 @@
   },
   {
     "id": "mr1890-alimentary-canal",
-    "title": "The digestive passage in figure 86",
+    "title": "How to follow food through figure 86",
     "category": "Anatomy",
-    "summary": "The figure follows the alimentary canal from the oesophagus and stomach through the small intestine, colon and rectum. It also places the appendix where the small bowel meets the first part of the large bowel, off the main route the contents travel.",
+    "summary": "Beginning with the gullet, the figure takes the reader down into the stomach and then follows the small bowel to the large bowel and rectum. The appendix is shown as a branch off near the meeting of the small and large bowel, not a step on the main path. The value of the drawing is that it gives order to structures that can look like a mass of coils.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31693,7 +31674,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The figure follows the alimentary canal from the oesophagus and stomach through the small intestine, colon and rectum. It also places the appendix where the small bowel meets the first part of the large bowel, off the main route the contents travel.",
       "aliases": [
         "duodenum",
         "jejunum",
@@ -31705,9 +31685,9 @@
   },
   {
     "id": "mr1890-peritoneum-mesentery",
-    "title": "Peritoneum and mesentery: a lining and its supporting fold",
+    "title": "The peritoneum is a lining; the mesentery is a fold of it",
     "category": "Anatomy",
-    "summary": "The peritoneum lines the abdominal cavity and covers organs. The mesentery is a fold associated with that membrane that suspends much of the small intestine, rather than a separate wall inside the bowel.",
+    "summary": "The book likens the lining over a fixed structure to wallpaper passing over a pipe. Where it reaches the small intestine away from the back wall, it goes out around the bowel and returns. The fold connecting bowel to the wall is the mesentery. Tracing that fold explains why the bowel can move without being wholly unattached.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31722,7 +31702,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The peritoneum lines the abdominal cavity and covers organs. The mesentery is a fold associated with that membrane that suspends much of the small intestine, rather than a separate wall inside the bowel.",
       "aliases": [
         "abdominal cavity",
         "peritoneal folds"
@@ -31731,9 +31710,9 @@
   },
   {
     "id": "mr1890-abdominal-regions",
-    "title": "The nine regions of the abdomen",
+    "title": "How the nine-region abdominal map gets its names",
     "category": "Anatomy",
-    "summary": "Figure 87 lays out a three-by-three map. Epigastric, umbilical and hypogastric are the center column from top to bottom; paired regions lie on either side. The table uses them to describe which structures lie beneath each area.",
+    "summary": "The center runs from the epigastric region above through the umbilical region around the navel to the hypogastric region below. On either side are regions named for the ribs, flank, and hip bone. For example, hypochondriac here means below the ribs. The grid gives a location that readers can share; it does not imply that an organ stops at a line in the grid.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31748,7 +31727,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Figure 87 lays out a three-by-three map. Epigastric, umbilical and hypogastric are the center column from top to bottom; paired regions lie on either side. The table uses them to describe which structures lie beneath each area.",
       "aliases": [
         "epigastric",
         "hypochondriac",
@@ -31758,9 +31736,9 @@
   },
   {
     "id": "mr1890-dental-structure",
-    "title": "Tooth layers and why teeth have different shapes",
+    "title": "How tooth shape and tooth layers explain different jobs",
     "category": "Anatomy",
-    "summary": "The longitudinal tooth section locates enamel, dentine, pulp and cementum. The author pairs that structural view with the different jobs of teeth, contrasting cutting edges with the broader surfaces used to grind food.",
+    "summary": "The text calls the central incisors chisel-shaped because their crowns cut. Broad chewing teeth have a different shape that suits grinding. The section through a tooth then shows hard enamel outside the crown, dentine underneath, and the pulp within, with cementum around the root. The shape explains the work of the tooth, while the section explains what decay must pass through to reach its sensitive center.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31775,7 +31753,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The longitudinal tooth section locates enamel, dentine, pulp and cementum. The author pairs that structural view with the different jobs of teeth, contrasting cutting edges with the broader surfaces used to grind food.",
       "aliases": [
         "dental pulp",
         "dentine",
@@ -31786,9 +31763,9 @@
   },
   {
     "id": "mr1890-salivary-glands",
-    "title": "The three pairs of major salivary glands",
+    "title": "Why the parotid gland and its mouth opening are in different places",
     "category": "Anatomy",
-    "summary": "The figures place the parotid near the ear, the submandibular beneath the jaw and the sublingual beneath the tongue. The book shows their duct openings separately, so the site of a gland is not mistaken for where its saliva enters the mouth.",
+    "summary": "The book places the parotid in front of the ear but shows its duct opening inside the cheek opposite an upper molar. The submandibular gland, called submaxillary in the text, lies under the jaw, and its duct opens under the tongue. The sublingual gland lies closer to that floor and has several openings. The picture makes clear why the place saliva appears is not always the position of its gland.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31803,7 +31780,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The figures place the parotid near the ear, the submandibular beneath the jaw and the sublingual beneath the tongue. The book shows their duct openings separately, so the site of a gland is not mistaken for where its saliva enters the mouth.",
       "aliases": [
         "Stenson's duct",
         "Wharton's duct",
@@ -31813,9 +31789,9 @@
   },
   {
     "id": "mr1890-intestinal-villi",
-    "title": "Intestinal villi and lacteals",
+    "title": "Why a lacteal is not one of the villus’s blood vessels",
     "category": "Anatomy",
-    "summary": "The enlarged drawing shows a fingerlike projection of the intestinal lining with blood vessels and a blind-ending lymph vessel called a lacteal. It gives readers a way to connect the intestine’s surface structure to absorption.",
+    "summary": "The drawing shows the small intestinal lining projecting in tiny fingers. Each villus in the drawing has blood vessels, but the author distinguishes a central blind-ended channel with a milky fluid and calls it a lacteal. The two kinds of vessel inside one projection make the diagram useful: absorbing material from the same surface does not mean all of it travels by the same route.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31830,7 +31806,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The enlarged drawing shows a fingerlike projection of the intestinal lining with blood vessels and a blind-ending lymph vessel called a lacteal. It gives readers a way to connect the intestine’s surface structure to absorption.",
       "aliases": [
         "villus",
         "lacteal",
@@ -31841,9 +31816,9 @@
   },
   {
     "id": "mr1890-osmotic-experiment",
-    "title": "Dutrochet’s membrane experiment and absorption",
+    "title": "What passed through Dutrochet’s membrane, and what stayed behind",
     "category": "History",
-    "summary": "The illustrated experiment uses a model membrane to show movement of water and some dissolved substances. The book uses this as an analogy for intestinal absorption, not a full account of how living tissues transport nutrients.",
+    "summary": "The book illustrates a bulb sealed with animal membrane and containing salt, sugar, starch, and egg white. In the comparison it recounts, salt and sugar appear outside the membrane while starch and egg white remain. The author uses that difference to explain why breaking down some foods changes what can be absorbed. The bulb is a model for that question, not a complete copy of a living bowel.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31858,7 +31833,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The illustrated experiment uses a model membrane to show movement of water and some dissolved substances. The book uses this as an analogy for intestinal absorption, not a full account of how living tissues transport nutrients.",
       "aliases": [
         "osmosis",
         "endosmosis",
@@ -33369,9 +33343,9 @@
   },
   {
     "id": "mr1890-liver-lobule",
-    "title": "Blood and bile take different routes through the liver",
+    "title": "How blood and bile leave the liver by different routes",
     "category": "Anatomy",
-    "summary": "The author follows blood entering through the portal system and leaving by hepatic drainage. A separate route carries bile through tiny channels into ducts. The parallel diagrams help explain why the blood supply and bile drainage are not the same circuit.",
+    "summary": "The author follows blood from the stomach and bowel through the portal vein into tiny vessels in the liver and out again through hepatic veins. He then describes separate little channels between cells that carry bile toward ducts. Read together, the routes explain why words such as portal, hepatic, and bile duct refer to different connections in the same organ, not a single channel.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33391,7 +33365,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author follows blood entering through the portal system and leaving by hepatic drainage. A separate route carries bile through tiny channels into ducts. The parallel diagrams help explain why the blood supply and bile drainage are not the same circuit.",
       "aliases": [
         "hepatic vein",
         "portal vein",
@@ -33402,9 +33375,9 @@
   },
   {
     "id": "mr1890-gallbladder-ducts",
-    "title": "Gall-bladder and the common bile duct",
+    "title": "How one junction sends bile toward the gallbladder or the intestine",
     "category": "Anatomy",
-    "summary": "Figure 96 shows the liver’s duct joining the cystic duct, which connects to the gallbladder. The anatomy explains two destinations for bile discussed in the book: storage in the gallbladder or passage onward to the duodenum.",
+    "summary": "The liver’s ducts unite into a hepatic duct. The gallbladder connects by a separate branch, the cystic duct, at the junction leading toward the small intestine. The branching shape explains how bile can be stored in the gallbladder or pass onward into the duodenum. The gallbladder is a side reservoir, not the place where the book has bile being made.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33429,7 +33402,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Figure 96 shows the liver’s duct joining the cystic duct, which connects to the gallbladder. The anatomy explains two destinations for bile discussed in the book: storage in the gallbladder or passage onward to the duodenum.",
       "aliases": [
         "cystic duct",
         "hepatic duct",
@@ -33439,9 +33411,9 @@
   },
   {
     "id": "mr1890-swallowing",
-    "title": "Swallowing: from voluntary to reflex movement",
+    "title": "Which part of a swallow is under deliberate control?",
     "category": "Anatomy",
-    "summary": "The book begins with the voluntary act that moves food to the throat, then explains the reflex stage directing it into the oesophagus and away from the airway. The distinction is one of control as well as direction.",
+    "summary": "The tongue first collects the mouthful and sends it backward. The manual then describes movements that follow automatically: the airway is protected as the windpipe moves and its lid, the epiglottis, folds down, while the food enters the gullet. The figure helps distinguish deciding to swallow from having to direct the food yourself after it reaches the throat.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33461,7 +33433,6 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The book begins with the voluntary act that moves food to the throat, then explains the reflex stage directing it into the oesophagus and away from the airway. The distinction is one of control as well as direction.",
       "aliases": [
         "deglutition",
         "epiglottis",
@@ -33471,9 +33442,9 @@
   },
   {
     "id": "mr1890-beaumont-st-martin",
-    "title": "Beaumont’s observations in Alexis St. Martin",
+    "title": "What Beaumont could observe through Alexis St. Martin’s stomach opening",
     "category": "History",
-    "summary": "The author recounts how an opening left by a wound allowed William Beaumont to observe digestion in Alexis St. Martin. Beaumont compared the breakdown of particular foods in those observations; the results do not establish universal digestion times.",
+    "summary": "A gunshot wound left an opening that remained after healing. The account describes Beaumont using that opening to inspect digestion and compare what happened to different foods. It made the process visible rather than inferable only from how a person felt afterward. His comparisons tell readers about the observations he made with one person, not a timetable every stomach follows.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33488,7 +33459,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author recounts how an opening left by a wound allowed William Beaumont to observe digestion in Alexis St. Martin. Beaumont compared the breakdown of particular foods in those observations; the results do not establish universal digestion times.",
       "aliases": [
         "Alexis St. Martin",
         "William Beaumont",
@@ -33498,9 +33468,9 @@
   },
   {
     "id": "mr1890-bernard-glycogen",
-    "title": "Claude Bernard and liver glycogen",
+    "title": "What led Claude Bernard to distinguish glycogen from sugar",
     "category": "History",
-    "summary": "The book reports Claude Bernard’s description of a starch-like material in the liver that could yield glucose. It uses this observation to distinguish the liver’s storage function from its production of bile.",
+    "summary": "The account describes a liver extract that could look milky and yield a white material Bernard called glycogen. In the example, saliva clears the mixture and sugar can then be detected. The point is that the starch-like material could yield sugar without starting out as free sugar. It gave the author a second liver function to explain beside making bile.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33515,7 +33485,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book reports Claude Bernard’s description of a starch-like material in the liver that could yield glucose. It uses this observation to distinguish the liver’s storage function from its production of bile.",
       "aliases": [
         "animal starch",
         "glycogenic function",
@@ -33525,9 +33494,9 @@
   },
   {
     "id": "mr1890-lip-cancer",
-    "title": "A persistent lip lesion in the 1890 manual",
+    "title": "Why a hard lip sore that would not heal drew the author’s attention",
     "category": "Conditions",
-    "summary": "The manual describes a crack, hard wart-like change or ulcer on the lip that did not heal. Pipe smoking was noted in some histories; that is a reported association in the text rather than a demonstration of cause from those cases alone.",
+    "summary": "The chapter separates ordinary cracked lips and some wart-like growths from a deep, hard sore that persisted, particularly where the lip’s lining meets the skin. It notes that in some smokers the lesion lay on the side where a short clay pipe rested. That is an observation about location and repeated irritation in these cases, not proof of what caused every persistent sore.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33542,7 +33511,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual describes a crack, hard wart-like change or ulcer on the lip that did not heal. Pipe smoking was noted in some histories; that is a reported association in the text rather than a demonstration of cause from those cases alone.",
       "aliases": [
         "epithelioma",
         "lip ulcer"
@@ -33551,9 +33519,9 @@
   },
   {
     "id": "mr1890-ranula",
-    "title": "Ranula beneath the tongue",
+    "title": "What made a ranula push the tongue upward",
     "category": "Conditions",
-    "summary": "The book describes a fluid-filled swelling beneath the tongue associated with salivary ducts. As it grows, it can displace the tongue or interfere with speech, which distinguishes its location from the symptoms it can produce.",
+    "summary": "The author describes a swelling beneath the tongue and links it in some cases to a blocked channel from a nearby salivary gland. As it enlarges, the tongue may be pushed up or to one side. A reader can then connect the shape of the complaint to its location: trouble moving the tongue need not mean the tongue itself is the structure that first swelled.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33578,7 +33546,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes a fluid-filled swelling beneath the tongue associated with salivary ducts. As it grows, it can displace the tongue or interfere with speech, which distinguishes its location from the symptoms it can produce.",
       "aliases": [
         "sublingual swelling",
         "salivary cyst"
@@ -33587,9 +33554,9 @@
   },
   {
     "id": "mr1890-gumboil-dental-caries",
-    "title": "From tooth decay to a gum-boil",
+    "title": "How a decayed tooth could lead to a gum-boil",
     "category": "Conditions",
-    "summary": "The author follows tooth decay from below the enamel toward the pulp and then to the root, where a gum abscess may form. He discusses neuralgic pain separately because removing a tooth did not reliably relieve every pain attributed to it.",
+    "summary": "The manual traces decay inward from the tooth’s surface until it reaches the pulp and causes pain. It then explains that irritation around a root can work outward from the socket until a swelling appears on the gum. A deeper collection may hurt without a visible bump. The point is that a sore gum surface can be the end of a process that began in the tooth.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33609,7 +33576,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author follows tooth decay from below the enamel toward the pulp and then to the root, where a gum abscess may form. He discusses neuralgic pain separately because removing a tooth did not reliably relieve every pain attributed to it.",
       "aliases": [
         "dental caries",
         "gum-boil",
@@ -33620,9 +33586,9 @@
   },
   {
     "id": "mr1890-mumps",
-    "title": "Mumps, parotitis and branks",
+    "title": "Why mumps swelling follows the parotid rather than the neck glands",
     "category": "Conditions",
-    "summary": "The source uses parotitis and branks in its historical discussion of mumps. It records swelling near the ear or jaw, pain while chewing and the glands becoming involved in succession. Households and schools appear in its account of spread.",
+    "summary": "The manual uses mumps, parotitis, and the Scots name branks in its discussion of swollen salivary glands. It locates the swelling by the ear and jaw and describes pain when chewing or moving the jaw. One side may swell before the other. The nearby anatomy explains why the author distinguishes that pattern from swelling of the lymph glands in the neck.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33642,7 +33608,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The source uses parotitis and branks in its historical discussion of mumps. It records swelling near the ear or jaw, pain while chewing and the glands becoming involved in succession. Households and schools appear in its account of spread.",
       "aliases": [
         "parotitis",
         "branks",
@@ -33652,9 +33617,9 @@
   },
   {
     "id": "mr1890-tonsils-quinsy",
-    "title": "Tonsillitis, abscess and chronic tonsil enlargement",
+    "title": "Why quinsy and chronically enlarged tonsils were different complaints",
     "category": "Conditions",
-    "summary": "The book separates painful swallowing and a changed voice during acute inflammation from a possible one-sided abscess. It also describes longer-lasting tonsil enlargement and the noisy breathing it could cause during sleep.",
+    "summary": "The acute account describes a painful swelling that can make swallowing difficult and alter the voice. A collection of pus, often on one side, is one complication discussed there. The chronic account instead describes large tonsils that can obstruct breathing, notably during sleep. The distinction is not simply large versus small: it is how the swelling began, what developed, and which function it affected.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33679,7 +33644,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book separates painful swallowing and a changed voice during acute inflammation from a possible one-sided abscess. It also describes longer-lasting tonsil enlargement and the noisy breathing it could cause during sleep.",
       "aliases": [
         "quinsy",
         "peritonsillar abscess",
@@ -33689,9 +33653,9 @@
   },
   {
     "id": "mr1890-dysphagia",
-    "title": "Dysphagia as a symptom of different causes",
+    "title": "Why “dysphagia” did not say what blocked the swallow",
     "category": "Conditions",
-    "summary": "Dysphagia names difficulty swallowing. The manual distinguishes a narrowing of the oesophagus from a temporary spasm or a foreign body, showing why the sensation alone does not identify the mechanism.",
+    "summary": "The term names difficulty swallowing. The author discusses a fixed narrowing of the gullet separately from other explanations such as a foreign object or spasm. The normal swallowing account shows food passing from throat into gullet. The symptom tells the reader something interfered with that process; it does not by itself say which structure or mechanism was responsible.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33711,7 +33675,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Dysphagia names difficulty swallowing. The manual distinguishes a narrowing of the oesophagus from a temporary spasm or a foreign body, showing why the sensation alone does not identify the mechanism.",
       "aliases": [
         "oesophageal stricture",
         "esophageal obstruction",
@@ -33721,9 +33684,9 @@
   },
   {
     "id": "mr1890-stomach-ulcer",
-    "title": "Gastric ulcer: healing, bleeding and perforation",
+    "title": "Three ways a stomach ulcer could progress in the 1890 account",
     "category": "Conditions",
-    "summary": "The book outlines several possible outcomes: an ulcer can heal with a scar, reach a vessel and bleed, or extend through the stomach wall. It discusses inflammation after perforation as a different complication from bleeding.",
+    "summary": "The author distinguishes healing with a scar from reaching and opening a blood vessel, which can cause bleeding. If an ulcer passes through the stomach wall, contents may reach the abdominal cavity and cause inflammation. He also notes that adhesion to another organ could change where an opening leads. The consequences depend on which tissue the ulcer reaches, not simply on how painful it was.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33743,7 +33706,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book outlines several possible outcomes: an ulcer can heal with a scar, reach a vessel and bleed, or extend through the stomach wall. It discusses inflammation after perforation as a different complication from bleeding.",
       "aliases": [
         "gastric ulcer",
         "perforation",
@@ -33753,9 +33715,9 @@
   },
   {
     "id": "mr1890-haematemesis",
-    "title": "Haematemesis, coffee grounds and tar-like stool",
+    "title": "Why vomited blood can look like coffee grounds",
     "category": "Conditions",
-    "summary": "The manual explains a coffee-ground appearance as blood altered by stomach contents and also notes dark, tar-like stool. It distinguishes vomiting blood from coughing it up, while observing that swallowed blood can make the source harder to determine.",
+    "summary": "The author says blood altered by gastric juice may look like dark coffee grounds rather than fresh red liquid. The account also describes dark, tar-like stool when blood passes through the digestive tract. Coughing and vomiting blood are discussed separately, but swallowed blood can confuse the distinction. Appearance records what may have happened to the blood, not always where it came from.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33780,7 +33742,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual explains a coffee-ground appearance as blood altered by stomach contents and also notes dark, tar-like stool. It distinguishes vomiting blood from coughing it up, while observing that swallowed blood can make the source harder to determine.",
       "aliases": [
         "hematemesis",
         "melaena",
@@ -33790,9 +33751,9 @@
   },
   {
     "id": "mr1890-gastric-outlet",
-    "title": "Stomach dilatation and possible obstruction",
+    "title": "Why an enlarged stomach did not prove its outlet was blocked",
     "category": "Conditions",
-    "summary": "The author links retention or vomiting of food eaten earlier to possible narrowing at the stomach outlet, near the pylorus. He also records cases of dilatation when no blockage could be found, separating the finding from a possible cause.",
+    "summary": "The manual connects food left in the stomach long after eating with a narrowed outlet, and gives a growth near the pylorus as one possible obstruction. It then describes cases where the stomach was enlarged but no obstruction was found. The two accounts distinguish the finding from one explanation: delayed emptying can be observed without establishing why it occurred.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -33817,7 +33778,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author links retention or vomiting of food eaten earlier to possible narrowing at the stomach outlet, near the pylorus. He also records cases of dilatation when no blockage could be found, separating the finding from a possible cause.",
       "aliases": [
         "gastric outlet",
         "pyloric obstruction",
