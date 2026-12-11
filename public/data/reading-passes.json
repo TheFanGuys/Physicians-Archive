@@ -5041,6 +5041,961 @@
     "threads": []
   },
   {
+    "id": "robertson-1890-preface-introduction",
+    "book": "mcgregor-robertson-1890",
+    "title": "Robertson’s preface and McKendrick on disease and recovery",
+    "first": 1,
+    "last": 32,
+    "method": "Read the legible title matter, contents and introduction from OCR. Leaves 1–3 and 6 have no extracted text, while 4, 8 and 32 are fragmentary or illegible. These seven leaves are flagged, not counted as readable, and were not visually classified.",
+    "pages": [
+      {
+        "page": 5,
+        "text": "Half-title names The Household Physician."
+      },
+      {
+        "page": 7,
+        "text": "Title page identifies Robertson, McKendrick, Blackie & Son, the 1890 edition, and approximately 400 illustrations plus plates."
+      },
+      {
+        "page": 9,
+        "text": "Robertson explains why he writes for households far from aid and why he wants to make physiology accessible without treating medicine as simple."
+      },
+      {
+        "page": 10,
+        "text": "Explains the paired A (health) and B (disease) sections, then hygiene, drugs and other therapies, emergencies, nursing and the glossary."
+      },
+      {
+        "page": 11,
+        "text": "Opens detailed contents of anatomy and disease chapters."
+      },
+      {
+        "page": 12,
+        "text": "Continues the detailed organ and disease contents."
+      },
+      {
+        "page": 13,
+        "text": "Continues subject-level contents."
+      },
+      {
+        "page": 14,
+        "text": "Continues the detailed anatomy and disease contents."
+      },
+      {
+        "page": 15,
+        "text": "Continues the contents and subheadings for bodily systems and conditions."
+      },
+      {
+        "page": 16,
+        "text": "Continues the contents through later organ subjects."
+      },
+      {
+        "page": 17,
+        "text": "Continues subject-level contents into the later divisions."
+      },
+      {
+        "page": 18,
+        "text": "Continues the health and practical-care contents."
+      },
+      {
+        "page": 19,
+        "text": "Continues charts of chapter headings and subdivisions."
+      },
+      {
+        "page": 20,
+        "text": "Continues household and practical care subjects in the contents."
+      },
+      {
+        "page": 21,
+        "text": "Continues the end-matter and practical-care topics."
+      },
+      {
+        "page": 22,
+        "text": "Completes the contents."
+      },
+      {
+        "page": 23,
+        "text": "Begins the engraved-plate list and gives the locations facing text."
+      },
+      {
+        "page": 24,
+        "text": "Continues the plate list; records separately located illustrations."
+      },
+      {
+        "page": 25,
+        "text": "McKendrick argues that plain language and scientific accuracy can coexist and distinguishes surgery, internal medicine, obstetrics, pediatric medicine, and specialties."
+      },
+      {
+        "page": 26,
+        "text": "Distinguishes science from practical skill and discusses the limits of a lay reader’s understanding and the value of observation."
+      },
+      {
+        "page": 27,
+        "text": "Traces older views that treated diseases as entities to be driven out and explains how that encouraged violent treatment."
+      },
+      {
+        "page": 28,
+        "text": "Contrasts claims about vegetable remedies, baths, homeopathy, and universal opposites; proposes a watch analogy for disease as disturbed function."
+      },
+      {
+        "page": 29,
+        "text": "Distinguishes a germ as cause from the bodily disease, contrasts it with tissue breakdown in apoplexy, and separates symptom relief and complications from a universal cure."
+      },
+      {
+        "page": 30,
+        "text": "Explains how normal processes can become abnormal in amount, timing or location; notes difficulty distinguishing a drug’s effect from recovery aided by other factors."
+      },
+      {
+        "page": 31,
+        "text": "Closes with contemporary work on microscopic organisms, sanitation, and the importance of skilled assistance in serious disease."
+      }
+    ],
+    "unresolved": [
+      {
+        "page": 1,
+        "reason": "No extracted text; facsimile not inspected."
+      },
+      {
+        "page": 2,
+        "reason": "No extracted text; facsimile not inspected."
+      },
+      {
+        "page": 3,
+        "reason": "No extracted text; facsimile not inspected."
+      },
+      {
+        "page": 4,
+        "reason": "Fragmentary or illegible OCR; facsimile not inspected."
+      },
+      {
+        "page": 6,
+        "reason": "No extracted text; facsimile not inspected."
+      },
+      {
+        "page": 8,
+        "reason": "Fragmentary or illegible OCR; facsimile not inspected."
+      },
+      {
+        "page": 32,
+        "reason": "Fragmentary or illegible OCR; facsimile not inspected."
+      }
+    ],
+    "threads": [
+      {
+        "page": 9,
+        "topic": "robertson-1890-reading-household",
+        "label": "Why Robertson paired anatomy with disease",
+        "text": "Robertson organizes each body system in two halves: first its normal structure and function, then illness. He writes for households, including remote ones, while explaining why recognizing a serious problem is different from possessing the skill to treat it."
+      },
+      {
+        "page": 29,
+        "topic": "robertson-1890-mckendrick-germs",
+        "label": "A germ is the cause, not the disease: McKendrick’s distinction",
+        "text": "McKendrick explains that an organism may cause an illness but that the disease includes the disturbance that follows in the person. He contrasts this with his example of a damaged blood vessel and nervous tissue, in which he did not invoke an organism."
+      },
+      {
+        "page": 30,
+        "topic": "robertson-1890-recovery-attribution",
+        "label": "Why recovery did not prove a drug worked",
+        "text": "McKendrick writes that food, rest, nursing, cleanliness, the patient’s constitution and mental state may all influence recovery. He argues that it is not always possible to give credit to a drug merely because the patient recovered after taking it."
+      },
+      {
+        "page": 28,
+        "topic": "robertson-1890-watch-analogy",
+        "label": "McKendrick’s watch analogy for disease",
+        "text": "McKendrick compares a body whose functions are disturbed to a watch that loses time for different reasons. He uses the analogy to criticize generalizations that assign a fixed treatment to every disease."
+      }
+    ]
+  },
+  {
+    "id": "robertson-1890-health-and-elementary-structures",
+    "book": "mcgregor-robertson-1890",
+    "title": "Health, observation, cells, and living bone",
+    "first": 33,
+    "last": 52,
+    "method": "Read in sequence from the transcription. Leaf 51 is a named skeleton plate with legible printed labels; leaf 52 has no extracted text and was not visually classified.",
+    "pages": [
+      {
+        "page": 33,
+        "text": "Uses a working steam engine to illustrate structure, nutrition and waste removal, while noting bodily defects need not mean present illness."
+      },
+      {
+        "page": 34,
+        "text": "Follows food through digestion and distribution and calls the blood both a nourishing stream and a drainage system; identifies excretion and nervous regulation."
+      },
+      {
+        "page": 35,
+        "text": "Distinguishes structural from functional and congenital from acquired problems, then contrasts local and constitutional illness."
+      },
+      {
+        "page": 36,
+        "text": "Defines zymotic, endemic, epidemic and sporadic disease, contrasts acute and chronic courses, and introduces susceptibility."
+      },
+      {
+        "page": 37,
+        "text": "Discusses surroundings, work habits and heredity, with lead workers’ wrist-drop and a multigenerational example of extra digits."
+      },
+      {
+        "page": 38,
+        "text": "Continues the heredity account and mixes reported family patterns with historical assumptions about acquired habits and inherited predisposition."
+      },
+      {
+        "page": 39,
+        "text": "Explains atavism and diathesis and distinguishes prior illnesses that confer protection from those he thought left a person vulnerable."
+      },
+      {
+        "page": 40,
+        "text": "Distinguishes predisposing circumstances from a direct cause, using brittle bones and a blow as an example. Introduces reported and observed symptoms."
+      },
+      {
+        "page": 41,
+        "text": "Describes inspection of body shape, weight, color, swelling and posture; explains why touching the skin is not a reliable measurement of temperature."
+      },
+      {
+        "page": 42,
+        "text": "Figure 1 illustrates a retained mercury index in the bedside thermometer; records Robertson’s period interpretation of temperature changes."
+      },
+      {
+        "page": 43,
+        "text": "Combines temperature, pulse and respirations in a nursing chart; separates rate, regularity and fullness in pulse observations."
+      },
+      {
+        "page": 44,
+        "text": "Compares pupil findings, mouth and digestive signs, and chest movements; examples include strawberry tongue and pain at differing times around food."
+      },
+      {
+        "page": 45,
+        "text": "Compares urinary symptoms, including overflow and incomplete emptying, then skin findings. Distinguishes diagnosis from prognosis and starts general care."
+      },
+      {
+        "page": 46,
+        "text": "Contrasts general conditions for recovery with special treatment, then defines preventive, palliative, specific, and expectant approaches."
+      },
+      {
+        "page": 47,
+        "text": "Closes treatment classification and opens cells, credits Schleiden and Schwann, and labels components of two illustrated cells."
+      },
+      {
+        "page": 48,
+        "text": "Figures 3–5 compare epithelial shapes, including visibly moving cilia; text distinguishes cell functions and connective tissue."
+      },
+      {
+        "page": 49,
+        "text": "Finishes elastic and fat tissues; contrasts the flexible organic portion and brittle mineral portion of bone and illustrates compact and spongy bone."
+      },
+      {
+        "page": 50,
+        "text": "Figures 7 and 8 show bone canals, living cells, and growth at the ends of a long bone; distinguishes lengthening from thickening."
+      },
+      {
+        "page": 51,
+        "text": "The facing Human Skeleton plate is identified by its printed caption and numbered anatomical labels, including individual bones of wrist and foot."
+      }
+    ],
+    "unresolved": [
+      {
+        "page": 52,
+        "reason": "No extracted text; facing leaf's physical type not confirmed."
+      }
+    ],
+    "threads": [
+      {
+        "page": 34,
+        "topic": "robertson-1890-steam-engine",
+        "label": "The steam-engine analogy for health",
+        "text": "Robertson compares a functioning body to a well-run steam engine: working parts, a steady supply of fuel, and waste removal. He notes that an anatomical defect or loss does not necessarily mean a person is currently ill."
+      },
+      {
+        "page": 39,
+        "topic": "robertson-1890-predisposition",
+        "label": "Predisposition is not the immediate cause",
+        "text": "Robertson uses an older person’s brittle bone and the blow that broke it to distinguish susceptibility from the direct cause. He discusses predisposing circumstances separately from mechanical, chemical and living causes."
+      },
+      {
+        "page": 42,
+        "topic": "robertson-1890-thermometer",
+        "label": "The retained mercury index in a historical clinical thermometer",
+        "text": "Figure 1 shows how a separated mercury index retained the maximum reading after removal from the body. Robertson contrasts this measurement with impressions of skin warmth and keeps temperature alongside pulse and breathing in a period observation chart."
+      },
+      {
+        "page": 41,
+        "topic": "robertson-1890-finding-diagnosis",
+        "label": "Symptoms, observations and prognosis in Robertson",
+        "text": "Robertson distinguishes symptoms a patient reports from findings an examiner observes. He assigns them complementary roles in diagnosis, then uses prognosis for a separate judgment: what course the illness is likely to take."
+      },
+      {
+        "page": 46,
+        "topic": "robertson-1890-expectant",
+        "label": "What Robertson meant by expectant care",
+        "text": "Robertson contrasts expectant care with preventive, palliative and specific approaches. Expectant care meant monitoring the course of illness and responding to complications, rather than either claiming a curative drug or abandoning the patient."
+      },
+      {
+        "page": 48,
+        "topic": "robertson-1890-epithelium",
+        "label": "Pavement-like cells, columns and moving cilia",
+        "text": "Robertson shows different epithelial forms and compares the coordinated movement of cilia under the microscope with a wind-driven wave across a grain field."
+      },
+      {
+        "page": 50,
+        "topic": "robertson-1890-bone-growth",
+        "label": "Bone’s living channels and growth centers",
+        "text": "Robertson illustrates Haversian canals, lacunae and canaliculi alongside separate centers of ossification in the thigh bone. He distinguishes growth in length at the ends from growth in thickness at the outer surface."
+      }
+    ]
+  },
+  {
+    "id": "robertson-1890-bowel-obstruction-indigestion",
+    "book": "mcgregor-robertson-1890",
+    "title": "Bowel obstruction, parasites, and what indigestion does not tell you",
+    "first": 199,
+    "last": 220,
+    "method": "Digital pages 199–220; reviewed from the historical transcription, including readable figure captions. Period recommendations are not reproduced as medical instructions.",
+    "pages": [
+      {
+        "page": 199,
+        "text": "Contrasts mucous bowel catarrh with full-thickness inflammation; opens the discussion of severe pain in the right groin and the appendix."
+      },
+      {
+        "page": 200,
+        "text": "Discusses bowel ulcers and distinguishes obstruction from ordinary constipation, with causes such as narrowing, twisting, adhesions, or invagination."
+      },
+      {
+        "page": 201,
+        "text": "Uses a glove-finger analogy for intussusception and describes trapped circulation. Discusses foreign bodies and opens intestinal tuberculosis."
+      },
+      {
+        "page": 202,
+        "text": "Describes how tubercles break down and ulcerate, sometimes involving Peyer’s patches and glands. Introduces the appearance of intestinal bleeding."
+      },
+      {
+        "page": 203,
+        "text": "Distinguishes blood loss as a sign from the disease causing it, including bowel ulceration and portal circulation. Introduces the two broad worm classes."
+      },
+      {
+        "page": 204,
+        "text": "Explains the segments and attachment structures of a tapeworm and how ripe joints differ from those near the head."
+      },
+      {
+        "page": 205,
+        "text": "Describes the pork tapeworm and larval cysts, including how the historical book uses the term measles for infected meat."
+      },
+      {
+        "page": 206,
+        "text": "Compares beef tapeworm with the pork and broad forms; the two figures identify a beef tapeworm head and the larval form."
+      },
+      {
+        "page": 207,
+        "text": "Finishes the broad tapeworm and notes that symptoms alone do not establish a worm’s presence; records obsolete treatments."
+      },
+      {
+        "page": 208,
+        "text": "Describes hydatid cysts and illustrates the adult form of the dog tapeworm in Figure 102."
+      },
+      {
+        "page": 209,
+        "text": "Shows a hydatid cyst and discusses pressure on nearby organs, historical prevention, and food cross-contamination."
+      },
+      {
+        "page": 210,
+        "text": "Illustrates common roundworm and threadworm in Figures 104–105 and distinguishes their appearance and reported symptoms."
+      },
+      {
+        "page": 211,
+        "text": "Discusses whipworm and illnesses related to intestinal parasites, and illustrates the encysted flesh-worm in Figure 106."
+      },
+      {
+        "page": 212,
+        "text": "Defines indigestion as a family of complaints and uses a machine analogy to distinguish several stages at which digestion might be disrupted."
+      },
+      {
+        "page": 213,
+        "text": "Develops the machine analogy and divides suspected contributors into three classes: food habits, digestive organs, and other conditions."
+      },
+      {
+        "page": 214,
+        "text": "Considers food and timing, hurried meals, stress, and digestion itself; distinguishes a symptom from the underlying trouble."
+      },
+      {
+        "page": 215,
+        "text": "Distinguishes forms of dyspepsia and explains why one medicine cannot be expected to work for otherwise similar complaints."
+      },
+      {
+        "page": 216,
+        "text": "Uses bile after repeated vomiting as an example of confusing an effect with the cause; also discusses irritable and acid indigestion."
+      },
+      {
+        "page": 217,
+        "text": "Defines flatulent indigestion and describes excessive appetite and painful digestion as other patterns, with speculative mechanisms."
+      },
+      {
+        "page": 218,
+        "text": "Continues general cautions about indigestion and discusses hiccup and colicky contractions around the navel."
+      },
+      {
+        "page": 219,
+        "text": "Asks what the patient’s customary bowel pattern is before calling a change constipation, then discusses bowel movement and secretions."
+      },
+      {
+        "page": 220,
+        "text": "Finishes historical treatment of constipation and defines diarrhea as a symptom with diverse possible contributors."
+      }
+    ],
+    "threads": [
+      {
+        "page": 200,
+        "topic": "bowel-obstruction-robertson",
+        "label": "Bowel obstruction is not ordinary constipation",
+        "text": "McGregor-Robertson distinguishes blocked passage with pain, swelling and vomiting from ordinary constipation. He identifies mechanical causes including adhesions, twisting, narrowing, and a trapped hernia, says the specific cause can be hard to identify, and stresses early skilled assessment."
+      },
+      {
+        "page": 201,
+        "topic": "intussusception-glove-robertson",
+        "label": "Intussusception and the glove-finger analogy",
+        "text": "An inward-folded glove finger illustrates how one segment can slide into the next. The account connects obstruction and impaired circulation and notes its association with young children."
+      },
+      {
+        "page": 202,
+        "topic": "intestinal-tubercle-robertson",
+        "label": "Intestinal tuberculosis and the meaning of consumption",
+        "text": "The book connects wasting to intestinal tubercles, ulceration, affected glands and impaired nourishment. It compares intestinal and lung consumption while distinguishing their sites."
+      },
+      {
+        "page": 203,
+        "topic": "melaena-sign-robertson",
+        "label": "Bowel bleeding as a sign, not a diagnosis",
+        "text": "The author explains the historical term melaena and distinguishes altered black stool from blood that appears brighter. He gives multiple possible sources and emphasizes that finding blood does not identify what caused it."
+      },
+      {
+        "page": 212,
+        "topic": "dyspepsia-machine-robertson",
+        "label": "The engine analogy: finding the cause of indigestion",
+        "text": "The author argues that indigestion names a difficulty, not its cause. He compares digestion to machinery with several components and asks which stage is not working rather than presuming one remedy fits all cases."
+      },
+      {
+        "page": 216,
+        "topic": "bile-vomiting-effect-robertson",
+        "label": "Bile after vomiting: cause or effect?",
+        "text": "Repeated vomiting, the author explains, may bring bile into the stomach. He cautions that bile seen after vomiting does not establish it as the original cause."
+      },
+      {
+        "page": 219,
+        "topic": "bowel-custom-robertson",
+        "label": "Constipation and the question of what is customary",
+        "text": "McGregor-Robertson asks what is usual for the person and rejects imposing a daily rule by medicine on every reader. He distinguishes altered habit from several possible underlying processes."
+      }
+    ]
+  },
+  {
+    "id": "mr1890-397-425",
+    "title": "Senses: hearing, smell, sight, and their disorders",
+    "first": 397,
+    "last": 425,
+    "pages": [
+      {
+        "page": 397,
+        "text": "The air siren relates vibration rate to pitch. Tuning forks introduce fundamentals and overtones, then the book distinguishes the ear's sound-conducting and sensory portions."
+      },
+      {
+        "page": 398,
+        "text": "The auricle, curved ear canal, and wax glands are described. Figure 170 shows the eardrum, middle ear, ossicles, cochlea, and tube to the throat."
+      },
+      {
+        "page": 399,
+        "text": "The malleus, incus, and stapes conduct vibrations from the eardrum to the oval window. Wax, drum injury, and middle-ear inflammation can interrupt this path."
+      },
+      {
+        "page": 400,
+        "text": "The bony and membranous labyrinths are distinguished in figures 172–173. The author names perilymph, endolymph, utricle and saccule, canals, and otoliths."
+      },
+      {
+        "page": 401,
+        "text": "Cross-sections identify the cochlear duct between the scala vestibuli and scala tympani, and trace the fluid route to the round window."
+      },
+      {
+        "page": 402,
+        "text": "The organ of Corti is illustrated with its arches and sensitive cells; the author compares sympathetic vibration to a pair of tuning forks and a child's swing."
+      },
+      {
+        "page": 403,
+        "text": "The author uses resonance to explain how an ear might separate complex notes into components; beating between nearby frequencies introduces musical discord."
+      },
+      {
+        "page": 404,
+        "text": "Discussion of beats closes with ear training and distinguishing sounds; the rest opens the numbered contents for disorders of touch, taste, nose, and smell."
+      },
+      {
+        "page": 405,
+        "text": "Contents leaf, not a treatment page: lists eye and ear disorders from the lids and cornea to refraction, eardrum injury, discharge and hearing loss."
+      },
+      {
+        "page": 406,
+        "text": "The touch section contrasts loss of sensation with excessive or distorted sensation. The author distinguishes actual taste from perceived taste associated with smell or circulation, then begins nasal catarrh."
+      },
+      {
+        "page": 407,
+        "text": "Persistent offensive nasal discharge is treated as a sign to investigate, including for retained material, diseased tissue, or past infection. Polyps may block a nostril and alter speech and smell."
+      },
+      {
+        "page": 408,
+        "text": "An unnoticed object in a child's nostril can cause a prolonged discharge. The book treats nosebleed, nasal injury and sneezing separately, and begins its distinction between obstruction and nerve causes of lost smell."
+      },
+      {
+        "page": 409,
+        "text": "Anosmia is grouped by impaired airflow, olfactory nerve injury and brain disease. The eye section describes crusting along lashes and distinguishes ectropion from entropion."
+      },
+      {
+        "page": 410,
+        "text": "A stye at the lash margin is distinguished from a blocked lid gland. The book grades conjunctival inflammation by watering, swelling, discharge and potential harm to sight."
+      },
+      {
+        "page": 411,
+        "text": "Purulent conjunctivitis prompts the author to recommend professional attention. Persistent lid irritation can signal a trapped foreign body; chronic granular lids and drooping lid follow."
+      },
+      {
+        "page": 412,
+        "text": "Drooping and failure to close the eyelid have different muscular causes in this account. A blocked tear passage can produce a constantly watering eye and swelling near the inner corner."
+      },
+      {
+        "page": 413,
+        "text": "Inflammation of the clear cornea is associated with tearing and intense light sensitivity. The author separates diffuse opacity and new surface blood vessels from focal abscesses and ulcers."
+      },
+      {
+        "page": 414,
+        "text": "A corneal ulcer entails loss of surface tissue and may perforate or scar. The author distinguishes a fixed white opacity from a bulging scar (staphyloma)."
+      },
+      {
+        "page": 415,
+        "text": "Embedded corneal particles are noted in miners and ironworkers. Abrasions, penetrating wounds and the iris's response to light are treated as separate subjects."
+      },
+      {
+        "page": 416,
+        "text": "Iritis may cause deep pain and distortion or fixation of the pupil. Cataract is opacity of the lens; a person can still recognize the direction of a light after substantial sight loss."
+      },
+      {
+        "page": 417,
+        "text": "Lens removal and strong spectacles are the historical cataract care. Other loss of vision can arise from retinal or optic-nerve changes; the author describes retinal separation and opens glaucoma."
+      },
+      {
+        "page": 418,
+        "text": "Acute glaucoma is described with severe pain and increasing hardness of the eye. The page explains Helmholtz's ophthalmoscope, then covers internal foreign bodies and strabismus."
+      },
+      {
+        "page": 419,
+        "text": "Convergent and divergent squint are distinguished. The author covers optical aids for short- and long-sight and explains why focusing effort may produce strain."
+      },
+      {
+        "page": 420,
+        "text": "Astigmatism is explained as unequal curvature between meridians. Amaurosis and amblyopia are older terms distinguished from specific causes of visual loss; central loss may leave useful peripheral sight."
+      },
+      {
+        "page": 421,
+        "text": "Daltonism covers forms of color-perception difference. The ear section distinguishes conduction problems from inner-ear injury and describes canal inflammation, boils, pain and discharge."
+      },
+      {
+        "page": 422,
+        "text": "Hard impacted wax can produce slowly increasing hearing loss or suddenly worsen after water enters. The book discourages picking wax out with instruments and records period washing methods."
+      },
+      {
+        "page": 423,
+        "text": "Four different ear problems are separated: canal growths, inflamed drum, perforation following pressure or trauma, and middle-ear infection after throat disease."
+      },
+      {
+        "page": 424,
+        "text": "Earache, ear discharge, hearing loss and noises are treated as symptoms, not one disease. The author separates wax, drum injury, chronic middle-ear disease and deeper causes."
+      },
+      {
+        "page": 425,
+        "text": "The author distinguishes deafness from birth and from childhood illness, compares educational methods, then covers lighting, near work and hygiene of eyes and ears."
+      }
+    ],
+    "threads": [
+      {
+        "page": 398,
+        "topic": "mr1890-ear-chain",
+        "label": "Ear ossicles and sound conduction",
+        "text": "The middle ear's malleus, incus and stapes carry motion from the drum to the oval window. The author contrasts this mechanical path with the sensory inner ear and notes ways it can be interrupted."
+      },
+      {
+        "page": 400,
+        "topic": "mr1890-cochlear-duct",
+        "label": "Cochlea and the organ of Corti",
+        "text": "Sections of the spiral cochlea distinguish the fluid spaces and basilar membrane. The book names the organ of Corti and applies the period's tuning-fork resonance analogy to hearing."
+      },
+      {
+        "page": 408,
+        "topic": "mr1890-anosmia",
+        "label": "Anosmia (loss of smell)",
+        "text": "The author groups lost smell under obstruction or changes in the nose, damage to the olfactory nerve, and disease involving the brain. It can affect one side only; his treatment discussion follows the proposed cause rather than offering a universal remedy."
+      },
+      {
+        "page": 409,
+        "topic": "mr1890-entropion",
+        "label": "Entropion and ectropion",
+        "text": "An eyelid turning inward drags lashes against the eye; turning outward can hinder drainage of tears. The author associates these changes with injury, burns and scarring and lists professional operative care."
+      },
+      {
+        "page": 413,
+        "topic": "mr1890-corneal-ulcer",
+        "label": "Corneal ulcer and opacity",
+        "text": "The book distinguishes a white corneal spot with lost surface tissue (an ulcer) from an opacity left by healing. It associates ulcers and abscess with injury, reports light sensitivity and watering, and describes deeper structural damage when the cornea gives way."
+      },
+      {
+        "page": 416,
+        "topic": "mr1890-lens-cataract",
+        "label": "Cataract (opaque lens)",
+        "text": "The author defines cataract as discoloration or opacity of the lens rather than something descending onto the eye. He notes that light may remain perceptible despite severe impairment and records specialist lens removal followed by optical correction."
+      },
+      {
+        "page": 398,
+        "topic": "mr1890-wax-obstruction",
+        "label": "Earwax and conductive hearing loss",
+        "text": "Wax is a normal secretion; excessive production or accumulation can obstruct sound. The book describes gradually dull hearing, possible buzzing and worsening after water enters, distinguishing wax from other causes before discussing professional removal."
+      },
+      {
+        "page": 399,
+        "topic": "mr1890-tympanic-injury",
+        "label": "Tympanic membrane injury",
+        "text": "Injury to the eardrum may follow direct trauma or pressure changes; the author lists a sudden crack, pain, giddiness and altered hearing. An opening into the middle ear distinguishes perforation from simple wax obstruction or unbroken inflammation."
+      }
+    ],
+    "book": "mcgregor-robertson-1890"
+  },
+  {
+    "id": "mcgregor-robertson-1890-595-620",
+    "book": "mcgregor-robertson-1890",
+    "title": "Animal foods, milk chemistry, milling and legumes",
+    "first": 595,
+    "last": 620,
+    "method": "Page-level notes on the edition’s OCR; separated illustrations and pages with missing text where encountered. Historical descriptions do not reproduce hazardous procedures.",
+    "pages": [
+      {
+        "page": 595,
+        "text": "Compares bacon, poultry and hare composition and explains historical combinations of fatty bacon with lean meats or legumes."
+      },
+      {
+        "page": 596,
+        "text": "Describes hare, venison and edible swift nests, then breaks the hen’s egg into membrane, white, yolk and shell."
+      },
+      {
+        "page": 597,
+        "text": "Explains heated albumin and the yolk’s larger fat share; compares white and oily fish and seasonal variation before and after spawning."
+      },
+      {
+        "page": 598,
+        "text": "Discusses fish regional flavor and uses, challenges the phosphorus-as-brain-food idea, and records nettle-like rashes after shellfish."
+      },
+      {
+        "page": 599,
+        "text": "Distinguishes turtle preparations and mock turtle, then describes milk as an emulsion and connects souring to microbial production of lactic acid."
+      },
+      {
+        "page": 600,
+        "text": "Distinguishes casein-rich curd from whey, explains rennet’s action, and describes a creamometer along with limitations of cream-height measurement."
+      },
+      {
+        "page": 601,
+        "text": "Explains why removing cream raises milk’s specific gravity and adding water may conceal it, and why composition varies between milkings."
+      },
+      {
+        "page": 602,
+        "text": "Distinguishes watery foremilk from fat-rich strippings, appraises milk-borne disease and tabulates cream, skim milk and buttermilk."
+      },
+      {
+        "page": 603,
+        "text": "Compares centrifugal and traditional separation and shows why added cane sugar changes the reported solids of condensed milk."
+      },
+      {
+        "page": 604,
+        "text": "Describes fermentation of milk into koumiss and explains how rennet-set curd, retained fat and ripening give cheese different compositions."
+      },
+      {
+        "page": 605,
+        "text": "Compares cheeses by the use of whole milk, cream or skim milk; tabulates solid nutrients in selected animal foods."
+      },
+      {
+        "page": 606,
+        "text": "Makes a price and composition argument for fish as a substitute for beef, then explains why agitation makes milk fat gather into butter."
+      },
+      {
+        "page": 607,
+        "text": "Explains butter fat in terms of fatty acids, compares oleomargarine with butter, and distinguishes lard from roast dripping."
+      },
+      {
+        "page": 608,
+        "text": "Compares grains by starch, fat and nitrogenous material, noting that an average table understates what the author found in Scottish oats."
+      },
+      {
+        "page": 609,
+        "text": "Discusses hard and soft wheat, mentions harvest-home furmenty and follows roller milling from the kernel to semolina."
+      },
+      {
+        "page": 610,
+        "text": "Describes bran, middlings and flour as distinct milling products and ties the grain’s outer layers to more mineral matter; identifies isolated gluten."
+      },
+      {
+        "page": 611,
+        "text": "Connects wheat’s high gluten content to dough rising and records yeast, leaven and Dauglish’s carbonated-water aeration."
+      },
+      {
+        "page": 612,
+        "text": "Compares aerated and fermented bread and explains how extra water in bread created an economic incentive for adulteration; describes dry biscuits."
+      },
+      {
+        "page": 613,
+        "text": "Distinguishes unleavened cakes and granular semolina, then describes removing the oat husk and milling groats into oatmeal."
+      },
+      {
+        "page": 614,
+        "text": "Connects Scottish oat preparations, including husk-derived dishes and porridge made with a spurtle, to barley meal and pearled barley."
+      },
+      {
+        "page": 615,
+        "text": "Compares rye flour and bread with wheat and describes how maize can be eaten green, popped or ground."
+      },
+      {
+        "page": 616,
+        "text": "Distinguishes hominy, samp and grits by grinding, describes husked versus rough rice, and introduces an historical millet-feeding report."
+      },
+      {
+        "page": 617,
+        "text": "Describes millet beer, buckwheat cakes and Andean quinoa, then classifies peas, beans and lentils among nitrogenous vegetable foods."
+      },
+      {
+        "page": 618,
+        "text": "Describes dried versus fresh peas, questions coloring tinned peas with copper and records the French practice of saving haricot cooking liquid."
+      },
+      {
+        "page": 619,
+        "text": "Compares beans as a food cost and describes East Asian soybean curd and lentils before introducing the water and starch content of roots."
+      },
+      {
+        "page": 620,
+        "text": "Discusses potato alkaloids and reports the 1845 blight reaching stems and tubers; distinguishes white potato from sweet potato."
+      }
+    ],
+    "threads": [
+      {
+        "page": 596,
+        "label": "Egg white, yolk and shell",
+        "text": "The author distinguishes watery albumin-rich white, a fattier yolk, porous mineral shell and the two strands that suspend the yolk.",
+        "topic": "egg-structure-mcgregor-1890"
+      },
+      {
+        "page": 597,
+        "label": "Fish and the “brain food” theory",
+        "text": "McGregor-Robertson rejects an argument that fish nourishes the brain because it glows. The glow, he reasons, may instead come from organisms and does not establish the fish’s phosphorus content.",
+        "topic": "fish-brain-food-mcgregor-1890"
+      },
+      {
+        "page": 598,
+        "label": "Nettle-rash after shellfish",
+        "text": "The author distinguishes severe bowel symptoms after eating shellfish from a nettle-like skin eruption that he observed in some people even when they ate only a little.",
+        "topic": "shellfish-urticaria-mcgregor-1890"
+      },
+      {
+        "page": 599,
+        "label": "How milk turns to curd and whey",
+        "text": "The book treats milk as an emulsion, explains that lactic acid from milk sugar promotes curdling, and distinguishes the effects of acid and rennet from simple heating.",
+        "topic": "milk-curdling-mcgregor-1890"
+      },
+      {
+        "page": 600,
+        "label": "Why a milk hydrometer could mislead",
+        "text": "Skimming off light cream increases specific gravity; adding water can offset that increase. McGregor-Robertson argues for corroborating a density reading with a cream measurement and records normal variation during a milking.",
+        "topic": "milk-adulteration-mcgregor-1890"
+      }
+    ]
+  },
+  {
+    "id": "mcgregor-robertson-1890-621-657",
+    "book": "mcgregor-robertson-1890",
+    "title": "Botany at the table, food fraud and digestion experiments",
+    "first": 621,
+    "last": 657,
+    "method": "Page-level notes on the edition’s OCR; separated illustrations and pages with missing text where encountered. Historical descriptions do not reproduce hazardous procedures.",
+    "pages": [
+      {
+        "page": 621,
+        "text": "Continues the sweet potato, then distinguishes turnip pectose and pungency from the sugars in parsnip, carrot and beet."
+      },
+      {
+        "page": 622,
+        "text": "Distinguishes radish from related roots, tabulates watery greens, and traces cauliflower and Brussels sprouts to different structures of cultivated cabbage."
+      },
+      {
+        "page": 623,
+        "text": "Explains souring in sauerkraut, contrasts sea kale and the cresses, and separates culinary and medicinal rhubarb species."
+      },
+      {
+        "page": 624,
+        "text": "Groups cucumber, marrow and tomato as botanical fruits used like vegetables and tabulates sugars and acids across table fruits."
+      },
+      {
+        "page": 625,
+        "text": "Connects ripening with starch-to-sugar conversion, discusses historical ideas about fruit acidity, and classifies apples and pears separately from stone fruits."
+      },
+      {
+        "page": 626,
+        "text": "Describes plums, the cherries used in liqueur, historical grape regimens, and the related berries of the Vaccinium group."
+      },
+      {
+        "page": 627,
+        "text": "Describes elder pith, mulberry, bitter orange rind and flavoring oils, and pomegranate and guava preparations."
+      },
+      {
+        "page": 628,
+        "text": "Explains how the fig’s small fruits are enclosed in a fleshy receptacle, distinguishes prickly pear from true figs, and introduces dates."
+      },
+      {
+        "page": 629,
+        "text": "Discusses dates, banana ripening and breadfruit composition and records breadfruit as a preserved staple."
+      },
+      {
+        "page": 630,
+        "text": "Compares oil-rich nuts with starchy chestnut and explains the danger of bitter almonds through their capacity to release a poisonous compound."
+      },
+      {
+        "page": 631,
+        "text": "Distinguishes walnut and pecan relatives and contrasts coconut development with peanut pods that mature beneath the ground."
+      },
+      {
+        "page": 632,
+        "text": "Notes pistachios’ green pigment and records edible araucaria seeds, dika bread and nuts before fungi composition."
+      },
+      {
+        "page": 633,
+        "text": "Describes the mycelium and edible and poisonous mushrooms, names muscarine, and introduces underground truffles and morels."
+      },
+      {
+        "page": 634,
+        "text": "Records animal-assisted truffle hunting, distinguishes seaweeds including carrageen and laver, then introduces the structure of starch grains."
+      },
+      {
+        "page": 635,
+        "text": "Distinguishes starch granules of potato, wheat and maize under the microscope and connects digestion with saliva and pancreatic ferments."
+      },
+      {
+        "page": 636,
+        "text": "Distinguishes several plants sold as arrowroot and traces tapioca to cassava while mentioning that some historical sources required treatment to remove poisonous or irritating material."
+      },
+      {
+        "page": 637,
+        "text": "Continues orchid-tuber salep, differentiates grape sugar from cane sugar in fermentation, and notes sorghum among sugar-bearing plants."
+      },
+      {
+        "page": 638,
+        "text": "Describes maple and other sugars and distinguishes raw Muscovado sugar, molasses and refined sugar obtained by separating crystals from syrup."
+      },
+      {
+        "page": 639,
+        "text": "Separates syrup from treacle, then relates regional honey flavor to bee forage and describes varieties by bee species."
+      },
+      {
+        "page": 640,
+        "text": "Discusses wax, pollen and sugars in honey, identifies distinct products called manna, and compares yields of vegetable oils."
+      },
+      {
+        "page": 641,
+        "text": "Describes olive oil grades and notes cottonseed and cucumber-seed oils; introduces condiment groups and their relation to appetite."
+      },
+      {
+        "page": 642,
+        "text": "Distinguishes vinegars from wine, malt and wood, attributing source variation to small constituents; identifies adulteration concerns in pickling."
+      },
+      {
+        "page": 643,
+        "text": "Distinguishes black and white pepper and compares black mustard’s moisture-activated pungency with white mustard and horseradish."
+      },
+      {
+        "page": 644,
+        "text": "Describes ginger and regional curry flavorings, and catalogs aromatic fruits and herbs such as fennel, dill, anise and basil."
+      },
+      {
+        "page": 645,
+        "text": "Distinguishes caper buds and onion relatives and explains the relationship of nutmeg and mace before introducing the comparison of foods."
+      },
+      {
+        "page": 646,
+        "text": "Uses historical food tables to distinguish tissue-building from energy-yielding materials and explains why equal weights of fat and starch do not yield equal energy."
+      },
+      {
+        "page": 647,
+        "text": "Classifies adulteration by dilution, deceptive coloring and substitution, and discusses comparing suspected flour with known starches under a microscope."
+      },
+      {
+        "page": 648,
+        "text": "Uses comparative starch-granule figures to distinguish adulterants and considers early observations about cattle and milk transmitting illness."
+      },
+      {
+        "page": 649,
+        "text": "Discusses disputed cattle-to-human tuberculosis pathways and historic ptomaine explanations for illnesses after decomposing meat."
+      },
+      {
+        "page": 650,
+        "text": "Notes canned produce coloring and introduces digestibility as effort and time, including experiments with separated digestive enzymes."
+      },
+      {
+        "page": 651,
+        "text": "Uses Beaumont’s study of Alexis St. Martin to tabulate digestive times and describes changes with quantity, exertion and interval between meals."
+      },
+      {
+        "page": 652,
+        "text": "Discusses weather and exercise in Beaumont’s case, and compares milk curds, soups and the digestibility of meat cooked in different ways."
+      },
+      {
+        "page": 653,
+        "text": "Continues historical meat digestion tests and discusses in-vitro studies of tea, coffee, cocoa and alcoholic drinks by William Roberts."
+      },
+      {
+        "page": 654,
+        "text": "Continues beverage effects in historic tests and compares digestibility by food and waste measurements, including an adult-versus-child milk comparison."
+      },
+      {
+        "page": 655,
+        "text": "Compares utilization of milk and cheese in tests, then introduces cooking as a way to increase pleasure, variety and ease of digestion."
+      },
+      {
+        "page": 656,
+        "text": "Relates variety in affordable cooking to class and alcohol use, and distinguishes cooking effects on animal tissues from water extracting flavor and nutrients."
+      },
+      {
+        "page": 657,
+        "text": "Explains historic meat boiling through a supposed sealing film of coagulated albumin, and uses egg cooking to discuss how heat changes proteins."
+      }
+    ],
+    "threads": [
+      {
+        "page": 628,
+        "label": "What is inside a fig?",
+        "text": "The edible fig is a fleshy receptacle with the small individual fruits inside it; McGregor-Robertson distinguishes true figs from the cactus sold as prickly pear.",
+        "topic": "fig-structure-mcgregor-1890"
+      },
+      {
+        "page": 630,
+        "label": "Why bitter almonds can be poisonous",
+        "text": "The text distinguishes bitter from sweet almonds and explains that crushing or chewing the bitter form can initiate a reaction that releases poison.",
+        "topic": "bitter-almond-warning-mcgregor-1890"
+      },
+      {
+        "page": 635,
+        "label": "Arrowroot was not one plant",
+        "text": "The textbook distinguishes starch marketed as arrowroot from several botanical sources, including Maranta, cassava, Curcuma and the historically processed wake-robin.",
+        "topic": "arrowroots-many-species-mcgregor-1890"
+      },
+      {
+        "page": 635,
+        "label": "Using starch grains to spot food fraud",
+        "text": "The author proposes comparing an unknown sample with uncontaminated examples under the microscope. Grain size and shape distinguish wheat, potato, arrowroot, bean and rice, documenting a period approach to detecting substitutions.",
+        "topic": "microscopic-food-fraud-mcgregor-1890"
+      },
+      {
+        "page": 650,
+        "label": "Beaumont’s digestion tables",
+        "text": "The account presents timings from the unusual case of Alexis St. Martin, and notes differences in quantities, exercise and timing between meals. These were observations of one person, not universal digestion clocks.",
+        "topic": "beaumont-digestion-times-mcgregor-1890"
+      }
+    ]
+  },
+  {
     "id": "thomson-1802-front-anatomy",
     "title": "Thomson’s first American edition, anatomy, and the case for observation",
     "first": 1,
