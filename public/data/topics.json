@@ -14398,5 +14398,32 @@
         "stertorous breathing"
       ]
     }
+  },
+  {
+    "id": "delirium-tremens-plate-king",
+    "category": "conditions",
+    "title": "Delirium tremens: King’s illustrated plate",
+    "summary": "The unnumbered plate is captioned Delirium Tremens. It portrays a distressed man surrounded by imagined creatures. The illustration appears inside the temperance lecture; it is not the same as King’s separately described picture of severe intoxication on printed page 101.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 103,
+        "label": "Original unnumbered illustration"
+      },
+      {
+        "book": "king-1858",
+        "page": 109,
+        "label": "Separate discussion of severe intoxication"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The unnumbered plate is captioned Delirium Tremens. It portrays a distressed man surrounded by imagined creatures. The illustration appears inside the temperance lecture; it is not the same as King’s separately described picture of severe intoxication on printed page 101.",
+      "aliases": [
+        "delirium tremens",
+        "temperance plate",
+        "historical illustration"
+      ]
+    }
   }
 ]

@@ -647,7 +647,7 @@
     "title": "King on wine, spirits, and the roots of habitual drinking",
     "first": 94,
     "last": 109,
-    "method": "Digital pages 94–109 (printed pages 88–101). The printed narrative continues from page 96 to 97; digital positions 103 and 104 have no transcription and are not counted as reviewed text here.",
+    "method": "Digital pages 94–109 (printed pages 88–101). Reviewed in sequence from the transcription; digital positions 103–104 are an unnumbered plate and its blank reverse, inspected in the facsimile. No printed page is missing at this break.",
     "pages": [
       {
         "page": 94,
@@ -684,6 +684,14 @@
       {
         "page": 102,
         "text": "The lecture’s narrative shifts to an initial drink under peer pressure, a recurring social routine, and eventual exclusion and hardship."
+      },
+      {
+        "page": 103,
+        "text": "An unnumbered engraved plate, captioned Delirium Tremens, shows a distressed man surrounded by imagined creatures. It interrupts the lecture between printed pages 96 and 97."
+      },
+      {
+        "page": 104,
+        "text": "Blank reverse of the illustrated plate, verified in the digitized facsimile. No text is missing from the transcription at this position."
       },
       {
         "page": 105,
@@ -724,6 +732,12 @@
         "label": "The same solvent, several names",
         "text": "King distinguishes absolute alcohol, rectified spirit and proof spirit before discussing how pharmacists used alcohol.",
         "topic": "alcohol-proof-king"
+      },
+      {
+        "page": 103,
+        "label": "The plate the transcription skipped",
+        "text": "The facsimile shows an engraving captioned Delirium Tremens. Its reverse is blank.",
+        "topic": "delirium-tremens-plate-king"
       },
       {
         "page": 106,
