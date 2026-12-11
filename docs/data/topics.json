@@ -5848,8 +5848,8 @@
   {
     "id": "coffin-family-herbal",
     "category": "physicians",
-    "title": "How the Family Herbal Was Added to Buchan’s Manual",
-    "summary": "The American editor identifies the twenty-first London edition as his starting point and marks some additions with a C. The herbal lists the part used, sensory qualities, attributed effects and usual form under repeated headings. This is a layout for comparing entries, not proof that the attributed effects occurred.",
+    "title": "How Coffin’s Family Herbal Was Added to Buchan’s Manual",
+    "summary": "The 1825 Boston editor, John G. Coffin, says he used the twenty-first London edition published by Buchan’s son, omitted some local material, modernized some wording, and marked some of his own additions C. He added both the herbal and a glossary. The herbal has four fields: part used, sensible properties, medicinal virtues, and mode of exhibition, meaning how it was administered. Sweet and bitter almond entries show why those fields are not synonyms: the same part, the kernel, is described with a different taste and claimed action.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -5869,7 +5869,7 @@
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "The American editor identifies the twenty-first London edition as his starting point and marks some additions with a C. The herbal lists the part used, sensory qualities, attributed effects and usual form under repeated headings. This is a layout for comparing entries, not proof that the attributed effects occurred.",
+      "meaning": "The 1825 Boston editor, John G. Coffin, says he used the twenty-first London edition published by Buchan’s son, omitted some local material, modernized some wording, and marked some of his own additions C. He added both the herbal and a glossary. The herbal has four fields: part used, sensible properties, medicinal virtues, and mode of exhibition, meaning how it was administered. Sweet and bitter almond entries show why those fields are not synonyms: the same part, the kernel, is described with a different taste and claimed action.",
       "aliases": [
         "John G Coffin",
         "William Buchan",
@@ -5933,8 +5933,8 @@
   {
     "id": "plant-part-in-reference-books",
     "category": "botanicals",
-    "title": "Why Plant Part Matters in Historical References",
-    "summary": "Coffin’s herbal identifies the part before its properties. Gardner and Aylworth specify slippery elm’s inner bark, while Bigelow shows a different ambiguity in gum Arabic, when a trade name could cover material from more than one source. Plant name, material, and part are separate details.",
+    "title": "Plant Name, Plant Part, and the Material Sold Were Different Facts",
+    "summary": "Coffin identifies almond kernels and American senna leaves before describing their properties. Gardner and Aylworth identify slippery elm’s mucilaginous inside bark. Bigelow describes gum Arabic as hardened tears that exude from bark, not as powdered bark itself, and distinguishes darker, less soluble East Indian gum from the African sort. A shared common or commercial name in two books does not settle either the species or what part was used.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -5954,7 +5954,7 @@
     ],
     "reference": {
       "kind": "Botanical reading",
-      "meaning": "Coffin’s herbal identifies the part before its properties. Gardner and Aylworth specify slippery elm’s inner bark, while Bigelow shows a different ambiguity in gum Arabic, when a trade name could cover material from more than one source. Plant name, material, and part are separate details.",
+      "meaning": "Coffin identifies almond kernels and American senna leaves before describing their properties. Gardner and Aylworth identify slippery elm’s mucilaginous inside bark. Bigelow describes gum Arabic as hardened tears that exude from bark, not as powdered bark itself, and distinguishes darker, less soluble East Indian gum from the African sort. A shared common or commercial name in two books does not settle either the species or what part was used.",
       "aliases": [
         "part used",
         "botanical materia medica",
@@ -6062,8 +6062,8 @@
   {
     "id": "sleep-in-family-books",
     "category": "conditions",
-    "title": "Why Buchan and Coles Did Not Give the Same Advice About Sleep",
-    "summary": "Buchan says the right amount is difficult to fix and separates the needs of children from those of adults. Coles gives more explicit hours and addresses people working late. King’s nearby material gives another point of comparison, not a single agreed prescription across the books.",
+    "title": "Buchan’s Flexible Measure of Sleep and Coles’s Fixed Bedtime",
+    "summary": "Buchan says time in bed does not measure refreshment: one person might feel better after five or six hours than another after eight or ten. He nonetheless gives his own adult ceiling and says children need more. Coles addresses professional, literary and mercantile workers directly, tells them not to stay awake past ten, and argues that late work gains time only at the expense of later ability. These are different historical approaches, not current recommendations.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -6093,7 +6093,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan says the right amount is difficult to fix and separates the needs of children from those of adults. Coles gives more explicit hours and addresses people working late. King’s nearby material gives another point of comparison, not a single agreed prescription across the books.",
+      "meaning": "Buchan says time in bed does not measure refreshment: one person might feel better after five or six hours than another after eight or ten. He nonetheless gives his own adult ceiling and says children need more. Coles addresses professional, literary and mercantile workers directly, tells them not to stay awake past ten, and argues that late work gains time only at the expense of later ability. These are different historical approaches, not current recommendations.",
       "aliases": [
         "sleep habits",
         "sleeping",
@@ -8723,8 +8723,8 @@
   {
     "id": "quarantine-of-ships",
     "category": "physicians",
-    "title": "When quarantine began at the seaport",
-    "summary": "Buchan considers how port officials might respond to reports of disease on a ship. Gunn discusses ships arriving from ports affected by yellow fever but reasons from the period’s theory of foul air. These passages show how similar restrictions could rest on different ideas about transmission.",
+    "title": "Buchan’s Proposal for a Physician at the Seaport",
+    "summary": "Buchan compares the attention given to smuggling with the lack of inspection for disease. His proposal was for a physician to see crew and passengers before landing, order a short quarantine if an infectious illness was present, and send sick people somewhere they could be cared for. He also feared bedding and clothes could spread disease. The comparison shows how he used an existing port-control model, separately from his period assumptions about individual diseases.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -8739,7 +8739,7 @@
     ],
     "reference": {
       "kind": "History of medicine",
-      "meaning": "Historical medical writers discussed detaining arriving vessels when illness was reported aboard.",
+      "meaning": "Buchan compares the attention given to smuggling with the lack of inspection for disease. His proposal was for a physician to see crew and passengers before landing, order a short quarantine if an infectious illness was present, and send sick people somewhere they could be cared for. He also feared bedding and clothes could spread disease. The comparison shows how he used an existing port-control model, separately from his period assumptions about individual diseases.",
       "aliases": [
         "maritime quarantine",
         "seaports"
@@ -28784,9 +28784,9 @@
   },
   {
     "id": "buchan1825-edition-family-herbal",
-    "title": "Buchan’s 1825 Boston edition and its Family Herbal",
+    "title": "What the 1825 Boston Edition Added to Domestic Medicine",
     "category": "History",
-    "summary": "The title page names William Buchan, contributor A. P. Buchan and American reviser John G. Coffin. Coffin describes adapting the twenty-first London edition for local readers and points out two added tools for them: a Family Herbal and a glossary.",
+    "summary": "The title page distinguishes William Buchan, the original author, A. P. Buchan, who contributed additions and notes, and John G. Coffin, the American reviser. Coffin names the twenty-first London edition as his base. The contents place the Family Herbal and glossary after the preparation appendix rather than inside the original disease chapters. As a result, notes in this edition should not automatically be attributed to William Buchan.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28811,15 +28811,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The title page names William Buchan, contributor A. P. Buchan and American reviser John G. Coffin. Coffin describes adapting the twenty-first London edition for local readers and points out two added tools for them: a Family Herbal and a glossary.",
+      "meaning": "The title page distinguishes William Buchan, the original author, A. P. Buchan, who contributed additions and notes, and John G. Coffin, the American reviser. Coffin names the twenty-first London edition as his base. The contents place the Family Herbal and glossary after the preparation appendix rather than inside the original disease chapters. As a result, notes in this edition should not automatically be attributed to William Buchan.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-plain-language",
-    "title": "Buchan’s case for plain-language medicine",
+    "title": "Why Buchan Wanted Prescriptions Written in Plain Language",
     "category": "History",
-    "summary": "Buchan argued that readers should understand what a physician intends rather than merely receive a prescription they cannot decipher. He saw accessible knowledge as a way to make quackery less persuasive, including among workers facing specific occupational risks.",
+    "summary": "Buchan objects to Latin and obscure characters partly because an apothecary may misread them and an apprentice may actually prepare the medicine. He also argues that secrecy makes it harder for patients to tell an honest physician apart from a seller of secret cures. In his view, explaining what a medicine was supposed to do let a patient recognize whether the intended change had occurred.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28844,15 +28844,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan argued that readers should understand what a physician intends rather than merely receive a prescription they cannot decipher. He saw accessible knowledge as a way to make quackery less persuasive, including among workers facing specific occupational risks.",
+      "meaning": "Buchan objects to Latin and obscure characters partly because an apothecary may misread them and an apprentice may actually prepare the medicine. He also argues that secrecy makes it harder for patients to tell an honest physician apart from a seller of secret cures. In his view, explaining what a medicine was supposed to do let a patient recognize whether the intended change had occurred.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-children-cannot-describe",
-    "title": "Observing a child who cannot describe symptoms",
+    "title": "When a Child Could Not Describe What Hurt",
     "category": "History",
-    "summary": "When a child is too young to describe what hurts, Buchan directs attention to visible changes and the account of the person who knows the child’s habits. The passage distinguishes those observations from the child’s own report, which may be unavailable.",
+    "summary": "Buchan says young children cannot give a spoken account of their complaints. He proposes watching for symptoms and asking those who care for the child, rather than treating that communication gap as reason not to examine infants. He also explicitly calls out fathers who took an active interest in stables or kennels but regarded knowledge of the nursery as beneath them.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28867,15 +28867,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "When a child is too young to describe what hurts, Buchan directs attention to visible changes and the account of the person who knows the child’s habits. The passage distinguishes those observations from the child’s own report, which may be unavailable.",
+      "meaning": "Buchan says young children cannot give a spoken account of their complaints. He proposes watching for symptoms and asking those who care for the child, rather than treating that communication gap as reason not to examine infants. He also explicitly calls out fathers who took an active interest in stables or kennels but regarded knowledge of the nursery as beneath them.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-regimen-vs-promise",
-    "title": "Household regimen, not promises of cure",
+    "title": "Buchan’s Regimen Included the Sickroom and the Street",
     "category": "History",
-    "summary": "In the preface, Buchan emphasizes the household’s role in care through daily regimen and questions reliance on impressive-looking prescriptions. He argues that medicines may carry risks and rejects sweeping guarantees of success.",
+    "summary": "The preface distinguishes what patients and attendants could observe and change, such as food and drink during a fever, from hazards a household could not fix alone. Buchan names water supply, inspection of provisions, clean streets, and burial outside towns as matters for magistrates. His argument for prevention therefore concerns city arrangements as well as personal habits; it is not a promise that diet cures disease.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28895,15 +28895,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In the preface, Buchan emphasizes the household’s role in care through daily regimen and questions reliance on impressive-looking prescriptions. He argues that medicines may carry risks and rejects sweeping guarantees of success.",
+      "meaning": "The preface distinguishes what patients and attendants could observe and change, such as food and drink during a fever, from hazards a household could not fix alone. Buchan names water supply, inspection of provisions, clean streets, and burial outside towns as matters for magistrates. His argument for prevention therefore concerns city arrangements as well as personal habits; it is not a promise that diet cures disease.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-tight-clothing",
-    "title": "Buchan’s objection to restrictive infant clothing",
+    "title": "Why Buchan Objected to Rollers, Stays, and Too Much Clothing",
     "category": "History",
-    "summary": "Buchan objects to tight swaddling because it restrains movement and, he argues, can hinder breathing. He also conjectures a link with convulsions; that is his historical explanation, distinct from the everyday effects of restricted movement he describes.",
+    "summary": "Buchan describes infants wrapped in long tight rollers and dressed in stiff stays, not merely covered warmly. He says he saw one infant’s apparent convulsions cease after the bands were removed and also complains about pins and rubbing against the skin. That particular account explains his practical concern; it does not establish his much broader assertion about the causes of deformity.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28933,15 +28933,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan objects to tight swaddling because it restrains movement and, he argues, can hinder breathing. He also conjectures a link with convulsions; that is his historical explanation, distinct from the everyday effects of restricted movement he describes.",
+      "meaning": "Buchan describes infants wrapped in long tight rollers and dressed in stiff stays, not merely covered warmly. He says he saw one infant’s apparent convulsions cease after the bands were removed and also complains about pins and rubbing against the skin. That particular account explains his practical concern; it does not establish his much broader assertion about the causes of deformity.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-child-care-medication",
-    "title": "Buchan’s critique of sedating infants",
+    "title": "When a Quiet Infant Was Not a Sign of Good Care",
     "category": "History",
-    "summary": "Buchan opposes substituting intoxicating drinks or sedating preparations for infant nourishment. He also criticizes giving medicine reflexively after a change in stools rather than first considering the child’s circumstances.",
+    "summary": "Buchan names laudanum and paregoric among things used to keep children asleep and lists Godfrey’s Cordial, Daffy’s Elixir and Dalby’s Carminative as products some nurses kept ready. He treats constant sleep during parental visits as a possible danger rather than a sign of contentment. A separate page argues that crying deserves attention to its cause instead of simply being suppressed.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28966,15 +28966,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan opposes substituting intoxicating drinks or sedating preparations for infant nourishment. He also criticizes giving medicine reflexively after a change in stools rather than first considering the child’s circumstances.",
+      "meaning": "Buchan names laudanum and paregoric among things used to keep children asleep and lists Godfrey’s Cordial, Daffy’s Elixir and Dalby’s Carminative as products some nurses kept ready. He treats constant sleep during parental visits as a possible danger rather than a sign of contentment. A separate page argues that crying deserves attention to its cause instead of simply being suppressed.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-gymnastics",
-    "title": "Physical education alongside classroom study",
+    "title": "Why the Physical-Education Chapter Wanted a Gymnasium",
     "category": "History",
-    "summary": "Buchan argues that schools should give exercise a place alongside intellectual and moral instruction. The edition discusses space and supervision for gymnastics and cites Jahn’s Berlin program as a contemporary precedent.",
+    "summary": "The chapter argues for physical, intellectual, and moral education progressing together. It contrasts schoolyard marbles and hopscotch with swimming, running, climbing and skating, which it presents as potentially useful outside school. It names the Royal Military Asylum at Chelsea as an example and describes Denmark’s reported provision of space for exercise in schools. This is a specific proposal for space and equipment, not just a recommendation to move more.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -28999,15 +28999,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan argues that schools should give exercise a place alongside intellectual and moral instruction. The edition discusses space and supervision for gymnastics and cites Jahn’s Berlin program as a contemporary precedent.",
+      "meaning": "The chapter argues for physical, intellectual, and moral education progressing together. It contrasts schoolyard marbles and hopscotch with swimming, running, climbing and skating, which it presents as potentially useful outside school. It names the Royal Military Asylum at Chelsea as an example and describes Denmark’s reported provision of space for exercise in schools. This is a specific proposal for space and equipment, not just a recommendation to move more.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-occupational-prevention",
-    "title": "Occupational hazards: mines, metals and crowded workshops",
+    "title": "What Buchan Noticed About Metal Trades and Crowded Workshop Air",
     "category": "History",
-    "summary": "Buchan distinguishes the hazards of mine and metal work from those of crowded, poorly ventilated indoor trades. He places some responsibility on employers and explains some effects through historical ideas about humors, a different matter from his observations about the work environment.",
+    "summary": "Buchan groups miners with plumbers, painters, gilders, smelters, and white-lead makers, and singles out washing and changing clothes after work. He treats tailors and staymakers differently: many workers could sit for hours in a single cramped room, with candles burning. These accounts separate contact with materials from crowding and prolonged posture, even though his explanations for lung disease are historically limited.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29032,15 +29032,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan distinguishes the hazards of mine and metal work from those of crowded, poorly ventilated indoor trades. He places some responsibility on employers and explains some effects through historical ideas about humors, a different matter from his observations about the work environment.",
+      "meaning": "Buchan groups miners with plumbers, painters, gilders, smelters, and white-lead makers, and singles out washing and changing clothes after work. He treats tailors and staymakers differently: many workers could sit for hours in a single cramped room, with candles burning. These accounts separate contact with materials from crowding and prolonged posture, even though his explanations for lung disease are historically limited.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-shipboard-food",
-    "title": "Sailors’ health: provisions, water and rest",
+    "title": "What Buchan Thought a Ship Should Carry on Long Voyages",
     "category": "History",
-    "summary": "Buchan links sailors’ health not just to weather or sea travel but to basic working conditions onboard. He singles out fresh provisions, adequate drinking water and opportunities to rest.",
+    "summary": "Beyond salted stores, Buchan lists onions, potatoes, cabbage, lemons, oranges, tamarinds and apples, and notes that juice might last when the fruit did not. He also proposes flour for fresh bread and emphasizes water, clean conditions and rest in his account of Cook’s voyage. The fresh-produce observations deserve to be read separately from Buchan’s unsupported claims for malt wort and vinegar against scurvy.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29055,15 +29055,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan links sailors’ health not just to weather or sea travel but to basic working conditions onboard. He singles out fresh provisions, adequate drinking water and opportunities to rest.",
+      "meaning": "Beyond salted stores, Buchan lists onions, potatoes, cabbage, lemons, oranges, tamarinds and apples, and notes that juice might last when the fruit did not. He also proposes flour for fresh bread and emphasizes water, clean conditions and rest in his account of Cook’s voyage. The fresh-produce observations deserve to be read separately from Buchan’s unsupported claims for malt wort and vinegar against scurvy.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-endemic-neck-swellings",
-    "title": "Endemic neck swellings in the Alps and the Peak district",
+    "title": "Why Buchan Did Not Blame Alpine Neck Swellings on Snow Alone",
     "category": "History",
-    "summary": "Buchan compares reports of neck swellings in Alpine Switzerland and England’s Peak district. The passage documents a geographical pattern and several proposed explanations; it does not settle why the swellings occurred.",
+    "summary": "Buchan compares large neck swellings in parts of Switzerland near the Alps with those in England’s Peak of Derby. He reports that snow water was commonly blamed but instead suspects minerals acquired along the water’s route through mountains. The geographic observation is specific; the mineral explanation is his conjecture and does not identify what caused any individual swelling.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29078,15 +29078,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan compares reports of neck swellings in Alpine Switzerland and England’s Peak district. The passage documents a geographical pattern and several proposed explanations; it does not settle why the swellings occurred.",
+      "meaning": "Buchan compares large neck swellings in parts of Switzerland near the Alps with those in England’s Peak of Derby. He reports that snow water was commonly blamed but instead suspects minerals acquired along the water’s route through mountains. The geographic observation is specific; the mineral explanation is his conjecture and does not identify what caused any individual swelling.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-enclosed-air",
-    "title": "Crowded rooms, jails and the danger of enclosed fires",
+    "title": "What Buchan Distinguished About Stale Rooms and Enclosed Fires",
     "category": "History",
-    "summary": "Buchan describes faintness in crowded rooms, the spread of fever from overcrowded jails and fatal suffocation in small rooms with fires. These are different reported dangers that the author grouped under health and the circulation of air.",
+    "summary": "Buchan separates cumulative problems in packed churches, jails and poor housing from rapid deaths reported after a fire burned in a small bedroom, or after someone entered a well or cellar. He discusses cross-ventilation and mechanical ventilators where windows were impractical. The juxtaposition shows that his category ‘bad air’ covered several hazards; the book’s old ways of judging confined air are not reliable safety tests.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -29111,7 +29111,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan describes faintness in crowded rooms, the spread of fever from overcrowded jails and fatal suffocation in small rooms with fires. These are different reported dangers that the author grouped under health and the circulation of air.",
+      "meaning": "Buchan separates cumulative problems in packed churches, jails and poor housing from rapid deaths reported after a fire burned in a small bedroom, or after someone entered a well or cellar. He discusses cross-ventilation and mechanical ventilators where windows were impractical. The juxtaposition shows that his category ‘bad air’ covered several hazards; the book’s old ways of judging confined air are not reliable safety tests.",
       "aliases": []
     }
   },
