@@ -1805,7 +1805,26 @@
     "culpeper-two-copies",
     "culpeper-planet-catalog",
     "catmint-nep",
-    "gunn-three-imprints"
+    "gunn-three-imprints",
+    "urethra",
+    "larynx",
+    "epiglottis",
+    "pleura",
+    "spleen",
+    "lacteals",
+    "mesentery",
+    "clavicle",
+    "femur",
+    "ribs",
+    "ligaments",
+    "maceration",
+    "pharmacy-digestion",
+    "percolation",
+    "astringent",
+    "diaphoretic",
+    "cathartic",
+    "scudder-diagnosis-and-medication",
+    "scudder-reading-the-pulse"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -3254,7 +3273,26 @@
     "culpeper-two-copies",
     "culpeper-planet-catalog",
     "catmint-nep",
-    "gunn-three-imprints"
+    "gunn-three-imprints",
+    "urethra",
+    "larynx",
+    "epiglottis",
+    "pleura",
+    "spleen",
+    "lacteals",
+    "mesentery",
+    "clavicle",
+    "femur",
+    "ribs",
+    "ligaments",
+    "maceration",
+    "pharmacy-digestion",
+    "percolation",
+    "astringent",
+    "diaphoretic",
+    "cathartic",
+    "scudder-diagnosis-and-medication",
+    "scudder-reading-the-pulse"
   ],
   "unresolved": [
     {
@@ -3324,6 +3362,26 @@
     {
       "id": "bigelow-two-reference-books",
       "reason": "Baseline compares the earlier illustrated Medical Botany but refs only give Materia Medica 1822. No invented exact plate reference; collection-level association or a source exact leaf can be added separately."
+    },
+    {
+      "id": "spleen",
+      "reason": "Check anatomical plate figure number against facsimile: d136 OCR names neighboring view Fig. 91 but the spleen is under the preceding vascular-connections legend (Fig. 90); location d136 is certain."
+    },
+    {
+      "id": "maceration",
+      "reason": "King 1854 exact OCR page still pending chunk verification."
+    },
+    {
+      "id": "pharmacy-digestion",
+      "reason": "King 1854 exact OCR pages still pending chunk verification."
+    },
+    {
+      "id": "astringent",
+      "reason": "Scudder d136/d197 confirm after intermittent timeout."
+    },
+    {
+      "id": "cathartic",
+      "reason": "Scudder d154/d203 confirm after intermittent timeout."
     }
   ],
   "excludedInvalidRefs": [],
@@ -5022,6 +5080,25 @@
           "subject": "Labeled original heart/pericardium figure if the covering is visible",
           "why": "An unlabelled whole-heart picture would not teach the location of its covering.",
           "sourceLead": "Searle 1860 d18; compare Goodenough 1904 d278 plate 3 with partly uncovered heart."
+        }
+      ]
+    },
+    {
+      "start": 101,
+      "end": 119,
+      "sha": "6a6d230ed1ca9e7a8b152ca5a45664a5f9b94c4d",
+      "imageNeeds": [
+        {
+          "id": "pleura",
+          "subject": "Two-layer pleura around a lung",
+          "why": "Makes the distinction between wrapping membrane and lung tissue visible.",
+          "sourceLead": "Accurate existing respiratory anatomy illustration or purpose-made sourced anatomy diagram."
+        },
+        {
+          "id": "femur",
+          "subject": "Femur and hip joint anatomy",
+          "why": "Shows fracture versus dislocation without illustrating how to manipulate an injury.",
+          "sourceLead": "Verified atlas musculoskeletal plate if available."
         }
       ]
     }

@@ -4216,7 +4216,7 @@
     "id": "urethra",
     "category": "anatomy",
     "title": "Urethra",
-    "summary": "King’s glossary defines it by direction of flow. The retention chapter discusses situations in which urine remains in the bladder; it is a useful nearby reference for understanding the word outlet.",
+    "summary": "King’s glossary defines the urethra as the canal by which urine is discharged from the bladder. On the same page he calls the ureters the two tubes bringing urine from the kidneys to the bladder. The similar names thus refer to opposite paths. His retention chapter illustrates why the outlet matters: the bladder can fill and become painful even when little urine is passed.",
     "refs": [
       {
         "book": "king-1858",
@@ -4246,7 +4246,7 @@
     "id": "larynx",
     "category": "anatomy",
     "title": "Larynx (voice box)",
-    "summary": "King indexes it among the body’s technical terms and discusses it in his inflammation chapters. Changes in the voice are observations in that account, not proof of a particular cause.",
+    "summary": "King calls the larynx the top of the windpipe containing the organs of voice. In his clinical chapter he distinguishes a voice reduced to a whisper or lost altogether from the ringing cough he associates with croup. Anatomically the larynx sits above the trachea and also acts in airway protection during swallowing; a voice change points to a function, not to one particular disease.",
     "refs": [
       {
         "book": "king-1858",
@@ -4282,7 +4282,7 @@
     "id": "epiglottis",
     "category": "anatomy",
     "title": "Epiglottis",
-    "summary": "King’s glossary defines it in relation to the glottis; Trall draws the neighboring upper food and airway passages as a visual aid. The older description is concise but leaves out the coordinated motion of the rest of the throat.",
+    "summary": "King describes a piece of cartilage at the base of the tongue that helps cover the opening of the larynx as food is swallowed. Trall’s side view locates the hyoid bone and thyroid cartilage between the mouth and trachea, with the esophagus behind. Use that plate for spatial orientation, not as if it labels the epiglottis itself. Several coordinated motions protect the airway during swallowing.",
     "refs": [
       {
         "book": "king-1858",
@@ -4306,13 +4306,18 @@
         "larynx",
         "esophagus"
       ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 130,
+      "label": "Trall’s Figure 86: the neighboring throat passages"
     }
   },
   {
     "id": "pleura",
     "category": "anatomy",
     "title": "Pleura",
-    "summary": "King’s distinction between pneumonia and pleurisy works only if the reader knows that the historical book meant different structures. Follow his definition of pleuritis and contrast his entry for inflammation of the lungs.",
+    "summary": "King describes the pleura as the membrane lining the chest and covering the lungs. These are two continuous surfaces, not another name for lung tissue. He files lung-tissue inflammation under pneumonia and pleural inflammation under pleurisy, even though both can be present together. Read the anatomical definition before comparing the two pain descriptions.",
     "refs": [
       {
         "book": "king-1858",
@@ -4343,12 +4348,12 @@
     "id": "spleen",
     "category": "anatomy",
     "title": "Spleen",
-    "summary": "Trall labels the spleen on a plate of the stomach and nearby blood vessels. In the later full diagram of the digestive organs, its inclusion helps locate it, not imply that food passes through it.",
+    "summary": "Trall places the spleen next to the stomach and pancreas in his diagram of their blood supply, and labels it No. 3 in the broader Fig. 98. It shares the region but is not part of the route food travels. In modern anatomy it is an immune and blood-filtering organ; its position in Trall’s drawing does not imply it secretes a digestive juice.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 136,
-        "label": "Figure 91 and neighboring vessels"
+        "label": "Figure 90: spleen and neighboring vessels"
       },
       {
         "book": "trall-1854",
@@ -4366,13 +4371,18 @@
         "stomach",
         "heart-and-circulation"
       ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 136,
+      "label": "Trall’s Figure 90: spleen, No. 5, beside the stomach"
     }
   },
   {
     "id": "lacteals",
     "category": "anatomy",
     "title": "Lacteals",
-    "summary": "Trall follows the path from the mucosal vessels to the mesentery and thoracic duct. The plate sequence makes that route clearer than the older phrase absorbent system on its own. In Howard, lacteals appear in the older language of absorbents. Trall’s later drawings make the route easier to follow and help resolve what that word meant in this particular passage.",
+    "summary": "Trall shows lymph vessels emerging from the small intestine, gathering through the mesentery, then joining larger vessels that drain through the thoracic duct into venous blood. Howard’s older ‘absorbents’ vocabulary describes this same route when applied to lacteals. They are intestinal lymph vessels that carry much of the fat absorbed from a meal, rather than a separate passage for the food itself.",
     "refs": [
       {
         "book": "trall-1854",
@@ -4407,13 +4417,18 @@
         "small-intestine",
         "mesentery"
       ]
+    },
+    "plate": {
+      "book": "trall-1854",
+      "page": 146,
+      "label": "Trall’s Figure 97: from the intestinal lacteals to the thoracic duct"
     }
   },
   {
     "id": "mesentery",
     "category": "anatomy",
     "title": "Mesentery",
-    "summary": "Trall places the collecting vessels within the folds of the mesentery. His early descriptions of mesenteric glands use the older gland vocabulary for structures now called lymph nodes.",
+    "summary": "The mesentery is the fold that supports the intestines and carries their blood, lymph vessels and nerves. Trall describes the lacteals joining within this fold and two rows of ‘mesenteric glands,’ the smaller group nearer the intestine. The old term ‘glands’ here refers to lymph nodes, not digestive glands that empty into the bowel.",
     "refs": [
       {
         "book": "trall-1854",
@@ -4444,7 +4459,7 @@
     "id": "clavicle",
     "category": "anatomy",
     "title": "Clavicle (collarbone)",
-    "summary": "King labels a fractured clavicle in Figure 47 and places a separate entry on collarbone dislocation in the surgical section. The figure is useful for bone orientation; the old treatment text belongs to the history of surgery.",
+    "summary": "King depicts an oblique break around the middle of the clavicle in Fig. 47 and links it to changed shoulder position. His separate dislocation entry concerns an end of the bone shifting at a joint rather than a break in the shaft. The bone runs from the sternum to the shoulder blade; the old fracture figure is valuable for locating the injury, apart from the period bandaging directions.",
     "refs": [
       {
         "book": "king-1858",
@@ -4468,13 +4483,18 @@
         "ribs",
         "ligaments"
       ]
+    },
+    "plate": {
+      "book": "king-1858",
+      "page": 568,
+      "label": "King’s Figure 47: a midshaft clavicle fracture"
     }
   },
   {
     "id": "femur",
     "category": "anatomy",
     "title": "Femur (thighbone)",
-    "summary": "King’s surgical chapter distinguishes thigh-bone fracture from dislocation at the hip. Compare the two headings to see how the same bone appears in accounts of structurally different injuries.",
+    "summary": "The femur extends from the hip to the knee. King separates a fracture of the thighbone from dislocation at the hip, where the head of the femur leaves its socket. His surgical writing compares alignment and apparent limb length with the uninjured leg, but the historic reduction and splint drawings document practice rather than provide instructions.",
     "refs": [
       {
         "book": "king-1858",
@@ -4504,7 +4524,7 @@
     "id": "ribs",
     "category": "anatomy",
     "title": "Ribs and rib cage",
-    "summary": "King’s glossary links the terms thorax and intercostal to the chest and ribs. His rib fracture chapter relates pain to breathing and movement, complementing the glossary’s static definitions.",
+    "summary": "King’s glossary defines the thorax as the chest and intercostal as between the ribs. In his fracture chapter those bones are not a static cage: pain limits some movements of the chest during breathing, and he distinguishes those movements from what the diaphragm does. Modern anatomy adds that the ribs articulate with the spine and help the chest change volume.",
     "refs": [
       {
         "book": "king-1858",
@@ -4541,7 +4561,7 @@
     "id": "ligaments",
     "category": "anatomy",
     "title": "Ligaments",
-    "summary": "King’s account of a sprain describes an injury around a joint without a dislocation. The surgical chapters let readers compare the language of stretched parts to King’s description of a joint that has moved out of position. The 1890 Household Physician introduces the skeleton by explaining how dense fibrous bands bind bones at their joints and how cartilage fits into the structure.",
+    "summary": "Ligaments are dense fibrous bands that help stabilize joints by joining bones; tendons connect muscles to bone. The 1890 Household Physician explains the supportive bands alongside cartilage. King’s surgery section gives the practical comparison: a sprain injures tissues around a joint, whereas a dislocation means the surfaces have moved out of their normal relationship. His older bedside rules are not reliable home tests for either injury.",
     "refs": [
       {
         "book": "king-1858",
@@ -4577,7 +4597,7 @@
     "id": "maceration",
     "category": "preparations",
     "title": "Maceration",
-    "summary": "King places maceration immediately after hot and cold infusions and distinguishes it from digestion, another pharmacy term. The same vocabulary appears in practical form when Scudder discusses equipment for an office pharmacy.",
+    "summary": "Maceration is extraction by leaving material immersed in a solvent, without holding it at the warmer conditions historically termed ‘digestion.’ Compare Scudder’s office percolator: there the apparatus ultimately lets liquid pass through a bed of material. The terms identify different operations, not a particular ingredient or finished strength.",
     "refs": [
       {
         "book": "king-1854",
@@ -4608,7 +4628,7 @@
     "id": "pharmacy-digestion",
     "category": "preparations",
     "title": "Digestion in pharmacy",
-    "summary": "King differentiates digestion from maceration by temperature in his discussion of fluid preparations. A tincture elsewhere uses the word digest as a direction to the pharmacist, which illustrates how differently the verb can be used.",
+    "summary": "In period pharmacy, to ‘digest’ a material usually meant holding it in a solvent with gentle warmth. King sets that operation apart from maceration as well as from the bodily process of breaking down food. A tincture instruction that uses the verb ‘digest’ is therefore a direction about extraction, not about a use for indigestion.",
     "refs": [
       {
         "book": "king-1854",
@@ -4640,7 +4660,7 @@
     "id": "percolation",
     "category": "preparations",
     "title": "Percolation and displacement",
-    "summary": "Scudder lists percolators among the basic equipment he expected a physician to recognize. King describes both soaking and other means of extracting fluids, so compare percolation with the separate term maceration rather than treating it as just soaking where the apparatus happens to be different.",
+    "summary": "In percolation the liquid moves through a packed bed of material; in maceration the material soaks in the liquid. Scudder expects readers to recognize a tin percolator and a mortar as distinct office tools. Comparing the operation with King’s fluid-preparation terms lets readers tell whether a source is describing the movement of the extracting liquid or simply saying to let the contents stand.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4672,7 +4692,7 @@
     "id": "astringent",
     "category": "preparations",
     "title": "Astringents",
-    "summary": "Read Scudder on cranesbill and red oak: each entry names tannins, but he discusses them as different plant materials with different histories. The class label is useful for comparing the texts, not for substituting plants.",
+    "summary": "An astringent was a material described as making tissues contract or feel dry. Scudder discusses tannin-bearing cranesbill and oak bark in that vocabulary. A shared class tells readers what property the author noticed, not that the two materials had the same composition, indications, or safety.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4702,7 +4722,7 @@
     "id": "diaphoretic",
     "category": "preparations",
     "title": "Diaphoretics",
-    "summary": "Bigelow places diaphoretics in the subject table of his third volume. Scudder uses the word in his pennyroyal account. Those are two different uses of the label: as a way of grouping plants and as part of an individual description.",
+    "summary": "Bigelow groups certain plants under ‘diaphoretics,’ a historical classification for materials described as promoting perspiration. He immediately points out the weakness of classifying plants by one supposed effect: many were thought to have more than one action. Scudder’s use of the label for an individual entry shows a different level of description from Bigelow’s table.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
@@ -4733,7 +4753,7 @@
     "id": "cathartic",
     "category": "preparations",
     "title": "Cathartics and purgatives",
-    "summary": "Scudder contrasts an old butternut practice with what he calls a laxative, and discusses the strength of buckthorn separately. Comparing these passages shows that the effect and its intensity helped define the vocabulary.",
+    "summary": "Older dispensatories use ‘cathartic’ and ‘purgative’ for preparations intended to empty the bowel; ‘laxative’ commonly suggests a milder effect in these passages. Scudder’s butternut and buckthorn sections show why authors discussed strength as well as purpose. These old classes do not give an equivalent dose or make separate preparations interchangeable.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -4764,7 +4784,7 @@
     "id": "scudder-diagnosis-and-medication",
     "category": "physicians",
     "title": "Scudder: Diagnosis before medication",
-    "summary": "The 1874 preface states that the book is a companion to Specific Medication. In the opening chapter, Scudder distinguishes naming a disease from observing what is happening in an individual case. Reading the openings together shows the logic of the Eclectic system, not proof that its drug assignments worked. Fyfe’s later attempt to combine the two titles resulted in a different work. His preface explains why the changes could not be confined to a simple revision.",
+    "summary": "Scudder calls his 1874 study a companion to Specific Medication. On its first pages he criticizes a physician who settles on a name such as pneumonia or bilious fever and then reaches for a standard recipe. He wants observations to identify what process he believed was disturbed in that individual. That explains why he wrote two related books and why Fyfe’s later combination required more than repackaging; it does not validate the old drug assignments.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -4806,7 +4826,7 @@
     "id": "scudder-reading-the-pulse",
     "category": "conditions",
     "title": "Pulse, rate, and strength",
-    "summary": "Howard connects the arterial pulse to the heart’s contraction in his anatomy chapter. Scudder adds the felt character of the pulse, distinguishing rate from features such as its size and sharpness. His proposed links between these impressions and particular drugs are historical interpretations.",
+    "summary": "Howard connects the arterial pulse to the contraction of the heart. Scudder distinguishes the number of waves per minute from the apparent fullness of the artery, the sharpness or dullness of the wave, and what the examiner feels between waves. He even describes a first short impulse and a fuller second wave. These are separate tactile observations; the inferences about nerves and remedies that follow belong to his historical system.",
     "refs": [
       {
         "book": "howard-1832-v1",
