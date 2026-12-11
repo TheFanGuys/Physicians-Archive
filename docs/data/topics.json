@@ -2261,6 +2261,11 @@
         "book": "king-1858",
         "page": 794,
         "label": "Index entry for ascites"
+      },
+      {
+        "book": "king-1858",
+        "page": 348,
+        "label": "King’s proposed cause"
       }
     ],
     "reference": {
@@ -2274,7 +2279,19 @@
         "edema",
         "liver-and-bile"
       ]
-    }
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 347,
+        "causePage": 348,
+        "treatmentPage": 348,
+        "observed": "King describes uniform, tense swelling of the abdomen and sometimes a sense of fluid movement.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He names diseases of the liver, spleen, and heart, as well as peritoneal inflammation and other illnesses.",
+        "approach": "His discussion distinguishes draining the accumulated fluid from addressing underlying organ illness."
+      }
+    ]
   },
   {
     "id": "muscle-cramps",
@@ -5369,6 +5386,16 @@
         "book": "king-1858",
         "page": 228,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 226,
+        "label": "King's original text, digital page 226"
+      },
+      {
+        "book": "king-1858",
+        "page": 227,
+        "label": "King's original text, digital page 227"
       }
     ],
     "reference": {
@@ -14569,6 +14596,11 @@
         "book": "king-1858",
         "page": 109,
         "label": "Separate discussion of severe intoxication"
+      },
+      {
+        "book": "king-1858",
+        "page": 385,
+        "label": "Compare King’s later discussion of withdrawal and continued drinking"
       }
     ],
     "reference": {
@@ -17338,7 +17370,19 @@
       "aliases": [
         "pitting dropsy at the ankles"
       ]
-    }
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 349,
+        "causePage": 349,
+        "treatmentPage": 350,
+        "observed": "Soft swelling leaves a depression after pressure; King observes that it often starts around the ankles and worsens by evening.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He treats it as a sign rather than a single disease and names impaired venous return and disease of the heart, liver, or kidneys among possibilities.",
+        "approach": "His approach varies with whether he attributes it to organ disease, recent fever, or other circumstances."
+      }
+    ]
   },
   {
     "id": "hydrothorax-king",
@@ -17363,7 +17407,19 @@
       "aliases": [
         "hydrothorax and shifting dullness on percussion"
       ]
-    }
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 345,
+        "causePage": 345,
+        "treatmentPage": 346,
+        "observed": "Breathlessness, often worse lying down, and a dull percussion note that can shift with position distinguish the historical description.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "King names pleural inflammation, organ disease, and obstructed circulation among possible causes.",
+        "approach": "He describes historical attempts to reduce fluid and distinguishes pleural from pericardial accumulation."
+      }
+    ]
   },
   {
     "id": "cancer-microscopy-king",
@@ -17625,6 +17681,1776 @@
       "aliases": [
         "ureter and urethra in the original glossary"
       ]
+    }
+  },
+  {
+    "id": "chronic-bronchitis-king",
+    "category": "conditions",
+    "title": "Chronic bronchitis, dusty trades, and confusion with consumption",
+    "summary": "A long cough may bring up thick or blood-streaked mucus; King records wasting and night sweats as sources of confusion with consumption. King says chronic cases might follow acute bronchitis, measles, or whooping cough, and names occupational irritants among stonecutters and millers.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 273,
+        "label": "King’s original account, printed page 265"
+      },
+      {
+        "book": "king-1858",
+        "page": 274,
+        "label": "King’s original account, printed page 266"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "A long cough may bring up thick or blood-streaked mucus; King records wasting and night sweats as sources of confusion with consumption.",
+      "aliases": [
+        "bronchitis",
+        "dust",
+        "millers",
+        "stonecutters",
+        "consumption"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 273,
+        "causePage": 273,
+        "treatmentPage": 274,
+        "observed": "A long cough may bring up thick or blood-streaked mucus; King records wasting and night sweats as sources of confusion with consumption.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King says chronic cases might follow acute bronchitis, measles, or whooping cough, and names occupational irritants among stonecutters and millers.",
+        "approach": "King records historical cough treatments, diet, and room ventilation; he points to listening and chest percussion to help distinguish conditions."
+      }
+    ]
+  },
+  {
+    "id": "lung-hepatization-king",
+    "category": "anatomy",
+    "title": "Hepatization: when inflamed lung looked liver-like",
+    "summary": "King describes air spaces lost to a solid, flesh-like consistency in some severe lung inflammation. In King’s account this was one possible outcome of pneumonia, distinct from abscess, gangrene, or adhesions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 279,
+        "label": "King’s original account, printed page 271"
+      },
+      {
+        "book": "king-1858",
+        "page": 281,
+        "label": "King’s original account, printed page 273"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes air spaces lost to a solid, flesh-like consistency in some severe lung inflammation.",
+      "aliases": [
+        "hepatization",
+        "lung fever",
+        "consolidation",
+        "pneumonia"
+      ]
+    }
+  },
+  {
+    "id": "chronic-pleurisy-effusion-king",
+    "category": "conditions",
+    "title": "Chronic pleurisy and pleural fluid",
+    "summary": "King describes sparse fever, night sweats and, in a greater effusion, enlarged spaces between ribs or displacement of the heart. He says it could follow an acute episode or emerge as a chronic illness.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 285,
+        "label": "King’s original account, printed page 277"
+      },
+      {
+        "book": "king-1858",
+        "page": 286,
+        "label": "King’s original account, printed page 278"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes sparse fever, night sweats and, in a greater effusion, enlarged spaces between ribs or displacement of the heart.",
+      "aliases": [
+        "pleural effusion",
+        "chronic pleuritis",
+        "fluid around lung"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 285,
+        "causePage": 285,
+        "treatmentPage": 286,
+        "observed": "King describes sparse fever, night sweats and, in a greater effusion, enlarged spaces between ribs or displacement of the heart.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He says it could follow an acute episode or emerge as a chronic illness.",
+        "approach": "He distinguishes spontaneous absorption from historical attempts to drain a large effusion."
+      }
+    ]
+  },
+  {
+    "id": "heart-inflammation-king",
+    "category": "conditions",
+    "title": "Three sites of inflammation around the heart",
+    "summary": "King groups heart muscle, inner lining, and enclosing sac under one heading and describes chest pain, irregular heartbeats and difficulty breathing. He associates cases with acute rheumatism and also records overlap with pleurisy or Bright’s disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 286,
+        "label": "King’s original account, printed page 278"
+      },
+      {
+        "book": "king-1858",
+        "page": 288,
+        "label": "King’s original account, printed page 280"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King groups heart muscle, inner lining, and enclosing sac under one heading and describes chest pain, irregular heartbeats and difficulty breathing.",
+      "aliases": [
+        "carditis",
+        "endocarditis",
+        "pericarditis",
+        "rheumatism"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 286,
+        "causePage": 286,
+        "treatmentPage": 288,
+        "observed": "King groups heart muscle, inner lining, and enclosing sac under one heading and describes chest pain, irregular heartbeats and difficulty breathing.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He associates cases with acute rheumatism and also records overlap with pleurisy or Bright’s disease.",
+        "approach": "Alongside obsolete treatments, he notes persistent fluid or possible valve symptoms in recovery."
+      }
+    ]
+  },
+  {
+    "id": "gastritis-dyspepsia-king",
+    "category": "conditions",
+    "title": "Why King separated chronic gastritis from ordinary dyspepsia",
+    "summary": "King describes variable appetite, discomfort or nausea after food, and tenderness or burning. He traces some cases to earlier acute inflammation, prior fevers, or excessive emetics and purgatives; some other historical explanations remain unverified.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 290,
+        "label": "King’s original account, printed page 282"
+      },
+      {
+        "book": "king-1858",
+        "page": 291,
+        "label": "King’s original account, printed page 283"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes variable appetite, discomfort or nausea after food, and tenderness or burning.",
+      "aliases": [
+        "chronic gastritis",
+        "indigestion",
+        "stomach inflammation"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 290,
+        "causePage": 291,
+        "treatmentPage": 291,
+        "observed": "King describes variable appetite, discomfort or nausea after food, and tenderness or burning.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He traces some cases to earlier acute inflammation, prior fevers, or excessive emetics and purgatives; some other historical explanations remain unverified.",
+        "approach": "He distinguishes his historical recovery diet and nursing from treatment of ordinary dyspepsia."
+      }
+    ]
+  },
+  {
+    "id": "mexico-returning-soldiers-king",
+    "category": "conditions",
+    "title": "Chronic enteritis among soldiers returned from Mexico",
+    "summary": "King reports prolonged diarrhea, weakness and wasting among some soldiers returning from Mexico. He names earlier acute illness and severe purging among contributors in this chapter; it does not identify a cause for every soldier, or a single modern diagnosis.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 295,
+        "label": "King’s original account, printed page 287"
+      },
+      {
+        "book": "king-1858",
+        "page": 296,
+        "label": "King’s original account, printed page 288"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King reports prolonged diarrhea, weakness and wasting among some soldiers returning from Mexico.",
+      "aliases": [
+        "enteritis",
+        "Mexico",
+        "soldiers",
+        "chronic diarrhea"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 295,
+        "causePage": 295,
+        "treatmentPage": 296,
+        "observed": "King reports prolonged diarrhea, weakness and wasting among some soldiers returning from Mexico.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He names earlier acute illness and severe purging among contributors in this chapter; it does not identify a cause for every soldier, or a single modern diagnosis.",
+        "approach": "King describes historical attempts to manage persistent bowel symptoms in the cases he saw."
+      }
+    ]
+  },
+  {
+    "id": "tenesmus-scybala-king",
+    "category": "conditions",
+    "title": "Tenesmus and scybala in King’s dysentery account",
+    "summary": "King describes repeated efforts to pass stool, sometimes bringing only blood or mucus. Scybala were the hard, small masses sometimes passed instead. He names several period suspects and reports epidemic cases; he does not establish one cause, and his dismissal of contagion was historical.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 297,
+        "label": "King’s original account, printed page 289"
+      },
+      {
+        "book": "king-1858",
+        "page": 298,
+        "label": "King’s original account, printed page 290"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes repeated efforts to pass stool, sometimes bringing only blood or mucus. Scybala were the hard, small masses sometimes passed instead.",
+      "aliases": [
+        "bloody flux",
+        "tenesmus",
+        "scybala",
+        "dysentery"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 297,
+        "causePage": 297,
+        "treatmentPage": 298,
+        "observed": "King describes repeated efforts to pass stool, sometimes bringing only blood or mucus. Scybala were the hard, small masses sometimes passed instead.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He names several period suspects and reports epidemic cases; he does not establish one cause, and his dismissal of contagion was historical.",
+        "approach": "King describes keeping the patient quiet and using liquids, with historical treatment varying by presumed cause."
+      }
+    ]
+  },
+  {
+    "id": "hepatitis-covering-king",
+    "category": "conditions",
+    "title": "King’s acute hepatitis account: the liver and its covering",
+    "summary": "King contrasts sharp right-sided pain assigned to the covering with duller pain assigned to the liver itself and notes tenderness and yellow discoloration in some cases. He proposes several causes including blows, alcohol excess and cold; these do not identify a single modern form of hepatitis.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 301,
+        "label": "King’s original account, printed page 293"
+      },
+      {
+        "book": "king-1858",
+        "page": 302,
+        "label": "King’s original account, printed page 294"
+      },
+      {
+        "book": "king-1858",
+        "page": 303,
+        "label": "King’s original account, printed page 295"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King contrasts sharp right-sided pain assigned to the covering with duller pain assigned to the liver itself and notes tenderness and yellow discoloration in some cases.",
+      "aliases": [
+        "acute hepatitis",
+        "right-sided pain",
+        "liver abscess"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 301,
+        "causePage": 302,
+        "treatmentPage": 303,
+        "observed": "King contrasts sharp right-sided pain assigned to the covering with duller pain assigned to the liver itself and notes tenderness and yellow discoloration in some cases.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He proposes several causes including blows, alcohol excess and cold; these do not identify a single modern form of hepatitis.",
+        "approach": "King explicitly rejects mercury and describes his chiefly perspiration-centered historical approach."
+      }
+    ]
+  },
+  {
+    "id": "ague-cake-spleen-king",
+    "category": "conditions",
+    "title": "Ague cake and the spleen after recurrent fever",
+    "summary": "King calls persistent enlargement of the spleen ague cake and writes that less conspicuous early symptoms could be dismissed by others. He says it often followed repeated or lasting intermittent and remittent fevers.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 308,
+        "label": "King’s original account, printed page 300"
+      },
+      {
+        "book": "king-1858",
+        "page": 309,
+        "label": "King’s original account, printed page 301"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King calls persistent enlargement of the spleen ague cake and writes that less conspicuous early symptoms could be dismissed by others.",
+      "aliases": [
+        "ague cake",
+        "splenitis",
+        "enlarged spleen",
+        "periodic fever"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 308,
+        "causePage": 308,
+        "treatmentPage": 309,
+        "observed": "King calls persistent enlargement of the spleen ague cake and writes that less conspicuous early symptoms could be dismissed by others.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He says it often followed repeated or lasting intermittent and remittent fevers.",
+        "approach": "He treats it as a chronic problem needing follow-up and describes remedies of his era; see also digital pages 197–199 on his argument about quinine."
+      }
+    ]
+  },
+  {
+    "id": "nephritis-differential-king",
+    "category": "conditions",
+    "title": "King’s comparison of nephritis, gravel, colic, and lumbago",
+    "summary": "King considers deep flank pain, fever and urinary changes together rather than relying on pain location alone. He lists stones and other historical contributors, distinguishing primary inflammation from associated complaints.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 309,
+        "label": "King’s original account, printed page 301"
+      },
+      {
+        "book": "king-1858",
+        "page": 310,
+        "label": "King’s original account, printed page 302"
+      },
+      {
+        "book": "king-1858",
+        "page": 311,
+        "label": "King’s original account, printed page 303"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King considers deep flank pain, fever and urinary changes together rather than relying on pain location alone.",
+      "aliases": [
+        "nephritis",
+        "kidney pain",
+        "gravel",
+        "lumbago"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 309,
+        "causePage": 310,
+        "treatmentPage": 311,
+        "observed": "King considers deep flank pain, fever and urinary changes together rather than relying on pain location alone.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He lists stones and other historical contributors, distinguishing primary inflammation from associated complaints.",
+        "approach": "The historical response varied with the suspected cause, and the chapter illustrates several urinary deposits."
+      }
+    ]
+  },
+  {
+    "id": "puerperal-transmission-king",
+    "category": "conditions",
+    "title": "Child-bed fever and a warning to birth attendants",
+    "summary": "King describes postpartum pain and fever, distinguishing tenderness on pressure from ordinary after-pains. King records disagreement over whether the illness could be carried between patients and does not establish a single cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 314,
+        "label": "King’s original account, printed page 306"
+      },
+      {
+        "book": "king-1858",
+        "page": 315,
+        "label": "King’s original account, printed page 307"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes postpartum pain and fever, distinguishing tenderness on pressure from ordinary after-pains.",
+      "aliases": [
+        "child-bed fever",
+        "puerperal fever",
+        "midwives",
+        "peritonitis"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 314,
+        "causePage": 314,
+        "treatmentPage": 315,
+        "observed": "King describes postpartum pain and fever, distinguishing tenderness on pressure from ordinary after-pains.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King records disagreement over whether the illness could be carried between patients and does not establish a single cause.",
+        "approach": "Pending resolution of the dispute, he urges physicians and midwives treating a patient not to attend other deliveries for a time."
+      }
+    ]
+  },
+  {
+    "id": "postpartum-metritis-king",
+    "category": "conditions",
+    "title": "King’s postpartum account of acute metritis",
+    "summary": "King describes chills, fever and continuing pelvic pain, often starting on the second or third day in his account. He lists difficult labor and forceful interference among possibilities, and explicitly allows that no cause could sometimes be assigned.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 319,
+        "label": "King’s original account, printed page 311"
+      },
+      {
+        "book": "king-1858",
+        "page": 320,
+        "label": "King’s original account, printed page 312"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes chills, fever and continuing pelvic pain, often starting on the second or third day in his account.",
+      "aliases": [
+        "metritis",
+        "postpartum",
+        "uterine inflammation"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 319,
+        "causePage": 320,
+        "treatmentPage": 320,
+        "observed": "King describes chills, fever and continuing pelvic pain, often starting on the second or third day in his account.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He lists difficult labor and forceful interference among possibilities, and explicitly allows that no cause could sometimes be assigned.",
+        "approach": "King refers to his acute peritonitis chapter for the historical treatment and recovery regimen."
+      }
+    ]
+  },
+  {
+    "id": "chronic-cystitis-king",
+    "category": "conditions",
+    "title": "Bladder catarrh, urgency, and urinary sediment",
+    "summary": "King describes urgency, discomfort, and a mucous sediment that could be mixed with pus or blood in long-standing cases. He notes the association with older age and prostate disease and discusses direct urinary tract irritation elsewhere in the chapter.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 321,
+        "label": "King’s original account, printed page 313"
+      },
+      {
+        "book": "king-1858",
+        "page": 322,
+        "label": "King’s original account, printed page 314"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes urgency, discomfort, and a mucous sediment that could be mixed with pus or blood in long-standing cases.",
+      "aliases": [
+        "cystirrhea",
+        "bladder catarrh",
+        "chronic cystitis",
+        "urinary mucus"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 321,
+        "causePage": 322,
+        "treatmentPage": 322,
+        "observed": "King describes urgency, discomfort, and a mucous sediment that could be mixed with pus or blood in long-standing cases.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He notes the association with older age and prostate disease and discusses direct urinary tract irritation elsewhere in the chapter.",
+        "approach": "The book records historical approaches and distinguishes microscopic features from the appearance of urine alone."
+      }
+    ]
+  },
+  {
+    "id": "gleet-after-gonorrhea-king",
+    "category": "conditions",
+    "title": "Gleet: King’s term for a persistent urethral discharge",
+    "summary": "King distinguishes a continuing discharge, called gleet, from the more acute symptoms described as gonorrhea. He says discharge could persist after the acute episode whether he regarded prior treatment as proper or improper; his explanation of infectiousness was historical.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 327,
+        "label": "King’s original account, printed page 319"
+      },
+      {
+        "book": "king-1858",
+        "page": 328,
+        "label": "King’s original account, printed page 320"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes a continuing discharge, called gleet, from the more acute symptoms described as gonorrhea.",
+      "aliases": [
+        "gleet",
+        "gonorrhea",
+        "urethral discharge",
+        "stricture"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 327,
+        "causePage": 327,
+        "treatmentPage": 328,
+        "observed": "King distinguishes a continuing discharge, called gleet, from the more acute symptoms described as gonorrhea.",
+        "causeLabel": "Explanation in the source",
+        "cause": "He says discharge could persist after the acute episode whether he regarded prior treatment as proper or improper; his explanation of infectiousness was historical.",
+        "approach": "He records obsolete treatments and separately distinguishes ongoing symptoms from other complications such as stricture."
+      }
+    ]
+  },
+  {
+    "id": "lactic-acid-rheumatism-king",
+    "category": "conditions",
+    "title": "Inflammatory rheumatism and King’s lactic-acid theory",
+    "summary": "King describes evening aggravation and joint pains and associates some cases with heart symptoms. King contrasts cold or damp as suspected triggers with his hypothesis of excess lactic acid. He says physicians disagreed on its true nature.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 329,
+        "label": "King’s original account, printed page 321"
+      },
+      {
+        "book": "king-1858",
+        "page": 330,
+        "label": "King’s original account, printed page 322"
+      },
+      {
+        "book": "king-1858",
+        "page": 331,
+        "label": "King’s original account, printed page 323"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes evening aggravation and joint pains and associates some cases with heart symptoms.",
+      "aliases": [
+        "acute rheumatism",
+        "lactic acid",
+        "synovial",
+        "fibrous"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 329,
+        "causePage": 330,
+        "treatmentPage": 331,
+        "observed": "King describes evening aggravation and joint pains and associates some cases with heart symptoms.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King contrasts cold or damp as suspected triggers with his hypothesis of excess lactic acid. He says physicians disagreed on its true nature.",
+        "approach": "King distinguishes historical efforts at relieving an attack from those he believed addressed recurrence."
+      }
+    ]
+  },
+  {
+    "id": "urate-deposits-gout-king",
+    "category": "conditions",
+    "title": "Podagra and chalky urate deposits in King",
+    "summary": "King describes intense nighttime pain at the first great-toe joint, recurrent episodes, and hard deposits around joints or fingers. He attributes gout to uric acid excess while offering alternative ideas about why the excess arose.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 336,
+        "label": "King’s original account, printed page 328"
+      },
+      {
+        "book": "king-1858",
+        "page": 337,
+        "label": "King’s original account, printed page 329"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes intense nighttime pain at the first great-toe joint, recurrent episodes, and hard deposits around joints or fingers.",
+      "aliases": [
+        "gout",
+        "podagra",
+        "chalky concretions",
+        "urate"
+      ]
+    }
+  },
+  {
+    "id": "king-acute-hydrocephalus",
+    "title": "Acute hydrocephalus in King",
+    "category": "conditions",
+    "summary": "King describes a childhood illness with fever, vomiting, light sensitivity, altered pupils, and stupor; some children seemed to improve briefly before deteriorating.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 340,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 341,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 342,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes a childhood illness with fever, vomiting, light sensitivity, altered pupils, and stupor; some children seemed to improve briefly before deteriorating.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 340,
+        "causePage": 341,
+        "treatmentPage": 342,
+        "observed": "King describes a childhood illness with fever, vomiting, light sensitivity, altered pupils, and stupor; some children seemed to improve briefly before deteriorating.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He associates the acute form with meningeal inflammation, including tuberculous meningitis, and discusses familial susceptibility; he finds no assignable cause in some cases.",
+        "approach": "He distinguishes attempts to prevent fluid accumulation from efforts to remove it and doubts whether effusion was present in some reported recoveries."
+      }
+    ]
+  },
+  {
+    "id": "king-chronic-hydrocephalus",
+    "title": "Chronic hydrocephalus in King",
+    "category": "conditions",
+    "summary": "King reports head enlargement, unsteadiness and sensory changes.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 343,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 343,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 344,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King reports head enlargement, unsteadiness and sensory changes.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 343,
+        "causePage": 343,
+        "treatmentPage": 344,
+        "observed": "King reports head enlargement, unsteadiness and sensory changes.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He explicitly says little is known with certainty; he proposes familial tendency, development before birth, and chronic inflammation among the possibilities.",
+        "approach": "He relates mixed results and complications from historical procedures intended to alter pressure or drain fluid."
+      }
+    ]
+  },
+  {
+    "id": "king-apoplexy-presentations",
+    "title": "Sudden collapse, speech loss, and apoplexy",
+    "category": "conditions",
+    "summary": "King gives several presentations, including sudden unconsciousness with noisy breathing and sudden speech loss with one-sided weakness without prolonged stupor.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 352,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 353,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 354,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King gives several presentations, including sudden unconsciousness with noisy breathing and sudden speech loss with one-sided weakness without prolonged stupor.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 352,
+        "causePage": 353,
+        "treatmentPage": 354,
+        "observed": "King gives several presentations, including sudden unconsciousness with noisy breathing and sudden speech loss with one-sided weakness without prolonged stupor.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He hypothesizes pressure in the head from blood accumulation, with or without effusion, and names a range of period risk factors.",
+        "approach": "His rescue procedures are obsolete; later he explicitly opposes preventive bloodletting."
+      }
+    ]
+  },
+  {
+    "id": "king-palsy-distribution",
+    "title": "Palsy, hemiplegia, and paraplegia",
+    "category": "conditions",
+    "summary": "King distinguishes loss of movement or sensation in one area, one side of the body, or the lower half.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 356,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 356,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 357,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes loss of movement or sensation in one area, one side of the body, or the lower half.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 356,
+        "causePage": 356,
+        "treatmentPage": 357,
+        "observed": "King distinguishes loss of movement or sensation in one area, one side of the body, or the lower half.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He associates different patterns with brain injury, spinal or spinal-nerve injury, and local injury or compression.",
+        "approach": "After listing period approaches, he discusses gradual return to movement when possible."
+      }
+    ]
+  },
+  {
+    "id": "king-falling-sickness",
+    "title": "Falling sickness and less visible seizures",
+    "category": "conditions",
+    "summary": "King describes convulsions followed by deep sleep and poor recall, but also brief unawareness without falling.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 358,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 359,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 360,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes convulsions followed by deep sleep and poor recall, but also brief unawareness without falling.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 358,
+        "causePage": 359,
+        "treatmentPage": 360,
+        "observed": "King describes convulsions followed by deep sleep and poor recall, but also brief unawareness without falling.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He lists inherited susceptibility, head injury or structural disease separately from numerous historical conjectures.",
+        "approach": "He separates protecting the patient from injury during an attack from efforts to prevent recurrence."
+      }
+    ]
+  },
+  {
+    "id": "king-catalepsy",
+    "title": "Catalepsy and retained posture",
+    "category": "conditions",
+    "summary": "King describes the loss of voluntary motion with retained posture and senses that may be partly active or suspended.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 363,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 363,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 364,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes the loss of voluntary motion with retained posture and senses that may be partly active or suspended.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 363,
+        "causePage": 363,
+        "treatmentPage": 364,
+        "observed": "King describes the loss of voluntary motion with retained posture and senses that may be partly active or suspended.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "King expressly says the causes are not well understood; he gives possible triggers without establishing them.",
+        "approach": "He warns against sudden or forceful efforts to awaken the person."
+      }
+    ]
+  },
+  {
+    "id": "king-childhood-fits",
+    "title": "Childhood convulsions and inward fits",
+    "category": "conditions",
+    "summary": "King distinguishes whole-body or partial fits and quieter events with altered eyes and breathing, which he calls inward fits.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 364,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 365,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 367,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes whole-body or partial fits and quieter events with altered eyes and breathing, which he calls inward fits.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 364,
+        "causePage": 365,
+        "treatmentPage": 367,
+        "observed": "King distinguishes whole-body or partial fits and quieter events with altered eyes and breathing, which he calls inward fits.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He weighs family susceptibility and several suggested triggers, including head injury; his broader list reflects period conjectures.",
+        "approach": "He groups his historical responses by presumed trigger rather than describing one disease with one cause."
+      }
+    ]
+  },
+  {
+    "id": "king-vitus-chorea",
+    "title": "Saint Vitus’ dance and involuntary movement",
+    "category": "conditions",
+    "summary": "King reports irregular involuntary movements, usually in the young, with severity varying from case to case.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 371,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 371,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 372,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King reports irregular involuntary movements, usually in the young, with severity varying from case to case.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 371,
+        "causePage": 371,
+        "treatmentPage": 372,
+        "observed": "King reports irregular involuntary movements, usually in the young, with severity varying from case to case.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He explicitly says the causes are not well understood and lists proposed predispositions and triggers.",
+        "approach": "King organizes historical treatment around nervous symptoms and other problems present in a case."
+      }
+    ]
+  },
+  {
+    "id": "king-wounds-tetanus",
+    "title": "Locked jaw and tetanus after injury",
+    "category": "conditions",
+    "summary": "King distinguishes jaw stiffness from widespread sustained contractions and notes that awareness may remain.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 375,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 375,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 376,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes jaw stiffness from widespread sustained contractions and notes that awareness may remain.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 375,
+        "causePage": 375,
+        "treatmentPage": 376,
+        "observed": "King distinguishes jaw stiffness from widespread sustained contractions and notes that awareness may remain.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He identifies punctures, lacerations, and other injuries as common antecedents, but adds unproven alternative explanations.",
+        "approach": "The chapter goes on to describe historical treatment intended to relieve sustained spasm."
+      }
+    ]
+  },
+  {
+    "id": "king-rabies-hydrophobia",
+    "title": "Hydrophobia and rabid animal bites",
+    "category": "conditions",
+    "summary": "King describes trouble swallowing and violent spasms brought on by the sight of water, sounds, light or drafts.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 376,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 377,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 378,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes trouble swallowing and violent spasms brought on by the sight of water, sounds, light or drafts.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 376,
+        "causePage": 377,
+        "treatmentPage": 378,
+        "observed": "King describes trouble swallowing and violent spasms brought on by the sight of water, sounds, light or drafts.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He recognizes bites from affected animals as the source of human disease, while saying the animal disease’s origin was unknown.",
+        "approach": "He records anecdotal treatment attempts; the account does not establish their effectiveness."
+      }
+    ]
+  },
+  {
+    "id": "king-mania-uncertainty",
+    "title": "Mania: a broad historical category",
+    "category": "conditions",
+    "summary": "King stresses how much the reported symptoms and behaviors vary between patients.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 380,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 380,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 382,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King stresses how much the reported symptoms and behaviors vary between patients.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 380,
+        "causePage": 380,
+        "treatmentPage": 382,
+        "observed": "King stresses how much the reported symptoms and behaviors vary between patients.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He says that the underlying cause and precise part of the brain involved are still unknown.",
+        "approach": "He quotes views on institutional management blending cleanliness and trust with period practices, including restraint."
+      }
+    ]
+  },
+  {
+    "id": "king-delirium-tremens-course",
+    "title": "Delirium tremens and alcohol withdrawal",
+    "category": "conditions",
+    "summary": "King records tremor, insomnia, agitation, and frightening misperceptions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 385,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 385,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 386,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King records tremor, insomnia, agitation, and frightening misperceptions.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 385,
+        "causePage": 385,
+        "treatmentPage": 386,
+        "observed": "King records tremor, insomnia, agitation, and frightening misperceptions.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He describes illness often following sudden abstinence in habitual drinkers, although he also records cases during continued drinking.",
+        "approach": "His historical management includes now-obsolete sedating and stimulating approaches."
+      }
+    ]
+  },
+  {
+    "id": "king-asthma-triggers",
+    "title": "Asthma, wheeze, and irritating air",
+    "category": "conditions",
+    "summary": "King describes nighttime chest tightness, wheeze, difficult breathing and an inability to lie comfortably during some attacks.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 394,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 394,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 395,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes nighttime chest tightness, wheeze, difficult breathing and an inability to lie comfortably during some attacks.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 394,
+        "causePage": 394,
+        "treatmentPage": 395,
+        "observed": "King describes nighttime chest tightness, wheeze, difficult breathing and an inability to lie comfortably during some attacks.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He proposes bronchial muscle constriction and records episodes associated with dust, smoke, temperature changes, and specific exposures.",
+        "approach": "His historical discussion distinguishes relief during an attack from prevention and the management of accompanying illness."
+      }
+    ]
+  },
+  {
+    "id": "king-angina-radiating-pain",
+    "title": "Angina and pain spreading to the left arm",
+    "category": "conditions",
+    "summary": "King reports episodes of chest pain that may spread into the back and left arm, sometimes during exertion and sometimes without it.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 396,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 397,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 397,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King reports episodes of chest pain that may spread into the back and left arm, sometimes during exertion and sometimes without it.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 396,
+        "causePage": 397,
+        "treatmentPage": 397,
+        "observed": "King reports episodes of chest pain that may spread into the back and left arm, sometimes during exertion and sometimes without it.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He proposes heart spasm while noting an association with structural disease of the heart or arteries.",
+        "approach": "King divides historical management between the attack and the intervals."
+      }
+    ]
+  },
+  {
+    "id": "king-whooping-cough-contagion",
+    "title": "Whooping cough and unknown contagion",
+    "category": "conditions",
+    "summary": "King describes recurrent coughing fits with changing secretions and a course that can last weeks or months.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 398,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 399,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes recurrent coughing fits with changing secretions and a course that can last weeks or months.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 398,
+        "causePage": 399,
+        "treatmentPage": 400,
+        "observed": "King describes recurrent coughing fits with changing secretions and a course that can last weeks or months.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He suspects a specific contagion, especially in townwide outbreaks, and says its nature is unknown.",
+        "approach": "He distinguishes historical management of uncomplicated cough from attention to accompanying disease or exhaustion."
+      }
+    ]
+  },
+  {
+    "id": "king-syncope",
+    "title": "Fainting as a symptom of several conditions",
+    "category": "conditions",
+    "summary": "King describes pallor, dim sight, and apparent loss of awareness, and notes a deep sigh during recovery.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 400,
+        "label": "Observed signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "King’s proposed cause"
+      },
+      {
+        "book": "king-1858",
+        "page": 401,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes pallor, dim sight, and apparent loss of awareness, and notes a deep sigh during recovery.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 400,
+        "causePage": 401,
+        "treatmentPage": 401,
+        "observed": "King describes pallor, dim sight, and apparent loss of awareness, and notes a deep sigh during recovery.",
+        "causeLabel": "King’s explanation or uncertainty",
+        "cause": "He lists blood loss, heat, pain, sustained exertion and emotion, and also considers underlying cardiac or other disease.",
+        "approach": "The text records historical responses to fainting and distinguishes triggers from associated illness."
+      }
+    ]
+  },
+  {
+    "id": "scurvy-food-vs-salt-king",
+    "category": "conditions",
+    "title": "Scurvy: why King blamed missing produce, not salt alone",
+    "summary": "King contrasts a deficiency of fresh plant foods with salted provisions being the sole cause. He records bleeding gums and old wounds reopening, but attributed the effect of citrus to the wrong constituent.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 490,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 491,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 492,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King contrasts a deficiency of fresh plant foods with salted provisions being the sole cause. He records bleeding gums and old wounds reopening, but attributed the effect of citrus to the wrong constituent.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "scabies-mite-burrow-king",
+    "category": "conditions",
+    "title": "Scabies: the mite’s burrow was not every spot",
+    "summary": "King illustrates a mite and distinguishes its burrow from other spots and irritation seen on the skin.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 506,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 507,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King illustrates a mite and distinguishes its burrow from other spots and irritation seen on the skin.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "goitre-water-theory-king",
+    "category": "conditions",
+    "title": "Goitre and the unproven water theory",
+    "summary": "King describes slowly developing thyroid enlargement, acknowledges uncertainty, and discusses water and familial disposition as conjectures.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 494,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 495,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes slowly developing thyroid enlargement, acknowledges uncertainty, and discusses water and familial disposition as conjectures.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "chlorosis-iron-and-cravings-king",
+    "category": "conditions",
+    "title": "Chlorosis, pallor, and cravings for nonfood substances",
+    "summary": "King records pallor, fatigue and unusual cravings. He separates observations about iron and red corpuscles from several proposed underlying influences.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 524,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 525,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 526,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records pallor, fatigue and unusual cravings. He separates observations about iron and red corpuscles from several proposed underlying influences.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "postpartum-flooding-two-contexts-king",
+    "category": "conditions",
+    "title": "Postpartum hemorrhage before or after placental delivery",
+    "summary": "King distinguishes two situations, links some later bleeding to poor uterine contraction and notes that little visible blood can conceal major loss.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 542,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 543,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 544,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes two situations, links some later bleeding to poor uterine contraction and notes that little visible blood can conceal major loss.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "milk-leg-lymphatics-or-veins-king",
+    "category": "conditions",
+    "title": "Milk leg: competing explanations for swelling after birth",
+    "summary": "King describes painful swelling and competing explanations involving vessels. He rejects the idea that milk literally moved into the leg.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 545,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 546,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 547,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes painful swelling and competing explanations involving vessels. He rejects the idea that milk literally moved into the leg.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "anchylosis-versus-sprain-king",
+    "category": "anatomy",
+    "title": "Anchylosis and sprains in the surgical chapters",
+    "summary": "King classifies immobility under anchylosis and distinguishes a painful sprain from a dislocated joint.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 593,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 594,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 595,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King classifies immobility under anchylosis and distinguishes a painful sprain from a dislocated joint.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "hernia-reducible-king",
+    "category": "conditions",
+    "title": "Reducible and irreducible hernia in King",
+    "summary": "King distinguishes a bulge that changed with circumstances from a persistent swelling, and discusses adhesions and constriction as different possibilities.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 609,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 610,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 611,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 612,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes a bulge that changed with circumstances from a persistent swelling, and discusses adhesions and constriction as different possibilities.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "burn-scald-king",
+    "category": "conditions",
+    "title": "Burns and scalds: why extent mattered to King",
+    "summary": "King distinguishes injuries from heated liquids and considers the extent of damaged tissue separately from the severity at one spot.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 621,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 622,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 623,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes injuries from heated liquids and considers the extent of damaged tissue separately from the severity at one spot.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "indian-hemp-three-plants-king",
+    "category": "botanicals",
+    "title": "Three different plants called hemp",
+    "summary": "King’s entries distinguish Cannabis, Indian hemp in the Apocynum group, and swamp milkweed, also called white Indian hemp.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 666,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 667,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 670,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 709,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 710,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King’s entries distinguish Cannabis, Indian hemp in the Apocynum group, and swamp milkweed, also called white Indian hemp.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "cinchona-three-barks-king",
+    "category": "botanicals",
+    "title": "Three Cinchona barks and their alkaloids",
+    "summary": "King distinguishes pale, yellow, and red bark and compares the substances called quinia and cinchonia.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 687,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 688,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 689,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes pale, yellow, and red bark and compares the substances called quinia and cinchonia.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "lettuce-opium-name-king",
+    "category": "botanicals",
+    "title": "Lettuce opium was not poppy opium",
+    "summary": "King uses lactucarium for the dried latex of lettuce, which he discusses separately from opium and its derivatives.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 677,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 685,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King uses lactucarium for the dried latex of lettuce, which he discusses separately from opium and its derivatives.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "cerate-liniment-plaster-king",
+    "category": "preparations",
+    "title": "Cerates, ointments, liniments, and plasters",
+    "summary": "King’s pharmacy section distinguishes wax-based cerates, fatty ointments, liquid external liniments and plasters by form rather than by a single purpose.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 725,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 732,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 737,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 742,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King’s pharmacy section distinguishes wax-based cerates, fatty ointments, liquid external liniments and plasters by form rather than by a single purpose.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "medicine-chest-1858-king",
+    "category": "physicians",
+    "title": "King’s mail-order medicine chest in 1858",
+    "summary": "King advertised two sizes of stocked chests, supplied by F. D. Hill of Cincinnati, for households and establishments including ships and hotels.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 767,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King advertised two sizes of stocked chests, supplied by F. D. Hill of Cincinnati, for households and establishments including ships and hotels.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "douche-household-limits-king",
+    "category": "preparations",
+    "title": "Why King’s Water-Cure section warned about the douche",
+    "summary": "The illustrated Water-Cure section distinguishes forceful and gentler appliances and explicitly warns of injury and limitations for household use.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 768,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 778,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 779,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The illustrated Water-Cure section distinguishes forceful and gentler appliances and explicitly warns of injury and limitations for household use.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "oral-stone-solvents-king",
+    "category": "conditions",
+    "title": "King doubted that oral medicines could dissolve a stone",
+    "summary": "King distinguishes the historical goal of preventing new urinary stones from dissolving those already formed. He questions the latter when attempted with medicines taken by mouth.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 629,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes the historical goal of preventing new urinary stones from dissolving those already formed. He questions the latter when attempted with medicines taken by mouth.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "arrowroot-arrowwood-king",
+    "category": "botanicals",
+    "title": "Arrowroot was not arrowwood",
+    "summary": "King’s arrowroot entry concerns starch from Maranta. His neighboring arrowwood entry concerns a shrub in Viburnum.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 635,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King’s arrowroot entry concerns starch from Maranta. His neighboring arrowwood entry concerns a shrub in Viburnum.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "canada-balsam-microscopy-king",
+    "category": "botanicals",
+    "title": "Canada balsam in nineteenth-century microscopy",
+    "summary": "King describes a fir-derived balsam used to mount microscope specimens as well as in historical remedies. It is distinct from copaiva and from balsams of Peru and Tolu.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 636,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 637,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 647,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes a fir-derived balsam used to mount microscope specimens as well as in historical remedies. It is distinct from copaiva and from balsams of Peru and Tolu.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "castoreum-castor-king",
+    "category": "preparations",
+    "title": "Castoreum and castor oil came from different sources",
+    "summary": "King distinguishes the animal-derived material castoreum from oil expressed from castor seeds. He describes the seeds as hazardous.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 648,
+        "label": "King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 649,
+        "label": "King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes the animal-derived material castoreum from oil expressed from castor seeds. He describes the seeds as hazardous.",
+      "aliases": []
     }
   }
 ]
