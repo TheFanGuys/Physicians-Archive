@@ -16375,8 +16375,8 @@
   {
     "id": "typhoid-enteric-king",
     "category": "conditions",
-    "title": "Typhoid or enteric fever in King",
-    "summary": "King records gradual onset, early nosebleeds in some cases, and later abdominal tenderness, bowel symptoms, and rose-colored spots. He distinguishes the disease from a typhoid-like state in other fevers.",
+    "title": "Enteric fever in King: the slow beginning and later bowel signs",
+    "summary": "King describes an indistinct period of illness before the patient could name a day when fever began. He notes that nosebleed could occur early; later he gives much more attention to changes in stool, abdominal tenderness and possible intestinal bleeding. He groups these under typhoid or enteric fever, although his speculation about ‘animal malaria’ was not its cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -16401,7 +16401,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King records gradual onset, early nosebleeds in some cases, and later abdominal tenderness, bowel symptoms, and rose-colored spots. He distinguishes the disease from a typhoid-like state in other fevers.",
       "aliases": [
         "enteric fever",
         "typhoid",
@@ -16426,8 +16425,8 @@
   {
     "id": "typhus-versus-typhoid-king",
     "category": "physicians",
-    "title": "King’s eleven-point comparison of typhus and typhoid",
-    "summary": "King’s eleven-point table compares rash, abdominal signs, hearing, and changes in awareness in typhus and typhoid. His table’s age statement conflicts with the earlier typhoid paragraph; the two linked passages preserve that contradiction.",
+    "title": "What King put in the typhus and typhoid columns",
+    "summary": "King’s eleven-point table contrasts nosebleed, which he puts more often in typhoid, with deafness, which he puts more often in typhus. He also compares the appearance of the rash and how completely its color disappeared under pressure. These were bedside patterns for separating two historical fever labels, not definitive tests.",
     "refs": [
       {
         "book": "king-1858",
@@ -16442,7 +16441,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King’s eleven-point table compares rash, abdominal signs, hearing, and changes in awareness in typhus and typhoid. His table’s age statement conflicts with the earlier typhoid paragraph; the two linked passages preserve that contradiction.",
       "aliases": [
         "typhus vs typhoid",
         "historical differential",
@@ -16453,8 +16451,8 @@
   {
     "id": "spotted-fever-medfield-king",
     "category": "conditions",
-    "title": "The 1806 Medfield spotted-fever account",
-    "summary": "King quotes Thacher on the abrupt onset, severe shifting pain, and neurologic changes in the New England outbreak. Not every patient had spots, and King explicitly says the cause was unknown. The historical name alone does not identify a modern disease.",
+    "title": "Why Medfield’s ‘spotted fever’ did not always produce spots",
+    "summary": "King traces a New England epidemic to Medfield, Massachusetts, in 1806. The account records profound weakness and collapse, sometimes with large dark spots and bleeding. It also says some patients had no spots and some declined before a fever had time to develop. ‘Spotted fever’ is the name of the outbreak account, not proof of which modern infection it was.",
     "refs": [
       {
         "book": "king-1858",
@@ -16469,7 +16467,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King quotes Thacher on the abrupt onset, severe shifting pain, and neurologic changes in the New England outbreak. Not every patient had spots, and King explicitly says the cause was unknown. The historical name alone does not identify a modern disease.",
       "aliases": [
         "Medfield",
         "Thacher",
@@ -16493,8 +16490,8 @@
   {
     "id": "infantile-remittent-fever-king",
     "category": "conditions",
-    "title": "Infantile remittent fever in King’s classification",
-    "summary": "King groups several patterns of fever and digestive symptoms in young children: recurring thirst, disturbed sleep, variable stool and appetite, and quieter intervals. He offers a digestive explanation and records a competing theory without settling the cause.",
+    "title": "What ‘remittent’ meant in King’s chapter on fever in children",
+    "summary": "King describes a child who may seem cheerful for a time while still flushed and hot. Fever changes in intensity during the day instead of following one continuous level. He records changing appetite and stools, then attributes the condition chiefly to disturbed digestion. The fluctuating pattern is the observation; his explanation does not identify the cause of any individual fever.",
     "refs": [
       {
         "book": "king-1858",
@@ -16514,7 +16511,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King groups several patterns of fever and digestive symptoms in young children: recurring thirst, disturbed sleep, variable stool and appetite, and quieter intervals. He offers a digestive explanation and records a competing theory without settling the cause.",
       "aliases": [
         "infantile remittent fever",
         "children",
@@ -16538,8 +16534,8 @@
   {
     "id": "hectic-fever-king",
     "category": "conditions",
-    "title": "Hectic fever: a sign of illness rather than a disease on its own",
-    "summary": "Afternoon flushes, night sweating and wasting recur in King’s description of hectic fever. He treats it as a pattern accompanying another illness, particularly pulmonary consumption, rather than an independent diagnosis.",
+    "title": "Hectic fever was a pattern accompanying other illness",
+    "summary": "King lists a small, rapid pulse, facial flushing after meals and recurrent sweats in someone losing weight. He notes that bouts of diarrhea could alternate with sweating and calls the fever remittent. The entry is useful for interpreting the adjective in other old chapters: it describes a pattern accompanying illness, not a disease with a single cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -16549,7 +16545,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Afternoon flushes, night sweating and wasting recur in King’s description of hectic fever. He treats it as a pattern accompanying another illness, particularly pulmonary consumption, rather than an independent diagnosis.",
       "aliases": [
         "hectic fever",
         "consumption",
@@ -16574,8 +16569,8 @@
   {
     "id": "blackroot-leptandrin-fevers-king",
     "category": "botanicals",
-    "title": "Whole blackroot versus leptandrin in King’s fever writing",
-    "summary": "King uses blackroot for Leptandra virginica. He explicitly distinguishes the whole root preparation from the concentrated product leptandrin in his accounts of congestive fever and typhus.",
+    "title": "Why King kept crude blackroot and leptandrin separate",
+    "summary": "In his congestive-fever account King says he attributed effects to blackroot, Leptandra virginica, that he did not find in the concentrated product called leptandrin. He repeats the distinction in his typhus chapter. It is evidence that he did not regard a concentrated extract as an interchangeable version of the whole root, not proof that either treated those illnesses.",
     "refs": [
       {
         "book": "king-1858",
@@ -16590,7 +16585,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King uses blackroot for Leptandra virginica. He explicitly distinguishes the whole root preparation from the concentrated product leptandrin in his accounts of congestive fever and typhus.",
       "aliases": [
         "blackroot",
         "Leptandra virginica",
@@ -16602,8 +16596,8 @@
   {
     "id": "typhoid-rose-spots-sudamina-king",
     "category": "anatomy",
-    "title": "Rose spots and sudamina in King’s typhoid description",
-    "summary": "King describes the slightly raised rose-colored marks on the abdomen separately from the tiny fluid-filled vesicles called sudamina on the neck and chest. The two observations serve different roles in his description.",
+    "title": "Rose spots and sudamina were two different findings in King’s typhoid account",
+    "summary": "King describes small oval pink spots on the abdomen whose color fades momentarily when pressed. He separately calls small fluid-filled bumps on the neck and chest sudamina, which could make the skin feel rough. His comparison table uses them as clues, but putting them on the same page does not make both part of the same rash.",
     "refs": [
       {
         "book": "king-1858",
@@ -16618,7 +16612,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes the slightly raised rose-colored marks on the abdomen separately from the tiny fluid-filled vesicles called sudamina on the neck and chest. The two observations serve different roles in his description.",
       "aliases": [
         "rose spots",
         "sudamina",
@@ -16629,9 +16622,9 @@
   },
   {
     "id": "scarlatina-rashless-king",
-    "title": "Scarlet fever without an outward rash",
+    "title": "King described scarlet fever without the scarlet rash",
     "category": "conditions",
-    "summary": "King describes cases in which mouth and throat findings were prominent but no rash appeared on the skin, especially during scarlatina outbreaks. He proposes a particular cause but does not identify it.",
+    "summary": "King’s ordinary form begins with fever and throat complaints, then a finely dotted red eruption spreading from the face and upper body. He also describes cases during outbreaks with mouth or throat symptoms but no outward eruption, filed under scarlatina sine exanthemata. The name identifies a category he recognized, not a way to infer scarlet fever from sore throat alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -16651,7 +16644,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes cases in which mouth and throat findings were prominent but no rash appeared on the skin, especially during scarlatina outbreaks. He proposes a particular cause but does not identify it.",
       "aliases": [
         "scarlet fever without an outward rash"
       ]
@@ -16659,9 +16651,9 @@
   },
   {
     "id": "rubeola-crescent-king",
-    "title": "Measles: cough, watery eyes, and rash timing",
+    "title": "What happened before King’s measles spots formed crescents",
     "category": "conditions",
-    "summary": "King compares the later rash and preceding cough and watery eyes with the earlier rash of scarlet fever. He describes a supposed specific contagious cause, unidentified in the book.",
+    "summary": "King puts cough, watery eyes and other cold-like symptoms several days before the rash. He describes spots starting near the hairline and ears before spreading down, and sometimes growing together into crescent forms. The location and timing mattered in his account, not just whether the skin was red.",
     "refs": [
       {
         "book": "king-1858",
@@ -16681,7 +16673,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares the later rash and preceding cough and watery eyes with the earlier rash of scarlet fever. He describes a supposed specific contagious cause, unidentified in the book.",
       "aliases": [
         "measles",
         " cough",
@@ -16692,9 +16683,9 @@
   },
   {
     "id": "variola-forms-king",
-    "title": "Smallpox with separate or confluent pustules",
+    "title": "What ‘distinct’ and ‘confluent’ meant in King’s smallpox account",
     "category": "conditions",
-    "summary": "King separates individual from merging pustules and recognizes transmissibility while stating that the underlying cause was not known to him.",
+    "summary": "In the distinct form the raised lesions stay separate. In the confluent form they merge, and King associates it with more severe fever, vomiting and stupor. His own account of an unusually early rash makes clear that he did not observe one exact timetable even among the patients he classed under the same disease name.",
     "refs": [
       {
         "book": "king-1858",
@@ -16714,7 +16705,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King separates individual from merging pustules and recognizes transmissibility while stating that the underlying cause was not known to him.",
       "aliases": [
         "smallpox with separate or confluent pustules"
       ]
@@ -16722,9 +16712,9 @@
   },
   {
     "id": "jenner-cowpox-king",
-    "title": "Jenner and the historical case for cowpox protection",
+    "title": "What Jenner’s milkers had to do with King’s vaccination chapter",
     "category": "physicians",
-    "summary": "King reviews Jenner’s account and describes the appearance of the historical vaccination mark and discussion over the durability of protection.",
+    "summary": "King recounts the observation that people who acquired cowpox from milking appeared protected against smallpox. He then describes the typical local change from a small raised spot to a vesicle and later a scab. His neighboring chickenpox entry expressly says that infection did not provide the same protection; a similar-looking eruption was not the same thing.",
     "refs": [
       {
         "book": "king-1858",
@@ -16744,7 +16734,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King reviews Jenner’s account and describes the appearance of the historical vaccination mark and discussion over the durability of protection.",
       "aliases": [
         "jenner and the historical case for cowpox protection"
       ]
@@ -16752,9 +16741,9 @@
   },
   {
     "id": "erysipelas-st-anthony-king",
-    "title": "Erysipelas and expanding redness",
+    "title": "Erysipelas: what King watched as the redness spread",
     "category": "conditions",
-    "summary": "King describes spreading red, swollen skin and then introduces both a humoral explanation and a theory about epidemics. Neither established the cause.",
+    "summary": "King describes warm, burning redness that could fade briefly under pressure, with swelling or blisters in more severe cases. Later he distinguishes skin left intact from skin that ulcerated. He interprets those changes through a historical theory of disordered blood; that theory is not established by watching the redness.",
     "refs": [
       {
         "book": "king-1858",
@@ -16774,7 +16763,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes spreading red, swollen skin and then introduces both a humoral explanation and a theory about epidemics. Neither established the cause.",
       "aliases": [
         "erysipelas and expanding redness"
       ]
@@ -16782,9 +16770,9 @@
   },
   {
     "id": "purulent-ophthalmia-king",
-    "title": "Purulent ophthalmia versus catarrhal ophthalmia",
+    "title": "Why King separated a purulent red eye from a catarrhal one",
     "category": "conditions",
-    "summary": "King describes increasing discharge and swollen eyelids in purulent ophthalmia and compares them with his catarrhal form. He regards corneal clouding as ominous and is uncertain how readily some forms spread.",
+    "summary": "King describes a gritty sensation followed by heavy discharge and marked swelling. He calls the bulging conjunctiva chemosis and notes that it could nearly hide the edge of the cornea. He uses the amount of pus and the degree of swelling to distinguish this entry from catarrhal ophthalmia, not the presence of redness alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -16804,7 +16792,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes increasing discharge and swollen eyelids in purulent ophthalmia and compares them with his catarrhal form. He regards corneal clouding as ominous and is uncertain how readily some forms spread.",
       "aliases": [
         "purulent ophthalmia versus catarrhal ophthalmia"
       ]
@@ -16812,9 +16799,9 @@
   },
   {
     "id": "iritis-color-king",
-    "title": "Iritis, changing iris color, and a contracted pupil",
+    "title": "Iritis: changes at the colored ring, not just redness on the white of the eye",
     "category": "conditions",
-    "summary": "King describes discoloration, contraction of the pupil, and reduced vision, and discusses proposed associations including rheumatism.",
+    "summary": "King describes brow or eye pain and redness, then follows changes in the iris close to the pupil. He notes adhesions between the iris and the lens capsule and describes the pupil becoming smaller in recurring cases. Those details explain why his heading identifies an internal structure rather than using ‘sore eye’ for every case.",
     "refs": [
       {
         "book": "king-1858",
@@ -16829,7 +16816,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes discoloration, contraction of the pupil, and reduced vision, and discusses proposed associations including rheumatism.",
       "aliases": [
         "iritis",
         " changing iris color",
@@ -16839,9 +16825,9 @@
   },
   {
     "id": "quinsy-tonsils-king",
-    "title": "Quinsy and difficulty swallowing",
+    "title": "Quinsy: why tonsil swelling could change swallowing and speech",
     "category": "conditions",
-    "summary": "King’s quinsy account links swollen tonsils with painful swallowing and an altered voice. He says advanced swelling sometimes obstructed breathing, a distinction from the discomfort alone.",
+    "summary": "King describes enlarged tonsils, muffled or indistinct speech and increasing difficulty swallowing, sometimes with liquid coming back through the nose. He distinguishes a case resolving without pus from one forming an abscess. His old ‘quinsy’ heading is broader than a single established cause, but the account shows how swelling changed what the patient could do.",
     "refs": [
       {
         "book": "king-1858",
@@ -16861,7 +16847,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King’s quinsy account links swollen tonsils with painful swallowing and an altered voice. He says advanced swelling sometimes obstructed breathing, a distinction from the discomfort alone.",
       "aliases": [
         "quinsy and difficulty swallowing"
       ]
