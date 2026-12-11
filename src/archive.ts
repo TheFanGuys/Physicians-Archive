@@ -117,24 +117,43 @@ const readable=(b:Edition,p:number,raw:string)=>corrections[b.id]?.[p]||raw;
 const searchText=(raw:string)=>raw.replace(/([a-z]{2})-\s*\n\s*([a-z])/g,'$1$2').replace(/\s+/g,' ').trim();
 const scoped=[['all','Quick answers'],['reference','Topics'],['books','Book titles'],['text','Full book text']];
 const plainQuery=(s:string)=>s.trim().replace(/^(?:how did (?:they|doctors|king|gunn) treat|what (?:did (?:they|doctors) use for|was used (?:for|to treat))|(?:treatments?|remedies|cures?) for|what (?:was|were|is|are)|what does|what did (?:the old books|they) say about|tell me about|look up|find)\s+/i,'').replace(/\s+(?:used for|mean|mean in these books|in the old books|treatments?|cures?|remedies)\??$/i,'').replace(/[?]+$/,'').trim();
+const searchStops=new Set('a an the is are was were do does did why how what which who can could would should about of to by for in on at with from and or between you i my they these this that doctors doctor historical old books book mean means difference cause causes caused causing use used treat treatment treatments remedy remedies cure cures'.split(' '));
+const wordSet=(s:string)=>comparable(s).match(/[a-z0-9]+/g)||[];
+const singular=(s:string)=>s.length>4&&s.endsWith('ies')?s.slice(0,-3)+'y':s.length>3&&s.endsWith('s')&&!s.endsWith('ss')?s.slice(0,-1):s;
+const termGroups:Record<string,string[]>={'shortness of breath':['dyspnoea','dyspnea','breathlessness'],'whooping cough':['pertussis'],'consumption':['tuberculosis','phthisis'],'heartburn':['pyrosis'],'gallstones':['gallstone','biliary colic']};
+function nearWord(a:string,b:string){
+ if(a.length<5||Math.abs(a.length-b.length)>1)return false;
+ if(a.length===b.length){let diff=[...a].flatMap((v,i)=>v===b[i]?[]:[i]);return diff.length===1||(diff.length===2&&diff[1]===diff[0]+1&&a[diff[0]]===b[diff[1]]&&a[diff[1]]===b[diff[0]]);}
+ const [x,y]=a.length>b.length?[a,b]:[b,a];let i=0;while(i<y.length&&x[i]===y[i])i++;return x.slice(i+1)===y.slice(i);
+}
 function rankedTopics(q:string){
- const needle=comparable(plainQuery(q)),terms=needle.split(/\s+/).filter(Boolean);
- const whole=(s:string)=>(' '+s.replace(/[^a-z0-9]+/gi,' ')+' ').includes(' '+needle.replace(/[^a-z0-9]+/gi,' ').trim()+' ');
+ const needle=wordSet(plainQuery(q)).join(' ');
+ const terms=[...new Set(wordSet(needle).filter(w=>!searchStops.has(w)).map(singular))];
+ const keys=terms.length?terms:wordSet(needle).map(singular);
+ if(!keys.length)return [];
+ const expansions=Object.entries(termGroups).flatMap(([term,aliases])=>[term,...aliases].some(v=>needle===v||(' '+needle+' ').includes(' '+v+' '))?[term,...aliases]:[]);
+ const matches=(s:string)=>new Set(wordSet(s).map(singular));
+ const historic=/\b(?:treat\w*|remed\w*|cure\w*|used for|use for)\b/i.test(q);
  return topics.flatMap(t=>{
-   const title=comparable(t.botanical?.name||t.title);
-   const names=[title,comparable(t.title),comparable(t.botanical?.latin||''),...(t.reference?.aliases||[]).map(comparable)];
+   const names=[t.botanical?.name||t.title,t.title,t.botanical?.latin||'',...(t.reference?.aliases||[])];
+   const nameStrings=names.map(n=>wordSet(n).join(' '));
+   const titleTerms=matches(names.join(' '));
+   const coverage=keys.filter(k=>titleTerms.has(k)).length;
+   const exact=nameStrings.includes(needle);
+   const synonym=expansions.some(e=>nameStrings.some(n=>n===e||(' '+n+' ').includes(' '+e+' ')));
    const uses=t.historicalUses||[];
-   const exact=names.some(n=>n===needle), name=names.some(whole), nameWords=names.some(n=>terms.every(w=>n.includes(w)));
-   const matchingUse=uses.find(u=>whole(comparable(u.subject)))||uses.find(u=>terms.every(w=>comparable(u.subject).includes(w)));
-   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary+' '+(t.historicalAccounts||[]).map(a=>a.observed+' '+a.approach+' '+(a.cause||'')).join(' '));
-   const score=exact?110:name?87:nameWords?73:matchingUse?51:whole(meaning)?42:terms.every(w=>meaning.includes(w)||context.includes(w))?23:0;
-   return score?[{t,score,matchingUse,named:score>=73}]:[];
- }).sort((a,b)=>b.score-a.score+(a.score===b.score?Number(!!b.t.historicalUses?.length)-Number(!!a.t.historicalUses?.length):0)||a.t.title.localeCompare(b.t.title));
+   const matchingUse=uses.find(u=>keys.every(w=>matches(u.subject).has(w)));
+   const body=matches([t.summary,t.reference?.meaning,...(t.historicalAccounts||[]).map(a=>a.observed+' '+a.approach+' '+(a.cause||''))].join(' '));
+   const all=keys.every(k=>titleTerms.has(k)||body.has(k));
+   const fuzzy=keys.length===1&&nameStrings.some(n=>!n.includes(' ')&&nearWord(keys[0],singular(n)));
+   const score=wordSet(t.botanical?.name||t.title).join(' ')===needle?132:exact?120:synonym?104:coverage===keys.length?85+Math.min(10,keys.length):matchingUse?68:all&&coverage?52+coverage*4:all?32:fuzzy?43:0;
+   return score?[{t,score,matchingUse,named:score>=85,historic}]:[];
+ }).sort((a,b)=>b.score-a.score||Number(!!b.t.historicalAccounts?.length&&b.historic)-Number(!!a.t.historicalAccounts?.length&&a.historic)||a.t.title.localeCompare(b.t.title));
 }
 function quickResult(hit:ReturnType<typeof rankedTopics>[number]){
- const {t,matchingUse,named}=hit;
- const use=matchingUse||(named?t.historicalUses?.[0]:undefined);
- const account=!use&&named?t.historicalAccounts?.[0]:undefined;
+ const {t,matchingUse,named,historic}=hit;
+ const use=(historic?matchingUse:undefined)||(historic&&named?t.historicalUses?.[0]:undefined);
+ const account=!use&&historic&&named?t.historicalAccounts?.[0]:undefined;
  const ref=use||t.refs[0],b=bookOf(account?.book||ref?.book||'');
  const title=t.botanical?.name||t.title;
  const heading=use?use.subject:account?'Treatment described in the book':'';
@@ -180,7 +199,7 @@ async function search(q:string,requestedScope='all'){
  ${articles.length?`<section class="search-part"><h2>${scope==='all'?'Best topic matches':'Topic results'} <small>${matches.length}</small></h2><div class="quick-results">${articles.map(quickResult).join('')}</div>${scope==='all'&&matches.length>articles.length?`<p><a href="${seek(q,'reference')}">See all ${matches.length} topic matches →</a></p>`:''}</section>`:''}
  ${books.length?`<section class="search-part"><h2>Books <small>${books.length}</small></h2><div class="book-shelf">${(scope==='all'?books.slice(0,4):books).map(row).join('')}</div>${scope==='all'&&books.length>4?`<p><a href="${seek(q,'books')}">See all ${books.length} books →</a></p>`:''}</section>`:''}
  ${!articles.length&&!books.length&&!total?`<p class="empty">${scope==='all'?'No topic or title matches yet. Try the full-book search below or a shorter phrase.':'No matches in this view. Try another spelling or a shorter phrase.'}</p>`:''}
- ${scope==='all'||scope==='reference'?`<aside class="quick-fulltext"><div><b>Need the exact wording?</b><p>Search the full text of the books, not just topics and titles.</p></div><a href="${seek(plainQuery(q),'text')}">Search full book text →</a></aside>`:''}
+ ${scope==='all'||scope==='reference'?`<aside class="quick-fulltext"><div><b>Need the exact wording?</b><p>Search the full text of the books, not just topics and titles.</p></div><a href="${seek(q,'text')}">Search full book text →</a></aside>`:''}
  ${total?`<section class="search-part"><h2>In the books <small>${total} matching pages</small></h2>${groups.map(g=>`<section class="passage-group"><h3>${esc(g.b.title)} <small>${g.hits.length}</small></h3><ul class="passage-hits">${listHTML(g,0,scope==='text'?8:3)}</ul>${g.hits.length>(scope==='text'?8:3)?`<details data-more="${esc(g.b.id)}"><summary>More from this book</summary><ul class="passage-hits"></ul><button class="more-matches" type="button">More results</button></details>`:''}</section>`).join('')}</section>`:''}
 
  ${failed?'<p>Some books could not load. Only the books that loaded are shown.</p>':''}`);
@@ -336,7 +355,7 @@ function ailmentDesk(group='',query=''){
  const rows=all.filter(t=>(!label||(t.conditionGroup||'Other ailments')===label)&&(!q||q.split(/\s+/).every(w=>comparable([t.title,t.summary,t.reference?.meaning,t.reference?.aliases?.join(' '),...(t.historicalAccounts||[]).map(x=>x.observed+' '+x.approach+' '+(x.cause||''))].filter(Boolean).join(' ')).includes(w))))
    .sort((a,b)=>Number(!!b.historicalAccounts)-Number(!!a.historicalAccounts)||a.title.localeCompare(b.title));
  const route=(id:string)=>'#ailments/'+id+(query?'/'+encodeURIComponent(query):'');
- const presented=rows.map(t=>quickResult({t,score:100,named:true}));
+ const presented=rows.map(t=>quickResult({t,score:100,named:true,historic:false}));
  show('Symptoms, Ailments & Treatments','Read what doctors observed and what treatments they described in the books.',`
  <form id="ailment-lookup" class="archive-query" role="search"><input type="search" value="${esc(query)}" aria-label="Find an ailment or symptom" placeholder="Try croup, heartburn, or sprains"><button>Find</button></form>
  <nav class="reference-tabs" aria-label="Ailment categories"><a href="${route('all')}"${label?'':' aria-current="page"'}>All ailments</a>${conditionGroups.map(([id,name])=>`<a href="${route(id)}"${label===name?' aria-current="page"':''}>${name}</a>`).join('')}</nav>
@@ -554,7 +573,7 @@ function route(){
  if(embedded){data=JSON.parse(embedded.textContent||'');}else{
   const core=await readJSON('catalog.json');
   if(core.editionIndex)starter=await readJSON(core.editionIndex);
-  if(core.topicIndex)topics=await readJSON(core.topicIndex);
+  if(core.topicIndex)topics=(await readJSON(core.topicIndex) as Topic[]).map(t=>({...t,category:({condition:'conditions',symptom:'conditions',symptoms:'conditions',ailment:'conditions',treatments:'preparations',botanical:'botanicals','medical history':'history'} as Record<string,string>)[t.category.toLowerCase()]||t.category.toLowerCase()}));
   [readingIndex,corrections,textCoverage,reviews]=await Promise.all([readJSON('reading-index.json').catch(()=>({})),readJSON('corrected-pages.json').catch(()=>({})),readJSON('text-coverage.json').catch(()=>({})),readJSON('reading-passes.json').catch(()=>[])]);
   data={...core,pages:[]};
   data.pilot.ocrParts=core.ocrParts;
