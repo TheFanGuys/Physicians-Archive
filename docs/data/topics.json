@@ -16893,7 +16893,7 @@
     "id": "thrush-muguet-king",
     "title": "White thrush and ulcerating mouth disease",
     "category": "conditions",
-    "summary": "King distinguishes curd-like patches in muguet from ulcerating mouth disease. The neighboring passages consider feeding and pre-existing illness and discuss transmission as a possibility in some cases, not as an explanation for every sore mouth.",
+    "summary": "King separates small white patches that could merge and leave ulcers from muguet, which he describes as a whitish surface coating without ulceration. His neighboring entry starts with gums that swell, bleed and develop gray patches. White material alone did not tell him which process he was describing, and his nineteenth-century uses of ‘thrush’ do not map cleanly onto one modern diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -16918,7 +16918,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes curd-like patches in muguet from ulcerating mouth disease. The neighboring passages consider feeding and pre-existing illness and discuss transmission as a possibility in some cases, not as an explanation for every sore mouth.",
       "aliases": [
         "white thrush and ulcerating mouth disease"
       ]
@@ -16926,9 +16925,9 @@
   },
   {
     "id": "cancrum-oris-king",
-    "title": "Cancrum oris and disputed explanations",
+    "title": "Cancrum oris: the damage King could see and the cause he disputed",
     "category": "conditions",
-    "summary": "King describes cancrum oris as spreading injury to the tissues of the mouth. He associates some cases he saw with prior mercury treatment; other writers he cites proposed crowding, poor nutrition or preceding illness.",
+    "summary": "King describes dark patches inside the mouth and a form beginning in the gums that could destroy tissue of the cheek and jaw. He repeats other authors’ explanations involving crowding, poor food and bad air, then says they did not fit all the cases he had seen. The passage distinguishes a striking, rapidly progressive lesion from speculation about why it began.",
     "refs": [
       {
         "book": "king-1858",
@@ -16948,7 +16947,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes cancrum oris as spreading injury to the tissues of the mouth. He associates some cases he saw with prior mercury treatment; other writers he cites proposed crowding, poor nutrition or preceding illness.",
       "aliases": [
         "cancrum oris and disputed explanations"
       ]
@@ -16956,9 +16954,9 @@
   },
   {
     "id": "croup-glottis-king",
-    "title": "Croup, metallic cough, and glottic spasm",
+    "title": "Why a ringing cough and a struggling breath led King to croup",
     "category": "conditions",
-    "summary": "King distinguishes forms of croup from glottic spasm, describing secretions and noisy breathing and naming environmental triggers he suspected.",
+    "summary": "King divides the episode into a possible cold-like beginning, a developed phase with ringing cough and difficult breathing, and a phase of threatened suffocation. His spasmodic cases could begin at night in a child who had seemed well at bedtime. He gives ‘inflammatory’ and ‘spasmodic’ accounts separately; the labels record his historical grouping, not the cause of every hoarse cough.",
     "refs": [
       {
         "book": "king-1858",
@@ -16983,7 +16981,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes forms of croup from glottic spasm, describing secretions and noisy breathing and naming environmental triggers he suspected.",
       "aliases": [
         "croup",
         " metallic cough",
@@ -16993,9 +16990,9 @@
   },
   {
     "id": "chronic-coryza-king",
-    "title": "Chronic coryza and long-lasting nasal drainage",
+    "title": "Coryza: when nasal drainage irritated the throat",
     "category": "conditions",
-    "summary": "King describes persistent drainage and cough, sometimes with reduced hearing, and says the condition could follow recurring colds or certain eruptive illnesses.",
+    "summary": "King describes nasal mucus producing sneezing at the front of the nose, but cough when it ran backward into the throat and windpipe. He contrasts cases that faded on their own with persistent drainage and cough that he classed as chronic catarrh. A heading sounding like a disease name can therefore be an account of where symptoms start and where they are felt.",
     "refs": [
       {
         "book": "king-1858",
@@ -17010,7 +17007,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes persistent drainage and cough, sometimes with reduced hearing, and says the condition could follow recurring colds or certain eruptive illnesses.",
       "aliases": [
         "chronic coryza and long-lasting nasal drainage"
       ]
@@ -17018,9 +17014,9 @@
   },
   {
     "id": "typhoid-pneumonia-king",
-    "title": "Typhoid pneumonia, or cold plague",
+    "title": "‘Cold plague’ was King’s label for pneumonia with profound prostration",
     "category": "conditions",
-    "summary": "King labels one severe pneumonia presentation ‘typhoid pneumonia,’ also called cold plague or winter fever. He describes breathlessness followed by stupor and proposes epidemic or environmental influences without establishing a cause.",
+    "summary": "The title also gives ‘congestive winter fever.’ King describes respiratory illness that can begin like a cold, then worsen with difficult breathing, drowsiness and a dull chest pain the patient might not volunteer. He uses ‘typhoid’ for the severe state accompanying the lung symptoms; the name in the book does not mean he isolated the cause of typhoid fever.",
     "refs": [
       {
         "book": "king-1858",
@@ -17040,7 +17036,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King labels one severe pneumonia presentation ‘typhoid pneumonia,’ also called cold plague or winter fever. He describes breathlessness followed by stupor and proposes epidemic or environmental influences without establishing a cause.",
       "aliases": [
         "typhoid pneumonia",
         " or cold plague"
@@ -17049,9 +17044,9 @@
   },
   {
     "id": "pleurodynia-king",
-    "title": "Pleurisy versus muscular pleurodynia",
+    "title": "Pleurisy versus pain between the ribs",
     "category": "conditions",
-    "summary": "King distinguishes pain of the intercostal muscles from his description of pleural inflammation by the breathing pattern and accompanying cough or fever.",
+    "summary": "King calls pleurisy inflammation of the membrane lining the chest and covering the lungs. He compares it with ‘pleurodynia,’ pain he locates in the muscles between the ribs. His book puts cough, fever and pain while breathing more prominently in the pleurisy account; the distinction is of tissues as well as symptoms.",
     "refs": [
       {
         "book": "king-1858",
@@ -17066,7 +17061,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes pain of the intercostal muscles from his description of pleural inflammation by the breathing pattern and accompanying cough or fever.",
       "aliases": [
         "pleurisy versus muscular pleurodynia"
       ]
@@ -17074,9 +17068,9 @@
   },
   {
     "id": "ascites-king",
-    "title": "Ascites and abdominal fluid",
+    "title": "Ascites versus a swollen abdomen from another cause",
     "category": "conditions",
-    "summary": "King describes tense, even swelling with fluctuation. He contrasts it with localized swelling and names liver, heart, and peritoneal disorders as possible contributors.",
+    "summary": "King looks for a relatively even enlargement and a wave or sense of fluctuation in abdominal dropsy. He contrasts it with a clearer sound on tapping over gas, and with a more localized or uneven bulge. He acknowledges that pregnancy and fluid could coexist, so the shape of the abdomen alone was not enough to settle the question.",
     "refs": [
       {
         "book": "king-1858",
@@ -17091,7 +17085,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes tense, even swelling with fluctuation. He contrasts it with localized swelling and names liver, heart, and peritoneal disorders as possible contributors.",
       "aliases": [
         "ascites and abdominal fluid"
       ]
@@ -17099,9 +17092,9 @@
   },
   {
     "id": "pitting-dropsy-king",
-    "title": "Pitting dropsy at the ankles",
+    "title": "Why ‘cellular dropsy’ left a dent",
     "category": "conditions",
-    "summary": "King notes a depression that remains after pressure, often at the ankles first, and describes the finding as a sign that could accompany several disorders.",
+    "summary": "King describes ankle and foot swelling that was often greater by evening after standing, and softer than some other swellings. Pressure left a pit because the fluid was in the tissues. He watches whether it rises up the legs or partly disappears after rest, rather than using one observation to decide whether the patient had an underlying organ disorder.",
     "refs": [
       {
         "book": "king-1858",
@@ -17116,7 +17109,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King notes a depression that remains after pressure, often at the ankles first, and describes the finding as a sign that could accompany several disorders.",
       "aliases": [
         "pitting dropsy at the ankles"
       ]
@@ -17136,9 +17128,9 @@
   },
   {
     "id": "hydrothorax-king",
-    "title": "Hydrothorax and shifting dullness on percussion",
+    "title": "What moved when King tapped a chest with hydrothorax",
     "category": "conditions",
-    "summary": "King associates hydrothorax, or fluid in the chest, with breathlessness when lying down and with dullness on percussion that could shift. He treats fluid around the heart as anatomically distinct while acknowledging overlapping symptoms.",
+    "summary": "King says the dull note on tapping could move downward as fluid settled when the patient sat or stood. He contrasts that shifting note with normal breath sounds, which could become hard to hear. The next page describes a separate collection around the heart; his broad term chest dropsy was not limited to one cavity.",
     "refs": [
       {
         "book": "king-1858",
@@ -17153,7 +17145,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King associates hydrothorax, or fluid in the chest, with breathlessness when lying down and with dullness on percussion that could shift. He treats fluid around the heart as anatomically distinct while acknowledging overlapping symptoms.",
       "aliases": [
         "hydrothorax and shifting dullness on percussion"
       ]
@@ -17173,9 +17164,9 @@
   },
   {
     "id": "cancer-microscopy-king",
-    "title": "What King could and could not tell from cancer microscopy",
+    "title": "What King’s cancer cell drawings showed, and what they could not establish",
     "category": "physicians",
-    "summary": "King discusses tumor cells and nonmalignant look-alikes and questions some reported cures because the original diagnosis was uncertain.",
+    "summary": "King’s drawing separates the cell from its nucleus and nucleolus. He also distinguishes a firm growth rich in fibrous material from a softer one with less. Later, when discussing results, he qualifies some supposedly cured examples as cases that other physicians had only called cancer. The drawing is evidence of his observations, not verification of all those diagnoses.",
     "refs": [
       {
         "book": "king-1858",
@@ -17200,7 +17191,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King discusses tumor cells and nonmalignant look-alikes and questions some reported cures because the original diagnosis was uncertain.",
       "aliases": [
         "what king could and could not tell from cancer microscopy"
       ]
@@ -17208,9 +17198,9 @@
   },
   {
     "id": "scrofula-neck-glands-king",
-    "title": "Scrofula and recurring swellings of the neck",
+    "title": "Scrofula: a painless neck swelling could later discharge",
     "category": "conditions",
-    "summary": "King describes persistent swellings and slow-healing draining ulcers under the historical term scrofula. He records inherited and environmental theories without establishing a cause.",
+    "summary": "King says enlarged neck glands could stay small and painless for a long time or later become tender, soften and release fluid. He combines those observations with the old idea of a hereditary ‘taint’ and even discusses recurrence in particular seasons. The visible behavior of the glands survives as a useful source detail without accepting the explanation as established.",
     "refs": [
       {
         "book": "king-1858",
@@ -17230,7 +17220,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes persistent swellings and slow-healing draining ulcers under the historical term scrofula. He records inherited and environmental theories without establishing a cause.",
       "aliases": [
         "scrofula and recurring swellings of the neck"
       ]
@@ -17238,9 +17227,9 @@
   },
   {
     "id": "consumption-three-stages-king",
-    "title": "The three stages King described for consumption",
+    "title": "Why King divided consumption into three stages",
     "category": "conditions",
-    "summary": "King compares cough, bleeding and other respiratory symptoms across stages. He considers tubercles alongside proposed predispositions and cautions that bleeding alone does not establish diagnosis.",
+    "summary": "King describes an initially variable stage with habitual cough, then a stage with more sputum and breathing difficulty that he attributed to softening tubercles. The late stage adds persistent breathlessness, severe wasting and night sweats. He notes that several of those symptoms could also occur without tuberculous lung changes, a reason not to equate the list with a diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -17260,7 +17249,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares cough, bleeding and other respiratory symptoms across stages. He considers tubercles alongside proposed predispositions and cautions that bleeding alone does not establish diagnosis.",
       "aliases": [
         "the three stages king described for consumption"
       ]
@@ -17268,9 +17256,9 @@
   },
   {
     "id": "white-swelling-knee-king",
-    "title": "White swelling of the knee",
+    "title": "‘White swelling’ of the knee was not an ordinary sprain",
     "category": "conditions",
-    "summary": "King follows persistent swelling through pain, stiffness, and sometimes draining sores. He places it under historical scrofula, a broader label than a single present-day diagnosis.",
+    "summary": "King describes a knee slowly getting larger and stiffer. It might remain relatively unchanged for months or progress to collections of pus with openings around the joint. He places a similar process at the hip in its own heading. The course and tissue damage, not the color word alone, explain what the chapter means.",
     "refs": [
       {
         "book": "king-1858",
@@ -17290,7 +17278,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King follows persistent swelling through pain, stiffness, and sometimes draining sores. He places it under historical scrofula, a broader label than a single present-day diagnosis.",
       "aliases": [
         "white swelling of the knee"
       ]
@@ -17298,9 +17285,9 @@
   },
   {
     "id": "gangrene-demarcation-king",
-    "title": "Gangrene and the line of demarcation",
+    "title": "The line between living and dead tissue in King’s gangrene account",
     "category": "conditions",
-    "summary": "King lists burns, cold, injury, compression, and several illnesses among possible antecedents of tissue death, then describes the line between dead and living tissue.",
+    "summary": "King distinguishes early loss of vitality from the later changes of dead tissue. He describes a boundary appearing between the dead part and the tissue that remains alive. That ‘line of demarcation’ was an observation about where damage had stopped spreading, not the original cause of the injury.",
     "refs": [
       {
         "book": "king-1858",
@@ -17315,7 +17302,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King lists burns, cold, injury, compression, and several illnesses among possible antecedents of tissue death, then describes the line between dead and living tissue.",
       "aliases": [
         "gangrene and the line of demarcation"
       ]
@@ -17323,9 +17309,9 @@
   },
   {
     "id": "rib-fracture-air-king",
-    "title": "Rib injury and air beneath the skin",
+    "title": "How a rib injury could puff up the tissue under the skin",
     "category": "conditions",
-    "summary": "King links difficult breathing and air beneath the skin to some cases in which a fractured rib punctured the lung.",
+    "summary": "King describes what he called emphysema after a rib injury: air escapes into the loose tissue and produces swelling that can track well beyond the chest. This passage is about air beneath the skin after trauma, not the chronic lung condition now usually called emphysema.",
     "refs": [
       {
         "book": "king-1858",
@@ -17340,7 +17326,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King links difficult breathing and air beneath the skin to some cases in which a fractured rib punctured the lung.",
       "aliases": [
         "rib injury and air beneath the skin"
       ]
@@ -17348,9 +17333,9 @@
   },
   {
     "id": "digitalis-cumulative-effects-king",
-    "title": "King’s warning about the cumulative effects of foxglove",
+    "title": "Why King worried about repeated foxglove exposure",
     "category": "botanicals",
-    "summary": "King warns that the effects of foxglove could build up rather than behaving like isolated doses. His account is an early recognition of danger from repeated exposure, not a basis for using the plant.",
+    "summary": "King names the foxglove as Digitalis purpurea and identifies the leaves as the material in the entry. His main safety observation is cumulative poisoning: someone could appear to tolerate repeated administration and then develop serious effects suddenly. Historical use of a plant in the dispensatory did not make it a predictable household preparation.",
     "refs": [
       {
         "book": "king-1858",
@@ -17360,7 +17345,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King warns that the effects of foxglove could build up rather than behaving like isolated doses. His account is an early recognition of danger from repeated exposure, not a basis for using the plant.",
       "aliases": [
         "king’s warning about the cumulative effects of foxglove"
       ]
@@ -17368,9 +17352,9 @@
   },
   {
     "id": "galls-insect-origin-king",
-    "title": "Oak galls and gallic acid",
+    "title": "Oak galls were the source material, not purified gallic acid",
     "category": "botanicals",
-    "summary": "King describes oak galls as growths associated with insects. They appear in his pharmacy discussion of gallic acid, not as though the gall itself were an ordinary leaf, seed or fruit.",
+    "summary": "King’s gallic acid entry says the material was commonly obtained from galls, then describes the purified article as colorless slender crystals. He contrasts those with the brownish article sold in shops and notices different solubility in water and alcohol. The adjacent uses describe what historical pharmacists did with the material, not that a whole gall and the isolated acid were equivalent.",
     "refs": [
       {
         "book": "king-1858",
@@ -17380,7 +17364,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes oak galls as growths associated with insects. They appear in his pharmacy discussion of gallic acid, not as though the gall itself were an ordinary leaf, seed or fruit.",
       "aliases": [
         "oak galls and gallic acid"
       ]
@@ -17388,9 +17371,9 @@
   },
   {
     "id": "pulse-vocabulary-king",
-    "title": "Bounding, small, and wiry pulses in King’s glossary",
+    "title": "A nineteenth-century pulse description was more than beats per minute",
     "category": "anatomy",
-    "summary": "King defines the terms he uses for pulse character and distinguishes a paroxysm from a remission. The glossary helps readers interpret his earlier fever descriptions.",
+    "summary": "King illustrates changing pulse qualities as a fever shifts between chill and heat. His glossary distinguishes a strong beat that strikes the fingers from a ‘corded’ or ‘tense’ pulse and from unequal beats. The adjective describes what the examiner feels at the artery. It does not supply a heart rate on its own.",
     "refs": [
       {
         "book": "king-1858",
@@ -17405,7 +17388,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King defines the terms he uses for pulse character and distinguishes a paroxysm from a remission. The glossary helps readers interpret his earlier fever descriptions.",
       "aliases": [
         "bounding",
         " small",
@@ -17415,9 +17397,9 @@
   },
   {
     "id": "ureter-urethra-king",
-    "title": "Ureter and urethra in the original glossary",
+    "title": "Ureter versus urethra: two separate legs of the route",
     "category": "anatomy",
-    "summary": "King finishes the glossary by distinguishing the tubes carrying urine from the kidneys to the bladder from the passage leading out of the bladder.",
+    "summary": "King’s glossary calls the ureters the tubes carrying urine from the kidneys to the bladder. ‘Urethra’ is the outlet through which urine leaves the bladder. Disease accounts may refer to obstruction at either point; the difference is easiest to remember by following the direction of travel.",
     "refs": [
       {
         "book": "king-1858",
@@ -17427,7 +17409,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King finishes the glossary by distinguishing the tubes carrying urine from the kidneys to the bladder from the passage leading out of the bladder.",
       "aliases": [
         "ureter and urethra in the original glossary"
       ]
@@ -17436,8 +17417,8 @@
   {
     "id": "chronic-bronchitis-king",
     "category": "conditions",
-    "title": "Chronic bronchitis, dusty trades, and confusion with consumption",
-    "summary": "A long cough may bring up thick or blood-streaked mucus; King records wasting and night sweats as sources of confusion with consumption. King says chronic cases might follow acute bronchitis, measles, or whooping cough, and names occupational irritants among stonecutters and millers.",
+    "title": "Why chronic bronchitis and consumption were hard to tell apart",
+    "summary": "King says a long cough and sputum could resemble consumption. He looks for distinctions on listening and tapping the chest and lists repeated irritant exposures, including dusty work, in his chronic bronchitis discussion. The following leaf is a collection of historical remedies; it does not settle which disease a cough represents.",
     "refs": [
       {
         "book": "king-1858",
@@ -17452,7 +17433,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "A long cough may bring up thick or blood-streaked mucus; King records wasting and night sweats as sources of confusion with consumption.",
       "aliases": [
         "bronchitis",
         "dust",
@@ -17477,8 +17457,8 @@
   {
     "id": "lung-hepatization-king",
     "category": "anatomy",
-    "title": "Hepatization: when inflamed lung looked liver-like",
-    "summary": "King uses hepatization for a lung that has become firm and liver-like instead of airy. In his account it is one possible result of pneumonia, distinct from abscess, gangrene and adhesions.",
+    "title": "‘Hepatization’: why King compared inflamed lung to liver",
+    "summary": "King describes an affected lung losing its open air spaces and looking dense and flesh-like. ‘Hepatization’ is a visual comparison to liver, not an account of lung tissue turning into a liver. His pneumonia chapter discusses that change alongside other possible outcomes such as fluid accumulation or adhesions.",
     "refs": [
       {
         "book": "king-1858",
@@ -17493,7 +17473,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes air spaces lost to a solid, flesh-like consistency in some severe lung inflammation.",
       "aliases": [
         "hepatization",
         "lung fever",
@@ -17505,8 +17484,8 @@
   {
     "id": "chronic-pleurisy-effusion-king",
     "category": "conditions",
-    "title": "Chronic pleurisy and pleural fluid",
-    "summary": "King reports milder fever and night sweats in chronic pleurisy. He says a large fluid collection could spread the spaces between the ribs or displace the heart. Some cases followed an acute attack; others appeared more gradually.",
+    "title": "Chronic pleurisy: less fever did not rule out fluid",
+    "summary": "King describes vague chest pain and little fever or cough, even while considering fluid in the chest. His discussion follows several possible outcomes: the collection could be absorbed, find a way out, or remain associated with continuing illness. The value of the passage is that it separates the severity of symptoms from what was happening in the chest.",
     "refs": [
       {
         "book": "king-1858",
@@ -17521,7 +17500,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes sparse fever, night sweats and, in a greater effusion, enlarged spaces between ribs or displacement of the heart.",
       "aliases": [
         "pleural effusion",
         "chronic pleuritis",
@@ -17544,8 +17522,8 @@
   {
     "id": "heart-inflammation-king",
     "category": "conditions",
-    "title": "Three sites of inflammation around the heart",
-    "summary": "King distinguishes inflammation of the heart muscle, its lining and its outer sac while grouping their overlapping symptoms: chest pain, altered heartbeat and difficulty breathing. He connects some cases with acute rheumatism and notes overlap with pleurisy or Bright’s disease.",
+    "title": "Three sites of inflammation in King’s heart chapter",
+    "summary": "King names the outer sac, the heart muscle and the inner lining separately: pericarditis, carditis, and endocarditis are not names for the same structure. He groups them in one chapter because their signs were difficult to separate in his practice. The later page distinguishes fluid remaining in the sac from damage involving a valve.",
     "refs": [
       {
         "book": "king-1858",
@@ -17560,7 +17538,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King groups heart muscle, inner lining, and enclosing sac under one heading and describes chest pain, irregular heartbeats and difficulty breathing.",
       "aliases": [
         "carditis",
         "endocarditis",
@@ -17584,8 +17561,8 @@
   {
     "id": "gastritis-dyspepsia-king",
     "category": "conditions",
-    "title": "Why King separated chronic gastritis from ordinary dyspepsia",
-    "summary": "King describes variable appetite, discomfort or nausea after food, and tenderness or burning. He traces some cases to earlier acute inflammation, prior fevers, or excessive emetics and purgatives; some other historical explanations remain unverified.",
+    "title": "Why King gave chronic gastritis and dyspepsia different headings",
+    "summary": "Both can involve discomfort after eating, but in the chronic gastritis account King emphasizes persistent localized soreness when pressing the stomach area and progressive wasting in advanced cases. Ordinary indigestion was a broader label. His categories show what he tried to distinguish; tenderness after a meal does not by itself settle the diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -17600,7 +17577,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes variable appetite, discomfort or nausea after food, and tenderness or burning.",
       "aliases": [
         "chronic gastritis",
         "indigestion",
@@ -17623,8 +17599,8 @@
   {
     "id": "mexico-returning-soldiers-king",
     "category": "conditions",
-    "title": "Chronic enteritis among soldiers returned from Mexico",
-    "summary": "King reports prolonged diarrhea, weakness and wasting among some soldiers returning from Mexico. He names earlier acute illness and severe purging among contributors in this chapter; it does not identify a cause for every soldier, or a single modern diagnosis.",
+    "title": "The persistent intestinal illness King remembered in returning soldiers",
+    "summary": "King recalls chronic intestinal inflammation among soldiers returning from the Mexican War and describes stubborn, dirty or slimy watery stools, varying in amount from one episode to another. He gives dysentery its own heading next. The report is firmest about the course he witnessed, not what microorganism, if any, all the returning soldiers shared.",
     "refs": [
       {
         "book": "king-1858",
@@ -17639,7 +17615,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reports prolonged diarrhea, weakness and wasting among some soldiers returning from Mexico.",
       "aliases": [
         "enteritis",
         "Mexico",
@@ -17663,8 +17638,8 @@
   {
     "id": "tenesmus-scybala-king",
     "category": "conditions",
-    "title": "Tenesmus and scybala in King’s dysentery account",
-    "summary": "King describes repeated efforts to pass stool, sometimes bringing only blood or mucus. Scybala were the hard, small masses sometimes passed instead. He names several period suspects and reports epidemic cases; he does not establish one cause, and his dismissal of contagion was historical.",
+    "title": "Tenesmus and scybala describe different features of the same old account",
+    "summary": "King describes repeated straining with little passed, or just bloody mucus; that urge is tenesmus. Scybala are the hard lumps of stool that could occasionally appear among scant discharges. The terms explain why someone could be making frequent attempts to pass stool without producing much liquid or solid matter.",
     "refs": [
       {
         "book": "king-1858",
@@ -17679,7 +17654,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes repeated efforts to pass stool, sometimes bringing only blood or mucus. Scybala were the hard, small masses sometimes passed instead.",
       "aliases": [
         "bloody flux",
         "tenesmus",
@@ -17703,8 +17677,8 @@
   {
     "id": "hepatitis-covering-king",
     "category": "conditions",
-    "title": "King’s acute hepatitis account: the liver and its covering",
-    "summary": "King contrasts sharp right-sided pain assigned to the covering with duller pain assigned to the liver itself and notes tenderness and yellow discoloration in some cases. He proposes several causes including blows, alcohol excess and cold; these do not identify a single modern form of hepatitis.",
+    "title": "Acute hepatitis in King: what he tried to locate under the ribs",
+    "summary": "King describes pain in the region of the liver and says it may be more pronounced when inflammation involves its outer covering. He uses yellow discoloration and the relation between pain and breathing when comparing it with pleurisy. Those are the signs he tried to interpret; his favored explanation of cold exposure is a historical theory, not a demonstrated cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -17724,7 +17698,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King contrasts sharp right-sided pain assigned to the covering with duller pain assigned to the liver itself and notes tenderness and yellow discoloration in some cases.",
       "aliases": [
         "acute hepatitis",
         "right-sided pain",
@@ -17747,8 +17720,8 @@
   {
     "id": "ague-cake-spleen-king",
     "category": "conditions",
-    "title": "Ague cake and the spleen after recurrent fever",
-    "summary": "King calls persistent enlargement of the spleen ague cake and writes that less conspicuous early symptoms could be dismissed by others. He says it often followed repeated or lasting intermittent and remittent fevers.",
+    "title": "‘Ague cake’ meant a spleen enlarged after repeated fever",
+    "summary": "King calls marked enlargement on the left side an ague cake and associates it with repeated attacks of intermittent fever. He describes the spleen becoming palpable and sometimes extending well forward in the abdomen. The unusual name refers to the enlarged organ, not to the fever pattern itself.",
     "refs": [
       {
         "book": "king-1858",
@@ -17763,7 +17736,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King calls persistent enlargement of the spleen ague cake and writes that less conspicuous early symptoms could be dismissed by others.",
       "aliases": [
         "ague cake",
         "splenitis",
@@ -17787,8 +17759,8 @@
   {
     "id": "nephritis-differential-king",
     "category": "conditions",
-    "title": "King’s comparison of nephritis, gravel, colic, and lumbago",
-    "summary": "King considers deep flank pain, fever and urinary changes together rather than relying on pain location alone. He lists stones and other historical contributors, distinguishing primary inflammation from associated complaints.",
+    "title": "How King distinguished kidney pain from colic, gravel and lumbago",
+    "summary": "King puts deep flank pain, fever and small amounts of dark urine in his account of acute nephritis. He describes gravel instead as bouts of sharp spasmodic pain, sometimes with blood in the urine, and compares lower-back pain tied to movement under lumbago. The four headings show why he did not use the word ‘pain’ by itself to locate a disorder.",
     "refs": [
       {
         "book": "king-1858",
@@ -17808,7 +17780,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King considers deep flank pain, fever and urinary changes together rather than relying on pain location alone.",
       "aliases": [
         "nephritis",
         "kidney pain",
@@ -17832,8 +17803,8 @@
   {
     "id": "puerperal-transmission-king",
     "category": "conditions",
-    "title": "Child-bed fever and a warning to birth attendants",
-    "summary": "King describes fever and abdominal pain after childbirth, distinguishing tenderness on pressure from ordinary after-pains. He records a dispute over whether attendants could carry the illness between patients, but urges attendants who have treated it to pause other deliveries.",
+    "title": "The warning to birth attendants in King’s child-bed fever chapter",
+    "summary": "King says a physician or midwife actively attending a patient with child-bed fever should not go straight from that case to another delivery. He compares abdominal tenderness and a fast pulse with ordinary after-pains. The passage is valuable because it treats the attendant’s movement between homes as a possible part of transmission, not just the mother’s surroundings.",
     "refs": [
       {
         "book": "king-1858",
@@ -17848,7 +17819,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes postpartum pain and fever, distinguishing tenderness on pressure from ordinary after-pains.",
       "aliases": [
         "child-bed fever",
         "puerperal fever",
@@ -17872,8 +17842,8 @@
   {
     "id": "postpartum-metritis-king",
     "category": "conditions",
-    "title": "King’s postpartum account of acute metritis",
-    "summary": "King describes chills, fever and continuing pelvic pain, often starting on the second or third day in his account. He lists difficult labor and forceful interference among possibilities, and explicitly allows that no cause could sometimes be assigned.",
+    "title": "How King described acute inflammation of the womb after delivery",
+    "summary": "King places the beginning often on the second or third day after birth, with shivering followed by fever and rapid pulse. Unlike a brief after-pain, his account includes continuing soreness and worsening general illness. He treats inflammation in the substance of the womb separately from the preceding chapter’s inflammation of the abdominal lining.",
     "refs": [
       {
         "book": "king-1858",
@@ -17888,7 +17858,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes chills, fever and continuing pelvic pain, often starting on the second or third day in his account.",
       "aliases": [
         "metritis",
         "postpartum",
@@ -17911,8 +17880,8 @@
   {
     "id": "chronic-cystitis-king",
     "category": "conditions",
-    "title": "Bladder catarrh, urgency, and urinary sediment",
-    "summary": "King describes urgency, discomfort, and a mucous sediment that could be mixed with pus or blood in long-standing cases. He notes the association with older age and prostate disease and discusses direct urinary tract irritation elsewhere in the chapter.",
+    "title": "Bladder catarrh: what mucus left behind in a standing sample",
+    "summary": "King says mucus settling in urine could be an early sign in his chronic bladder inflammation chapter. As the illness progressed, frequent urges and different deposits could accompany more severe complaints. His distinction between what the patient felt and what was visible in a collected sample helps translate ‘catarrh’ outside its familiar nasal use.",
     "refs": [
       {
         "book": "king-1858",
@@ -17927,7 +17896,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes urgency, discomfort, and a mucous sediment that could be mixed with pus or blood in long-standing cases.",
       "aliases": [
         "cystirrhea",
         "bladder catarrh",
@@ -17951,8 +17919,8 @@
   {
     "id": "gleet-after-gonorrhea-king",
     "category": "conditions",
-    "title": "Gleet: King’s term for a persistent urethral discharge",
-    "summary": "King distinguishes a continuing discharge, called gleet, from the more acute symptoms described as gonorrhea. He says discharge could persist after the acute episode whether he regarded prior treatment as proper or improper; his explanation of infectiousness was historical.",
+    "title": "‘Gleet’ in King meant a continuing urethral discharge",
+    "summary": "The gonorrhea chapter calls a discharge that persists after more acute symptoms have receded gleet. King puts it alongside, but not under the same term as, persistent painful curvature or swollen groin glands. The heading describes what remained over time rather than determining the organism or the appropriate treatment.",
     "refs": [
       {
         "book": "king-1858",
@@ -17967,7 +17935,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King distinguishes a continuing discharge, called gleet, from the more acute symptoms described as gonorrhea.",
       "aliases": [
         "gleet",
         "gonorrhea",
@@ -17991,8 +17958,8 @@
   {
     "id": "lactic-acid-rheumatism-king",
     "category": "conditions",
-    "title": "Inflammatory rheumatism and King’s lactic-acid theory",
-    "summary": "King describes evening aggravation and joint pains and associates some cases with heart symptoms. King contrasts cold or damp as suspected triggers with his hypothesis of excess lactic acid. He says physicians disagreed on its true nature.",
+    "title": "King’s lactic-acid theory of inflammatory rheumatism",
+    "summary": "King noticed migratory joint pain, sometimes followed by signs he attributed to involvement of the heart. He distinguished that pattern from gout and proposed lactic acid for one condition and uric acid for the other. The proposed division was his theory; the adjacent observations about which joints hurt and how the pain moved are a different kind of evidence.",
     "refs": [
       {
         "book": "king-1858",
@@ -18012,7 +17979,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes evening aggravation and joint pains and associates some cases with heart symptoms.",
       "aliases": [
         "acute rheumatism",
         "lactic acid",
@@ -18036,8 +18002,8 @@
   {
     "id": "urate-deposits-gout-king",
     "category": "conditions",
-    "title": "Podagra and chalky urate deposits in King",
-    "summary": "King describes intense nighttime pain at the first great-toe joint, recurrent episodes, and hard deposits around joints or fingers. He attributes gout to uric acid excess while offering alternative ideas about why the excess arose.",
+    "title": "Podagra and the chalky deposits King noticed in gout",
+    "summary": "King uses podagra for gout involving the foot, with the great toe a familiar site. He describes attacks that can return after long intervals and chalky deposits around affected joints. The name locates an attack, while the deposits point to a process continuing beyond the pain of one episode.",
     "refs": [
       {
         "book": "king-1858",
@@ -18052,7 +18018,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes intense nighttime pain at the first great-toe joint, recurrent episodes, and hard deposits around joints or fingers.",
       "aliases": [
         "gout",
         "podagra",
@@ -18063,9 +18028,9 @@
   },
   {
     "id": "king-acute-hydrocephalus",
-    "title": "Acute hydrocephalus in King",
+    "title": "What ‘acute hydrocephalus’ meant in King’s three-stage account",
     "category": "conditions",
-    "summary": "King describes childhood ‘acute hydrocephalus’ as an illness involving fever, vomiting, light sensitivity and later stupor. Apparent improvement could precede deterioration. He connects some cases with meningeal inflammation, including tuberculous disease, without assigning a cause to every case.",
+    "summary": "King calls the illness ‘dropsy of the brain’ and divides it into a possible forewarning stage, an inflammatory stage, and an effusion stage. He describes altered sleep and convulsions in some children and acknowledges that findings such as pulse or pupil change did not follow a fixed sequence. The old heading is broader than an explanation of what caused each case.",
     "refs": [
       {
         "book": "king-1858",
@@ -18085,7 +18050,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes childhood ‘acute hydrocephalus’ as an illness involving fever, vomiting, light sensitivity and later stupor. Apparent improvement could precede deterioration. He connects some cases with meningeal inflammation, including tuberculous disease, without assigning a cause to every case.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18103,9 +18067,9 @@
   },
   {
     "id": "king-chronic-hydrocephalus",
-    "title": "Chronic hydrocephalus in King",
+    "title": "How King distinguished chronic ‘dropsy of the brain’ from the sudden form",
     "category": "conditions",
-    "summary": "King distinguishes chronic hydrocephalus from his acute febrile account. Slowly increasing head size, unsteadiness and sensory changes are among the signs he records. He acknowledges uncertainty about causes and reports mixed outcomes and harms from period interventions.",
+    "summary": "King says the chronic form could develop slowly, and in some patients begin before birth. He describes increasing head size in young children alongside drowsiness or other changes. The later treatment discussion itself quotes a negative result for clearly congenital cases, showing why the chapter gave duration and onset a meaning beyond the shared label.",
     "refs": [
       {
         "book": "king-1858",
@@ -18125,7 +18089,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King distinguishes chronic hydrocephalus from his acute febrile account. Slowly increasing head size, unsteadiness and sensory changes are among the signs he records. He acknowledges uncertainty about causes and reports mixed outcomes and harms from period interventions.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18143,9 +18106,9 @@
   },
   {
     "id": "king-apoplexy-presentations",
-    "title": "Sudden collapse, speech loss, and apoplexy",
+    "title": "What King called apoplexy could include speech loss without collapse",
     "category": "conditions",
-    "summary": "King’s apoplexy does not always mean immediate, prolonged unconsciousness. He contrasts collapse with noisy breathing and an episode of sudden speech loss and one-sided weakness without prolonged stupor. His explanation in terms of pressure or accumulated blood reflects period theory.",
+    "summary": "King describes sudden collapse in some cases, but in others speech or movement could fail without a dramatic fall. He compares the outward episode with fainting or a convulsion because the terms overlapped at the bedside. ‘Apoplexy’ in this text is a historical presentation, not a test that identified a particular kind of stroke.",
     "refs": [
       {
         "book": "king-1858",
@@ -18165,7 +18128,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King’s apoplexy does not always mean immediate, prolonged unconsciousness. He contrasts collapse with noisy breathing and an episode of sudden speech loss and one-sided weakness without prolonged stupor. His explanation in terms of pressure or accumulated blood reflects period theory.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18183,9 +18145,9 @@
   },
   {
     "id": "king-palsy-distribution",
-    "title": "Palsy, hemiplegia, and paraplegia",
+    "title": "Hemiplegia and paraplegia described where paralysis appeared",
     "category": "conditions",
-    "summary": "King uses palsy broadly for loss of motion or sensation. He distinguishes local involvement from hemiplegia, affecting one side, and paraplegia, affecting the lower body, and considers brain, spinal and local nerve injuries separately.",
+    "summary": "King’s broad ‘palsy’ includes loss of movement or sensation in one area or several. The distribution terms separate one side of the body from chiefly the lower half. His discussion treats that pattern as a clue to where a problem might lie in the brain, spinal cord or nerves rather than a complete explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -18205,7 +18167,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King uses palsy broadly for loss of motion or sensation. He distinguishes local involvement from hemiplegia, affecting one side, and paraplegia, affecting the lower body, and considers brain, spinal and local nerve injuries separately.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18223,9 +18184,9 @@
   },
   {
     "id": "king-falling-sickness",
-    "title": "Falling sickness and less visible seizures",
+    "title": "King’s ‘falling sickness’ did not always look the same",
     "category": "conditions",
-    "summary": "Under ‘falling sickness,’ King describes convulsions followed by deep sleep or poor recall. He also records brief episodes of motionless unawareness without falling. He considers head injury and structural disease alongside inherited susceptibility and other period explanations.",
+    "summary": "The epilepsy chapter gives the dramatic fall and convulsion one description but acknowledges episodes with a shorter or less obvious disturbance, and others with repeated bursts separated by brief pauses. The term ‘falling sickness’ therefore points to King’s heading, not to a rule that everyone with a seizure falls or visibly shakes.",
     "refs": [
       {
         "book": "king-1858",
@@ -18245,7 +18206,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Under ‘falling sickness,’ King describes convulsions followed by deep sleep or poor recall. He also records brief episodes of motionless unawareness without falling. He considers head injury and structural disease alongside inherited susceptibility and other period explanations.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -18263,9 +18223,9 @@
   },
   {
     "id": "king-catalepsy",
-    "title": "Catalepsy and retained posture",
+    "title": "Holding an imposed posture was King’s key clue to catalepsy",
     "category": "conditions",
-    "summary": "King describes catalepsy as loss of voluntary movement while the person retains a posture, with awareness or sensation sometimes partly preserved. He explicitly says the cause was not well understood.",
+    "summary": "King describes a motionless person who may retain a posture after an arm or leg is placed in it. He contrasts that sustained positioning with the conspicuous contractions in his convulsion chapter. His list of possible causes is speculative; the physical observation is what clarifies how he used the name.",
     "refs": [
       {
         "book": "king-1858",
@@ -18285,7 +18245,6 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes catalepsy as loss of voluntary movement while the person retains a posture, with awareness or sensation sometimes partly preserved. He explicitly says the cause was not well understood.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -27740,34 +27699,29 @@
   },
   {
     "id": "mr1890-historical-consumption-resorts",
-    "title": "Climate travel for consumption in 1890",
+    "title": "Why Victorian Doctors Disagreed on Where to Send People With Consumption",
     "category": "history",
-    "summary": "The book compares sheltered and warm settings with high-altitude resorts, taking season and individual tolerance into account rather than favoring one destination for everyone. It describes travel as historical management and, in a separate chapter, describes how Koch’s research changed the explanation of tuberculosis.",
+    "summary": "Robertson reproduces an outcomes table that favors some sea voyages and dry climates, but the resort chapters also discuss sending some patients to cold Alpine air and keeping others in sheltered places near home. Alpine cold was not a mistake in the listing: advocates said they wanted dry air and bright sunshine rather than warmth alone. The same book separately describes Koch’s work on the tubercle bacillus. A travel report and evidence about the cause of tuberculosis answered different questions.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 435,
-        "label": "Historical germ account of consumption"
+        "label": "Koch and the bacillus"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 841,
-        "label": "Resorts for lung conditions"
+        "label": "Climates and reported outcomes"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 853,
-        "label": "Alpine environment"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 854,
-        "label": "Historical timing and Davos"
+        "label": "The argument for Alpine conditions and its limits"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book compares sheltered and warm settings with high-altitude resorts, taking season and individual tolerance into account rather than favoring one destination for everyone. It describes travel as historical management and, in a separate chapter, describes how Koch’s research changed the explanation of tuberculosis.",
+      "meaning": "Climate travel was a historical approach to managing consumption, not evidence that a resort cured tuberculosis.",
       "aliases": [
         "consumption",
         "health resort",
@@ -27777,34 +27731,34 @@
   },
   {
     "id": "mr1890-american-resort-geography",
-    "title": "California, Colorado and Florida in an 1890 health-resort directory",
+    "title": "California, Colorado and Florida Were Not the Same Kind of Winter Retreat",
     "category": "history",
-    "summary": "The directory contrasts coastal and inland California, the temperature changes between sun and shade in high-elevation Colorado, and Florida’s coastal winter conditions. Its observations about location and season are separate from its historical judgments about which patients might benefit.",
+    "summary": "The American directory moves from California’s coast to inland Santa Clara County and the mountain resorts of Colorado. It records Santa Clara’s milder winter averages and describes strong differences between sun and shade at elevation. Florida is discussed separately for warmth and conditions along the coast. Robertson’s reported climate observations help a reader understand why different places attracted visitors; they are not proof of the benefits the book attributed to any destination.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 858,
-        "label": "California"
+        "label": "Seasonal movements in California"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 859,
-        "label": "Santa Clara and Colorado"
+        "label": "Santa Clara and Rocky Mountain settings"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 860,
-        "label": "High-altitude discussion and Florida"
+        "label": "Colorado and the start of the Florida comparison"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 861,
-        "label": "Florida coast"
+        "label": "Florida’s resort climate"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The directory contrasts coastal and inland California, the temperature changes between sun and shade in high-elevation Colorado, and Florida’s coastal winter conditions. Its observations about location and season are separate from its historical judgments about which patients might benefit.",
+      "meaning": "The directory compares local weather and landscape separately from its medical opinions.",
       "aliases": [
         "Santa Clara Valley",
         "Colorado resorts",
@@ -27814,34 +27768,24 @@
   },
   {
     "id": "mr1890-skeletal-muscle-structure",
-    "title": "Skeletal muscle from fascicle to fibril",
+    "title": "How a Skeletal Muscle Is Built From Bundles Within Bundles",
     "category": "Anatomy",
-    "summary": "Beneath the outer covering, bundles called fascicles contain fibers, and each fiber contains finer structures called fibrils. The author uses microscope drawings to show that arrangement and contrast the striped appearance of skeletal muscle with smooth muscle.",
+    "summary": "Robertson starts with a whole muscle and follows it down to its fascicles, the bundles that contain individual fibers. Each fiber has a delicate covering and contains finer strands called fibrils. In Figure 64 the same fiber is split lengthwise in one view and crosswise in another. The orderly bands across the strands account for the striped appearance that the neighboring paragraph contrasts with smooth muscle.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 101,
-        "label": "Digital leaf 101"
+        "label": "Muscles and surrounding connective tissue"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 102,
-        "label": "Digital leaf 102"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 103,
-        "label": "Digital leaf 103"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 105,
-        "label": "Digital leaf 105"
+        "label": "Figures 63–64: fibers, fibrils and striations"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Beneath the outer covering, bundles called fascicles contain fibers, and each fiber contains finer structures called fibrils. The author uses microscope drawings to show that arrangement and contrast the striped appearance of skeletal muscle with smooth muscle.",
+      "meaning": "A fascicle is a bundle of muscle fibers, not a single fiber or a whole muscle.",
       "aliases": [
         "sarcolemma",
         "fasciculus",
@@ -27851,49 +27795,34 @@
   },
   {
     "id": "mr1890-muscle-plate",
-    "title": "Plate 2: the muscles of the human body",
+    "title": "Read the Muscle Plate in Pairs: Biceps and Triceps",
     "category": "Anatomy",
-    "summary": "Plate 2 labels familiar groups such as the deltoid, biceps, triceps, pectorals and calf muscles, and also locates the Achilles tendon. Read the plate alongside the regional accounts, which explain what moves, what stays fixed and where each group attaches.",
+    "summary": "Plate 2 labels the biceps at the front of the upper arm and the triceps toward the back. The text puts those labels to work: pulling through the biceps bends the forearm; pulling through the triceps straightens it. The plate also places the deltoid at the shoulder and the calf muscles above the Achilles tendon. Use each label to ask what joint the muscle crosses and which way it moves the bones, not just to memorize the outlines.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 104,
-        "label": "Digital leaf 104"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 105,
-        "label": "Digital leaf 105"
+        "label": "Plate 2: muscle positions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 107,
-        "label": "Digital leaf 107"
+        "label": "Deltoid and elevation of the arm"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 108,
-        "label": "Digital leaf 108"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 109,
-        "label": "Digital leaf 109"
+        "label": "Biceps and triceps actions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 110,
-        "label": "Digital leaf 110"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 111,
-        "label": "Digital leaf 111"
+        "label": "Calf and tendon in the same regional view"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Plate 2 labels familiar groups such as the deltoid, biceps, triceps, pectorals and calf muscles, and also locates the Achilles tendon. Read the plate alongside the regional accounts, which explain what moves, what stays fixed and where each group attaches.",
+      "meaning": "A labeled muscle drawing shows location; the neighboring text explains movement.",
       "aliases": [
         "muscle atlas",
         "Plate II",
@@ -27903,24 +27832,24 @@
   },
   {
     "id": "mr1890-facial-muscles",
-    "title": "Facial muscles: expression, chewing and opening the jaw",
+    "title": "Why the Muscles of a Smile Aren’t the Muscles That Chew",
     "category": "Anatomy",
-    "summary": "The book treats facial expression and chewing as different jobs. It also identifies the digastric muscle in opening the jaw and uses one-sided facial weakness to explain why the unaffected muscles can pull the face to one side.",
+    "summary": "Robertson separates the muscles moving the lips and eyelids from those that move the jaw. He gives the digastric as an example of a muscle involved in opening the jaw and shows the masseter beside it on the muscle plate. The chapter also makes sense of facial weakness on one side: when the muscles on the other side continue to pull, the face can be drawn unevenly. The same region contains several different kinds of movement.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 104,
-        "label": "Digital leaf 104"
+        "label": "Expression, chewing and action of the digastric"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 105,
-        "label": "Digital leaf 105"
+        "label": "Plate 2: muscles of the face and jaw"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The book treats facial expression and chewing as different jobs. It also identifies the digastric muscle in opening the jaw and uses one-sided facial weakness to explain why the unaffected muscles can pull the face to one side.",
+      "meaning": "Muscles of expression move the skin and openings of the face; chewing muscles move the jaw.",
       "aliases": [
         "temporalis",
         "masseter",
@@ -27931,34 +27860,24 @@
   },
   {
     "id": "mr1890-achilles-anatomy",
-    "title": "Achilles tendon: how the calf pulls on the heel",
+    "title": "How Two Calf Muscles Pull Through One Tendon",
     "category": "Anatomy",
-    "summary": "The gastrocnemius and soleus converge into the thick tendon behind the ankle. It transmits the calf’s pull to the heel when the heel rises. The book separately relates the name to the classical story of Achilles.",
+    "summary": "The gastrocnemius and soleus come together in the strong tendon behind the ankle, which attaches them to the heel. When the calf shortens, the tendon carries that pull to the heel, as when the body rises onto the toes. Robertson then gives the story of Achilles being held by that part of his heel. The myth accounts for the name; the drawing accounts for the movement.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 105,
-        "label": "Digital leaf 105"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 110,
-        "label": "Digital leaf 110"
+        "label": "Calf muscles and the common tendon"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 111,
-        "label": "Digital leaf 111"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 115,
-        "label": "Digital leaf 115"
+        "label": "Achilles name and continuation of the tendon discussion"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The gastrocnemius and soleus converge into the thick tendon behind the ankle. It transmits the calf’s pull to the heel when the heel rises. The book separately relates the name to the classical story of Achilles.",
+      "meaning": "The Achilles tendon links the major calf muscles to the heel bone.",
       "aliases": [
         "tendo Achillis",
         "calf muscles",
@@ -27968,29 +27887,29 @@
   },
   {
     "id": "mr1890-tendon-sheath-bursa",
-    "title": "Tendon sheaths and bursae: two ways to reduce friction",
+    "title": "A Tendon Sheath Runs Along the Cord; a Bursa Cushions a Contact Point",
     "category": "Anatomy",
-    "summary": "A tendon sheath encloses a sliding tendon, while a bursa cushions contact between neighboring surfaces. The book uses that anatomical distinction to explain why inflammation of each structure appears in a different place.",
+    "summary": "Robertson describes a tendon sheath as a lubricated sleeve that allows a tendon to slide easily, as in the hand. A bursa is a separate small sac placed where two surfaces would otherwise rub, as in front of the kneecap. This accounts for a difference in the later illness chapter: fluid or inflammation along a sheath follows the tendon’s path, while swelling of a bursa can be centered over a spot that repeatedly takes pressure.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 111,
-        "label": "Digital leaf 111"
+        "label": "Sliding tendon sheaths and bursae"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 113,
-        "label": "Digital leaf 113"
+        "label": "Inflamed tendon sheaths"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 114,
-        "label": "Digital leaf 114"
+        "label": "Separate bursal swelling"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "A tendon sheath encloses a sliding tendon, while a bursa cushions contact between neighboring surfaces. The book uses that anatomical distinction to explain why inflammation of each structure appears in a different place.",
+      "meaning": "Both structures reduce friction, but only the sheath wraps around a sliding tendon.",
       "aliases": [
         "synovial sheath",
         "synovial sac",
@@ -28000,19 +27919,19 @@
   },
   {
     "id": "mr1890-muscular-wasting",
-    "title": "Muscle wasting versus apparent enlargement",
+    "title": "Why a Bigger-Looking Muscle Can Be Weaker",
     "category": "Conditions",
-    "summary": "The author distinguishes true muscle growth from two changes that can accompany weakness: visible shrinking after disuse or nerve injury, and apparent enlargement when fat or connective tissue takes up more space instead of working muscle.",
+    "summary": "Robertson gives a splinted arm as an example of true loss of muscle: it looks thinner and feels weaker after a period without use. He contrasts that with children whose calves looked enlarged though their strength declined. In his account the apparent growth came from fat and connective tissue occupying space as muscle wasted. The two observations explain why girth alone could not show how much working muscle was present.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 112,
-        "label": "Digital leaf 112"
+        "label": "Atrophy after immobilization and apparent enlargement with weakness"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes true muscle growth from two changes that can accompany weakness: visible shrinking after disuse or nerve injury, and apparent enlargement when fat or connective tissue takes up more space instead of working muscle.",
+      "meaning": "Atrophy is loss of working muscle; enlargement in outline can have a different cause.",
       "aliases": [
         "muscular atrophy",
         "hypertrophy",
@@ -28022,24 +27941,24 @@
   },
   {
     "id": "mr1890-writers-cramp",
-    "title": "Writer’s cramp and pianist’s cramp in 1890",
+    "title": "Why Writer’s Cramp Could Show Up Only When Someone Wrote",
     "category": "Conditions",
-    "summary": "The book describes jerky movement or loss of control that interferes with a practiced task such as writing or playing the piano. It relates these episodes to exertion or fatigue in the language of the period.",
+    "summary": "Robertson describes an experienced writer whose hand moves jerkily or stops when trying to write, and gives a similar example of a pianist. The problem becomes clear during a particular practiced movement, not simply when a person is asked whether the whole hand is weak. The book attributes the episodes to prolonged exertion and fatigue in the language of its day. The enduring observation is their close connection to the task.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 112,
-        "label": "Digital leaf 112"
+        "label": "The manual groups writer’s and pianist’s cramp"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 113,
-        "label": "Digital leaf 113"
+        "label": "Writing-triggered movement and loss of control"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes jerky movement or loss of control that interferes with a practiced task such as writing or playing the piano. It relates these episodes to exertion or fatigue in the language of the period.",
+      "meaning": "Writer’s cramp is a task-related loss of control described during writing.",
       "aliases": [
         "occupational cramp",
         "pianist's cramp"
@@ -28048,29 +27967,29 @@
   },
   {
     "id": "mr1890-whitlow",
-    "title": "Whitlow: a historical term for a spreading fingertip infection",
+    "title": "Why a Whitlow Mattered Beyond the Swollen Fingertip",
     "category": "Conditions",
-    "summary": "The book describes a painful, swollen fingertip and distinguishes a local problem from one extending along a tendon sheath. Its account emphasizes why spread toward a joint or bone mattered.",
+    "summary": "Robertson’s chapter separates a sore near the end of a finger from inflammation that reaches a tendon sheath. A sheath runs farther than the spot where pain first appeared. He describes deeper cases spreading toward the hand or forearm, with joints or bone at risk. The anatomical difference explains why the old name Whitlow did not describe the severity or extent of every case.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 111,
-        "label": "Digital leaf 111"
+        "label": "Where the finger’s tendon sheaths run"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 113,
-        "label": "Digital leaf 113"
+        "label": "Finger inflammation and its possible routes"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 114,
-        "label": "Digital leaf 114"
+        "label": "Spread toward the hand, joints and bone"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes a painful, swollen fingertip and distinguishes a local problem from one extending along a tendon sheath. Its account emphasizes why spread toward a joint or bone mattered.",
+      "meaning": "Whitlow was used for painful infections of a finger, not all of which remained at the fingertip.",
       "aliases": [
         "hand infection",
         "tendon sheath"
@@ -28079,29 +27998,29 @@
   },
   {
     "id": "mr1890-prepatellar-bursitis",
-    "title": "Housemaid’s knee and miner’s elbow: pressure outside the joint",
+    "title": "Housemaid’s Knee: A Swelling in Front of the Joint, Not Inside It",
     "category": "Conditions",
-    "summary": "These names refer to swellings associated with repeated local pressure. In housemaid’s knee, the affected bursa lies over the kneecap; the swelling is not the same as fluid inside the knee joint. The book describes an analogous occupational pressure problem at the elbow.",
+    "summary": "Robertson locates the bursa directly over the patella and explains why repeatedly kneeling can irritate it. He contrasts this separate sac with fluid within the knee joint and describes a similar pressure problem at the elbow among people who lean on it at work. The recurring theme is where the pressure falls. Two swellings close to the same joint can occupy different structures and have different origins.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 66,
-        "label": "Digital leaf 66"
+        "label": "Fluid inside a knee joint"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 111,
-        "label": "Digital leaf 111"
+        "label": "Separate bursae around bony surfaces"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 114,
-        "label": "Digital leaf 114"
+        "label": "Housemaid’s knee and occupational elbow swelling"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "These names refer to swellings associated with repeated local pressure. In housemaid’s knee, the affected bursa lies over the kneecap; the swelling is not the same as fluid inside the knee joint. The book describes an analogous occupational pressure problem at the elbow.",
+      "meaning": "Housemaid’s knee is the older name for swelling of the prepatellar bursa.",
       "aliases": [
         "prepatellar bursitis",
         "olecranon bursitis",
@@ -28111,34 +28030,24 @@
   },
   {
     "id": "mr1890-body-levers",
-    "title": "The body’s three lever classes",
+    "title": "Three Body Levers, Three Places for the Pivot",
     "category": "Anatomy",
-    "summary": "The drawings place the pivot, force and load in different orders. They use head balance or elbow extension, rising on the toes, and bending the elbow as the examples, showing why similar-looking movements can use different lever arrangements.",
+    "summary": "Robertson labels a lever by the order of pivot, effort and load. Balancing the head puts the pivot at its joint with the atlas, between the weight in front and the muscles pulling behind. Rising onto the toes places the body’s weight between the toe support and the heel’s upward pull. Bending the elbow places the biceps’ pull between the elbow and the load in the hand. All use bones as levers, but they arrange the three parts differently.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 103,
-        "label": "Digital leaf 103"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 108,
-        "label": "Digital leaf 108"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 111,
-        "label": "Digital leaf 111"
+        "label": "Biceps flexion"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 116,
-        "label": "Digital leaf 116"
+        "label": "Lever classes and body examples"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The drawings place the pivot, force and load in different orders. They use head balance or elbow extension, rising on the toes, and bending the elbow as the examples, showing why similar-looking movements can use different lever arrangements.",
+      "meaning": "The lever class depends on which of the pivot, load and applied force lies in the middle.",
       "aliases": [
         "biomechanics",
         "mechanical advantage",
@@ -29121,29 +29030,24 @@
   },
   {
     "id": "mr1890-symptom-versus-cause",
-    "title": "Why a cough does not tell you what caused it",
+    "title": "Why ‘Something for a Cough’ Was Not Enough Information",
     "category": "reference",
-    "summary": "McGregor-Robertson uses cough to explain why treating a symptom by routine can miss the process behind it. He distinguishes normal bodily function, what may have changed in a particular illness, and what a medicine was actually observed to do.",
+    "summary": "In the medicine chapter, Robertson imagines a patient expecting a bottle as soon as the word cough is spoken. He objects that the symptom can have different causes and that stopping it is not the same as identifying what set it off. His later example of choosing a medicine for a particular observed change in heart action illustrates what he thinks is missing from the request: a reason tied to the process, not automatic prescribing from a complaint.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 867,
-        "label": "Cough illustration"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 868,
-        "label": "Physiology and circumstances"
+        "label": "The ‘something for a cough’ example"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 870,
-        "label": "Observed effect versus known mechanism"
+        "label": "A medicine chosen for a specific observed action"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "McGregor-Robertson uses cough to explain why treating a symptom by routine can miss the process behind it. He distinguishes normal bodily function, what may have changed in a particular illness, and what a medicine was actually observed to do.",
+      "meaning": "A symptom can be the start of an investigation without determining the remedy.",
       "aliases": [
         "treatment reasoning",
         "empirical treatment"
@@ -29152,24 +29056,24 @@
   },
   {
     "id": "mr1890-iron-haematinics",
-    "title": "Haematinics: what the 1890 manual meant by blood-restoring medicines",
+    "title": "What Physicians Meant by Calling Iron a Blood Tonic",
     "category": "history",
-    "summary": "McGregor-Robertson uses haematinic for a substance meant to address a deficiency thought to affect red corpuscles or blood color. He discusses iron in that role, distinguishes it from direct action on other organs and notes that some patients did not tolerate it well.",
+    "summary": "Robertson’s haematinic category groups substances intended to increase the blood’s coloring matter or improve its red corpuscles. He treats iron in that role rather than crediting it with a direct strengthening action on every organ. In the same pages he discusses the fact that some forms were harder on the digestion. The period label points to the intended effect; it does not tell you the underlying cause of every patient’s pallor or fatigue.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 875,
-        "label": "Meaning of haematinics"
+        "label": "Blood tonics and the role assigned to iron"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 876,
-        "label": "Anaemia and iron"
+        "label": "Red corpuscles and tolerance"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "McGregor-Robertson uses haematinic for a substance meant to address a deficiency thought to affect red corpuscles or blood color. He discusses iron in that role, distinguishes it from direct action on other organs and notes that some patients did not tolerate it well.",
+      "meaning": "Haematinic was a broad category for agents intended to improve the blood.",
       "aliases": [
         "blood tonic",
         "haematinic",
@@ -29179,34 +29083,29 @@
   },
   {
     "id": "mr1890-antipyretic-language",
-    "title": "Antipyretics: lowering fever, not literally cooling the blood",
+    "title": "Why ‘Cooling the Blood’ Was Loose Language for Reducing Fever",
     "category": "history",
-    "summary": "The author groups antipyretics by an observed effect on fever, not by a single ingredient or a literal cooling of blood. Quinine, salicin and antipyrin are examples from the period; their inclusion in one category does not make them equivalent.",
+    "summary": "Robertson calls his own phrase rough. He lists substances such as quinine, salicin and antipyrin by what was observed to happen to fever, while discussing direct heat loss to water as a different mechanism. The useful distinction is between a measured result and how it is produced. Putting substances in one historical class did not make them chemically alike or interchangeable.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 877,
-        "label": "Opening distinction"
+        "label": "Period phrase ‘cool the blood’"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 878,
-        "label": "Antipyretic definition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 879,
-        "label": "Quinine and salicin"
+        "label": "Definition and varied examples of antipyretics"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 880,
-        "label": "Antipyrin"
+        "label": "Antipyrin as a period example"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author groups antipyretics by an observed effect on fever, not by a single ingredient or a literal cooling of blood. Quinine, salicin and antipyrin are examples from the period; their inclusion in one category does not make them equivalent.",
+      "meaning": "Antipyretic means fever-reducing; it describes an effect rather than a single chemical.",
       "aliases": [
         "antifebrile",
         "salicin",
@@ -29216,29 +29115,29 @@
   },
   {
     "id": "mr1890-digitalis-uses",
-    "title": "Digitalis: historical observations on the heartbeat",
+    "title": "What Robertson Looked for When Digitalis Changed a Heartbeat",
     "category": "history",
-    "summary": "Foxglove-derived digitalis appears as an example of a drug that changes the force and frequency of the heartbeat. The manual distinguishes those changes from digestive effects and recognizes that the cardiac action can itself become dangerous.",
+    "summary": "The manual identifies purple foxglove as the source of digitalis and describes its effects on the force and frequency of the heartbeat. It discusses changes in urine and digestive symptoms separately rather than turning all effects into one measure of benefit. The drug chapter also treats a harmful change in the heart’s action as a risk. That is the historical significance of the example: acting on the intended organ did not guarantee that the action was desirable.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 869,
-        "label": "Role in treatment reasoning"
+        "label": "Reasoning from the force and rate of the heartbeat"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 890,
-        "label": "Desired action and digestive effects"
+        "label": "Foxglove and historical observations on heart action"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 891,
-        "label": "Toxicity and comparison"
+        "label": "Other effects and risks"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Foxglove-derived digitalis appears as an example of a drug that changes the force and frequency of the heartbeat. The manual distinguishes those changes from digestive effects and recognizes that the cardiac action can itself become dangerous.",
+      "meaning": "Digitalis is a foxglove-derived drug that changes heart function, not a general herbal tonic.",
       "aliases": [
         "foxglove",
         "digitalis",
@@ -29248,19 +29147,19 @@
   },
   {
     "id": "mr1890-monkshood-toxicity",
-    "title": "Monkshood (aconite) in historical pharmacology",
+    "title": "Why the Book Treated Monkshood as a Dangerous Drug",
     "category": "botanical",
-    "summary": "The manual identifies aconite as monkshood and puts it among drugs that depress heart action. It records that poisoning can weaken the pulse and stop breathing before the heart ceases.",
+    "summary": "Robertson identifies aconite with monkshood and files it beside agents that depress the heart. He describes a failing pulse and loss of breathing in poisoning, distinguishing the signs of toxic exposure from the effect Victorian physicians were trying to achieve. The chapter’s point is not that the attractive flowering plant was a safe home remedy, but that a small margin lay between the hoped-for action and serious harm.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 892,
-        "label": "Monkshood and cardiac risk"
+        "label": "Identity of aconite and the description of poisoning"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The manual identifies aconite as monkshood and puts it among drugs that depress heart action. It records that poisoning can weaken the pulse and stop breathing before the heart ceases.",
+      "meaning": "Aconite is the poisonous plant also called monkshood.",
       "aliases": [
         "aconite",
         "monkshood"
@@ -29270,28 +29169,18 @@
   {
     "id": "mcg-wound-union",
     "category": "reference",
-    "title": "Wound healing: direct union versus filling a gap",
-    "summary": "The book calls healing by first intention the direct joining of adjacent wound surfaces. In healing by second intention, new tissue gradually fills a gap. It uses a clean cut and a more destructive injury to explain why the amount of tissue lost changes how healing proceeds.",
+    "title": "Why a Clean Cut and a Wound Missing Tissue Heal Differently",
+    "summary": "Robertson calls close wound surfaces that unite directly healing by first intention. He contrasts that with a gap after tissue has been lost, where new tissue has to grow up and fill the space before the surface can close. He uses bruised tissue to show why two apparently nearby edges do not always behave like a cleanly cut pair. What determines the kind of union is the condition and distance of the living surfaces, not just the length of the mark.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 1034,
-        "label": "Open the 1890 digitized edition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 1035,
-        "label": "Open the 1890 digitized edition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 1036,
-        "label": "Open the 1890 digitized edition"
+        "label": "First intention, bruised edges and filling a gap with new tissue"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book calls healing by first intention the direct joining of adjacent wound surfaces. In healing by second intention, new tissue gradually fills a gap. It uses a clean cut and a more destructive injury to explain why the amount of tissue lost changes how healing proceeds.",
+      "meaning": "First and second intention describe two patterns of wound closure.",
       "aliases": [
         "first intention",
         "second intention",
@@ -29302,23 +29191,23 @@
   {
     "id": "mcg-burn-contracture",
     "category": "conditions",
-    "title": "Burn scars: when a healed wound still limits movement",
-    "summary": "McGregor-Robertson explains that as a burn scar contracts it can pull surrounding tissue tight and restrict movement even though the wound has closed. Later pages document skin transplantation as a period surgical response to that problem.",
+    "title": "How a Healed Burn Could Still Pull a Joint or Neck Out of Position",
+    "summary": "The manual distinguishes closing the wound from the later behavior of the scar. Robertson gives the example of an extensive scar on the neck pulling the head down toward one side as it contracts. Later he reports work by Wolfe and Esmarch transplanting skin in selected cases. The historical operations show what surgeons were trying to correct: a change that persisted after the open burn had healed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1068,
-        "label": "Open the 1890 digitized edition"
+        "label": "Tension and deformity caused by contracting scars"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1071,
-        "label": "Open the 1890 digitized edition"
+        "label": "Skin transplantation in the period"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson explains that as a burn scar contracts it can pull surrounding tissue tight and restrict movement even though the wound has closed. Later pages document skin transplantation as a period surgical response to that problem.",
+      "meaning": "Contracture is lasting tightening of tissue that limits normal movement.",
       "aliases": [
         "contracture",
         "cicatrix"
@@ -29328,28 +29217,28 @@
   {
     "id": "mcg-history-resuscitation",
     "category": "reference",
-    "title": "Resuscitation before CPR: the Sylvester and Howard methods",
-    "summary": "The book records two once-taught approaches to moving air by hand. The illustrations document the history of resuscitation teaching; they depict the Sylvester and Howard methods, not present-day CPR.",
+    "title": "What Two Victorian Resuscitation Plates Were Trying to Demonstrate",
+    "summary": "The Sylvester and Howard plates show two competing nineteenth-century methods for attempting to move air in someone who was not breathing. Robertson compares them by the motion they produced and how exhausting the method was for an attendant, not by a modern measure of survival. Their historical value is that they preserve what ambulance students were shown before present-day CPR was developed. They are not step-by-step directions for a current emergency.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1082,
-        "label": "Open the 1890 digitized edition"
+        "label": "The manual names the two methods"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1083,
-        "label": "Open the 1890 digitized edition"
+        "label": "The two historical approaches and the comparison"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1085,
-        "label": "Open the 1890 digitized edition"
+        "label": "Plate XVII: Sylvester’s method"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book records two once-taught approaches to moving air by hand. The illustrations document the history of resuscitation teaching; they depict the Sylvester and Howard methods, not present-day CPR.",
+      "meaning": "These drawings record the history of artificial respiration, not how to perform modern CPR.",
       "aliases": [
         "Howard method",
         "Sylvester method"
