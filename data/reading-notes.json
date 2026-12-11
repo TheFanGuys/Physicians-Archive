@@ -20623,8 +20623,8 @@
   {
     "id": "child-bed-cause-dispute-thomson",
     "category": "conditions",
-    "title": "Why Thomson and Denman disputed explanations for childbed fever",
-    "summary": "Thomson distinguishes serious fever after childbirth from ordinary milk fever. His account sets side by side explanations involving inflammation and theories about interrupted milk or postpartum discharge; Denman also disputes routine heavy bleeding as a historical treatment.",
+    "title": "Childbed fever: what Thomson and Denman disagreed about",
+    "summary": "Thomson describes chills after delivery followed by abdominal pain and tenderness so severe that even a light touch could hurt. He reports rival explanations involving the womb or peritoneum, interrupted milk production or interrupted postpartum discharge. Denman’s experience also led him to challenge heavy bloodletting, which he thought harmed many more patients than it helped.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20644,7 +20644,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes serious fever after childbirth from ordinary milk fever. His account sets side by side explanations involving inflammation and theories about interrupted milk or postpartum discharge; Denman also disputes routine heavy bleeding as a historical treatment.",
+      "meaning": "Puerperal means related to the period after childbirth; the chapter records uncertainty rather than a settled causal theory.",
       "aliases": [
         "child-bed fever",
         "puerperal fever",
@@ -20668,8 +20668,8 @@
   {
     "id": "erysipelas-thomson",
     "category": "conditions",
-    "title": "St. Anthony’s fire: site, recurrence, and color changes",
-    "summary": "Thomson describes painful swelling with color changes, most often on the face or legs, and notes that it could recur. His account of why it occurred relied on period ideas about bodily fluids and interrupted discharges.",
+    "title": "St. Anthony’s fire: recurrent facial or leg inflammation",
+    "summary": "Under erysipelas, Thomson names the face and legs as the usual sites and describes sudden facial swelling, shining redness and small blisters containing clear fluid. He notes that episodes could recur and treats a shift to a livid or black color as ominous. His explanation through acrid fluids and stopped discharges reflects the period.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20689,7 +20689,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson describes painful swelling with color changes, most often on the face or legs, and notes that it could recur. His account of why it occurred relied on period ideas about bodily fluids and interrupted discharges.",
+      "meaning": "In this specific chapter ‘St. Anthony’s fire’ is a synonym for erysipelas, not for the separate historical uses of the name.",
       "aliases": [
         "erysipelas",
         "St Anthony’s fire",
@@ -20712,8 +20712,8 @@
   {
     "id": "quinsy-thomson",
     "category": "conditions",
-    "title": "Ordinary quinsy and danger from throat obstruction",
-    "summary": "Thomson distinguishes inflamed tonsils and painful swallowing from swelling that can affect the airway. He also describes some swallowing difficulties he did not attribute to inflammation. His term ‘quinsy’ was broader than a precise diagnosis today.",
+    "title": "Quinsy when swelling interfered with swallowing or breathing",
+    "summary": "Thomson distinguishes inflammatory quinsy from a malignant variety in the next section. His inflammation chapter separates ordinary difficulty swallowing from the danger of swelling obstructing food and drink or threatening breathing.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20728,7 +20728,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes inflamed tonsils and painful swallowing from swelling that can affect the airway. He also describes some swallowing difficulties he did not attribute to inflammation. His term ‘quinsy’ was broader than a precise diagnosis today.",
+      "meaning": "Deglutition is swallowing. A nineteenth-century quinsy chapter can encompass more than the modern term for a peritonsillar abscess.",
       "aliases": [
         "quinsy",
         "tonsillitis",
@@ -20751,8 +20751,8 @@
   {
     "id": "malignant-sore-throat-thomson",
     "category": "conditions",
-    "title": "Malignant ulcerous sore throat and contagiousness",
-    "summary": "Thomson distinguishes the illness from ordinary quinsy by dark swelling, ulceration or tissue slough, marked weakness and changes in alertness. He considered it contagious but discussed its origin in the period language of putrid fever.",
+    "title": "Ulcerous sore throat: why Thomson called it malignant",
+    "summary": "Thomson describes shivering, heat and weakness with a quick but weak pulse; a patient might faint when set upright. He compares white sloughs with more ominous ash-colored, dark or livid ulcers. He calls the illness contagious and proposes transmission by a patient’s breath, alongside speculative origins in spoiled provisions or foul air.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20767,7 +20767,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes the illness from ordinary quinsy by dark swelling, ulceration or tissue slough, marked weakness and changes in alertness. He considered it contagious but discussed its origin in the period language of putrid fever.",
+      "meaning": "In this chapter ‘malignant’ means unusually severe or dangerous, not cancerous.",
       "aliases": [
         "angina maligna",
         "cynanche maligna",
@@ -20789,9 +20789,9 @@
   },
   {
     "id": "thomson-apoplexy-model",
-    "title": "Sanguineous and serous apoplexy",
+    "title": "Why Thomson divided apoplexy into ‘sanguineous’ and ‘serous’",
     "category": "conditions",
-    "summary": "Thomson used ‘apoplexy’ for sudden loss of awareness and voluntary motion. He proposed separate forms caused by pressure from blood or watery fluid, and considered narcotic stupor separately. These were historical classifications, not a way to identify a specific kind of stroke.",
+    "summary": "Thomson defines apoplexy as a sudden loss of awareness and voluntary motion without convulsions. He suggests pressure from a collection of blood for the sanguineous form and watery fluid in the brain’s chambers for the serous form. The following page distinguishes apparent stupor from narcotics.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20811,7 +20811,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson used ‘apoplexy’ for sudden loss of awareness and voluntary motion. He proposed separate forms caused by pressure from blood or watery fluid, and considered narcotic stupor separately. These were historical classifications, not a way to identify a specific kind of stroke.",
+      "meaning": "These two terms encode theories about the source of pressure; they are not names for the modern categories of stroke.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20829,9 +20829,9 @@
   },
   {
     "id": "thomson-epilepsy-description",
-    "title": "Falling sickness and the features of an attack",
+    "title": "What ‘falling sickness’ could look like during an attack",
     "category": "conditions",
-    "summary": "Thomson describes an attack that may begin with warning sensations and progress to loss of awareness, stiffening or jerking, then fatigue, sleep or no recall. His account lists possible injuries and other period explanations, without establishing one cause.",
+    "summary": "Thomson describes sudden collapse, sometimes with violent movements and sometimes with limbs stiff and still. He also records possible tongue-biting and loss of bladder or bowel control. He considers prior blows or wounds to the head among possible causes and does not identify a universally effective remedy.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20851,7 +20851,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson describes an attack that may begin with warning sensations and progress to loss of awareness, stiffening or jerking, then fatigue, sleep or no recall. His account lists possible injuries and other period explanations, without establishing one cause.",
+      "meaning": "‘Falling sickness’ is a historical name for epilepsy; the individual signs he records can occur in other conditions too.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20869,9 +20869,9 @@
   },
   {
     "id": "thomson-palsy-distinction",
-    "title": "Different losses of motion and sensation in palsy",
+    "title": "Palsy did not always affect movement and feeling together",
     "category": "conditions",
-    "summary": "Thomson notes that a person could lose movement without losing sensation, or lose sensation without the same degree of motor impairment. His account also distinguishes localized palsy, one-sided paralysis and lower-body paralysis.",
+    "summary": "Thomson says a limb could lose movement with little loss of feeling, or lose feeling while motion remained. He also reports crossed patterns between the two sides. The chapter distinguishes local palsy from hemiplegia and paraplegia.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20891,7 +20891,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson notes that a person could lose movement without losing sensation, or lose sensation without the same degree of motor impairment. His account also distinguishes localized palsy, one-sided paralysis and lower-body paralysis.",
+      "meaning": "Hemiplegia affects one side of the body; paraplegia involves the lower part of the body.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20909,9 +20909,9 @@
   },
   {
     "id": "thomson-painters-colic-cider",
-    "title": "Painters’ colic and possible lead exposure from Devonshire cider vats",
+    "title": "Painters’ colic and the lead blamed in Devonshire cider",
     "category": "conditions",
-    "summary": "Thomson discusses severe abdominal pain and constipation followed in some cases by weakness or paralysis. His examples include lead workers and cider drinkers in Devonshire; the proposed shared exposure was lead used in cider vats.",
+    "summary": "Thomson places painful colic in lead workers beside similar cases in Devonshire cider drinkers. He specifically identifies lead used to fasten nails in the vats as a proposed source of contamination. The symptoms begin with pressure high in the stomach or griping pain, with constipation and sometimes later limb weakness.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20931,7 +20931,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson discusses severe abdominal pain and constipation followed in some cases by weakness or paralysis. His examples include lead workers and cider drinkers in Devonshire; the proposed shared exposure was lead used in cider vats.",
+      "meaning": "This is one of the chapter’s examples of identifying a shared material exposure across different occupations or habits.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20949,9 +20949,9 @@
   },
   {
     "id": "thomson-asthma-dry-moist",
-    "title": "Nighttime wheeze and dry or moist asthma",
+    "title": "Asthma that returned after nightfall",
     "category": "conditions",
-    "summary": "Thomson describes attacks of chest tightness, wheezing and difficult breathing that often came at night. He distinguished attacks with little mucus from those with more expectoration and listed possible triggers separately from his circulatory theory.",
+    "summary": "Thomson describes difficult breathing with choking tightness and wheeze at night, sometimes returning many nights in succession. He considers heat an apparent trigger for some people and cold for others. He distinguishes dry attacks from those with more mucus, separately advancing a period theory about circulation through the lungs.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20971,7 +20971,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson describes attacks of chest tightness, wheezing and difficult breathing that often came at night. He distinguished attacks with little mucus from those with more expectoration and listed possible triggers separately from his circulatory theory.",
+      "meaning": "Dry and moist describe the amount of material brought up, not two proven mechanisms.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20989,9 +20989,9 @@
   },
   {
     "id": "thomson-jaundice-clay-stools",
-    "title": "Jaundice, yellow eyes, and clay-colored stools",
+    "title": "Why Thomson described both pale stools and stained urine in jaundice",
     "category": "conditions",
-    "summary": "Thomson notes yellow eyes and skin, itching, pale stools and urine that stained linen. He considered an obstruction in the bile passage, including a stone, as well as compression from nearby tissue or a mass.",
+    "summary": "The chapter records itching, yellowing of the whites of the eyes and then the skin, whitish or clay-colored stool and staining by strongly yellow urine. Thomson considers a blocked path into the intestines and distinguishes a possible stone or external pressure from longer-standing liver trouble.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21011,7 +21011,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson notes yellow eyes and skin, itching, pale stools and urine that stained linen. He considered an obstruction in the bile passage, including a stone, as well as compression from nearby tissue or a mass.",
+      "meaning": "The color descriptions are part of the account. Its proposed obstruction was a mechanism, not something the signs alone could confirm.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -21029,9 +21029,9 @@
   },
   {
     "id": "thomson-dropsy-classification",
-    "title": "Dropsy: how Thomson recognized fluid swelling",
+    "title": "Dropsy had different names depending on where fluid collected",
     "category": "conditions",
-    "summary": "Thomson separates ankle swelling that holds a finger mark from abdominal swelling due to fluid, which he contrasts with gas. In the adjoining account, Milman questions restricting liquids and cites cases in which that rule did not perform as expected.",
+    "summary": "Thomson calls fluid under the skin anasarca and fluid in the belly ascites. He notices ankle swelling that retains the mark of a finger and distinguishes abdominal fluid from gaseous distension. On the next page he credits Milman with disputing the routine practice of withholding drink.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21051,7 +21051,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson separates ankle swelling that holds a finger mark from abdominal swelling due to fluid, which he contrasts with gas. In the adjoining account, Milman questions restricting liquids and cites cases in which that rule did not perform as expected.",
+      "meaning": "Dropsy was an umbrella term for fluid accumulation, not a single disease or cause.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -21069,9 +21069,9 @@
   },
   {
     "id": "thomson-sea-scurvy",
-    "title": "How Thomson distinguished sea-scurvy from other complaints",
+    "title": "Sea-scurvy was more than an old name for a rash",
     "category": "conditions",
-    "summary": "Thomson distinguishes sea-scurvy from miscellaneous conditions given the same name. He describes weakness, bleeding gums and bruise-like marks after long voyages without fresh provisions and discusses citrus and greens in the diet of sailors.",
+    "summary": "Thomson says people used ‘scurvy’ indiscriminately for skin eruptions, then distinguishes sea-scurvy by loss of strength, bleeding gums and bruise-like spots on the skin. He notes its severity on long voyages without fresh provisions and discusses citrus and greens in the sailors’ diet.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21091,7 +21091,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes sea-scurvy from miscellaneous conditions given the same name. He describes weakness, bleeding gums and bruise-like marks after long voyages without fresh provisions and discusses citrus and greens in the diet of sailors.",
+      "meaning": "The historical observation links a recognizable pattern to provisioning; the book predates the identification of vitamin C.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -21110,8 +21110,8 @@
   {
     "id": "gout-deposits-thomson-1802",
     "category": "conditions",
-    "title": "Chalky deposits in gout",
-    "summary": "Thomson describes an attack beginning with sudden pain at night, commonly in the great toe. He follows the return of pain after temporary easing and records chalk-like deposits under the skin. He separates family susceptibility from the habits he thought could contribute.",
+    "title": "Gout attacks, recurrent night pain and chalk-like deposits",
+    "summary": "Thomson describes severe pain beginning at night, commonly in the great toe. Pain could ease and then return on successive evenings; in his account attacks might eventually become more frequent and involve different joints. He records chalk-like deposits under the skin in longstanding cases.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21126,7 +21126,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson describes an attack beginning with sudden pain at night, commonly in the great toe. He follows the return of pain after temporary easing and records chalk-like deposits under the skin. He separates family susceptibility from the habits he thought could contribute.",
+      "meaning": "The chalk-like material is an observed feature; the chapter’s ideas about inheritance and habits are proposed contributing factors.",
       "aliases": [
         "Gout",
         "chalk-stones"
@@ -21146,8 +21146,8 @@
   {
     "id": "retrocedent-gout-thomson-1802",
     "category": "conditions",
-    "title": "Retrocedent gout: a theory that gout moved to the organs",
-    "summary": "Thomson used ‘retrocedent gout’ when joint pain eased and serious symptoms appeared in the stomach, lungs or head. He interpreted this as gout moving to an internal organ. The sequence and the proposed movement are not the same thing.",
+    "title": "‘Retrocedent gout’ meant gout thought to retreat from a joint",
+    "summary": "Thomson describes joint symptoms subsiding before new trouble in the stomach, chest or head. His classification treated the sequence as gout moving inward; he separates this from ‘atonic’ and other patterns named in the chapter.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21167,7 +21167,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson used ‘retrocedent gout’ when joint pain eased and serious symptoms appeared in the stomach, lungs or head. He interpreted this as gout moving to an internal organ. The sequence and the proposed movement are not the same thing.",
+      "meaning": "Symptoms changing location is an observation. Literal movement of gout to an organ was the book’s explanation, not a demonstrated mechanism.",
       "aliases": [
         "Atonic gout",
         "misplaced gout"
@@ -21187,8 +21187,8 @@
   {
     "id": "acute-rheumatism-thomson-1802",
     "category": "conditions",
-    "title": "Acute and chronic rheumatism",
-    "summary": "Thomson’s acute form involved fever and swollen, painful joints that could shift from one site to another. He describes chronic rheumatism as more localized and generally less feverish. Cold, damp and interrupted sweating were his proposed triggers.",
+    "title": "Acute rheumatism could move from one swollen joint to another",
+    "summary": "Thomson’s acute pattern includes fever and red, swollen, painful joints, with pain sometimes moving to a different site. His chronic pattern was more localized and generally less feverish. The book attributes some episodes to wet clothing or cold through its theory of obstructed perspiration.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21208,7 +21208,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson’s acute form involved fever and swollen, painful joints that could shift from one site to another. He describes chronic rheumatism as more localized and generally less feverish. Cold, damp and interrupted sweating were his proposed triggers.",
+      "meaning": "‘Rheumatism’ was a broad symptom label in this text, not a specific modern diagnosis.",
       "aliases": [
         "Rheumatic fever",
         "chronic rheumatism"
@@ -21228,8 +21228,8 @@
   {
     "id": "cholera-morbus-thomson-1802",
     "category": "conditions",
-    "title": "Cholera morbus in 1802",
-    "summary": "‘Cholera morbus’ is Thomson’s broad label for sudden vomiting and purging. He divides attacks into spontaneous and accidental varieties and sometimes blames irritating food or bile. The term does not identify an organism or refer only to epidemic cholera.",
+    "title": "Cholera morbus in 1802 did not mean epidemic cholera alone",
+    "summary": "Thomson groups sudden vomiting and severe bowel discharges under cholera morbus. He calls attacks arising without an obvious external trigger spontaneous and distinguishes episodes he ascribed to provoking substances or food. Irritating bile was another explanation he proposed.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21244,7 +21244,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "‘Cholera morbus’ is Thomson’s broad label for sudden vomiting and purging. He divides attacks into spontaneous and accidental varieties and sometimes blames irritating food or bile. The term does not identify an organism or refer only to epidemic cholera.",
+      "meaning": "The older label describes a presentation and does not establish the infection or organism responsible.",
       "aliases": [
         "Spontaneous cholera",
         "accidental cholera"
@@ -21264,8 +21264,8 @@
   {
     "id": "bad-water-diarrhoea-thomson-1802",
     "category": "conditions",
-    "title": "Bad water and spreading diarrhoea",
-    "summary": "Thomson distinguishes diarrhea from ordinary bowel habits by frequency and consistency and compares several kinds of stools. He mentions bad water when many people become ill with looseness; this was one of several explanations available to him.",
+    "title": "When Thomson suspected a shared water source in diarrhoea",
+    "summary": "Thomson defines looseness relative to a person’s ordinary habits: stools are more frequent and thinner. He discusses differences in appearance, then names bad water as a possibility when many people in one place become ill.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21280,7 +21280,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson distinguishes diarrhea from ordinary bowel habits by frequency and consistency and compares several kinds of stools. He mentions bad water when many people become ill with looseness; this was one of several explanations available to him.",
+      "meaning": "The observation concerns a shared exposure, even though the author also proposed causes now considered obsolete.",
       "aliases": [
         "Looseness",
         "epidemic diarrhoea"
@@ -21300,8 +21300,8 @@
   {
     "id": "dysentery-black-flux-thomson-1802",
     "category": "conditions",
-    "title": "Dysentery on ships and in camps",
-    "summary": "Thomson distinguishes dysentery from simple looseness by pain, repeated straining and often blood in the stools. He records it in camps and aboard ships and discusses it alongside other bowel complaints and ration conditions.",
+    "title": "Dysentery on ships and in camps: more than ordinary looseness",
+    "summary": "Thomson describes gripping pain and repeated straining, often with bloody stools. He notes that dysentery could spread on ships or in camps. A separate passage on provisions mentions bloody flux alongside ration practices, recording the circumstances in which the complaints appeared.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21321,7 +21321,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson distinguishes dysentery from simple looseness by pain, repeated straining and often blood in the stools. He records it in camps and aboard ships and discusses it alongside other bowel complaints and ration conditions.",
+      "meaning": "‘Bloody flux’ is a historical description of bloody bowel discharge; it does not identify a particular infectious cause.",
       "aliases": [
         "Bloody flux",
         "tenesmus"
@@ -21341,8 +21341,8 @@
   {
     "id": "cullen-piles-thomson-1802",
     "category": "conditions",
-    "title": "Cullen’s objection to provoking piles bleeding",
-    "summary": "Thomson distinguishes internal and external piles, with or without bleeding. He cites William Cullen’s objection to deliberately encouraging bleeding on the assumption that it benefited the patient. The two physicians did not agree on how to interpret all recurring cases.",
+    "title": "Cullen disputed the belief that bleeding piles improved health",
+    "summary": "Thomson sorts piles by whether the swelling lay within or outside the anus and whether it bled. His word ‘blind’ means painful swelling without bleeding. William Cullen rejects encouraging the bleeding merely because others believed a recurring discharge protected health.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21362,7 +21362,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson distinguishes internal and external piles, with or without bleeding. He cites William Cullen’s objection to deliberately encouraging bleeding on the assumption that it benefited the patient. The two physicians did not agree on how to interpret all recurring cases.",
+      "meaning": "The disagreement turns on whether a recurring symptom was itself helpful, not on how to produce bleeding.",
       "aliases": [
         "Hemorrhoids",
         "William Cullen"
@@ -21382,8 +21382,8 @@
   {
     "id": "sweet-urine-diabetes-thomson-1802",
     "category": "conditions",
-    "title": "Diabetes: thirst, wasting and sweet urine",
-    "summary": "Thomson groups unusually large amounts of pale, sweet urine with intense thirst and weight loss. He discusses whether the problem began in the stomach, kidneys or blood and does not settle it. He treats involuntary dribbling as a different complaint.",
+    "title": "Diabetes: why Thomson distinguished high urine output from dribbling",
+    "summary": "Thomson describes unusually abundant clear, sweet urine with constant thirst and eventual weakness and wasting. He discusses the kidneys, the stomach and the state of the blood as competing explanations. The next page puts involuntary leakage under its own heading instead of counting it as diabetes.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -21398,7 +21398,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson groups unusually large amounts of pale, sweet urine with intense thirst and weight loss. He discusses whether the problem began in the stomach, kidneys or blood and does not settle it. He treats involuntary dribbling as a different complaint.",
+      "meaning": "The recorded sweetness and quantity are historical observations; they are not instructions for testing urine.",
       "aliases": [
         "Diabetes mellitus",
         "excessive urination"
