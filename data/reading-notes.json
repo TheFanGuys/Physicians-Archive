@@ -11664,23 +11664,23 @@
   {
     "id": "quinsy",
     "category": "conditions",
-    "title": "Quinsy",
-    "summary": "Gunn describes painful swallowing, redness and swelling in one or both tonsils, dryness, fever and hoarseness. He writes that the swelling can become severe enough to obstruct breathing and distinguishes quinsy from what he calls putrid sore throat.",
+    "title": "Quinsy: pain on swallowing and a narrowing airway",
+    "summary": "Gunn describes swelling and redness of one or both tonsils alongside dryness, hoarseness and fever. As the throat swelled, he says even swallowing could become almost impossible; the severe cases were not simply more painful but could threaten breathing. He gives the next entry to ‘putrid sore throat,’ making clear that the manual did not use quinsy as a name for every severe throat complaint.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 260,
-        "label": "Quinsy: tonsil swelling, painful swallowing and breathing difficulty"
+        "label": "Painful swallowing, tonsil swelling and threatened breathing"
       },
       {
         "book": "gunn-1867",
         "page": 261,
-        "label": "Risk of airway obstruction and comparison with putrid sore throat"
+        "label": "The transition to Gunn’s separate ‘putrid sore throat’ entry"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Gunn describes painful swallowing, redness and swelling in one or both tonsils, dryness, fever and hoarseness. He writes that the swelling can become severe enough to obstruct breathing and distinguishes quinsy from what he calls putrid sore throat.",
+      "meaning": "Quinsy was Gunn’s name for an inflammatory sore throat centered in the tonsils. His historical category should not be used to diagnose every swollen throat.",
       "aliases": [
         "tonsil swelling",
         "inflammatory sore throat"
@@ -11700,23 +11700,23 @@
   {
     "id": "chickenpox",
     "category": "conditions",
-    "title": "Chickenpox",
-    "summary": "Gunn gives chickenpox, or varicella, a separate entry among eruptive illnesses. His discussion starts on the next leaf after the earlier rash account; his approach emphasizes ordinary nursing rather than the measures described for the more severe eruptions.",
+    "title": "Chickenpox: why fresh spots could appear beside scabs",
+    "summary": "Gunn describes small blisters opening, releasing a little thick fluid and drying into puckered scabs. New spots could continue to arrive in crops for several days, so an early blister and a later scab could be present at the same time. The book places varicella just after ‘varioloid,’ which it calls a form of smallpox modified by vaccination; their proximity in the book did not make them the same disease.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 459,
-        "label": "Preceding eruptive illness"
+        "label": "Varicella after the smallpox section; blister to scab"
       },
       {
         "book": "gunn-1867",
         "page": 460,
-        "label": "Chickenpox entry begins"
+        "label": "Successive crops and the account of contagion"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Gunn gives chickenpox, or varicella, a separate entry among eruptive illnesses. His discussion starts on the next leaf after the earlier rash account; his approach emphasizes ordinary nursing rather than the measures described for the more severe eruptions.",
+      "meaning": "Varicella is the name the chapter uses for chickenpox. The staggered arrival of new spots is the distinctive observation in these leaves.",
       "aliases": [
         "chicken-pox",
         "varicella",
@@ -47485,398 +47485,398 @@
   },
   {
     "id": "gunn1867-hundredth-edition",
-    "title": "What the title page says about Gunn’s hundredth edition",
+    "title": "Why this Gunn edition is dated 1867, not 1857",
     "category": "History",
-    "summary": "The 1867 title page calls this the revised and enlarged hundredth edition and advertises new illustrations and additional subjects. A separate copyright leaf records 1857, and a later donor note tells how this copy passed through a family.",
+    "summary": "The Cincinnati and New York title page calls the book a revised, enlarged, newly illustrated hundredth edition and dates it 1867. The separate copyright leaf lists successive earlier registrations, starting in 1857. A later donor note gives a different sort of evidence entirely: it traces the volume through the Michael Bennett family in Iowa and explains that it was donated in memory of Annie Blake Barnes. Copyright, publication and copy history are three different dates or records.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 5,
-        "label": "The Revised and Enlarged Hundredth Edition"
+        "label": "The donor’s note and family provenance"
       },
       {
         "book": "gunn-1867",
         "page": 7,
-        "label": "The Revised and Enlarged Hundredth Edition"
+        "label": "Hundredth-edition title page"
       },
       {
         "book": "gunn-1867",
         "page": 8,
-        "label": "The Revised and Enlarged Hundredth Edition"
+        "label": "Successive copyright registrations"
       },
       {
         "book": "gunn-1867",
         "page": 9,
-        "label": "The Revised and Enlarged Hundredth Edition"
+        "label": "The stated purpose of the revised household guide"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The 1867 title page calls this the revised and enlarged hundredth edition and advertises new illustrations and additional subjects. A separate copyright leaf records 1857, and a later donor note tells how this copy passed through a family.",
+      "meaning": "Use the 1867 title page to identify this edition; neither the first copyright date nor the later donor note dates its printing.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-plain-language-and-quackery",
-    "title": "Why Gunn wrote for households in plain language",
+    "title": "Plain language as Gunn’s answer to patent-medicine promises",
     "category": "History",
-    "summary": "Gunn argues that families need medical information they can read and use to ask better questions. His opening remarks criticize both opaque medical writing and sweeping promises made by sellers of patent remedies.",
+    "summary": "Gunn wanted an inexpensive book for families who did not know medical terminology. In the preface he says informed physicians can be valuable, but objects to giving them exclusive control over how people think about health. The opening remarks also identify a reason sellers could win confidence: a sick person hopes for relief and may believe someone merely because they promise it. Gunn argues for a middle ground between inaccessible language and persuasive promises unsupported by what a remedy did.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 7,
-        "label": "Plain Language and Household Access"
+        "label": "Title page and familiar language"
       },
       {
         "book": "gunn-1867",
         "page": 9,
-        "label": "Plain Language and Household Access"
+        "label": "A cheap guide written for families"
       },
       {
         "book": "gunn-1867",
         "page": 10,
-        "label": "Plain Language and Household Access"
+        "label": "Respect for physicians without exclusive control"
       },
       {
         "book": "gunn-1867",
         "page": 23,
-        "label": "Plain Language and Household Access"
+        "label": "Hope, confidence and patent medicines"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn argues that families need medical information they can read and use to ask better questions. His opening remarks criticize both opaque medical writing and sweeping promises made by sellers of patent remedies.",
+      "meaning": "His objection was not simply to professional medicine. He wanted household readers to know enough to evaluate advice and recognize when someone was selling them hope.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-expectation-and-sham-tractors",
-    "title": "What happened when patients tried wooden ‘tractors’",
+    "title": "Why wooden lookalikes mattered in the tractor trials",
     "category": "History",
-    "summary": "Gunn recounts reports in which wooden lookalikes produced apparent responses similar to those attributed to the advertised therapeutic devices. The comparison raised a question about what expectation, rather than the device, might explain.",
+    "summary": "The substitute ‘tractors’ were painted wooden pieces made to look like the advertised metal ones. Gunn says patients reported relief and that one walked better and showed his improvement to others. He also describes a separate example in which people who thought they were inhaling nitrous oxide reported symptoms after inhaling ordinary air. These anecdotes do not prove what produced every response, but the wooden comparison directly challenges the claim that the metal itself was required.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 22,
-        "label": "Expectation, Credulity and Wooden Sham Tractors"
+        "label": "Opening discussion of confidence and expectation"
       },
       {
         "book": "gunn-1867",
         "page": 23,
-        "label": "Expectation, Credulity and Wooden Sham Tractors"
+        "label": "Ordinary air presented as nitrous oxide"
       },
       {
         "book": "gunn-1867",
         "page": 24,
-        "label": "Expectation, Credulity and Wooden Sham Tractors"
+        "label": "Introduction to the tractor comparison"
       },
       {
         "book": "gunn-1867",
         "page": 25,
-        "label": "Expectation, Credulity and Wooden Sham Tractors"
+        "label": "Painted wooden devices and reported relief"
       },
       {
         "book": "gunn-1867",
         "page": 27,
-        "label": "Expectation, Credulity and Wooden Sham Tractors"
+        "label": "Another example of expectations accompanying a response"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn recounts reports in which wooden lookalikes produced apparent responses similar to those attributed to the advertised therapeutic devices. The comparison raised a question about what expectation, rather than the device, might explain.",
+      "meaning": "The sham mattered because it changed the material while preserving the appearance and much of the expectation attached to it.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-rest-diet-and-exercise",
-    "title": "Gunn’s argument against piling on medicines",
+    "title": "Why Gunn objected to piling one prescription onto another",
     "category": "History",
-    "summary": "Gunn asks readers to consider rest, diet, exercise, and other daily habits before repeatedly adding or changing medicines. He argues that accumulated prescriptions can themselves make it harder to tell what is helping.",
+    "summary": "Gunn says a physician invited for a second opinion might arrive with new medicines because the family interpreted a pause as lack of effort. As the case worsened, further prescriptions could make it harder to distinguish illness from effects of the drugs. He contrasts that cycle with nursing, sleep, food and rest from business, and admits that his younger self had put too much faith in powerful remedies. The useful question is what each change adds and how anyone would know it helped.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 19,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Remarks introducing mental strain"
       },
       {
         "book": "gunn-1867",
         "page": 20,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Rest from the cares of work"
       },
       {
         "book": "gunn-1867",
         "page": 29,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Limits of medicines in individual cases"
       },
       {
         "book": "gunn-1867",
         "page": 30,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Food, sleep, exercise and nursing"
       },
       {
         "book": "gunn-1867",
         "page": 31,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "New prescriptions after each consultation"
       },
       {
         "book": "gunn-1867",
         "page": 34,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Temperate diet and ordinary habits"
       },
       {
         "book": "gunn-1867",
         "page": 35,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Dumoulin’s ‘three physicians’"
       },
       {
         "book": "gunn-1867",
         "page": 36,
-        "label": "Rest, Diet and Exercise Alongside Medicines"
+        "label": "Gunn remembers his early confidence in dosing"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn asks readers to consider rest, diet, exercise, and other daily habits before repeatedly adding or changing medicines. He argues that accumulated prescriptions can themselves make it harder to tell what is helping.",
+      "meaning": "This chapter distinguishes support for someone who is ill from the idea that the sheer number of medicines measures the quality of care.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-cheerfulness-and-despair",
-    "title": "Temporary disappointment and persistent despair",
+    "title": "A burst of music and a grief that did not lift",
     "category": "History",
-    "summary": "Gunn contrasts passing disappointment with distress that persists. In his anecdotes he describes a change of attention bringing relief in some situations, drawing on moral and devotional ideas of his time.",
+    "summary": "Gunn describes a sudden lifting of gloom at a familiar voice, a burst of music or a gleam of light, then draws a line between such moments and despair from which the mind cannot readily recover. His counterexample is a woman whose husband died and whose illness, poverty and lack of work accumulated while she was trying to care for her children. That story makes the limitation concrete: a passing shift of attention and sustained adversity were not the same thing.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 73,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Devotional setting of the cheerfulness chapter"
       },
       {
         "book": "gunn-1867",
         "page": 74,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "The book’s definition of cheerful disposition"
       },
       {
         "book": "gunn-1867",
         "page": 75,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Contrast with brief excitement"
       },
       {
         "book": "gunn-1867",
         "page": 76,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Music, light and an unexpected lift"
       },
       {
         "book": "gunn-1867",
         "page": 77,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Transition to despair"
       },
       {
         "book": "gunn-1867",
         "page": 78,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Why despair was not ordinary disappointment"
       },
       {
         "book": "gunn-1867",
         "page": 79,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Persistent thoughts and the widow’s story"
       },
       {
         "book": "gunn-1867",
         "page": 80,
-        "label": "Cheerfulness, Despair and the Limits of Distraction"
+        "label": "Poverty, bereavement and the family’s losses"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasts passing disappointment with distress that persists. In his anecdotes he describes a change of attention bringing relief in some situations, drawing on moral and devotional ideas of his time.",
+      "meaning": "Gunn uses ‘despair’ for a depth of distress he distinguishes from ordinary disappointment. His examples are moral and devotional writing, not diagnostic categories.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-intemperance-household",
-    "title": "Intemperance and Its Household Consequences",
+    "title": "Intemperance: the hotelkeeper’s repeated losses",
     "category": "History",
-    "summary": "The revised treatment of intemperance uses family and community stories to discuss the accumulated effects of harmful alcohol use. It also records nineteenth-century hereditary and anatomical assertions that are not established by the evidence presented.",
+    "summary": "Gunn tells of a man who became a hotelkeeper, lost one business after neglecting it while drinking, was helped to start over and repeated the pattern. The account follows his wife and children as much as the man himself. Gunn then mixes such household observations with conjectures about inherited drunkenness and a sensational report about whisky found in the brain after death. The story of repeated financial and family damage is not proof of those conjectures.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 105,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "Household obligations and opening of ‘Intemperance’"
       },
       {
         "book": "gunn-1867",
         "page": 106,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "Social consequences Gunn attributed to drinking"
       },
       {
         "book": "gunn-1867",
         "page": 107,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "The temperance argument in moral language"
       },
       {
         "book": "gunn-1867",
         "page": 108,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "Call for temperance societies"
       },
       {
         "book": "gunn-1867",
         "page": 109,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "Unsupported theories about children"
       },
       {
         "book": "gunn-1867",
         "page": 110,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "The hotelkeeper’s repeated losses"
       },
       {
         "book": "gunn-1867",
         "page": 111,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "The children’s condition afterward"
       },
       {
         "book": "gunn-1867",
         "page": 112,
-        "label": "Intemperance and Its Household Consequences"
+        "label": "Postmortem anecdote and final appeal"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised treatment of intemperance uses family and community stories to discuss the accumulated effects of harmful alcohol use. It also records nineteenth-century hereditary and anatomical assertions that are not established by the evidence presented.",
+      "meaning": "Intemperance in this chapter means harmful excess in drinking. Its strongest examples describe losses that extended beyond the drinker.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-maternal-care-and-bereavement",
-    "title": "Maternal Care, Sickness and Bereavement",
+    "title": "How ‘The Mother’ describes care and bereavement",
     "category": "History",
-    "summary": "The author describes care during sickness and the persistence of affection in hardship, with a Washington family anecdote and a story about a bereaved child.",
+    "summary": "Gunn sets an account of George Washington taking leave of his dying mother in Fredericksburg beside the story of Paul, an orphan found trying to uncover his mother’s new grave. Between and around those stories he describes the small acts of a night nurse: cooling a fevered brow, adjusting a pillow and offering a drink. The chapter is most revealing as a record of what Gunn thought care and loyalty looked like when medicine could not take away loss.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 119,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Marriage and the formation of character"
       },
       {
         "book": "gunn-1867",
         "page": 120,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Maternal affection and Christian duty"
       },
       {
         "book": "gunn-1867",
         "page": 123,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Washington’s farewell at Fredericksburg"
       },
       {
         "book": "gunn-1867",
         "page": 124,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Introduction of the orphan’s story"
       },
       {
         "book": "gunn-1867",
         "page": 125,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Paul at the grave; acts of bedside care"
       },
       {
         "book": "gunn-1867",
         "page": 126,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "The night vigil"
       },
       {
         "book": "gunn-1867",
         "page": 127,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "A mother keeping watch over a sick child"
       },
       {
         "book": "gunn-1867",
         "page": 128,
-        "label": "Maternal Care, Sickness and Bereavement"
+        "label": "Hagar and her child"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author describes care during sickness and the persistence of affection in hardship, with a Washington family anecdote and a story about a bereaved child.",
+      "meaning": "The chapter combines nineteenth-century ideals of motherhood, bedside work and devotional consolation. It is not a case series.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-memory-fear-death",
-    "title": "How Gunn wrote about the fear of dying",
+    "title": "Memory, regret and what Gunn thought people feared about dying",
     "category": "History",
-    "summary": "Gunn distinguishes fear in anticipation of death from what he thought people might experience while dying. Earlier pages in the same discussion consider how memories bring pleasure, grief, and regret.",
+    "summary": "Gunn argues that later knowledge can change the memory of an action: a choice barely noticed at the time can bring regret once its unintended effects are visible. He then separates dread before death from what a dying person might feel, questioning whether labored breathing or changes in the eyes necessarily showed conscious pain. He goes further than those observations support when estimating deaths caused by fear during cholera. The chapter is strongest at showing why an observer should not assume an outward sign settles a person’s inner experience.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 140,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Transition into the memory essay"
       },
       {
         "book": "gunn-1867",
         "page": 141,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "How personal memories accumulate"
       },
       {
         "book": "gunn-1867",
         "page": 142,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Decisive experiences noticed only afterward"
       },
       {
         "book": "gunn-1867",
         "page": 143,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Unintended consequences and regret"
       },
       {
         "book": "gunn-1867",
         "page": 144,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Opening of the essay on dread"
       },
       {
         "book": "gunn-1867",
         "page": 145,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Different meanings of ‘agony’"
       },
       {
         "book": "gunn-1867",
         "page": 146,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Outward signs and the author’s inference about awareness"
       },
       {
         "book": "gunn-1867",
         "page": 149,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "Religious consolation and making a will"
       },
       {
         "book": "gunn-1867",
         "page": 150,
-        "label": "Memory, Grief and the Fear of Dying"
+        "label": "A will considered before serious illness"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes fear in anticipation of death from what he thought people might experience while dying. Earlier pages in the same discussion consider how memories bring pleasure, grief, and regret.",
+      "meaning": "Gunn moves from remembering loss to anticipating death. His discussion combines observations, conjecture and Christian consolation.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-ascites",
-    "title": "Ascites is abdominal dropsy in Gunn’s classification",
+    "title": "Ascites, anasarca and hydrothorax",
     "category": "ailment",
-    "summary": "Gunn classifies dropsy by the location of accumulated fluid. He describes fullness and heaviness in the abdomen under ascites and discusses breathlessness in a separate account.",
+    "summary": "Gunn names fluid collections by their location. Under anasarca he describes pale, shiny swelling of the legs that was soft enough to take the pressure of a finger; in ascites he describes heaviness and gradual swelling in the belly. He treats breathlessness and difficulty lying flat separately in what he calls dropsy of the chest. These are observations about where symptoms appeared, not grounds for assuming that all had the same cause.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 315,
-        "label": "Dropsy by location"
+        "label": "Dropsy beneath the skin, in the belly, and in the chest"
       },
       {
         "book": "gunn-1867",
         "page": 316,
-        "label": "Dropsy by location"
+        "label": "Abdominal heaviness and chest symptoms"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "A historical discussion of site-specific fluid accumulation.",
+      "meaning": "Ascites is a fluid collection in the abdominal cavity. Dropsy was a broader term covering several patterns of fluid accumulation.",
       "aliases": [
         "ascites",
         "dropsy"
@@ -49982,427 +49982,427 @@
   },
   {
     "id": "gunn1867-sleep-conditions",
-    "title": "What Gunn thought interrupted sleep",
+    "title": "What could keep a room quiet but a mind awake?",
     "category": "History",
-    "summary": "Gunn describes sleep as restorative. He considers the room’s light and noise, the day’s work, and strong emotions as circumstances that could interfere with it.",
+    "summary": "Gunn’s examples distinguish three influences on sleep: light or sound in the bedroom, activity before bed and feelings that persist after the room is quiet. He notes that an unfamiliar ticking clock kept some people awake while it had the opposite effect on others. He also describes someone tired from work whose thoughts still run on and separates the effects he associates with short-lived joy from prolonged grief. Feeling exhausted and being able to sleep were not equivalent in his account.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 165,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Mental work before bedtime"
       },
       {
         "book": "gunn-1867",
         "page": 166,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Restless versus refreshing sleep"
       },
       {
         "book": "gunn-1867",
         "page": 167,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Effects of unfamiliar sounds"
       },
       {
         "book": "gunn-1867",
         "page": 168,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Candles and daylight in the room"
       },
       {
         "book": "gunn-1867",
         "page": 169,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Excitement, thought and grief"
       },
       {
         "book": "gunn-1867",
         "page": 170,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Gunn’s account of digestion and disturbed sleep"
       },
       {
         "book": "gunn-1867",
         "page": 173,
-        "label": "Sleep, Work and Environmental Conditions"
+        "label": "Dr. Brigham’s remarks on quiet rest"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes sleep as restorative. He considers the room’s light and noise, the day’s work, and strong emotions as circumstances that could interfere with it.",
+      "meaning": "Gunn distinguishes time spent asleep from whether the sleep actually felt restorative.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-repetitive-work",
-    "title": "What repeated movements at work left out",
+    "title": "Why Gunn did not count a day at the workbench as balanced exercise",
     "category": "History",
-    "summary": "Gunn contrasts moderate outdoor activity with occupations that keep the same muscles working and leave other parts comparatively idle.",
+    "summary": "Gunn describes tailors, sawyers and shoemakers holding the same positions and using only a few groups of muscles. He adds engravers and watchmakers, whose work made different demands, and clerks or writers who rarely went outside. The comparison shows why, for him, even tiring manual work could leave some parts of the body relatively inactive. His proposed walking distances and remedies reflect his own practice rather than the measurement of individual workers.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 188,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "Why Gunn valued outdoor activity"
       },
       {
         "book": "gunn-1867",
         "page": 189,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "His period estimates of useful walking"
       },
       {
         "book": "gunn-1867",
         "page": 190,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "Repetitive trades and fixed positions"
       },
       {
         "book": "gunn-1867",
         "page": 191,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "Examples of workbench and indoor occupations"
       },
       {
         "book": "gunn-1867",
         "page": 192,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "Movement and the author’s theory of circulation"
       },
       {
         "book": "gunn-1867",
         "page": 193,
-        "label": "Outdoor Exercise and Repetitive Trades"
+        "label": "Horseback riding as a contrasting activity"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasts moderate outdoor activity with occupations that keep the same muscles working and leave other parts comparatively idle.",
+      "meaning": "The distinction is between repeating one movement at work and varying the positions and muscles used over the day.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-sickroom-trust",
-    "title": "Truth and Trust in the Sickroom",
+    "title": "Why Gunn opposed both false reassurance and alarming gossip",
     "category": "History",
-    "summary": "Gunn objects to offering false reassurance and argues that deception undermines trust in caregivers.",
+    "summary": "In ‘Hints for the Sick Room,’ Gunn gives two ways caregivers could lose a patient’s trust: raising hopes that are immediately contradicted, and letting neighbors repeat frightening stories about similar illnesses. He wanted an attendant to offer comfort without pretending to know a result. The examples are about what to say around someone who is sick, not about withholding truthful information from the patient.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 194,
-        "label": "Truth and Trust in the Sickroom"
+        "label": "Sickroom advice on truth, fear and trust"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn objects to offering false reassurance and argues that deception undermines trust in caregivers.",
+      "meaning": "Gunn treats honest reassurance and dishonest certainty as different things.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-beaumont-digestion",
-    "title": "What Beaumont saw during digestion",
+    "title": "What Beaumont could see directly in Alexis St. Martin’s stomach",
     "category": "History",
-    "summary": "Gunn names William Beaumont and describes changes Beaumont reported observing in the stomach under different conditions. The account moves beyond guesses from symptoms by discussing direct observation.",
+    "summary": "Gunn recounts how William Beaumont collected gastric juice from Alexis St. Martin and observed it reducing food in a glass vial outside the body. He also describes visible redness in the stomach lining that did not always correspond to how the man felt. Those two points changed what could be compared: experiments outside and inside the stomach, and visible changes alongside reported sensations. Gunn’s explanations about diet and the amount of stomach juice go beyond what those observations alone establish.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 204,
-        "label": "Beaumont’s Direct Observations of Digestion"
+        "label": "Gunn’s introduction to the dyspepsia chapter"
       },
       {
         "book": "gunn-1867",
         "page": 205,
-        "label": "Beaumont’s Direct Observations of Digestion"
+        "label": "Beaumont’s vial and direct observations"
       },
       {
         "book": "gunn-1867",
         "page": 206,
-        "label": "Beaumont’s Direct Observations of Digestion"
+        "label": "Gunn’s inference about age and dietary habits"
       },
       {
         "book": "gunn-1867",
         "page": 207,
-        "label": "Beaumont’s Direct Observations of Digestion"
+        "label": "Changes in the stomach without obvious symptoms"
       },
       {
         "book": "gunn-1867",
         "page": 208,
-        "label": "Beaumont’s Direct Observations of Digestion"
+        "label": "How Gunn interpreted acid and heartburn"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn names William Beaumont and describes changes Beaumont reported observing in the stomach under different conditions. The account moves beyond guesses from symptoms by discussing direct observation.",
+      "meaning": "Beaumont’s unusual access to one living stomach made direct observations possible. It did not make one person a universal model for digestion.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-dysentery-bloody-flux",
-    "title": "Dysentery, or ‘bloody flux,’ had its own chapter",
+    "title": "Bloody flux: why frequent stools could be small",
     "category": "History",
-    "summary": "Gunn treats dysentery separately from diarrhea. The chapter records milder presentations as well as historical accounts of epidemic disease.",
+    "summary": "Gunn describes abdominal pain and repeated, urgent trips to pass small stools which could contain blood. He singles out the painful feeling of bearing down even when little passed. This set of observations is more specific than ‘bowel trouble’ and explains why he gives dysentery its own heading rather than treating it as a synonym for diarrhea. His account of why attacks occurred in autumn and his dramatic treatment claims reflect the medicine of his day.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 221,
-        "label": "Dysentery or Bloody Flux"
+        "label": "Onset, scant stools and the bearing-down sensation"
       },
       {
         "book": "gunn-1867",
         "page": 222,
-        "label": "Dysentery or Bloody Flux"
+        "label": "Historical discussion of pain and bowel effects"
       },
       {
         "book": "gunn-1867",
         "page": 223,
-        "label": "Dysentery or Bloody Flux"
+        "label": "How the book approached children’s illness"
       },
       {
         "book": "gunn-1867",
         "page": 224,
-        "label": "Dysentery or Bloody Flux"
+        "label": "Gunn’s favored eclectic formulations"
       },
       {
         "book": "gunn-1867",
         "page": 225,
-        "label": "Dysentery or Bloody Flux"
+        "label": "Treatment claims and relapses"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn treats dysentery separately from diarrhea. The chapter records milder presentations as well as historical accounts of epidemic disease.",
+      "meaning": "‘Bloody flux’ was a historical name for dysentery. The distinguishing pattern in this account was blood, pain and urgency, not simply the number of stools.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-piles-prolapse-fistula",
-    "title": "Hemorrhoids, prolapse, and fistula were separate entries",
+    "title": "Piles, prolapse and fistula: three different structures",
     "category": "Conditions",
-    "summary": "Gunn describes swollen hemorrhoids, protrusion of the bowel, and fistula as distinct conditions. He subdivides fistulas by where their openings lie.",
+    "summary": "Under piles, Gunn notes tender swellings that could be internal or external and worsen during stool. Under prolapse, he describes the bowel itself protruding, often with straining. A fistula instead involved an abnormal passage; he distinguished cases by whether an opening joined the bowel and the outside skin or opened only on one side. The chapter headings are close together, but the author is not describing three names for the same lump.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 231,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Beginning of the piles section"
       },
       {
         "book": "gunn-1867",
         "page": 232,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Internal and external tender swellings"
       },
       {
         "book": "gunn-1867",
         "page": 233,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Straining and Gunn’s other proposed causes"
       },
       {
         "book": "gunn-1867",
         "page": 239,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Protrusion of the bowel during stool"
       },
       {
         "book": "gunn-1867",
         "page": 240,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Transition from prolapse to fistula"
       },
       {
         "book": "gunn-1867",
         "page": 241,
-        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+        "label": "Complete and incomplete fistulas"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes swollen hemorrhoids, protrusion of the bowel, and fistula as distinct conditions. He subdivides fistulas by where their openings lie.",
+      "meaning": "A swelling, a protrusion and a connecting tract are different anatomical findings even if symptoms overlap.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-digestibility-table",
-    "title": "The Historical Table of Food and Digestion Time",
+    "title": "Reading the table of digestion times without mistaking it for a clock",
     "category": "History",
-    "summary": "The revised edition pairs foods with preparation methods and observed digestion times, while noting the experiments used small amounts. These entries describe a period experiment rather than a fixed schedule for digestion.",
+    "summary": "The table sets out food, method of cooking and recorded hours and minutes. It treats a hard-boiled egg and a soft-boiled one as separate entries rather than assuming the same ingredient would have one result. The author also says general dietary prohibitions do not fit every individual. The time column is an experimental observation under specific conditions, not the time that an ordinary meal should always take.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 243,
-        "label": "The Historical Table of Food and Digestion Time"
+        "label": "How Gunn introduces the digestion table"
       },
       {
         "book": "gunn-1867",
         "page": 244,
-        "label": "The Historical Table of Food and Digestion Time"
+        "label": "Food, preparation and the time columns"
       },
       {
         "book": "gunn-1867",
         "page": 245,
-        "label": "The Historical Table of Food and Digestion Time"
+        "label": "Gunn’s limits on generalizing his diet list"
       },
       {
         "book": "gunn-1867",
         "page": 246,
-        "label": "The Historical Table of Food and Digestion Time"
+        "label": "His remarks on variable appetite and capacity"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition pairs foods with preparation methods and observed digestion times, while noting the experiments used small amounts. These entries describe a period experiment rather than a fixed schedule for digestion.",
+      "meaning": "The table’s unit is a particular specimen and preparation, not an entire meal or an individual reader’s digestion.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-jaundice-signs",
-    "title": "Jaundice, pale stool, and the flow of bile",
+    "title": "Jaundice: yellow eyes, darker urine and pale stools",
     "category": "Conditions",
-    "summary": "Gunn describes yellow discoloration and clay-colored stool, then explains some cases through interrupted passage of bile. The observed color changes can be separated from other theories he gives about the cause.",
+    "summary": "Gunn describes yellow eyes and skin alongside urine with a yellow appearance and stools that had gone pale. He distinguishes that combination from dyspepsia, even though both entries mention nausea, sourness and slow digestion. He explains some cases as bile no longer reaching the bowels in the usual way, then surrounds that explanation with other period theories. The color contrast is what made the bedside distinction useful, not proof of one cause for every case.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 251,
-        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+        "label": "Transition from the liver discussion"
       },
       {
         "book": "gunn-1867",
         "page": 252,
-        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+        "label": "Color changes and impaired passage of bile"
       },
       {
         "book": "gunn-1867",
         "page": 253,
-        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+        "label": "Gunn’s other theories and historical treatments"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes yellow discoloration and clay-colored stool, then explains some cases through interrupted passage of bile. The observed color changes can be separated from other theories he gives about the cause.",
+      "meaning": "Jaundice refers to yellow discoloration, notably of the eyes or skin. Gunn’s observation about pale stools appears in the context of impaired bile flow.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-diphtheria-and-other-sore-throats",
-    "title": "How Gunn separated diphtheria from other sore throats",
+    "title": "Diphtheria: the membrane Gunn looked for",
     "category": "Conditions",
-    "summary": "Gunn discusses inflammatory and ‘putrid’ sore throats separately from what the 1867 edition spells ‘diptheria.’ He compares the throat’s appearance and the way swallowing changes.",
+    "summary": "Gunn’s description distinguishes a white covering he called a pellicle from the pain and swollen tonsils he describes under quinsy. He reports that in some patients this covering came away in strips or patches and could form again. He also tries to separate the sound of the voice and kind of cough from those in croup. The observed membrane is more useful to a reader of this edition than the author’s promise that one symptom alone could settle the distinction.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 260,
-        "label": "Diphtheria Versus Other Throat Complaints"
+        "label": "Quinsy and tonsil swelling for comparison"
       },
       {
         "book": "gunn-1867",
         "page": 261,
-        "label": "Diphtheria Versus Other Throat Complaints"
+        "label": "The preceding ‘putrid sore throat’ category"
       },
       {
         "book": "gunn-1867",
         "page": 262,
-        "label": "Diphtheria Versus Other Throat Complaints"
+        "label": "Opening of Gunn’s diphtheria entry"
       },
       {
         "book": "gunn-1867",
         "page": 263,
-        "label": "Diphtheria Versus Other Throat Complaints"
+        "label": "Early throat symptoms and changes in appearance"
       },
       {
         "book": "gunn-1867",
         "page": 264,
-        "label": "Diphtheria Versus Other Throat Complaints"
+        "label": "Membrane shedding and re-forming"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn discusses inflammatory and ‘putrid’ sore throats separately from what the 1867 edition spells ‘diptheria.’ He compares the throat’s appearance and the way swallowing changes.",
+      "meaning": "The book spells the word ‘diptheria.’ Its distinctive historical finding is a membrane in the throat, not a synonym for every inflamed tonsil.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-coughing-blood",
-    "title": "Bright or Frothy Blood Brought Up by Coughing",
+    "title": "Coughing blood versus vomiting blood in Gunn’s manual",
     "category": "Symptoms",
-    "summary": "Gunn calls the complaint spitting of blood and describes bright red blood, sometimes frothy, brought up by coughing. This differs in the text from the earlier chapter on vomiting blood.",
+    "summary": "Gunn describes small quantities of bright blood carried up by coughing or throat-clearing, sometimes mixed with frothy mucus. For blood vomited from the stomach, he gives the contrasting picture of darker material mixed with stomach contents. He then supplies theories about the chest and injuries to tiny vessels, but the useful reading distinction is the event that brought the blood up. The appearance alone cannot determine its origin.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 273,
-        "label": "Bright or Frothy Blood Brought Up by Coughing"
+        "label": "Bright, frothy blood and Gunn’s comparison with vomiting"
       },
       {
         "book": "gunn-1867",
         "page": 274,
-        "label": "Bright or Frothy Blood Brought Up by Coughing"
+        "label": "Continuation of the lung-bleeding entry"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn calls the complaint spitting of blood and describes bright red blood, sometimes frothy, brought up by coughing. This differs in the text from the earlier chapter on vomiting blood.",
+      "meaning": "‘Spitting of blood’ here refers to blood brought up from the respiratory passages, not every instance of blood noticed in the mouth.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-consumption-susceptibility",
-    "title": "How Gunn explained susceptibility to ‘consumption’",
+    "title": "How Gunn explained who developed ‘consumption’",
     "category": "Conditions",
-    "summary": "Gunn describes a wasting lung illness with varied presentations. In looking for reasons it affected some people more than others, he considers family patterns alongside living conditions, work, and ventilation.",
+    "summary": "Gunn points to illness in both wealthy homes and poor cellars, attributing it to very different lives: exhaustion and indoor habits in one setting, overwork and foul air in another. He also discusses illness recurring through families and admits that people without the appearance he associates with susceptibility still became ill. He does not settle how the disease spread; the account documents a physician trying to explain a wasting lung illness from patterns in households, workplaces and living conditions.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 274,
-        "label": "Consumption, Environment and Historical Susceptibility"
+        "label": "Opening: consumption as a widespread illness"
       },
       {
         "book": "gunn-1867",
         "page": 275,
-        "label": "Consumption, Environment and Historical Susceptibility"
+        "label": "Wealthy households, poor housing and family patterns"
       },
       {
         "book": "gunn-1867",
         "page": 276,
-        "label": "Consumption, Environment and Historical Susceptibility"
+        "label": "The limits of his physical ‘type’"
       },
       {
         "book": "gunn-1867",
         "page": 277,
-        "label": "Consumption, Environment and Historical Susceptibility"
+        "label": "Why Gunn emphasized fresh air"
       },
       {
         "book": "gunn-1867",
         "page": 278,
-        "label": "Consumption, Environment and Historical Susceptibility"
+        "label": "Cough, one reported recovery and doubts about lung lesions"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a wasting lung illness with varied presentations. In looking for reasons it affected some people more than others, he considers family patterns alongside living conditions, work, and ventilation.",
+      "meaning": "‘Consumption’ was a historical term for wasting illness, especially pulmonary tuberculosis; not every historical case can be confirmed from the description.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-urinary-distinction",
-    "title": "When urine is hard to pass, hard to hold, or excessive",
+    "title": "Urinary retention, leakage and excessive output were separate problems",
     "category": "Conditions",
-    "summary": "The revised edition discusses retention, incontinence, and unusually high output as separate complaints. It also records frequent nighttime urination and groups some findings differently from modern diabetes classifications.",
+    "summary": "Gunn calls retention urine that remains in the bladder or passages and mentions gravel, narrowing of the urethra and prostate inflammation as possible explanations. Incontinence meant involuntary loss, often during sleep in his examples. His ‘diabetes’ chapter instead starts with high urine volume and repeated trips at night, followed in some descriptions by weight loss despite increased appetite. Urge, leakage and unusually high total output are not interchangeable observations.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 291,
-        "label": "Urinary Retention, Incontinence and Excessive Flow"
+        "label": "Retention and proposed blockages"
       },
       {
         "book": "gunn-1867",
         "page": 292,
-        "label": "Urinary Retention, Incontinence and Excessive Flow"
+        "label": "Involuntary leakage and urgency"
       },
       {
         "book": "gunn-1867",
         "page": 293,
-        "label": "Urinary Retention, Incontinence and Excessive Flow"
+        "label": "Gravel and the urinary passages"
       },
       {
         "book": "gunn-1867",
         "page": 294,
-        "label": "Urinary Retention, Incontinence and Excessive Flow"
+        "label": "Large urine output, appetite and weight changes"
       },
       {
         "book": "gunn-1867",
         "page": 295,
-        "label": "Urinary Retention, Incontinence and Excessive Flow"
+        "label": "Nighttime trips and gradual onset"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition discusses retention, incontinence, and unusually high output as separate complaints. It also records frequent nighttime urination and groups some findings differently from modern diabetes classifications.",
+      "meaning": "Whether urine passes voluntarily and how much passes over time are different questions. Gunn gives each its own entry.",
       "aliases": []
     }
   },
@@ -51922,144 +51922,144 @@
   },
   {
     "id": "gunn1867-tetanus-puncture",
-    "title": "Puncture wounds and lockjaw",
+    "title": "A puncture that looked healed and the later appearance of lockjaw",
     "category": "ailment",
-    "summary": "Gunn treats catalepsy and locked jaw as separate presentations. In the locked-jaw discussion he gives puncture wounds as one of the circumstances preceding what he called tetanus.",
+    "summary": "Gunn singles out nails through the sole and punctures of the palm. He was concerned that a small puncture could close at the surface before the deeper injury had healed. He explained the risk through the number of tendons in the hands and feet, which is distinct from his perceptive observation that the wound’s small exterior did not reliably indicate what followed. The discussion is in a separate entry from catalepsy.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 387,
-        "label": "Catalepsy and lockjaw"
+        "label": "Transition from catalepsy to lockjaw"
       },
       {
         "book": "gunn-1867",
         "page": 388,
-        "label": "Punctured wounds"
+        "label": "Nail punctures and superficially closed wounds"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn treats catalepsy and locked jaw as separate presentations. In the locked-jaw discussion he gives puncture wounds as one of the circumstances preceding what he called tetanus.",
+      "meaning": "‘Lock-jaw’ was a descriptive term for the jaw stiffness Gunn discusses under tetanus. His tendon explanation does not identify the cause.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-remittent-debility",
-    "title": "Exhaustion versus 'oppression' in fever",
+    "title": "What Gunn meant by ‘oppression’ in remittent fever",
     "category": "reference",
-    "summary": "Gunn warns that apparent weakness was not a reliable justification for depletion, separating actual exhaustion from a period concept of oppression.",
+    "summary": "Gunn says two apparently weak patients could have different problems. He reads a hard bounding pulse, hot dry skin and a flushed face as signs of a full, inflammatory state; by contrast he fears bloodletting or purgation in someone genuinely exhausted. He still advocated those measures in some cases, but explicitly says excessive bleeding did harm and says the distinction required judgment. These are his historical categories, not validated criteria for treating fever.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 405,
-        "label": "Range of fever severity"
+        "label": "Contrasting presentations and warning against excess bleeding"
       },
       {
         "book": "gunn-1867",
         "page": 407,
-        "label": "Danger of mistaken depletion"
+        "label": "‘Oppression’ versus exhaustion and the danger of mistaken depletion"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn warns that apparent weakness was not a reliable justification for depletion, separating actual exhaustion from a period concept of oppression.",
+      "meaning": "Debility meant weakness. Gunn distinguished what he called oppressed activity from an exhausted state, although both might look like weakness.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-historic-quarantine",
-    "title": "Yellow fever and maritime quarantine",
+    "title": "Why Gunn favored quarantine despite doubting person-to-person contagion",
     "category": "history",
-    "summary": "Gunn discusses older theories of fever transmission alongside American naval testimony and quarantine involving vessels from tropical ports.",
+    "summary": "Gunn quotes U.S. Navy surgeon John Hastings, who reported repeated close contact with yellow-fever patients without falling ill. But Gunn still favored quarantine for ships arriving from Havana and other tropical ports. He thought vessels carried foul air rather than a contagion passed between patients and attendants. The same pages show both his observations and why his explanation, rather than just a yes/no question about contagion, determined the policy he favored.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 425,
-        "label": "Naval observation"
+        "label": "Hastings’s account of exposure without illness"
       },
       {
         "book": "gunn-1867",
         "page": 434,
-        "label": "Quarantine"
+        "label": "Foul-air theory and quarantine at tropical ports"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn discusses older theories of fever transmission alongside American naval testimony and quarantine involving vessels from tropical ports.",
+      "meaning": "Gunn argued from exposure anecdotes and a theory of contaminated air. These observations did not settle how yellow fever was transmitted.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-gunn-scarlet-throat",
-    "title": "Scarlet fever and signs beyond the eruption",
+    "title": "Scarlet fever: why the throat mattered as much as the rash",
     "category": "ailment",
-    "summary": "Gunn describes scarlet fever affecting the throat as well as the skin: redness and swelling of the tonsils can accompany the eruption, and swelling may obstruct breathing in severe cases. Other linked pages discuss concern about household spread.",
+    "summary": "Gunn describes a deep-red, swollen throat and pale or gray areas on the tonsils; he notes that some patients found swallowing difficult enough that liquids came back through the nose. He compares the eruption’s timing and appearance with measles and cites cases appearing several days after exposure when arguing for household separation. Those details explain why he looked at the throat, the skin and the sequence of exposure together, not the color of the rash alone.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 448,
-        "label": "Throat signs"
+        "label": "Throat appearance, swallowing and rash comparison"
       },
       {
         "book": "gunn-1867",
         "page": 449,
-        "label": "Contagion"
+        "label": "Gunn’s observations after exposure"
       },
       {
         "book": "gunn-1867",
         "page": 453,
-        "label": "Breathing concern"
+        "label": "Severe swelling and breathing difficulties"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn describes scarlet fever affecting the throat as well as the skin: redness and swelling of the tonsils can accompany the eruption, and swelling may obstruct breathing in severe cases. Other linked pages discuss concern about household spread.",
+      "meaning": "Scarlet fever is discussed here as a combined rash-and-throat illness. The timing Gunn cites is his historical observation, not a stand-alone diagnostic rule.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-postpartum-milk-leg",
-    "title": "Milk leg (phlegmatia dolens)",
+    "title": "‘Milk leg’: what Gunn noticed and why he suspected veins",
     "category": "ailment",
-    "summary": "Gunn gives the painful postpartum leg condition its own entry under ‘milk leg’ or phlegmatia dolens. It is separate from the book’s breast and discharge complaints.",
+    "summary": "The case description starts with groin pain and fever, then swelling spreading down the thigh and leg, sometimes leaving the skin tight and pale. Gunn says the swelling could recede slowly and stiffness could persist. He suspects inflammation in pelvic veins extending into the limb; that proposed location is more informative than taking ‘milk’ in the name literally. His treatment and some other proposed causes reflect nineteenth-century practice.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 577,
-        "label": "Milk leg"
+        "label": "Spread of swelling and Gunn’s vein hypothesis"
       },
       {
         "book": "gunn-1867",
         "page": 578,
-        "label": "Continuation"
+        "label": "Persistent swelling in the chronic form"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn gives the painful postpartum leg condition its own entry under ‘milk leg’ or phlegmatia dolens. It is separate from the book’s breast and discharge complaints.",
+      "meaning": "Phlegmatia dolens, nicknamed ‘milk leg,’ was a painful postpartum leg swelling. The nickname describes the pale appearance, not milk collecting in the limb.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-later-quickening",
-    "title": "Quickening in the pregnancy signs chapter",
+    "title": "Quickening: first movement felt, not the first movement made",
     "category": "history",
-    "summary": "Gunn calls the first fetal movements felt by the pregnant woman ‘quickening.’ He describes a slight flutter and gives several estimates for when it was noticed, including late in the fourth or early in the fifth month, rather than treating it as an exact date. The preceding leaf separately lists earlier reported signs such as missed menstruation and morning sickness.",
+    "summary": "Gunn separates this sign from earlier complaints such as missed menstruation and morning sickness. At the end of one leaf he gives about the sixteenth week; the next leaf gives the latter part of the fourth month or the beginning of the fifth. His own phrasing lets the reader see why it was a rough marker: it records when the mother first recognized a sensation, not a fixed day or when movement actually began.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 548,
-        "label": "Pregnancy signs before felt movement"
+        "label": "Earlier reported signs and an approximate week"
       },
       {
         "book": "gunn-1867",
         "page": 549,
-        "label": "Quickening defined and different timing estimates"
+        "label": "Definition and the range he gives in months"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn calls the first fetal movements felt by the pregnant woman ‘quickening.’ He describes a slight flutter and gives several estimates for when it was noticed, including late in the fourth or early in the fifth month, rather than treating it as an exact date. The preceding leaf separately lists earlier reported signs such as missed menstruation and morning sickness.",
+      "meaning": "Quickening means the first fetal movement the pregnant person notices.",
       "aliases": [
         "quickening",
         "fetal movement"
@@ -52069,23 +52069,23 @@
   {
     "id": "gunn-1867-historical-infant-clothing",
     "category": "physicians",
-    "title": "Infant clothing and nineteenth-century ideas about warmth",
-    "summary": "Gunn describes linen, cotton and flannel as materials for different layers and records his theory about heat, perspiration and infant head coverings.",
+    "title": "How Gunn separated the inner layer from the warm outer layer",
+    "summary": "Gunn describes an inner layer of cotton in winter and linen in summer, with flannel outside it and thickness adjusted to climate. He ties the inner layer to dryness and the outer layer to insulation, then treats indoor head coverings as a separate question. He explained overheating through a period theory about blood being directed toward the brain; that theory is distinct from the practical distinction between clean fabric against the skin and warmth supplied by an outer layer.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 601,
-        "label": "Open Gunn’s account"
+        "label": "Season-specific inner layers and flannel outside"
       },
       {
         "book": "gunn-1867",
         "page": 602,
-        "label": "Open Gunn’s account"
+        "label": "Indoor caps and Gunn’s explanation of overheating"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes linen, cotton and flannel as materials for different layers and records his theory about heat, perspiration and infant head coverings.",
+      "meaning": "This nursery passage documents how Gunn assigned different jobs to different fabrics. It is not an instruction to reproduce the full period outfit.",
       "aliases": [
         "Infant clothing and nineteenth-century ideas about warmth"
       ]
