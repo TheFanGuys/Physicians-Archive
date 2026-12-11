@@ -26486,24 +26486,24 @@
   },
   {
     "id": "mr1890-dysmenorrhea",
-    "title": "Dysmenorrhea (painful periods)",
+    "title": "Why Robertson Didn’t Treat Menstrual Pain as a Single Problem",
     "category": "symptom",
-    "summary": "The author treats painful menstruation as a symptom with different possible causes, not something that must always be endured. He sorts the historical explanations by accompanying findings and discusses the hazards of over-reliance on opium preparations.",
+    "summary": "Robertson objects to expecting women to endure severe recurring pain as inevitable. He describes quite different patterns: pain beginning before flow and easing after it starts, and pain that peaks with passage of tissue. He interpreted these and other findings through several nineteenth-century categories, including obstruction and inflammation. He also singles out a danger in simply suppressing pain with repeated opium use: treatment could become a dependency without explaining the cause.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 558,
-        "label": "Painful periods and multiple causes"
+        "label": "Patterns of pain and historical theories"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 559,
-        "label": "Continuation and medication concerns"
+        "label": "Warnings about reliance on opium"
       }
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The author treats painful menstruation as a symptom with different possible causes, not something that must always be endured. He sorts the historical explanations by accompanying findings and discusses the hazards of over-reliance on opium preparations.",
+      "meaning": "Dysmenorrhea means painful menstruation; the name alone does not identify its cause.",
       "aliases": [
         "dysmenorrhoea",
         "painful menstruation"
@@ -26512,24 +26512,19 @@
   },
   {
     "id": "mr1890-dangerous-pregnancy-bleeding",
-    "title": "Flooding and placenta previa",
+    "title": "What ‘Flooding’ Meant Before and After Childbirth",
     "category": "symptom",
-    "summary": "The book uses ‘flooding’ for serious bleeding, not for one diagnosis. It distinguishes the placenta lying over the uterine opening from other possible sources and directs readers to seek skilled help immediately in the historical account.",
+    "summary": "In this manual, flooding is a description of profuse bleeding, not a single diagnosis. Before delivery Robertson discusses placenta previa, in which the placenta lies over or close to the opening of the womb. After delivery he records other possibilities, such as a placenta that has not been expelled or a womb that has not contracted adequately. The timing changes what the book considers as possible sources, which is why it calls for skilled attention rather than assuming all flooding has the same origin.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 562,
-        "label": "Pregnancy loss and bleeding"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 563,
-        "label": "Flooding and placental location"
+        "label": "Placenta previa and different sources before and after delivery"
       }
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The book uses ‘flooding’ for serious bleeding, not for one diagnosis. It distinguishes the placenta lying over the uterine opening from other possible sources and directs readers to seek skilled help immediately in the historical account.",
+      "meaning": "‘Flooding’ is the historical word used here for heavy uterine bleeding.",
       "aliases": [
         "flooding",
         "placenta praevia",
@@ -26539,29 +26534,29 @@
   },
   {
     "id": "mr1890-childbed-fever",
-    "title": "Child-bed fever (puerperal fever)",
+    "title": "How the Household Physician Described Childbed Fever",
     "category": "ailment",
-    "summary": "The author describes a postpartum illness with shaking chills and rapid general decline, separating it from breast complaints and postpartum mental illness. His account emphasizes recognition and professional attention rather than assuming all fever after delivery is the same.",
+    "summary": "Robertson distinguishes this illness from breast complaints and other postpartum problems. He describes a shaking chill, headache and rising fever several days after delivery, sometimes followed by a swollen, acutely tender abdomen. He also warns that the disease can be carried from one patient to another by someone attending births. That observation shifts the explanation beyond a woman’s surroundings or recent delivery alone and shows why the manual treats recognition and transmission separately.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 564,
-        "label": "Comparison with milk fever"
+        "label": "Postpartum conditions introduced"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 566,
-        "label": "Child-bed fever discussion begins"
+        "label": "The risk of carrying childbed fever between patients"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 567,
-        "label": "Timing, signs and historical treatment"
+        "label": "Chills, fever and abdominal tenderness"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The author describes a postpartum illness with shaking chills and rapid general decline, separating it from breast complaints and postpartum mental illness. His account emphasizes recognition and professional attention rather than assuming all fever after delivery is the same.",
+      "meaning": "Childbed or puerperal fever referred to serious infection after childbirth.",
       "aliases": [
         "puerperal fever",
         "postpartum infection"
@@ -26570,24 +26565,24 @@
   },
   {
     "id": "mr1890-public-hygiene",
-    "title": "Hygiene and community health",
+    "title": "Why City Growth Made Hygiene a Public Question",
     "category": "history",
-    "summary": "The hygiene section considers the external conditions people share as well as their private habits. The author asks readers to look at proximity and surroundings when thinking about risks that can affect a household or community together.",
+    "summary": "Robertson’s chapter contrasts ordinary habits with surroundings people share. It reproduces a nineteenth-century comparison: ten rural Scottish counties averaged 41 residents per square mile, while Glasgow was quoted at more than 53,000 per square mile in the area studied. The point was not that density alone explained the difference in mortality. It was that the air, drainage and waste of nearby households affected one another, so separate private choices could not replace community sanitation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 571,
-        "label": "Part II introduction"
+        "label": "Definition of hygiene and its scope"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 572,
-        "label": "Limits and scope of hygiene"
+        "label": "Crowding, waste and the Glasgow comparison"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The hygiene section considers the external conditions people share as well as their private habits. The author asks readers to look at proximity and surroundings when thinking about risks that can affect a household or community together.",
+      "meaning": "Public hygiene examines shared conditions that individual households cannot fully control.",
       "aliases": [
         "public hygiene",
         "sanitary science"
@@ -26596,34 +26591,29 @@
   },
   {
     "id": "mr1890-historical-calorimetry",
-    "title": "Calorimetry and food energy",
+    "title": "How a Calorimeter Turned Food Into a Measured Heat Reading",
     "category": "reference",
-    "summary": "The text introduces the calorimeter as a way of measuring released heat and compares foods as sources of chemical energy. It distinguishes energy released in a test from useful mechanical work, and warns that laboratory combustion is not a complete description of what the body does.",
+    "summary": "In the figure Robertson describes, a substance burns in an inner chamber surrounded by a measured amount of water. A thermometer shows how far the water warms. That rise gives the heat released; converting it into an equivalent amount of mechanical work answers a theoretical question, not how efficiently a person can use that food. The next sections compare trial burns of food and discuss the separate question of what happens during digestion and oxidation in the body.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 577,
-        "label": "Heat units"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 578,
-        "label": "Calorimeter"
+        "label": "Figure 191: combustion chamber, water and thermometer"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 579,
-        "label": "Food as a store of energy"
+        "label": "Frankland’s experimental comparison"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 581,
-        "label": "Limit of direct comparison"
+        "label": "Combustion in a calorimeter versus oxidation in the body"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The text introduces the calorimeter as a way of measuring released heat and compares foods as sources of chemical energy. It distinguishes energy released in a test from useful mechanical work, and warns that laboratory combustion is not a complete description of what the body does.",
+      "meaning": "A calorimeter measures heat released under controlled conditions.",
       "aliases": [
         "calorimeter",
         "food combustion",
@@ -26633,34 +26623,29 @@
   },
   {
     "id": "mr1890-proteid",
-    "title": "Proteid foods and nitrogen balance",
+    "title": "What a Nitrogen Balance Could Test About Protein",
     "category": "reference",
-    "summary": "In the book’s vocabulary, ‘proteid’ denotes protein-containing food. The author distinguishes nitrogen-containing food from fats and sugars and separates measured nitrogen intake and output from the conclusion that a person gained tissue.",
+    "summary": "Robertson uses ‘proteid’ for nitrogen-containing substances in food. The chapter describes an experiment in which the nitrogen eaten is compared with nitrogen expelled while the person works. This tests whether the body is losing or retaining nitrogen, rather than inferring loss of tissue from hard work alone. Robertson contrasts it with an older view that muscular effort necessarily used up bodily protein in proportion to exertion. The distinction is between what was measured and what theory it could support.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 586,
-        "label": "Food classification"
+        "label": "Definition and role of proteids"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 587,
-        "label": "Functions of salines and proteid foods"
+        "label": "Older theory about muscle work"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 588,
-        "label": "Nitrogen balance example"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 589,
-        "label": "Summary of roles"
+        "label": "Nitrogen intake and loss measured together"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "In the book’s vocabulary, ‘proteid’ denotes protein-containing food. The author distinguishes nitrogen-containing food from fats and sugars and separates measured nitrogen intake and output from the conclusion that a person gained tissue.",
+      "meaning": "‘Proteid’ was a period term for protein-containing substances.",
       "aliases": [
         "proteid",
         "nitrogenous foods",
@@ -26670,29 +26655,24 @@
   },
   {
     "id": "mr1890-food-composition-plate",
-    "title": "Food composition plate (Plate IX)",
+    "title": "How to Read the Victorian Food Composition Plate",
     "category": "reference",
-    "summary": "Plate IX uses colored bands to compare the proportions of constituents in foods. The accompanying chapter explains the scheme and discusses animal-food components; a caption does not preserve the proportions as clearly as the original plate.",
+    "summary": "Each bar in Plate IX represents a whole sample of food divided into hundredths. Separate colored sections show the relative amounts of water, mineral matter, protein, fat and carbohydrate. Wheat bread carries a large carbohydrate segment; butter’s bar is dominated by fat. Robertson notes that the English meat samples on a later page differed from the American examples in the plate. It was a way to compare proportions, not a claim that every sample of a food had an identical composition.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 591,
-        "label": "Plate IX"
+        "label": "Plate IX legend, scale, and sample readings"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 593,
-        "label": "Plate key and animal-food composition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 594,
-        "label": "Variation and bone"
+        "label": "English meat analyses compared with the plate"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Plate IX uses colored bands to compare the proportions of constituents in foods. The accompanying chapter explains the scheme and discusses animal-food components; a caption does not preserve the proportions as clearly as the original plate.",
+      "meaning": "The plate uses the full width of each bar to represent a complete food sample.",
       "aliases": [
         "food composition",
         "plate IX",
@@ -26702,24 +26682,24 @@
   },
   {
     "id": "mr1890-fracture-causes",
-    "title": "Fracture causes and types",
+    "title": "Why Some Fractures Don’t Look Like a Clean Snap",
     "category": "Conditions",
-    "summary": "The author separates vulnerability to fracture from the immediate force, such as a direct blow, force transmitted from elsewhere or muscular contraction. He compares incomplete greenstick breaks, fragmented breaks, impacted bones and fractures open to the outside.",
+    "summary": "Robertson separates the force that breaks a bone from circumstances that make the bone easier to break. The force may be a direct blow, transmitted from elsewhere, or produced by a muscle contraction. The break itself may be incomplete, as in a greenstick fracture, or one fragment may be driven into another, as in an impacted fracture. Impaction can remove the loose motion one might expect, so the absence of that finding does not make the branch of the classification disappear.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 69,
-        "label": "Digital leaf 69"
+        "label": "Immediate forces and types of fracture"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 70,
-        "label": "Digital leaf 70"
+        "label": "Greenstick and impacted patterns"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author separates vulnerability to fracture from the immediate force, such as a direct blow, force transmitted from elsewhere or muscular contraction. He compares incomplete greenstick breaks, fragmented breaks, impacted bones and fractures open to the outside.",
+      "meaning": "The name of a fracture can describe its shape or relationship to surrounding tissue, not the force that caused it.",
       "aliases": [
         "diastasis",
         "greenstick fracture",
@@ -26730,24 +26710,24 @@
   },
   {
     "id": "mr1890-compound-fracture",
-    "title": "Compound fracture",
+    "title": "What Makes a Fracture ‘Compound’",
     "category": "Conditions",
-    "summary": "The book uses ‘compound fracture’ when a wound communicates with the broken bone, not simply when there is a cut nearby. It discusses bleeding and other complications and treats the condition as requiring skilled care.",
+    "summary": "Robertson calls a fracture compound when a wound opens a path from the outside to the broken bone. A cut in the area does not automatically meet that definition. His later discussion treats the open pathway and possible bleeding as additional problems beyond the displacement of the broken ends. The terminology matters because two fractures of the same bone can have quite different complications depending on whether that connection exists.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 69,
-        "label": "Digital leaf 69"
+        "label": "The meaning of compound fracture"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 72,
-        "label": "Digital leaf 72"
+        "label": "Why open fractures were treated separately"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book uses ‘compound fracture’ when a wound communicates with the broken bone, not simply when there is a cut nearby. It discusses bleeding and other complications and treats the condition as requiring skilled care.",
+      "meaning": "Compound fracture is the historical name for an open fracture.",
       "aliases": [
         "open fracture"
       ]
@@ -26755,19 +26735,19 @@
   },
   {
     "id": "mr1890-fracture-callus",
-    "title": "Fracture callus and non-union",
+    "title": "What Bone Callus Does That a ‘False Joint’ Cannot",
     "category": "Conditions",
-    "summary": "Callus is repair tissue that joins broken bone ends and changes as healing advances. McGregor-Robertson contrasts bony union with a mobile ‘false joint’ that can develop when the ends do not unite.",
+    "summary": "Robertson describes material around the broken ends changing from soft repair tissue toward bone. He calls that material callus. Where broken surfaces remain close together, bridging material can form between the ends; where they fail to unite, the site can remain movable and become what the book calls a false joint. The contrast is between an early soft stage of a healing bridge and persistent motion where union never occurs.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 70,
-        "label": "Digital leaf 70"
+        "label": "Mode of union, callus and failure to unite"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Callus is repair tissue that joins broken bone ends and changes as healing advances. McGregor-Robertson contrasts bony union with a mobile ‘false joint’ that can develop when the ends do not unite.",
+      "meaning": "Fracture callus is repair tissue at a break, not the thickened skin called a callus.",
       "aliases": [
         "external callus",
         "provisional callus",
@@ -26778,29 +26758,24 @@
   },
   {
     "id": "mr1890-colles",
-    "title": "Colles’ fracture: a break near the wrist",
+    "title": "Why a Colles Fracture Can Look Like a Wrist Dislocation",
     "category": "Conditions",
-    "summary": "A Colles’ fracture breaks the radius near the wrist, often after a fall onto an outstretched hand. The book describes a prominence on the back of the wrist and shortening of the radius; pain on the inner side can draw attention away from the actual break. It credits Dublin surgeon Abraham Colles with the 1814 description.",
+    "summary": "Robertson describes a fall onto the hand that breaks the radius close to the wrist. The hand and lower fragment can move backward, leaving a prominence on the back of the wrist and an altered contour. The bone actually broken is the radius, even if discomfort on the inner side attracts more notice. He credits Abraham Colles with describing it in 1814. The illustration and description tie the contour to a break rather than to a wrist joint simply slipping out of place.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 78,
-        "label": "Digital leaf 78"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 79,
-        "label": "Digital leaf 79"
+        "label": "Lower-radius fracture, deformity and attribution to Colles"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 80,
-        "label": "Digital leaf 80"
+        "label": "Continuation of the lower-radius fracture discussion"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A Colles’ fracture breaks the radius near the wrist, often after a fall onto an outstretched hand. The book describes a prominence on the back of the wrist and shortening of the radius; pain on the inner side can draw attention away from the actual break. It credits Dublin surgeon Abraham Colles with the 1814 description.",
+      "meaning": "A Colles fracture is a characteristic break near the wrist end of the radius.",
       "aliases": [
         "distal radius fracture",
         "wrist fracture"
@@ -26809,29 +26784,24 @@
   },
   {
     "id": "mr1890-spinal-trauma",
-    "title": "Why the level of a spinal fracture matters",
+    "title": "Why the Level of a Spinal Injury Changes Its Effects",
     "category": "Conditions",
-    "summary": "McGregor-Robertson describes how injuries at different levels can affect movement, sensation, breathing and bladder function differently. The book also treats pressure sores as a separate complication of prolonged immobility, not a direct sign of the break.",
+    "summary": "Robertson compares injuries at different levels instead of assuming that one fracture pattern explains all paralysis. The account distinguishes loss of movement or sensation below an injury from effects on breathing when the injury is higher. Still another section addresses bladder function and pressure sores during prolonged immobility. The pressure sore is a complication of lying in one position, not evidence of which vertebra was broken.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 54,
-        "label": "Digital leaf 54"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 80,
-        "label": "Digital leaf 80"
+        "label": "Spinal fractures and the effects of injury"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 81,
-        "label": "Digital leaf 81"
+        "label": "Different levels, breathing and complications of immobility"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson describes how injuries at different levels can affect movement, sensation, breathing and bladder function differently. The book also treats pressure sores as a separate complication of prolonged immobility, not a direct sign of the break.",
+      "meaning": "A vertebral fracture can damage the spinal cord or nerves differently depending on where it occurs.",
       "aliases": [
         "spinal fracture",
         "pressure sores",
@@ -26841,29 +26811,24 @@
   },
   {
     "id": "mr1890-femoral-neck-fracture",
-    "title": "Femoral-neck fracture: inside or outside the hip capsule",
+    "title": "Why a Break at the Femoral Neck Can Shorten or Turn the Leg",
     "category": "Conditions",
-    "summary": "The femoral neck joins the head of the thighbone to its shaft. The book distinguishes breaks inside and outside the hip joint capsule and describes loss of weight-bearing, an outward-turned leg and apparent shortening. It notes these changes may not all be visible right away.",
+    "summary": "The femoral neck links the ball of the hip joint to the shaft. Robertson describes breaks inside and outside the joint capsule, and gives a drawing showing the affected leg shorter and its foot turned outward. His account is careful about timing: the difference in position may not be obvious immediately. The important anatomical comparison is where the break falls relative to the capsule, not whether a bystander can already see shortening.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 70,
-        "label": "Digital leaf 70"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 82,
-        "label": "Digital leaf 82"
+        "label": "Neck of the femur and where the hip capsule attaches"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 83,
-        "label": "Digital leaf 83"
+        "label": "Figure 40 and why the posture may appear later"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The femoral neck joins the head of the thighbone to its shaft. The book distinguishes breaks inside and outside the hip joint capsule and describes loss of weight-bearing, an outward-turned leg and apparent shortening. It notes these changes may not all be visible right away.",
+      "meaning": "The femoral neck is the narrow segment between the head and shaft of the thigh bone.",
       "aliases": [
         "hip fracture",
         "intracapsular",
@@ -26874,48 +26839,28 @@
   {
     "id": "house-drain-plate-mcgregor-1890",
     "category": "conditions",
-    "title": "House drainage: two Victorian layouts compared",
-    "summary": "In the faulty-house example, a branch lacks a trap, junctions are poorly arranged and the soil pipe vents poorly. The comparison house separates waste and soil pipes and provides ventilation. Read the sectional drawings as a record of Victorian sanitation design, not as current installation plans.",
+    "title": "What the Faulty-House Drainage Drawing Was Trying to Show",
+    "summary": "Robertson gives a negative example before the comparison house. In the faulty plan one branch enters a drain without a trap, and another junction directs flow against the main current. He also identifies a soil-pipe arrangement that can send air toward a cistern. The comparison separates some waste routes from the soil pipe and gives trapped branches a ventilation route. These are historical examples used to teach how the lines interact, not modern construction plans.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 764,
-        "label": "McGregor-Robertson 1890, digital leaf 764"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 766,
-        "label": "McGregor-Robertson 1890, digital leaf 766"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 767,
-        "label": "McGregor-Robertson 1890, digital leaf 767"
+        "label": "Faulty villa plan and the untrapped branch"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 769,
-        "label": "McGregor-Robertson 1890, digital leaf 769"
+        "label": "The cistern and soil-pipe problem"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 770,
-        "label": "McGregor-Robertson 1890, digital leaf 770"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 774,
-        "label": "McGregor-Robertson 1890, digital leaf 774"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 775,
-        "label": "McGregor-Robertson 1890, digital leaf 775"
+        "label": "Trapped branches and ventilation in the comparison plan"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "In the faulty-house example, a branch lacks a trap, junctions are poorly arranged and the soil pipe vents poorly. The comparison house separates waste and soil pipes and provides ventilation. Read the sectional drawings as a record of Victorian sanitation design, not as current installation plans.",
+      "meaning": "Read the paired drawings by following where each pipe leads, not just where a fixture is drawn.",
       "aliases": [
         "House drainage",
         "Floor plan",
@@ -26926,33 +26871,28 @@
   {
     "id": "drinking-cisterns-mcgregor-1890",
     "category": "conditions",
-    "title": "How a drain connection could contaminate stored drinking water",
-    "summary": "McGregor-Robertson traces how linking a drinking-water cistern to drainage could expose its contents to contamination. He treats lead-lined cisterns as a separate concern: the tank material itself could affect water, even apart from the waste connection.",
+    "title": "Two Ways a Drinking Cistern Could Spoil Clean Water",
+    "summary": "The bad-house example routes a cistern overflow where air can return from the soil pipe. Robertson later turns to a separate issue: the common wooden cistern lined with lead can introduce a metal into water that was clean when it entered. The tank’s connection to drains and the material touching the water are therefore independent paths. Changing one would not establish that the other was absent.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 772,
-        "label": "McGregor-Robertson 1890, digital leaf 772"
+        "page": 769,
+        "label": "The cistern overflow in the faulty-house plan"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 777,
-        "label": "McGregor-Robertson 1890, digital leaf 777"
+        "label": "Materials used to line cisterns"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 778,
-        "label": "McGregor-Robertson 1890, digital leaf 778"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 779,
-        "label": "McGregor-Robertson 1890, digital leaf 779"
+        "label": "Lead-lined tanks and overflow arrangements"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson traces how linking a drinking-water cistern to drainage could expose its contents to contamination. He treats lead-lined cisterns as a separate concern: the tank material itself could affect water, even apart from the waste connection.",
+      "meaning": "A cistern is a tank that stores water after it has left the well or supply line.",
       "aliases": [
         "Cistern",
         "Cross-connection",
@@ -26963,33 +26903,28 @@
   {
     "id": "wool-trapped-air-mcgregor-1890",
     "category": "anatomy",
-    "title": "Wool insulation: why trapped air matters",
-    "summary": "The book compares loose wool with compressed wool and uses the difference to explain why the space between the fibers helps slow heat loss. It carries the same idea over to clothing: a close fit can compress the insulating layer.",
+    "title": "Why the Air Between Layers Can Keep a Coat Warm",
+    "summary": "Robertson treats air trapped in a woven fabric as part of the insulation. His clothing chapter contrasts loose coverings with tight ones and asks why two thin layers can feel warmer than one of the same combined thickness: the pair leaves another layer of air in between. The same chapter weighs damp cloth before and after exposure, a separate experiment about moisture. Warmth depends not just on the fiber name, but also on the spaces preserved around it.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 782,
-        "label": "McGregor-Robertson 1890, digital leaf 782"
+        "label": "Air held in the cloth and heat transfer"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 784,
-        "label": "McGregor-Robertson 1890, digital leaf 784"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 785,
-        "label": "McGregor-Robertson 1890, digital leaf 785"
+        "label": "Historical measurements of moisture absorbed"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 786,
-        "label": "McGregor-Robertson 1890, digital leaf 786"
+        "label": "Tight fit versus air between layers"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book compares loose wool with compressed wool and uses the difference to explain why the space between the fibers helps slow heat loss. It carries the same idea over to clothing: a close fit can compress the insulating layer.",
+      "meaning": "Insulation depends partly on air held in and between fabrics.",
       "aliases": [
         "Insulation",
         "Wool",
@@ -27000,28 +26935,23 @@
   {
     "id": "poisonous-dyes-and-soap-mcgregor-1890",
     "category": "conditions",
-    "title": "Victorian garment dyes and colored soaps",
-    "summary": "McGregor-Robertson warns about potentially toxic colors in clothing and about certain brightly colored soaps. These are two distinct product concerns. He also distinguishes the skin’s natural oil from the external dirt that washing removes.",
+    "title": "When a Bright Color Meant a Hidden Ingredient",
+    "summary": "The clothing chapter distinguishes arsenic used deliberately in a green pigment from arsenic present as a contaminant of other dyes. In the next chapter, Robertson turns to soap composition rather than treating every brightly colored product as the same risk. He separates oil made by the skin from material it accumulates from outside. Read together, the chapters ask two different questions: what is in the product, and what is being removed from the skin?",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 790,
-        "label": "McGregor-Robertson 1890, digital leaf 790"
+        "label": "Arsenic in historic dyes and their contaminants"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 791,
-        "label": "McGregor-Robertson 1890, digital leaf 791"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 792,
-        "label": "McGregor-Robertson 1890, digital leaf 792"
+        "label": "Soap composition and skin washing"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson warns about potentially toxic colors in clothing and about certain brightly colored soaps. These are two distinct product concerns. He also distinguishes the skin’s natural oil from the external dirt that washing removes.",
+      "meaning": "The example concerns the chemicals used in Victorian goods, not a rule that a particular color identifies a poison.",
       "aliases": [
         "History of cosmetics",
         "Arsenic",
@@ -27032,33 +26962,33 @@
   {
     "id": "water-seal-and-vent-mcgregor-1890",
     "category": "conditions",
-    "title": "Drainage traps and vents: two different jobs",
-    "summary": "A trap holds water to block air from flowing back through a drain. Ventilation provides a separate route for air. The text considers how pressure, accumulated sediment and inaccessible traps could undermine the water seal.",
+    "title": "Why a Drain Trap and a Vent Do Different Jobs",
+    "summary": "In Robertson’s diagrams a dip holds water, which blocks a direct path for air from the drain into the house. The vent supplies a separate path for air rather than expecting pressure to escape through that same water. He also compares trap shapes that retain dirt with arrangements that can be cleared. The failure modes explain the design lesson: owning something called a trap is not the same as keeping a functional water seal.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 758,
-        "label": "McGregor-Robertson 1890, digital leaf 758"
+        "label": "Figure 281 and the water seal"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 759,
-        "label": "McGregor-Robertson 1890, digital leaf 759"
+        "label": "The ventilating trap"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 760,
-        "label": "McGregor-Robertson 1890, digital leaf 760"
+        "label": "Shapes prone to collecting material"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 761,
-        "label": "McGregor-Robertson 1890, digital leaf 761"
+        "label": "Ventilation and pressure acting on the seal"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "A trap holds water to block air from flowing back through a drain. Ventilation provides a separate route for air. The text considers how pressure, accumulated sediment and inaccessible traps could undermine the water seal.",
+      "meaning": "A trap retains water; a vent gives air a route without displacing that water.",
       "aliases": [
         "Water trap",
         "Drainage",
@@ -27068,57 +26998,57 @@
   },
   {
     "id": "mr1890-vocal-folds-and-voice",
-    "title": "Vocal folds: how sound becomes speech",
+    "title": "What Makes a Voice Different From Speech",
     "category": "Anatomy",
-    "summary": "Air sets the vocal folds vibrating to produce a voice. The book distinguishes how high, loud or distinctive that sound is from articulation: shaping it into vowels and consonants.",
+    "summary": "Air from the lungs makes the vocal folds in the larynx vibrate; the resulting sound can vary in pitch or intensity. Robertson gives a second job to the structures higher up: the lips, tongue and palate alter that sound or interrupt the flow of air to make speech sounds. He compares the larynx with a vibrating reed and then illustrates lip and tongue movements. A change in pitch and a change from one consonant to another are not the same mechanical event.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 301,
-        "label": "Vocal Folds and Voice"
+        "label": "Vocal-fold vibration and the reed analogy"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 302,
-        "label": "Vocal Folds and Voice"
+        "label": "Pitch and vocal-fold tension"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 303,
-        "label": "Vocal Folds and Voice"
+        "label": "Lips and tongue in articulation"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Air sets the vocal folds vibrating to produce a voice. The book distinguishes how high, loud or distinctive that sound is from articulation: shaping it into vowels and consonants.",
+      "meaning": "Phonation makes a voiced sound; articulation turns the air and sound into recognizable vowels and consonants.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-pleurisy-and-pleural-fluid",
-    "title": "Pleurisy: friction and fluid around the lung",
+    "title": "Why the Rub of Pleurisy Can Disappear as Fluid Builds",
     "category": "Conditions",
-    "summary": "The pleura is the lining around the lung and inside the chest wall. The author explains why its inflamed surfaces can rub painfully during breathing and describes how findings can change after fluid collects between them.",
+    "summary": "The healthy pleural surfaces slide past each other as the lung moves. Robertson describes inflamed surfaces rubbing and producing a fine sound, sometimes with pain on breathing. If fluid fills the space between them, it separates the surfaces and the rubbing can stop. He then describes different findings on tapping and listening. The disappearance of one noise does not necessarily mean the problem has disappeared; the physical conditions producing the noise may have changed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 304,
-        "label": "Pleurisy and Pleural Fluid"
+        "label": "Pleurisy and the pleural space"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 305,
-        "label": "Pleurisy and Pleural Fluid"
+        "label": "Friction before fluid separates the layers"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 306,
-        "label": "Pleurisy and Pleural Fluid"
+        "label": "Different findings after effusion"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The pleura is the lining around the lung and inside the chest wall. The author explains why its inflamed surfaces can rub painfully during breathing and describes how findings can change after fluid collects between them.",
+      "meaning": "The pleura covers the lung and lines the chest wall; an effusion is fluid between those layers.",
       "aliases": []
     }
   },
@@ -45915,18 +45845,17 @@
   {
     "id": "gunn-1863-cordial-sweet-flag",
     "category": "physicians",
-    "title": "Sweet flag and nineteenth-century nursery cordials",
-    "summary": "Gunn names sweet flag (Acorus, or calamus) and calls the popular patent products Bateman’s Drops and Godfrey’s Cordial injurious. The passage shows his critique of branded nursery remedies, not validation of his alternative.",
+    "title": "Sweet flag and Gunn’s objection to branded nursery remedies",
+    "summary": "Gunn calls the aromatic root of sweet flag ‘calamus’ and discusses its historical use for intestinal wind. In that entry he singles out Bateman’s Drops and Godfrey’s Cordial as injurious, offering a plant preparation in their place. The passage documents criticism of proprietary nursery products; his confidence in the substitute is an opinion, not a safety comparison.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 789,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 789"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn names sweet flag (Acorus, or calamus) and calls the popular patent products Bateman’s Drops and Godfrey’s Cordial injurious. The passage shows his critique of branded nursery remedies, not validation of his alternative.",
       "aliases": [
         "Sweet flag and nineteenth-century nursery cordials"
       ]
@@ -45935,33 +45864,32 @@
   {
     "id": "gunn-1863-cinnamon-cloves-aromatics",
     "category": "physicians",
-    "title": "When the same spices stocked kitchens and apothecaries",
-    "summary": "Gunn describes familiar aromatics including cardamom, caraway, coriander, cinnamon, and cloves. He records both ordinary flavoring and their use to improve the taste of older compounds or to address digestive complaints.",
+    "title": "Seeds, bark and flower buds: why familiar spices appear in the dispensatory",
+    "summary": "Gunn describes caraway and coriander as seeds used to improve the taste of less pleasant medicines; he contrasts fragrant dried coriander seed with the smell of the bruised fresh plant. Cinnamon is bark, while cloves are unopened flower buds. The chapter connects kitchen flavorings with pharmacy purposes without reducing all aromatics to a single part of a plant or a single use.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 809,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 809"
       },
       {
         "book": "gunn-1863",
         "page": 810,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 810"
       },
       {
         "book": "gunn-1863",
         "page": 811,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 811"
       },
       {
         "book": "gunn-1863",
         "page": 812,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 812"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes familiar aromatics including cardamom, caraway, coriander, cinnamon, and cloves. He records both ordinary flavoring and their use to improve the taste of older compounds or to address digestive complaints.",
       "aliases": [
         "Aromatics between the kitchen and the apothecary"
       ]
@@ -45970,28 +45898,27 @@
   {
     "id": "gunn-1863-american-african-colombo",
     "category": "physicians",
-    "title": "American colombo and imported African calumba",
-    "summary": "Gunn distinguishes the tall American Frasera from the African climbing plant commonly sold by druggists. Although the dried roots looked similar, he questioned the idea that the imported kind was stronger.",
+    "title": "American and African colombo could look alike at the drugstore",
+    "summary": "Gunn’s American colombo is a tall upright Frasera with whorls of leaves. The usual imported kind is a Southeast African climbing plant with a fleshy root. He says their dried roots looked much alike once cut for sale and doubts the imported root was better or stronger. A resemblance in the drugstore did not mean the medicines came from the same plant.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 765,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 765"
       },
       {
         "book": "gunn-1863",
         "page": 814,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 814"
       },
       {
         "book": "gunn-1863",
         "page": 815,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 815"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes the tall American Frasera from the African climbing plant commonly sold by druggists. Although the dried roots looked similar, he questioned the idea that the imported kind was stronger.",
       "aliases": [
         "American colombo and imported African calumba"
       ]
@@ -46000,18 +45927,17 @@
   {
     "id": "gunn-1863-touch-me-not-seedpods",
     "category": "physicians",
-    "title": "How touch-me-not got its name",
-    "summary": "Gunn describes pale flowers with orange spots and soft, juicy stems, then pictures the ripe pods bursting at a touch and scattering their seeds.",
+    "title": "The bursting seedpods that gave touch-me-not its name",
+    "summary": "Gunn describes juicy, almost translucent stems and hood-shaped pale yellow flowers dotted with dark orange. The ripe pods burst when touched and send seeds outward, giving the plant its name. This detail tells a reader what the plant does and why the label stuck; the historical uses recorded beside it are a separate matter.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 820,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 820"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes pale flowers with orange spots and soft, juicy stems, then pictures the ripe pods bursting at a touch and scattering their seeds.",
       "aliases": [
         "How touch-me-not got its name"
       ]
@@ -46020,23 +45946,22 @@
   {
     "id": "gunn-1863-collodion-liquid-cuticle",
     "category": "physicians",
-    "title": "Collodion, the nineteenth-century ‘liquid cuticle’",
-    "summary": "Gunn describes a bottled surgical material that dried to a flexible, transparent film, explaining why it was called an artificial skin or liquid cuticle.",
+    "title": "How ‘liquid cuticle’ became a flexible film",
+    "summary": "Gunn describes collodion as a bottled liquid that dries to a transparent, flexible film when its volatile solvent evaporates. The finished layer adheres to the surface and shields it from air and water in his account. ‘Artificial skin’ means an external covering here, not new tissue grown or a remedy absorbed into the body.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 822,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 822"
       },
       {
         "book": "gunn-1863",
         "page": 823,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 823"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a bottled surgical material that dried to a flexible, transparent film, explaining why it was called an artificial skin or liquid cuticle.",
       "aliases": [
         "Collodion, the nineteenth-century ‘liquid cuticle’"
       ]
@@ -46045,23 +45970,22 @@
   {
     "id": "gunn-1863-foxglove-digitalis-poison",
     "category": "physicians",
-    "title": "Foxglove and signs of digitalis poisoning",
-    "summary": "Gunn describes foxglove’s purple flowering spike and records nausea, slow or feeble pulse, impaired sight and confusion among the dangers of excessive exposure. His account also documents the plant’s historical association with dropsy and cardiac symptoms.",
+    "title": "Foxglove: the flowering spike and signs Gunn associated with poisoning",
+    "summary": "Gunn recognizes foxglove by its spike of bluish-purple flowers and calls the preparation digitalis. His older references to dropsy and a slowed pulse sit alongside effects he describes as dangerous: vomiting, extreme weakness, slow or feeble pulse, and in severe cases delirium or convulsions. This is why the entry’s ornamental plant and the concentrated drug must not be treated like an ordinary household herb.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 826,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 826"
       },
       {
         "book": "gunn-1863",
         "page": 827,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 827"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes foxglove’s purple flowering spike and records nausea, slow or feeble pulse, impaired sight and confusion among the dangers of excessive exposure. His account also documents the plant’s historical association with dropsy and cardiac symptoms.",
       "aliases": [
         "Foxglove and signs of digitalis poisoning"
       ]
@@ -46070,23 +45994,22 @@
   {
     "id": "gunn-1863-two-elders",
     "category": "physicians",
-    "title": "Dwarf elder and common elder in Gunn’s flora",
-    "summary": "The adjacent entries distinguish Aralia hispida from Sambucus canadensis. Gunn describes the little bristly plant separately from the taller, pithy-stemmed shrub whose stems were used for tapping sugar trees and making toys.",
+    "title": "Bristly elder and common elder in Gunn’s adjacent entries",
+    "summary": "Gunn’s Aralia hispida is a short plant with bristles along the woody lower stem; its black berries have three irregular seeds in his description. His common elder, Sambucus canadensis, is taller, with clusters of white flowers and jointed stems full of spongy pith. He mentions using those stems for sugar-tree spiles and popguns. The shared name ‘elder’ is not a botanical identification.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 829,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 829"
       },
       {
         "book": "gunn-1863",
         "page": 830,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 830"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The adjacent entries distinguish Aralia hispida from Sambucus canadensis. Gunn describes the little bristly plant separately from the taller, pithy-stemmed shrub whose stems were used for tapping sugar trees and making toys.",
       "aliases": [
         "Dwarf elder and common elder in Gunn’s flora"
       ]
@@ -46095,18 +46018,17 @@
   {
     "id": "gunn-1863-flax-linseed",
     "category": "physicians",
-    "title": "Flaxseed mucilage versus linseed oil",
-    "summary": "Gunn describes two materials from the same seed. The slippery, water-based mucilage and the pressed oil are separate preparations with different roles in the book.",
+    "title": "Water drew out flax mucilage; pressing produced linseed oil",
+    "summary": "Gunn describes flaxseed yielding a slippery mucilage in water, then treats linseed oil as a distinct product of the seed. His household entries call the mucilage a soothing preparation in some irritated conditions and discuss oil in a separate application for burns. A reader following the old terminology should not substitute pressed oil when the author says flaxseed tea.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 833,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 833"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes two materials from the same seed. The slippery, water-based mucilage and the pressed oil are separate preparations with different roles in the book.",
       "aliases": [
         "Flaxseed mucilage versus linseed oil"
       ]
@@ -46115,23 +46037,22 @@
   {
     "id": "gunn-1863-ginger-preparations",
     "category": "physicians",
-    "title": "Ginger syrup and ginger pop",
-    "summary": "Gunn gives ginger a place in both the pharmacy and kitchen: it flavors unpleasant preparations, appears in Thomsonian Composition Powders and supplies a drink he calls ginger pop.",
+    "title": "Ginger as a pharmacy flavoring and a household drink",
+    "summary": "Gunn says ginger could cover the unpleasant taste of a medicine and places it among ingredients used to warm or flavor older compounds. On the next page he gives a separate household drink called ginger beer or ‘ginger pop,’ with yeast and cream of tartar. The ingredient stayed the same, but its purpose changed from making a mixture easier to take to giving a beverage its flavor.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 835,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 835"
       },
       {
         "book": "gunn-1863",
         "page": 836,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 836"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn gives ginger a place in both the pharmacy and kitchen: it flavors unpleasant preparations, appears in Thomsonian Composition Powders and supplies a drink he calls ginger pop.",
       "aliases": [
         "Ginger syrup and ginger pop"
       ]
@@ -46140,23 +46061,22 @@
   {
     "id": "gunn-1863-goldenseal-and-goldthread",
     "category": "physicians",
-    "title": "Goldenseal and goldthread are not the same plant",
-    "summary": "Gunn compares two bitter medicinal materials but distinguishes goldenseal’s knobby yellow root and red fruit from the golden, thread-like root of the small evergreen goldthread.",
+    "title": "A knobby yellow root versus golden threads",
+    "summary": "Gunn describes goldenseal as having a crooked, knobby root that is bright yellow inside and a fruit resembling a red raspberry. Goldthread is a small evergreen with fine yellow creeping roots, which he likens to threads. Both appear among bitter medicines, but the shapes and growth of their roots tell the reader why one is not another name for the other.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 837,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 837"
       },
       {
         "book": "gunn-1863",
         "page": 838,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 838"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn compares two bitter medicinal materials but distinguishes goldenseal’s knobby yellow root and red fruit from the golden, thread-like root of the small evergreen goldthread.",
       "aliases": [
         "Goldenseal and goldthread are not the same plant"
       ]
@@ -46165,28 +46085,27 @@
   {
     "id": "gunn-1863-american-grape-culture",
     "category": "physicians",
-    "title": "Catawba, Isabella and American grape growing",
-    "summary": "Gunn gives examples from Cincinnati, lists named American varieties and their regional aliases, and compares where they grow well and how they were used at the table or in wine.",
+    "title": "Catawba, Alexander and the regional names of American grapes",
+    "summary": "Gunn puts Catawba first for both table use and wine and describes its cultivation around Cincinnati. He calls Alexander coarser and pulpier at the table but suitable for red wine, while listing Cape Grape in Cincinnati and Constancia in Vevay as names for it. White Scuppernong gets a separate place as a Southern wine grape. The list preserves what the names meant in different markets, not just a set of cultivar names.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 840,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 840"
       },
       {
         "book": "gunn-1863",
         "page": 849,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 849"
       },
       {
         "book": "gunn-1863",
         "page": 850,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 850"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn gives examples from Cincinnati, lists named American varieties and their regional aliases, and compares where they grow well and how they were used at the table or in wine.",
       "aliases": [
         "Catawba, Isabella and American grape growing"
       ]
@@ -46195,28 +46114,27 @@
   {
     "id": "gunn-1863-hemlock-pitch-versus-conium",
     "category": "physicians",
-    "title": "Hemlock the tree and poison hemlock the herb",
-    "summary": "Gunn uses ‘hemlock’ for the northern tanning tree that yields Canada pitch, but gives poisonous Conium maculatum its own entry. The historical shared name does not make the plants related or interchangeable.",
+    "title": "Hemlock the tanning tree versus poison hemlock",
+    "summary": "Gunn’s northern hemlock tree supplies bark for tanning and a dark resin traded as Canada pitch, which he discusses under plasters. In a different entry ‘poison hemlock’ means Conium maculatum, a spotted-stem herb he explicitly calls a narcotic poison. The word hemlock, without the species or the material named, does not identify the substance.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 822,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 822"
       },
       {
         "book": "gunn-1863",
         "page": 852,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 852"
       },
       {
         "book": "gunn-1863",
         "page": 853,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 853"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses ‘hemlock’ for the northern tanning tree that yields Canada pitch, but gives poisonous Conium maculatum its own entry. The historical shared name does not make the plants related or interchangeable.",
       "aliases": [
         "Hemlock the tree and poison hemlock the herb"
       ]
@@ -46225,18 +46143,17 @@
   {
     "id": "gunn-1863-hop-lupuline",
     "category": "physicians",
-    "title": "Hop pillows and the yellow powder called ‘lupuline’",
-    "summary": "Gunn records the household tradition of stuffing pillows with hops to encourage sleep. He also gives a name to the yellow powder found among the scales of hop heads: ‘lupuline.’",
+    "title": "Hop pillows and the yellow grains called lupuline",
+    "summary": "Gunn reports the household belief that a pillow stuffed with hops might aid sleep. Separately, he identifies lupuline as the fine yellow granular powder among the scales of the hop heads and discusses pharmacy preparations made with it. The pillow story and a named material from the cone answer different questions: what households tried and what druggists meant.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 853,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 853"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn records the household tradition of stuffing pillows with hops to encourage sleep. He also gives a name to the yellow powder found among the scales of hop heads: ‘lupuline.’",
       "aliases": [
         "Hops, lupuline and a folklore sleep pillow"
       ]
@@ -46245,28 +46162,27 @@
   {
     "id": "gunn-1863-apocynum-two-species",
     "category": "physicians",
-    "title": "How Gunn distinguished two plants called Indian hemp",
-    "summary": "Gunn compares Indian hemp (Apocynum cannabinum) with Bitter Root (Apocynum androsaemifolium). He says they can grow together but distinguishes them by the shape and undersides of their leaves and by their flowers.",
+    "title": "Two Apocynum species Gunn says can grow together",
+    "summary": "Gunn says Indian hemp and bitter root can share a site and have similarly tough bark and pods. He distinguishes his Indian hemp by leaves pointed at both ends and whitish underneath; bitter root has a blunter leaf base and dark green, smooth leaf surfaces. Their flowers also differ in his key. Location and a common name alone were not enough to tell the plants apart.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 756,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 756"
       },
       {
         "book": "gunn-1863",
         "page": 857,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 857"
       },
       {
         "book": "gunn-1863",
         "page": 858,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 858"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn compares Indian hemp (Apocynum cannabinum) with Bitter Root (Apocynum androsaemifolium). He says they can grow together but distinguishes them by the shape and undersides of their leaves and by their flowers.",
       "aliases": [
         "Two Apocynum species under overlapping hemp names"
       ]
@@ -46275,18 +46191,17 @@
   {
     "id": "gunn-1863-jalap-xalapa",
     "category": "physicians",
-    "title": "How a Mexican vine took its drugstore name from Xalapa",
-    "summary": "Gunn links jalap powder to a vine growing near Xalapa in Veracruz. He also says that mayapple preparations had begun to displace it in practice by his time.",
+    "title": "From Xalapa vine to powdered jalap at the drugstore",
+    "summary": "Gunn links the name jalap to Xalapa, Veracruz, where he says the vine grew. The drugstore powder came from its root and was classed as a drastic purgative, with cramping and nausea among effects he notes. He says mayapple and its concentrate podophyllin were already displacing it in his practice. That traces both the name and a change in nineteenth-century pharmacy.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 860,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 860"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn links jalap powder to a vine growing near Xalapa in Veracruz. He also says that mayapple preparations had begun to displace it in practice by his time.",
       "aliases": [
         "Jalap and its name from Xalapa"
       ]
@@ -46295,28 +46210,27 @@
   {
     "id": "gunn-1863-lobelia-historical-debate",
     "category": "physicians",
-    "title": "Lobelia and the nineteenth-century debate",
-    "summary": "Gunn discusses Penobscot knowledge as he understood it, the botanical name, Samuel Thomson’s popularization and the debate over use. He quotes individual physicians and records the plant’s severe effects; the anecdotes do not establish safety or efficacy.",
+    "title": "Lobelia: how Gunn distinguished an old use from a universal remedy",
+    "summary": "Gunn credits Penobscot tradition, as he understood it, with knowledge of lobelia as an emetic and for colic, and credits Samuel Thomson with making the herb widely known. He nevertheless criticizes Thomson’s followers for using it indiscriminately. He quotes asthma stories but also records nausea, vomiting and other forceful effects. Reports of relief and evidence that an herb is safe across conditions are different things.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 866,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 866"
       },
       {
         "book": "gunn-1863",
         "page": 867,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 867"
       },
       {
         "book": "gunn-1863",
         "page": 868,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 868"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn discusses Penobscot knowledge as he understood it, the botanical name, Samuel Thomson’s popularization and the debate over use. He quotes individual physicians and records the plant’s severe effects; the anecdotes do not establish safety or efficacy.",
       "aliases": [
         "Lobelia and the nineteenth-century debate"
       ]
@@ -46324,29 +46238,28 @@
   },
   {
     "id": "gunn1863-gunn-cancer-appearance",
-    "title": "Cancerous ulcers and a nineteenth-century theory of their cause",
+    "title": "What Gunn noticed in open cancer sores and what he only theorized",
     "category": "history",
-    "summary": "Gunn describes lesions with hard edges, changes in discharge, and pain. He observes that some progressed slowly and others rapidly, but his suggestion that ‘animalcules’ caused them belongs to a historical theory.",
+    "summary": "Gunn describes some open sores as hard-edged and jagged, with thin discharge, shooting pain and a surface that could bleed. He also notes that changes proceeded quickly in some cases and slowly in others. A later discussion repeats a theory involving microscopic ‘animalcules.’ The details about the appearance and course are observations; the theory is not proof of what caused the lesions.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 381,
-        "label": "Observed lesion characteristics"
+        "label": "Gunn 1863, digital leaf 381"
       },
       {
         "book": "gunn-1863",
         "page": 382,
-        "label": "Different rates and historical names"
+        "label": "Gunn 1863, digital leaf 382"
       },
       {
         "book": "gunn-1863",
         "page": 383,
-        "label": "Animalcule hypothesis"
+        "label": "Gunn 1863, digital leaf 383"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn describes lesions with hard edges, changes in discharge, and pain. He observes that some progressed slowly and others rapidly, but his suggestion that ‘animalcules’ caused them belongs to a historical theory.",
       "aliases": [
         "cancer terminology",
         "rose cancer",
@@ -46356,29 +46269,28 @@
   },
   {
     "id": "gunn1863-gunn-dandelion-liver",
-    "title": "Dandelion in Gunn's liver and dropsy sections",
+    "title": "Why Gunn discussed dandelion under both liver complaints and dropsy",
     "category": "botanical",
-    "summary": "Gunn discusses dandelion separately for suspected liver disorders and for dropsy, associating it with bile, digestion and urine in the book's historical framework. The passage records uses rather than establishing efficacy.",
+    "summary": "Gunn describes using dandelion for what he called sluggish liver action and weak digestion. In the dropsy discussion he instead emphasizes scant, dark urine sometimes leaving a pink sediment, and describes the plant as a diuretic. The same plant appears under two headings because he assigned it two different intended roles. His reported successes do not identify a diagnosis or establish an effect.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 393,
-        "label": "Dandelion and liver"
+        "label": "Gunn 1863, digital leaf 393"
       },
       {
         "book": "gunn-1863",
         "page": 394,
-        "label": "Older name and dropsy discussion"
+        "label": "Gunn 1863, digital leaf 394"
       },
       {
         "book": "gunn-1863",
         "page": 397,
-        "label": "Urine and digestion"
+        "label": "Gunn 1863, digital leaf 397"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Gunn discusses dandelion separately for suspected liver disorders and for dropsy, associating it with bile, digestion and urine in the book's historical framework. The passage records uses rather than establishing efficacy.",
       "aliases": [
         "dandelion",
         "Leontodon",
@@ -46388,29 +46300,28 @@
   },
   {
     "id": "gunn1863-gunn-jaundice-bile",
-    "title": "The observations and explanation in Gunn’s jaundice account",
+    "title": "Yellow urine and clay-colored stool in Gunn’s account of jaundice",
     "category": "symptom",
-    "summary": "Gunn observes changes in urine, stool, and taste. He explains some cases through obstruction of bile flow and discusses jaundice during pregnancy separately.",
+    "summary": "Gunn contrasts yellowed eyes and skin and urine that could stain linen with stools he describes as pale as clay. He thinks blocked bile ducts explain some cases because bile cannot reach its usual outlet into the intestine. He separately offers a theory for jaundice during pregnancy. The value of the account is the linked color changes and the proposed route, not his reassurance about every such case.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 403,
-        "label": "Signs described"
+        "label": "Gunn 1863, digital leaf 403"
       },
       {
         "book": "gunn-1863",
         "page": 404,
-        "label": "Ducts and obstruction"
+        "label": "Gunn 1863, digital leaf 404"
       },
       {
         "book": "gunn-1863",
         "page": 406,
-        "label": "Pregnancy mentioned"
+        "label": "Gunn 1863, digital leaf 406"
       }
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Gunn observes changes in urine, stool, and taste. He explains some cases through obstruction of bile flow and discusses jaundice during pregnancy separately.",
       "aliases": [
         "jaundice",
         "bile ducts",
@@ -46420,29 +46331,28 @@
   },
   {
     "id": "gunn1863-gunn-asthma-nocturnal",
-    "title": "Nocturnal asthma and recurrent attacks",
+    "title": "Why timing and phlegm mattered in Gunn’s asthma chapter",
     "category": "ailment",
-    "summary": "Gunn notes that an attack often came at night with difficulty breathing or speaking. He distinguishes recurring episodes with phlegm from those without it and emphasizes tracking how the attack changes.",
+    "summary": "Gunn describes waking with tightness and wheezing, sitting up for air and having trouble speaking while breath is short. In some accounts phlegm comes up as a spell eases; he separates these from attacks that end without mucus. A person could go about usual work during the day before another nighttime attack. The timing and course are more informative than the word wheeze by itself.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 409,
-        "label": "Nighttime onset and speech difficulty"
+        "label": "Gunn 1863, digital leaf 409"
       },
       {
         "book": "gunn-1863",
         "page": 410,
-        "label": "Recurrence and expectoration"
+        "label": "Gunn 1863, digital leaf 410"
       },
       {
         "book": "gunn-1863",
         "page": 411,
-        "label": "Sequence of attacks"
+        "label": "Gunn 1863, digital leaf 411"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn notes that an attack often came at night with difficulty breathing or speaking. He distinguishes recurring episodes with phlegm from those without it and emphasizes tracking how the attack changes.",
       "aliases": [
         "asthma",
         "shortness of breath",
@@ -46601,33 +46511,22 @@
   {
     "id": "gunn-1863-butterflyweed-and-milkweed",
     "category": "physicians",
-    "title": "Butterfly weed and common milkweed",
-    "summary": "Gunn separates bright orange pleurisy root or butterfly weed from the larger common milkweed with floss-filled pods and milky sap. The shared genus in the book is not a reason to treat the historical uses as interchangeable.",
+    "title": "Orange butterfly weed and the milkweed with floss-filled pods",
+    "summary": "Gunn identifies butterfly weed, or pleurisy root, by bright orange flower clusters. His common milkweed has a smooth stalk, pale purple flowers, milky sap and large pods filled with silky material and seeds. He records chest complaints under the first root and water retention under the second. Both occur under Asclepias in the book, but neither the plant descriptions nor the historical uses are interchangeable.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 775,
-        "label": "Open Gunn’s account"
-      },
-      {
-        "book": "gunn-1863",
         "page": 877,
-        "label": "Open Gunn’s account"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 878,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 877"
       },
       {
         "book": "gunn-1863",
         "page": 887,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 887"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn separates bright orange pleurisy root or butterfly weed from the larger common milkweed with floss-filled pods and milky sap. The shared genus in the book is not a reason to treat the historical uses as interchangeable.",
       "aliases": [
         "Butterfly weed and common milkweed"
       ]
@@ -46636,18 +46535,17 @@
   {
     "id": "gunn-1863-nutmeg-and-mace",
     "category": "physicians",
-    "title": "Nutmeg and mace from one fruit",
-    "summary": "Gunn explains that nutmeg is the kernel, while mace comes from the outer covering. Both passed through apothecaries as well as ordinary stores.",
+    "title": "Nutmeg and mace come from different parts of the same fruit",
+    "summary": "Gunn identifies nutmeg as the kernel and mace as the covering around it. Both were sold in ordinary shops and apothecaries. He describes nutmeg as flavoring drinks and foods for people recovering from illness as well as older syrups. The distinction between the two spices is anatomical, not two different trees or just two names for one powder.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 881,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 881"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn explains that nutmeg is the kernel, while mace comes from the outer covering. Both passed through apothecaries as well as ordinary stores.",
       "aliases": [
         "Nutmeg and mace from one fruit"
       ]
@@ -46656,18 +46554,17 @@
   {
     "id": "gunn-1863-nutgalls-ink-balls",
     "category": "physicians",
-    "title": "Why the druggist’s ‘ink balls’ grew on oak trees",
-    "summary": "Gunn describes the imported nutgalls sold by druggists, credits insects with forming them, and records similar growths he noticed on local oaks.",
+    "title": "How Gunn thought an insect made an ‘ink-ball’",
+    "summary": "Gunn describes bluish or lead-colored nutgalls imported through Mediterranean ports. He connects them to insects puncturing young oak twigs to deposit eggs and compares them with similar growths he saw on American oaks. ‘Ink-balls’ names those oak growths in the drugstore list, not fruit produced by the tree in the usual way.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 882,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 882"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes the imported nutgalls sold by druggists, credits insects with forming them, and records similar growths he noticed on local oaks.",
       "aliases": [
         "Oak galls, the druggist’s ‘ink balls’"
       ]
@@ -46676,33 +46573,27 @@
   {
     "id": "gunn-1863-quinine-cinchona",
     "category": "physicians",
-    "title": "From Peruvian bark to quinine",
-    "summary": "Gunn distinguishes imported cinchona bark from its concentrated quinine product and says the latter was increasingly used for ague. He also includes a discovery story and records ringing or buzzing in the ears as an unwanted effect.",
+    "title": "Why quinine began to replace powdered cinchona bark in Gunn’s book",
+    "summary": "Gunn pairs Peruvian bark, an imported cinchona product, with quinine sulfate, a concentrated crystalline powder obtained from it. The powder had become easier to administer than the larger amount of bark and was widely used for intermittent chills and fever. Gunn also records ringing or buzzing in the ears after large amounts. His account separates trade in the raw bark, the chemical product, and an observed unwanted effect.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 889,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 889"
       },
       {
         "book": "gunn-1863",
         "page": 890,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 890"
       },
       {
         "book": "gunn-1863",
         "page": 895,
-        "label": "Open Gunn’s account"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 896,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 895"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes imported cinchona bark from its concentrated quinine product and says the latter was increasingly used for ague. He also includes a discovery story and records ringing or buzzing in the ears as an unwanted effect.",
       "aliases": [
         "From Peruvian bark to quinine"
       ]
@@ -46711,23 +46602,22 @@
   {
     "id": "gunn-1863-quassia-cup",
     "category": "physicians",
-    "title": "The quassia cup in the nineteenth-century drugstore",
-    "summary": "The book describes cups made of bitter wood and sold by druggists. The object was meant to impart its bitter flavor to water as part of historical restorative practices.",
+    "title": "A cup that gave its own bitterness to water",
+    "summary": "Gunn describes quassia sold as pale, odorless chips and also as cups turned from the same bitter wood. Water left in a quassia cup picked up the bitter taste, so the cup itself was the drugstore object rather than just a serving vessel. He places it in older restorative practice for weak digestion and convalescence without providing a test that the bitter taste helped those conditions.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 893,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 893"
       },
       {
         "book": "gunn-1863",
         "page": 894,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 894"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes cups made of bitter wood and sold by druggists. The object was meant to impart its bitter flavor to water as part of historical restorative practices.",
       "aliases": [
         "The quassia cup in the nineteenth-century drugstore"
       ]
@@ -46736,18 +46626,17 @@
   {
     "id": "gunn-1863-rose-conserve",
     "category": "physicians",
-    "title": "Rose-water, conserve and otto of roses",
-    "summary": "Gunn distinguishes three rose products and their pharmacy roles: rose-water in lotions, conserve as a base for pills and fragrant rose oil in perfumery.",
+    "title": "Rose-water, rose conserve and attar served different purposes",
+    "summary": "Gunn identifies the fragrant petal of the hundred-leaved rose as the starting material. Rose-water goes into lotions, often for its fragrance; sweet rose conserve is chiefly a paste that helps form pills; the costly scented oil, his ‘Otto of Roses,’ goes into perfumery. The same flower supplied a liquid, a pill base and a fragrance.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 899,
-        "label": "Open Gunn’s account"
+        "label": "Gunn 1863, digital leaf 899"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes three rose products and their pharmacy roles: rose-water in lotions, conserve as a base for pills and fragrant rose oil in perfumery.",
       "aliases": [
         "Rose-water, conserve and otto of roses"
       ]
@@ -48265,8 +48154,8 @@
   {
     "id": "stout-palpitation",
     "category": "symptom",
-    "title": "Palpitation or fluttering of the heart",
-    "summary": "The book contrasts a symptom of structural heart disease with palpitations attributed to nervous, emotional or digestive disturbances. It describes a forceful, rapid flutter that can accompany shortness of breath.",
+    "title": "A racing or pounding heart did not tell Stout the cause",
+    "summary": "Stout describes a distinct complaint of rapid, forceful beating, sometimes with breathlessness. He separates people he thought had a disease of the heart from others whose attacks came with emotion, indigestion, or weakness after blood loss. Those are starting points for his inquiry, not diagnoses that can be made from how hard a heartbeat feels.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48291,8 +48180,8 @@
   {
     "id": "stout-stout-breast-pang",
     "category": "condition",
-    "title": "Angina pectoris, once called ‘breast pang’",
-    "summary": "Stout describes attacks of chest pain that can travel to the shoulder, arm, or back, sometimes with cold sweats and distress. He identifies exertion as one trigger and discusses disease of the heart or arteries among possible explanations.",
+    "title": "‘Breast pang’: chest pain that spread beyond the chest",
+    "summary": "Stout describes a sudden painful attack that might extend to a shoulder or arm, back, or even beyond. He mentions cold sweat and the feeling of being in grave danger. In the same entry, he lists such triggers as running uphill or straining and considers changes to the heart and its vessels. The old term is the heading he used for this group of observations.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48317,8 +48206,8 @@
   {
     "id": "stout-stout-hemoptysis",
     "category": "symptom",
-    "title": "Coughing blood and vomiting blood in Stout",
-    "summary": "Stout distinguishes blood brought up by coughing, sometimes bright or frothy, from blood mixed with stomach contents. He does not reduce either pattern to a single cause.",
+    "title": "Coughing up blood versus vomiting it",
+    "summary": "Stout contrasts blood coughed up through the airway, which he describes as sometimes light red and frothy, with blood vomited from the stomach, often dark and mixed with its contents. He also notices that a tickle in the airway may precede a cough. These are clues to the source, not a diagnosis or a dependable rule based on color alone.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48343,8 +48232,8 @@
   {
     "id": "stout-stout-asthma",
     "category": "condition",
-    "title": "Dry and moist asthma in Stout",
-    "summary": "Stout records episodic, frequently nocturnal wheeze and chest constriction, differentiating attacks by speed of onset and sputum. He notes dust, smoke, irritant vapor and exertion.",
+    "title": "Asthma attacks in Stout’s night-time account",
+    "summary": "Stout describes people waking with tightness and a wheeze, sometimes going to a door or window because they felt short of air. He distinguishes abrupt dry attacks from slower attacks with secretions and lists dusty or smoky air, irritating vapors, and exertion as triggers. His two labels describe patterns, not two settled modern types of asthma.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48374,8 +48263,8 @@
   {
     "id": "stout-stout-hydrothorax",
     "category": "condition",
-    "title": "Dropsy of the chest or hydrothorax",
-    "summary": "The text distinguishes fluid in the chest from generalized dropsy, but notes they can coexist. It observes exertional or positional breathlessness and sometimes swelling elsewhere.",
+    "title": "‘Dropsy of the chest’ meant fluid in a particular place",
+    "summary": "Stout calls fluid collecting in the chest hydrothorax and says it can occur alone or alongside generalized swelling. He records breathlessness on exertion and worse trouble in some lying positions. His ‘dropsy’ terminology describes fluid accumulation; in this chapter the location, rather than the fact that the person also has swelling elsewhere, supplies the name.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48405,8 +48294,8 @@
   {
     "id": "stout85-lead-colic",
     "category": "reference",
-    "title": "A lead-exposure clue inside the colic chapter",
-    "summary": "The author distinguishes a colic associated with workshop lead exposure from ordinary flatulent complaints. The pages show how an occupation could help an 1880s reader interpret what otherwise appeared to be a bowel disorder.",
+    "title": "How lead-related colic appeared in Stout’s treatment chapters",
+    "summary": "Stout’s chapter on treating colic gives ‘painter’s or lead colic’ a separate mention even while borrowing parts of its historical treatment from the bilious category. That placement is revealing: a similar symptom could lead to similar period remedies, but a painter’s workplace exposure gave the complaint a different suspected cause. The recipes do not establish that the exposure was removed.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48431,8 +48320,8 @@
   {
     "id": "stout85-jaundice-signs",
     "category": "symptoms",
-    "title": "Why Stout looked at eyes, urine and stool together",
-    "summary": "The jaundice entry groups yellow skin or eyes with saffron-colored urine and pale stool, then names an obstructed gall duct among possible explanations in the period text.",
+    "title": "What yellow eyes, dark urine, and pale stools suggested to Stout",
+    "summary": "Stout describes jaundice with yellow skin or eyes, saffron-colored urine, and pale stools. He lists interference with the normal passage of bile into the bowel as one explanation. That mechanism helps explain why stool color mattered to him; it does not turn the list of signs into proof of a blocked duct in every case.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48452,8 +48341,8 @@
   {
     "id": "stout85-cholera-categories",
     "category": "reference",
-    "title": "Cholera morbus was printed separately from epidemic cholera",
-    "summary": "The manual distinguishes a seasonal bowel syndrome then termed cholera morbus from epidemic cholera with a separately described collapse stage. Neither title should be read as an automatic modern diagnosis.",
+    "title": "Cholera morbus and epidemic cholera were different entries",
+    "summary": "Stout uses ‘cholera morbus’ for a vomiting-and-bowel syndrome described especially in warm weather. He discusses epidemic cholera separately and identifies a collapse stage with extreme weakness and a nearly imperceptible pulse. The two headings show why ‘cholera’ in an older household record must be read with the date, setting, and details.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48489,8 +48378,8 @@
   {
     "id": "stout85-hernia-vocabulary",
     "category": "reference",
-    "title": "Reducible, irreducible, strangulated",
-    "summary": "Three terms describe different conditions of a protrusion in the historical chapter. The text distinguishes one that returns from one that remains trapped, and reserves strangulated for constriction with more serious implications.",
+    "title": "Reducible, irreducible, and strangulated hernias",
+    "summary": "Stout calls a protrusion reducible if it can return through the opening and irreducible if it stays trapped outside. He reserves strangulated for a constricted protrusion, a further complication rather than simply another word for stuck. The three terms distinguish what has happened to the protruding tissue, not where on the abdomen it appears.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48515,8 +48404,8 @@
   {
     "id": "stout85-retention",
     "category": "symptoms",
-    "title": "Urinary retention and incontinence are different symptoms",
-    "summary": "Stout separates difficulty or inability to pass urine from involuntary leakage. The incontinence entry includes nighttime wetting in children.",
+    "title": "Urinary retention and enuresis were not the same complaint",
+    "summary": "Stout puts difficulty or inability to pass urine under retention, discussing inflammation around the bladder outlet and what he calls bladder paralysis. Enuresis is urine passing involuntarily, and his neighboring entry discusses children who wet at night. The distinction is whether urine is being held back or escaping unexpectedly.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48541,8 +48430,8 @@
   {
     "id": "stout85-local-school",
     "category": "reference",
-    "title": "How a Chicago teaching example reached household readers",
-    "summary": "Stout attributes one example to Hahnemann Medical College in Chicago. Its place in a chapter organized by competing schools shows how teaching material from one school traveled into a family handbook.",
+    "title": "How a Chicago medical school’s teaching entered a household manual",
+    "summary": "For delayed or obstructed menstruation, Stout prints an example he attributes specifically to Hahnemann Medical College in Chicago. It appears among recommendations divided by school, not in the shared description of symptoms. That placement helps readers tell a local teaching practice from a finding Stout believed everybody could observe.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48573,8 +48462,8 @@
   {
     "id": "stout85-menstrual-labels",
     "category": "reference",
-    "title": "Menorrhagia and dysmenorrhoea were not synonyms",
-    "summary": "The manual defines the former by unusually heavy flow and the latter by difficulty or pain. The source explicitly acknowledges that the usual amount of flow can vary among individuals.",
+    "title": "Heavy flow and painful flow: two different menstrual headings",
+    "summary": "Stout uses menorrhagia for flow he considers immoderate and dysmenorrhea for difficult or painful menstruation. He explicitly says there is no one fixed amount of blood everyone loses. The headings therefore record different complaints, and the heavy-flow description relies on what is usual for the person rather than a universal quantity.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48599,8 +48488,8 @@
   {
     "id": "stout85-quickening",
     "category": "reference",
-    "title": "What “quickening” meant in Stout",
-    "summary": "The pregnancy chapter moves from uncertain early signs to an initially subtle flutter recognized as fetal movement, and reports that its timing varied rather than assigning it one exact date.",
+    "title": "Quickening: the early flutter a pregnant person could feel",
+    "summary": "Stout distinguishes early findings such as breast changes, which can have other explanations, from the first movement felt in the womb. He describes this ‘quickening’ as a faint flutter that becomes easier to recognize as the movements strengthen. The timing is approximate in his account, not a fixed date of pregnancy.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48630,8 +48519,8 @@
   {
     "id": "stout85-leg-veins-pregnancy",
     "category": "anatomy",
-    "title": "Stout’s explanation for enlarged leg veins during pregnancy",
-    "summary": "The author links pregnancy-associated leg veins to obstructed venous return rather than considering every swelling an identical condition. The surrounding pages treat other complaints as separate entries.",
+    "title": "Stout’s explanation for enlarged leg veins in pregnancy",
+    "summary": "Stout attributes visible enlarged leg veins to pressure from the growing uterus on veins in the abdomen, which he thought impeded blood returning from the legs. His heading is about enlarged veins, not a catch-all for every kind of swelling. Elsewhere he discusses a painful swollen leg after delivery as a separate problem.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48656,8 +48545,8 @@
   {
     "id": "stout85-domestic-birth-setting",
     "category": "reference",
-    "title": "The household setting of childbirth in Stout",
-    "summary": "The author separates labor from the hours afterward, describing preparations for linen and clothing and giving the newborn and the lying-in room separate attention. The result documents a household division of work, not a modern labor protocol.",
+    "title": "What the household prepared for a birth in Stout’s manual",
+    "summary": "Stout separates preparations for the bed and linens from the birth itself, then gives the newborn and the mother’s recovery their own headings. The birth pages describe layers of bedding meant to protect the mattress, while the later pages turn to the infant and to the lying-in room. The arrangement reveals how a household organized work before hospital birth became ordinary.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48692,8 +48581,8 @@
   {
     "id": "stout85-milk-fever",
     "category": "reference",
-    "title": "How Stout grouped breast complaints after birth",
-    "summary": "Stout discusses ‘milk fever’ shortly after childbirth in a separate entry from persistent leakage, sore nipples, and breast inflammation. The headings show what the manual distinguished, rather than providing current diagnostic categories.",
+    "title": "‘Milk fever’ in Stout’s postpartum chapters",
+    "summary": "Stout’s ‘milk fever’ begins around the third or fourth day after birth, when he describes breast distension alongside chills and fever. The next pages give leaking milk, sore nipples, and breast inflammation their own entries. These distinctions explain his organization; the timing on its own does not establish what caused a postpartum fever.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48728,8 +48617,8 @@
   {
     "id": "stout85-milk-leg",
     "category": "conditions",
-    "title": "What ‘milk leg’ meant after childbirth",
-    "summary": "Stout discusses a distinct painful swelling of one leg under the historical name ‘milk leg.’ It appears separately from postpartum fever; the label does not establish that milk caused the swelling.",
+    "title": "‘Milk leg’: a painful swollen leg after childbirth",
+    "summary": "Stout describes pain starting in the thigh in some cases, then swelling that leaves the skin tense, smooth, and shiny. He gives this complaint its own postpartum heading instead of grouping it with breast symptoms or fever. ‘Milk leg’ is the old name; the word milk does not identify what was happening in the leg.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48758,9 +48647,9 @@
   },
   {
     "id": "stout1885-croup-night",
-    "title": "Nighttime croup and the ringing cough",
+    "title": "Croup: the ringing cough that returned at night",
     "category": "ailment",
-    "summary": "Stout describes a distinctive hoarse ringing cough that can wake a child and return at night after daytime improvement. Labored breathing is discussed separately from the cough.",
+    "summary": "Stout describes a child waking with a sudden hoarse, ringing cough. A milder day could be followed by a worse evening, and his descriptions count progressively difficult breathing and changes in voice separately from the cough. This lets a reader see the course he was documenting, not just the sound for which the condition was named.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48781,9 +48670,9 @@
   },
   {
     "id": "stout1885-pertussis-complications",
-    "title": "Whooping cough and closely spaced coughing fits",
+    "title": "Whooping cough: ordinary cold symptoms before the coughing fits",
     "category": "ailment",
-    "summary": "The childhood chapter describes whooping cough as contagious and distinguishes its early course from repeated, closely spaced fits. Stout notes that bleeding could occur in severe cases.",
+    "summary": "Stout opens his pertussis entry with hoarseness and sneezing, then describes repeated, tightly spaced coughing fits. In more severe accounts he notes bleeding from the nose or mouth during a fit. The comparison of early and later phases explains why a household might initially mistake the illness for a cold.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48804,9 +48693,9 @@
   },
   {
     "id": "stout1885-hydrocephalus-term",
-    "title": "Hydrocephalus, historically ‘dropsy of the brain’",
+    "title": "‘Dropsy of the brain’ was Stout’s name for hydrocephalus",
     "category": "ailment",
-    "summary": "Stout uses ‘dropsy of the brain’ for hydrocephalus and explains the condition in terms of fluid collecting within the skull. The chapter then presents responses from several historical schools.",
+    "summary": "Stout uses the old word dropsy for the collection of fluid inside the skull, applying the same broad vocabulary he uses for fluid in other parts of the body. The key is where it collects. The several historical treatment headings that follow do not change the condition the chapter is attempting to describe.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48827,9 +48716,9 @@
   },
   {
     "id": "stout1885-marshall-hall",
-    "title": "Marshall Hall's historical drowning-resuscitation method",
+    "title": "Marshall Hall’s ‘ready method’ and nineteenth-century resuscitation",
     "category": "history",
-    "summary": "The manual classifies apparent death by circumstance, recording Marshall Hall's nineteenth-century approach to drowning separately from freezing and trauma. This documents resuscitation history, not current technique.",
+    "summary": "Stout reprints an approach he credits to Marshall Hall in his section on apparent drowning. Its premise was to try to move air by changing the body’s position. He discusses freezing and injuries under separate headings. The method documents the kind of mechanical idea physicians were trying before modern resuscitation practice, not a procedure to follow today.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48855,9 +48744,9 @@
   },
   {
     "id": "stout1885-sickroom-air-bedding",
-    "title": "What Stout wanted attendants to notice in the sickroom",
+    "title": "The sickroom as a working space: beds, windows, and air",
     "category": "history",
-    "summary": "Stout considers bedding, moving a patient, and the air in the room. He objects to routine fumigation and discusses feeding during recovery separately.",
+    "summary": "Stout wanted windows that opened at the top, bedding that could air, and, if the house allowed, two adjoining rooms so one bed could be cleaned while the other was in use. He treats food and drink for recovery elsewhere. The chapter sketches the day-to-day work of nursing inside a home rather than a list of drugs.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48883,9 +48772,9 @@
   },
   {
     "id": "stout1885-stout-luxation-terms",
-    "title": "Dislocation, luxation and compound fracture",
+    "title": "Luxation means a joint displaced, not a bone broken",
     "category": "reference",
-    "summary": "Stout's surgery section separates a broken bone from a joint displaced out of position and uses the terms luxation and dislocation for the latter. Its body-region subsections classify the direction of displacement.",
+    "summary": "In Stout’s surgery section a fracture is a break, while luxation or dislocation is displacement at a joint. His shoulder discussion then sorts dislocations by where the bone has gone, such as forward or toward the armpit. The same word for joint displacement therefore applies to different directions without implying an associated fracture.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48911,9 +48800,9 @@
   },
   {
     "id": "stout1885-stout-pharmacy-forms",
-    "title": "How Stout organized a household pharmacy",
+    "title": "Why pharmacy organized medicines by form as well as ingredient",
     "category": "history",
-    "summary": "Stout separates forms such as liniments, tinctures, and powders rather than listing every preparation in one sequence. A printed table of measures closes the section.",
+    "summary": "In Stout’s pharmacy chapter a liniment is a liquid made for application, a tincture an extract, and a compound powder a mixture of powdered materials. He closes with separate dry and fluid measures and a table of approximate household measures. This helps a reader interpret an old prescription without assuming that every household spoon represented a uniform unit.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48944,9 +48833,9 @@
   },
   {
     "id": "stout1885-stout-symptom-table",
-    "title": "How to use Stout’s rear symptom table to find a chapter",
+    "title": "Read Stout’s symptom table by body region, not the alphabet",
     "category": "reference",
-    "summary": "The table groups recognizable signs by body region and puts infant complaints in a separate list. It helps readers find the relevant historical text; it is not a tool for diagnosing symptoms.",
+    "summary": "The symptom table has grouped headings for the teeth, gums, and mouth, other body regions, and a separate run for infant complaints. A reader who did not know the word glossitis could go to the mouth section and follow a page reference from the plain description. It is a navigation aid to the chapters rather than an exhaustive alphabetic index.",
     "refs": [
       {
         "book": "stout-1885",
@@ -48977,9 +48866,9 @@
   },
   {
     "id": "stout1885-stout-scrofula-supplement",
-    "title": "‘King’s evil’ in Stout’s supplement",
+    "title": "‘King’s evil’: the swollen glands in Stout’s supplement",
     "category": "ailment",
-    "summary": "The supplement uses ‘King’s evil’ as another name for scrofula and describes swollen glands that may form pus. This is a separate account, not merely an index term.",
+    "summary": "Stout gives scrofula a separate supplement entry and lists enlargement of glands in the neck, lower jaw, armpit, and groin, including swellings that might form pus. The historical name ‘King’s evil’ sends a reader to that entry. It should not be read as proof that every swollen gland in the book had the same cause.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49001,8 +48890,8 @@
   {
     "id": "stout-stout-phthisis",
     "category": "condition",
-    "title": "Pulmonary consumption in successive stages",
-    "summary": "The manual describes a progression from slight dry cough to wasting, sweating and sometimes bleeding, and lists hereditary and environmental explanations common to the period.",
+    "title": "Phthisis in Stout’s account: an illness that changed over time",
+    "summary": "Stout describes consumption starting with cough and chest discomfort, followed in some cases by fever, sweats, breathlessness, and progressive loss of strength and weight. He also discusses blood in the sputum. The symptom history is more informative than his broad period list of hereditary and environmental causes, which could not establish a tuberculosis diagnosis.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49032,8 +48921,8 @@
   {
     "id": "stout-climate-resorts",
     "category": "history",
-    "title": "Places Stout recommended for people with ‘consumption’",
-    "summary": "Stout names New Mexico, northern Texas, Pau, Biarritz, and Madeira when discussing outdoor life and mild climates. The list documents a historical resort practice, not evidence that a change of climate cured tuberculosis.",
+    "title": "Why people with consumption were sent to very different places",
+    "summary": "Stout names parts of the American Southwest and destinations overseas including Pau, Biarritz, Algeria, and Madeira. His resort discussion appears alongside advice about outdoor air and an aired sleeping room, showing what these destinations were expected to offer. The list traces a historical practice, not evidence that the climates cured tuberculosis.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49053,8 +48942,8 @@
   {
     "id": "stout-digestibility-table",
     "category": "history",
-    "title": "Leared’s historical digestibility table",
-    "summary": "Stout attributes an edited three-tier food table to Dr. Leared. It helps explain historical diets for chronic indigestion but is not modern individualized nutrition guidance.",
+    "title": "What ‘easy of digestion’ meant in Stout’s borrowed food table",
+    "summary": "Stout says he modified Dr. Leared’s table and preserves its three groups: foods thought easy, moderately digestible, and difficult. The preceding discussion treats cooking method as part of the ranking; he rates boiled fish above broiled and fried fish. The table thus mixes foods and preparations and is not a set of measured digestion times.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49079,8 +48968,8 @@
   {
     "id": "stout-persistent-dyspepsia",
     "category": "condition",
-    "title": "Occasional versus habitual dyspepsia",
-    "summary": "The manual distinguishes one-off indigestion from prolonged symptoms. Its account includes sour eructation, pressure in the upper abdomen, variable appetite, constipation and sleep or mood complaints.",
+    "title": "An episode of indigestion versus a recurring pattern of dyspepsia",
+    "summary": "Stout contrasts occasional indigestion with repeated fullness in the upper abdomen, sour belching, appetite changes, constipation, poor sleep, and low spirits. The older complaint ‘dyspepsia’ could gather all of these under one heading. That pattern of persistence is his point, not a reliable way to decide which disorder caused it.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49112,8 +49001,8 @@
   {
     "id": "stout-stout-motion-sickness",
     "category": "condition",
-    "title": "Sea sickness and other motion",
-    "summary": "The manual identifies similar nausea and vomiting from sailing, riding backwards, rocking and waltzing; thus it distinguishes a pattern extending beyond sea travel.",
+    "title": "Why Stout did not think seasickness required a ship",
+    "summary": "In the same passage Stout names riding backward in a carriage, rocking, and waltzing as motions that could bring on nausea and vomiting resembling seasickness. The examples draw attention to the motion rather than the ocean. They are better evidence for what the chapter is describing than the various remedies printed beneath it.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49143,8 +49032,8 @@
   {
     "id": "stout-stout-gastralgia",
     "category": "symptom",
-    "title": "Pain at the pit of the stomach in Stout’s ‘gastralgia’ entry",
-    "summary": "Stout describes intermittent pain that starts high in the abdomen and may extend to the back or chest. He discusses nerve, digestive, and menstrual explanations rather than assigning all such pain to one cause.",
+    "title": "Gastralgia: the old name specified pain, not a settled cause",
+    "summary": "Stout describes attacks high in the abdomen that can come and go or spread toward the back and chest. He considers diet, emotional distress, and conditions elsewhere in the body, and distinguishes lines of inquiry according to when the pain appears. Gastralgia tells the reader the location of the complaint without explaining its mechanism.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49179,8 +49068,8 @@
   {
     "id": "stout-painters-colic",
     "category": "condition",
-    "title": "Painter’s colic and occupational lead exposure",
-    "summary": "The manual recognizes a lead-related syndrome in workers including painters, plumbers, miners and type founders, with twisting abdominal pain, constipation and possible forearm paralysis.",
+    "title": "Why paralysis mattered in Stout’s account of painters’ colic",
+    "summary": "Stout lists workers exposed to lead, including painters and people in trades such as plumbing or type founding. He records twisting abdominal pain and constipation, but also notes weakness or paralysis, especially affecting the forearm. That last observation links what looks like a bowel disorder to a broader pattern of occupational poisoning.",
     "refs": [
       {
         "book": "stout-1885",
@@ -49205,8 +49094,8 @@
   {
     "id": "stout-stout-colic-types",
     "category": "history",
-    "title": "Stout’s three historical varieties of colic",
-    "summary": "Stout separates common or flatulent colic, bilious colic, and colic associated with lead. Their separate headings show how he organized intermittent abdominal pain, not three directly equivalent modern diagnoses.",
+    "title": "How Stout sorted colic by the explanation he suspected",
+    "summary": "The colic chapter lists common or flatulent, bilious, and painters’ colic in succession. The names point to three explanations he sorted under similar attacks: gas, bile, and workplace exposure. His lead-related entry adds signs outside the abdomen, making clear why the umbrella term ‘colic’ was a description of pain and not the end of the inquiry.",
     "refs": [
       {
         "book": "stout-1885",
@@ -54408,9 +54297,9 @@
   },
   {
     "id": "goodenough1904-plant-plates-nearby",
-    "title": "Indian Turnip, Lobelia and Marshmallow Plate Captions",
+    "title": "Three illustrated herbs with three different captions",
     "category": "History",
-    "summary": "Three illustrations are identifiable by their captions. The text gives separate entries for Indian turnip, lobelia and marshmallow; the captions link illustrations to historical uses without making them current remedies.",
+    "summary": "The Indian turnip plate points to a plant with a hoodlike spathe; lobelia’s entry names it Indian tobacco and emetic herb; marshmallow’s entry describes a fleshy root from wet ground. The captions emphasize respiratory complaints for the first two and external poultices for marshmallow. The differences in plant structure and historical use are more informative than treating the three pictures as interchangeable herbal remedies.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54446,7 +54335,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Three illustrations are identifiable by their captions. The text gives separate entries for Indian turnip, lobelia and marshmallow; the captions link illustrations to historical uses without making them current remedies.",
       "aliases": []
     },
     "plate": {
@@ -54458,9 +54346,9 @@
   },
   {
     "id": "goodenough1904-goldenrod-goldenseal-goldthread",
-    "title": "Goldenrod, Golden Seal and Goldthread",
+    "title": "Goldenrod, golden seal and goldthread were three different plants",
     "category": "Botanical",
-    "summary": "The alphabetical herbal gives nearby but distinct names: goldenrod under Solidago, golden seal under Hydrastis and goldthread under Coptis. Close placement and similar common names do not indicate the same plant.",
+    "summary": "Goodenough’s sweet-scented goldenrod is Solidago odora. Golden seal is Hydrastis canadensis, with a knotted yellow root and red fruit; goldthread is Coptis trifolia, a northern bog and woodland plant with fine yellow roots. The two yellow-rooted plants even share some historical digestive uses, so the scientific headings are more reliable than color or a remedy description for telling them apart.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54475,15 +54363,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The alphabetical herbal gives nearby but distinct names: goldenrod under Solidago, golden seal under Hydrastis and goldthread under Coptis. Close placement and similar common names do not indicate the same plant.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-crowfoot-spotted-geranium",
-    "title": "Crowfoot in This Book Means Spotted Geranium",
+    "title": "Crowfoot is spotted cranesbill in Goodenough",
     "category": "Botanical",
-    "summary": "The entry alongside the crowfoot caption identifies Geranium maculatum and calls it spotted geranium. The common name is not sufficient identification apart from this source.",
+    "summary": "The plate captions Crowfoot as a stomach and bowel tonic, but the text supplies the identity: Geranium maculatum, also called spotted cranesbill. It describes a thick, knotted root and flowering from May into July. Read the image together with the explicit scientific heading rather than assuming every plant called crowfoot is the same.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54503,15 +54390,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The entry alongside the crowfoot caption identifies Geranium maculatum and calls it spotted geranium. The common name is not sufficient identification apart from this source.",
       "aliases": []
     }
   },
   {
     "id": "goodenough1904-red-root",
-    "title": "New Jersey tea (Ceanothus americanus)",
+    "title": "New Jersey tea: a red-root shrub with white flower clusters",
     "category": "botanical",
-    "summary": "The herbal lists New Jersey tea, also called red root, separately from nettle. Goodenough describes the shrub as Ceanothus americanus and records its root bark and historical use as an expectorant.",
+    "summary": "Goodenough illustrates the shrub in words: small clustered white flowers, rough dark-gray bark, and black fruit hanging in terminal clusters. The heading gives Ceanothus americanus and the alias red root. The chapter’s old gargle and tonic uses concern the root bark, so ‘tea’ in the common name does not identify which part the author discussed.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54521,7 +54407,6 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Historical name and botanical entry",
       "aliases": [
         "red root",
         "Ceanothus americanus"
@@ -56341,8 +56226,8 @@
   {
     "id": "goodenough04-cosmetics-catalogue",
     "category": "reference",
-    "title": "Shampoos and hair ‘invigorators’ were different categories",
-    "summary": "Goodenough groups coloring agents, purported hair-growth products, shampoos and scented waters separately. The bald-patch language belongs to the supposed invigorators, not to cleaning; the fragrant waters then form another group, with bay, rose and other named aromatics.",
+    "title": "Shampoo meant washing; ‘invigorator’ meant a leave-on scalp product",
+    "summary": "The miscellaneous section moves from hair dyes to invigorators and shampoos, then continues into colognes and sachets. Goodenough’s invigorators were described as things applied to the scalp repeatedly, whereas shampoo entries describe a wash that was rinsed out. A product described as a hair ‘restorer’ could instead be marketed for its color effect, not for washing.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56372,7 +56257,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The cosmetic pages separate color, supposed growth, washing, and scented waters. Their arrangement and promotional language show how a 1904 household book mixed familiar home care with period commercial expectations.",
       "aliases": [
         "shampoo",
         "hair invigorator",
@@ -56383,8 +56267,8 @@
   {
     "id": "goodenough04-silk-wool-lace",
     "category": "reference",
-    "title": "Why Goodenough organized laundry receipts by fabric",
-    "summary": "The household section separates washing or drying silk and wool from work on lace, plush, gloves and straw hats. The repeated sorting by material and texture explains why the household reference gives no single general procedure for everything.",
+    "title": "Silk, lace and straw were treated differently in the laundry section",
+    "summary": "Goodenough separates black silk from white or light silk and describes pinning washed black silk out to dry. For lace, he warns against rubbing and gives a separate entry on reviving black lace. Straw hats have another set of directions because too much moisture would take out their sizing and leave them limp. The useful organizing principle is what the material does when wet, not one laundry recipe for everything.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56414,7 +56298,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Different household entries were written for silk, wool, lace, gloves, and hats. The separation shows how material and texture determined the treatment category in the 1904 compilation.",
       "aliases": [
         "silk",
         "lace",
@@ -56425,8 +56308,8 @@
   {
     "id": "gd-dyspepsia-diet-goodenough-1904",
     "category": "conditions",
-    "title": "Dyspepsia and the editors’ case against habitual digestants",
-    "summary": "The editors describe dyspepsia as disturbed digestion in the stomach and attribute gas, poor nourishment and sometimes fluttering heart action to retained food. They put greater weight on eating habits than repeated use of commercial digestants, illustrating the argument with analogies to idle muscles and immobilized joints.",
+    "title": "Why the editors compared habitual digestants to an arm in a sling",
+    "summary": "The dyspepsia chapter distinguishes excessive acid from what the editors called ‘catarrhal’ indigestion. Although the collection prints other doctors’ prescriptions, the editors put more weight on habits such as rushed eating and late suppers. Later they argue that habitual use of artificial digestants would weaken digestion like disuse weakens a supported arm. That comparison explains their position; it is not evidence that prescribed digestive enzymes cause atrophy.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56446,7 +56329,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "They describe the period label as disturbed digestion in the stomach, then insist that food habits matter more than repeated patent digestants. This is their own reasoning, not a catchall explanation for all upper digestive symptoms.",
       "aliases": [
         "Indigestion",
         "Dyspepsia"
@@ -56456,8 +56338,8 @@
   {
     "id": "gd-gastric-obstruction-goodenough-1904",
     "category": "conditions",
-    "title": "A blocked stomach outlet versus narrowing at the entrance",
-    "summary": "The book explains that retained contents can enlarge the stomach when the outlet is obstructed. Its cancer chapter separately compares a growth near the point where food enters from the esophagus with a growth blocking the stomach’s exit into the small intestine.",
+    "title": "A narrowed stomach entrance was not the same as a blocked exit",
+    "summary": "The text puts the cardiac end where the esophagus enters the stomach: narrowing there can make swallowing increasingly difficult. Trouble at the opposite end, near the opening into the small intestine, can hold food in the stomach, which the book connects with distension. The location explains why an old chapter could describe two forms of obstruction with very different complaints.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56482,7 +56364,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text describes stomach enlargement and retained food when an outlet is obstructed. It later contrasts growth at the esophageal entrance with growth at the exit into the small intestine.",
       "aliases": [
         "Gastric outlet obstruction",
         "Gastric dilation"
@@ -56492,8 +56373,8 @@
   {
     "id": "gd-tonsil-exudate-goodenough-1904",
     "category": "conditions",
-    "title": "Tonsillitis deposits and the historical comparison with diphtheria",
-    "summary": "Goodenough contrasts a relatively loose tonsillar deposit with a more sharply defined, adherent membrane described under diphtheria. Its remarks about bleeding describe historical examination findings, not a reason to disturb a membrane or a way to diagnose at home.",
+    "title": "Tonsillar spots versus an adherent throat membrane",
+    "summary": "Goodenough describes pale points on the swollen tonsils in some cases of tonsillitis. Its comparison table describes a diphtheritic membrane with a clear boundary that adheres firmly and can leave a bleeding surface. What the author was comparing was the character of the material, not just its whitish color. The book’s description is not an instruction to try removing a membrane.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56508,7 +56389,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough says the surface deposits could be confused and differentiates them by adherence, border and bleeding when forcibly disturbed. The historical account is not a home examination technique.",
       "aliases": [
         "Diphtheria",
         "Tonsillitis",
@@ -56519,8 +56399,8 @@
   {
     "id": "gd-foodborne-parasites-goodenough-1904",
     "category": "conditions",
-    "title": "Why Goodenough separated tapeworm and trichinosis",
-    "summary": "The tapeworm account emphasizes intestinal segments that could pass in stool, rather than nonspecific stomach pain. Trichinosis is then described separately through migration into muscle and muscular pain. The book’s wording about eggs in meat does not accurately describe the modern tapeworm life cycle.",
+    "title": "Why the tapeworm and trichinosis chapters told different stories",
+    "summary": "Goodenough takes detached segments in the stool as evidence of an intestinal tapeworm. In the trichinosis chapter he instead describes minute worms whose young migrate from the intestine into muscle, giving a reason for severe soreness after initial digestive complaints. The organisms are not variations of the same worm, and the book’s speculation about household preparation or remedies should not be mistaken for proven prevention or treatment.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56545,7 +56425,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Tapeworm is described as an intestinal worm with passed segments; trichinosis follows migration from the digestive tract into muscle. Its wording about eggs in meat is obsolete and is not a modern account of tapeworm transmission.",
       "aliases": [
         "Tapeworm",
         "Trichinosis",
@@ -56556,8 +56435,8 @@
   {
     "id": "gd-consumption-model-goodenough-1904",
     "category": "conditions",
-    "title": "Consumption: What Goodenough observed and what caused it",
-    "summary": "Consumption and phthisis are older names for pulmonary tuberculosis. Goodenough describes wasting, weakness, night sweats, and patches of lung injury that could soften or leave scars. The authors blamed poor nourishment and irritating substances in the blood. Those ideas do not explain the disease: tuberculosis is an infection caused by bacteria. The book’s descriptions of the illness and its explanation of the cause should be read separately.",
+    "title": "Pulmonary consumption: the observations outlasted the author’s theory",
+    "summary": "Goodenough describes a persistent cough, wasting, night sweats, and damaged areas of lung that could break down into cavities. He proposes poor nourishment and particles such as industrial dust as the starting point for tubercles. Those are the editor’s explanations; pulmonary tuberculosis is caused by Mycobacterium tuberculosis. Seeing the old theory beside what he observed makes clear what changed.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56592,7 +56471,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Consumption and phthisis are older names for pulmonary tuberculosis. Goodenough describes wasting, weakness, night sweats, and patches of lung injury that could soften or leave scars. The authors blamed poor nourishment and irritating substances in the blood. Those ideas do not explain the disease: tuberculosis is an infection caused by bacteria. The book’s descriptions of the illness and its explanation of the cause should be read separately.",
       "aliases": [
         "Consumption",
         "Phthisis",
@@ -56603,8 +56481,8 @@
   {
     "id": "gd-lymphatic-drainage-goodenough-1904",
     "category": "anatomy",
-    "title": "Where lymph returns to the bloodstream",
-    "summary": "Goodenough follows the principal lymph duct up from the abdomen through the chest and into a large vein on the left side. A separate route drains the upper right part of the body. The practical distinction is that lymph vessels pick up fluid from tissues and return it to blood, rather than carrying blood in a circuit on their own. The chapter introduces these routes to help readers understand why glands could become involved in the illnesses the book grouped as scrofula.",
+    "title": "Two lymphatic routes return fluid to the blood",
+    "summary": "The book follows the thoracic duct up through the chest to a large vein on the left. It separately describes a right-sided channel collecting lymph from the right arm and parts of the head, neck and chest. Its ‘lymphatic glands’ are small oval bodies stationed along the vessels: the structures now called lymph nodes, not the vessels that carry the lymph.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56619,7 +56497,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough follows the principal lymph duct up from the abdomen through the chest and into a large vein on the left side. A separate route drains the upper right part of the body. The practical distinction is that lymph vessels pick up fluid from tissues and return it to blood, rather than carrying blood in a circuit on their own. The chapter introduces these routes to help readers understand why glands could become involved in the illnesses the book grouped as scrofula.",
       "aliases": [
         "Thoracic duct",
         "Lymphatic vessels",
@@ -56630,8 +56507,8 @@
   {
     "id": "gd-potts-scrofula-goodenough-1904",
     "category": "conditions",
-    "title": "Scrofula, white swelling, and tuberculosis of the spine",
-    "summary": "Goodenough groups illnesses of the lymph glands with tuberculosis affecting bone and joints. The account distinguishes superficial glands from deeper disease, and uses ‘white swelling’ for a joint presentation. ‘Pott’s disease’ is the spelling to look for when the text describes illness in the vertebrae: damage can weaken the spine and lead to curvature. These names describe different sites and appearances rather than three interchangeable conditions.",
+    "title": "Scrofula, white swelling and Pott’s disease depended on location",
+    "summary": "Goodenough moves from enlarged lymph glands to disease in deeper tissue. Bone injury in the spine could weaken support and produce a curvature he called Pott’s disease; pus breaking into a joint near a bone end could lead to ‘white swelling.’ The different labels followed the site and structural changes, not three interchangeable ways to say swollen glands.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56646,7 +56523,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough groups illnesses of the lymph glands with tuberculosis affecting bone and joints. The account distinguishes superficial glands from deeper disease, and uses ‘white swelling’ for a joint presentation. ‘Pott’s disease’ is the spelling to look for when the text describes illness in the vertebrae: damage can weaken the spine and lead to curvature. These names describe different sites and appearances rather than three interchangeable conditions.",
       "aliases": [
         "Pott's disease",
         "Spinal tuberculosis",
@@ -56657,8 +56533,8 @@
   {
     "id": "gd-syphilis-stages-goodenough-1904",
     "category": "conditions",
-    "title": "Syphilis: The sore, the rash, and late disease",
-    "summary": "Goodenough describes an early sore and nearby gland changes, then a later widespread rash that could take several forms. The editors also describe gummas, destructive growths associated with late disease, but dispute whether to call them syphilis. That is where the book’s classification differs from modern medicine: tertiary syphilis can cause gummas. The sequence helps explain why the book lists different signs on adjacent pages.",
+    "title": "What Goodenough got right about the stages of syphilis, and what he missed",
+    "summary": "The book describes a primary sore, then a later rash and enlarged glands, and devotes a separate section to serious late injury. Its editor argues that the last stage was no longer syphilis because he did not think it spread the same way. That conclusion does not follow: late complications remain part of syphilis. The book also wrongly suggests that ordinary shared drinking cups spread it.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56683,7 +56559,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough describes an early sore and nearby gland changes, then a later widespread rash that could take several forms. The editors also describe gummas, destructive growths associated with late disease, but dispute whether to call them syphilis. That is where the book’s classification differs from modern medicine: tertiary syphilis can cause gummas. The sequence helps explain why the book lists different signs on adjacent pages.",
       "aliases": [
         "Chancre",
         "Gumma",
@@ -56694,8 +56569,8 @@
   {
     "id": "gd-pertussis-whoop-goodenough-1904",
     "category": "conditions",
-    "title": "Whooping cough: Where the whoop comes from",
-    "summary": "Goodenough describes a fit as a series of coughs that expel air, followed by a forceful breath in. It is the breath in, not the individual coughs, that makes the characteristic whoop. The book separates the symptoms it describes from the assorted preparations offered by contributors and says it recognized no specific cure. The passage is an example of careful description even where treatments differed.",
+    "title": "The ‘whoop’ came after the coughing fit",
+    "summary": "Goodenough describes successive coughs continuing until the child needs a deep breath. The whoop is the noisy inward breath, not one of the outward coughs. The sequence could repeat before mucus was brought up. That difference between the cough and the sound following it is what gave the old heading its name.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56715,7 +56590,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough describes a fit as a series of coughs that expel air, followed by a forceful breath in. It is the breath in, not the individual coughs, that makes the characteristic whoop. The book separates the symptoms it describes from the assorted preparations offered by contributors and says it recognized no specific cure. The passage is an example of careful description even where treatments differed.",
       "aliases": [
         "Whooping cough",
         "Pertussis",
@@ -56726,8 +56600,8 @@
   {
     "id": "gd-warner-child-questions-goodenough-1904",
     "category": "physicians",
-    "title": "Helen F. Warner on talking to children about birth",
-    "summary": "Warner advises mothers to answer a child’s questions about pregnancy or birth rather than invent a story. Her argument is about trust: if a parent takes a first question seriously, the child may be more willing to confide later. Read the adjacent material on first menstruation in that light. The recommendation to answer honestly and the period rules about activity or warmth are two separate parts of the chapter.",
+    "title": "Helen F. Warner’s alternative to the stork story",
+    "summary": "Warner opens her section with the question of where babies come from. She contrasts a stork story with a simple explanation that a baby grows inside its mother until it can live outside, and suggests using the approach of a new sibling to make the answer concrete. Her request that it remain a private matter shows how she balanced giving a truthful answer with the social expectations of 1904.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56747,7 +56621,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Warner advises mothers to answer a child’s questions about pregnancy or birth rather than invent a story. Her argument is about trust: if a parent takes a first question seriously, the child may be more willing to confide later. Read the adjacent material on first menstruation in that light. The recommendation to answer honestly and the period rules about activity or warmth are two separate parts of the chapter.",
       "aliases": [
         "Helen F. Warner",
         "Puberty",
@@ -56758,8 +56631,8 @@
   {
     "id": "gd-warner-well-water-goodenough-1904",
     "category": "conditions",
-    "title": "Typhoid and the well below the barnyard",
-    "summary": "Warner describes a household affected by typhoid whose well sat in a depression near an outhouse and a barnyard. The location matters because runoff or seepage can carry contamination downhill into a water source. The account illustrates why clear-looking water could still be suspect; it does not include a test that proved the well caused this outbreak. Warner then distinguishes routine waste removal from disinfection during an illness.",
+    "title": "What the well’s location told a country doctor about typhoid",
+    "summary": "The account describes a family with several cases and a well in a low spot between the outhouse and the barnyard. The doctor saw that the slope could carry drainage from both toward drinking water and urged the family not to drink it untreated. The story records a plausible route of contamination, not a water test that identified which source caused the cases.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56774,7 +56647,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Warner describes a household affected by typhoid whose well sat in a depression near an outhouse and a barnyard. The location matters because runoff or seepage can carry contamination downhill into a water source. The account illustrates why clear-looking water could still be suspect; it does not include a test that proved the well caused this outbreak. Warner then distinguishes routine waste removal from disinfection during an illness.",
       "aliases": [
         "Typhoid",
         "Well water",
@@ -56785,8 +56657,8 @@
   {
     "id": "goodenough04-yerba-not-interchangeable",
     "category": "botanicals",
-    "title": "Yerba buena and yerba santa are different plants",
-    "summary": "Goodenough lists these plants next to each other, which makes them easy to confuse in a search. Yerba buena appears under Micromeria douglasii, while California yerba santa is headed Eriodictyon glutinosum. Read both the common and the scientific names before following an old reference: the similar English headings do not make them the same plant, and the book’s scientific names reflect its period.",
+    "title": "Yerba buena and yerba santa were not interchangeable names",
+    "summary": "Goodenough lists Pacific-coast yerba buena as Micromeria douglasii and describes it as a tea and historical tonic. Yerba santa has a separate entry as Eriodictyon glutinosum, with names such as mountain balm and consumptive weed; the book associates it with coughs. The shared word yerba means herb, not that the two entries describe related preparations.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56796,7 +56668,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough lists these plants next to each other, which makes them easy to confuse in a search. Yerba buena appears under Micromeria douglasii, while California yerba santa is headed Eriodictyon glutinosum. Read both the common and the scientific names before following an old reference: the similar English headings do not make them the same plant, and the book’s scientific names reflect its period.",
       "aliases": [
         "yerba buena",
         "yerba santa"
@@ -56806,8 +56677,8 @@
   {
     "id": "goodenough04-nicotine-context",
     "category": "reference",
-    "title": "Why Goodenough warned about tobacco remedies",
-    "summary": "Goodenough’s catalogue names nicotine as the poisonous constituent of tobacco and says concern about poisoning had already reduced older medicinal uses. It is an example of the source recording a change in practice, not simply listing remedies. The tobacco discussion follows separate entries on thyme and the plant called dragon; the toxicity warning is about tobacco.",
+    "title": "Why Goodenough called tobacco an unsafe remedy",
+    "summary": "Under Nicotiana tabacum, Goodenough acknowledges the relaxing effect historical practitioners sought but identifies nicotine as the reason tobacco was unsafe. He notes that poisoning could follow its use and says tobacco was no longer much used either on the skin or internally. The warning appears in the original herbal entry, not just in a later reading of it.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56817,7 +56688,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough’s catalogue names nicotine as the poisonous constituent of tobacco and says concern about poisoning had already reduced older medicinal uses. It is an example of the source recording a change in practice, not simply listing remedies. The tobacco discussion follows separate entries on thyme and the plant called dragon; the toxicity warning is about tobacco.",
       "aliases": [
         "nicotine",
         "tobacco"
@@ -56827,8 +56697,8 @@
   {
     "id": "goodenough04-lead-hair-analysis",
     "category": "reference",
-    "title": "Lead in nineteenth-century hair restoratives",
-    "summary": "Goodenough reprints a New York Board of Health comparison of commercial hair restoratives. The report looks separately at lead in the liquid and lead in the material that settled to the bottom. That matters because a residue and a clear-looking liquid can both be relevant to an analysis. Read the table as an early comparison of finished products, not as a recipe.",
+    "title": "‘Vegetable’ hair restoratives could contain dissolved lead",
+    "summary": "Goodenough reproduces Prof. C. F. Chandler’s report to the New York Board of Health. The report separates lead dissolved in the liquid from lead found in sediment and lists both in products sold as hair restorers, including one called ‘Vegetable Sicilian Hair Renewer.’ The distinction matters because a clear-looking liquid or plant-sounding label did not establish what was in the bottle.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56843,7 +56713,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough reprints a New York Board of Health comparison of commercial hair restoratives. The report looks separately at lead in the liquid and lead in the material that settled to the bottom. That matters because a residue and a clear-looking liquid can both be relevant to an analysis. Read the table as an early comparison of finished products, not as a recipe.",
       "aliases": [
         "lead",
         "hair restorative",
@@ -56854,8 +56723,8 @@
   {
     "id": "goodenough04-cosmetic-price-gap",
     "category": "reference",
-    "title": "Recamier cosmetics: Advertised price versus estimated cost",
-    "summary": "Goodenough quotes the Boston Journal of Health comparing an advertised price of $1.50 with an estimate of about ten cents to prepare a branded Recamier product. The striking price gap explains why the compiler made it a subject of inquiry. The estimate is evidence of what the journal argued about markups, not a manufacturer’s accounting record.",
+    "title": "What the Recamier price comparison was meant to expose",
+    "summary": "Goodenough quotes a report that priced a moth-and-freckle lotion at $1.50 against an estimated ingredient cost of ten to twenty cents. It compares a dollar powder with an estimate of five cents. The estimates were not audited production costs, but the comparison exposes the gap between the advertised product and what the report said it contained, including a mercury compound in the lotion.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56865,7 +56734,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Goodenough quotes the Boston Journal of Health comparing an advertised price of $1.50 with an estimate of about ten cents to prepare a branded Recamier product. The striking price gap explains why the compiler made it a subject of inquiry. The estimate is evidence of what the journal argued about markups, not a manufacturer’s accounting record.",
       "aliases": [
         "Recamier",
         "Boston Journal of Health",
@@ -56875,9 +56743,9 @@
   },
   {
     "id": "goodenough1904-soothing-syrup-opium",
-    "title": "Winslow’s Soothing Syrup: Morphine in an infant product",
+    "title": "Why an infant ‘soothing’ product worried the editor",
     "category": "history",
-    "summary": "Goodenough names morphine in Winslow’s Soothing Syrup and, nearby, warns that giving opium preparations to children can be fatal. A product’s intended audience and the safety of its ingredients were not the same thing. Later pages list products for similar complaints, including one advertised as opium-free. That is a different marketing claim, not evidence that the alternative was safe.",
+    "summary": "Goodenough lists morphine in Winslow’s Soothing Syrup and explicitly warns that opiate sedatives could kill a baby. Elsewhere the book says a cough mixture contains paregoric and excludes infants and very young children from its suggested audience. Taken together, the pages show why a product marketed to households could still be pharmacologically potent.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56892,7 +56760,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Goodenough names morphine in Winslow’s Soothing Syrup and, nearby, warns that giving opium preparations to children can be fatal. A product’s intended audience and the safety of its ingredients were not the same thing. Later pages list products for similar complaints, including one advertised as opium-free. That is a different marketing claim, not evidence that the alternative was safe.",
       "aliases": [
         "Winslow's Soothing Syrup",
         "opium"
@@ -56901,9 +56768,9 @@
   },
   {
     "id": "goodenough1904-painters-wrist",
-    "title": "Lead exposure and wrist weakness in painters",
+    "title": "The occupational observation behind ‘painters’ paralysis’",
     "category": "history",
-    "summary": "Goodenough records painters losing the ability to move the wrist normally and links the problem with lead-containing paint. The text singled out the practice of cleaning paint from the hands with turpentine. That detail records where the author looked for an explanation; it does not prove that turpentine was the route by which the lead entered the body. The occupational pattern is the central observation.",
+    "summary": "Goodenough connects painters’ loss of movement at the wrist with lead exposure, and focuses on workers using turpentine to remove paint from their hands. The manual’s proposed explanation of that route was narrower than the observation. The useful historical point is that it linked a pattern of weakness to the materials and repeated practices of a trade, not just to the wrist itself.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56913,7 +56780,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Goodenough records painters losing the ability to move the wrist normally and links the problem with lead-containing paint. The text singled out the practice of cleaning paint from the hands with turpentine. That detail records where the author looked for an explanation; it does not prove that turpentine was the route by which the lead entered the body. The occupational pattern is the central observation.",
       "aliases": [
         "painters' paralysis",
         "wrist drop"
@@ -56923,8 +56789,8 @@
   {
     "id": "goodenough04-tincture-variation",
     "category": "reference",
-    "title": "Why Wilson did not trust a tincture’s name alone",
-    "summary": "In his signed addendum, Wilson separates the quantity of plant material from the amount of its active constituent. Two tinctures could carry the same name and differ in strength, which made the label alone an unreliable guide.",
+    "title": "Why a tincture’s name did not tell Wilson its strength",
+    "summary": "Wilson contrasts a whole-plant tincture with a preparation of a measured chemical constituent. He notes that specimens of a plant vary and that plants may contain more than one active substance. A bottle labeled ‘tincture of aconite,’ he argues, did not let a doctor infer how much aconitine was actually present. This is a historical argument for standardization, not a conversion between preparations.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56949,7 +56815,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In his signed addendum, Wilson separates the quantity of plant material from the amount of its active constituent. Two tinctures could carry the same name and differ in strength, which made the label alone an unreliable guide.",
       "aliases": [
         "active principle",
         "tincture",
@@ -56960,8 +56825,8 @@
   {
     "id": "goodenough04-iron-compounds",
     "category": "reference",
-    "title": "Why the iron entry distinguishes different preparations",
-    "summary": "The writer treats different iron compounds separately and compares what practitioners used them for and how well patients tolerated them. A shared ingredient did not make the preparations equivalent.",
+    "title": "‘Iron’ could mean a tincture, a solution or a compound tablet",
+    "summary": "Wilson distinguishes an acidic chloride tincture from what he calls dialized iron in solution. He also lists syrup of iron iodide and tablets containing iron alongside other substances, some with arsenic or strychnine. Their names describe different chemical preparations and ingredients; an old prescription saying simply ‘iron’ does not tell you which one was meant.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -56976,7 +56841,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The writer treats different iron compounds separately and compares what practitioners used them for and how well patients tolerated them. A shared ingredient did not make the preparations equivalent.",
       "aliases": [
         "iron compounds",
         "dialyzed iron"
@@ -56986,8 +56850,8 @@
   {
     "id": "goodenough04-room-disinfection-history",
     "category": "reference",
-    "title": "Formaldehyde and sulphur in a 1904 disinfection debate",
-    "summary": "The final chapter compares two competing approaches to disinfecting rooms after contagious illness. The comparison captures a change in public-health practice at the time.",
+    "title": "What Wilson weighed when comparing two forms of fumigation",
+    "summary": "Wilson favors formaldehyde over burning sulfur in a room. He complains that sulfur smoke left a grimy deposit, a lingering smell and irritating fumes, then stresses airing the room afterward. The passage is useful as evidence of what a 1904 writer cared about, including damage to fabrics and discomfort to occupants. Neither the endorsement nor the method should be read as present-day disinfection guidance.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -57002,7 +56866,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The final chapter compares two competing approaches to disinfecting rooms after contagious illness. The comparison captures a change in public-health practice at the time.",
       "aliases": [
         "formaldehyde",
         "sulphur",

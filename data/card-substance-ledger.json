@@ -5618,6 +5618,536 @@
     {
       "id": "hematuria",
       "source": "King 1858 original digital OCR: 465"
+    },
+    {
+      "id": "stout-palpitation",
+      "source": "Stout 1885 original OCR: d238, d239",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-breast-pang",
+      "source": "Stout 1885 original OCR: d239, d240",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-hemoptysis",
+      "source": "Stout 1885 original OCR: d242, d244",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-asthma",
+      "source": "Stout 1885 original OCR: d245, d247, d248",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-hydrothorax",
+      "source": "Stout 1885 original OCR: d249, d250, d251",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-lead-colic",
+      "source": "Stout 1885 original OCR: d282, d283",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-jaundice-signs",
+      "source": "Stout 1885 original OCR: d296",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-cholera-categories",
+      "source": "Stout 1885 original OCR: d314, d316, d317, d318",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-hernia-vocabulary",
+      "source": "Stout 1885 original OCR: d325, d326",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-retention",
+      "source": "Stout 1885 original OCR: d334, d335",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-local-school",
+      "source": "Stout 1885 original OCR: d355, d356, d357",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-menstrual-labels",
+      "source": "Stout 1885 original OCR: d362, d365",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-quickening",
+      "source": "Stout 1885 original OCR: d381, d382, d383",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-leg-veins-pregnancy",
+      "source": "Stout 1885 original OCR: d387, d388",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-domestic-birth-setting",
+      "source": "Stout 1885 original OCR: d402, d403, d405, d408",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-milk-fever",
+      "source": "Stout 1885 original OCR: d410, d412, d413, d414",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout85-milk-leg",
+      "source": "Stout 1885 original OCR: d416, d418, d419",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-croup-night",
+      "source": "Stout 1885 original OCR: d446, d448",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-pertussis-complications",
+      "source": "Stout 1885 original OCR: d449, d451",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-hydrocephalus-term",
+      "source": "Stout 1885 original OCR: d437, d438",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-marshall-hall",
+      "source": "Stout 1885 original OCR: d475, d476, d477",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-sickroom-air-bedding",
+      "source": "Stout 1885 original OCR: d478, d479, d482",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-stout-luxation-terms",
+      "source": "Stout 1885 original OCR: d507, d513, d515",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-stout-pharmacy-forms",
+      "source": "Stout 1885 original OCR: d497, d498, d501, d503",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-stout-symptom-table",
+      "source": "Stout 1885 original OCR: d530, d533, d535, d537",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout1885-stout-scrofula-supplement",
+      "source": "Stout 1885 original OCR: d539, d540",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-phthisis",
+      "source": "Stout 1885 original OCR: d251, d252, d253",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-climate-resorts",
+      "source": "Stout 1885 original OCR: d253",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-digestibility-table",
+      "source": "Stout 1885 original OCR: d261, d262",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-persistent-dyspepsia",
+      "source": "Stout 1885 original OCR: d259, d260, d261",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-motion-sickness",
+      "source": "Stout 1885 original OCR: d271, d272, d273",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-gastralgia",
+      "source": "Stout 1885 original OCR: d273, d274, d275, d276",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-painters-colic",
+      "source": "Stout 1885 original OCR: d277, d278",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "stout-stout-colic-types",
+      "source": "Stout 1885 original OCR: d276, d277, d278",
+      "draft": "014c34a4be84b98fbd62cea3286085eafd59f663"
+    },
+    {
+      "id": "goodenough1904-plant-plates-nearby",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 628, 629, 638, 639, 642, 643.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough1904-goldenrod-goldenseal-goldthread",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 617, 618.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough1904-crowfoot-spotted-geranium",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 602, 603, 604.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough1904-red-root",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 651.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-cosmetics-catalogue",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 761, 762, 763, 764, 765.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-silk-wool-lace",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 767, 768, 769, 770, 771.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-dyspepsia-diet-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 371, 372, 381.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-gastric-obstruction-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 375, 376, 379, 380.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-tonsil-exudate-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 390, 391.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-foodborne-parasites-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 384, 385, 394, 395. https://www.cdc.gov/dpdx/trichinellosis/index.html",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-consumption-model-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 395, 396, 397, 398, 399, 400. https://www.cdc.gov/tb/causes/index.html",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-lymphatic-drainage-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 405, 406.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-potts-scrofula-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 407, 408.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-syphilis-stages-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 414, 415, 416, 417. https://www.cdc.gov/syphilis/about/index.html",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-pertussis-whoop-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 423, 424, 425.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-warner-child-questions-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 426, 429, 430.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gd-warner-well-water-goodenough-1904",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 438, 439.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-yerba-not-interchangeable",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 695.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-nicotine-context",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 684.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-lead-hair-analysis",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 706, 707.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-cosmetic-price-gap",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 714.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough1904-soothing-syrup-opium",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 719, 728.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough1904-painters-wrist",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 748.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-tincture-variation",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 788, 789, 790, 791.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-iron-compounds",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 812, 813.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "goodenough04-room-disinfection-history",
+      "source": "Goodenough, The Favorite Medical Receipt Book and Home Doctor (1904), original OCR at digital leaves 825, 826.",
+      "draft": "0c78a04e492eb6813d89aea9f139defba97749e2"
+    },
+    {
+      "id": "gunn-1863-cordial-sweet-flag",
+      "source": "Gunn 1863 original OCR: digital 789",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-cinnamon-cloves-aromatics",
+      "source": "Gunn 1863 original OCR: digital 809, 810, 811, 812",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-american-african-colombo",
+      "source": "Gunn 1863 original OCR: digital 765, 814, 815",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-touch-me-not-seedpods",
+      "source": "Gunn 1863 original OCR: digital 820",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-collodion-liquid-cuticle",
+      "source": "Gunn 1863 original OCR: digital 822, 823",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-foxglove-digitalis-poison",
+      "source": "Gunn 1863 original OCR: digital 826, 827",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-two-elders",
+      "source": "Gunn 1863 original OCR: digital 829, 830",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-flax-linseed",
+      "source": "Gunn 1863 original OCR: digital 833",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-ginger-preparations",
+      "source": "Gunn 1863 original OCR: digital 835, 836",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-goldenseal-and-goldthread",
+      "source": "Gunn 1863 original OCR: digital 837, 838",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-american-grape-culture",
+      "source": "Gunn 1863 original OCR: digital 840, 849, 850",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-hemlock-pitch-versus-conium",
+      "source": "Gunn 1863 original OCR: digital 822, 852, 853",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-hop-lupuline",
+      "source": "Gunn 1863 original OCR: digital 853",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-apocynum-two-species",
+      "source": "Gunn 1863 original OCR: digital 756, 857, 858",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-jalap-xalapa",
+      "source": "Gunn 1863 original OCR: digital 860",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-lobelia-historical-debate",
+      "source": "Gunn 1863 original OCR: digital 866, 867, 868",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn1863-gunn-cancer-appearance",
+      "source": "Gunn 1863 original OCR: digital 381, 382, 383",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn1863-gunn-dandelion-liver",
+      "source": "Gunn 1863 original OCR: digital 393, 394, 397",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn1863-gunn-jaundice-bile",
+      "source": "Gunn 1863 original OCR: digital 403, 404, 406",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn1863-gunn-asthma-nocturnal",
+      "source": "Gunn 1863 original OCR: digital 409, 410, 411",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-butterflyweed-and-milkweed",
+      "source": "Gunn 1863 original OCR: digital 877, 887",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-nutmeg-and-mace",
+      "source": "Gunn 1863 original OCR: digital 881",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-nutgalls-ink-balls",
+      "source": "Gunn 1863 original OCR: digital 882",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-quinine-cinchona",
+      "source": "Gunn 1863 original OCR: digital 889, 890, 895",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-quassia-cup",
+      "source": "Gunn 1863 original OCR: digital 893, 894",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "gunn-1863-rose-conserve",
+      "source": "Gunn 1863 original OCR: digital 899",
+      "draft": "68ef27f911bb5e7f9c59c94a04e84bbdc1b73b8d"
+    },
+    {
+      "id": "mr1890-dysmenorrhea",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-dangerous-pregnancy-bleeding",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-childbed-fever",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-public-hygiene",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-historical-calorimetry",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-proteid",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-food-composition-plate",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-fracture-causes",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-compound-fracture",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-fracture-callus",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-colles",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-spinal-trauma",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-femoral-neck-fracture",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "house-drain-plate-mcgregor-1890",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "drinking-cisterns-mcgregor-1890",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "wool-trapped-air-mcgregor-1890",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "poisonous-dyes-and-soap-mcgregor-1890",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "water-seal-and-vent-mcgregor-1890",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-vocal-folds-and-voice",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
+    },
+    {
+      "id": "mr1890-pleurisy-and-pleural-fluid",
+      "source": "Original McGregor-Robertson 1890 edition OCR checked at cited digital leaves.",
+      "draft": "aa95612a3620e4d9ba29b0d71ff213c54e3535f7"
     }
   ],
   "rewritten": [
