@@ -400,6 +400,7 @@ function botanicalEntry(t:Topic){
  </div>`);
  $('#view').querySelector('article')?.classList.add('paper-botanical');
 }
+const canonCardCopy=(v?:string)=>(v||"").normalize("NFKC").replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g," ").trim().toLowerCase();
 function referenceEntry(t:Topic){
  const r=t.reference!;
  const plate=t.plate,picture=plate&&bookOf(plate.book)?.scans[plate.page];
@@ -411,7 +412,7 @@ function referenceEntry(t:Topic){
  ${t.category==='anatomy'?anatomyReferencePlate(t.id):''}
   <div class="${picture?'botanical-spread':'reference-spread'}">
   ${picture&&plate?`<figure class="botanical-plate historic"><a href="${readLink(plate.book,plate.page,'','scan')}"><img src="${esc(asset(picture))}" alt="${esc(plate.label)}"></a><figcaption>${esc(plate.label)} · Original book page</figcaption></figure>`:''}
-  <div class="botanical-matter"><section><h2>What it means</h2><p>${esc(r.meaning)}</p></section><section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section></div>
+  <div class="botanical-matter">${r.meaning?.trim()?`<section><h2>What it means</h2><p>${esc(r.meaning)}</p></section>`:""}${t.summary?.trim()&&canonCardCopy(t.summary)!==canonCardCopy(r.meaning)?`<section><h2>In the historical books</h2><p>${esc(t.summary)}</p></section>`:""}</div>
   </div><section class="botanical-accounts"><h2>Source pages</h2><ul>${accounts}</ul></section>
   ${related.length?`<section class="botanical-related"><h2>Read next</h2><div class="tools">${related.map(x=>`<a href="#entry/${esc(x.id)}">${esc(x.title)}</a>`).join('')}</div></section>`:''}
  </div>`);
