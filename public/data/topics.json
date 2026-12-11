@@ -6394,28 +6394,28 @@
   {
     "id": "household-physician-a-b",
     "category": "physicians",
-    "title": "How The Household Physician paired anatomy with disease",
-    "summary": "McGregor-Robertson’s preface divides each subject into a section on the healthy body and another on disease. McKendrick’s introduction argues for plain language without sacrificing scientific accuracy; the skeleton chapter puts that idea to work by distinguishing the cranial bones from the bones of the face.",
+    "title": "How The Household Physician Pairs Normal Anatomy With Injury",
+    "summary": "The preface describes a two-part pattern: learn how a part works in health under A, then read how it fails under B. The bones chapter demonstrates the method. In A, Robertson explains how the upper ulna fits around the humerus at the elbow. In B, the fracture chapter refers readers back to that anatomy before explaining how the triceps can pull the broken tip of the ulna out of place. The injury makes much more sense after you know what holds the normal joint together.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 10,
-        "label": "The A/B method"
+        "label": "Preface: the A/B design"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 25,
-        "label": "McKendrick’s general introduction"
+        "page": 56,
+        "label": "Section II A: ulna and radius"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 53,
-        "label": "The skeleton"
+        "page": 78,
+        "label": "Section II B: fracture and triceps pull"
       }
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "McGregor-Robertson organized the organs by pairing healthy structure and function with the disorders of the same parts.",
+      "meaning": "A way to read the book by body system rather than by an alphabetical list of diseases.",
       "aliases": [
         "Household Physician",
         "McGregor Robertson",
@@ -8969,23 +8969,18 @@
   {
     "id": "ulna",
     "category": "anatomy",
-    "title": "Ulna and radius",
-    "summary": "The radius and ulna are the two forearm bones. Robertson’s paired figure illustrates their different shapes and their relationship to forearm rotation, while Trall describes how both meet the humerus at the elbow and distinguishes their supporting ligaments.",
+    "title": "How the Radius Turns Around the Ulna",
+    "summary": "In Figure 19, the ulna is broad at the elbow and narrow by the wrist; the radius has the opposite proportions. The notch in the upper ulna fits around the pulley-shaped end of the humerus, giving the elbow its hinge action. The radius can rotate relative to the ulna and carry the hand with it: palm down is pronation, palm up is supination. The illustration deliberately pulls the bones apart so their surfaces can be seen; the caption explains that the radial head is not shown in its usual position.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 56,
-        "label": "Figure 19 compares the ulna and radius"
-      },
-      {
-        "book": "trall-encyclopedia-1854-v1",
-        "page": 101,
-        "label": "Trall describes the bones at the elbow"
+        "label": "Figure 19: the bones, elbow hinge, and forearm rotation"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The two long bones of the forearm. The upper ulna forms the point of the elbow.",
+      "meaning": "The radius and ulna are the two long bones of the forearm.",
       "aliases": [
         "forearm bones",
         "radius",
@@ -9273,23 +9268,23 @@
   {
     "id": "olecranon",
     "category": "anatomy",
-    "title": "Olecranon",
-    "summary": "The olecranon is the bony point of the elbow at the upper end of the ulna. Gunn’s diagram locates the triceps insertion beside it, and Robertson explains why the pull of that muscle matters in a fracture at this site.",
+    "title": "Why the Point of the Elbow Matters to the Triceps",
+    "summary": "The olecranon is the projection at the upper end of the ulna you can feel at the point of the elbow. On the anatomy plate it forms the back rim of the notch that grips the humerus. The fracture chapter uses the triceps attachment to explain what may happen when the projection breaks off: the muscle can pull the fragment upward, changing the contour of the elbow and making it hard to straighten the arm. That connection explains the difference between a bone label and a useful understanding of the joint.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 78,
-        "label": "Robertson locates the point of the elbow"
+        "page": 56,
+        "label": "Figure 19: the olecranon and ulnar notch"
       },
       {
-        "book": "gunn-1863",
-        "page": 1029,
-        "label": "Gunn labels the olecranon and the triceps insertion"
+        "book": "mcgregor-robertson-1890",
+        "page": 78,
+        "label": "Fracture example: attachment of the triceps"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The bony projection at the upper end of the ulna that forms the point of the elbow.",
+      "meaning": "The upper rear projection of the ulna; the triceps tendon attaches there.",
       "aliases": [
         "point of the elbow",
         "triceps"
@@ -22324,240 +22319,240 @@
   {
     "id": "thomson-collyria-1790s",
     "category": "preparations",
-    "title": "Collyria: historical eye-waters",
-    "summary": "Thomson uses ‘collyria’ for solutions then called eye-waters. He names preparations associated with alum, vitriol, lead and Goulard. The entry helps readers interpret older labels; it does not present those substances as suitable eye care.",
+    "title": "Collyria: why ‘eye-water’ did not mean plain water",
+    "summary": "Thomson files quite different preparations under the same name. Riverius’s entry combines alum with egg white, while Goulard’s uses a lead extract that also appears in the appendix’s recipes for other external preparations. The shared heading identifies the intended use, not interchangeable ingredients. It helps explain why an old reference to ‘eye-water’ cannot be read as though it meant a simple rinse.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 458,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Alum, vitriol and lead eye-waters"
       },
       {
         "book": "thomson-1802",
         "page": 486,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Other appearances of Goulard’s lead extract"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson uses ‘collyria’ for solutions then called eye-waters. He names preparations associated with alum, vitriol, lead and Goulard. The entry helps readers interpret older labels; it does not present those substances as suitable eye care.",
+      "meaning": "Collyrium was an old term for a preparation applied to the eye. Ingredients varied and could include lead.",
       "aliases": []
     }
   },
   {
     "id": "thomson-infusion-decoction",
     "category": "preparations",
-    "title": "Infusion versus decoction in Thomson",
-    "summary": "Thomson distinguishes decoctions, which rely on boiling, from infusions that may use hot or cold liquid. He notes that boiling could drive off aromatic material, while salts and gums behaved differently as liquid cooled.",
+    "title": "Infusion versus decoction: why the heat mattered",
+    "summary": "The appendix says boiling can do in minutes what steeping may take hours or days to accomplish, but makes an exception for aromatic material that loses volatile parts when boiled. Thomson also says hot water could take up more of some salts only to release the excess as it cooled, whereas dissolved gums could thicken the liquid. So faster extraction, a clear hot liquid and a stable cooled preparation were three different outcomes.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 459,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Decoction and volatile ingredients"
       },
       {
         "book": "thomson-1802",
         "page": 467,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Hot or cold infusion"
       },
       {
         "book": "thomson-1802",
         "page": 468,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Why salt could separate on cooling"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson distinguishes decoctions, which rely on boiling, from infusions that may use hot or cold liquid. He notes that boiling could drive off aromatic material, while salts and gums behaved differently as liquid cooled.",
+      "meaning": "An infusion extracts material by steeping, sometimes without heat. A decoction extracts it by boiling.",
       "aliases": []
     }
   },
   {
     "id": "thomson-emulsions-milks",
     "category": "preparations",
-    "title": "Why emulsions were also called milks",
-    "summary": "Thomson calls certain liquid preparations ‘milks’ because they looked milky. He explains how a gummy or finely ground material could help spread oily or resinous ingredients through water without making them truly dissolve.",
+    "title": "Why apothecaries called some emulsions ‘milks’",
+    "summary": "Thomson’s example is almond ‘milk’: oil-bearing kernels ground with water produced a white liquid, and his Arabic emulsion added gum arabic. He describes similar use of mucilage to distribute oils and resins in water. Neither the whiteness nor the principal name meant the preparation contained dairy; it was named for its appearance and the way the ingredients were dispersed.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 464,
-        "label": "Read Thomson’s digitized copy"
+        "label": "The origin of the name ‘milk’"
       },
       {
         "book": "thomson-1802",
         "page": 465,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Almond emulsions and gum arabic"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson calls certain liquid preparations ‘milks’ because they looked milky. He explains how a gummy or finely ground material could help spread oily or resinous ingredients through water without making them truly dissolve.",
+      "meaning": "An emulsion disperses one liquid through another without requiring the two to dissolve into a single liquid.",
       "aliases": []
     }
   },
   {
     "id": "thomson-julep-mixture",
     "category": "preparations",
-    "title": "Julep versus mixture",
-    "summary": "A julep was a palatable liquid used to carry another substance or as an accompaniment. Thomson distinguishes it from mixtures that could hold undissolved particles. The words describe different pharmacy forms, not interchangeable drug names.",
+    "title": "Juleps and mixtures: a drinkable carrier versus a suspension",
+    "summary": "Thomson says a julep could carry a stronger medicine, accompany it or be used separately as an auxiliary. He expects the liquid to taste agreeable. A mixture had no such promise: it might carry insoluble earths or powders as well as dissolved salts, and he explicitly says its appearance or taste might be disagreeable. The contrast shows how pharmacists classified forms by what they could carry.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 469,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Purpose and base of a julep"
       },
       {
         "book": "thomson-1802",
         "page": 470,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Examples of compounded juleps"
       },
       {
         "book": "thomson-1802",
         "page": 471,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Why mixtures and juleps differed"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A julep was a palatable liquid used to carry another substance or as an accompaniment. Thomson distinguishes it from mixtures that could hold undissolved particles. The words describe different pharmacy forms, not interchangeable drug names.",
+      "meaning": "A julep was an agreeable liquid preparation. A mixture in this chapter could contain particles that never dissolved.",
       "aliases": []
     }
   },
   {
     "id": "thomson-syrups-vehicles",
     "category": "preparations",
-    "title": "How syrups became carriers for other medicines",
-    "summary": "Thomson says syrups had once been credited with important effects of their own. By his account they were used chiefly as sweet carriers for other substances or to make a draught easier to take.",
+    "title": "The shift from syrup as medicine to syrup as a carrier",
+    "summary": "Thomson’s appendix says syrups once nearly displaced other preparations, particularly those called alteratives. By 1802 he argued the same plain syrup could do most of their practical work: sweeten draughts and mixtures and bind light powders into forms such as boluses or electuaries. The passage records a change in what pharmacists thought the syrup contributed, not merely a change in flavor.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 481,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Thomson’s account of the changing role of syrups"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson says syrups had once been credited with important effects of their own. By his account they were used chiefly as sweet carriers for other substances or to make a draught easier to take.",
+      "meaning": "A vehicle is the material carrying another ingredient. In these examples simple syrup serves as a sweetener or binder.",
       "aliases": []
     }
   },
   {
     "id": "thomson-absorbents-meaning",
     "category": "preparations",
-    "title": "What Thomson meant by absorbent medicines",
-    "summary": "In Thomson’s pharmacy chapter, ‘absorbents’ are earths meant to take up acidity, not substances that are absorbed into the body. He also records a period concern that they might form concretions if there was no acidity for them to act on.",
+    "title": "What Thomson meant by ‘absorbent medicines’",
+    "summary": "Thomson uses the word in two different senses. His glossary’s absorbent vessels carry fluids, but absorbent medicines are earthy substances said to counter stomach acidity. He dismisses their older reputation for curing fevers or neutralizing poisons in general. He also includes reports of hard masses in the stomach or bowel and warns that without acidity, these powders could form concretions instead.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 493,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Uses Thomson accepted and rejected"
       },
       {
         "book": "thomson-1802",
         "page": 494,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Reported concretions and ‘crabs’ eyes’"
       },
       {
         "book": "thomson-1802",
         "page": 498,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Glossary distinction: vessels versus medicines"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In Thomson’s pharmacy chapter, ‘absorbents’ are earths meant to take up acidity, not substances that are absorbed into the body. He also records a period concern that they might form concretions if there was no acidity for them to act on.",
+      "meaning": "Look for the noun after ‘absorbent’: vessels refer to anatomy; medicines refer to an old class of acid-neutralizing substances.",
       "aliases": []
     }
   },
   {
     "id": "thomson-miliary-millet",
     "category": "anatomy",
-    "title": "Miliary: a name borrowed from millet",
-    "summary": "‘Miliary’ describes the appearance of an eruption: the spots or raised areas resembled millet seeds. Thomson’s glossary explains the adjective without assigning one cause to every rash of that appearance.",
+    "title": "Miliary eruption: a rash described by its shape",
+    "summary": "Thomson’s glossary compares the small pustules of a miliary eruption to millet seeds. The point is visual and narrow: the definition tells you what the author expected the spots to resemble. In the same glossary, some entries define a process, such as inflammation, while this one gives a likeness. It does not by itself tell a reader what produced the eruption.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 500,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Glossary definition under M"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "‘Miliary’ describes the appearance of an eruption: the spots or raised areas resembled millet seeds. Thomson’s glossary explains the adjective without assigning one cause to every rash of that appearance.",
+      "meaning": "Miliary means resembling millet seeds. Here it names the appearance of a skin eruption.",
       "aliases": []
     }
   },
   {
     "id": "thomson-oram-books",
     "category": "physicians",
-    "title": "What Thomson’s New York publisher advertised",
-    "summary": "James Oram’s advertisement gives a New York address of 102 Water Street. Its offerings include a translation of Cicero and a Latin grammar, alongside shipwreck accounts, navigation and travel. The pages show the range of the publisher’s trade beyond household medicine.",
+    "title": "What James Oram advertised alongside The Family Physician",
+    "summary": "The advertisement identifies Oram at 102 Water Street, New York, then puts a bilingual Cicero and Latin grammar on the same list as Campbell’s account of shipwreck and imprisonment. The next leaf advertises navigation works and Mackenzie’s voyages to the Arctic and Pacific waters, including his account of the fur trade. Those offerings show the press marketed school, travel and nautical titles as well as medicine.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 531,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Oram’s address, schoolbooks and shipwreck narrative"
       },
       {
         "book": "thomson-1802",
         "page": 532,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Navigation, Mackenzie’s voyages and other titles"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "James Oram’s advertisement gives a New York address of 102 Water Street. Its offerings include a translation of Cicero and a Latin grammar, alongside shipwreck accounts, navigation and travel. The pages show the range of the publisher’s trade beyond household medicine.",
+      "meaning": "The book ends with the printer’s own catalogue. It describes Oram’s business rather than Thomson’s medical argument.",
       "aliases": []
     }
   },
   {
     "id": "thomson-nlm-binding",
     "category": "physicians",
-    "title": "The National Library of Medicine copy’s 2001 conservation",
-    "summary": "A June 2001 conservation report records reversed boards, damaged sewing, earlier tape repairs and rebinding in cloth. This report concerns one copy held by the National Library of Medicine; it is not part of Thomson’s 1802 publication.",
+    "title": "Why the digitized copy of Thomson has a modern cloth binding",
+    "summary": "The conservation report says someone had already repaired the leather binding with cloth tape and reversed its boards. The sewing had broken and the text block had split. In June 2001 the Northeast Document Conservation Center recorded washing and buffering the pages, mending damaged folds with kozo paper, resewing the text and binding it in cloth. The repair explains the appearance of this particular copy without saying anything about the bindings originally sold in 1802.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 535,
-        "label": "Read Thomson’s digitized copy"
+        "label": "NLM copy: condition and June 2001 treatment"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A June 2001 conservation report records reversed boards, damaged sewing, earlier tape repairs and rebinding in cloth. This report concerns one copy held by the National Library of Medicine; it is not part of Thomson’s 1802 publication.",
+      "meaning": "A conservation report is evidence about the individual object scanned, not a chapter of the original book.",
       "aliases": []
     }
   },
   {
     "id": "thomson-1802-edition",
-    "title": "The first American edition of Thomson’s Family Physician",
+    "title": "What the 1802 New York edition added to Thomson’s London preface",
     "category": "physicians",
-    "summary": "The 1802 New York title page names James Oram. The first American edition adds testimonials from John R. B. Rodgers and Edward Miller, who praise its plain language and clinical comparisons. Thomson’s earlier London preface explains why he included a glossary and dropped a proposed medicine-chest list in favor of explaining drug classes.",
+    "summary": "James Oram identifies the New York printing as the first American edition. He adds endorsements from American physicians: John R. B. Rodgers praises how the material is presented, and Edward Miller praises Thomson’s distinctions between illnesses apt to be mistaken for one another. The retained preface, dated London, June 12, 1801, explains that Thomson used a glossary instead of stripping out every technical word, and put explanations of medicine classes in an appendix.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 5,
-        "label": "Read Thomson, digital leaf 5"
+        "label": "New York title page and intended audience"
       },
       {
         "book": "thomson-1802",
         "page": 7,
-        "label": "Read Thomson, digital leaf 7"
+        "label": "Oram’s notice and published medical endorsements"
       },
       {
         "book": "thomson-1802",
         "page": 9,
-        "label": "Read Thomson, digital leaf 9"
+        "label": "Why Thomson retained a glossary"
       },
       {
         "book": "thomson-1802",
         "page": 10,
-        "label": "Read Thomson, digital leaf 10"
+        "label": "The appendix and London dateline"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The 1802 New York title page names James Oram. The first American edition adds testimonials from John R. B. Rodgers and Edward Miller, who praise its plain language and clinical comparisons. Thomson’s earlier London preface explains why he included a glossary and dropped a proposed medicine-chest list in favor of explaining drug classes.",
+      "meaning": "The title page and publisher’s notice identify the edition; the earlier signed preface explains the author’s editorial choices.",
       "aliases": [
         "James Oram",
         "Edward Miller",
@@ -22568,24 +22563,24 @@
   },
   {
     "id": "thomson-1802-thoracic-duct",
-    "title": "Chyle, lacteals, and the thoracic duct in Thomson",
+    "title": "How Thomson followed absorbed material to the thoracic duct",
     "category": "anatomy",
-    "summary": "Thomson traces the path from the intestines into lacteals with one-way valves, then through the thoracic duct to the left subclavian vein. He distinguishes that anatomical route from his period explanation of how absorbed material was transformed into blood.",
+    "summary": "Thomson follows liquid from small intestinal vessels into a collecting channel, then along the thoracic duct toward the left subclavian vein. He explains one-way valves as opening forward and closing when fluid presses backward. After that clear account of direction, he turns to a different idea: he thought the material acquired all the qualities of blood on its subsequent journey through the heart and lungs. The route and his explanation for what the fluid became are separate historical statements.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 22,
-        "label": "Read Thomson, digital leaf 22"
+        "label": "Beginning of Thomson’s account of digestion"
       },
       {
         "book": "thomson-1802",
         "page": 23,
-        "label": "Read Thomson, digital leaf 23"
+        "label": "Lacteals, valves and return to the blood"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson traces the path from the intestines into lacteals with one-way valves, then through the thoracic duct to the left subclavian vein. He distinguishes that anatomical route from his period explanation of how absorbed material was transformed into blood.",
+      "meaning": "Lacteals are intestinal lymphatic vessels. ‘Chyle’ is the name used here for the fluid they carry after digestion.",
       "aliases": [
         "chyle",
         "lacteals",
@@ -22596,34 +22591,34 @@
   },
   {
     "id": "thomson-1802-trials",
-    "title": "Why Thomson asked for repeated trials",
+    "title": "Why Thomson wanted repeated trials before accepting a medical theory",
     "category": "physicians",
-    "summary": "Thomson contrasts speculative medical systems with Harvey’s discovery of circulation. He argues that an idea should be tested in practice and that one apparent success can be misleading without repeated trials and credible testimony.",
+    "summary": "Thomson contrasts evidence-based observation with the power of an ingenious but unsupported system to persuade. His example of entrenched practice is a dispute about which arm to bleed for pleurisy: he describes authorities trying to enforce one answer. In his own account of tests, he says a practice result remains doubtful unless repeated and supported by trustworthy testimony, and even then a physician may not be able to separate a medicine’s effect from the disease itself.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 25,
-        "label": "Read Thomson, digital leaf 25"
+        "label": "Observation as a response to superstition"
       },
       {
         "book": "thomson-1802",
         "page": 27,
-        "label": "Read Thomson, digital leaf 27"
+        "label": "The controversy over which arm to bleed"
       },
       {
         "book": "thomson-1802",
         "page": 28,
-        "label": "Read Thomson, digital leaf 28"
+        "label": "Why individual tests could mislead"
       },
       {
         "book": "thomson-1802",
         "page": 29,
-        "label": "Read Thomson, digital leaf 29"
+        "label": "Distinguishing the disease from the effect of treatment"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson contrasts speculative medical systems with Harvey’s discovery of circulation. He argues that an idea should be tested in practice and that one apparent success can be misleading without repeated trials and credible testimony.",
+      "meaning": "The chapter distinguishes a theory that sounds plausible from an outcome that is repeatable and attributable to the proposed intervention.",
       "aliases": [
         "William Harvey",
         "medical systems",
@@ -22634,29 +22629,29 @@
   },
   {
     "id": "thomson-1802-air-crowding",
-    "title": "Candles, coal smoke, and ventilation in crowded rooms",
+    "title": "A crowded room, a smoky city and an unopened well",
     "category": "physicians",
-    "summary": "Thomson treats smoke, indoor fires, candles and crowds as interacting problems. He also distinguishes everyday stuffiness from hazardous air in long-closed wells, mines and cellars, and extends his concern to hospitals and ships.",
+    "summary": "Thomson identifies more than one source of troublesome indoor air. A crowd added its breath to the effects of candles and fires; a church rarely opened could grow damp and musty; and he treats the atmosphere of long-closed underground spaces as a different kind of danger. Homes that shut out draughts also shut out replacement air. His examples make ventilation a feature of a building and its use, not just a rule about opening windows.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 31,
-        "label": "Read Thomson, digital leaf 31"
+        "label": "Urban smoke and crowded, lit interiors"
       },
       {
         "book": "thomson-1802",
         "page": 32,
-        "label": "Read Thomson, digital leaf 32"
+        "label": "Closed spaces and stale buildings"
       },
       {
         "book": "thomson-1802",
         "page": 33,
-        "label": "Read Thomson, digital leaf 33"
+        "label": "Household ventilation and its historical explanation"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson treats smoke, indoor fires, candles and crowds as interacting problems. He also distinguishes everyday stuffiness from hazardous air in long-closed wells, mines and cellars, and extends his concern to hospitals and ships.",
+      "meaning": "Thomson uses ‘vital air’ for what he believed made air fit to breathe. He combines early chemical ideas with observations of enclosed spaces.",
       "aliases": [
         "air pollution",
         "ventilation",
@@ -22668,39 +22663,39 @@
   },
   {
     "id": "thomson-1802-garnett",
-    "title": "Garnett’s excitability: light and temperature in Thomson",
+    "title": "Garnett’s ‘excitability’: one sensation, two explanations",
     "category": "physicians",
-    "summary": "Thomson uses Thomas Garnett’s idea of ‘excitability’ to explain why ordinary light can seem harsh after darkness and warmth can feel different after cold exposure. His later use of that idea to explain a cold was a theory of the period, not part of the observations themselves.",
+    "summary": "Thomson borrows Thomas Garnett’s illustration that daylight temporarily looks brighter after the eyes have been covered. Warmth offers a parallel: the same lukewarm water feels cooler to a hand previously exposed to a hotter bath. Garnett explained such contrasts as an accumulation or depletion of ‘excitability’. Thomson then extended that explanation to illness after a change in temperature, a larger inference than the examples themselves support.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 33,
-        "label": "Read Thomson, digital leaf 33"
+        "label": "Where Thomson introduces Garnett’s theory"
       },
       {
         "book": "thomson-1802",
         "page": 34,
-        "label": "Read Thomson, digital leaf 34"
+        "label": "Darkness, light and afterimages"
       },
       {
         "book": "thomson-1802",
         "page": 36,
-        "label": "Read Thomson, digital leaf 36"
+        "label": "Why the same lukewarm water can feel different"
       },
       {
         "book": "thomson-1802",
         "page": 39,
-        "label": "Read Thomson, digital leaf 39"
+        "label": "Extending the theory to hot and cold air"
       },
       {
         "book": "thomson-1802",
         "page": 40,
-        "label": "Read Thomson, digital leaf 40"
+        "label": "How he applied the theory to illness"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson uses Thomas Garnett’s idea of ‘excitability’ to explain why ordinary light can seem harsh after darkness and warmth can feel different after cold exposure. His later use of that idea to explain a cold was a theory of the period, not part of the observations themselves.",
+      "meaning": "In this theory, excitability meant how readily the body responded to an external stimulus such as light or heat.",
       "aliases": [
         "Garnett",
         "excitability",
@@ -22711,19 +22706,19 @@
   },
   {
     "id": "thomson-1802-dublin-air",
-    "title": "The Dublin maternity hospital ventilation account",
+    "title": "The Dublin maternity hospital story and the limits of its numbers",
     "category": "physicians",
-    "summary": "Thomson describes reports of high infant mortality in a Dublin maternity hospital and improvement after ventilation changes. He cites the episode to argue that indoor air mattered. The account does not isolate the effect of any one measure or establish why the infants died.",
+    "summary": "Thomson reports 2,944 deaths among 7,650 infants within their first fortnight and says hospital physicians noticed locked jaws and faces turning blue. They suspected close rooms; after ventilation improved, he says one child died where three had before. He does not supply an after-period denominator or a comparison holding other changes constant. The page documents how he argued for better air, but does not establish the exact mortality change or its cause.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 38,
-        "label": "Read Thomson, digital leaf 38"
+        "label": "Thomson’s Dublin numbers, observations and inference"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson describes reports of high infant mortality in a Dublin maternity hospital and improvement after ventilation changes. He cites the episode to argue that indoor air mattered. The account does not isolate the effect of any one measure or establish why the infants died.",
+      "meaning": "‘Lying-in hospital’ meant a maternity hospital. The historical figures here are the author’s report, not a verified study of ventilation.",
       "aliases": [
         "Dublin",
         "lying-in hospital",
@@ -22734,29 +22729,29 @@
   },
   {
     "id": "thomson-1802-voice-exercise",
-    "title": "Reading aloud and singing as period exercise",
+    "title": "Why Thomson counted singing and reading aloud as exercise",
     "category": "anatomy",
-    "summary": "Thomson counted singing, speaking and reading aloud among activities that might interrupt sedentary work; he mentions people singing at their benches. He discusses wind instruments separately because he thought they made different demands on breathing.",
+    "summary": "Thomson divides exercise into active forms such as walking and passive ones such as riding in a carriage. He also sees a place for the voice: speaking and reading aloud fit people without time for other activity, and he pictures artisans singing while working at their benches. His warning about wind instruments rested on a different, unsupported claim that blowing kept the lungs distended. The contrast shows where he drew a line between two activities that both require breath.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 42,
-        "label": "Read Thomson, digital leaf 42"
+        "label": "Active and passive movement"
       },
       {
         "book": "thomson-1802",
         "page": 43,
-        "label": "Read Thomson, digital leaf 43"
+        "label": "Reading, speaking, singing and wind instruments"
       },
       {
         "book": "thomson-1802",
         "page": 44,
-        "label": "Read Thomson, digital leaf 44"
+        "label": "The wider discussion of work and long sitting"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson counted singing, speaking and reading aloud among activities that might interrupt sedentary work; he mentions people singing at their benches. He discusses wind instruments separately because he thought they made different demands on breathing.",
+      "meaning": "This historical definition of exercise was broad enough to include activities that required little or no travel.",
       "aliases": [
         "voice",
         "oral reading",
@@ -22767,24 +22762,24 @@
   },
   {
     "id": "thomson-1802-meat-fraud",
-    "title": "Blown meat and food fraud in Thomson",
+    "title": "‘Blowing meat’ and mixing spoiled stock with good",
     "category": "nutrition",
-    "summary": "Thomson describes meat inflated to look plumper, and criticizes sellers who mixed spoiled provisions into sound stock after hoarding. He treats both as market practices that affected food safety, not simply as mistakes made by cooks.",
+    "summary": "Thomson describes a butcher making meat look plumper by filling its cellular spaces with air. He describes a second practice using blood, which could increase apparent fatness and add weight. His concern goes beyond the butcher’s stall: he also condemns warehousing provisions until prices rise and then mixing spoiled goods with sound stock. These are distinct ways the buyer could be misled about what was actually for sale.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 45,
-        "label": "Read Thomson, digital leaf 45"
+        "label": "Hoarding and mixing spoiled goods"
       },
       {
         "book": "thomson-1802",
         "page": 46,
-        "label": "Read Thomson, digital leaf 46"
+        "label": "Air, apparent plumpness and weight"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson describes meat inflated to look plumper, and criticizes sellers who mixed spoiled provisions into sound stock after hoarding. He treats both as market practices that affected food safety, not simply as mistakes made by cooks.",
+      "meaning": "Thomson treats adulteration as a market problem, not a mistake the household cook can always see or correct.",
       "aliases": [
         "blown meat",
         "food adulteration",
@@ -22795,24 +22790,24 @@
   },
   {
     "id": "thomson-1802-appetite",
-    "title": "Natural, artificial, and habitual appetite",
+    "title": "Three kinds of appetite in Thomson’s diet chapter",
     "category": "nutrition",
-    "summary": "Thomson distinguishes ordinary hunger from appetite stimulated by a flavor or stimulant and appetite that appears at the usual hour. He also asks readers to consider how quickly they eat and how little they chew when interpreting fullness.",
+    "summary": "Thomson tests the categories with ordinary examples. Plain food could satisfy natural hunger; a stimulating drink, elixir or pickle could briefly excite another kind of appetite; and the usual mealtime could prompt eating even without hunger. The categories explain why he did not take every desire to eat as equally informative. This is an account of how he interpreted appetite, not a universal way to measure a person’s nutritional needs.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 47,
-        "label": "Read Thomson, digital leaf 47"
+        "label": "Why he distinguishes appetites"
       },
       {
         "book": "thomson-1802",
         "page": 48,
-        "label": "Read Thomson, digital leaf 48"
+        "label": "Stimulated and time-conditioned appetite"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson distinguishes ordinary hunger from appetite stimulated by a flavor or stimulant and appetite that appears at the usual hour. He also asks readers to consider how quickly they eat and how little they chew when interpreting fullness.",
+      "meaning": "His names for the three categories were natural, artificial and habitual appetite.",
       "aliases": [
         "natural appetite",
         "meal routines",
@@ -22823,19 +22818,19 @@
   },
   {
     "id": "thomson-1802-tea-coffee",
-    "title": "Green tea, bohea, and strong coffee in Thomson",
+    "title": "Tea, coffee and chocolate were not interchangeable to Thomson",
     "category": "nutrition",
-    "summary": "Thomson distinguishes green tea from black bohea and notes reports of wakefulness after late or strong tea. He separately records tremor and sleeplessness after strong coffee and treats chocolate as a different beverage.",
+    "summary": "He places himself between writers who condemned tea entirely and those who credited it with exceptional healing power. He records wakefulness after strong or late tea, and hand tremor and wakefulness after strong coffee. He treats chocolate separately as a food-like preparation, even discussing the effects he ascribes to added vanilla. These observations show the drinks as real items in a historical household, not just names in his list of remedies.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 59,
-        "label": "Read Thomson, digital leaf 59"
+        "label": "The author’s separate comparisons of tea, coffee and chocolate"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson distinguishes green tea from black bohea and notes reports of wakefulness after late or strong tea. He separately records tremor and sleeplessness after strong coffee and treats chocolate as a different beverage.",
+      "meaning": "Bohea is the black tea Thomson contrasts with green tea.",
       "aliases": [
         "bohea",
         "green tea",
@@ -22847,24 +22842,24 @@
   },
   {
     "id": "thomson-1802-urine-judgments",
-    "title": "Why Thomson rejected predictions from urine color",
+    "title": "Why Thomson rejected predictions based on urine alone",
     "category": "physicians",
-    "summary": "Thomson observes that food, temperature and perspiration can alter the appearance of urine. For him it could contribute to an assessment, but its color alone did not foretell a person’s health or identify a disease.",
+    "summary": "Thomson says the amount of urine varied with food, perspiration and outdoor temperature. He accepts its appearance as one clue when read with other observations but calls prediction of future disease from appearance alone an imposture. He then distinguishes excessive output from deficient output and discusses reputed loss of bladder function after prolonged retention, which is a different question from what the urine looks like.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 68,
-        "label": "Read Thomson, digital leaf 68"
+        "label": "Changing urine and limits of prediction"
       },
       {
         "book": "thomson-1802",
         "page": 69,
-        "label": "Read Thomson, digital leaf 69"
+        "label": "Thomson’s example of prolonged retention"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson observes that food, temperature and perspiration can alter the appearance of urine. For him it could contribute to an assessment, but its color alone did not foretell a person’s health or identify a disease.",
+      "meaning": "Historical urine inspection could mean either observing a sign in context or claiming to foretell illness. Thomson accepts the first and rejects the second.",
       "aliases": [
         "uroscopy",
         "urine appearance",
@@ -22874,24 +22869,24 @@
   },
   {
     "id": "thomson-1802-damp-sheets",
-    "title": "The dispute over damp sheets",
+    "title": "Damp sheets: why Thomson acknowledged a dispute",
     "category": "physicians",
-    "summary": "Thomson recounts the belief that damp bedding was harmful. He names William Heberden as a dissenting physician and acknowledges that the effect was hard to establish, even while discussing it in terms of his own perspiration theory.",
+    "summary": "Thomson discusses damp beds alongside damp lower rooms and newly plastered houses. He lists fevers, consumption and rheumatism as illnesses commonly attributed to damp sheets, but cites William Heberden as disagreeing. Thomson admits few people would volunteer to test a practice they already feared. He ultimately favors prevailing opinion and analogy, which shows the reasoning he used when decisive evidence was not available.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 70,
-        "label": "Read Thomson, digital leaf 70"
+        "label": "Background theory of interrupted perspiration"
       },
       {
         "book": "thomson-1802",
         "page": 71,
-        "label": "Read Thomson, digital leaf 71"
+        "label": "Heberden’s dissent and why the point was difficult to test"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson recounts the belief that damp bedding was harmful. He names William Heberden as a dissenting physician and acknowledges that the effect was hard to establish, even while discussing it in terms of his own perspiration theory.",
+      "meaning": "The author did not establish that wet bedding caused the named diseases; the page preserves a disagreement over the evidence.",
       "aliases": [
         "Heberden",
         "damp beds",
@@ -22901,24 +22896,24 @@
   },
   {
     "id": "thomson-1802-public-cleanliness",
-    "title": "Street filth and the duties of magistrates",
+    "title": "Who was responsible for clean streets?",
     "category": "physicians",
-    "summary": "Thomson calls on local authorities to address slaughterhouses in town, dung heaps and animal waste left in streets. He treats urban cleanliness as a public duty beyond individual washing, although his explanation relies on the period language of putrid air.",
+    "summary": "After discussing cleanliness of clothing and skin, Thomson turns to problems one household could not solve: slaughterhouses in town centers, dung hills and dead animals left to putrefy. He blames magistrates and those responsible for town policing for tolerating them. His account ties health to a shared urban environment even as he explains the harm using the period’s theories about putrefaction and perspiration.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 73,
-        "label": "Read Thomson, digital leaf 73"
+        "label": "Cleanliness as a household issue"
       },
       {
         "book": "thomson-1802",
         "page": 74,
-        "label": "Read Thomson, digital leaf 74"
+        "label": "Slaughterhouses, street waste and the duties of magistrates"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson calls on local authorities to address slaughterhouses in town, dung heaps and animal waste left in streets. He treats urban cleanliness as a public duty beyond individual washing, although his explanation relies on the period language of putrid air.",
+      "meaning": "Thomson draws a line between what residents can wash themselves and conditions that require a town to act.",
       "aliases": [
         "urban hygiene",
         "street sanitation",
@@ -22929,29 +22924,29 @@
   },
   {
     "id": "thomson-1802-flannel",
-    "title": "Flannel, linen, cotton and perspiration in Thomson",
+    "title": "Flannel versus linen: damp fabric and a disputed theory of pores",
     "category": "anatomy",
-    "summary": "Thomson compares the feel of linen, silk, cotton and flannel after exertion and answers complaints about flannel’s warmth, irritation and cleaning. Observations about damp fabric sit alongside his period theory of obstructed perspiration.",
+    "summary": "Thomson imagines people exerting themselves in different shirts: he says linen feels damp and chill while flannel leaves the skin feeling warmer and drier. He also meets a real objection to wool next to the skin, conceding it may feel irritating at first and redden rubbed skin. He then uses the old theory that clothes blocked or maintained perspiration to explain disease, an inference separate from the sensations he describes.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 80,
-        "label": "Read Thomson, digital leaf 80"
+        "label": "The linen and flannel comparison"
       },
       {
         "book": "thomson-1802",
         "page": 81,
-        "label": "Read Thomson, digital leaf 81"
+        "label": "Warmth, irritation and objections to wool"
       },
       {
         "book": "thomson-1802",
         "page": 82,
-        "label": "Read Thomson, digital leaf 82"
+        "label": "Tight clothing and the rest of the outfit"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson compares the feel of linen, silk, cotton and flannel after exertion and answers complaints about flannel’s warmth, irritation and cleaning. Observations about damp fabric sit alongside his period theory of obstructed perspiration.",
+      "meaning": "The clothing chapter compares next-to-skin fabrics under the conditions Thomson thought mattered: exertion, dampness and exposure.",
       "aliases": [
         "flannel",
         "linen",
@@ -22962,29 +22957,29 @@
   },
   {
     "id": "thomson-1802-infant-clothing",
-    "title": "Thomson’s case against tight swaddling",
+    "title": "Warmth without tight wrapping in Thomson’s nursery",
     "category": "physicians",
-    "summary": "Thomson distinguishes keeping a baby warm from wrapping the limbs, chest and abdomen tightly. He also criticizes adding heavy layers in an already hot room, treating clothing and the nursery temperature as connected.",
+    "summary": "Thomson argues that by his time elaborate swaddling had already declined, but garments still pressed on the chest, belly and soft limbs. He distinguishes that restriction from keeping a baby warm and points out how an already overheated bedchamber changes the purpose of extra layers. His dramatic disease comparisons are not evidence by themselves; the concrete distinction is between protection from cold and pressure that restricts movement.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 86,
-        "label": "Read Thomson, digital leaf 86"
+        "label": "Why the nursery became a subject of reform"
       },
       {
         "book": "thomson-1802",
         "page": 87,
-        "label": "Read Thomson, digital leaf 87"
+        "label": "The difference between warmth and pressure"
       },
       {
         "book": "thomson-1802",
         "page": 88,
-        "label": "Read Thomson, digital leaf 88"
+        "label": "Stays, cleanliness and the transition to feeding"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson distinguishes keeping a baby warm from wrapping the limbs, chest and abdomen tightly. He also criticizes adding heavy layers in an already hot room, treating clothing and the nursery temperature as connected.",
+      "meaning": "His nursery criticism is directed at tightness and excess, not at clothing an infant for warmth.",
       "aliases": [
         "swaddling",
         "infant clothes",
@@ -22995,29 +22990,29 @@
   },
   {
     "id": "thomson-1802-infancy-purging",
-    "title": "Thomson challenges delays, cordials and purges after birth",
+    "title": "Why Thomson objected to wine and purges for newborns",
     "category": "physicians",
-    "summary": "Thomson opposes withholding early breast milk and giving a newborn wine or purges to hasten the first stool. His objections document disagreement about nursery customs; the schedules and food mixtures around them are not current feeding guidance.",
+    "summary": "Thomson records nurses giving syrups or oils when the first stool did not appear immediately, and adding wine or spices to early food as a ‘cordial.’ He calls both customs unnecessary and argues against waiting many hours before offering milk. The surrounding pages also contain period weaning foods and schedules. Reading them together shows that a physician could reject several longstanding nursery practices without anticipating today’s feeding guidance.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 88,
-        "label": "Read Thomson, digital leaf 88"
+        "label": "Transition from clothing to infant food"
       },
       {
         "book": "thomson-1802",
         "page": 89,
-        "label": "Read Thomson, digital leaf 89"
+        "label": "Early milk, the first stool and cordials"
       },
       {
         "book": "thomson-1802",
         "page": 90,
-        "label": "Read Thomson, digital leaf 90"
+        "label": "Weaning foods Thomson describes"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson opposes withholding early breast milk and giving a newborn wine or purges to hasten the first stool. His objections document disagreement about nursery customs; the schedules and food mixtures around them are not current feeding guidance.",
+      "meaning": "Meconium is a newborn’s first stool. A cordial was a preparation given in the belief that it would revive or strengthen the patient.",
       "aliases": [
         "newborn feeding",
         "meconium",
@@ -23028,136 +23023,126 @@
   },
   {
     "id": "robertson-1890-reading-household",
-    "title": "Why Robertson paired anatomy with disease",
+    "title": "Who The Household Physician Was Written For",
     "category": "physicians",
-    "summary": "Robertson arranges each system in two parts: normal structure and function first, then disease. He wrote for households that might be far from medical help, while distinguishing recognizing a serious illness from having the skill to treat it.",
+    "summary": "Robertson says he wrote for families who might be far from a physician, but he does not treat every illness as fit for home care. His preface distinguishes minor ailments from serious conditions that only a skilled physician could treat with a good prospect of success. He gives two examples of what a household can learn even where help is remote: notice when an illness is serious, and understand everyday conditions such as a house’s ventilation, water supply and drainage. The book puts household hygiene in its own division rather than burying it among recipes or remedies.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 7,
-        "label": "Original, digital leaf 7"
+        "label": "Title and stated family audience"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 9,
-        "label": "Original, digital leaf 9"
+        "label": "Preface: what households could and could not undertake"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 10,
-        "label": "Original, digital leaf 10"
+        "label": "Separate division on hygiene and the healthy house"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Robertson arranges each system in two parts: normal structure and function first, then disease. He wrote for households that might be far from medical help, while distinguishing recognizing a serious illness from having the skill to treat it.",
+      "meaning": "A family reference intended to teach recognition, hygiene and basic anatomy, not just supply remedies.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-mckendrick-germs",
-    "title": "A germ is the cause, not the disease: McKendrick’s distinction",
+    "title": "McKendrick Separates the Germ From the Illness It Causes",
     "category": "physicians",
-    "summary": "McKendrick separates the organism that sets an illness in motion from the changes it causes in the patient. As a contrast, he describes damage to a blood vessel and nervous tissue in apoplexy without invoking a germ.",
+    "summary": "McKendrick says germs can cause bodily changes, but the microbe is not the same thing as the illness you observe. He separates the initiating cause from effects such as fever, rash and disturbed nervous function. He contrasts that with apoplexy, an older term used here for a sudden stroke-like illness: damaged vessels and brain tissue, in his example, produced loss of movement on one side without any outside germ being necessary. Identifying what started the disturbance is a different question from listing what it did.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 28,
-        "label": "Original, digital leaf 28"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 29,
-        "label": "Original, digital leaf 29"
+        "label": "Germs, symptoms, and the apoplexy comparison"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 31,
-        "label": "Original, digital leaf 31"
+        "label": "Germ theory and the prevention of outbreaks"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McKendrick separates the organism that sets an illness in motion from the changes it causes in the patient. As a contrast, he describes damage to a blood vessel and nervous tissue in apoplexy without invoking a germ.",
+      "meaning": "An example of the difference between a cause and the signs it produces.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-recovery-attribution",
-    "title": "Why recovery did not prove a drug worked",
+    "title": "Why Getting Better Does Not Prove the Medicine Did It",
     "category": "physicians",
-    "summary": "McKendrick asks whether a patient recovered because of a drug or while taking it. Food, rest, nursing, cleanliness and differences between patients might also account for a change, so recovery alone did not establish the treatment’s effect.",
+    "summary": "McKendrick lists diet, rest, nursing, cleanliness, the patient’s constitution and mental state as things that may contribute while a medicine is being given. He says some drugs can genuinely help; what he refuses to do is credit a drug for the whole recovery just because it was used. The distinction is important: his skepticism is about what a single recovery can prove, not an argument that medicines never work.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 29,
-        "label": "Original, digital leaf 29"
+        "page": 28,
+        "label": "Objection to crediting particular drugs for success"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 30,
-        "label": "Original, digital leaf 30"
+        "label": "How the introduction weighs drug actions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 31,
-        "label": "Original, digital leaf 31"
+        "label": "Regimen and diet alongside remedies"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McKendrick asks whether a patient recovered because of a drug or while taking it. Food, rest, nursing, cleanliness and differences between patients might also account for a change, so recovery alone did not establish the treatment’s effect.",
+      "meaning": "Recovery after treatment and recovery because of treatment are different conclusions.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-watch-analogy",
-    "title": "McKendrick’s watch analogy for disease",
+    "title": "What a Slow Watch Taught McKendrick About Symptoms",
     "category": "physicians",
-    "summary": "McKendrick compares disturbed bodily function with a watch that loses time: the same symptom can arise from different faults. The comparison challenges medical systems that prescribe a single remedy without first considering what went wrong.",
+    "summary": "A watch might lose time because of friction, a weak spring or worn teeth on a gear. From its slow hands alone you cannot tell which of those faults is present. McKendrick uses those three concrete examples to argue against the idea that every ailment has one fixed remedy, whether a bath, an herb or a drug. He calls the analogy imperfect because a human body is much more complicated than a watch, but maintains that the distinction between a symptom and its cause holds.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 27,
-        "label": "Original, digital leaf 27"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 28,
-        "label": "Original, digital leaf 28"
+        "label": "Single-system medicine and the watch analogy"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 29,
-        "label": "Original, digital leaf 29"
+        "label": "Examples of different processes producing disease"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McKendrick compares disturbed bodily function with a watch that loses time: the same symptom can arise from different faults. The comparison challenges medical systems that prescribe a single remedy without first considering what went wrong.",
+      "meaning": "A symptom points to a problem without identifying the part or process responsible.",
       "aliases": []
     }
   },
   {
     "id": "egg-structure-mcgregor-1890",
     "category": "nutrition",
-    "title": "Egg white, yolk and shell",
-    "summary": "The egg contains a mineral shell, membranes, an albumin-rich white and a fattier yolk. Two strands help hold the yolk in place. The next page uses the changes visible when heated to illustrate the behavior of the white.",
+    "title": "Why an Egg White Sets and a Yolk Feels Richer",
+    "summary": "The book uses an egg to put a familiar kitchen event next to a composition table. The egg lies within a double membrane, and strands running through the white help keep the yolk in place. The historical table puts the white at about 85 percent water and the yolk at about 30 percent fat. On heating, proteins in the otherwise translucent white form a firm white clot. That visible change is what the text calls coagulation; it is not the same as the yolk simply containing more fat.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 596,
-        "label": "McGregor-Robertson 1890, digital leaf 596"
+        "label": "Egg membranes and the comparative composition table"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 597,
-        "label": "McGregor-Robertson 1890, digital leaf 597"
+        "label": "White coagulation and fat in the yolk"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The egg contains a mineral shell, membranes, an albumin-rich white and a fattier yolk. Two strands help hold the yolk in place. The next page uses the changes visible when heated to illustrate the behavior of the white.",
+      "meaning": "The shell, membranes, white and yolk each serve different functions.",
       "aliases": [
         "Albumin",
         "Chalaza"
@@ -23167,23 +23152,23 @@
   {
     "id": "fish-brain-food-mcgregor-1890",
     "category": "nutrition",
-    "title": "Fish and the “brain food” theory",
-    "summary": "McGregor-Robertson questions whether the glow sometimes seen on fish says anything about its value as ‘brain food.’ He suggests that living organisms might cause the glow, so it could not stand as evidence that the fish contained more phosphorus.",
+    "title": "What Glowing Fish Could Not Tell Robertson About Its Nutrition",
+    "summary": "Some writers linked fish to brain nutrition because they supposed it particularly rich in phosphorus. Robertson separates that assertion from the observation that fish sometimes glowed, proposing that living organisms could be responsible for the glow. The sparkling surface does not measure how much phosphorus is present. Read the composition table beside the argument: actual estimates of water, fat and other constituents belong to a different kind of evidence than the appearance of a fish in the dark.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 597,
-        "label": "McGregor-Robertson 1890, digital leaf 597"
+        "label": "Composition tables for lean and fatty fish"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 598,
-        "label": "McGregor-Robertson 1890, digital leaf 598"
+        "label": "Discussion of phosphorescence and brain-food theory"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson questions whether the glow sometimes seen on fish says anything about its value as ‘brain food.’ He suggests that living organisms might cause the glow, so it could not stand as evidence that the fish contained more phosphorus.",
+      "meaning": "A food can have an unusual visible property that says little about its nutrient content.",
       "aliases": [
         "Brain food",
         "Phosphorescence"
@@ -23193,18 +23178,18 @@
   {
     "id": "shellfish-urticaria-mcgregor-1890",
     "category": "conditions",
-    "title": "Nettle-rash after shellfish",
-    "summary": "The food chapter describes raised, nettle-like rashes after eating shellfish, sometimes after only a small amount. It distinguishes this skin reaction from the serious bowel symptoms it discusses nearby.",
+    "title": "Why Shellfish Nettle-Rash Was Not Filed With Stomach Upset",
+    "summary": "Robertson compares the raised rash that sometimes followed shellfish to the marks left by nettles. He notes that a small quantity can trigger it in some people, rather than assuming it takes a large meal. The same chapter distinguishes that reaction from the severe digestive upset he discusses in connection with shellfish. The two histories can begin with the same food, but the symptoms he is describing are not interchangeable.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 598,
-        "label": "McGregor-Robertson 1890, digital leaf 598"
+        "label": "Shellfish reactions and nettle-like rash"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The food chapter describes raised, nettle-like rashes after eating shellfish, sometimes after only a small amount. It distinguishes this skin reaction from the serious bowel symptoms it discusses nearby.",
+      "meaning": "Nettle-rash is the older descriptive name for urticaria, or hives.",
       "aliases": [
         "Urticaria",
         "Mussels"
@@ -23214,23 +23199,23 @@
   {
     "id": "milk-curdling-mcgregor-1890",
     "category": "nutrition",
-    "title": "How milk turns to curd and whey",
-    "summary": "The book calls milk an emulsion and explains souring as a process in which microbes turn milk sugar into lactic acid. It distinguishes the casein-rich curd from the remaining whey and discusses rennet as another way curds form.",
+    "title": "Why Hot Milk Need Not Curdle but Sour Milk Does",
+    "summary": "The milk chapter contrasts milk with egg white: simply boiling fresh milk is not what makes its main protein, casein, separate out. When milk sours, microbes turn some of its sugar into lactic acid; the changed acidity lets casein gather into curds. Rennet can also make curds, by a different route. Much of the milk fat remains caught in the curd, while whey still carries dissolved milk sugar and salts. The separation is therefore not just milk fat rising to the surface.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 599,
-        "label": "McGregor-Robertson 1890, digital leaf 599"
+        "label": "Milk and its souring"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 600,
-        "label": "McGregor-Robertson 1890, digital leaf 600"
+        "label": "Casein, rennet, and what remains in whey"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book calls milk an emulsion and explains souring as a process in which microbes turn milk sugar into lactic acid. It distinguishes the casein-rich curd from the remaining whey and discusses rennet as another way curds form.",
+      "meaning": "Curds are the solids that separate from milk; whey is the liquid that remains.",
       "aliases": [
         "Casein",
         "Lactic acid",
@@ -23242,28 +23227,23 @@
   {
     "id": "milk-adulteration-mcgregor-1890",
     "category": "nutrition",
-    "title": "Why a milk hydrometer could mislead",
-    "summary": "Removing cream can raise the density of milk, and adding water can bring that reading back down. McGregor-Robertson argues for checking the amount of cream as well as density and notes that milk drawn later can contain more fat.",
+    "title": "How Skimming and Watering Can Cancel on a Lactometer",
+    "summary": "Cream is less dense than the milk beneath it. Robertson’s table shows that skimming raises the reading and adding water lowers it. A sample altered in both ways can therefore look ordinary on a milk hydrometer, or lactometer. He recommends considering the amount of cream as well, and notes why a fair sample must represent the full milking: the first portion contains less fat than the last. It is a lesson in both checking a second property and taking a sample fairly.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 600,
-        "label": "McGregor-Robertson 1890, digital leaf 600"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 601,
-        "label": "McGregor-Robertson 1890, digital leaf 601"
+        "label": "Lactometer readings after skimming and dilution"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 602,
-        "label": "McGregor-Robertson 1890, digital leaf 602"
+        "label": "Fat difference between the first and last milk"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Removing cream can raise the density of milk, and adding water can bring that reading back down. McGregor-Robertson argues for checking the amount of cream as well as density and notes that milk drawn later can contain more fat.",
+      "meaning": "A lactometer measures density, not the ingredients responsible for that density.",
       "aliases": [
         "Creamometer",
         "Milk dilution",
@@ -23274,23 +23254,23 @@
   {
     "id": "aerated-bread-mcgregor-1890",
     "category": "nutrition",
-    "title": "Dauglish’s aerated bread",
-    "summary": "Dauglish’s 1856 bread process did not depend on yeast to generate the gas in the dough. The author compares ordinary fermentation with a process that used carbonated water under pressure to raise the loaf.",
+    "title": "How Dauglish Raised Bread Without Yeast",
+    "summary": "In ordinary bread making, yeast makes gas within the dough. Dauglish’s aerated-bread process brought the gas in already dissolved in water under pressure. Mechanical arms mixed the dough, and it expanded further as it left the machine. Both methods leave many small cavities in the loaf, but Robertson notes that the aerated version lacks some of the flavor associated with fermentation. The same texture can come from a different process without producing the same taste.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 611,
-        "label": "McGregor-Robertson 1890, digital leaf 611"
+        "label": "Yeast produces gas throughout the dough"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 612,
-        "label": "McGregor-Robertson 1890, digital leaf 612"
+        "label": "Dauglish’s mechanical aeration and flavor comparison"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Dauglish’s 1856 bread process did not depend on yeast to generate the gas in the dough. The author compares ordinary fermentation with a process that used carbonated water under pressure to raise the loaf.",
+      "meaning": "Aerated bread was mechanically leavened rather than yeast-fermented.",
       "aliases": [
         "Leaven",
         "Carbonic acid gas"
@@ -23300,18 +23280,18 @@
   {
     "id": "potato-blight-mcgregor-1890",
     "category": "botanicals",
-    "title": "Potato blight in 1845",
-    "summary": "The food chapter records brown patches on potato leaves and stems in the 1845 blight and follows the damage into the tuber. It names the organism with the historical term Peronospora infestans.",
+    "title": "How the 1845 Blight Reached the Potato Tuber",
+    "summary": "Robertson traces the disease from brown patches on the undersides of leaves and on stalks into the underground tuber itself. He calls the organism Peronospora infestans, the historical name printed in this edition. Earlier in the same chapter he explains that the tuber is an enlarged underground stem, with the ‘eyes’ as buds. Blight of the top growth was therefore not merely a blemish on a leaf: the disease reached the structure relied on for both food and planting.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 620,
-        "label": "McGregor-Robertson 1890, digital leaf 620"
+        "label": "Description of the tuber, its eyes and the 1845 blight"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The food chapter records brown patches on potato leaves and stems in the 1845 blight and follows the damage into the tuber. It names the organism with the historical term Peronospora infestans.",
+      "meaning": "The crop disease described as attacking foliage and reaching the tubers.",
       "aliases": [
         "Potato",
         "Late blight",
@@ -23322,23 +23302,23 @@
   {
     "id": "bowel-obstruction-robertson",
     "category": "conditions",
-    "title": "Bowel obstruction is not ordinary constipation",
-    "summary": "McGregor-Robertson distinguishes ordinary constipation from a blockage with pain, distention and vomiting. He lists narrowing, twisting, adhesions and trapped hernia among possible mechanical causes and cautions that symptoms alone may not reveal which is present.",
+    "title": "How a Twist or Trapped Hernia Can Stop the Bowel",
+    "summary": "What looks like severe costiveness can be a physical blockage. Robertson describes a twist in the bowel, a loop held by a band of adhesion, and a hernia not visible from outside. These examples differ in how they obstruct the passage, but all explain his warning that treating the case as ordinary constipation can lose valuable time. His examples are a window into the book’s use of anatomy to explain why a shared symptom need not have a shared cause.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 200,
-        "label": "Read the exact account"
+        "label": "Why obstruction was mistaken for severe costiveness"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 201,
-        "label": "Read the adjacent discussion"
+        "label": "Twisting, bands of adhesion and hidden hernia"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson distinguishes ordinary constipation from a blockage with pain, distention and vomiting. He lists narrowing, twisting, adhesions and trapped hernia among possible mechanical causes and cautions that symptoms alone may not reveal which is present.",
+      "meaning": "A stoppage of the bowel’s contents, not simply a less frequent bowel movement.",
       "aliases": [
         "stoppage",
         "bowel obstruction",
