@@ -4585,8 +4585,8 @@
   {
     "id": "scudder-reading-the-pulse",
     "category": "conditions",
-    "title": "Pulse, rate, and strength",
-    "summary": "Howard connects the arterial pulse to the contraction of the heart. Scudder distinguishes the number of waves per minute from the apparent fullness of the artery, the sharpness or dullness of the wave, and what the examiner feels between waves. He even describes a first short impulse and a fuller second wave. These are separate tactile observations; the inferences about nerves and remedies that follow belong to his historical system.",
+    "title": "Pulse rate was only one part of Scudder’s examination",
+    "summary": "Howard links the arterial pulse to the heartbeat. Scudder counts the waves per minute, but also asks how full the artery feels, whether the impulse is sharp or dull, and what can be felt between waves. He even distinguishes a brief initial shock from a fuller, longer second wave. Those are separate tactile observations; his claims that each identified a particular nervous disorder belong to his nineteenth-century diagnostic system.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -4606,7 +4606,6 @@
     ],
     "reference": {
       "kind": "Clinical observation",
-      "meaning": "The pulse is the pressure wave felt in an artery. Rate measures how often it arrives; rhythm and strength describe other properties.",
       "aliases": [
         "pulse wave",
         "rapid pulse",
@@ -4704,8 +4703,8 @@
   {
     "id": "howard-two-volume-guide",
     "category": "physicians",
-    "title": "How Howard Divided His Two-Volume Medical Manual",
-    "summary": "Howard’s second-volume introduction sends the reader back to the first for the principles already stated. The shift makes it possible to compare the explanations of bodily function with the proposed remedies rather than read one as proof of the other. A citation needs the volume as well as the year.",
+    "title": "What Howard puts in each of his two volumes",
+    "summary": "Howard opens volume I by promising a short anatomy for readers unable to consult larger books, followed by his own account of how the organs work and what sustains life. At the start of volume II he sends readers back to those principles and turns to diseases, symptoms and proposed methods of cure. ‘Part II’ is therefore the start of the second volume, not the place to look for his original explanation of animal heat or circulation.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -4725,7 +4724,6 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Howard’s second-volume introduction sends the reader back to the first for the principles already stated. The shift makes it possible to compare the explanations of bodily function with the proposed remedies rather than read one as proof of the other. A citation needs the volume as well as the year.",
       "aliases": [
         "Horton Howard",
         "improved system of botanic medicine",
@@ -4740,8 +4738,8 @@
   {
     "id": "howard-materia-medica",
     "category": "preparations",
-    "title": "What ‘Materia Medica’ Includes in Howard’s Second Volume",
-    "summary": "Howard places descriptions of medicinal materials beside experience reported by other writers. His illustrated atlas comes later: a plate’s brief caption can send a reader back to the fuller entry. Coxe and Scudder organize similar terms differently, so the heading is a starting point rather than a guarantee of what follows.",
+    "title": "How to follow a plant from Howard’s description to its plate",
+    "summary": "Howard puts a technical plant name first and common names underneath because the same nickname can refer to several plants. Under water plantain he gives Alisma plantago and describes its roots, leaves and wet habitat. In the illustration section, a plate caption works in reverse: ‘Pool Root’ directs readers to printed page 360 and the name ‘White Snake-root.’ A short plate label can be a cross-reference, not a full description.",
     "refs": [
       {
         "book": "howard-1832-v2",
@@ -4757,21 +4755,10 @@
         "book": "howard-1832-v2",
         "page": 470,
         "label": "Plate caption with a backward page reference"
-      },
-      {
-        "book": "coxe-1831",
-        "page": 17,
-        "label": "Coxe defines the scope of materia medica"
-      },
-      {
-        "book": "scudder-1883",
-        "page": 13,
-        "label": "Scudder distinguishes materia medica from therapeutics"
       }
     ],
     "reference": {
       "kind": "Reference term",
-      "meaning": "Howard places descriptions of medicinal materials beside experience reported by other writers. His illustrated atlas comes later: a plate’s brief caption can send a reader back to the fuller entry. Coxe and Scudder organize similar terms differently, so the heading is a starting point rather than a guarantee of what follows.",
       "aliases": [
         "materia medica",
         "botanical materia medica",
@@ -4786,8 +4773,8 @@
   {
     "id": "animal-heat",
     "category": "anatomy",
-    "title": "Animal Heat: Origin, Disease Theory, and Measurement",
-    "summary": "Howard discusses the origin of bodily heat and the blood’s role in his explanation. Thomson makes heat part of a larger theory of disease. Scudder’s bedside discussion instead concerns measuring temperature. These are different questions even when writers use the same word.",
+    "title": "Three different questions hidden in ‘animal heat’",
+    "summary": "Howard rejects the idea that all heat is made in the lungs and proposes friction in the small blood vessels as a source throughout the body. Thomson makes heat central to his theory of fever and losing it central to his account of death. Scudder, in contrast, discusses what a clinical thermometer could tell an examiner that a hand could not. One passage proposes a mechanism, one a theory of illness, and one a way to measure temperature.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -4807,7 +4794,6 @@
     ],
     "reference": {
       "kind": "History of physiology",
-      "meaning": "Howard discusses the origin of bodily heat and the blood’s role in his explanation. Thomson makes heat part of a larger theory of disease. Scudder’s bedside discussion instead concerns measuring temperature. These are different questions even when writers use the same word.",
       "aliases": [
         "body heat",
         "heat of the blood",
@@ -4972,8 +4958,8 @@
   {
     "id": "thoracic-duct",
     "category": "anatomy",
-    "title": "From Intestinal ‘Absorbents’ to the Thoracic Duct",
-    "summary": "Howard calls the intestinal collecting vessels absorbents. Trall’s illustrated sequence makes their course easier to follow through mesenteric vessels toward the thoracic duct. Comparing the two accounts is easier when the older vessel names are treated as clues to the route, not as extra structures.",
+    "title": "Tracing ‘lacteal absorbents’ to the thoracic duct",
+    "summary": "Howard groups intestinal lacteals and lymphatics together as absorbents that end in the thoracic duct. Trall’s Figure 97 gives the landmarks in order: vessels leaving the intestines, two sets of mesenteric glands in his diagram, larger trunks at a collecting sac, and finally the thoracic duct entering the venous system near the left collarbone. The older labels name sections of the path, not extra organs.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -4993,7 +4979,6 @@
     ],
     "reference": {
       "kind": "Anatomy",
-      "meaning": "Howard calls the intestinal collecting vessels absorbents. Trall’s illustrated sequence makes their course easier to follow through mesenteric vessels toward the thoracic duct. Comparing the two accounts is easier when the older vessel names are treated as clues to the route, not as extra structures.",
       "aliases": [
         "chyle duct",
         "lymphatic duct",
@@ -5086,8 +5071,8 @@
   {
     "id": "just-and-lust",
     "category": "physicians",
-    "title": "Adolf Just, Benedict Lust, and the English Return to Nature",
-    "summary": "Lust’s preface introduces the book to English readers, while Just’s situates it around his work at the Jungborn. A notice at the end proposes another English volume rather than including it in this copy. The portrait of Kneipp connects the work’s intellectual circle without making the two writers’ books the same edition.",
+    "title": "Adolf Just’s Jungborn and Benedict Lust’s English edition",
+    "summary": "Just’s 1896 preface announces the opening of his Jungborn at Stapelburg in the Harz, while Benedict Lust’s English title page identifies him as translator of the fourth enlarged German edition and proprietor of an American Jungborn in New Jersey. A notice near the back proposes a further English volume for fall 1904 if orders warrant it. The notice is a publishing plan, not evidence that the later volume is included.",
     "refs": [
       {
         "book": "just-1903",
@@ -5108,21 +5093,10 @@
         "book": "just-1903",
         "page": 357,
         "label": "The publisher’s notice"
-      },
-      {
-        "book": "just-1903",
-        "page": 35,
-        "label": "Portrait and identification of Kneipp"
-      },
-      {
-        "book": "kneipp-1893",
-        "page": 15,
-        "label": "Introduction to the Blackwood translation"
       }
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Lust’s preface introduces the book to English readers, while Just’s situates it around his work at the Jungborn. A notice at the end proposes another English volume rather than including it in this copy. The portrait of Kneipp connects the work’s intellectual circle without making the two writers’ books the same edition.",
       "aliases": [
         "Adolf Just",
         "Benedict Lust",
@@ -5138,8 +5112,8 @@
   {
     "id": "fruit-culture-in-just",
     "category": "nutrition",
-    "title": "Fruit Growing Was a Separate Subject in Just’s Return to Nature",
-    "summary": "Near the end of the volume, Just turns to acquiring and working land. That material has a different focus from his chapters on drinking and diet. Reading them separately helps distinguish food production from his views about eating and the broader nature-cure philosophy.",
+    "title": "What fruit growing meant in Adolf Just’s plan for a household",
+    "summary": "Just’s contents put food and drink in one sequence and fruit culture with physical work later. In the fruit passage he imagines households acquiring land while keeping their existing trades and using cultivation to produce food and reduce dependence on outside income. Time outdoors and bodily labor are part of the plan. He is sketching a model for making a living, not merely telling readers what to eat.",
     "refs": [
       {
         "book": "just-1903",
@@ -5159,7 +5133,6 @@
     ],
     "reference": {
       "kind": "Historical diet",
-      "meaning": "Near the end of the volume, Just turns to acquiring and working land. That material has a different focus from his chapters on drinking and diet. Reading them separately helps distinguish food production from his views about eating and the broader nature-cure philosophy.",
       "aliases": [
         "fruit culture",
         "orchard",
@@ -5350,8 +5323,8 @@
   {
     "id": "fyfe-and-scudder",
     "category": "physicians",
-    "title": "Fyfe’s Specific Diagnosis Is Not a Verbatim Reprint of Scudder",
-    "summary": "Fyfe’s preface distinguishes the initial plan from the book he published. The resulting volume uses earlier writers, adds material and separates diagnosis from medication. A reference to Fyfe establishes what is in his edition, not necessarily what Scudder wrote.",
+    "title": "Why Fyfe wrote a new book rather than combining two of Scudder’s",
+    "summary": "In his 1909 preface Fyfe says he began by trying to revise and combine Scudder’s Specific Diagnosis and Specific Medication. He decided the new material could not be added while preserving Scudder’s arrangement and wording, so he based a new work on Scudder and later authors, adding his own observations. Scudder calls his diagnostic book a companion to his medication book; Fyfe instead places diagnosis and medication in separate parts of one book.",
     "refs": [
       {
         "book": "fyfe-1909",
@@ -5371,7 +5344,6 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Fyfe’s preface distinguishes the initial plan from the book he published. The resulting volume uses earlier writers, adds material and separates diagnosis from medication. A reference to Fyfe establishes what is in his edition, not necessarily what Scudder wrote.",
       "aliases": [
         "John William Fyfe",
         "specific medication",
@@ -5422,8 +5394,8 @@
   {
     "id": "coxe-pharmacopoeia-dispute",
     "category": "preparations",
-    "title": "Why Two Pharmacopoeias Claimed the Same American Standard",
-    "summary": "Coxe describes New York and Philadelphia works that both claimed continuity with the 1820 United States Pharmacopoeia. He explains how he handled the rival publications and why conflicting standards mattered. The disagreement belongs to the edition, not to an error in the archive.",
+    "title": "Why Coxe kept the 1820 Pharmacopoeia as his reference point",
+    "summary": "Coxe says two works, published in New York and Philadelphia in 1830, both claimed to succeed the 1820 United States Pharmacopoeia. He declines to recognize either as the national standard before a properly constituted convention can act. In his own book he identifies each by city, uses the 1820 work as the reference, and still praises the smaller, cheaper New York arrangement for its layout. He separates how well a text is designed from its authority.",
     "refs": [
       {
         "book": "coxe-1831",
@@ -5434,16 +5406,10 @@
         "book": "coxe-1831",
         "page": 16,
         "label": "Coxe’s assessment of the controversy"
-      },
-      {
-        "book": "coxe-1831",
-        "page": 17,
-        "label": "The start of materia medica proper"
       }
     ],
     "reference": {
       "kind": "History of pharmacy",
-      "meaning": "Coxe describes New York and Philadelphia works that both claimed continuity with the 1820 United States Pharmacopoeia. He explains how he handled the rival publications and why conflicting standards mattered. The disagreement belongs to the edition, not to an error in the archive.",
       "aliases": [
         "John Redman Coxe",
         "American Dispensatory",
@@ -6047,8 +6013,8 @@
   {
     "id": "culpeper-two-copies",
     "category": "physicians",
-    "title": "What the Wellcome Scan and Huntington Text Each Preserve",
-    "summary": "The Peter Cole imprint identifies the first edition. The Wellcome facsimile shows handwritten marks from that copy; the keyed wording comes from the Huntington copy through EEBO–TCP. The archive follows the scan’s leaf order because some printed page numbers repeat or jump.",
+    "title": "Why the 1652 Culpeper reader uses two copies of one edition",
+    "summary": "The title leaf names Peter Cole of Cornhill, London, and dates the edition 1652; a handwritten mark above the title belongs to that individual copy. In the archive the facsimile comes from the Wellcome copy, but the searchable wording is an EEBO–TCP transcription keyed from the Huntington copy of that edition. The back index points to printed page numbers, which are not always reliable when numbers repeat or jump. To check a marginal mark, look at the scan; to search the printed wording, use the keyed text.",
     "refs": [
       {
         "book": "culpeper-1652",
@@ -6068,7 +6034,6 @@
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "The Peter Cole imprint identifies the first edition. The Wellcome facsimile shows handwritten marks from that copy; the keyed wording comes from the Huntington copy through EEBO–TCP. The archive follows the scan’s leaf order because some printed page numbers repeat or jump.",
       "aliases": [
         "Nicholas Culpeper",
         "Peter Cole",
@@ -6087,13 +6052,18 @@
   {
     "id": "culpeper-planet-catalog",
     "category": "botanicals",
-    "title": "How Culpeper Combined Plant Description With Astrology",
-    "summary": "The front catalogue puts herbs under planetary headings. The entry for adder’s tongue describes the plant and where it grows, then associates it with the Moon. Those are two different kinds of statement: observation of a plant and the author’s explanatory system.",
+    "title": "What Culpeper’s planetary catalogue tells you about adder’s tongue",
+    "summary": "The 1652 catalogue groups plants under planets rather than listing them purely by name. Adder’s tongue appears under the Moon. Its entry separately describes a small green leaf and a notched upright spike likened to a serpent’s tongue, then uses ‘sympathy’ with the Moon and ‘antipathy’ to Saturn to explain its supposed uses. The plant description and the planetary explanation do different work.",
     "refs": [
       {
         "book": "culpeper-1652",
         "page": 29,
         "label": "Herbs sorted by planet"
+      },
+      {
+        "book": "culpeper-1652",
+        "page": 30,
+        "label": "Digital leaf 30"
       },
       {
         "book": "culpeper-1652",
@@ -6103,7 +6073,6 @@
     ],
     "reference": {
       "kind": "Botanical reading",
-      "meaning": "The front catalogue puts herbs under planetary headings. The entry for adder’s tongue describes the plant and where it grows, then associates it with the Moon. Those are two different kinds of statement: observation of a plant and the author’s explanatory system.",
       "aliases": [
         "planetary herbal",
         "planet catalogue",
@@ -6119,8 +6088,8 @@
   {
     "id": "catmint-nep",
     "category": "botanicals",
-    "title": "What ‘Nep,’ ‘Catmint,’ and ‘Catwort’ Can Tell a Reader",
-    "summary": "Culpeper describes square stalks and mint-like leaves under nep or catmint. Goodenough later sends catmint, catnip and catwort to one entry. Those clues can help match references within a book but do not establish the same botanical identity for every old use of each term.",
+    "title": "Nep, catmint and the path to Goodenough’s catnip entry",
+    "summary": "Culpeper’s garden ‘nep’ has square stalks, pairs of pale, softly hairy leaves with toothed edges, and clusters of whitish-purple flowers. He compares the leaves with balm but describes them as longer and more pointed. More than two centuries later Goodenough sends ‘catmint’ and ‘catwort’ to ‘catnip’ on one printed page. Those cues help trace a name across texts without assuming every regional use meant the same plant.",
     "refs": [
       {
         "book": "culpeper-1652",
@@ -6129,8 +6098,8 @@
       },
       {
         "book": "culpeper-1652",
-        "page": 29,
-        "label": "Historical herb-name catalogue"
+        "page": 30,
+        "label": "Digital leaf 30"
       },
       {
         "book": "goodenough-1904",
@@ -6140,7 +6109,6 @@
     ],
     "reference": {
       "kind": "Plant names",
-      "meaning": "Culpeper describes square stalks and mint-like leaves under nep or catmint. Goodenough later sends catmint, catnip and catwort to one entry. Those clues can help match references within a book but do not establish the same botanical identity for every old use of each term.",
       "aliases": [
         "catmint",
         "nep",
@@ -6348,8 +6316,8 @@
   {
     "id": "fox-nadin-and-thomson",
     "category": "physicians",
-    "title": "How Thomson’s system reached a Sheffield readership",
-    "summary": "Fox and Nadin’s preface pitches an affordable, plainly written alternative to learned medical books. Their introduction identifies Samuel Thomson and summarizes his system; comparing it with Day’s American introduction shows how writers on either side of the Atlantic presented it in their own words.",
+    "title": "How Fox and Nadin introduced Thomson’s system to British readers",
+    "summary": "Fox and Nadin tell readers that learned medical books cost too much or rely on language most people cannot follow. Their introduction then presents Thomson’s own account of forming and defending his theory. Day’s American introduction likewise places Thomson beside an argument that medicine should not be the exclusive province of physicians. What crosses the Atlantic is both a medical system and an argument about who should be able to read it.",
     "refs": [
       {
         "book": "fox-nadin-1852",
@@ -6369,7 +6337,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "Fox and Nadin presented a British working-family guide that drew explicitly on Samuel Thomson’s American system.",
       "aliases": [
         "William Fox",
         "Joseph Nadin",
@@ -6537,8 +6504,8 @@
   {
     "id": "culpeper-first-and-complete",
     "category": "botanicals",
-    "title": "From planets to plant names: navigating two Culpeper editions",
-    "summary": "The 1652 catalogue groups plants by planet. The later edition adds an alphabetical table that identifies the associated planets and opens with colored botanical engravings. A plant’s place in one edition therefore does not give its page in the other.",
+    "title": "How Culpeper’s 1652 and 1852 guides send readers to a plant",
+    "summary": "The 1652 book begins its catalogue under planetary headings such as Saturn. The 1852 table starts alphabetically, gives a printed page for each plant, and still retains its associated planet: adder’s tongue appears among the A entries with the Moon in Cancer. The later book also opens with botanical picture leaves. The key change is the route into the text, not the removal of astrology.",
     "refs": [
       {
         "book": "culpeper-1652",
@@ -6558,7 +6525,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "The Archive keeps the 1652 English Physitian separate from the illustrated 1852 Complete Herbal.",
       "aliases": [
         "Culpeper 1652",
         "Culpeper 1852",
@@ -6624,8 +6590,8 @@
   {
     "id": "cook-two-reading-sections",
     "category": "physicians",
-    "title": "Finding a class of remedies or a named plant in William Cook",
-    "summary": "Cook’s Therapeutics starts with the system of categories he used, then takes up classes such as demulcents and escharotics. The separate materia medica has an alphabetical table for looking up individual materials. These reset readers are useful for navigation but do not reproduce every original printed page image.",
+    "title": "Why Cook’s therapeutics and materia medica have different indexes",
+    "summary": "Cook first distinguishes science from art, then in Therapeutics sorts remedies by proposed action. His demulcents retain moisture or soothe a surface; escharotics destroy tissue, and he warns they can damage healthy structures too. The companion materia medica index instead lets the reader look up an individual material, such as agrimony, by name. The online versions are separate reading editions, not a page-for-page scan of the whole 1869 imprint.",
     "refs": [
       {
         "book": "cook-1869-therapeutics",
@@ -6645,7 +6611,6 @@
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "The accessible reprints separate Cook’s discussion of therapeutic categories from the alphabetical materia medica.",
       "aliases": [
         "William Cook",
         "Physio-Medical Dispensatory",
@@ -6663,8 +6628,8 @@
   {
     "id": "colby-1848-preface",
     "category": "physicians",
-    "title": "Why Colby’s reproduced title and fourth-edition preface disagree",
-    "summary": "The front reproduction identifies itself as a third edition, but the publisher’s May 1848 preface introduces a fourth edition after three earlier ones. The preface identifies the later text without proving that the cover and all pages came from its printing.",
+    "title": "Why the 1848 Colby reader identifies a fourth edition in its preface",
+    "summary": "The publisher’s preface, signed at Milford in May 1848, says three editions were already out and cites sales of more than five thousand copies to explain issuing a fourth. The line for the 1845 copyright is a different date. The reading edition illustrates the text with an earlier third-edition title leaf, so the preface identifies which revision is being introduced; it does not turn the reproduction into a verified fourth-edition facsimile.",
     "refs": [
       {
         "book": "colby-1848-reader",
@@ -6679,7 +6644,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "A reproduced book can include evidence from more than one edition.",
       "aliases": [
         "Benjamin Colby",
         "A Guide to Health",
@@ -6773,8 +6737,8 @@
   {
     "id": "guernsey-1905-structure",
     "category": "physicians",
-    "title": "Guernsey organizes the household by stages of life",
-    "summary": "The 1905 title and separate copyright information identify different publication details. The ten-chapter outline moves from infancy and childhood into adolescence and marriage, reflecting the book’s moral and household-health purpose as well as its medical subject matter.",
+    "title": "How Guernsey organized Plain Talks on Avoided Subjects",
+    "summary": "The 1905 Philadelphia imprint and the 1882 copyright line refer to different events in the book’s history. Its ten chapters lead from infancy and childhood through separate chapters on male and female adolescence, then from separate chapters on husband and wife to one on both. Guernsey states age ranges as he understood them and treats education and conduct as part of household health. The volume is a life-stage manual, not an alphabetical medical dictionary.",
     "refs": [
       {
         "book": "guernsey-1905",
@@ -6794,7 +6758,6 @@
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "Guernsey organized his handbook by life stages and social roles, rather than by symptoms or plants.",
       "aliases": [
         "Henry Guernsey",
         "Plain Talks",
@@ -6811,8 +6774,8 @@
   {
     "id": "goss-two-prefaces",
     "category": "physicians",
-    "title": "Goss’s second-edition title and the older copyright",
-    "summary": "The title identifies a revised second edition, while the copyright leaf gives 1888. The reader preserves the revised and original prefaces, which lets readers trace the author’s revisions without mistaking the copy for the requested 1897 printing.",
+    "title": "What Goss said changed between his two prefaces",
+    "summary": "Goss’s first preface calls the book a short compendium for students and a memory aid for practicing physicians. In the second he says he enlarged it to include recently introduced remedies and to discuss both their effects on the body and their intended uses. The title identifies a revised second edition issued in Chicago in 1889; the 1888 copyright is a separate leaf, not another date for the imprint.",
     "refs": [
       {
         "book": "goss-1889",
@@ -6837,7 +6800,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "The 1889 volume keeps the preface from the first edition next to a new one.",
       "aliases": [
         "I. J. M. Goss",
         "1889",
@@ -6853,13 +6815,18 @@
   {
     "id": "ellingwood-and-lloyd",
     "category": "physicians",
-    "title": "Finding the 1905 fifth edition of Ellingwood’s treatise",
-    "summary": "The title leaf identifies the 1905 fifth edition. Its retention of older prefatory material does not make it the first edition, and the system-based organization of the contents does not make it the later 1907 revision.",
+    "title": "Ellingwood’s fifth edition and what John Uri Lloyd contributed",
+    "summary": "The title credits Ellingwood with the treatise and Lloyd with a condensed section on pharmacy and pharmacognosy. The fifth-edition notice and 1905 copyright identify this volume despite its reprinting the preface to the first. In the contents, remedies are grouped by their proposed action, such as control of fever or pain or induction of sleep, not alphabetically. It is not the later 1907 revision.",
     "refs": [
       {
         "book": "ellingwood-1905",
         "page": 6,
         "label": "Fifth-edition title leaf"
+      },
+      {
+        "book": "ellingwood-1905",
+        "page": 7,
+        "label": "Digital leaf 7"
       },
       {
         "book": "ellingwood-1905",
@@ -6874,7 +6841,6 @@
     ],
     "reference": {
       "kind": "Book guide",
-      "meaning": "This fifth edition credits Lloyd with a separate contribution on pharmacy and pharmacognosy.",
       "aliases": [
         "Finley Ellingwood",
         "John Uri Lloyd",
@@ -6966,8 +6932,8 @@
   {
     "id": "culpeper-manchester-florist",
     "category": "botanicals",
-    "title": "Culpeper’s 1826 Manchester herbal has a separate florist",
-    "summary": "The J. Gleave and Son imprint identifies the Manchester printing. Agrimony opens the herbal, but the florist at the back has its own page numbering and index. The title leaf distinguishes this edition from the separate 1826 Taunton printing.",
+    "title": "Finding the separate British Florist in Culpeper’s Manchester edition",
+    "summary": "The J. Gleave and Son title leaf promises both the herbal and a British Florist covering ornamental plants. The herbal opens with agrimony; the florist has its own index, where mountain primula is page 3. That page number is within the florist rather than the first section. The Manchester imprint distinguishes this volume from the separate 1826 Taunton edition.",
     "refs": [
       {
         "book": "culpeper-1826-manchester",
@@ -6987,7 +6953,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "The Manchester volume combines an herbal with a separately paginated florist.",
       "aliases": [
         "Nicholas Culpeper",
         "J. Gleave",
@@ -7079,8 +7044,8 @@
   {
     "id": "jones-scudder-joint-title",
     "category": "physicians",
-    "title": "What is included in the joint Jones and Scudder scan",
-    "summary": "The joint title announces two volumes, but the scan represented here contains General and Special Therapeutics. Its 1874 imprint does not substantiate the requested 1858 printing, and it is not a second copy of Scudder’s similarly titled single-author books.",
+    "title": "How to identify the joint Jones–Scudder therapeutics volume",
+    "summary": "The Cincinnati title names both Lorenzo E. Jones and John M. Scudder, and ‘In Two Volumes’ is visibly crossed out on that title leaf. The preface explains that the authors wanted to gather principles scattered among entries on individual medicines, and opens by comparing systems including homeopathy and hydropathy. This digital copy covers General and Special Therapeutics and carries an 1874 imprint; it does not verify the requested 1858 publication or the other part of the announced work.",
     "refs": [
       {
         "book": "jones-scudder-1874",
@@ -7100,7 +7065,6 @@
     ],
     "reference": {
       "kind": "Books and editions",
-      "meaning": "The 1874 title leaf confirms the joint attribution to Jones and Scudder.",
       "aliases": [
         "Lorenzo E. Jones",
         "John M. Scudder",
@@ -8332,9 +8296,14 @@
   {
     "id": "coles-social-obligations",
     "category": "physicians",
-    "title": "What Coles meant by social obligations in a health book",
-    "summary": "In his closing section on social duties, Coles sets care for oneself alongside a responsibility to contribute to others’ welfare. His image of each person playing a small part in human improvement closes an ethical argument, distinct from the book’s chapters about bodily habits.",
+    "title": "Why Coles put working hours in a chapter on social duties",
+    "summary": "Coles argues that the health of a professional matters to the people served, and that employers owe workers hours that leave room to live and support those in their care. He gives obligations to workers as well and closes by asking each person to contribute even a small part to human improvement. His argument treats personal health and time as social responsibilities, not only matters of private choice.",
     "refs": [
+      {
+        "book": "coles-1848",
+        "page": 104,
+        "label": "Digital leaf 104"
+      },
       {
         "book": "coles-1848",
         "page": 105,
@@ -8348,8 +8317,7 @@
       "view": "plate"
     },
     "reference": {
-      "kind": "Reading the historical books",
-      "meaning": "Some health reform books put the reader’s responsibilities to other people alongside personal habits."
+      "kind": "Reading the historical books"
     }
   },
   {
@@ -35704,8 +35672,8 @@
   {
     "id": "gunn-thorn-apple-reports",
     "category": "botanicals",
-    "title": "Jimsonweed in a Poisoning Story and in Hospital Reports",
-    "summary": "Gunn places Beverley’s story of intoxicated soldiers beside Storck’s historical hospital accounts. In one report, apparent improvement in agitation did not prevent sustained dizziness. Gunn identifies the plant as poisonous; the case reports do not establish a safe use.",
+    "title": "Jimsonweed: a Jamestown poisoning beside later case reports",
+    "summary": "Gunn recounts a Jamestown story in which people who ate the plant became disoriented and behaved strangely. Later pages quote physicians who tried thorn-apple preparations for very different complaints. An account of one woman even distinguishes a change in behavior from a condition found in her brain after death. The sections document how broad the historical claims were, and how little a change in one symptom could show.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35730,7 +35698,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn places Beverley’s story of intoxicated soldiers beside Storck’s historical hospital accounts. In one report, apparent improvement in agitation did not prevent sustained dizziness. Gunn identifies the plant as poisonous; the case reports do not establish a safe use.",
       "aliases": [
         "Jimson weed between poisoning story and hospital case report"
       ]
@@ -35739,8 +35706,8 @@
   {
     "id": "gunn-dogwood-toothsticks",
     "category": "botanicals",
-    "title": "Dogwood Bark, Tooth Sticks, and Ink",
-    "summary": "Gunn begins with dogwood bark as a proposed substitute for Peruvian bark but also discusses the plant outside medicine. He records tooth-cleaning sticks among Black communities in the South and Caribbean and mentions bark used to make ink.",
+    "title": "Dogwood in Gunn’s workshop as well as his medicine chest",
+    "summary": "Gunn’s dogwood entry discusses bark in the context of intermittent fevers. On the next page, however, he describes dentists using the wood and says the stripped ends of young branches could serve as tooth sticks. He also records an ink use. The examples explain why a household plant entry can tell readers about woodworking and writing materials as well as historical remedies.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35755,7 +35722,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn begins with dogwood bark as a proposed substitute for Peruvian bark but also discusses the plant outside medicine. He records tooth-cleaning sticks among Black communities in the South and Caribbean and mentions bark used to make ink.",
       "aliases": [
         "Dogwood as bark, toothbrush and ink"
       ]
@@ -35764,8 +35730,8 @@
   {
     "id": "gunn-pinkroot-knoxville",
     "category": "botanicals",
-    "title": "Cherokee Knowledge and the Knoxville Trade in Pinkroot",
-    "summary": "Gunn credits Cherokee people for knowledge of Carolina pinkroot as an old worm remedy and remembers seeing the root sold in Knoxville. He contrasts fresh and dried material. In the worm chapter, he also considers whether confusion with another root might explain eye irritation.",
+    "title": "Who taught settlers about pinkroot, and where Gunn saw it sold",
+    "summary": "Gunn attributes early knowledge of pinkroot for worms to Cherokee people. He also says he repeatedly saw the plant brought into Knoxville for sale and explains that its colorful flowers gave it the name. The entry connects Indigenous knowledge of a plant with a named local market. It is not a record of whether every root sold under that name was the same material or whether the treatment worked.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35785,7 +35751,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn credits Cherokee people for knowledge of Carolina pinkroot as an old worm remedy and remembers seeing the root sold in Knoxville. He contrasts fresh and dried material. In the worm chapter, he also considers whether confusion with another root might explain eye irritation.",
       "aliases": [
         "Cherokee knowledge and Carolina pinkroot in Knoxville"
       ]
@@ -35794,8 +35759,8 @@
   {
     "id": "gunn-ginseng-trade",
     "category": "botanicals",
-    "title": "How Tennessee Ginseng Reached China",
-    "summary": "Gunn traces ginseng from mountain gatherers to Knoxville, eastward by wagon, and then overseas. The plant’s lucrative reputation in that trade was much larger than the modest role Gunn describes for it among American physicians.",
+    "title": "How a forest root became an export to China",
+    "summary": "Gunn explains that ginseng grew in North America but commanded greater esteem and higher prices in China. His account links local collection and resale with that distant market, noting that the root’s high price limited who could take it in China. What was ordinary enough to gather locally could be valuable abroad because of demand rather than any difference Gunn could demonstrate in its action.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35810,7 +35775,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn traces ginseng from mountain gatherers to Knoxville, eastward by wagon, and then overseas. The plant’s lucrative reputation in that trade was much larger than the modest role Gunn describes for it among American physicians.",
       "aliases": [
         "From Tennessee mountain gatherers to China"
       ]
@@ -35819,8 +35783,8 @@
   {
     "id": "gunn-tobacco-adverse",
     "category": "botanicals",
-    "title": "Gunn’s Own Adverse Reaction to Tobacco",
-    "summary": "Gunn describes severe nausea, weakness, sweating and trouble breathing after exposure to a concentrated tobacco preparation. He pairs this personal account with a separate case of poisoning after external exposure, underscoring that harm was not limited to ordinary smoking or chewing.",
+    "title": "What Gunn felt after receiving a stronger tobacco preparation",
+    "summary": "Gunn reports that a tobacco infusion intended for him sat through the night and became unusually strong. He recalls dreadful nausea, sweating, weakness so extreme he had to be held up, and difficulty drawing a breath. He gives his later opinion about its supposed benefits, but the firsthand passage is most revealing about how quickly a concentration change could make a preparation dangerously different.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35845,7 +35809,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes severe nausea, weakness, sweating and trouble breathing after exposure to a concentrated tobacco preparation. He pairs this personal account with a separate case of poisoning after external exposure, underscoring that harm was not limited to ordinary smoking or chewing.",
       "aliases": [
         "Tobacco remedies and Gunn’s own adverse reaction"
       ]
@@ -35854,8 +35817,8 @@
   {
     "id": "gunn-uva-ursi-stone",
     "category": "botanicals",
-    "title": "Bearberry and a Bladder Stone That Remained",
-    "summary": "Gunn reports that a patient’s urinary symptoms eased but an examination still found the stone. In the same entry he raises the possibility of substitution in the drug trade and disputes Bigelow and Chapman’s identification of the North American plant. Relief and dissolution are not the same claim.",
+    "title": "Why relief did not mean the bladder stone was gone",
+    "summary": "In a case Gunn quotes, someone who had needed a catheter and suffered severe pain improved after bearberry was given. A later examination still found the bladder stone. The observer says he could not account for the relief with the stone still present. This is an unusually clear distinction between someone feeling better and the suspected physical cause disappearing.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35875,7 +35838,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn reports that a patient’s urinary symptoms eased but an examination still found the stone. In the same entry he raises the possibility of substitution in the drug trade and disputes Bigelow and Chapman’s identification of the North American plant. Relief and dissolution are not the same claim.",
       "aliases": [
         "Bearberry and a bladder stone that did not disappear"
       ]
@@ -35884,8 +35846,8 @@
   {
     "id": "gunn-slippery-elm",
     "category": "botanicals",
-    "title": "Slippery Elm in Wartime and in Food",
-    "summary": "Gunn focuses on the slippery inner bark, reports its use by Revolutionary War surgeons, and records that Indigenous people used it for food when supplies were scarce. He also names it among several things used in a severe burn account, without isolating its contribution.",
+    "title": "Why slippery elm appears outside the remedies in Gunn’s manual",
+    "summary": "Gunn tells readers that it is the inner bark that makes the slippery preparation he discusses, and he describes food uses alongside household medicinal ones. The same thick, mucilaginous quality explains why it turns up as nourishment in scarcity and as a soothing material elsewhere in the book. The uses arise from a property of the bark that a reader can understand, not from its being a universal remedy.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35900,7 +35862,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn focuses on the slippery inner bark, reports its use by Revolutionary War surgeons, and records that Indigenous people used it for food when supplies were scarce. He also names it among several things used in a severe burn account, without isolating its contribution.",
       "aliases": [
         "Slippery elm in field medicine and household foods"
       ]
@@ -35909,8 +35870,8 @@
   {
     "id": "gunn-beechdrops-arsenic",
     "category": "botanicals",
-    "title": "Arsenic in a Practitioner’s ‘Cancer Root’ Powder",
-    "summary": "According to Gunn, Benjamin Rush obtained a sample of a practitioner’s powder and found it contained arsenic as well as beechdrops. Rush reported injuries and failures along with apparent successes. The story does not show which ingredient accounted for any of the outcomes.",
+    "title": "What Rush found in a powder sold as “cancer root”",
+    "summary": "Gunn identifies beechdrops as a plant called cancer root. He then reports that Benjamin Rush obtained a powder from one practitioner and found arsenic mixed with the dried plant. The case shows why the name given to a remedy was not a reliable inventory of what it contained, and why an effect from the powder could not be attributed to the plant alone.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35925,7 +35886,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "According to Gunn, Benjamin Rush obtained a sample of a practitioner’s powder and found it contained arsenic as well as beechdrops. Rush reported injuries and failures along with apparent successes. The story does not show which ingredient accounted for any of the outcomes.",
       "aliases": [
         "The hidden ingredient in ‘cancer root’ powder"
       ]
@@ -35934,8 +35894,8 @@
   {
     "id": "gunn-tulip-tree-poplar",
     "category": "botanicals",
-    "title": "The ‘Poplar’ in Gunn’s Entry Was a Tulip Tree",
-    "summary": "Gunn uses poplar, white wood and American poplar for Liriodendron tulipifera, and discusses its bark in comparison with Peruvian bark. The scientific name matters because a reader looking for a true poplar would find a different plant.",
+    "title": "Why Gunn’s “poplar” was the tulip tree",
+    "summary": "In Gunn’s entry the poplar bark under discussion comes from the American tulip tree. He distinguishes bark gathered from the root, branches, and trunk and attributes the strongest effect to root bark. He places it among medicines tried historically for recurring fever and other complaints. The species name matters: reading “poplar” as a different tree would change the very substance the account is about.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35955,7 +35915,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses poplar, white wood and American poplar for Liriodendron tulipifera, and discusses its bark in comparison with Peruvian bark. The scientific name matters because a reader looking for a true poplar would find a different plant.",
       "aliases": [
         "The poplar that was a tulip tree"
       ]
@@ -35964,8 +35923,8 @@
   {
     "id": "gunn-two-pennyroyals",
     "category": "botanicals",
-    "title": "American and English Pennyroyal Are Different Plants",
-    "summary": "Gunn explicitly separates two plants sold or discussed under the same common name. The old word pennyroyal therefore does not establish which plant a historical preparation contained, and the uses he records do not make the plants interchangeable or safe.",
+    "title": "Why two plants could both be called pennyroyal",
+    "summary": "After describing a garden herb under “pennyroyal,” Gunn warns that the American plant is different from the one known by that name in England. This single line changes how to read the whole entry. A claim in another manual that mentions pennyroyal cannot automatically be assigned to the same plant, much less used as evidence that preparations of the two were interchangeable.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -35980,7 +35939,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn explicitly separates two plants sold or discussed under the same common name. The old word pennyroyal therefore does not establish which plant a historical preparation contained, and the uses he records do not make the plants interchangeable or safe.",
       "aliases": [
         "Two pennyroyals, one misleading common name"
       ]
@@ -35989,8 +35947,8 @@
   {
     "id": "gunn-foxglove-pulse",
     "category": "botanicals",
-    "title": "Foxglove and a Slower, Weaker Pulse",
-    "summary": "Gunn records that foxglove could reduce both the rate and force felt at the pulse. He describes its use under dropsy and separates fluid under the skin from fluid collected in cavities. Its measurable effects did not make it safe: he warns that injudicious use can poison.",
+    "title": "What a slower, weaker pulse showed about foxglove",
+    "summary": "Gunn reports lower pulse frequency and less force after foxglove. He took those effects as evidence that it might replace bloodletting in some of the conditions he considered inflammatory. The observation and the proposed use are separate. A drug can plainly change a pulse without that change proving benefit in every condition in which it was tried.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36005,7 +35963,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn records that foxglove could reduce both the rate and force felt at the pulse. He describes its use under dropsy and separates fluid under the skin from fluid collected in cavities. Its measurable effects did not make it safe: he warns that injudicious use can poison.",
       "aliases": [
         "The foxglove effect Gunn could feel at the pulse"
       ]
@@ -36014,8 +35971,8 @@
   {
     "id": "gunn34-senna-trade",
     "category": "botanicals",
-    "title": "Alexandria Senna and Adulterated Leaves",
-    "summary": "Gunn explains Alexandria senna as a name from trade, not a guarantee of purity. He describes other leaves mixed into imports, and considers the American plant separately with reference to Benjamin Smith Barton’s published account.",
+    "title": "Why “Alexandria senna” told buyers about trade, not purity",
+    "summary": "Gunn explains Alexandria senna as a trade name derived from the port through which it was once shipped. He describes the cost added through the chain of trading and the problem of mixed or adulterated leaves. He also mentions American senna growing near Knoxville and on the Holston. Read together, these are facts about what the buyer could obtain and verify, not proof that all senna sold under one name was identical.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36035,7 +35992,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn explains Alexandria senna as a name from trade, not a guarantee of purity. He describes other leaves mixed into imports, and considers the American plant separately with reference to Benjamin Smith Barton’s published account.",
       "aliases": [
         "Alexandria senna",
         "American senna"
@@ -36045,8 +36001,8 @@
   {
     "id": "gunn34-manna-grades",
     "category": "botanicals",
-    "title": "How Apothecaries Recognized Grades of Manna",
-    "summary": "The manual compares manna obtained from tree sap with syrup tapped from maples. Pale pieces that broke or crumbled were judged differently from darker sticky grades. Color and texture were commercial criteria rather than a test of medical effectiveness.",
+    "title": "What an apothecary could see in a good flake of manna",
+    "summary": "The manna Gunn describes is hardened sap, often obtained from a kind of ash. He calls pale, brittle, translucent flakes the better grade and says a darker sticky sample was sold as inferior. But he adds that the latter was not necessarily less purgative. The visible grades described the material as a commodity, not a consistent measure of how strongly it worked.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36061,7 +36017,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual compares manna obtained from tree sap with syrup tapped from maples. Pale pieces that broke or crumbled were judged differently from darker sticky grades. Color and texture were commercial criteria rather than a test of medical effectiveness.",
       "aliases": [
         "manna",
         "commercial grading"
@@ -36071,8 +36026,8 @@
   {
     "id": "gunn34-domestic-rhubarb",
     "category": "botanicals",
-    "title": "Rhubarb Growing in a Knoxville Garden",
-    "summary": "Gunn recalls seeing rhubarb thrive in Knoxville, a small observation with a commercial implication. He uses the garden example to argue that cultivation in North America might reduce dependence on imported medicinal plants.",
+    "title": "Why Gunn wrote about rhubarb from Dr. Woods’s garden",
+    "summary": "Gunn says Dr. Woods bought a root from a Knoxville store and experimentally planted it in his garden outside town. Next he describes imported material as pieces prepared for sale, including the rounder pieces with holes that he associated with Turkish rhubarb, unlike long flatter Chinese pieces. The contrast connects a specific growing experiment with the forms buyers could recognize at a drug shop.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36092,7 +36047,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn recalls seeing rhubarb thrive in Knoxville, a small observation with a commercial implication. He uses the garden example to argue that cultivation in North America might reduce dependence on imported medicinal plants.",
       "aliases": [
         "rhubarb",
         "Knoxville"
@@ -36102,8 +36056,8 @@
   {
     "id": "gunn34-butterfly-weed",
     "category": "botanicals",
-    "title": "Butterfly Weed and the Name Pleurisy Root",
-    "summary": "Gunn recognizes the plant by its conspicuous flowers and downy seeds. The other name, pleurisy root, records an association with chest complaints in older materia medica; it does not itself show that the root treated pleurisy effectively.",
+    "title": "How Gunn distinguished butterfly weed from its look-alike",
+    "summary": "Gunn notes that butterfly weed can resemble common silkweed but contrasts its bright orange flowers with the other plant’s pale purple flowers. He describes the slender pods and silky seeds, then explains why the root had become known as a remedy in the pleurisy literature. Flower color identifies the plants in this passage; the historical use explains the name “pleurisy root.”",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36123,7 +36077,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn recognizes the plant by its conspicuous flowers and downy seeds. The other name, pleurisy root, records an association with chest complaints in older materia medica; it does not itself show that the root treated pleurisy effectively.",
       "aliases": [
         "pleurisy root",
         "butterfly weed"
@@ -36133,18 +36086,27 @@
   {
     "id": "gunn34-arterial-plate",
     "category": "anatomy",
-    "title": "The Arm’s Arteries in the Original Color Plate",
-    "summary": "Gunn’s surgery chapter interrupts its prose with a color plate of the major vessels of the arm. It lets readers follow their paths as spatial relationships rather than as a list of names. The blank reverse in the NLM facsimile is not a missing page of surgery text.",
+    "title": "Why Gunn cared about distinguishing the arm’s arteries from its veins",
+    "summary": "The color plate interrupts the section on bloodletting, where the adjacent text warns that accidentally striking an artery is different from opening a vein. Gunn describes pulsating flow and a lighter color as clues that the artery had been injured. This context gives the illustration a purpose: the vessels occupy related spaces but were not interchangeable in the procedure the book was discussing.",
     "refs": [
       {
         "book": "gunn-1834",
         "page": 517,
         "label": "Open the 1834 digitized edition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 516,
+        "label": "Why arm vessels mattered in Gunn’s discussion"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 521,
+        "label": "How Gunn distinguished injury to an artery"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn’s surgery chapter interrupts its prose with a color plate of the major vessels of the arm. It lets readers follow their paths as spatial relationships rather than as a list of names. The blank reverse in the NLM facsimile is not a missing page of surgery text.",
       "aliases": [
         "arteries of the arm",
         "anatomical plate"
@@ -36154,8 +36116,8 @@
   {
     "id": "gunn34-compound-injury",
     "category": "reference",
-    "title": "When Fracture and Dislocation Occurred Together",
-    "summary": "Gunn’s compound accident means several injuries arising from one event. His example combines a fracture and dislocation, which cannot be understood by treating each as if the other were absent. It differs from the book’s simpler descriptions of injury at one site.",
+    "title": "How fracture and dislocation could occur in one injury",
+    "summary": "Gunn’s general injury chapter separates a break in the bone from displacement at a joint, then describes cases in which both occurred together. His later discussion of “compound accidents” applies the distinction to a limb that could be dislocated, broken, and wounded at once. Here compound means a combination of injuries in the book’s classification rather than one universal modern fracture category.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36170,7 +36132,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn’s compound accident means several injuries arising from one event. His example combines a fracture and dislocation, which cannot be understood by treating each as if the other were absent. It differs from the book’s simpler descriptions of injury at one site.",
       "aliases": [
         "compound accident",
         "dislocation",
@@ -36181,8 +36142,8 @@
   {
     "id": "gunn34-cholera-opening",
     "category": "reference",
-    "title": "How Gunn Collected Accounts of the Early Cholera Epidemic",
-    "summary": "Gunn opens with reports of spread beginning in 1817 and brings together observations from different countries. Geography and symptom patterns are one strand of the chapter, while the heavily disputed period treatments are another.",
+    "title": "How Gunn compared accounts of epidemic cholera across countries",
+    "summary": "Gunn says he selected the Madras account because it described cases from extensive experience. He then compares its pattern with reports from Moscow, Montreal, and Quebec, including watery discharges, cold skin, weakening pulse, and muscular spasms. Those recurring observations are the strongest part of the comparison. The opening’s large death estimate and atmospheric explanation were not independently established by these case descriptions.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36202,7 +36163,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn opens with reports of spread beginning in 1817 and brings together observations from different countries. Geography and symptom patterns are one strand of the chapter, while the heavily disputed period treatments are another.",
       "aliases": [
         "epidemic cholera",
         "cholera epidemic"
@@ -36212,8 +36172,8 @@
   {
     "id": "gunn34-cholera-warning-signs",
     "category": "symptoms",
-    "title": "Early Bowel Symptoms and Collapse in Cholera",
-    "summary": "Gunn contrasts early bowel complaints with the cramps and circulatory collapse that might follow. He also notes exceptions: some quickly fatal cases did not go through the expected order. That makes the account richer than a rigid list of successive stages.",
+    "title": "Why cholera collapse could be worse than the visible bowel symptoms suggested",
+    "summary": "Gunn distinguishes early looseness of the bowels from later signs such as skin becoming very cold and the pulse almost disappearing. The cases he quotes include rapid collapse without the greatest visible discharges. This is why his chapter does not use the amount of vomiting or diarrhea on its own as a measure of severity.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36243,7 +36203,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasts early bowel complaints with the cramps and circulatory collapse that might follow. He also notes exceptions: some quickly fatal cases did not go through the expected order. That makes the account richer than a rigid list of successive stages.",
       "aliases": [
         "premonitory symptoms",
         "cholera",
@@ -36254,8 +36213,8 @@
   {
     "id": "gunn34-gunn-tables",
     "category": "reference",
-    "title": "The Sideways Tables of Medicines",
-    "summary": "The last numbered leaves are printed sideways and read as four medicine tables, not a book index. The OCR cuts across columns, so the facsimile is needed to recover the table layout. The tables document period prescribing, not current doses.",
+    "title": "How to read Gunn’s sideways medicine tables",
+    "summary": "The original tables put medicines in rows and make separate columns for age bands and for qualities such as tonic, emetic, or purgative. Several age columns use separate “from” and “to” values, so a line picked out of garbled OCR can belong to the wrong medicine or column. The sideways facsimiles preserve the relationships that the plain transcription loses.",
     "refs": [
       {
         "book": "gunn-1834",
@@ -36280,7 +36239,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The last numbered leaves are printed sideways and read as four medicine tables, not a book index. The OCR cuts across columns, so the facsimile is needed to recover the table layout. The tables document period prescribing, not current doses.",
       "aliases": [
         "table of medicines",
         "sideways tables"
