@@ -1712,7 +1712,40 @@
     "quotidian-fever",
     "quinsy-historical",
     "quarantine-of-ships",
-    "quadriceps"
+    "quadriceps",
+    "north-poisoning",
+    "north-gout-night",
+    "north-green-sickness",
+    "north-headache",
+    "north-dental",
+    "north-tongue-tie",
+    "mr1890-liver-lobule",
+    "mr1890-gallbladder-ducts",
+    "mr1890-swallowing",
+    "mr1890-beaumont-st-martin",
+    "mr1890-bernard-glycogen",
+    "mr1890-lip-cancer",
+    "mr1890-ranula",
+    "mr1890-gumboil-dental-caries",
+    "mr1890-mumps",
+    "mr1890-tonsils-quinsy",
+    "mr1890-dysphagia",
+    "mr1890-stomach-ulcer",
+    "mr1890-haematemesis",
+    "mr1890-gastric-outlet",
+    "buchan-newborn-meconium-buchan-1825",
+    "buchan-croaking-croup-buchan-1825",
+    "buchan-rickets-bone-changes-buchan-1825",
+    "buchan-water-head-not-teething-buchan-1825",
+    "buchan-nature-wounds-buchan-1825",
+    "buchan-jaw-not-closing-buchan-1825",
+    "buchan-hidden-hernia-buchan-1825",
+    "buchan-household-coal-fumes-buchan-1825",
+    "buchan-breathing-case-buchan-1825",
+    "buchan-cold-bath-discrimination-buchan-1825",
+    "gunn1834-tennessee-edition",
+    "gunn1834-medicine-not-secret",
+    "gunn1834-body-mind"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -3068,7 +3101,40 @@
     "quotidian-fever",
     "quinsy-historical",
     "quarantine-of-ships",
-    "quadriceps"
+    "quadriceps",
+    "north-poisoning",
+    "north-gout-night",
+    "north-green-sickness",
+    "north-headache",
+    "north-dental",
+    "north-tongue-tie",
+    "mr1890-liver-lobule",
+    "mr1890-gallbladder-ducts",
+    "mr1890-swallowing",
+    "mr1890-beaumont-st-martin",
+    "mr1890-bernard-glycogen",
+    "mr1890-lip-cancer",
+    "mr1890-ranula",
+    "mr1890-gumboil-dental-caries",
+    "mr1890-mumps",
+    "mr1890-tonsils-quinsy",
+    "mr1890-dysphagia",
+    "mr1890-stomach-ulcer",
+    "mr1890-haematemesis",
+    "mr1890-gastric-outlet",
+    "buchan-newborn-meconium-buchan-1825",
+    "buchan-croaking-croup-buchan-1825",
+    "buchan-rickets-bone-changes-buchan-1825",
+    "buchan-water-head-not-teething-buchan-1825",
+    "buchan-nature-wounds-buchan-1825",
+    "buchan-jaw-not-closing-buchan-1825",
+    "buchan-hidden-hernia-buchan-1825",
+    "buchan-household-coal-fumes-buchan-1825",
+    "buchan-breathing-case-buchan-1825",
+    "buchan-cold-bath-discrimination-buchan-1825",
+    "gunn1834-tennessee-edition",
+    "gunn1834-medicine-not-secret",
+    "gunn1834-body-mind"
   ],
   "unresolved": [
     {
@@ -4764,6 +4830,25 @@
           "subject": "Trall’s Figure 36 anterior knee",
           "why": "Numbered tendon and patella are the reason to include the original drawing.",
           "sourceLead": "Trall, linked Figure 36 leaf"
+        }
+      ]
+    },
+    {
+      "start": 1007,
+      "end": 1039,
+      "sha": "2427243c2acb89fc4e49ccb2bb4dd81c1d114563",
+      "imageNeeds": [
+        {
+          "id": "mr1890-gallbladder-ducts",
+          "subject": "Figure 96: gallbladder and bile ducts",
+          "why": "Locate the cystic and hepatic ducts and distinguish storage from onward flow",
+          "sourceLead": "McGregor-Robertson Figure 96"
+        },
+        {
+          "id": "gunn1834-tennessee-edition",
+          "subject": "Madisonville title and copyright leaves",
+          "why": "Let readers see the imprint and the earlier copyright date separately",
+          "sourceLead": "Gunn 1834 front matter"
         }
       ]
     }
