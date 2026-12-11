@@ -34222,5 +34222,1113 @@
         "Nursing difficulty in the tongue-tie entry"
       ]
     }
+  },
+  {
+    "id": "mr1890-liver-lobule",
+    "title": "Blood and bile take different routes through the liver",
+    "category": "Anatomy",
+    "summary": "The text charts the portal vein and hepatic drainage separately from the microscopic bile channels and outward passage through the bile ducts.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 176,
+        "label": "Digital leaf 176"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 177,
+        "label": "Digital leaf 177"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 178,
+        "label": "Digital leaf 178"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The text charts the portal vein and hepatic drainage separately from the microscopic bile channels and outward passage through the bile ducts.",
+      "aliases": [
+        "hepatic vein",
+        "portal vein",
+        "liver lobule",
+        "bile canaliculi"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-gallbladder-ducts",
+    "title": "Gall-bladder and the common bile duct",
+    "category": "Anatomy",
+    "summary": "Fig. 96 shows how the liver’s duct joins the cystic duct and how bile reaches either the gall-bladder for storage or the duodenum.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 175,
+        "label": "Digital leaf 175"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 177,
+        "label": "Digital leaf 177"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 178,
+        "label": "Digital leaf 178"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 181,
+        "label": "Digital leaf 181"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "Fig. 96 shows how the liver’s duct joins the cystic duct and how bile reaches either the gall-bladder for storage or the duodenum.",
+      "aliases": [
+        "cystic duct",
+        "hepatic duct",
+        "duodenum"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-swallowing",
+    "title": "Swallowing: from voluntary to reflex movement",
+    "category": "Anatomy",
+    "summary": "The book distinguishes voluntary passage of food into the pharynx from reflex events that direct it into the oesophagus and away from the airway.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 172,
+        "label": "Digital leaf 172"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 174,
+        "label": "Digital leaf 174"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 179,
+        "label": "Digital leaf 179"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The book distinguishes voluntary passage of food into the pharynx from reflex events that direct it into the oesophagus and away from the airway.",
+      "aliases": [
+        "deglutition",
+        "epiglottis",
+        "peristalsis"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-beaumont-st-martin",
+    "title": "Beaumont’s observations in Alexis St. Martin",
+    "category": "History",
+    "summary": "The author reports that a persistent opening after a wound let Beaumont observe the stomach and compare how foods broke down. The findings are not universal meal timing rules.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 179,
+        "label": "Digital leaf 179"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 180,
+        "label": "Digital leaf 180"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author reports that a persistent opening after a wound let Beaumont observe the stomach and compare how foods broke down. The findings are not universal meal timing rules.",
+      "aliases": [
+        "Alexis St. Martin",
+        "William Beaumont",
+        "gastric fistula"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-bernard-glycogen",
+    "title": "Claude Bernard and liver glycogen",
+    "category": "History",
+    "summary": "The author reports Bernard’s observation of a starch-like material in liver capable of yielding glucose, and uses it to explain a storage role apart from bile formation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 182,
+        "label": "Digital leaf 182"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 183,
+        "label": "Digital leaf 183"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author reports Bernard’s observation of a starch-like material in liver capable of yielding glucose, and uses it to explain a storage role apart from bile formation.",
+      "aliases": [
+        "animal starch",
+        "glycogenic function",
+        "glucose"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-lip-cancer",
+    "title": "A persistent lip lesion in the 1890 manual",
+    "category": "Conditions",
+    "summary": "The text describes a hard crack, wart-like lesion or ulcer that fails to heal, and records pipe smoking in the histories of some patients. The connection is presented as the author’s observation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 185,
+        "label": "Digital leaf 185"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 186,
+        "label": "Digital leaf 186"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text describes a hard crack, wart-like lesion or ulcer that fails to heal, and records pipe smoking in the histories of some patients. The connection is presented as the author’s observation.",
+      "aliases": [
+        "epithelioma",
+        "lip ulcer"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-ranula",
+    "title": "Ranula beneath the tongue",
+    "category": "Conditions",
+    "summary": "This historical account describes a fluid-filled swelling under the tongue associated with the salivary ducts; a larger swelling could displace the tongue or affect speech.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 173,
+        "label": "Digital leaf 173"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 174,
+        "label": "Digital leaf 174"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 186,
+        "label": "Digital leaf 186"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 187,
+        "label": "Digital leaf 187"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "This historical account describes a fluid-filled swelling under the tongue associated with the salivary ducts; a larger swelling could displace the tongue or affect speech.",
+      "aliases": [
+        "sublingual swelling",
+        "salivary cyst"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-gumboil-dental-caries",
+    "title": "From tooth decay to a gum-boil",
+    "category": "Conditions",
+    "summary": "The author follows tooth decay from beneath the enamel toward the pulp and root, where an abscess may form. Neuralgia is separately discussed because extraction did not reliably relieve that pain.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 173,
+        "label": "Digital leaf 173"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 187,
+        "label": "Digital leaf 187"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 188,
+        "label": "Digital leaf 188"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author follows tooth decay from beneath the enamel toward the pulp and root, where an abscess may form. Neuralgia is separately discussed because extraction did not reliably relieve that pain.",
+      "aliases": [
+        "dental caries",
+        "gum-boil",
+        "dental abscess",
+        "toothache"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-mumps",
+    "title": "Mumps, parotitis and branks",
+    "category": "Conditions",
+    "summary": "The book describes swelling near the ear and jaw, pain with chewing, sequential involvement of the glands, and spread through households or schools.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 173,
+        "label": "Digital leaf 173"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 189,
+        "label": "Digital leaf 189"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 190,
+        "label": "Digital leaf 190"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book describes swelling near the ear and jaw, pain with chewing, sequential involvement of the glands, and spread through households or schools.",
+      "aliases": [
+        "parotitis",
+        "branks",
+        "salivary gland swelling"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-tonsils-quinsy",
+    "title": "Tonsillitis, abscess and chronic tonsil enlargement",
+    "category": "Conditions",
+    "summary": "The account separates acute swallowing and voice symptoms, a possible one-sided abscess, and lingering enlargement with noisy sleep breathing.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 172,
+        "label": "Digital leaf 172"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 191,
+        "label": "Digital leaf 191"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 192,
+        "label": "Digital leaf 192"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 193,
+        "label": "Digital leaf 193"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The account separates acute swallowing and voice symptoms, a possible one-sided abscess, and lingering enlargement with noisy sleep breathing.",
+      "aliases": [
+        "quinsy",
+        "peritonsillar abscess",
+        "tonsillitis"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dysphagia",
+    "title": "Dysphagia as a symptom of different causes",
+    "category": "Conditions",
+    "summary": "The author distinguishes narrowing of the oesophagus from a temporary spasm and a foreign body. The difficulty swallowing alone does not establish which mechanism is present.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 174,
+        "label": "Digital leaf 174"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 179,
+        "label": "Digital leaf 179"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 193,
+        "label": "Digital leaf 193"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes narrowing of the oesophagus from a temporary spasm and a foreign body. The difficulty swallowing alone does not establish which mechanism is present.",
+      "aliases": [
+        "oesophageal stricture",
+        "esophageal obstruction",
+        "foreign body"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-stomach-ulcer",
+    "title": "Gastric ulcer: healing, bleeding and perforation",
+    "category": "Conditions",
+    "summary": "The book describes a gastric ulcer either scarring over or extending to a vessel or through the stomach wall, with bleeding or peritoneal inflammation as different complications.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 194,
+        "label": "Digital leaf 194"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 195,
+        "label": "Digital leaf 195"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 196,
+        "label": "Digital leaf 196"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book describes a gastric ulcer either scarring over or extending to a vessel or through the stomach wall, with bleeding or peritoneal inflammation as different complications.",
+      "aliases": [
+        "gastric ulcer",
+        "perforation",
+        "peritonitis"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-haematemesis",
+    "title": "Haematemesis, coffee grounds and tar-like stool",
+    "category": "Conditions",
+    "summary": "The manual links coffee-ground appearance to blood altered by stomach contents, contrasts vomited and coughed-up blood, and notes swallowed blood can complicate locating the source.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 195,
+        "label": "Digital leaf 195"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 196,
+        "label": "Digital leaf 196"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 197,
+        "label": "Digital leaf 197"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 198,
+        "label": "Digital leaf 198"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The manual links coffee-ground appearance to blood altered by stomach contents, contrasts vomited and coughed-up blood, and notes swallowed blood can complicate locating the source.",
+      "aliases": [
+        "hematemesis",
+        "melaena",
+        "upper gastrointestinal bleeding"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-gastric-outlet",
+    "title": "Stomach dilatation and possible obstruction",
+    "category": "Conditions",
+    "summary": "The author associates retention and vomiting of earlier food with obstruction near the pylorus, while recognizing that stomach dilatation can occur without an identifiable blockage.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 175,
+        "label": "Digital leaf 175"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 181,
+        "label": "Digital leaf 181"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 197,
+        "label": "Digital leaf 197"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 198,
+        "label": "Digital leaf 198"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author associates retention and vomiting of earlier food with obstruction near the pylorus, while recognizing that stomach dilatation can occur without an identifiable blockage.",
+      "aliases": [
+        "gastric outlet",
+        "pyloric obstruction",
+        "retained food"
+      ]
+    }
+  },
+  {
+    "id": "buchan-newborn-meconium-buchan-1825",
+    "category": "conditions",
+    "title": "Newborn meconium and early feeding",
+    "summary": "Buchan describes the first dark, sticky stool and objects to routine physic when allowing early nursing often sufficed in his experience.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 441,
+        "label": "Buchan 1825, digital leaf 441"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 442,
+        "label": "Buchan 1825, digital leaf 442"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 457,
+        "label": "Buchan 1825, digital leaf 457"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan describes the first dark, sticky stool and objects to routine physic when allowing early nursing often sufficed in his experience.",
+      "aliases": [
+        "Meconium",
+        "Newborns",
+        "Breastfeeding"
+      ]
+    }
+  },
+  {
+    "id": "buchan-croaking-croup-buchan-1825",
+    "category": "conditions",
+    "title": "The croaking breath of croup",
+    "summary": "The text emphasizes voice change and an unusual breathing sound audible some distance away. Buchan separates it from ordinary eruption and teething complaints.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 449,
+        "label": "Buchan 1825, digital leaf 449"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 450,
+        "label": "Buchan 1825, digital leaf 450"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text emphasizes voice change and an unusual breathing sound audible some distance away. Buchan separates it from ordinary eruption and teething complaints.",
+      "aliases": [
+        "Croup",
+        "Labored breathing"
+      ]
+    }
+  },
+  {
+    "id": "buchan-rickets-bone-changes-buchan-1825",
+    "category": "conditions",
+    "title": "Rickets: what changes first and later",
+    "summary": "The book separates early weakness and reluctance to move from later disproportion and deformity of softer bones. Its explanation predates the discovery of vitamin D.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 452,
+        "label": "Buchan 1825, digital leaf 452"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 453,
+        "label": "Buchan 1825, digital leaf 453"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 454,
+        "label": "Buchan 1825, digital leaf 454"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book separates early weakness and reluctance to move from later disproportion and deformity of softer bones. Its explanation predates the discovery of vitamin D.",
+      "aliases": [
+        "Rickets",
+        "Bone deformity"
+      ]
+    }
+  },
+  {
+    "id": "buchan-water-head-not-teething-buchan-1825",
+    "category": "conditions",
+    "title": "When “water in the head” was mistaken for teething",
+    "summary": "Buchan discusses headache, sensitivity to light, double vision and pupil changes and specifically cites a practitioner who attributed a case to teething.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 455,
+        "label": "Buchan 1825, digital leaf 455"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 456,
+        "label": "Buchan 1825, digital leaf 456"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan discusses headache, sensitivity to light, double vision and pupil changes and specifically cites a practitioner who attributed a case to teething.",
+      "aliases": [
+        "Hydrocephalus",
+        "Water in the head"
+      ]
+    }
+  },
+  {
+    "id": "buchan-nature-wounds-buchan-1825",
+    "category": "conditions",
+    "title": "A dressing was not what healed the wound",
+    "summary": "Buchan argues that a dressing can support the body’s repair but cautions against assuming that two edges stuck together or cauterized prove healing.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 462,
+        "label": "Buchan 1825, digital leaf 462"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 463,
+        "label": "Buchan 1825, digital leaf 463"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 464,
+        "label": "Buchan 1825, digital leaf 464"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan argues that a dressing can support the body’s repair but cautions against assuming that two edges stuck together or cauterized prove healing.",
+      "aliases": [
+        "Wound healing",
+        "Cautery"
+      ]
+    }
+  },
+  {
+    "id": "buchan-jaw-not-closing-buchan-1825",
+    "category": "conditions",
+    "title": "A displaced jaw that would not close",
+    "summary": "Buchan points to failure of the lower and upper teeth to meet, inability to shut the mouth and a changed chin position as signs of a dislocated jaw.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 470,
+        "label": "Buchan 1825, digital leaf 470"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 471,
+        "label": "Buchan 1825, digital leaf 471"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan points to failure of the lower and upper teeth to meet, inability to shut the mouth and a changed chin position as signs of a dislocated jaw.",
+      "aliases": [
+        "Jaw dislocation",
+        "Malocclusion"
+      ]
+    }
+  },
+  {
+    "id": "buchan-hidden-hernia-buchan-1825",
+    "category": "conditions",
+    "title": "A hidden groin rupture and bowel obstruction",
+    "summary": "The handbook warns that patients with abdominal pain and severe constipation could have a hernia not recognized before death. Its account links the danger to trapped bowel, not merely the visible swelling.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 478,
+        "label": "Buchan 1825, digital leaf 478"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 479,
+        "label": "Buchan 1825, digital leaf 479"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 480,
+        "label": "Buchan 1825, digital leaf 480"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The handbook warns that patients with abdominal pain and severe constipation could have a hernia not recognized before death. Its account links the danger to trapped bowel, not merely the visible swelling.",
+      "aliases": [
+        "Incarcerated hernia",
+        "Rupture",
+        "Bowel obstruction"
+      ]
+    }
+  },
+  {
+    "id": "buchan-household-coal-fumes-buchan-1825",
+    "category": "conditions",
+    "title": "Four deaths in a room heated by a small fire",
+    "summary": "Buchan recalls four people found suffocated after sleeping in a room with a fire and inadequate ventilation. He records competing historical explanations for coal fumes but stresses the shared exposure.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 488,
+        "label": "Buchan 1825, digital leaf 488"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 489,
+        "label": "Buchan 1825, digital leaf 489"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 490,
+        "label": "Buchan 1825, digital leaf 490"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan recalls four people found suffocated after sleeping in a room with a fire and inadequate ventilation. He records competing historical explanations for coal fumes but stresses the shared exposure.",
+      "aliases": [
+        "Coal fumes",
+        "Enclosed fires",
+        "Ventilation"
+      ]
+    }
+  },
+  {
+    "id": "buchan-breathing-case-buchan-1825",
+    "category": "physicians",
+    "title": "A maid’s account of learning to supply breath from midwives",
+    "summary": "A case narrative describes a domestic attendant who tried to revive an apparently lifeless woman and explained that she had seen midwives use a similar idea. Buchan also cautions against reflex bloodletting.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 494,
+        "label": "Buchan 1825, digital leaf 494"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 495,
+        "label": "Buchan 1825, digital leaf 495"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 496,
+        "label": "Buchan 1825, digital leaf 496"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "A case narrative describes a domestic attendant who tried to revive an apparently lifeless woman and explained that she had seen midwives use a similar idea. Buchan also cautions against reflex bloodletting.",
+      "aliases": [
+        "Artificial respiration",
+        "Midwifery",
+        "Resuscitation"
+      ]
+    }
+  },
+  {
+    "id": "buchan-cold-bath-discrimination-buchan-1825",
+    "category": "conditions",
+    "title": "Cold bathing was not one prescription",
+    "summary": "Buchan begins his extended essay by contrasting differing responses to the same exposure, then distinguishes prevention from remedy and cautions about people in extreme weakness.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 503,
+        "label": "Buchan 1825, digital leaf 503"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 504,
+        "label": "Buchan 1825, digital leaf 504"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 506,
+        "label": "Buchan 1825, digital leaf 506"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 509,
+        "label": "Buchan 1825, digital leaf 509"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 510,
+        "label": "Buchan 1825, digital leaf 510"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Buchan begins his extended essay by contrasting differing responses to the same exposure, then distinguishes prevention from remedy and cautions about people in extreme weakness.",
+      "aliases": [
+        "Cold bathing",
+        "Sea bathing",
+        "Debility"
+      ]
+    }
+  },
+  {
+    "id": "gunn1834-tennessee-edition",
+    "title": "Gunn’s Domestic Medicine: Madisonville Second Edition",
+    "category": "History",
+    "summary": "The title describes a household guide printed by J. F. Grant at Madisonville, with an index combining diseases and medicinal plants. The copyright leaf gives John C. Gunn of Knoxville and an earlier copyright date, 1832.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 5,
+        "label": "Gunn’s Domestic Medicine: Madisonville Second Edition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 6,
+        "label": "Gunn’s Domestic Medicine: Madisonville Second Edition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 7,
+        "label": "Gunn’s Domestic Medicine: Madisonville Second Edition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 8,
+        "label": "Gunn’s Domestic Medicine: Madisonville Second Edition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 9,
+        "label": "Gunn’s Domestic Medicine: Madisonville Second Edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The title describes a household guide printed by J. F. Grant at Madisonville, with an index combining diseases and medicinal plants. The copyright leaf gives John C. Gunn of Knoxville and an earlier copyright date, 1832.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1834-medicine-not-secret",
+    "title": "Gunn’s Argument for Sharing Medical Knowledge",
+    "category": "History",
+    "summary": "The opening pages condemn secrecy and professional self-interest and ask why knowledge that could help others should be concealed.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 5,
+        "label": "Gunn’s Argument for Sharing Medical Knowledge"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 15,
+        "label": "Gunn’s Argument for Sharing Medical Knowledge"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 16,
+        "label": "Gunn’s Argument for Sharing Medical Knowledge"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 17,
+        "label": "Gunn’s Argument for Sharing Medical Knowledge"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The opening pages condemn secrecy and professional self-interest and ask why knowledge that could help others should be concealed.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1834-body-mind",
+    "title": "Fear, Hope and the Body in Gunn’s Medical Theory",
+    "category": "History",
+    "summary": "Gunn treats emotional experience as capable of changing respiration, digestion and circulation. His evidence combines observation and anecdote with period physiological assumptions.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 21,
+        "label": "Fear, Hope and the Body in Gunn’s Medical Theory"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 22,
+        "label": "Fear, Hope and the Body in Gunn’s Medical Theory"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 23,
+        "label": "Fear, Hope and the Body in Gunn’s Medical Theory"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 24,
+        "label": "Fear, Hope and the Body in Gunn’s Medical Theory"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 25,
+        "label": "Fear, Hope and the Body in Gunn’s Medical Theory"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn treats emotional experience as capable of changing respiration, digestion and circulation. His evidence combines observation and anecdote with period physiological assumptions.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1834-anger-habits",
+    "title": "Anger in the Household and Public Life",
+    "category": "History",
+    "summary": "The essay considers anger through the examples of family strain, facial expression and political quarrels. It approaches it as a moral and social passion rather than as a modern clinical diagnosis.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 26,
+        "label": "Anger in the Household and Public Life"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 27,
+        "label": "Anger in the Household and Public Life"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 28,
+        "label": "Anger in the Household and Public Life"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 29,
+        "label": "Anger in the Household and Public Life"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 30,
+        "label": "Anger in the Household and Public Life"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 31,
+        "label": "Anger in the Household and Public Life"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The essay considers anger through the examples of family strain, facial expression and political quarrels. It approaches it as a moral and social passion rather than as a modern clinical diagnosis.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1834-heartbreak-and-melancholy",
+    "title": "Heartbreak and Constitutional Melancholy",
+    "category": "History",
+    "summary": "The love essay treats severe disappointment and enduring low mood as connected to patterns of attention and feeling. Gunn’s 'broken heart' is historical language, not evidence of a present-day cardiac or psychiatric diagnosis.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 56,
+        "label": "Heartbreak and Constitutional Melancholy"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 57,
+        "label": "Heartbreak and Constitutional Melancholy"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 58,
+        "label": "Heartbreak and Constitutional Melancholy"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 59,
+        "label": "Heartbreak and Constitutional Melancholy"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 60,
+        "label": "Heartbreak and Constitutional Melancholy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The love essay treats severe disappointment and enduring low mood as connected to patterns of attention and feeling. Gunn’s 'broken heart' is historical language, not evidence of a present-day cardiac or psychiatric diagnosis.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1834-pulse-qualities",
+    "title": "Pulse in context in Gunn's 1834 manual",
+    "category": "reference",
+    "summary": "Gunn distinguishes pulse strength and tension but argues that age, recent activity and emotion can change what is felt. He tells readers to account for these before interpreting the pulse.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 163,
+        "label": "Pulse qualities and transient influences"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 164,
+        "label": "Pulse recap"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "Gunn distinguishes pulse strength and tension but argues that age, recent activity and emotion can change what is felt. He tells readers to account for these before interpreting the pulse.",
+      "aliases": [
+        "pulse",
+        "1834 pulse examination"
+      ]
+    }
+  },
+  {
+    "id": "gunn1834-ague-remission",
+    "title": "Ague versus bilious fever in Gunn",
+    "category": "ailment",
+    "summary": "Gunn separates the fully interrupted pattern he calls ague from bilious fever that eases without stopping. He traces the chill, heat and sweat sequence and notes more persistent symptoms in bilious fever.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 164,
+        "label": "Periods of ague"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 165,
+        "label": "Heat and sweating"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 169,
+        "label": "Incomplete interruption"
+      }
+    ],
+    "reference": {
+      "kind": "ailment",
+      "meaning": "Gunn separates the fully interrupted pattern he calls ague from bilious fever that eases without stopping. He traces the chill, heat and sweat sequence and notes more persistent symptoms in bilious fever.",
+      "aliases": [
+        "intermittent fever",
+        "bilious fever"
+      ]
+    }
+  },
+  {
+    "id": "gunn1834-nervous-fever",
+    "title": "Gunn's 'nervous fever'",
+    "category": "ailment",
+    "summary": "Gunn uses this historical label for a weakening febrile illness with trembling, clamminess and changes in the mouth or expression. He distinguishes cases that start gradually from illness following another fever and objects to routine bleeding.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 172,
+        "label": "Opens the condition"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 173,
+        "label": "Features and onset"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 174,
+        "label": "Objection to bleeding"
+      }
+    ],
+    "reference": {
+      "kind": "ailment",
+      "meaning": "Gunn uses this historical label for a weakening febrile illness with trembling, clamminess and changes in the mouth or expression. He distinguishes cases that start gradually from illness following another fever and objects to routine bleeding.",
+      "aliases": [
+        "nervous fever",
+        "Gunn typhus terminology"
+      ]
+    }
+  },
+  {
+    "id": "gunn1834-colic-differential",
+    "title": "Colic and its proposed causes in Gunn",
+    "category": "symptom",
+    "summary": "Gunn distinguishes the constricting abdominal pain, fullness, belching and constipation he calls colic from his list of possible causes, including gas, hard stool, food and worms. Some additional cause theories and intervention choices reflect the era.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 177,
+        "label": "Description opens"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 178,
+        "label": "Symptoms and various causes"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 180,
+        "label": "Stubborn presentations"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "Gunn distinguishes the constricting abdominal pain, fullness, belching and constipation he calls colic from his list of possible causes, including gas, hard stool, food and worms. Some additional cause theories and intervention choices reflect the era.",
+      "aliases": [
+        "colic",
+        "abdominal pain"
+      ]
+    }
+  },
+  {
+    "id": "gunn1834-dyspepsia-1834",
+    "title": "Dyspepsia: fullness, sleep and mood",
+    "category": "ailment",
+    "summary": "Gunn describes post-meal fullness, disturbed sleep and changes in mood as part of some cases; he advises examining meal quantity, timing and quality before assuming every case needs the same drug.",
+    "refs": [
+      {
+        "book": "gunn-1834",
+        "page": 191,
+        "label": "Clinical variation"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 192,
+        "label": "Fullness, sleep and diet"
+      },
+      {
+        "book": "gunn-1834",
+        "page": 193,
+        "label": "Meal regularity and limits of medication"
+      }
+    ],
+    "reference": {
+      "kind": "ailment",
+      "meaning": "Gunn describes post-meal fullness, disturbed sleep and changes in mood as part of some cases; he advises examining meal quantity, timing and quality before assuming every case needs the same drug.",
+      "aliases": [
+        "indigestion",
+        "post-meal fullness"
+      ]
+    }
   }
 ]
