@@ -1424,7 +1424,27 @@
     "beard-plant-dial",
     "beard-urine-retention",
     "beard-six-non-naturals",
-    "beard-atmospheric-electricity"
+    "beard-atmospheric-electricity",
+    "goodenough04-tincture-variation",
+    "goodenough04-iron-compounds",
+    "goodenough04-room-disinfection-history",
+    "gunn-1867-damp-dwellings",
+    "gunn-1867-vauquelin-hair",
+    "gunn-1867-sexual-health-myth-history",
+    "gunn-1867-tooth-filling-and-chewing",
+    "gunn-1867-historical-chilblains",
+    "gunn-1867-acne-vulgaris-and-rosea",
+    "gunn-1867-apparent-death-classification",
+    "gunn-1867-numbered-formulas",
+    "gunn-1867-composition-thomsonian",
+    "gunn-1867-discutient-meaning",
+    "beard-occupational-death-table",
+    "gunn-1867-collyrium-eye-water",
+    "gunn-1867-poultice-purpose",
+    "gunn-1867-mercury-footnote",
+    "gunn-1867-flora-intro",
+    "gunn-1867-aloes-trade-provenance",
+    "gunn-1867-balsams-four-trade-names"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -2515,7 +2535,20 @@
     "beard-plant-dial",
     "beard-urine-retention",
     "beard-six-non-naturals",
-    "beard-atmospheric-electricity"
+    "beard-atmospheric-electricity",
+    "goodenough04-tincture-variation",
+    "goodenough04-iron-compounds",
+    "goodenough04-room-disinfection-history",
+    "gunn-1867-damp-dwellings",
+    "gunn-1867-vauquelin-hair",
+    "gunn-1867-historical-chilblains",
+    "gunn-1867-acne-vulgaris-and-rosea",
+    "gunn-1867-apparent-death-classification",
+    "gunn-1867-numbered-formulas",
+    "gunn-1867-discutient-meaning",
+    "beard-occupational-death-table",
+    "gunn-1867-mercury-footnote",
+    "gunn-1867-flora-intro"
   ],
   "unresolved": [
     {
@@ -3882,6 +3915,19 @@
       "end": 1581,
       "sha": "85f42eb0cb2da372444c604f09c39a261023b7d0",
       "imageNeeds": []
+    },
+    {
+      "start": 1774,
+      "end": 1793,
+      "sha": "81f6521de943333bd5050adac2da0679a7b3a07e",
+      "imageNeeds": [
+        {
+          "id": "beard-occupational-death-table",
+          "subject": "Original 1866 occupation table",
+          "why": "A rotated scan reveals its row and column structure and avoids implying the OCR gives dependable counts.",
+          "sourceLead": "Beard 1869 digital 346–352; verify table caption, rotate and extract only clearly readable columns."
+        }
+      ]
     }
   ]
 }
