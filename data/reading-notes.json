@@ -24141,24 +24141,24 @@
   },
   {
     "id": "mr1890-scarlatina",
-    "title": "Scarlet fever (scarlatina)",
+    "title": "How Peeling Could Reveal an Earlier Scarlet-Fever Case",
     "category": "ailment",
-    "summary": "The author describes a sore throat, scarlet rash and later peeling. He notes that mild cases could go unnoticed until peeling or signs of kidney involvement appeared. He treats preventing spread separately from the account of nursing.",
+    "summary": "Robertson’s typical sequence is a sore throat, then fine red points close enough to look like a broad red flush. His less typical cases are more instructive: a child could seem better after a day or two, with no rash noticed, and only later develop peeling or swelling. The book also associates later swelling with kidney disease. It uses those examples to explain why an illness that initially looked mild could still matter to the person and the household.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 441,
-        "label": "Characteristic course"
+        "label": "Typical sore throat and closely grouped red points"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 442,
-        "label": "Mild cases, later complications, and prevention"
+        "label": "Cases first recognized by peeling or later swelling"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The author describes a sore throat, scarlet rash and later peeling. He notes that mild cases could go unnoticed until peeling or signs of kidney involvement appeared. He treats preventing spread separately from the account of nursing.",
+      "meaning": "Scarlatina is another name for scarlet fever, not a separate condition.",
       "aliases": [
         "scarlatina",
         "scarlet rash"
@@ -24167,34 +24167,29 @@
   },
   {
     "id": "mr1890-variolation-vaccination",
-    "title": "Variolation versus Jenner's vaccination",
+    "title": "Why Variolation and Jenner’s Vaccination Were Not the Same",
     "category": "history",
-    "summary": "The book distinguishes variolation, deliberate exposure to smallpox, from Jenner’s approach involving cowpox. It discusses results in terms of vaccination history and argues that a simple yes-or-no grouping could hide meaningful differences in the earlier observations.",
+    "summary": "Variolation deliberately gave a person smallpox by introducing material from a smallpox case. The book says that an inoculated person could still pass smallpox on. Jenner’s method followed a different observation: people who had caught cowpox appeared protected against smallpox. Robertson also distinguishes groups by the characteristics of their vaccination scars and how long ago they were vaccinated. Those details help explain why the historical comparison was more complicated than a simple vaccinated-versus-unvaccinated count.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 449,
-        "label": "Smallpox inoculation history"
+        "label": "Inoculated smallpox"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 450,
-        "label": "Jenner and cowpox"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 452,
-        "label": "Comparing outcomes"
+        "label": "Infectiousness and Jenner’s cowpox observation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 453,
-        "label": "Grouping and public policy"
+        "label": "How the historical observations divided vaccination groups"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book distinguishes variolation, deliberate exposure to smallpox, from Jenner’s approach involving cowpox. It discusses results in terms of vaccination history and argues that a simple yes-or-no grouping could hide meaningful differences in the earlier observations.",
+      "meaning": "Variolation used smallpox itself; Jenner’s vaccination grew out of work with cowpox.",
       "aliases": [
         "Jenner",
         "cowpox",
@@ -24204,34 +24199,29 @@
   },
   {
     "id": "mr1890-enteric-fever",
-    "title": "Enteric fever (typhoid)",
+    "title": "How Enteric Fever Could Travel From a Farm to Town",
     "category": "ailment",
-    "summary": "The author separates enteric fever from typhus and discusses how material from an infected person might reach water or milk. Early digestive complaints could look less serious; intestinal bleeding and perforation were the complications he particularly emphasized.",
+    "summary": "Robertson distinguishes typhoid, also called enteric or gastric fever, from typhus. He illustrates transmission with a farm well: waste from a sick person reaches the well, then the water is used on milk vessels or added to milk dispatched to a town. In the account of the illness itself, he reports blood in the stool and treats intestinal damage as a major complication. The farm example explains why a chain of contamination can matter even far from the original sick person.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 457,
-        "label": "Distinction from typhus"
+        "label": "Distinction between typhus and enteric fever"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 458,
-        "label": "Transmission and early presentation"
+        "label": "Well and milk-vessel scenario"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 459,
-        "label": "Intestinal complications"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 460,
-        "label": "Convalescence"
+        "label": "Intestinal bleeding and other complications"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The author separates enteric fever from typhus and discusses how material from an infected person might reach water or milk. Early digestive complaints could look less serious; intestinal bleeding and perforation were the complications he particularly emphasized.",
+      "meaning": "Enteric fever is a historical term used here for typhoid, not typhus.",
       "aliases": [
         "typhoid fever",
         "gastric fever"
@@ -24240,24 +24230,24 @@
   },
   {
     "id": "mr1890-pertussis-course",
-    "title": "Whooping cough (pertussis)",
+    "title": "Why the Whoop Comes After a Fit of Coughing",
     "category": "ailment",
-    "summary": "The chapter follows whooping cough from an early cold-like illness to repeated coughing bouts, the characteristic whoop and exhaustion, then a gradual recovery. The book treats spread among children as a separate question from the course in one child.",
+    "summary": "The book describes an early illness that resembles a cold, before the cough comes in recognizable bouts. Robertson follows a single bout closely: the child coughs repeatedly, then air rushes in with the long high sound that gives whooping cough its name. He notes that several bouts could follow in quick succession and leave a child exhausted or vomiting. In recovery the fits gradually become less frequent and severe; the distinctive noise did not mark the beginning or the end of the whole illness.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 462,
-        "label": "Spread and symptoms"
+        "label": "From cold-like symptoms to coughing bouts and the whoop"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 463,
-        "label": "Course and historical nursing"
+        "label": "Recovery and complications"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The chapter follows whooping cough from an early cold-like illness to repeated coughing bouts, the characteristic whoop and exhaustion, then a gradual recovery. The book treats spread among children as a separate question from the course in one child.",
+      "meaning": "The whoop is an inward breath between the repeated coughs, not the cough itself.",
       "aliases": [
         "pertussis",
         "paroxysmal cough"
@@ -24266,29 +24256,29 @@
   },
   {
     "id": "mr1890-diphtheritic-membrane",
-    "title": "Diphtheria and the false membrane",
+    "title": "Why Diphtheria’s False Membrane Could Block the Airway",
     "category": "ailment",
-    "summary": "The book describes a membrane in the throat, difficult swallowing and possible airway obstruction if the larynx becomes involved. It distinguishes diphtheria from every illness historically called croup, even though some signs overlap.",
+    "summary": "Robertson describes a layer forming across the throat and causing painful swallowing. Where that layer extended into the larynx, he explains, the problem shifted from pain when swallowing to interference with airflow. His account compares this with the historical term croup, which could be used in discussions of noisy breathing without naming a single cause. The point of ‘false membrane’ is that the layer formed during disease rather than being an ordinary lining of the throat.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 463,
-        "label": "Diphtheria onset"
+        "label": "Appearance and initial location of the membrane"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 464,
-        "label": "Membrane, airway and complications"
+        "label": "Extension toward the larynx and windpipe"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 465,
-        "label": "Croup differential"
+        "label": "Historical meaning of croup in the chapter"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book describes a membrane in the throat, difficult swallowing and possible airway obstruction if the larynx becomes involved. It distinguishes diphtheria from every illness historically called croup, even though some signs overlap.",
+      "meaning": "A false membrane is a layer of material that forms over tissue during illness.",
       "aliases": [
         "membranous croup",
         "throat membrane"
@@ -24297,24 +24287,24 @@
   },
   {
     "id": "mr1890-hydrophobia-rabies",
-    "title": "Hydrophobia (rabies) in the 1890 household manual",
+    "title": "Why ‘Hydrophobia’ Described a Swallowing Spasm",
     "category": "ailment",
-    "summary": "The author attributes rabies to infected bites, describes a delay followed by returning pain, restlessness or difficult swallowing, and separately discusses changes in animals. The historical account is not a guide to managing a bite.",
+    "summary": "The old name sounds like a simple fear of water. Robertson instead describes attempts to swallow bringing on spasms. In the animal account he makes the distinction vivid: a thirsty dog could put its muzzle into water and still be unable to drink. He also separates the date of the bite from the onset of illness, noting that the gap could vary and that an infected animal need not have looked ill at the time. That is the historical observation, not a basis for judging an exposure by appearance.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 467,
-        "label": "Bite transmission and human symptoms"
+        "label": "Variable delay after exposure and spasms on swallowing"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 468,
-        "label": "Animal signs and historical account"
+        "label": "Thirst despite difficulty drinking in the animal account"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The author attributes rabies to infected bites, describes a delay followed by returning pain, restlessness or difficult swallowing, and separately discusses changes in animals. The historical account is not a guide to managing a bite.",
+      "meaning": "Hydrophobia is a historical name associated with rabies and its painful swallowing spasms.",
       "aliases": [
         "rabies",
         "hydrophobia"
@@ -24323,29 +24313,29 @@
   },
   {
     "id": "mr1890-intermittent-ague",
-    "title": "Ague and remittent fever",
+    "title": "Ague and Remittent Fever: Did the Fever Fully Break?",
     "category": "ailment",
-    "summary": "The cold, hot and sweating stages of ague were followed by a clear interval, in contrast to remittent fever, which eased without a complete break. The book separates those observed patterns from older explanations about marsh environments.",
+    "summary": "Robertson describes a sequence of cold, heat and sweating, followed in ague by an interval when fever is completely absent. He calls a recurrence every day quotidian and one every other day tertian. In a remittent fever the heat decreases without a complete break. The pattern is a useful way to understand the older labels; the book’s separate explanation in terms of a poison bred in marshland reflects what this passage presumed about the cause.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 473,
-        "label": "Intermittent fever"
+        "label": "Older marsh explanation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 474,
-        "label": "Paroxysms and intermissions"
+        "label": "Stages, intervals and the names quotidian and tertian"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 475,
-        "label": "Remittent pattern"
+        "label": "How remittent fever differs"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The cold, hot and sweating stages of ague were followed by a clear interval, in contrast to remittent fever, which eased without a complete break. The book separates those observed patterns from older explanations about marsh environments.",
+      "meaning": "An intermittent fever has a fever-free interval; a remittent fever does not fully subside between peaks.",
       "aliases": [
         "intermittent fever",
         "marsh fever",
@@ -24840,23 +24830,23 @@
   {
     "id": "cholera-water-koch-robertson",
     "category": "conditions",
-    "title": "A contaminated well and the cholera investigations",
-    "summary": "McGregor-Robertson traces how travelers were involved in epidemic spread and uses a drinking well to explain how sewage could reach people without the water looking suspect. The account separates the route of exposure from its summary of early bacteriological work.",
+    "title": "Why Clear Well Water Could Still Carry Cholera",
+    "summary": "Robertson asks readers to follow waste from a cholera patient into ground near a drinking well. What makes the example striking is that the water need not look or taste different after contamination. He separates that route of exposure from the evidence being debated at the time: investigators including Koch found a comma-shaped organism in the intestinal discharges of cholera patients. The household example explains why apparently clean water was not evidence of an uncontaminated supply.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 223,
-        "label": "Read the original account"
+        "label": "Koch’s investigations and the comma-shaped organism"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 224,
-        "label": "Read the original account"
+        "label": "The well-water scenario and invisible contamination"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson traces how travelers were involved in epidemic spread and uses a drinking well to explain how sewage could reach people without the water looking suspect. The account separates the route of exposure from its summary of early bacteriological work.",
+      "meaning": "The chapter distinguishes how cholera reaches a person from the question of what organism causes it.",
       "aliases": [
         "cholera",
         "Koch",
@@ -24868,23 +24858,23 @@
   {
     "id": "biliousness-jaundice-robertson",
     "category": "conditions",
-    "title": "Why ‘biliousness’ was not the same as jaundice",
-    "summary": "McGregor-Robertson objects to using ‘biliousness’ as an all-purpose explanation for vague complaints. He distinguishes visible jaundice, and discusses how swelling or obstruction in the bile ducts can interfere with the passage of bile.",
+    "title": "Why ‘Biliousness’ Was Not a Substitute for Jaundice",
+    "summary": "Robertson objects to blaming ‘the bile’ for almost any unsettled stomach after eating or drinking. Jaundice, on the other hand, has a definite visible feature: yellowing from pigment in the tissues. He describes one way it could occur, when inflammation or a growth narrows a bile duct so bile cannot reach the bowel normally. He also notes that jaundice can accompany other disorders. The yellow color is a clue, not a guarantee that every case has the same blockage.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 234,
-        "label": "Read the original account"
+        "page": 233,
+        "label": "Inflammation and narrowing of bile ducts"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 233,
-        "label": "Read the original account"
+        "page": 234,
+        "label": "‘Biliousness,’ jaundice and its different settings"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson objects to using ‘biliousness’ as an all-purpose explanation for vague complaints. He distinguishes visible jaundice, and discusses how swelling or obstruction in the bile ducts can interfere with the passage of bile.",
+      "meaning": "‘Biliousness’ was an imprecise label; jaundice names visible yellowing.",
       "aliases": [
         "biliousness",
         "jaundice",
@@ -24895,23 +24885,23 @@
   {
     "id": "mesentery-lymphatics-robertson",
     "category": "anatomy",
-    "title": "Lacteals, lymph nodes, and the thoracic duct",
-    "summary": "Figures 107–109 trace small vessels near the bowel through nodes in the mesentery and into the larger lymphatic route. The account shows how the thoracic duct returns fluid into large veins.",
+    "title": "Follow the Intestine’s Lymph Vessels Back to the Blood",
+    "summary": "The vessels drawn leaving the intestinal wall are lacteals. Robertson traces them between the folds of the mesentery and through the nodes he calls mesenteric glands. Figure 109 then follows larger vessels into the thoracic duct, which returns the fluid to the large veins near the left side of the neck. This route makes two drawings intelligible together: the mesh near the bowel is only the beginning of a pathway that ultimately returns to the circulation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 237,
-        "label": "Read the original account"
+        "label": "Intestinal lacteals, mesentery and Figure 107"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 238,
-        "label": "Read the original account"
+        "label": "Figure 109 and the onward route through the thoracic duct"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figures 107–109 trace small vessels near the bowel through nodes in the mesentery and into the larger lymphatic route. The account shows how the thoracic duct returns fluid into large veins.",
+      "meaning": "The thoracic duct is the large lymph vessel that returns lymph from much of the body to the bloodstream.",
       "aliases": [
         "lacteals",
         "mesentery",
@@ -24923,23 +24913,23 @@
   {
     "id": "swollen-lymph-node-source-robertson",
     "category": "conditions",
-    "title": "Why a swollen node might point elsewhere",
-    "summary": "The book distinguishes disease in a lymph node from swelling in response to a nearby problem in the area it drains. Figures 111–113 show the relevant groups for the head and neck, arm and groin.",
+    "title": "Why a Swollen Node Might Point to a Problem Somewhere Else",
+    "summary": "Robertson’s drawings connect groups of nodes to the parts of the body that drain into them. He labels nodes behind the ear, under the jaw and above the collarbone and tells the reader not to confuse lymph nodes near the jaw with salivary glands. The point is that a node can enlarge in response to material arriving from another area. The node’s location can guide a search for the source, but a swollen node alone does not establish what the source is.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 243,
-        "label": "Read the original account"
+        "label": "Inflammation and material carried in lymph"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 244,
-        "label": "Read the original account"
+        "label": "Figure 111: drainage territories of the head and neck"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book distinguishes disease in a lymph node from swelling in response to a nearby problem in the area it drains. Figures 111–113 show the relevant groups for the head and neck, arm and groin.",
+      "meaning": "A node can react to something carried to it through the lymph vessels that drain nearby tissue.",
       "aliases": [
         "lymph nodes",
         "glands",
@@ -24950,18 +24940,18 @@
   {
     "id": "addison-adrenal-robertson",
     "category": "conditions",
-    "title": "Addison’s disease and the adrenal capsules",
-    "summary": "McGregor-Robertson links severe weakness with disease of the adrenal structures above the kidneys. He describes darkening of the skin in some cases and notes that it was not always present.",
+    "title": "Why Addison’s Disease Could Be Missed Without Skin Darkening",
+    "summary": "Robertson pairs severe weakness with disease of the ‘supra-renal capsules,’ the structures now called adrenal glands. He describes gradual darkening of the face, neck and hands in some cases and discusses weakness, faintness and stomach symptoms. He then notes that doctors found disease of the capsules in people without a change in skin color. That exception is the key detail: the finding Addison’s name brought to mind was striking, but it was not necessary in every case the text discusses.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 248,
-        "label": "Read the original account"
+        "label": "Adrenal disease, weakness and cases without bronzing"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson links severe weakness with disease of the adrenal structures above the kidneys. He describes darkening of the skin in some cases and notes that it was not always present.",
+      "meaning": "‘Supra-renal’ means above the kidney, where the adrenal glands sit.",
       "aliases": [
         "Addison",
         "adrenal glands",
@@ -24972,23 +24962,23 @@
   {
     "id": "serum-plasma-clot-robertson",
     "category": "anatomy",
-    "title": "Blood cells, plasma, clot, and serum",
-    "summary": "The author distinguishes cells from the liquid portion of circulating blood. When blood clots, a separate liquid called serum remains. Treating serum and circulating plasma as the same word would miss that distinction.",
+    "title": "Why Serum Is Not Just Plasma by Another Name",
+    "summary": "Robertson compares two samples. In one, the red and white cells are distinct from the liquid in which they circulate, the plasma. In the other, blood has clotted and left behind a straw-colored liquid, serum. His illustration places fibrin with the clot rather than in the liquid that remains. In modern terms, soluble fibrinogen present in plasma is used up as fibrin forms. It is the occurrence of clotting, not simply removal of the cells, that separates serum from plasma.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 251,
-        "label": "Read the original account"
+        "label": "Liquid plasma and suspended cells"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 252,
-        "label": "Read the original account"
+        "label": "Serum, fibrin and the clot diagram"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes cells from the liquid portion of circulating blood. When blood clots, a separate liquid called serum remains. Treating serum and circulating plasma as the same word would miss that distinction.",
+      "meaning": "Plasma is the circulating liquid portion; serum is the liquid left after blood clots.",
       "aliases": [
         "plasma",
         "serum",
@@ -25000,23 +24990,23 @@
   {
     "id": "valve-one-way-robertson",
     "category": "anatomy",
-    "title": "What a crowd at a door tells us about heart valves",
-    "summary": "The book compares pressure from people crowding against a one-way door with blood filling and closing the flaps of a valve. The analogy helps explain why fluid moves forward through the heart instead of flowing back at each change of pressure.",
+    "title": "How a Crowd and Two Swinging Doors Explain Heart Valves",
+    "summary": "Robertson asks you to imagine a room with a door opening inward and another opening outward. If the crowd surges, it can push the first door shut while forcing the second open. He uses that to explain ventricular contraction: pressure closes the valve back toward the upper chamber and opens the path into the artery. When the ventricle relaxes, the little pockets of the arterial valve catch the backward wave and close. The flaps follow the pressure; they do not open because they have decided which direction the blood should move.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 257,
-        "label": "Read the original account"
+        "label": "The room and its two doors"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 258,
-        "label": "Read the original account"
+        "label": "Valve pockets and the backward wave"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book compares pressure from people crowding against a one-way door with blood filling and closing the flaps of a valve. The analogy helps explain why fluid moves forward through the heart instead of flowing back at each change of pressure.",
+      "meaning": "Heart valves open and close as pressure changes on either side.",
       "aliases": [
         "heart valves",
         "semilunar",
@@ -25027,23 +25017,23 @@
   {
     "id": "murmur-caution-robertson",
     "category": "conditions",
-    "title": "Why a heart murmur did not always mean valve disease",
-    "summary": "McGregor-Robertson relates the timing of a sound to the phases of the heartbeat. He also warns that a murmur is not by itself proof of a diseased valve, since an unusual sound can be heard when the valve is not the underlying problem.",
+    "title": "Why Hearing a Murmur Did Not Settle the Diagnosis",
+    "summary": "Robertson relates a blowing sound to the phase of the heartbeat in which it occurs. Its timing could help a trained listener decide which valve to examine, but he warns that an unusual sound can occur when a valve is not itself damaged. He gives ‘bloodlessness,’ the book’s expression for anemia, as one example of an alternative. The neighboring page describes the reverse problem too: some people had imperfect valves without dramatic symptoms.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 280,
-        "label": "Read the original account"
+        "page": 279,
+        "label": "Valve abnormalities that may produce few noticed symptoms"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 279,
-        "label": "Read the original account"
+        "page": 280,
+        "label": "Timing of murmurs and an alternative explanation"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson relates the timing of a sound to the phases of the heartbeat. He also warns that a murmur is not by itself proof of a diseased valve, since an unusual sound can be heard when the valve is not the underlying problem.",
+      "meaning": "A murmur is a sound heard during the heartbeat, not a diagnosis by itself.",
       "aliases": [
         "murmur",
         "heart sounds",
