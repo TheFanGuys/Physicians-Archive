@@ -5737,8 +5737,8 @@
   {
     "id": "demulcent",
     "category": "preparations",
-    "title": "What ‘Demulcent’ Tells Us About a Historical Remedy",
-    "summary": "Helme explains demulcent as a category for soothing an irritated surface. Gardner and Aylworth use the same term for slippery elm’s inner bark alongside other attributed actions. Cook places it in a larger therapeutic classification; the shared label does not independently support each historical use.",
+    "title": "Demulcent: a nineteenth-century word for softening and soothing",
+    "summary": "Helme’s dictionary defines demulcent simply as ‘softening’ and separately describes mucilage as slimy. Gardner and Aylworth give a concrete example: the slick material in the inner bark of slippery elm. Demulcent describes the intended soothing action; it does not identify a particular plant or prove each use listed under it.",
     "refs": [
       {
         "book": "helme-1852",
@@ -5774,8 +5774,8 @@
   {
     "id": "slippery-elm",
     "category": "botanicals",
-    "title": "Why ‘Fulva’ Helps Locate Older Accounts of Slippery Elm",
-    "summary": "Gardner and Aylworth pair slippery elm with an older scientific spelling and describe the use of the inner bark. Bigelow’s English index and King’s entry give other searchable routes into the terminology. A matching word is useful for finding passages but does not identify an unknown plant.",
+    "title": "Finding slippery elm under an older scientific spelling",
+    "summary": "Gardner and Aylworth print ‘Slippery Elm’ beside the name Elmus fulva. They distinguish its inside bark from that of other elms by the slippery mucilaginous material. If an older source does not turn up under the modern spelling, those two names and the specific reference to inside bark offer better search terms.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -6005,8 +6005,8 @@
   {
     "id": "helme-reading-farrier",
     "category": "physicians",
-    "title": "How Helme Divided Farriery From Family Medicine",
-    "summary": "Helme’s title leaf reads 1852 and its copyright leaf 1853. The opening Farriery section is concerned with livestock, while the vocabulary and later index help locate the second part. A familiar disease word in both places is not enough to tell which subject a passage addresses.",
+    "title": "How to tell whether Helme is writing about a household or a stable",
+    "summary": "The title announces a book about people and animals. The first heading on wounds immediately names horses, cattle, and sheep; the back matter has a separate farriery index. Before lifting a passage about a shared term such as lung inflammation, check which section it belongs to. The same term can refer to different subjects.",
     "refs": [
       {
         "book": "helme-1852",
@@ -10146,8 +10146,8 @@
   {
     "id": "king-onion",
     "category": "botanicals",
-    "title": "Onion",
-    "summary": "In the 1905 dispensatory, Allium Cepa is onion; the neighboring Allium entry is garlic. The two familiar foods were treated as separate pharmacy materials.",
+    "title": "Onion in the dispensatory: raw bulb, boiled bulb and syrup",
+    "summary": "The 1905 entry distinguishes the layered, juicy onion bulb from garlic by its milder pungency and some sweetness. It notes that people sometimes reported more flatulence after eating onion raw than boiled. A sweetened onion-juice syrup appears as a separate household cough use. That contrast tells you which form each historical observation refers to.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10157,7 +10157,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The 1905 edition gives onion its own heading, next to Allium, which it labels garlic.",
       "aliases": [
         "Allium Cepa"
       ]
@@ -10166,8 +10165,8 @@
   {
     "id": "king-oats",
     "category": "botanicals",
-    "title": "Oat",
-    "summary": "The 1905 editors distinguish the common oat, Avena sativa, its seed, and farina made from it. John King’s 1858 book gives examples of household use: oatmeal gruel and oat bread.",
+    "title": "Oats as a grain, a gruel and a separate pharmacy entry",
+    "summary": "The dispensatory distinguishes the grain and its husk from the meal, and notes that older analyses gave different proportions for starch and other constituents. It calls oatmeal gruel a soft, nourishing food during convalescence. King’s earlier family manual discusses oats alongside wheat and other household grains. The two books place the same material in both diet and pharmacy without giving the same purpose to every preparation.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10187,7 +10186,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The editors identify the common oat and distinguish the seed from farina made from it.",
       "aliases": [
         "Avena Sativa"
       ],
@@ -10213,8 +10211,8 @@
   {
     "id": "king-calendula",
     "category": "botanicals",
-    "title": "Garden marigold",
-    "summary": "The 1905 dispensatory identifies garden marigold as Calendula officinalis and specifies florets and leaves. Those details matter when comparing the recorded uses: other plants sold as marigold are not automatically the same material.",
+    "title": "Garden marigold: the plant and a substance named calendulin",
+    "summary": "The 1905 entry gives Calendula officinalis its own heading. It names Geiger’s analysis of gum, sugar and a yellow substance he called calendulin; the composition is a different subject from the case reports quoted under medical uses. The compilers recount historical use on ulcers, including cancerous ulcers, without reporting evidence that the plant treated the cancer itself.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10229,7 +10227,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The source names Calendula officinalis and specifies florets and leaves.",
       "aliases": [
         "Calendula"
       ]
@@ -10246,8 +10243,8 @@
   {
     "id": "king-cardamom",
     "category": "botanicals",
-    "title": "Cardamom",
-    "summary": "The 1905 dispensatory lists this familiar imported aromatic under Cardamomum. The Latin headword is useful when tracing cardamom in older formularies that do not use the pantry name.",
+    "title": "Cardamom: why the dispensatory called for fruit",
+    "summary": "The monograph calls the official article the fruit of the cardamom plant and separately describes the aromatic seeds inside. It traces the commercial product to cultivated plants on the Malabar coast and says they took years to reach the height at which fruit was gathered. ‘Seeds’ in trade did not make the enclosing fruit irrelevant to identifying the official material.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10257,7 +10254,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The specimen is indexed under the Latin heading Cardamomum.",
       "aliases": [
         "Cardamomum"
       ]
@@ -10266,8 +10262,8 @@
   {
     "id": "king-beer-yeast",
     "category": "preparations",
-    "title": "Beer yeast",
-    "summary": "The 1905 dispensatory indexes beer yeast as Cerevisiae Fermentum. The term distinguishes the pharmacy entry from the broader kitchen discussion of yeast and fermentation.",
+    "title": "Beer yeast: why pure cultures mattered to brewers",
+    "summary": "The compilers link the keeping qualities and taste of fermented products to the yeast used. They credit E. C. Hansen in Copenhagen with making fermentation more predictable through pure cultures. They also distinguish pressed commercial yeast and other named preparations from ordinary brewery froth: the substance was a living culture before it was a commodity or a dispensatory ingredient.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10277,7 +10273,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "Beer yeast appears under a Latin trade and pharmacy heading instead of under the modern word yeast.",
       "aliases": [
         "Cerevisiae Fermentum"
       ]
@@ -10286,8 +10281,8 @@
   {
     "id": "king-cinnamon",
     "category": "botanicals",
-    "title": "Cinnamon",
-    "summary": "The 1905 editors distinguish three pharmacopoeial kinds of cinnamon bark rather than treating the trade name as one botanical species. King’s 1858 household account likewise discusses differences in ground bark.",
+    "title": "‘Cinnamon’ covered more than one kind of bark",
+    "summary": "The dispensatory announces three official kinds and begins by distinguishing cassia from the broader name for bark from several Cinnamomum species. King’s earlier household book names Cinnamomum zeylanicum and warns that ground cinnamon could be made from inferior bark or bark previously stripped of part of its oil. A powder’s familiar label did not say which bark was used or how it had been handled.",
     "refs": [
       {
         "book": "king-1905-v1",
@@ -10302,7 +10297,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The heading treats cinnamon as bark from more than one species of Cinnamomum.",
       "aliases": [
         "Cinnamomum"
       ],
@@ -10314,8 +10308,8 @@
   {
     "id": "king-licorice",
     "category": "botanicals",
-    "title": "Licorice root",
-    "summary": "King’s 1905 editors distinguish the root of Glycyrrhiza glabra and a listed variety from other merchandise sold as liquorice. They record it in accounts of cough and irritation; King’s 1858 book also lists licorice as an ingredient in compound barley-water.",
+    "title": "Licorice root: sweetness, soothing uses and the part the book names",
+    "summary": "The official entry names Glycyrrhiza glabra and specifies the root. The following leaf identifies glycyrrhizin as its sweet principle and describes the plant under ‘demulcent,’ meaning a substance intended to soothe irritated surfaces. Its historical cough use concerns that property; sweetness alone does not explain every use the dispensatory lists.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10326,16 +10320,10 @@
         "book": "king-1905-v2",
         "page": 57,
         "label": "Cough and irritation"
-      },
-      {
-        "book": "king-1858",
-        "page": 59,
-        "label": "Licorice in compound barley-water"
       }
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The entry names Glycyrrhiza glabra and a listed variety, and identifies the root as the part described.",
       "aliases": [
         "Glycyrrhiza"
       ],
@@ -10361,8 +10349,8 @@
   {
     "id": "king-witch-hazel",
     "category": "botanicals",
-    "title": "Witch hazel",
-    "summary": "King’s 1905 dispensatory identifies Hamamelis virginiana and distinguishes its leaves from bark and twigs. It records historical astringent uses, including bowel complaints. Spotted alder and snapping hazelnut are names used for this shrub, not evidence that it is a true alder or hazelnut.",
+    "title": "Witch hazel: bark decoction was not the same as distilled witch hazel",
+    "summary": "King’s 1854 entry discusses astringent bark and leaves and even mentions shoots used as divining rods, a separate custom. The 1905 edition describes tannins in the bark and also records the popular product made by distilling green twigs and leaves. Identifying which preparation an author meant matters more than treating every bottle under the name as the same thing.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10382,7 +10370,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The source names Hamamelis virginiana, a branching native shrub, and distinguishes the leaves from bark and twigs.",
       "aliases": [
         "Hamamelis"
       ]
@@ -10405,18 +10392,22 @@
   {
     "id": "king-isinglass",
     "category": "preparations",
-    "title": "Isinglass",
-    "summary": "The dispensatory indexes isinglass as Ichthyocolla. This is the fish-derived material used in pharmacy and trades, not an herbal ingredient, and the Latin name helps locate it in historical references.",
+    "title": "Isinglass came from fish, not glass",
+    "summary": "The 1905 dispensatory puts isinglass under Ichthyocolla, identifying the source as the swimming bladders of sturgeons and discussing related fish products. It describes material sold in ribbons, sheets, rolls or folds and compares quality by odor, solubility and the clarity of the jelly formed. This is the gelatinous pharmacy material, not the transparent mineral sometimes given the same common name.",
     "refs": [
       {
         "book": "king-1905-v2",
         "page": 149,
         "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1905-v2",
+        "page": 150,
+        "label": "Forms and quality of fish gelatin"
       }
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The editors index the material under Ichthyocolla rather than under the common name isinglass.",
       "aliases": [
         "Ichthyocolla"
       ]
@@ -10425,8 +10416,8 @@
   {
     "id": "king-burdock",
     "category": "botanicals",
-    "title": "Burdock",
-    "summary": "The 1905 editors use the heading Lappa for burdock, naming it Arctium lappa or Lappa officinalis. Figure 156 accompanies the botanical description, and the next leaf preserves historical accounts of its use in rheumatism and gout.",
+    "title": "Burdock: commercial root versus seed",
+    "summary": "The dispensatory calls the root and seeds medicinal parts in historical use, but says only the root was official in the U.S. Pharmacopoeia. It describes fresh root as fleshy and the dried root as dark outside, paler inside and wrinkled with drying. The notes explain why a list of historical uses for burdock seed should not be read as describing the official root article.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10441,7 +10432,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The editors supply the names Arctium lappa and Lappa officinalis, describing a biennial with a tapering brown root.",
       "aliases": [
         "Lappa"
       ]
@@ -10464,8 +10454,8 @@
   {
     "id": "king-lemon",
     "category": "botanicals",
-    "title": "Lemon",
-    "summary": "King’s 1905 dispensatory separates lemon rind from expressed lemon juice under the main heading. The two entries refer to different materials from the same fruit, not alternative names for an identical ingredient.",
+    "title": "Lemon: the peel and the juice were separate official articles",
+    "summary": "The dispensatory names the freshly expressed juice of the ripe fruit separately from the peel. Its peel description specifies thin pieces of the outer rind with little of the spongy white inner material attached. In a historical recipe, ‘lemon peel’ thus does not mean the acidic liquid, or even all the material scraped out of the rind.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10475,7 +10465,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The editors separate lemon rind from the expressed juice under the main lemon heading.",
       "aliases": [
         "Limon"
       ]
@@ -10484,8 +10473,8 @@
   {
     "id": "king-flax",
     "category": "botanicals",
-    "title": "Flax and linseed",
-    "summary": "The Linum entry describes the slender, alternate-leaved flax plant, Linum usitatissimum. Linseed or flaxseed is its commercial seed; the following leaf discusses it historically as a demulcent, a soothing material.",
+    "title": "Flax, linseed and lint came to the pharmacy in different forms",
+    "summary": "The flax article specifies the seed and its expressed oil, and notes that whole seeds in water produce a thick mucilage. Its preceding lint discussion instead concerns fibers made into dressings, comparing cotton lint that loses spring when wet with linen lint. The adjacent headings describe different materials even though the names sound alike and linen is made from flax.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10500,7 +10489,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The Latin heading Linum indexes flaxseed and linseed as names of the seed of Linum usitatissimum.",
       "aliases": [
         "Linum"
       ]
@@ -10517,23 +10505,17 @@
   {
     "id": "king-nutmeg",
     "category": "botanicals",
-    "title": "Nutmeg",
-    "summary": "King’s 1905 editors identify nutmeg as the seed of Myristica fragrans and discuss the Moluccas in their account of the tree. King’s 1858 book supplies the separate household context for nutmeg as a seasoning.",
+    "title": "One fruit gives nutmeg and mace, but from different parts",
+    "summary": "The dispensatory describes the nutmeg as the seed of Myristica fragrans after removal of its seed coat. The netlike covering around it is the part known as mace, not the ground seed itself. This is why a household recipe can call for either spice separately even though both come from the same fruit.",
     "refs": [
       {
         "book": "king-1905-v2",
         "page": 405,
         "label": "King’s 1905 entry"
-      },
-      {
-        "book": "king-1858",
-        "page": 80,
-        "label": "Nutmeg in the household diet"
       }
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The dispensatory describes nutmeg as the seed of Myristica fragrans and names the Moluccas in its account of the tree.",
       "aliases": [
         "Myristica"
       ],
@@ -10553,8 +10535,8 @@
   {
     "id": "king-plantain",
     "category": "botanicals",
-    "title": "Broadleaf plantain",
-    "summary": "The 1905 dispensatory identifies this plant as Plantago major, with broad leaves marked by strong ribs. The next leaf records traditional use on wounds. It is not the cooking banana called plantain.",
+    "title": "Broadleaf plantain: the roadside herb, not the cooking banana",
+    "summary": "The Plantago entry describes a leaf tapering into a long channeled stalk and many tiny flowers crowded onto a narrow cylindrical spike. The compilers label it a ‘vulnerary’ in older usage, meaning a wound herb, before discussing other recorded uses. Neither the name plantain nor this traditional term says it is the tropical cooking fruit.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10569,7 +10551,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "Bigelow’s era used many common names; here the editors identify Plantago major, with broad leaves crossed by strong ribs.",
       "aliases": [
         "Plantago"
       ]
@@ -10586,8 +10567,8 @@
   {
     "id": "king-elder",
     "category": "botanicals",
-    "title": "American elder",
-    "summary": "King’s 1905 entry distinguishes official American elder flowers, which it discusses in connection with perspiration, from inner bark cited in Eclectic practice. The uses concern different parts of the plant.",
+    "title": "American elder: flowers, berries and inner bark were not equivalent",
+    "summary": "The dispensatory’s official article is the flower of Sambucus canadensis, while the text says Eclectic physicians preferred the fresh inner bark. The same entry distinguishes the berries and their expressed purple juice, called elder-rob, from both. A recipe using ‘elder’ therefore needs its plant part identified before its historical context makes sense.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10602,7 +10583,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "Under American elder, the authors distinguish flowers named by the pharmacopoeia from the inner bark mentioned in Eclectic practice.",
       "aliases": [
         "Sambucus"
       ]
@@ -10619,8 +10599,8 @@
   {
     "id": "king-dandelion",
     "category": "botanicals",
-    "title": "Dandelion",
-    "summary": "The 1905 editors identify Taraxacum officinale and discuss its root as a historical digestive tonic. The headword does not extend the record to all parts of the plant.",
+    "title": "Dandelion leaves on the table, roots in the dispensatory",
+    "summary": "The entry describes young leaves eaten as greens, but its official article is the root gathered in autumn. It describes the milky juice released when the plant is injured, and even treats fresh versus dried root differently in its medical discussion. This is why a food reference to dandelion does not automatically identify the article a historical pharmacist meant.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10635,7 +10615,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The opening names Taraxacum officinale and lists dandelion-root as a common term.",
       "aliases": [
         "Taraxacum"
       ]
@@ -10652,8 +10631,8 @@
   {
     "id": "king-linden",
     "category": "botanicals",
-    "title": "Linden flowers",
-    "summary": "The 1905 entry describes flowering clusters of several Tilia species and records a household use for catarrh. The common names basswood, lime tree and whitewood refer here to lindens, not to citrus.",
+    "title": "Linden flowers and their leaflike bract",
+    "summary": "The Tilia entry describes a little flower cluster whose stalk is joined partway to a narrow leaflike bract. The flower’s fragrance is marked when fresh and faint after drying. Several Tilia species are compared, while the domestic infusion uses described in the next paragraph mostly refer to European linden material.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10668,7 +10647,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The entry concerns the flowering clusters of several Tilia species, not a single species.",
       "aliases": [
         "Tilia"
       ]
@@ -10685,8 +10663,8 @@
   {
     "id": "king-ginger",
     "category": "botanicals",
-    "title": "Ginger",
-    "summary": "King’s 1905 dispensatory identifies ginger as the underground stem (rhizome) of Zingiber officinale, although older accounts also call it a root. Figure 260 accompanies the botanical entry; later leaves discuss digestive complaints, and King’s 1858 book treats ginger as a pungent condiment.",
+    "title": "Ginger: a spice, a dried rhizome and a trade standard",
+    "summary": "The 1854 dispensatory distinguishes ginger pieces with the outer layer retained from paler pieces with that layer removed. The 1858 manual approaches ginger as a condiment. In 1905 the compilers report that one less-valued trade sample actually yielded more oleoresin than a Jamaican sample, showing why the total amount of extract did not by itself tell a buyer what quality of spice they were getting.",
     "refs": [
       {
         "book": "king-1905-v2",
@@ -10711,7 +10689,6 @@
     ],
     "reference": {
       "kind": "Dispensatory reading note",
-      "meaning": "The opening identifies the familiar material as the rhizome of Zingiber officinale, an underground stem.",
       "aliases": [
         "Zingiber"
       ],
@@ -24141,8 +24118,8 @@
   {
     "id": "helme-two-schools",
     "category": "physicians",
-    "title": "A single household book for two medical schools",
-    "summary": "Helme promises an affordable guide that can be read whether a household favors conventional mineral medicines or botanical practice. The fever chapters present both sets of remedies side by side. The divisions reveal different methods but also shared period assumptions about what fever was.",
+    "title": "Helme’s two approaches to one fever description",
+    "summary": "Helme advertises a book for households with different medical preferences. In the fever section, headings switch from an ‘Alopathic’ remedy to reformed botanic treatment without starting a new disease entry. That layout lets a reader compare the two schools’ methods without mistaking those alternatives for evidence that the book described two separate illnesses.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24173,8 +24150,8 @@
   {
     "id": "helme-farcy",
     "category": "physicians",
-    "title": "Farcy: a warning from the horse stable",
-    "summary": "Helme describes small, hard knots along what he calls veins in a horse; they could break down into ulcers. He links farcy with glanders, treats it as contagious and calls for keeping a sick horse apart from others.",
+    "title": "Farcy in horses: hard knots that softened into sores",
+    "summary": "Helme describes hard knots he says run along the veins and can soften or ulcerate. He connects farcy with glanders and advises keeping affected horses away from others. The observation about spread is distinct from the period explanation of where those knots were and from the old remedies printed afterward.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24200,8 +24177,8 @@
   {
     "id": "helme-poll-evil",
     "category": "physicians",
-    "title": "Poll evil and pressure from equipment",
-    "summary": "Helme associates swelling at the upper neck with blows near the manger or repeated halter pressure. He separates poll evil from the sore patches he calls saddle or harness galls, which he attributes to chafing.",
+    "title": "Poll evil versus a saddle sore: location mattered to Helme",
+    "summary": "Poll evil appears at the nape of the neck, which Helme associates with knocks from the manger or pressure from pulling against a halter. The next heading describes galls where saddle or harness rub against the body. Both are linked to equipment in his account, but the site helps explain why they had separate names.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24227,8 +24204,8 @@
   {
     "id": "helme-ruminating-cattle",
     "category": "physicians",
-    "title": "The cow that drops its food",
-    "summary": "In the ‘lost cud’ entry, a cow stops chewing cud and drops food without swallowing it. Helme interprets the change as an overloaded or obstructed rumen, the compartment he calls the cud bag.",
+    "title": "‘Lost cud’: what Helme meant by the cud bag",
+    "summary": "Helme’s cow stops chewing cud, takes food and drops it again rather than swallowing normally. He calls the rumen the ‘cud bag’ and suspects it is overloaded or obstructed. The chapter distinguishes an outward feeding behavior from the part of the digestive system he believed explained it.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24249,8 +24226,8 @@
   {
     "id": "helme-scab-in-flocks",
     "category": "physicians",
-    "title": "Sheep scab and separation of the flock",
-    "summary": "The sheep chapter treats separation of affected animals as part of managing scab in the flock. It describes scouring and feeding problems in newborn lambs separately, not as signs of the same illness.",
+    "title": "Sheep scab and lamb scouring were separate flock problems",
+    "summary": "In the sheep chapter Helme discusses separating scab-affected animals from the flock. The next heading distinguishes newborn lambs with sticky droppings that fix the tail to the vent, which he calls ‘pinning,’ from scouring or purging. That sequence shows that ‘scab,’ ‘pinning,’ and ‘scouring’ were three different things to look for.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24271,8 +24248,8 @@
   {
     "id": "helme-ague",
     "category": "physicians",
-    "title": "Ague: a symptom cycle and a marsh-air theory",
-    "summary": "Helme distinguishes the cold fit, followed by heat, from the interval between attacks. He associates ague with marshes or poor water and attributes it to marsh effluvia; this explanation is historical, not the demonstrated mechanism of malaria transmission.",
+    "title": "Ague: the chill came and went in a recognizable pattern",
+    "summary": "Helme starts with shivering and shaking, then describes a hot phase and the interval before another fit. That recurring pattern is what lets the reader recognize what he called ague. His association with marshes or bad water should be read separately from his theory about marsh air, which was not the mechanism of malaria transmission.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24298,8 +24275,8 @@
   {
     "id": "helme-jaundice",
     "category": "physicians",
-    "title": "Clay-colored stool and the path of bile",
-    "summary": "Helme groups yellow eyes or skin with clay-colored stool, dark urine and pain on the right. His explanation follows bile from its ducts to the intestines and considers what occurs when the passage is obstructed.",
+    "title": "Jaundice: why Helme asked about urine and stool",
+    "summary": "Helme groups yellow eyes and skin with high-colored urine, clay-colored stools, and pain under the last ribs on the right. He explains the combination by considering what happens when bile cannot pass into the intestines. The chapter records that theory as an explanation for a pattern, not proof that everyone with yellow skin has the same obstruction.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24325,8 +24302,8 @@
   {
     "id": "helme-consumption",
     "category": "physicians",
-    "title": "What Helme’s two schools said about advanced consumption",
-    "summary": "Helme’s two accounts agree on signs such as cough, wasting, sweats and changing sputum. The conventional section says confirmed cases could only be relieved, while the botanical section expresses hope only for cases it regards as curable.",
+    "title": "What two treatment schools expected in late consumption",
+    "summary": "Helme follows a cough through worsening sputum, sweats, and exhaustion. The allopathic passage says confirmed consumption could only be relieved, while the botanic passage voices hope for cases it considers curable. Their difference is in the expectations printed after the illness description, not in the observations they both begin from.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24352,8 +24329,8 @@
   {
     "id": "helme-dropsy",
     "category": "physicians",
-    "title": "Dropsy and the fingerprint left in swollen skin",
-    "summary": "Helme describes swollen skin that keeps a fingertip impression after pressure is released. He records reduced urine, thirst and breathlessness with some cases. ‘Dropsy’ names the fluid accumulation, not one cause for all cases.",
+    "title": "Dropsy: a dent that stays after pressure",
+    "summary": "Helme describes pressing a swollen leg and observing that the spot remained indented for a time. He also lists less urine, more thirst, and shortness of breath in some cases. The dent is an observable feature of the swelling; ‘dropsy’ itself did not specify why the fluid had accumulated.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24374,8 +24351,8 @@
   {
     "id": "helme-scald-head",
     "category": "physicians",
-    "title": "Shared hats and combs in Helme’s scald-head entry",
-    "summary": "Helme describes inflamed, crusted scalp disease and suggests that sharing hats, combs or beds can spread it. The observation about sharing objects is separate from identifying what caused any given case historically called scald-head.",
+    "title": "Scald head: Helme noticed how shared objects might spread it",
+    "summary": "Helme describes a crusted eruption that could spread across the scalp. He specifically suspects sharing a hat, a comb, or a bed with an affected person. That is a historical observation about possible transmission, not proof that all the scalp illnesses called ‘scald head’ were the same condition.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24396,8 +24373,8 @@
   {
     "id": "helme-whitlow",
     "category": "physicians",
-    "title": "Three depths of whitlow",
-    "summary": "Helme sets apart inflammation near the nail, inflammation in deeper tissue and a form beneath the tendon sheath. He regards the deeper form as more serious, using anatomy rather than one appearance to organize the term ‘whitlow.’",
+    "title": "Whitlow: three fingertip problems sorted by depth",
+    "summary": "Helme distinguishes swelling around the nail, swelling in tissue farther beneath the skin, and inflammation beneath the covering of a finger tendon. He describes the deeper forms as more painful and serious. What distinguishes the three in his chapter is the structure affected, not simply the presence of an inflamed fingertip.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24418,8 +24395,8 @@
   {
     "id": "helme-gravel",
     "category": "physicians",
-    "title": "Gravel and pain along the urinary tract",
-    "summary": "Helme describes pain over the loins, scant painful urination and sometimes blood. He interprets an increase in pain as possible passage of gravel from the kidney toward the bladder. The symptom pattern is not proof that every case was a stone.",
+    "title": "‘Gravel’: Helme’s explanation for waves of urinary pain",
+    "summary": "Helme describes pain in the loins with scant or painful urination and sometimes blood. He says the severe pain could increase as material passed from the kidney toward the bladder. The title reflects that interpretation; the signs themselves do not establish that a stone or gravel was present in every case.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24445,8 +24422,8 @@
   {
     "id": "helme-pulse",
     "category": "physicians",
-    "title": "The pulse as a taut violin string",
-    "summary": "Helme links the pulse to the arterial beat produced by the heart’s contraction. He compares a hard pulse to feeling a taut violin string and notes that pulse rates vary by age.",
+    "title": "How Helme taught readers to feel a pulse",
+    "summary": "Helme says each heartbeat sends blood into arteries that can be felt where they come near the surface. A strong pulse bulges under the finger; a hard ‘corded’ one feels to him like a tightened violin string. He also notes that rates vary among healthy people and are often higher in children.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24467,8 +24444,8 @@
   {
     "id": "helme-blue-pills",
     "category": "preparations",
-    "title": "The mercury behind blue pills",
-    "summary": "In Helme’s formulary, ‘blue pill’ meant a preparation containing purified quicksilver, or mercury. Nearby pills are classified by their intended effects; some combine plant ingredients with mercury compounds. The name alone does not reveal the ingredients.",
+    "title": "Blue pill: the color hid a mercury preparation",
+    "summary": "Helme’s formulary names purified quicksilver, an old word for mercury, in the preparation called ‘blue pill.’ Nearby entries are grouped by intended effect, so ‘blue’ does not tell the reader what the preparation did or what it contained. The ingredient list matters more than the product nickname.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24494,8 +24471,8 @@
   {
     "id": "helme-godfrey-cordial",
     "category": "preparations",
-    "title": "Godfrey’s Cordial and its hidden opium",
-    "summary": "Helme lists Godfrey’s Cordial among household products used in an effort to soothe children. His formula names opium. The entry documents the historical practice rather than endorsing a product for children.",
+    "title": "Godfrey’s Cordial: a sweet children’s remedy with opium",
+    "summary": "Helme’s cordial section says Godfrey’s Cordial was given to soothe children and lists opium in the formula, alongside ingredients used for sweetness or flavor. The contrast shows how a reassuring product name concealed a potent narcotic. The source is evidence of what households were sold or told to use, not a recipe to reproduce.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24516,8 +24493,8 @@
   {
     "id": "helme-pipsissewa",
     "category": "botanicals",
-    "title": "Pipsissewa or prince’s pine in Helme",
-    "summary": "Helme uses pipsissewa and prince’s pine for the same plant and lists it in an older preparation called rheumatic drops. The glossary also uses ‘detergent’ as a medical category here, not the modern word for a household cleaning product.",
+    "title": "Pipsissewa and prince’s pine are the two names in Helme’s formula",
+    "summary": "Under ‘rheumatic drops,’ Helme prints ‘pipsissaway, or princes’ pine.’ His plant list spells the name slightly differently again and calls it a ‘detergent,’ a historical medicinal category. Looking only for today’s spelling, or reading detergent in its household-cleaning sense, can send a reader to the wrong passage.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24543,8 +24520,8 @@
   {
     "id": "helme-cranesbill",
     "category": "botanicals",
-    "title": "Cranesbill: historical astringent and styptic",
-    "summary": "Helme places cranesbill among astringents and styptics and names it near the historical dysentery discussion. The glossary explains why an astringent was named for checking looseness; it does not establish that the plant treated the disease.",
+    "title": "What Helme meant by cranesbill as a styptic",
+    "summary": "Helme calls cranesbill both astringent and styptic, and the glossary defines the second term by stopping a discharge of blood. He also mentions it in a bowel-complaint discussion. Those are two places to trace his reasoning: the property he assigned to the plant and an illness in which he thought it might be useful.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24575,8 +24552,8 @@
   {
     "id": "helme-oxalic-confusion",
     "category": "physicians",
-    "title": "An old household mix-up: oxalic acid and Epsom salts",
-    "summary": "Helme warns that oxalic acid had been mistaken for Epsom salts. That mix-up is the practical historical detail in the entry, separate from the obsolete poison responses printed around it.",
+    "title": "A nineteenth-century mix-up between oxalic acid and Epsom salt",
+    "summary": "Helme specifically flags oxalic acid as something that had been mistaken for Epsom salts. The warning tells us why the names and storage of household substances mattered, quite apart from the period antidotes that follow it. This is a note about mistaken identity, not an endorsement of those historical emergency responses.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24597,8 +24574,8 @@
   {
     "id": "helme-old-words",
     "category": "preparations",
-    "title": "A brief dictionary for reading old remedies",
-    "summary": "In Helme’s dictionary, a cataplasm is a poultice and a carminative is a preparation intended to relieve wind. The entries also explain old words for encouraging sweating and name a styptic by its intended role in stopping bleeding.",
+    "title": "Cataplasm, carminative, and styptic in plain words",
+    "summary": "A cataplasm is a poultice, so it names a form. A carminative was intended to relieve ‘wind,’ and a styptic to check bleeding; those describe hoped-for effects. Helme also defines a sudorific by sweating. The glossary helps readers tell instructions about a preparation’s form from names of the effects claimed for it.",
     "refs": [
       {
         "book": "helme-1852",
@@ -24922,8 +24899,8 @@
   {
     "id": "gardner-preface",
     "category": "reference",
-    "title": "Why Gardner and Aylworth published a family manual",
-    "summary": "Gardner and Aylworth say households did not always have access to botanic practitioners and could find other books expensive. Their preface promises accessible language and explains why they planned to reserve fuller treatment of childbirth and related subjects for a separate work.",
+    "title": "Who Gardner and Aylworth thought would use their botanic manual",
+    "summary": "The preface identifies households without nearby botanic practitioners or inexpensive books in plain language. The authors aimed for a concise family reference and planned a separate treatment of women’s and children’s illnesses and practical obstetrics. The proposed second book helps explain what the writers chose to keep brief in this one.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -24948,8 +24925,8 @@
   {
     "id": "gardner-cartilage",
     "category": "anatomy",
-    "title": "Four jobs of cartilage in the 1836 anatomy",
-    "summary": "The authors identify four roles for cartilage: elastic support, a form in which some long bones develop, smooth contact surfaces at joints, and flexible connections such as those in the spine and pelvis. They contrast these roles rather than treating cartilage as one uniform lining.",
+    "title": "Cartilage was more than the smooth material at a joint",
+    "summary": "Gardner and Aylworth distinguish cartilage that provides springy support, cartilage models involved in forming long bones, cartilage over joint surfaces, and cartilage linking bones while allowing limited movement. They note that bone replaces developing cartilage rather than simply treating every example of cartilage as hardened bone.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -24974,8 +24951,8 @@
   {
     "id": "gardner-sutures",
     "category": "anatomy",
-    "title": "Skull sutures: the arrow and the scales",
-    "summary": "The sagittal suture runs along the crown like the line of an arrow. In the squamous sutures above the ears, the authors compare overlapping edges with scales. Their examples describe shape and placement, not a different kind of bone.",
+    "title": "Reading skull sutures through arrows and overlapping scales",
+    "summary": "The sagittal suture crosses the crown along the midline, which the authors compare to the line of an arrow. In the squamous sutures to the sides, they describe edges that overlap like scales. These names let a reader infer either direction or form before locating the seam on a skull.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25001,8 +24978,8 @@
   {
     "id": "gardner-heart",
     "category": "anatomy",
-    "title": "From right heart to lungs to left heart",
-    "summary": "Gardner and Aylworth trace blood from the right chambers through the lungs and back to the left heart before it leaves through the aorta. They describe the pulse as an arterial event, not simply the filling of the upper chambers.",
+    "title": "One route through the lungs, another out through the aorta",
+    "summary": "Gardner and Aylworth follow the right ventricle to the lungs by the pulmonary artery, then blood returns by pulmonary veins to the left side. From the left ventricle it leaves by the aorta. The pulse belongs to this sequence when blood is forced into arteries, not merely when upper chambers fill.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25028,8 +25005,8 @@
   {
     "id": "gardner-gastric",
     "category": "anatomy",
-    "title": "Stomach coats and gastric juice",
-    "summary": "The authors describe the stomach as having several coats and introduce the juice that acts on its contents. They distinguish the stomach lining from the pylorus, the outlet leading towards the intestine.",
+    "title": "The stomach’s lining and outlet were separate parts of the explanation",
+    "summary": "Gardner and Aylworth describe an inner ‘velvet’ coat covered by mucus; they distinguish that coating from the gastric juice they say acts on food. They call the opening from the esophagus the cardia and the outlet to the intestine the pylorus. One pair of words describes secretions; the other locates the way in and out.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25054,8 +25031,8 @@
   {
     "id": "gardner-ladys-slipper",
     "category": "botanicals",
-    "title": "Lady’s slipper in the 1836 plant catalogue",
-    "summary": "Gardner and Aylworth list several common names for lady’s slipper and distinguish plants by the places they grow and their yellow or red flowers. Their medical catalogue discusses uses of the root under historical nervous and spasmodic complaints.",
+    "title": "Lady’s slipper under ‘Valerian’: how the manual grouped orchids",
+    "summary": "Under ‘Valerian’ the authors print a Cypripedium name and list lady’s slipper, moccasin flower, and other aliases. They contrast a yellow kind in relatively dry parts of swamps with a red kind of dry ground with two low leaves. The observations help explain what the historical heading referred to rather than equating it with every plant called valerian elsewhere.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25080,8 +25057,8 @@
   {
     "id": "gardner-slippery-elm",
     "category": "botanicals",
-    "title": "Slippery elm: why the inner bark mattered",
-    "summary": "Gardner and Aylworth describe slippery elm’s inner bark as releasing a slick mucilage. They use that property to explain why they classed it as a demulcent, or soothing preparation, in older accounts of bowel and urinary complaints.",
+    "title": "Why slippery elm’s inner bark was called demulcent",
+    "summary": "Gardner and Aylworth say the inner bark differs from other elm barks because of its mucilage. ‘Demulcent’ is their word for the soothing action they expected that slick material to have on irritated tissues. The physical property explains their classification; the bowel and urinary uses listed are historical applications.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25101,8 +25078,8 @@
   {
     "id": "gardner-skunk-cabbage",
     "category": "botanicals",
-    "title": "Skunk cabbage by its smell",
-    "summary": "Gardner and Aylworth distinguish skunk cabbage by its strong odor, which they compare with asafoetida, and by its spongy structure. They place it among plants discussed for helping bring up mucus in historical respiratory care.",
+    "title": "Skunk cabbage: a rough fruiting structure and a distinctive smell",
+    "summary": "Gardner and Aylworth describe pale cabbage-like leaves and seeds inside a rough, spongy structure on a short central stalk. They compare the plant’s smell with skunk odor and with asafoetida. Their further classification of the root as an expectorant is a historical medical use, separate from the traits used to identify the plant in the book.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25122,8 +25099,8 @@
   {
     "id": "gardner-dragon-turnip",
     "category": "botanicals",
-    "title": "Dragon turnip and its hooded flower",
-    "summary": "The authors describe dragon turnip under the period name Arum Triphillum. The hood-like sheath surrounds the flower-bearing structure, an identifying feature more specific than the common name alone.",
+    "title": "Dragon turnip: the hood is not the flower cluster",
+    "summary": "The authors call the plant ‘dragon turnip’ or ‘wake-robin’ and print the older name Arum Triphillum. They describe the sheath opening like a flower around the central structure, followed by a tight cluster of bright red berries. The hood and cluster are more useful for reading the entry than any one of the many ‘turnip’ nicknames.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25143,8 +25120,8 @@
   {
     "id": "gardner-formulary-labels",
     "category": "reference",
-    "title": "Vegetable elixir, hot drops and No. 6",
-    "summary": "The manual explicitly equates vegetable elixir, hot drops and No. 6. A nearby reference uses the alias ‘third preparation’ elsewhere in the miscellany. These nicknames help locate old recipes but do not tell you that every product sold under a similar name was the same.",
+    "title": "‘No. 6’ and ‘third preparation’ were not the same recipe",
+    "summary": "Formula 32 calls the myrrh elixir ‘Vegetable Elixir,’ ‘Hot Drops,’ or ‘No. 6.’ Formula 89 instead uses that elixir as one ingredient in compound tincture of lobelia and calls the resulting preparation ‘third preparation.’ Their numbers and nicknames are search clues; check the formula heading before assuming two names refer to the same thing.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25170,8 +25147,8 @@
   {
     "id": "gardner-fever-timing",
     "category": "conditions",
-    "title": "Intermittent versus remittent fever",
-    "summary": "The authors distinguish bouts that end before the next attack from episodes that overlap without a full break. They describe the cold, warm and sweating phases and use the interval, not the intensity alone, to classify intermittent and remittent fever.",
+    "title": "When a fever abated but never cleared",
+    "summary": "Gardner and Aylworth trace an intermittent fit through cold, heat, and sweating, after which normal temperature returns for a time. In their remittent fever, the next bout begins without a full break, even if the patient briefly feels cooler. They make the time between attacks, rather than the highest fever, the important distinction.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25201,8 +25178,8 @@
   {
     "id": "gardner-dropsy",
     "category": "conditions",
-    "title": "Dropsy was not one site of swelling",
-    "summary": "The book distinguishes fluid in the head, abdomen or chest from fluid spread through the tissues, called anasarca. In the latter account it describes a temporary dent after finger pressure. ‘Dropsy’ could name several findings at different sites.",
+    "title": "Dropsy could mean fluid in a cavity or throughout tissue",
+    "summary": "The authors identify hydrothorax with the chest, ascites with the abdomen, and hydrocephalus with the head. They call diffuse swelling in the tissues anasarca and describe a finger leaving a temporary dent. ‘Dropsy’ is the umbrella; these names locate where they thought the excess fluid had collected.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25249,8 +25226,8 @@
   {
     "id": "gardner-consumption",
     "category": "conditions",
-    "title": "Pulmonary consumption: the course Gardner and Aylworth describe",
-    "summary": "Gardner and Aylworth describe ongoing cough, changing sputum and loss of weight followed by the fever pattern they call hectic. Their account offers several suspected routes into the condition, so the observed course should not be read as proof of those explanations.",
+    "title": "Consumption: how sputum and fever changed during illness",
+    "summary": "Gardner and Aylworth say the pulse could be near normal at first. They then describe increasing weakness, a change to thick or greenish sputum sometimes streaked with blood, and an intermittent flush and fever they call hectic. The sequence describes what they saw; their section on suspected causes does not establish why every case occurred.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25275,8 +25252,8 @@
   {
     "id": "gardner-water-brash",
     "category": "symptoms",
-    "title": "Water brash in the 1836 manual",
-    "summary": "The 1836 manual describes a recurrent feeling of constriction followed by bringing up watery or sour fluid. It prints this under water brash immediately before the discussion of dyspepsia, distinguishing the particular event from the broader complaint.",
+    "title": "Water brash: the mouth suddenly fills with watery or sour fluid",
+    "summary": "Gardner and Aylworth describe an episode of constriction or uncomfortable pressure that eases after the person brings up a considerable amount of watery or sour fluid. They note that the fits can recur. Its own heading before dyspepsia shows why ‘water brash’ was a specific symptom pattern, not another name for all indigestion.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25296,8 +25273,8 @@
   {
     "id": "gardner-dyspepsia",
     "category": "conditions",
-    "title": "Why the authors divided dyspepsia into immediate and remote causes",
-    "summary": "The authors call altered gastric fluid or weak stomach action possible immediate causes and put diet, inactivity and other illnesses farther back in the chain. They list pain high in the abdomen, nausea and heartburn as signs, not as proof of one cause.",
+    "title": "Dyspepsia: immediate explanations versus possible triggers",
+    "summary": "The authors separate what they thought might be wrong inside the stomach, such as altered gastric juice or weak stomach action, from what might have set it off, such as overeating or another illness. They describe fullness, sour belching, and pain high in the abdomen, but also quote Gregory on how unsettled the causes were.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
@@ -25327,8 +25304,8 @@
   {
     "id": "gardner-scrofula",
     "category": "conditions",
-    "title": "Scrofula in the household manual",
-    "summary": "Gardner and Aylworth describe hard lumps that may enlarge slowly, break down and leave scars. They put several forms under the word ‘scrofula,’ so the label does not confirm a single modern diagnosis.",
+    "title": "Scrofula: a lump could be painless long before it opened",
+    "summary": "The authors say the first swollen glands might persist with little pain or other disturbance. Some subsided; others broke down into ulcers that healed slowly and left rough scars. Their description is useful for understanding what they called scrofula, but that historical heading does not assign one modern cause to every lump.",
     "refs": [
       {
         "book": "gardner-aylworth-1836",
