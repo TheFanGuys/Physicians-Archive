@@ -5985,6 +5985,11 @@
         "book": "douglas-1853",
         "page": 111,
         "label": "Contents keyed to the stages"
+      },
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "King considers a historic ferment theory for ague"
       }
     ],
     "reference": {
@@ -11698,6 +11703,21 @@
         "book": "king-1858",
         "page": 415,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 81,
+        "label": "King on lead glaze and acidic preserves"
+      },
+      {
+        "book": "king-1858",
+        "page": 84,
+        "label": "King on lead in water"
+      },
+      {
+        "book": "king-1858",
+        "page": 97,
+        "label": "King on lead as a wine additive"
       }
     ],
     "reference": {
@@ -13673,6 +13693,11 @@
         "book": "king-1858",
         "page": 80,
         "label": "Nutmeg, pepper, cloves and cinnamon"
+      },
+      {
+        "book": "king-1858",
+        "page": 81,
+        "label": "Allspice, sauces, pickles and preserves"
       }
     ],
     "reference": {
@@ -13684,6 +13709,693 @@
         "salt",
         "vinegar",
         "spices"
+      ]
+    }
+  },
+  {
+    "id": "allspice-king",
+    "category": "botanicals",
+    "title": "Allspice (pimento) in King",
+    "summary": "King identifies allspice as unripe berries, describes its oils and tannin, and presents it as a flavoring for cooked dishes. His historical Latin name is Myrtus pimenta.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 81,
+        "label": "Allspice and its constituents"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King identifies allspice as unripe berries, describes its oils and tannin, and presents it as a flavoring for cooked dishes. His historical Latin name is Myrtus pimenta.",
+      "aliases": [
+        "pimento",
+        "Myrtus pimenta",
+        "allspice berries"
+      ]
+    }
+  },
+  {
+    "id": "lead-preserves-king",
+    "category": "nutrition",
+    "title": "Lead in glazed jars and preserves",
+    "summary": "King warns that fruit acids can draw lead out of glazed earthenware. He also singles out lead or pewter lids and solder that touches the syrup. He treats contamination as a problem with the container, not with the fruit itself.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 81,
+        "label": "Preserves and food-contact materials"
+      },
+      {
+        "book": "king-1858",
+        "page": 78,
+        "label": "Lead in contact with water"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King warns that fruit acids can draw lead out of glazed earthenware. He also singles out lead or pewter lids and solder that touches the syrup. He treats contamination as a problem with the container, not with the fruit itself.",
+      "aliases": [
+        "lead glaze",
+        "pewter lids",
+        "solder",
+        "pickles",
+        "sweetmeats"
+      ]
+    }
+  },
+  {
+    "id": "thirst-king",
+    "category": "anatomy",
+    "title": "Thirst and fluid loss in King",
+    "summary": "King distinguishes thirst from hunger and connects more urgent thirst to fluid loss through diarrhea and perspiration. He also discusses exercise and salty food. The next page records his disagreement with writers who disapproved of iced water.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 82,
+        "label": "Thirst, hunger, heat and exercise"
+      },
+      {
+        "book": "king-1858",
+        "page": 83,
+        "label": "On iced water and drinking habits"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes thirst from hunger and connects more urgent thirst to fluid loss through diarrhea and perspiration. He also discusses exercise and salty food. The next page records his disagreement with writers who disapproved of iced water.",
+      "aliases": [
+        "thirst",
+        "perspiration",
+        "fluid loss",
+        "iced water"
+      ]
+    }
+  },
+  {
+    "id": "water-hardness-king",
+    "category": "nutrition",
+    "title": "Hard and soft water, and the soap test",
+    "summary": "King distinguishes limestone water from soft or freestone water by its reaction with soap. He believed dissolved minerals made hard water less suitable for drinking and associated it with several chronic complaints, a separate theory from his observations about soap.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 83,
+        "label": "Dissolved minerals and his theory"
+      },
+      {
+        "book": "king-1858",
+        "page": 84,
+        "label": "Soap and the differences among water sources"
+      },
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "Softening for washing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes limestone water from soft or freestone water by its reaction with soap. He believed dissolved minerals made hard water less suitable for drinking and associated it with several chronic complaints, a separate theory from his observations about soap.",
+      "aliases": [
+        "limestone water",
+        "freestone water",
+        "soap lather",
+        "hardness"
+      ]
+    }
+  },
+  {
+    "id": "water-supply-king",
+    "category": "nutrition",
+    "title": "Rain, springs, wells, and nineteenth-century city water",
+    "summary": "King compares roof-collected rain and snow, spring and well water, and urban river supplies. He names the Croton, Schuylkill, Ohio and Mississippi and discusses filtration. He also suspected material carried in river water could cause bowel disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 84,
+        "label": "Water sources and river supplies"
+      },
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "Filtration and storage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares roof-collected rain and snow, spring and well water, and urban river supplies. He names the Croton, Schuylkill, Ohio and Mississippi and discusses filtration. He also suspected material carried in river water could cause bowel disease.",
+      "aliases": [
+        "Croton water",
+        "Schuylkill",
+        "Ohio River",
+        "Mississippi River",
+        "water supply"
+      ]
+    }
+  },
+  {
+    "id": "marsh-ferment-king",
+    "category": "conditions",
+    "title": "Marsh water and the ferment theory of ague",
+    "summary": "King quotes G. Moore on marsh districts, putrid water and intermittent headache. Moore compares the suspected cause to fermentation; King connects this to Dr. Mitchell’s theory that microscopic growth might explain intermittent and epidemic disease. The book offers it as a hypothesis, not a demonstrated cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 84,
+        "label": "Moore on marshes and intermittent disease"
+      },
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "King weighs the fermentation analogy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King quotes G. Moore on marsh districts, putrid water and intermittent headache. Moore compares the suspected cause to fermentation; King connects this to Dr. Mitchell’s theory that microscopic growth might explain intermittent and epidemic disease. The book offers it as a hypothesis, not a demonstrated cause.",
+      "aliases": [
+        "G. Moore",
+        "Dr. Mitchell",
+        "cryptogamic theory",
+        "malaria",
+        "intermittent fever",
+        "brow ague"
+      ]
+    }
+  },
+  {
+    "id": "toast-water-king",
+    "category": "preparations",
+    "title": "Toast-water in the sickroom",
+    "summary": "King records toast-water as a lightly nourishing drink used in fever-era sickrooms and for people who found plain water disagreeable. He names Sir A. Carlisle’s biscuit variation and notes how quickly the flavor was thought to deteriorate.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "Opening description of toast-water"
+      },
+      {
+        "book": "king-1858",
+        "page": 86,
+        "label": "Sickroom use and Carlisle’s variation"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records toast-water as a lightly nourishing drink used in fever-era sickrooms and for people who found plain water disagreeable. He names Sir A. Carlisle’s biscuit variation and notes how quickly the flavor was thought to deteriorate.",
+      "aliases": [
+        "toast water",
+        "Sir A. Carlisle",
+        "diluent",
+        "sickroom drink"
+      ]
+    }
+  },
+  {
+    "id": "whey-king",
+    "category": "nutrition",
+    "title": "Whey, the liquid left after curdling",
+    "summary": "King distinguishes whey from solid curd and notes its thin greenish-yellow appearance and milk-like taste. He contrasts it with stimulating or alcoholic drinks used by laborers in hot weather.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 86,
+        "label": "Whey and its use as a beverage"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes whey from solid curd and notes its thin greenish-yellow appearance and milk-like taste. He contrasts it with stimulating or alcoholic drinks used by laborers in hot weather.",
+      "aliases": [
+        "milk whey",
+        "rennet",
+        "curd",
+        "laborers"
+      ]
+    }
+  },
+  {
+    "id": "soda-fountains-king",
+    "category": "nutrition",
+    "title": "Soda fountains and bottled mineral water",
+    "summary": "King calls the fountain drink soda water and the sweetened bottled version mineral water. Both are carbonated in his account, unlike naturally occurring mineral springs. He worries about lead fittings and connects the gas to a feeling of stomach distension.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 85,
+        "label": "Naturally occurring mineral waters"
+      },
+      {
+        "book": "king-1858",
+        "page": 86,
+        "label": "Artificial mineral water and lead fittings"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King calls the fountain drink soda water and the sweetened bottled version mineral water. Both are carbonated in his account, unlike naturally occurring mineral springs. He worries about lead fittings and connects the gas to a feeling of stomach distension.",
+      "aliases": [
+        "soda fountains",
+        "carbonic acid gas",
+        "bottled mineral water",
+        "lead pipes"
+      ]
+    }
+  },
+  {
+    "id": "tea-theine-king",
+    "category": "botanicals",
+    "title": "Tea, theine, and the difference between green and black",
+    "summary": "King recognizes theine and coffee caffeine as the same substance. He compares the taste and constituents of green and black tea, mentions their period sickroom uses, and associates repeated strong tea with sleeplessness, tremors, palpitations, and digestive discomfort.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 86,
+        "label": "Leaves, constituents and theine"
+      },
+      {
+        "book": "king-1858",
+        "page": 87,
+        "label": "Symptoms and historical uses"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King recognizes theine and coffee caffeine as the same substance. He compares the taste and constituents of green and black tea, mentions their period sickroom uses, and associates repeated strong tea with sleeplessness, tremors, palpitations, and digestive discomfort.",
+      "aliases": [
+        "theine",
+        "green tea",
+        "black tea",
+        "caffeine",
+        "palpitations"
+      ]
+    }
+  },
+  {
+    "id": "tea-adulteration-king",
+    "category": "nutrition",
+    "title": "Tea adulteration: reused leaves and copper coloring",
+    "summary": "Two engravings compare the shape and toothed edges of genuine and substitute leaves. King names reused tea, elder and ash leaves, logwood coloring and copper pigments. He associates copper-colored imitations with nausea, vomiting, stomach pain, faintness and cold sweat.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 87,
+        "label": "Spent tea and substitute leaves"
+      },
+      {
+        "book": "king-1858",
+        "page": 88,
+        "label": "Figures 6 and 7 and the account of suspect coloring"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Two engravings compare the shape and toothed edges of genuine and substitute leaves. King names reused tea, elder and ash leaves, logwood coloring and copper pigments. He associates copper-colored imitations with nausea, vomiting, stomach pain, faintness and cold sweat.",
+      "aliases": [
+        "verdigris",
+        "logwood",
+        "elder leaves",
+        "ash leaves",
+        "spurious tea",
+        "A. H. Hassall"
+      ]
+    }
+  },
+  {
+    "id": "coffee-roasting-king",
+    "category": "nutrition",
+    "title": "Coffee roasting and nineteenth-century coffee fraud",
+    "summary": "King compares raw with roasted coffee: the beans expanded, lost weight, and acquired their aroma. His list of additions to ground coffee includes peas, beans, rye, sawdust and spent grounds.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 88,
+        "label": "Coffee varieties and raw beans"
+      },
+      {
+        "book": "king-1858",
+        "page": 89,
+        "label": "Changes during roasting"
+      },
+      {
+        "book": "king-1858",
+        "page": 90,
+        "label": "Additions to commercial ground coffee"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares raw with roasted coffee: the beans expanded, lost weight, and acquired their aroma. His list of additions to ground coffee includes peas, beans, rye, sawdust and spent grounds.",
+      "aliases": [
+        "torrefaction",
+        "Mocha",
+        "Java",
+        "Havana",
+        "sawdust",
+        "coffee grounds"
+      ]
+    }
+  },
+  {
+    "id": "coffee-symptoms-king",
+    "category": "conditions",
+    "title": "Coffee, wakefulness, and loose bowels in King",
+    "summary": "King describes wakefulness, tremors and digestive upset with strong coffee. He says it loosened the bowels in some of his patients despite its reputation for causing constipation; he describes their improvement after stopping it as a clinical observation, not a controlled test.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 89,
+        "label": "Symptoms and observations during the cholera years"
+      },
+      {
+        "book": "king-1858",
+        "page": 90,
+        "label": "Stimulation and the argument over giving up coffee"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes wakefulness, tremors and digestive upset with strong coffee. He says it loosened the bowels in some of his patients despite its reputation for causing constipation; he describes their improvement after stopping it as a clinical observation, not a controlled test.",
+      "aliases": [
+        "coffee",
+        "caffeine",
+        "tremors",
+        "dyspepsia",
+        "diarrhea",
+        "wakefulness"
+      ]
+    }
+  },
+  {
+    "id": "cacao-chocolate-king",
+    "category": "botanicals",
+    "title": "Cacao, cocoa, and chocolate in King",
+    "summary": "King distinguishes chocolate made from husked cacao seeds from a cocoa preparation retaining the husks. He links the oily character of chocolate to sensations of stomach heaviness and names flour, suet, lead pigment and mercury pigment among suspected adulterants.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 90,
+        "label": "Preparation of chocolate from cacao"
+      },
+      {
+        "book": "king-1858",
+        "page": 91,
+        "label": "Cocoa, digestibility and adulterants"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes chocolate made from husked cacao seeds from a cocoa preparation retaining the husks. He links the oily character of chocolate to sensations of stomach heaviness and names flour, suet, lead pigment and mercury pigment among suspected adulterants.",
+      "aliases": [
+        "Theobroma cacao",
+        "cocoa husks",
+        "chocolate",
+        "food adulteration"
+      ]
+    }
+  },
+  {
+    "id": "cider-king",
+    "category": "nutrition",
+    "title": "Cider: fermentation, digestion, and adulteration",
+    "summary": "King connects incompletely fermented cider with gas, colic and sometimes diarrhea. His accounts of fever and bowel disease describe different historical uses, not one remedy for both. He warns that commercial imitations might contain added spirits or sugar of lead.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 91,
+        "label": "Fermentation and historical uses"
+      },
+      {
+        "book": "king-1858",
+        "page": 92,
+        "label": "Commercial substitutes and adulteration"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King connects incompletely fermented cider with gas, colic and sometimes diarrhea. His accounts of fever and bowel disease describe different historical uses, not one remedy for both. He warns that commercial imitations might contain added spirits or sugar of lead.",
+      "aliases": [
+        "apple cider",
+        "malic acid",
+        "sugar of lead",
+        "new cider",
+        "colic"
+      ]
+    }
+  },
+  {
+    "id": "malt-liquors-adulteration-king",
+    "category": "nutrition",
+    "title": "Beer, porter, ale, and their substitutes",
+    "summary": "King distinguishes summer spruce and ginger beers from malt liquors. He contrasts hops with substitute bitters such as gentian, quassia and horehound, and lists dangerous additions reported in nineteenth-century beer. He separates effects he attributes to heavy drinking from those he attributes to adulteration.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 92,
+        "label": "Summer fermented drinks"
+      },
+      {
+        "book": "king-1858",
+        "page": 93,
+        "label": "Malt liquors and substitute bitters"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes summer spruce and ginger beers from malt liquors. He contrasts hops with substitute bitters such as gentian, quassia and horehound, and lists dangerous additions reported in nineteenth-century beer. He separates effects he attributes to heavy drinking from those he attributes to adulteration.",
+      "aliases": [
+        "malt liquor",
+        "spruce beer",
+        "ginger beer",
+        "porter",
+        "gentian",
+        "quassia",
+        "hops"
+      ]
+    }
+  },
+  {
+    "id": "wine-varieties-king",
+    "category": "nutrition",
+    "title": "Verjuice, must, and nineteenth-century wines",
+    "summary": "King calls the juice of unripe grapes verjuice and the unfermented juice of ripe grapes must. He reproduces Brande’s comparative table, discusses port, sherry, Madeira, Champagne and claret, and notes that carbonation accounts for Champagne’s sparkle. The table reports period measurements, not current product strengths.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 94,
+        "label": "Verjuice, must and the table"
+      },
+      {
+        "book": "king-1858",
+        "page": 95,
+        "label": "Wine varieties and their reported uses"
+      },
+      {
+        "book": "king-1858",
+        "page": 96,
+        "label": "Claret and wine constituents"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King calls the juice of unripe grapes verjuice and the unfermented juice of ripe grapes must. He reproduces Brande’s comparative table, discusses port, sherry, Madeira, Champagne and claret, and notes that carbonation accounts for Champagne’s sparkle. The table reports period measurements, not current product strengths.",
+      "aliases": [
+        "verjuice",
+        "must",
+        "Brande",
+        "port",
+        "sherry",
+        "Madeira",
+        "Champagne",
+        "claret"
+      ]
+    }
+  },
+  {
+    "id": "catawba-longworth-king",
+    "category": "nutrition",
+    "title": "Catawba grapes and Nicholas Longworth’s Cincinnati wine",
+    "summary": "King associates the Catawba grape with Major Adlum and describes N. Longworth’s Cincinnati production of still and sparkling Catawba. He regards American wines as an alternative to imported imitations and argues, in a position distinct from his later lecture, that native wine might displace heavier drinking.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 96,
+        "label": "Adlum, Longworth and American winemaking"
+      },
+      {
+        "book": "king-1858",
+        "page": 105,
+        "label": "Compare King’s later argument about drinking habits"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King associates the Catawba grape with Major Adlum and describes N. Longworth’s Cincinnati production of still and sparkling Catawba. He regards American wines as an alternative to imported imitations and argues, in a position distinct from his later lecture, that native wine might displace heavier drinking.",
+      "aliases": [
+        "Major Adlum",
+        "Nicholas Longworth",
+        "Cincinnati wine",
+        "sparkling Catawba"
+      ]
+    }
+  },
+  {
+    "id": "wine-lead-king",
+    "category": "nutrition",
+    "title": "Sugar of lead and counterfeit wine",
+    "summary": "King condemns adding lead to improve clarity or keep wine from souring. He also describes additives used to change color, acidity, or strength, and worries that a counterfeit could undermine the intended use of wine as a nineteenth-century medicinal preparation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 97,
+        "label": "Lead as a wine adulterant"
+      },
+      {
+        "book": "king-1858",
+        "page": 98,
+        "label": "Alum, color and other alterations"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King condemns adding lead to improve clarity or keep wine from souring. He also describes additives used to change color, acidity, or strength, and worries that a counterfeit could undermine the intended use of wine as a nineteenth-century medicinal preparation.",
+      "aliases": [
+        "wine adulteration",
+        "lead in wine",
+        "counterfeit wine",
+        "alum",
+        "logwood"
+      ]
+    }
+  },
+  {
+    "id": "alcohol-proof-king",
+    "category": "preparations",
+    "title": "Absolute alcohol, rectified spirit, and proof spirit",
+    "summary": "King distinguishes water-free alcohol, the rectified spirit of commerce, and a diluted standard known as proof spirit. He explains alcohol’s role as a solvent in pharmacy and raises concerns about alcohol sold as patent bitters, cordials and elixirs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 98,
+        "label": "Terminology and pharmacy uses"
+      },
+      {
+        "book": "king-1858",
+        "page": 99,
+        "label": "Gin, whiskey, cordials and commercial substitutes"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes water-free alcohol, the rectified spirit of commerce, and a diluted standard known as proof spirit. He explains alcohol’s role as a solvent in pharmacy and raises concerns about alcohol sold as patent bitters, cordials and elixirs.",
+      "aliases": [
+        "rectified spirit",
+        "proof spirit",
+        "absolute alcohol",
+        "tinctures",
+        "patent bitters"
+      ]
+    }
+  },
+  {
+    "id": "alcohol-habit-king",
+    "category": "conditions",
+    "title": "How King explained habitual drinking",
+    "summary": "King gives several explanations for how repeated drinking took hold: using liquor for relief after hurried meals, reaching for stimulants when feeling unwell, craving at a customary hour, and pressure from friends. He records faintness, low spirits and confusion while waiting for a customary drink. These observations are embedded in a temperance lecture.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 100,
+        "label": "After meals and habit formation"
+      },
+      {
+        "book": "king-1858",
+        "page": 101,
+        "label": "Craving and period digestive explanations"
+      },
+      {
+        "book": "king-1858",
+        "page": 102,
+        "label": "Drinking under social pressure"
+      },
+      {
+        "book": "king-1858",
+        "page": 106,
+        "label": "A customary hour and craving"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King gives several explanations for how repeated drinking took hold: using liquor for relief after hurried meals, reaching for stimulants when feeling unwell, craving at a customary hour, and pressure from friends. He records faintness, low spirits and confusion while waiting for a customary drink. These observations are embedded in a temperance lecture.",
+      "aliases": [
+        "craving",
+        "habitual drinking",
+        "temperance",
+        "dyspepsia",
+        "peer pressure"
+      ]
+    }
+  },
+  {
+    "id": "temperance-education-king",
+    "category": "nutrition",
+    "title": "King’s temperance lecture: family, example, and education",
+    "summary": "King turns from social pressure and example-setting to the household effects of habitual drinking. He argues for education and support over prohibition, stating that banning one stimulant would lead some people to seek another.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 105,
+        "label": "Example-setting and social standing"
+      },
+      {
+        "book": "king-1858",
+        "page": 107,
+        "label": "Domestic violence and deprivation"
+      },
+      {
+        "book": "king-1858",
+        "page": 108,
+        "label": "Education and public policy"
+      },
+      {
+        "book": "king-1858",
+        "page": 109,
+        "label": "The argument for childhood education"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King turns from social pressure and example-setting to the household effects of habitual drinking. He argues for education and support over prohibition, stating that banning one stimulant would lead some people to seek another.",
+      "aliases": [
+        "temperance movement",
+        "moral education",
+        "prohibition",
+        "family effects",
+        "alcohol lecture"
+      ]
+    }
+  },
+  {
+    "id": "intoxication-palsy-king",
+    "category": "conditions",
+    "title": "When severe intoxication looked like apoplexy",
+    "summary": "King compares staggering, impaired speech and double vision with the signs he associated with apoplexy and palsy. He describes severe cases with profound unconsciousness, noisy breathing and occasional convulsions. His explanation and response on this page reflect 1858 medicine.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 109,
+        "label": "Symptoms and King’s comparison with apoplexy"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares staggering, impaired speech and double vision with the signs he associated with apoplexy and palsy. He describes severe cases with profound unconsciousness, noisy breathing and occasional convulsions. His explanation and response on this page reflect 1858 medicine.",
+      "aliases": [
+        "apoplexy",
+        "palsy",
+        "intoxication",
+        "coma",
+        "stertorous breathing"
       ]
     }
   }

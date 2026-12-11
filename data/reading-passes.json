@@ -542,6 +542,204 @@
     ]
   },
   {
+    "id": "king-1858-water-tea",
+    "book": "king-1858",
+    "title": "King on drinking water, tea, coffee, and brewery drinks",
+    "first": 81,
+    "last": 93,
+    "method": "Digital pages 81–93 (printed pages 75–87). Reviewed in sequence from the transcription. The opening leaf closes the previous chapter on seasonings.",
+    "pages": [
+      {
+        "page": 81,
+        "text": "Completes the cinnamon discussion, then describes allspice, catsups, pickles and preserves. King attributes possible lead contamination to fruit acids acting on glaze or contact with lids or solder."
+      },
+      {
+        "page": 82,
+        "text": "Opens Chapter VI. Distinguishes thirst from hunger and links thirst to fluid loss, including perspiration and diarrhea. Compares ordinary water with the flavored and grain-based drinks used in sickrooms."
+      },
+      {
+        "page": 83,
+        "text": "Discusses the quantity and temperature of drinking water. King disagrees with writers who uniformly condemn iced water. Ends with early theories about hard water and disease."
+      },
+      {
+        "page": 84,
+        "text": "Contrasts hard and soft water by soap behavior. Describes roof runoff, springs, wells, named river supplies and stagnant water. Distinguishes lead contact from the organic matter he associates with bowel illness."
+      },
+      {
+        "page": 85,
+        "text": "Finishes Moore’s marsh-water passage. King weighs a ferment analogy for intermittent disease, then compares period filtration and water storage. Opens discussion of mineral water and toast-water."
+      },
+      {
+        "page": 86,
+        "text": "Continues toast-water and distinguishes whey from curd. Compares bottled and fountain carbonated water, including potential lead contamination. Introduces green and black tea and identifies theine with caffeine."
+      },
+      {
+        "page": 87,
+        "text": "Describes strong tea’s reported effects on sleep, tremor, heart sensations and digestion. Records historical sickroom preferences and opens the account of substituted or reused tea leaves."
+      },
+      {
+        "page": 88,
+        "text": "Figures 6 and 7 compare genuine and substitute tea leaves. King lists coloring agents and symptoms he ascribes to copper-treated tea, mentions Hassall’s microscopy book, then opens the coffee account."
+      },
+      {
+        "page": 89,
+        "text": "Explains changes in coffee beans during roasting. Records wakefulness, headache, tremors, digestive symptoms and personally observed variation in bowel response, alongside period sickroom uses."
+      },
+      {
+        "page": 90,
+        "text": "Continues King’s argument over coffee and overstimulation. Lists adulterants in ground coffee and begins describing how chocolate and cocoa preparations differ."
+      },
+      {
+        "page": 91,
+        "text": "Finishes chocolate’s digestion and adulteration discussion, then compares cocoa and chocolate. Introduces cider, linking its incomplete fermentation with gas and colic and describing differing historical sickroom uses."
+      },
+      {
+        "page": 92,
+        "text": "Lists suspected cider adulterants. Describes spruce and ginger beers as fermented summer drinks and introduces the malt-liquor category."
+      },
+      {
+        "page": 93,
+        "text": "Discusses beer, ale and porter, including supposed sickroom uses, substitute bitters and poisonous adulterants. Separates the troubles King associates with habitual drinking from those he ascribes to adulteration."
+      }
+    ],
+    "threads": [
+      {
+        "page": 81,
+        "label": "When the jar was the problem",
+        "text": "King draws the causal chain from contact with lead glaze or solder to contamination of acidic fruit and syrup.",
+        "topic": "lead-preserves-king"
+      },
+      {
+        "page": 84,
+        "label": "Follow the water into the city",
+        "text": "King compares roof runoff and wells with the named river supplies of New York and Philadelphia.",
+        "topic": "water-supply-king"
+      },
+      {
+        "page": 85,
+        "label": "A theory King had not demonstrated",
+        "text": "King and Moore compare intermittent fever to fermentation rather than establishing its cause.",
+        "topic": "marsh-ferment-king"
+      },
+      {
+        "page": 88,
+        "label": "Spot the counterfeit in two engravings",
+        "text": "King sets genuine and substitute tea leaves side by side, then describes symptoms attributed to copper-colored tea.",
+        "topic": "tea-adulteration-king"
+      },
+      {
+        "page": 89,
+        "label": "The bowel effect King did not expect",
+        "text": "He reports that coffee loosened stools in some of his patients despite its reputation for the opposite effect.",
+        "topic": "coffee-symptoms-king"
+      },
+      {
+        "page": 91,
+        "label": "What was in a cup of chocolate?",
+        "text": "King separates cacao preparations and distinguishes oily texture from additives and pigment.",
+        "topic": "cacao-chocolate-king"
+      }
+    ]
+  },
+  {
+    "id": "king-1858-wine-temperance",
+    "book": "king-1858",
+    "title": "King on wine, spirits, and the roots of habitual drinking",
+    "first": 94,
+    "last": 109,
+    "method": "Digital pages 94–109 (printed pages 88–101). The printed narrative continues from page 96 to 97; digital positions 103 and 104 have no transcription and are not counted as reviewed text here.",
+    "pages": [
+      {
+        "page": 94,
+        "text": "Opens Chapter VII on wine, ardent spirits and intemperance. Distinguishes verjuice from must and recounts a dispute about alcohol in wine. Reprints Brande’s comparative strengths table."
+      },
+      {
+        "page": 95,
+        "text": "Compares port, sherry, Madeira and Champagne by their color, flavor, origin, historical uses and alleged adulteration. Attributes Champagne’s effervescence to carbonic acid gas."
+      },
+      {
+        "page": 96,
+        "text": "Continues with imitation Champagne, claret, and Longworth’s Cincinnati Catawba wines. Separates the acidity of wine itself from King’s digestive explanation of post-wine discomfort."
+      },
+      {
+        "page": 97,
+        "text": "Discusses raisin wine, historical ailments for which King used wine, and symptoms he associated with habitual consumption. Condemns adding lead to clarify wine or prevent souring."
+      },
+      {
+        "page": 98,
+        "text": "Continues wine adulteration, then distinguishes absolute alcohol, rectified spirit and proof spirit. Explains pharmacy uses as a solvent and warns about patent bitters, cordials and elixirs."
+      },
+      {
+        "page": 99,
+        "text": "Compares gin and whiskey, then describes flavored spirits and commercial substitutions. Lists symptoms and ailments King associated with habitual drinking and abstinence arguments for people in health."
+      },
+      {
+        "page": 100,
+        "text": "Questions the belief that liquor helps in heat, cold, epidemics or digestion. The lecture begins with a description of people using alcohol to counter discomfort or drowsiness after hurried meals."
+      },
+      {
+        "page": 101,
+        "text": "Continues the after-meal habit and records proposed digestive explanations for craving. Begins a temperance story about a young man supported and admired by his family."
+      },
+      {
+        "page": 102,
+        "text": "The lecture’s narrative shifts to an initial drink under peer pressure, a recurring social routine, and eventual exclusion and hardship."
+      },
+      {
+        "page": 105,
+        "text": "Concludes the story begun on printed page 96, then discusses the difficulty of abandoning a long habit. King argues that family, children and apprentices copy the drinking patterns of people they look up to."
+      },
+      {
+        "page": 106,
+        "text": "Describes faintness, low spirits and confusion around a customary drink, followed by a broader temperance appeal about repetitive use and its consequences."
+      },
+      {
+        "page": 107,
+        "text": "The lecture depicts shame reinforcing further drinking and describes domestic violence, hunger, children’s isolation and household deprivation."
+      },
+      {
+        "page": 108,
+        "text": "Finishes the lecture. King discusses the limits of legislation, the possibility of substitution between stimulants and the role of support and education."
+      },
+      {
+        "page": 109,
+        "text": "Finishes the education argument and describes severe intoxication that King thought could resemble apoplexy or palsy. The foot of the page starts Chapter VIII on clothing."
+      }
+    ],
+    "threads": [
+      {
+        "page": 94,
+        "label": "A vocabulary of wine before the bottle",
+        "text": "Verjuice and must describe two stages of the grape rather than two finished wines.",
+        "topic": "wine-varieties-king"
+      },
+      {
+        "page": 96,
+        "label": "The Cincinnati wine King put against imports",
+        "text": "He singles out Longworth’s Catawba and discusses the substitution of local wines for suspect imports.",
+        "topic": "catawba-longworth-king"
+      },
+      {
+        "page": 98,
+        "label": "The same solvent, several names",
+        "text": "King distinguishes absolute alcohol, rectified spirit and proof spirit before discussing how pharmacists used alcohol.",
+        "topic": "alcohol-proof-king"
+      },
+      {
+        "page": 106,
+        "label": "How habits took hold",
+        "text": "The lecture links routine, social pressure and a predictable hour of craving; it is not a single-cause model.",
+        "topic": "alcohol-habit-king"
+      },
+      {
+        "page": 109,
+        "label": "What looked like apoplexy to King",
+        "text": "King describes the signs that could make severe intoxication resemble what he called apoplexy or palsy.",
+        "topic": "intoxication-palsy-king"
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",
