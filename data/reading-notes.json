@@ -6819,8 +6819,8 @@
   {
     "id": "trall-encyclopedia-pair",
     "category": "physicians",
-    "title": "How Trall’s encyclopedia divides its two volumes",
-    "summary": "Volume I opens with figures and anatomy and continues into diet and cookery. Volume II turns to Part V, on water-cure theory and practice, and ends with the index. The title leaves matter because a bound set can join separately printed volumes.",
+    "title": "Where Trall’s Two-Volume Encyclopedia Changes Direction",
+    "summary": "Both title leaves advertise the same eight-part work, so the subtitle alone won’t tell you which volume you have open. The first volume’s contents begin with bones, ligaments and muscles and later list cookery and institutional diets. Volume II begins the text of Part V with numbered propositions about water in the healthy body before it turns to the system of water treatment. If you want a skeleton plate, start in Volume I; if you want Trall’s argument for water-cure, start at the first chapter of Volume II.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
@@ -6830,7 +6830,12 @@
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 20,
-        "label": "Contents of the encyclopedia"
+        "label": "Anatomy contents"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
+        "page": 22,
+        "label": "Cookery and dietaries"
       },
       {
         "book": "trall-encyclopedia-1854-v2",
@@ -6840,7 +6845,7 @@
       {
         "book": "trall-encyclopedia-1854-v2",
         "page": 10,
-        "label": "Part V opening"
+        "label": "Opening of Part V"
       }
     ],
     "reference": {
@@ -8215,18 +8220,23 @@
   {
     "id": "trall-starch-microscope",
     "category": "nutrition",
-    "title": "Trall’s magnified drawings of starch granules",
-    "summary": "The cookbook compares granules from such sources as sago, tapioca, arrowroot, grains and potatoes under magnification. Trall uses the drawing to support his own distinction between isolated starch and whole foods, putting scientific illustration next to kitchen history.",
+    "title": "How Trall’s Microscope Drawings Distinguish Starches",
+    "summary": "The cookbook begins this set of drawings with canna starch from a rhizome and follows it with potato starch, arrowroot, sago, tapioca and wheat. Look at the potato plate: Trall labels typical grains, ones with two centers (hila), and ones broken by pressure and water. A wheat grain drawn edge-on shows that a single granule can look different depending on its orientation. The drawings let you compare starches by structure rather than by the similar appearance of their powders.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 42,
-        "label": "Starch discussion and magnified figures"
+        "label": "Figure 13: canna starch"
       },
       {
         "book": "trall-1854",
-        "page": 45,
-        "label": "Trall’s distinction between starch and whole foods"
+        "page": 43,
+        "label": "Figures 14–17: potato, arrowroot, sago, and tapioca"
+      },
+      {
+        "book": "trall-1854",
+        "page": 44,
+        "label": "Figure 21: wheat starch seen edge-on"
       }
     ],
     "reference": {
@@ -8254,18 +8264,18 @@
   {
     "id": "trall-ice-house",
     "category": "nutrition",
-    "title": "The ice-house in cross section",
-    "summary": "Trall’s drawing reveals the ice well, entrance and drain together. His discussion points to two design problems: keeping warm outside air from reaching stored ice and giving meltwater somewhere to go.",
+    "title": "How a Nineteenth-Century Icehouse Kept Meltwater Away",
+    "summary": "Trall’s Figure 81 cuts through an icehouse so you can see the ice well and the drainage below it. The well tapers downward so the stored ice can settle together as it melts. A grate holds it off the bottom so water can drain away; where drainage is impossible, he describes a deeper sump emptied with a pump. He also describes having more than one door in the entrance passage to keep gusts of warm outside air from reaching the ice.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 120,
-        "label": "Ice-house section drawing"
+        "label": "Figure 81: cutaway of the icehouse"
       },
       {
         "book": "trall-1854",
         "page": 121,
-        "label": "What the labeled parts were meant to do"
+        "label": "Well shape, drain, grate, and entrance doors"
       }
     ],
     "reference": {
@@ -8292,18 +8302,18 @@
   {
     "id": "trall-drying-equipment",
     "category": "nutrition",
-    "title": "From a small dryer to the Phalanx’s stacked trays",
-    "summary": "Trall illustrates a small drying apparatus and recounts the North American Phalanx’s taller racks of sliding trays. The contrast shows the two scales at which a nineteenth-century cookbook considered keeping seasonal food.",
+    "title": "From a Household Vegetable Dryer to Thirty Feet of Trays",
+    "summary": "Trall distinguishes slicing vegetables thin for drying from drying them enough to grind into flour. His illustration shows small-scale equipment. At the North American Phalanx, he describes a system under construction: a double column of mesh-bottom trays about thirty feet high, each on sliding racks, with heat from a basement steam boiler. The tray is the common idea; the rack and boiler allowed the same process to be repeated at a much larger scale.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 114,
-        "label": "Small drying apparatus"
+        "label": "Figure 80 and discussion of drying vegetables"
       },
       {
         "book": "trall-1854",
         "page": 116,
-        "label": "Reports of larger tray equipment"
+        "label": "North American Phalanx’s steam-heated racks"
       }
     ],
     "reference": {
@@ -8329,23 +8339,23 @@
   {
     "id": "trall-hominy-samp",
     "category": "nutrition",
-    "title": "Hominy, samp and hasty pudding in Trall’s vocabulary",
-    "summary": "Trall describes white-corn hominy by particle size and uses samp for the coarsest form. His nearby description of fine cornmeal mush calls it hasty pudding. The historical terms help explain the book’s headings but do not settle how modern mills or cooks use the words.",
+    "title": "Hominy, Samp and Hasty Pudding: Three Forms of Corn",
+    "summary": "In Trall’s market, hominy meant white corn broken into fairly even particles; he gives roughly an hour of cooking for ordinary hominy. Samp meant much coarser broken kernels and could take five or six hours. Hasty pudding, by contrast, used white or yellow corn ground to meal and cooked into mush in as little as fifteen minutes. If the words look interchangeable in a historical index, the difference in particle size explains why his recipes treated them differently.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 178,
-        "label": "Hominy, samp, and hasty pudding headings"
+        "label": "Recipes 63, 64 and 66: three preparations of corn"
       },
       {
         "book": "trall-1854",
         "page": 180,
-        "label": "Hominy and other porridges"
+        "label": "Recipe 77: a separate use of hominy in porridge"
       }
     ],
     "reference": {
       "kind": "Food history",
-      "meaning": "Trall distinguished these corn dishes by the coarseness of the ground grain.",
+      "meaning": "The same grain appears as broken kernels or ground meal; each form produced a different texture.",
       "aliases": [
         "corn grits",
         "white corn",
@@ -8362,13 +8372,13 @@
   {
     "id": "trall-maple-cane",
     "category": "nutrition",
-    "title": "Why a maple-sugar discussion shows a drawing of cane",
-    "summary": "Trall discusses American maple sugar alongside sugar cane, but the figure depicts cane. The surrounding material turns to refining and confectionery, giving the botanical image a place in the cookbook’s introduction to sweeteners.",
+    "title": "Cane Sugar, Maple Sap and Whole Fruit in Trall’s Food Theory",
+    "summary": "The illustration is sugar cane, the plant Trall identifies as the source of ordinary commercial sugar. The text next to it introduces a second source, maple sap collected in spring. Trall distinguishes both manufactured sugars from sweetness already present in fruit and edible roots; he preferred obtaining sweetness from those foods instead of concentrating it into crystals. The plate illustrates where sugar came from, while the prose tells you why the author wanted people to use less of it.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 40,
-        "label": "Sugar cane image and maple-sap discussion"
+        "label": "Figure 11 and the comparison of cane, maple, and fruit sugars"
       }
     ],
     "reference": {
@@ -8723,23 +8733,23 @@
   {
     "id": "quadriceps",
     "category": "anatomy",
-    "title": "Quadriceps and patella on Trall’s front-of-knee drawing",
-    "summary": "Trall calls the muscle the quadriceps extensor and describes the patella sitting within the tendon at the front of the knee. Figure 36 has separate numbers for the tendon and the kneecap so the two can be found directly on the plate.",
+    "title": "How the Quadriceps Straighten the Knee",
+    "summary": "Look at Figure 36 from top to bottom: label 1 is the quadriceps tendon, label 2 the patella or kneecap, and label 3 the anterior ligament that continues below it to the tibia. Trall calls this lower band the ligamentum patellae; it is also called the patellar tendon. The drawing shows a continuous line of pull: a muscle group in the thigh can straighten the knee by pulling through the patella on the shin bone.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
-        "page": 91,
-        "label": "Trall describes the patella and its tendon"
+        "page": 105,
+        "label": "Description of the anterior ligament and its tibial attachment"
       },
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 106,
-        "label": "Figure 36 labels the tendon and patella"
+        "label": "Figure 36, labels 1–3"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The large group at the front of the thigh that straightens the knee. The kneecap lies within its tendon apparatus.",
+      "meaning": "The quadriceps are the large muscle group at the front of the thigh.",
       "aliases": [
         "quadriceps extensor",
         "patella"
@@ -8754,23 +8764,18 @@
   {
     "id": "xiphoid-process",
     "category": "anatomy",
-    "title": "Xiphoid process",
-    "summary": "The xiphoid process is the lower tip of the sternum, labeled ‘ensiform cartilage’ in Trall’s chest figure. Robertson uses its junction with the breastbone as a surface landmark when placing the heart and lungs.",
+    "title": "The Xiphoid Process at the Tip of the Breastbone",
+    "summary": "The easiest way to find the xiphoid process in Trall’s Figure 14 is to follow the midline of the front of the rib cage. The sternum starts with the broad manubrium where the collarbones attach, continues as the body, and ends at label 3, the xiphoid process. Older books call it the ensiform cartilage. The numbered plate makes the distinction clear: it is the terminal part of the sternum, not a rib or one of the cartilages connecting a rib to it.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 86,
-        "label": "Figure 14 labels ensiform cartilage"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 255,
-        "label": "The sternum and xiphoid as a landmark"
+        "label": "Figure 14: three divisions of the sternum"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The small lower tip of the sternum, also called the ensiform cartilage in older books.",
+      "meaning": "The lowest and smallest segment of the sternum; ‘xiphoid’ and ‘ensiform’ both refer to a sword-like shape.",
       "aliases": [
         "xiphoid cartilage",
         "ensiform cartilage",
@@ -8823,13 +8828,13 @@
   {
     "id": "zygomatic-arch",
     "category": "anatomy",
-    "title": "Zygomatic arch",
-    "summary": "The zygomatic arch is the bony bridge behind the cheekbone. Trall labels it in an outside view of the jaw joint, above the upper mandible and distinct from the ligaments shown nearby.",
+    "title": "The Bony Bridge Above the Jaw Joint",
+    "summary": "In Trall’s outside view of the jaw joint, label 1 marks the zygomatic arch. The upright part of the lower jaw, the ramus, is separately labeled 3 below it. The arch runs from the cheekbone back to the temporal bone; the jaw moves beneath it. The neighboring inside view shifts focus to the joint and its ligaments, so the outside view is the one to use when looking for the arch.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 98,
-        "label": "Figure 26 labels the zygomatic arch and lower jaw"
+        "label": "Figures 26–27: the jaw joint from outside and inside"
       }
     ],
     "reference": {
@@ -8957,23 +8962,23 @@
   {
     "id": "yeast-historical",
     "category": "nutrition",
-    "title": "Yeast in the kitchen and dispensatory",
-    "summary": "Trall describes yeast as something a household baker judges by whether the batter rises. King files it under a Latin heading and describes the material separated from fermenting brewer’s wort. Taken together, the passages show how one material was described differently for two audiences.",
+    "title": "What a Baker and a Pharmacist Looked For in Yeast",
+    "summary": "Trall asks the baker to watch the surface of a flour-covered sponge. Cracks appear when the batter beneath it swells, signaling that it is ready for the next stage. King’s dispensatory files yeast under Cerevisiae fermentum and describes collecting it as both foam and sediment from fermenting brewer’s wort. King also recognizes that yeast turns sugar into alcohol and what he calls carbonic acid, the historical term used here for carbon dioxide. The bubbles are the link between the brewer’s vessel and the rising bread sponge.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 160,
-        "label": "Trall on judging yeast in bread making"
+        "label": "Trall: cracks in the flour signal that the sponge has risen"
       },
       {
         "book": "king-1854",
         "page": 335,
-        "label": "King’s Cerevisiae fermentum entry"
+        "label": "King: brewing yeast and fermentation"
       }
     ],
     "reference": {
       "kind": "Food and fermentation",
-      "meaning": "The same word appears in books on making bread, brewing, and pharmacy.",
+      "meaning": "An active ferment that nineteenth-century authors also called barm when collected from brewing.",
       "aliases": [
         "fermentation",
         "cerevisiae fermentum",
@@ -8988,28 +8993,18 @@
   {
     "id": "yaws-historical",
     "category": "conditions",
-    "title": "Yaws in historical manuals",
-    "summary": "The manuals call yaws ‘framboesia’ for the raspberry-like appearance of some lesions. King describes successive crops of pustules and reports spread by contact. Trall records competing names and classifications; the racialized language in these manuals reflects the period, not who can have the disease.",
+    "title": "Why Yaws Was Called Frambesia",
+    "summary": "Trall describes skin lesions that began as tiny spots. Smaller ones could become pustules and crust over; some larger ones grew into rough, raspberry-like masses. The resemblance explains the name frambesia. He notes that some writers grouped yaws with eruptive fevers and others with tumors, depending on which feature they thought most important. Yaws is now understood to be an infection caused by Treponema pallidum subspecies pertenue, usually spread through skin contact with an infectious lesion (World Health Organization).",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v2",
         "page": 210,
-        "label": "Trall compares names and classifications"
-      },
-      {
-        "book": "king-1858",
-        "page": 492,
-        "label": "King uses the name Framboesia"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 670,
-        "label": "Gunn explains the name with a raspberry comparison"
+        "label": "Trall on names, classifications, and successive skin lesions"
       }
     ],
     "reference": {
       "kind": "Historical medical term",
-      "meaning": "Yaws also appears as framboesia, a name associated in these books with the raspberry-like appearance of some lesions.",
+      "meaning": "A bacterial infection historically known as frambesia, frambasia, or rubula.",
       "aliases": [
         "framboesia",
         "frambasia",
@@ -9211,23 +9206,23 @@
   {
     "id": "knee-joint",
     "category": "anatomy",
-    "title": "Knee joint",
-    "summary": "Trall describes the femur, tibia and patella separately from the ligaments and folds of the lining. The two engravings show the knee from different views, making it easier to locate the attachment points described in the text.",
+    "title": "What the Front and Back Views of the Knee Reveal",
+    "summary": "Trall’s front view labels the chain from quadriceps tendon to patella to the ligament below it. The back view instead shows a broad supporting sheet and a contribution from the semimembranosus tendon. Compare the outer supports with the structures he calls ‘semilunar’ inside the joint, the crescent-shaped pads now called menisci. Trall groups several synovial folds among his thirteen ‘ligaments’; that historical count includes structures he himself says are folds of the joint lining.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 105,
-        "label": "Trall’s knee joint section"
+        "label": "Historical classification of knee ligaments and folds"
       },
       {
         "book": "trall-encyclopedia-1854-v1",
         "page": 106,
-        "label": "Front and other views of the knee’s ligaments"
+        "label": "Figures 36–37: front and back views"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The thigh bone and shin bone meet at the knee; the patella sits at the front.",
+      "meaning": "The knee brings together the femur, tibia and patella; the illustrations show how the surrounding tissues hold those bones together.",
       "aliases": [
         "knee",
         "knee pan",
@@ -9358,13 +9353,18 @@
   {
     "id": "osteology",
     "category": "anatomy",
-    "title": "Osteology",
-    "summary": "Trall presents the bones of the pelvis and lower limb as a set, then breaks down the femur into parts and distinguishes the hollow of the hip joint from the head of the thigh bone. The organization is an example of how the older anatomy books moved from a regional map to individual parts.",
+    "title": "How to Read an Osteology Plate: The Femur",
+    "summary": "Trall’s drawing of the right femur starts with a shaft between two very different ends. At the hip end, the rounded head fits into the acetabulum, the socket where three parts of the pelvis meet. A neck connects that head to the shaft. At the knee end, the bone widens into two rounded condyles. The contrast shows why osteology is more than memorizing bone names: the shape of a bone gives clues about where and how it meets neighboring bones.",
     "refs": [
       {
         "book": "trall-encyclopedia-1854-v1",
+        "page": 20,
+        "label": "Contents: osteology as the opening anatomy chapter"
+      },
+      {
+        "book": "trall-encyclopedia-1854-v1",
         "page": 91,
-        "label": "Trall’s osteology section lists bones of the lower limb"
+        "label": "Figure 20 and description of the femur and hip socket"
       }
     ],
     "reference": {
@@ -9384,23 +9384,28 @@
   {
     "id": "ileum",
     "category": "anatomy",
-    "title": "Ileum",
-    "summary": "The ileum is the last section of the small intestine, after the duodenum and jejunum. Trall lists those three separately from the cecum, colon and rectum. The similarly spelled ilium is a pelvic bone, not part of the bowel.",
+    "title": "The Ileum Is the Last Stretch Before the Cecum",
+    "summary": "Trall calls the ileum the last of three parts of the small intestine before the large intestine. His first figure shows the middle segment, the jejunum, with large crosswise folds; the next gives a close-up of the ileum’s lining and labels small and larger lacteal branches. At the far end of the ileum, intestinal contents pass into the cecum. The paired drawings make two differences visible: where each segment sits along the route, and what detail an anatomist wants you to notice in its lining.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 142,
-        "label": "Trall classifies the small and large intestines"
+        "label": "Sequence: duodenum, jejunum, ileum"
       },
       {
-        "book": "gunn-1867",
-        "page": 1048,
-        "label": "Gunn describes the position of the ileum"
+        "book": "trall-1854",
+        "page": 144,
+        "label": "Figures 94–95: jejunal folds and ileal lining"
+      },
+      {
+        "book": "trall-1854",
+        "page": 145,
+        "label": "Labels for lacteal branches in Figure 95"
       }
     ],
     "reference": {
       "kind": "Anatomical structure",
-      "meaning": "The last of the three parts of the small intestine, after the duodenum and jejunum.",
+      "meaning": "The final section of the small intestine, between the jejunum and the cecum.",
       "aliases": [
         "small bowel",
         "jejunum"
@@ -21388,23 +21393,23 @@
   {
     "id": "retention-incontinence-thomson-1802",
     "category": "conditions",
-    "title": "Three different urinary complaints",
-    "summary": "Thomson separates urine that leaked involuntarily, painful inability to pass urine despite a sense of fullness, and little urine without that fullness. He relied on the pattern of pain and apparent bladder filling to distinguish these complaints.",
+    "title": "Urinary leakage, retention and painful dribbling",
+    "summary": "Thomson contrasted a person with pain in the loins and no urge to urinate with one who had a swollen lower abdomen and a repeated urge. He took the first pattern to point toward the kidneys and the second toward the bladder. He also listed several possible explanations for obstruction, including stones, contractions at the bladder neck and pressure from pregnancy. His discussion of bed-wetting is less careful: he blamed some children for a problem he also recognized could be involuntary.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 291,
-        "label": "Thomson 1802, printed p. 287"
+        "label": "Involuntary leakage and bed-wetting"
       },
       {
         "book": "thomson-1802",
         "page": 292,
-        "label": "Thomson 1802, printed p. 288"
+        "label": "Suppression of urine and strangury"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson separates urine that leaked involuntarily, painful inability to pass urine despite a sense of fullness, and little urine without that fullness. He relied on the pattern of pain and apparent bladder filling to distinguish these complaints.",
+      "meaning": "In Thomson’s vocabulary, incontinence meant involuntary leakage; suppression meant that urine stopped passing; strangury meant painful passage in drops.",
       "aliases": [
         "Ischuria",
         "strangury",
@@ -21425,28 +21430,28 @@
   {
     "id": "gravel-and-stone-thomson-1802",
     "category": "conditions",
-    "title": "Urinary gravel versus a stone retained in the bladder",
-    "summary": "Thomson contrasts visible sand-like particles that passed in the urine with a stone retained in the bladder. He notes pain changing location along the urinary passage and blood in the urine. He recounts older attempts to dissolve stones and questions some proposed remedies.",
+    "title": "Urinary gravel and bladder stone",
+    "summary": "Thomson follows a stone from the kidney toward the bladder: pain starts in the loins, may come with nausea or bloody urine, and shifts as the stone descends. He associates a stone in the bladder with sharp pain at the last drops of urine and notes that surgeons tried to feel for it with an instrument. The account also illustrates a distinction in proposed remedies: Dr. Whyte thought one approach might slow the enlargement of a stone without being strong enough to dissolve one already present.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 293,
-        "label": "Thomson 1802, printed p. 289"
+        "label": "Gravel, retained stone and shifting pain"
       },
       {
         "book": "thomson-1802",
         "page": 294,
-        "label": "Thomson 1802, printed p. 290"
+        "label": "Bladder signs and Dr. Whyte’s proposals"
       },
       {
         "book": "thomson-1802",
         "page": 295,
-        "label": "Thomson 1802, printed p. 291"
+        "label": "Objections to harsh historical remedies"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson contrasts visible sand-like particles that passed in the urine with a stone retained in the bladder. He notes pain changing location along the urinary passage and blood in the urine. He recounts older attempts to dissolve stones and questions some proposed remedies.",
+      "meaning": "Gravel meant sand-like particles or small stones passed in urine. Stone, in Thomson’s contrast, meant a deposit retained in the bladder that had grown too large to pass.",
       "aliases": [
         "Urinary calculi",
         "bladder stone"
@@ -21466,28 +21471,28 @@
   {
     "id": "blood-different-sources-thomson-1802",
     "category": "conditions",
-    "title": "Tracing the source of bleeding",
-    "summary": "Thomson asks where visible blood began. A nosebleed could run backward rather than out of the nostrils; blood vomited after nausea or stomach pain differed in his account from blood coughed up. He discusses stones and irritating medicines separately as possibilities in urinary bleeding.",
+    "title": "What Thomson looked for when blood appeared",
+    "summary": "A nosebleed did not always show at the nostrils: Thomson describes blood running backward into the throat. In his stomach-bleeding section, he associates vomiting blood with stomach pain and nausea, and notes the absence of cough when the stomach alone was involved. In the urinary section, he considers a rough stone passing along the ureter as one way to account for bleeding with sharp back pain. His attempt to localize bleeding is the useful distinction; his symptom patterns alone do not establish the source.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 297,
-        "label": "Thomson 1802, printed p. 293"
+        "label": "Bleeding from the nose"
       },
       {
         "book": "thomson-1802",
         "page": 298,
-        "label": "Thomson 1802, printed p. 294"
+        "label": "Nosebleeds into the throat and vomiting blood"
       },
       {
         "book": "thomson-1802",
         "page": 299,
-        "label": "Thomson 1802, printed p. 295"
+        "label": "Urinary bleeding and stones"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson asks where visible blood began. A nosebleed could run backward rather than out of the nostrils; blood vomited after nausea or stomach pain differed in his account from blood coughed up. He discusses stones and irritating medicines separately as possibilities in urinary bleeding.",
+      "meaning": "Thomson grouped bleeding by where it seemed to begin, not just where blood first became visible.",
       "aliases": [
         "Epistaxis",
         "hematemesis",
@@ -21508,33 +21513,28 @@
   {
     "id": "postpartum-flooding-thomson-1802",
     "category": "conditions",
-    "title": "Flooding and fever after childbirth",
-    "summary": "Thomson separates heavy bleeding soon after delivery, sometimes with fainting, from a lasting fever with abdominal pain. He also discusses ordinary postpartum discharge and milk fever separately, rather than placing every event under one heading.",
+    "title": "Bleeding and fever after childbirth in Thomson’s manual",
+    "summary": "Thomson gives heavy bleeding after delivery a separate place from milk fever, breast inflammation and suppression of the usual discharge. He calls childbed fever the most fatal disorder following delivery and directs readers to a separate chapter, rather than treating it as another name for milk fever. The pages also show how early practitioners could discriminate between different postpartum events while still relying on mistaken explanations and dangerous remedies, such as preparations containing lead.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 309,
-        "label": "Thomson 1802, printed p. 305"
+        "label": "Heavy bleeding after delivery"
       },
       {
         "book": "thomson-1802",
         "page": 310,
-        "label": "Thomson 1802, printed p. 306"
+        "label": "Milk fever, lochia and breast inflammation"
       },
       {
         "book": "thomson-1802",
         "page": 311,
-        "label": "Thomson 1802, printed p. 307"
-      },
-      {
-        "book": "thomson-1802",
-        "page": 352,
-        "label": "Thomson 1802, printed p. 348"
+        "label": "Distinguishing childbed fever"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson separates heavy bleeding soon after delivery, sometimes with fainting, from a lasting fever with abdominal pain. He also discusses ordinary postpartum discharge and milk fever separately, rather than placing every event under one heading.",
+      "meaning": "Flooding was the book’s name for a large discharge of blood after delivery. Lochia was the ordinary postpartum discharge Thomson discusses separately.",
       "aliases": [
         "Postpartum bleeding",
         "puerperal fever"
@@ -21554,23 +21554,23 @@
   {
     "id": "amaurosis-cataract-thomson-1802",
     "category": "conditions",
-    "title": "Amaurosis versus cataract",
-    "summary": "Thomson distinguishes loss of vision with no obvious external change from a cataract that makes the lens visibly cloudy. He considered the optic nerve in discussing amaurosis, but the older term does not establish a cause for the visual loss.",
+    "title": "Amaurosis and cataract: loss of sight with different findings",
+    "summary": "Thomson treated the appearance of the eye as a clue. He described amaurosis when sight was lost without visible damage, and speculated that it could result from degeneration of the optic nerve or pressure on it. For cataract he singled out an actual clouding of the crystalline lens. On the next page, spots left after inflammation are discussed separately, so the text does not use cataract for every visible blemish.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 313,
-        "label": "Thomson 1802, printed p. 309"
+        "label": "Amaurosis, the optic nerve and cataract"
       },
       {
         "book": "thomson-1802",
         "page": 314,
-        "label": "Thomson 1802, printed p. 310"
+        "label": "Inflammation-related spots and other eye findings"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson distinguishes loss of vision with no obvious external change from a cataract that makes the lens visibly cloudy. He considered the optic nerve in discussing amaurosis, but the older term does not establish a cause for the visual loss.",
+      "meaning": "Amaurosis described visual loss without an apparent defect on examination in this manual. Cataract identified lens opacity.",
       "aliases": [
         "Vision loss",
         "optic nerve",
@@ -21591,23 +21591,23 @@
   {
     "id": "cold-smell-taste-thomson-1802",
     "category": "anatomy",
-    "title": "Smell and taste during a head cold",
-    "summary": "Thomson describes the lining of the nose and the papillae of the tongue separately. He notes that a cold can blunt both smell and taste, using their simultaneous loss to illustrate how the senses interact.",
+    "title": "Why a head cold could change taste and smell together",
+    "summary": "Thomson recognized the nose and the tongue as distinct organs, yet noted that a severe head cold could blunt or temporarily abolish both senses. He divided taste complaints into reduced, altered and lost taste, and offered different explanations for each. His example is particularly useful because it separates the complaint a patient notices from the question of which sense has actually changed.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 316,
-        "label": "Thomson 1802, printed p. 312"
+        "label": "Taste, smell and their organs"
       },
       {
         "book": "thomson-1802",
         "page": 317,
-        "label": "Thomson 1802, printed p. 313"
+        "label": "A severe cold and temporary loss of both senses"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson describes the lining of the nose and the papillae of the tongue separately. He notes that a cold can blunt both smell and taste, using their simultaneous loss to illustrate how the senses interact.",
+      "meaning": "The 1802 chapter treats taste and smell as closely related experiences without giving them the same physical organ.",
       "aliases": [
         "Olfaction",
         "taste papillae",
@@ -21628,23 +21628,23 @@
   {
     "id": "scabies-itch-thomson-1802",
     "category": "conditions",
-    "title": "“The itch” and its tiny organisms",
-    "summary": "Thomson notes that a contagious condition called ‘the itch’ was associated with minute organisms. He distinguishes it from other rashes, especially in children. His separate idea that it might arise spontaneously from uncleanliness was mistaken.",
+    "title": "Scabies: contagion alongside a mistaken explanation",
+    "summary": "Thomson describes itchy watery bumps appearing at the wrists or between the fingers before spreading. He proposed that minute creatures or their eggs could reach a person through contact or material where they were lodged. Yet he also supposed that dirt could generate those creatures spontaneously, and feared the rash could turn inward and cause illness. The same page therefore preserves a perceptive account of transmission alongside explanations that do not follow from it.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 319,
-        "label": "Thomson 1802, printed p. 315"
+        "label": "Appearance, distribution and theory of spread"
       },
       {
         "book": "thomson-1802",
         "page": 320,
-        "label": "Thomson 1802, printed p. 316"
+        "label": "Historical use of sulfur and other preparations"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson notes that a contagious condition called ‘the itch’ was associated with minute organisms. He distinguishes it from other rashes, especially in children. His separate idea that it might arise spontaneously from uncleanliness was mistaken.",
+      "meaning": "The itch was a historical name for scabies. Thomson called the tiny organisms involved animalcules.",
       "aliases": [
         "Scabies",
         "itch mite"
@@ -21664,28 +21664,28 @@
   {
     "id": "inflammatory-outcomes-thomson-1802",
     "category": "conditions",
-    "title": "Resolution, suppuration and gangrene",
-    "summary": "Thomson distinguishes inflammation that dies down, inflammation that forms pus and inflammation followed by tissue death. Throbbing, softening and a sensation of fluid moving beneath the surface were clues he used for a developing abscess before imaging.",
+    "title": "How surgeons described three outcomes of inflammation",
+    "summary": "For Thomson the possibilities were dispersal, pus formation or gangrene. A swelling that softened and gave a sensation of moving fluid suggested that matter had collected; he notes that this clue could be difficult to detect when thick muscle covered an abscess. Those practical observations sit beside an older constitutional theory, in which he thought age, preceding fever and a tendency to dropsy could influence the outcome.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 325,
-        "label": "Thomson 1802, printed p. 321"
+        "label": "The three outcomes"
       },
       {
         "book": "thomson-1802",
         "page": 326,
-        "label": "Thomson 1802, printed p. 322"
+        "label": "Signs of collected pus"
       },
       {
         "book": "thomson-1802",
         "page": 327,
-        "label": "Thomson 1802, printed p. 323"
+        "label": "Superficial versus deep abscesses"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson distinguishes inflammation that dies down, inflammation that forms pus and inflammation followed by tissue death. Throbbing, softening and a sensation of fluid moving beneath the surface were clues he used for a developing abscess before imaging.",
+      "meaning": "In this surgical vocabulary, dispersal meant an inflammation settled; suppuration meant it formed pus; gangrene meant tissue died.",
       "aliases": [
         "Abscess",
         "fluctuation",
@@ -21706,28 +21706,28 @@
   {
     "id": "wound-cleanliness-thomson-1802",
     "category": "conditions",
-    "title": "Cleanliness and the healing of wounds",
-    "summary": "Thomson emphasizes protecting a wound from dirt and looking for foreign material or severe bleeding. He argues that repair can occur through the body’s own processes and that a recovery should not automatically be credited to whatever dressing was used.",
+    "title": "How Thomson distinguished wound healing from dressing effects",
+    "summary": "The manual lists lead, iron, glass and scraps of clothing as foreign material that might remain in a wound. It also treats a shallow cut differently from a deep one, where he feared closing the surface could trap pus. Those observations illustrate his broader argument against attributing healing to a celebrated ointment: he assigned repair to the body and assigned dressings the narrower role of removing or limiting obstacles.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 327,
-        "label": "Thomson 1802, printed p. 323"
+        "label": "Thomson questions celebrated wound applications"
       },
       {
         "book": "thomson-1802",
         "page": 328,
-        "label": "Thomson 1802, printed p. 324"
+        "label": "Foreign material and shallow cuts"
       },
       {
         "book": "thomson-1802",
         "page": 329,
-        "label": "Thomson 1802, printed p. 325"
+        "label": "What he feared in closing deep wounds"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson emphasizes protecting a wound from dirt and looking for foreign material or severe bleeding. He argues that repair can occur through the body’s own processes and that a recovery should not automatically be credited to whatever dressing was used.",
+      "meaning": "Thomson’s wound chapter treats repair as a process of the body rather than a property bestowed by a medicine.",
       "aliases": [
         "Wounds",
         "surgery"
@@ -21747,23 +21747,23 @@
   {
     "id": "hernia-obstruction-thomson-1802",
     "category": "conditions",
-    "title": "Hernia: obstruction and impaired circulation",
-    "summary": "Thomson classifies hernias by location and contents. He notes that even small swellings could involve trapped bowel and interfered-with circulation. The size of the visible bulge did not by itself tell him how serious the case might be.",
+    "title": "Hernia: why the size of the bulge could mislead",
+    "summary": "Thomson says bowel or omentum, a sheet of tissue also called the caul, often formed the contents of a rupture. He identifies two ways trouble could develop: stool might no longer pass through protruding bowel, or a tight opening might interrupt circulation to the trapped tissue. He describes overlooked small ruptures found only after death and points out that sickness, vomiting and stubborn constipation sometimes mattered more than the visible size.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 340,
-        "label": "Thomson 1802, printed p. 336"
+        "label": "Two hazards of a rupture"
       },
       {
         "book": "thomson-1802",
         "page": 341,
-        "label": "Thomson 1802, printed p. 337"
+        "label": "Trapped bowel and limits of historical reduction"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson classifies hernias by location and contents. He notes that even small swellings could involve trapped bowel and interfered-with circulation. The size of the visible bulge did not by itself tell him how serious the case might be.",
+      "meaning": "Rupture was the manual’s word for a hernia, in which tissue protrudes through an opening.",
       "aliases": [
         "Rupture",
         "strangulated hernia",
@@ -21784,33 +21784,33 @@
   {
     "id": "drowning-resuscitation-thomson-1802",
     "category": "physicians",
-    "title": "An 1802 rescue society’s account of attempting to restore breathing",
-    "summary": "Thomson records a lifesaving society’s attempt to reproduce breathing in someone apparently drowned. He also asks rescuers to distinguish drowning from collapse linked to foul air or obstruction. This is a historical rescue account, not current resuscitation guidance.",
+    "title": "When someone appeared drowned: what rescuers thought could be reversed",
+    "summary": "Thomson argues that the appearance of death could follow an accident without being conclusive. He reproduces a rescue society’s efforts to imitate breathing and restore warmth, and records that rescuers looked for movements like twitching as evidence of returning activity. The chapter mixes that important distinction between apparent and irreversible death with practices long since abandoned, including the use of bellows and stimulants.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 341,
-        "label": "Thomson 1802, printed p. 337"
+        "label": "Thomson’s case for attempting revival"
       },
       {
         "book": "thomson-1802",
         "page": 342,
-        "label": "Thomson 1802, printed p. 338"
+        "label": "Why visible stillness was not conclusive"
       },
       {
         "book": "thomson-1802",
         "page": 346,
-        "label": "Thomson 1802, printed p. 342"
+        "label": "The society’s attempt to imitate breathing"
       },
       {
         "book": "thomson-1802",
         "page": 347,
-        "label": "Thomson 1802, printed p. 343"
+        "label": "Thomson’s emphasis on warmth"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson records a lifesaving society’s attempt to reproduce breathing in someone apparently drowned. He also asks rescuers to distinguish drowning from collapse linked to foul air or obstruction. This is a historical rescue account, not current resuscitation guidance.",
+      "meaning": "The innovation in the account was the effort to restore a suspended body function, rather than declaring death from stillness alone.",
       "aliases": [
         "Drowning",
         "apparent death",
@@ -21831,23 +21831,23 @@
   {
     "id": "enclosed-air-hazards-thomson-1802",
     "category": "conditions",
-    "title": "Hazardous air in wells and brewing cellars",
-    "summary": "Thomson groups deaths in fermentation cellars, disused wells and rooms with burning fuel under ‘noxious vapours.’ He recognized enclosed air as a shared hazard without identifying the different gases involved in modern terms.",
+    "title": "Dangerous air in wells, brewing cellars and crowded rooms",
+    "summary": "Thomson describes three distinct settings: a small closed room with burning fuel, a cellar where large quantities of liquor were fermenting, and a deep well unopened for years. He separated air deprived of its ‘vital principle’ from air contaminated by an exhalation. That distinction matters because he was not just describing one bad smell; he was trying to explain why breathable air could fail in different ways.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 347,
-        "label": "Thomson 1802, printed p. 343"
+        "label": "Burning fuel and stale indoor air"
       },
       {
         "book": "thomson-1802",
         "page": 348,
-        "label": "Thomson 1802, printed p. 344"
+        "label": "Fermentation cellars, caves and old wells"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson groups deaths in fermentation cellars, disused wells and rooms with burning fuel under ‘noxious vapours.’ He recognized enclosed air as a shared hazard without identifying the different gases involved in modern terms.",
+      "meaning": "Noxious vapours was an umbrella term for dangerous atmospheres, not a name for one gas.",
       "aliases": [
         "Fermentation",
         "foul air",
@@ -21868,23 +21868,23 @@
   {
     "id": "lead-face-paint-thomson-1802",
     "category": "preparations",
-    "title": "Lead hidden in historical face paint",
-    "summary": "Thomson warns that face paints sold as ordinary cosmetics could contain lead preparations. His observation identifies a real material hazard even though he mistakenly explained the harm through obstruction of the skin and perspiration.",
+    "title": "Lead face paint and the cycle of covering damaged skin",
+    "summary": "Thomson says some cosmetics concealed a preparation of lead in oil, with or without perfume. He describes a cycle in which the user noticed a coarser, paler complexion and applied fresh paint to conceal it. He blamed the harm on stopped pores and suppressed perspiration; the important material observation is that an ordinary-looking cosmetic could contain lead, not that his explanation of how it caused harm was right.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 354,
-        "label": "Thomson 1802, printed p. 350"
+        "label": "Lead concealed in compounded face paint"
       },
       {
         "book": "thomson-1802",
         "page": 355,
-        "label": "Thomson 1802, printed p. 351"
+        "label": "The cycle of damage and covering it"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Thomson warns that face paints sold as ordinary cosmetics could contain lead preparations. His observation identifies a real material hazard even though he mistakenly explained the harm through obstruction of the skin and perspiration.",
+      "meaning": "A cosmetic’s perfume and appearance gave the purchaser little information about the pigment it contained.",
       "aliases": [
         "Historical cosmetics",
         "lead pigment"
@@ -21904,33 +21904,33 @@
   {
     "id": "military-messes-thomson-1802",
     "category": "nutrition",
-    "title": "Military health and the soldiers’ mess",
-    "summary": "Quoting Sir John Pringle, Thomson argues that medicines could not replace reliable military provisions. He describes food inspection, small mess groups, camp gardens and soups made with vegetables or grains, and links the loss of fresh provisions with scurvy.",
+    "title": "How Thomson wanted the army to feed its troops",
+    "summary": "Thomson links health to purchasing and inspection: he names spoiled meat, mouldy bread and adulterated flour as problems to prevent. For a camp that stayed in one place, he describes growing vegetables to supplement the mess; for a moving army, he argues that biscuits might travel better than loaves. When fresh food grew scarce, he proposes laying in vegetables to ward off scurvy. Together the examples show why he treated supplies, not simply the soldier’s personal habits, as a health issue.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 357,
-        "label": "Thomson 1802, printed p. 353"
+        "label": "Military health as a matter of regulations"
       },
       {
         "book": "thomson-1802",
         "page": 358,
-        "label": "Thomson 1802, printed p. 354"
+        "label": "Inspecting provisions and supplying camp soup"
       },
       {
         "book": "thomson-1802",
         "page": 359,
-        "label": "Thomson 1802, printed p. 355"
+        "label": "Fresh provisions and scurvy"
       },
       {
         "book": "thomson-1802",
         "page": 360,
-        "label": "Thomson 1802, printed p. 356"
+        "label": "Bread versus biscuits on the move"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Quoting Sir John Pringle, Thomson argues that medicines could not replace reliable military provisions. He describes food inspection, small mess groups, camp gardens and soups made with vegetables or grains, and links the loss of fresh provisions with scurvy.",
+      "meaning": "A military mess was a shared arrangement for cooking and eating; it gave commanders a way to organize food at group scale.",
       "aliases": [
         "Army health",
         "Sir John Pringle",
@@ -21951,18 +21951,18 @@
   {
     "id": "thomson-monro-wool",
     "category": "physicians",
-    "title": "Why Donald Monro argued the army should buy wool clothing",
-    "summary": "Donald Monro compared the price of wool clothing with what an army spent on illness and recruiting replacements. Thomson preserves the argument as both a humanitarian and an economic case for outfitting soldiers adequately.",
+    "title": "The half-crown argument for outfitting British soldiers",
+    "summary": "Monro’s suggested kit was specific: a woollen neckcloth, a flannel waistcoat and worsted gloves. He estimated the three together at around half a crown per man. Thomson repeats the comparison with the greater cost of medicines and recruiting replacements. It is a short example of an army physician making a budget case for protecting people before they became ill.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 361,
-        "label": "Open Thomson’s account"
+        "label": "Monro’s clothing list and cost"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Donald Monro compared the price of wool clothing with what an army spent on illness and recruiting replacements. Thomson preserves the argument as both a humanitarian and an economic case for outfitting soldiers adequately.",
+      "meaning": "Thomson quotes army physician Donald Monro on clothing as a supply decision, not an expense to leave to each soldier.",
       "aliases": [
         "Donald Monro",
         "wool clothing",
@@ -21973,18 +21973,18 @@
   {
     "id": "thomson-verdigris-coppers",
     "category": "preparations",
-    "title": "Verdigris in shipboard cook vessels",
-    "summary": "The military hygiene section warns that acidic or sour food could attack copper cookware and form the green corrosion called verdigris. Thomson identifies the corrosion as a poisoning hazard, not a harmless change in color.",
+    "title": "Why Thomson objected to sour food in ship’s copper pots",
+    "summary": "On the same page as his discussion of clean hammocks and dry quarters, Thomson warns about food that was already acidic or liable to ferment. Left in the cook’s copper vessel, it could produce a green corrosion he called verdigris. The warning singles out an interaction between the contents and the vessel: a clean-looking pot at the start did not make every use harmless.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 361,
-        "label": "Open Thomson’s account"
+        "label": "Copper utensils and verdigris at sea"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The military hygiene section warns that acidic or sour food could attack copper cookware and form the green corrosion called verdigris. Thomson identifies the corrosion as a poisoning hazard, not a harmless change in color.",
+      "meaning": "Verdigris is a name for green corrosion products on copper. Here Thomson discusses it as a food-contamination hazard.",
       "aliases": [
         "verdigris",
         "copper",
@@ -21995,23 +21995,23 @@
   {
     "id": "thomson-bath-temperature-comparison",
     "category": "physicians",
-    "title": "Was Bath spring water different from ordinary warm water?",
-    "summary": "Thomson lists historical claims about several Bath springs but says that, in bathing, ordinary water of the same temperature seemed to have much the same external effect. He distinguishes the experience of warm water from a claim that the spring itself was responsible.",
+    "title": "Bath spring water versus ordinary water at the same temperature",
+    "summary": "Thomson describes water from Bath as containing an amount of iron barely detectable by the chemical tests of his day. He reports differences in appetite, pulse and urine after drinking it, but when he turns to bathing, he states that common water heated to the same temperature seemed to work the same way. The comparison distinguishes the effect of warmth from a medicinal claim about the spring’s composition.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 370,
-        "label": "Open Thomson’s account"
+        "label": "Bath springs and their detectable iron"
       },
       {
         "book": "thomson-1802",
         "page": 371,
-        "label": "Open Thomson’s account"
+        "label": "Drinking the water versus bathing in it"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson lists historical claims about several Bath springs but says that, in bathing, ordinary water of the same temperature seemed to have much the same external effect. He distinguishes the experience of warm water from a claim that the spring itself was responsible.",
+      "meaning": "Thomson’s comparison with ordinary warm water concerns bathing, not a claim that all drinking waters were identical.",
       "aliases": [
         "Bath waters",
         "mineral springs",
@@ -22022,28 +22022,28 @@
   {
     "id": "thomson-nostrum-advertisements",
     "category": "physicians",
-    "title": "Why Thomson distrusted advertised cures",
-    "summary": "Thomson warns that one apparent recovery does not establish what happened to the other buyers. He also explains why repeated advertisements, endorsements, privacy and a low price could sell proprietary remedies without showing they worked.",
+    "title": "Why a real recovery could still make a misleading advertisement",
+    "summary": "Thomson describes a seller trumpeting one or two recoveries while saying nothing about the people who took the same product without benefit. He also distinguishes a temporary easing of symptoms from removal of the underlying disease. He applies his criticism beyond patent medicines, naming alleged diagnoses by inspecting urine and animal magnetism as examples of practices he said attracted even well-off customers.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 378,
-        "label": "Open Thomson’s account"
+        "label": "Newspaper promotion and testimonial selection"
       },
       {
         "book": "thomson-1802",
         "page": 379,
-        "label": "Open Thomson’s account"
+        "label": "Chance recovery and temporary relief"
       },
       {
         "book": "thomson-1802",
         "page": 380,
-        "label": "Open Thomson’s account"
+        "label": "Why status did not prevent credulity"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson warns that one apparent recovery does not establish what happened to the other buyers. He also explains why repeated advertisements, endorsements, privacy and a low price could sell proprietary remedies without showing they worked.",
+      "meaning": "An ‘empiric’ in this polemical chapter meant a practitioner Thomson accused of selling unproved remedies, not a person conducting modern empirical research.",
       "aliases": [
         "empirics",
         "quackery",
@@ -22055,18 +22055,18 @@
   {
     "id": "thomson-male-fern-uncertainty",
     "category": "botanicals",
-    "title": "The male fern remedy a king bought, and the question it left open",
-    "summary": "After recounting the French crown’s purchase and publication of a widow’s tapeworm remedy, Thomson asks whether male fern or another ingredient actually accounted for the results. Because the ingredients were combined, the report did not answer his question.",
+    "title": "Male fern and the tapeworm remedy bought by the French crown",
+    "summary": "Thomson reports that the French king bought and published a secret remedy investigated by physicians in Paris. Its results did not tell him which ingredient acted: it combined male fern with a strong purgative, and he says many physicians credited the latter. He also records German reports of worms expelled after fern alone. Those reports are historically important because they try to separate the ingredients, but they do not establish the safety or reliability of either approach.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 394,
-        "label": "Open Thomson’s account"
+        "label": "The purchased remedy and competing explanations"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "After recounting the French crown’s purchase and publication of a widow’s tapeworm remedy, Thomson asks whether male fern or another ingredient actually accounted for the results. Because the ingredients were combined, the report did not answer his question.",
+      "meaning": "This account concerns efforts to expel tapeworm, not proof that male fern by itself was responsible for every reported success.",
       "aliases": [
         "male fern",
         "tapeworm",
@@ -22077,23 +22077,23 @@
   {
     "id": "thomson-belladonna-conflicting-evidence",
     "category": "botanicals",
-    "title": "Deadly nightshade: contradictory case reports",
-    "summary": "Thomson calls belladonna a powerful poison and reports sharply different results when practitioners tried it medicinally. Reports of selected improvements appear beside failures and unpredictable responses, rather than establishing a reliable effect.",
+    "title": "What Cullen actually reported about belladonna",
+    "summary": "Cullen reported a sore below the eye improving during courses of belladonna and worsening when the patient stopped, but describes the sore as cancerous in appearance. Thomson also records repeated failures and reports adverse effects including dry mouth, dizziness and dim sight. The case is more specific than a list of alleged cures: a changing lesion is an observation, whereas whether it was cancer and whether belladonna reliably treated it are separate questions.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 411,
-        "label": "Open Thomson’s account"
+        "label": "Cullen’s successes and failures"
       },
       {
         "book": "thomson-1802",
         "page": 412,
-        "label": "Open Thomson’s account"
+        "label": "A recurring sore and adverse effects"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson calls belladonna a powerful poison and reports sharply different results when practitioners tried it medicinally. Reports of selected improvements appear beside failures and unpredictable responses, rather than establishing a reliable effect.",
+      "meaning": "Belladonna is deadly nightshade. The cited case reports are evidence of historical experiments with a poisonous plant, not dependable cancer treatment.",
       "aliases": [
         "deadly nightshade",
         "belladonna",
@@ -22104,23 +22104,23 @@
   {
     "id": "thomson-oak-galls",
     "category": "botanicals",
-    "title": "Oak galls, insects and a comparison with Peruvian bark",
-    "summary": "Thomson explains that oak galls are formed in association with insects. He records that some intermittent fever cases did not respond to galls but later responded to Peruvian bark, preserving a negative result alongside reports of success.",
+    "title": "Oak galls: an insect growth compared with fever bark",
+    "summary": "Thomson links oak galls to a tiny winged insect putting an egg into the leaf and distinguishes the gall from the bark of the tree. In a trial reported to the Academy of Sciences, Poupart found cases of recurring fever that did not respond to galls but subsequently responded to Peruvian bark. Both materials tasted astringent, yet that shared quality did not make them reliable substitutes.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 413,
-        "label": "Open Thomson’s account"
+        "label": "The oak and its astringent bark"
       },
       {
         "book": "thomson-1802",
         "page": 414,
-        "label": "Open Thomson’s account"
+        "label": "Formation of galls and Poupart’s comparison"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson explains that oak galls are formed in association with insects. He records that some intermittent fever cases did not respond to galls but later responded to Peruvian bark, preserving a negative result alongside reports of success.",
+      "meaning": "An oak gall is plant tissue that develops around an insect’s activity, not an oak seed or fruit.",
       "aliases": [
         "oak galls",
         "cynips",
@@ -22132,18 +22132,18 @@
   {
     "id": "thomson-quassi-rolander",
     "category": "botanicals",
-    "title": "Quassi, Rolander and the European trade in quassia",
-    "summary": "Thomson credits Quassi in Surinam for the remedy’s reputation and says Daniel Rolander brought specimens to Stockholm in 1756. He treats the wood’s bitterness as an observation and its supposed ability to slow putrefaction as a separate idea.",
+    "title": "How quassia reached Stockholm from Surinam",
+    "summary": "Thomson credits a practitioner called Quassi and says Daniel Rolander brought specimens to Stockholm in 1756. He describes the wood as bitter without a noticeable smell, with the bark still more intensely bitter. The account then separates taste from experiment: Professor Murray did not think bitterness alone could account for the observed delay of putrefaction. The episode shows how a remedy’s reputation travelled alongside questions about its properties.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 418,
-        "label": "Open Thomson’s account"
+        "label": "Quassi, Rolander, and experiments on quassia"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson credits Quassi in Surinam for the remedy’s reputation and says Daniel Rolander brought specimens to Stockholm in 1756. He treats the wood’s bitterness as an observation and its supposed ability to slow putrefaction as a separate idea.",
+      "meaning": "Quassia in Thomson’s account refers to material from the tree, especially the wood, while Quassi is the person credited in the history.",
       "aliases": [
         "Quassi",
         "Surinam",
@@ -22155,23 +22155,23 @@
   {
     "id": "thomson-soap-gallstones",
     "category": "preparations",
-    "title": "Gallstones found after months of soap treatment",
-    "summary": "Thomson reports that gallstones were found after death in people who had taken soap for long periods. He takes that observation as evidence against the claim that soap would reliably dissolve an existing stone.",
+    "title": "What the stones found after soap treatment could show",
+    "summary": "Thomson distinguishes theories that made soap a general remedy for thick or sticky bodily fluids from actual observations of stones. In reported cases, stones were still present after sustained soap treatment and discovered at examination after death. That observation contradicts the promise that soap reliably dissolves an existing stone; it does not tell a reader whether every other symptom changed.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 422,
-        "label": "Open Thomson’s account"
+        "label": "Why the Boerhaavian school favored soap"
       },
       {
         "book": "thomson-1802",
         "page": 423,
-        "label": "Open Thomson’s account"
+        "label": "Evidence against dissolving existing stones"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson reports that gallstones were found after death in people who had taken soap for long periods. He takes that observation as evidence against the claim that soap would reliably dissolve an existing stone.",
+      "meaning": "The old entry discusses stones in different organs; a gallstone is not the same as the urinary stone discussed elsewhere in the manual.",
       "aliases": [
         "soap",
         "gallstones",
@@ -22183,18 +22183,18 @@
   {
     "id": "thomson-seneka-confounding",
     "category": "botanicals",
-    "title": "Seneka: Indigenous origin and competing explanations",
-    "summary": "Thomson’s account credits Indigenous knowledge in the history of seneka. He also notes that some patients treated for pleurisy were bled, so their outcomes could not be confidently attributed to the plant alone.",
+    "title": "Seneka: from a rattlesnake remedy to trials in pleurisy",
+    "summary": "Thomson says Dr. Tennent learned of the root from Indigenous practitioners. Tennent thought some effects of a rattlesnake bite resembled chest complaints and tried the plant for illnesses then called pleurisy and peripneumonia. Thomson adds a crucial detail: in many reports, physicians also used the lancet. These cases could not separate the effect of the root from the rest of the treatment or the course of the illness.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 426,
-        "label": "Open Thomson’s account"
+        "label": "Tennent’s reasoning and mixed treatment reports"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson’s account credits Indigenous knowledge in the history of seneka. He also notes that some patients treated for pleurisy were bled, so their outcomes could not be confidently attributed to the plant alone.",
+      "meaning": "Seneka was called rattlesnake-root in the book. Its name preserves the history of its use, not proof it counteracts venom.",
       "aliases": [
         "seneka",
         "John Tennent",
@@ -22206,23 +22206,23 @@
   {
     "id": "thomson-simaruba-cullen-disagreement",
     "category": "botanicals",
-    "title": "Simaruba’s reputation and Cullen’s contrary experience",
-    "summary": "Thomson contrasts French reports that promoted simaruba in dysentery with William Cullen’s inability to confirm a special benefit. The two accounts are preserved as disagreement, not combined into a claim of effectiveness.",
+    "title": "Simaruba: French outbreak reports and Cullen’s contrary finding",
+    "summary": "Thomson traces simaruba’s European reputation to reports from French outbreaks of severe diarrhea in 1718 and 1723. He also preserves Monro’s narrower experience: improvement in later cases, while the patients were also taking laudanum. Cullen instead reports finding chamomile more useful in dysentery. The sources differ in both the people treated and what else they received, so they do not amount to one uniform result.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 427,
-        "label": "Open Thomson’s account"
+        "label": "French epidemics and Monro’s narrower experience"
       },
       {
         "book": "thomson-1802",
         "page": 428,
-        "label": "Open Thomson’s account"
+        "label": "Other practitioners and Cullen’s disagreement"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson contrasts French reports that promoted simaruba in dysentery with William Cullen’s inability to confirm a special benefit. The two accounts are preserved as disagreement, not combined into a claim of effectiveness.",
+      "meaning": "The simaruba sold for this purpose was the bark of the tree’s roots, not simply any part of the tree.",
       "aliases": [
         "simaruba",
         "dysentery",
@@ -22233,43 +22233,43 @@
   {
     "id": "thomson-cullen-tobacco-habit",
     "category": "physicians",
-    "title": "Cullen on tobacco habit, poisoning, and contrary observations",
-    "summary": "Cullen’s account distinguishes getting used to tobacco from escaping its harms. It includes a case in which digestive symptoms stopped and returned with snuff use, records poisoning and rejects the idea that tobacco was a specific antidote to plague.",
+    "title": "Cullen on tobacco: getting used to it was not the same as escaping harm",
+    "summary": "Cullen describes a woman who had taken snuff for over twenty years but still found a pinch before dinner took away her appetite, whereas taking it after dinner did not have the same effect. He also notes that sneezing and dizziness often diminished with repeated use, then could return with larger amounts. In another part of the account he rejects claims of a special antidote to plague and records poisoning even from preparations applied to the body.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 435,
-        "label": "Open Thomson’s account"
+        "label": "Narcotic effects and early exposure"
       },
       {
         "book": "thomson-1802",
         "page": 436,
-        "label": "Open Thomson’s account"
+        "label": "Snuff, appetite and adaptation"
       },
       {
         "book": "thomson-1802",
         "page": 437,
-        "label": "Open Thomson’s account"
+        "label": "Symptoms and exposure by smoking"
       },
       {
         "book": "thomson-1802",
         "page": 438,
-        "label": "Open Thomson’s account"
+        "label": "Conflicting plague reports"
       },
       {
         "book": "thomson-1802",
         "page": 439,
-        "label": "Open Thomson’s account"
+        "label": "Limits of historical experiments"
       },
       {
         "book": "thomson-1802",
         "page": 440,
-        "label": "Open Thomson’s account"
+        "label": "Toxic effects from external use"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Cullen’s account distinguishes getting used to tobacco from escaping its harms. It includes a case in which digestive symptoms stopped and returned with snuff use, records poisoning and rejects the idea that tobacco was a specific antidote to plague.",
+      "meaning": "Cullen used habit to describe a change in response after repeated exposure, not immunity to tobacco’s effects.",
       "aliases": [
         "tobacco",
         "William Cullen",
@@ -22282,18 +22282,18 @@
   {
     "id": "thomson-roots-seasonal-exceptions",
     "category": "botanicals",
-    "title": "Why Thomson’s seasonal rules for roots had exceptions",
-    "summary": "Thomson organizes roots by whether the plant lives for one season, two seasons or several years. He discusses seasonal changes in strength and storage, then names arum and angelica to show where broad rules fail.",
+    "title": "Why Thomson rejected one harvest season for every root",
+    "summary": "The appendix groups plants by annual, biennial and perennial life cycles. Thomson says many roots were considered strongest in spring, but were then juicier and more difficult to dry, giving collectors a practical reason to favor autumn. He names two exceptions: arum was thought active even in midsummer, while angelica root was thought much weaker then. His rule depended on the species, its stage and the need to keep it.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 450,
-        "label": "Open Thomson’s account"
+        "label": "Seasonal rules, storage and the arum and angelica exceptions"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson organizes roots by whether the plant lives for one season, two seasons or several years. He discusses seasonal changes in strength and storage, then names arum and angelica to show where broad rules fail.",
+      "meaning": "A root harvest rule in this appendix balanced presumed medicinal strength with how successfully the material could be stored.",
       "aliases": [
         "simples",
         "roots",
@@ -22305,69 +22305,69 @@
   {
     "id": "thomson-leaves-harvest",
     "category": "botanicals",
-    "title": "Why Thomson had no single harvest rule for leaves",
-    "summary": "Thomson says collectors could not use one rule for all leaves. He uses young mallow and marshmallow as counterexamples to waiting until flowering and distinguishes the central disk of chamomile from rosemary’s fragrant flower cups.",
+    "title": "What eighteenth-century collectors wanted from leaves and flowers",
+    "summary": "Thomson says young mallow and marshmallow leaves were prized for producing more mucilage, a slippery material, while older leaves became more woody. He also distinguishes different parts of a flower: the yellow disk for chamomile, the petals for roses and violets, and the fragrant cups for rosemary. The comparison explains why a collector needed to identify both the plant and the particular material named in a book.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 451,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Young leaves, mucilage and drying"
       },
       {
         "book": "thomson-1802",
         "page": 452,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Chamomile disks, petals and rosemary cups"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson says collectors could not use one rule for all leaves. He uses young mallow and marshmallow as counterexamples to waiting until flowering and distinguishes the central disk of chamomile from rosemary’s fragrant flower cups.",
+      "meaning": "The useful part in this account could change with growth stage and did not always correspond to the most conspicuous part of a flower.",
       "aliases": []
     }
   },
   {
     "id": "thomson-vulnerary-names",
     "category": "preparations",
-    "title": "Vulnerary balsam by many names",
-    "summary": "The appendix groups Persian balsam, Wade’s balsam, Friar’s balsam, Jesuit’s drops and Turlington’s drops under the older name ‘vulnerary balsam.’ Thomson distinguishes compounded preparations from natural balsams and questions the sweeping praise attached to these products.",
+    "title": "Friar’s balsam and Turlington’s drops in Thomson’s appendix",
+    "summary": "Thomson distinguishes natural balsams, such as balsam of Peru, from compounds sold under the balsam name. His vulnerary preparation combines several ingredients, including benzoin, and he groups it with names including Wade’s balsam, Friar’s balsam and Turlington’s drops. He regarded some praise as extravagant. This grouping explains how a reader could encounter multiple brand-like names in the book without finding a separate remedy for each.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 453,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Natural balsams versus compounds"
       },
       {
         "book": "thomson-1802",
         "page": 454,
-        "label": "Read Thomson’s digitized copy"
+        "label": "The compound and its several names"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The appendix groups Persian balsam, Wade’s balsam, Friar’s balsam, Jesuit’s drops and Turlington’s drops under the older name ‘vulnerary balsam.’ Thomson distinguishes compounded preparations from natural balsams and questions the sweeping praise attached to these products.",
+      "meaning": "Vulnerary meant intended for wounds. Thomson’s grouping describes how he understood these names in 1802, not proof that every seller used the same formula.",
       "aliases": []
     }
   },
   {
     "id": "thomson-bolus-electuary",
     "category": "preparations",
-    "title": "Bolus versus electuary",
-    "summary": "A bolus was a firm portion intended to be taken at once; an electuary was a softer, spoonable compound. Thomson also explains why some electuaries were made to keep only briefly, especially those containing fruit pulp that could ferment.",
+    "title": "Bolus and electuary: two forms of medicine before modern tablets",
+    "summary": "Thomson describes a bolus as firmer and meant for immediate use, which made it suitable in his practice for volatile ingredients and a separately measured amount. A softer electuary was made by suspending powders in syrup, honey or a similar base. The appendix warns that fruit pulp could ferment in storage and some powders could separate or the mixture stiffen, giving both forms different practical constraints.",
     "refs": [
       {
         "book": "thomson-1802",
         "page": 454,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Boluses and what made them suitable for one portion"
       },
       {
         "book": "thomson-1802",
         "page": 463,
-        "label": "Read Thomson’s digitized copy"
+        "label": "Electuaries and why keeping them was difficult"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A bolus was a firm portion intended to be taken at once; an electuary was a softer, spoonable compound. Thomson also explains why some electuaries were made to keep only briefly, especially those containing fruit pulp that could ferment.",
+      "meaning": "A bolus was a single formed portion. An electuary was a soft mixture prepared in a quantity that could be taken by the spoonful.",
       "aliases": []
     }
   },
