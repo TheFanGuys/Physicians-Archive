@@ -2828,6 +2828,11 @@
         "book": "gunn-1867",
         "page": 479,
         "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 66,
+        "label": "Potatoes and sauerkraut in King’s diet chapter"
       }
     ],
     "reference": {
@@ -2840,7 +2845,8 @@
         "fatigue"
       ],
       "related": [
-        "rickets"
+        "rickets",
+        "scurvy-foods-king"
       ]
     },
     "conditionGroup": "Fevers and rashes",
@@ -10143,6 +10149,11 @@
         "book": "king-1905-v1",
         "page": 332,
         "label": "Oatmeal as food and a soothing preparation"
+      },
+      {
+        "book": "king-1858",
+        "page": 58,
+        "label": "Oatmeal gruel and oat bread"
       }
     ],
     "reference": {
@@ -10150,6 +10161,9 @@
       "meaning": "The editors identify the common oat and distinguish the seed from farina made from it.",
       "aliases": [
         "Avena Sativa"
+      ],
+      "related": [
+        "barley-water-king"
       ]
     },
     "historicalUses": [
@@ -10158,6 +10172,12 @@
         "page": 332,
         "subject": "Oatmeal as food and a soothing preparation",
         "text": "The editors describe oatmeal as nourishing and demulcent. They mention it in habitual constipation and distinguish that from indigestion with an acidic stomach."
+      },
+      {
+        "book": "king-1858",
+        "page": 58,
+        "subject": "Food for convalescents",
+        "text": "King distinguishes oatmeal gruel from unfermented oat bread and compares gruel with arrowroot and sago."
       }
     ]
   },
@@ -10244,6 +10264,11 @@
         "book": "king-1905-v1",
         "page": 573,
         "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1858",
+        "page": 80,
+        "label": "Cinnamon and differences in ground bark"
       }
     ],
     "reference": {
@@ -10251,6 +10276,9 @@
       "meaning": "The heading treats cinnamon as bark from more than one species of Cinnamomum.",
       "aliases": [
         "Cinnamomum"
+      ],
+      "related": [
+        "condiments-king"
       ]
     }
   },
@@ -10269,6 +10297,11 @@
         "book": "king-1905-v2",
         "page": 57,
         "label": "Cough and irritation"
+      },
+      {
+        "book": "king-1858",
+        "page": 59,
+        "label": "Licorice in compound barley-water"
       }
     ],
     "reference": {
@@ -10276,6 +10309,9 @@
       "meaning": "The entry names Glycyrrhiza glabra and a listed variety, and identifies the root as the part described.",
       "aliases": [
         "Glycyrrhiza"
+      ],
+      "related": [
+        "barley-water-king"
       ]
     },
     "historicalUses": [
@@ -10284,6 +10320,12 @@
         "page": 57,
         "subject": "Cough and irritation",
         "text": "The dispensatory describes licorice root as a demulcent and records its use in cough and catarrh and on irritated mucous surfaces."
+      },
+      {
+        "book": "king-1858",
+        "page": 59,
+        "subject": "Compound barley-water",
+        "text": "King includes licorice root with figs and raisins in his compound, as distinct from plain barley-water."
       }
     ]
   },
@@ -10453,6 +10495,11 @@
         "book": "king-1905-v2",
         "page": 405,
         "label": "King’s 1905 entry"
+      },
+      {
+        "book": "king-1858",
+        "page": 80,
+        "label": "Nutmeg in the household diet"
       }
     ],
     "reference": {
@@ -10460,8 +10507,19 @@
       "meaning": "The dispensatory describes nutmeg as the seed of Myristica fragrans and names the Moluccas in its account of the tree.",
       "aliases": [
         "Myristica"
+      ],
+      "related": [
+        "condiments-king"
       ]
-    }
+    },
+    "historicalUses": [
+      {
+        "book": "king-1858",
+        "page": 80,
+        "subject": "Seasoning in the sickroom",
+        "text": "King names nutmeg as a flavoring for gruel, panada, and sauces while distinguishing seasoning from excessive use."
+      }
+    ]
   },
   {
     "id": "king-plantain",
@@ -10615,6 +10673,11 @@
         "book": "king-1854",
         "page": 990,
         "label": "King’s earlier description of ginger"
+      },
+      {
+        "book": "king-1858",
+        "page": 79,
+        "label": "King on ginger as a condiment and aromatic"
       }
     ],
     "reference": {
@@ -10622,6 +10685,9 @@
       "meaning": "The opening identifies the familiar material as the rhizome of Zingiber officinale, an underground stem.",
       "aliases": [
         "Zingiber"
+      ],
+      "related": [
+        "condiments-king"
       ]
     },
     "plate": {
@@ -10642,6 +10708,12 @@
         "page": 990,
         "subject": "King’s earlier description of ginger",
         "text": "The 1854 edition already calls ginger a stomachic and a carminative. The 1905 revisers retained those terms, so the later entry is not an independent confirmation of the earlier account."
+      },
+      {
+        "book": "king-1858",
+        "page": 79,
+        "subject": "Flatulence and household seasoning",
+        "text": "King treats ginger both as a seasoning and as an aromatic he used in discussions of flatulence."
       }
     ]
   },
@@ -12159,6 +12231,11 @@
         "book": "king-1858",
         "page": 456,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 70,
+        "label": "Rhubarb leaf-stalks and oxalic acid"
       }
     ],
     "reference": {
@@ -13127,6 +13204,486 @@
         "albumen",
         "yolk",
         "convalescence"
+      ]
+    }
+  },
+  {
+    "id": "starches-gums-king",
+    "category": "nutrition",
+    "title": "Starch and gum arabic in the sickroom",
+    "summary": "King illustrates starch granules and distinguishes starchy foods from plant gums. He uses demulcent for a preparation intended to soothe an irritated surface.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 56,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King illustrates starch granules and distinguishes starchy foods from plant gums. He uses demulcent for a preparation intended to soothe an irritated surface.",
+      "aliases": [
+        "starch",
+        "gum arabic",
+        "demulcent",
+        "arrowroot",
+        "arrow-root"
+      ]
+    }
+  },
+  {
+    "id": "dyed-candy-king",
+    "category": "nutrition",
+    "title": "Metal pigments in nineteenth-century candy",
+    "summary": "King objects to colorants in sweets and names chrome yellow, vermilion, and Scheele’s green as examples. His account gives a window into nineteenth-century food adulteration debates.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 57,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 56,
+        "label": "Why King objected to confectionery additions"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King objects to colorants in sweets and names chrome yellow, vermilion, and Scheele’s green as examples. His account gives a window into nineteenth-century food adulteration debates.",
+      "aliases": [
+        "dyed candy",
+        "Scheele’s green",
+        "vermilion",
+        "chrome yellow",
+        "food pigments"
+      ]
+    }
+  },
+  {
+    "id": "honey-molasses-king",
+    "category": "nutrition",
+    "title": "Honey, molasses, and added fillers",
+    "summary": "King compares treacle and honey as foods and lists added starch, flour, sand, or water as suspected honey adulterants. He distinguishes texture and fermentation from the honey’s botanical origin.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 57,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares treacle and honey as foods and lists added starch, flour, sand, or water as suspected honey adulterants. He distinguishes texture and fermentation from the honey’s botanical origin.",
+      "aliases": [
+        "honey",
+        "molasses",
+        "treacle",
+        "honey adulteration"
+      ]
+    }
+  },
+  {
+    "id": "flour-grades-king",
+    "category": "nutrition",
+    "title": "Flour, middlings, bran, and sea biscuit",
+    "summary": "King describes bolting as sifting ground wheat through cloth of different grades. He distinguishes the fine flour used for bread and cakes from middlings used for hard or sea biscuit and the bran retained in the sifter.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 57,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 58,
+        "label": "Bran and cereal foods"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes bolting as sifting ground wheat through cloth of different grades. He distinguishes the fine flour used for bread and cakes from middlings used for hard or sea biscuit and the bran retained in the sifter.",
+      "aliases": [
+        "bolting",
+        "middlings",
+        "bran",
+        "wheat flour",
+        "sea biscuit",
+        "hardtack"
+      ]
+    }
+  },
+  {
+    "id": "barley-water-king",
+    "category": "nutrition",
+    "title": "Pearl barley, patent barley, and barley-water",
+    "summary": "King identifies patent barley as ground pearl barley and marks a difference between plain barley-water and a compound version flavored with dried fruit and licorice. Both appear in his sickroom diet discussion.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 58,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 59,
+        "label": "Compound barley-water and other uses"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King identifies patent barley as ground pearl barley and marks a difference between plain barley-water and a compound version flavored with dried fruit and licorice. Both appear in his sickroom diet discussion.",
+      "aliases": [
+        "barley water",
+        "pearl-barley",
+        "patent barley",
+        "compound barley-water"
+      ]
+    }
+  },
+  {
+    "id": "spurred-rye-king",
+    "category": "conditions",
+    "title": "Spurred rye (Ergot) in King’s food chapter",
+    "summary": "King calls affected rye spurred rye or ergot and distinguishes it from ordinary rye flour. He associates eating affected grain with convulsions and mortification of the limbs.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 59,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King calls affected rye spurred rye or ergot and distinguishes it from ordinary rye flour. He associates eating affected grain with convulsions and mortification of the limbs.",
+      "aliases": [
+        "ergot",
+        "spurred rye",
+        "ergotism",
+        "affected rye"
+      ]
+    },
+    "conditionGroup": "Other ailments",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 59,
+        "causePage": 59,
+        "causeLabel": "Exposure identified by King",
+        "cause": "King associates the severe signs with eating affected rye, not with ordinary rye bread.",
+        "treatmentPage": 59,
+        "observed": "The passage describes convulsions and mortification of the lower limbs after consumption of affected grain.",
+        "approach": "This food chapter identifies what King thought dangerous but does not set out treatment for the resulting illness."
+      }
+    ]
+  },
+  {
+    "id": "rice-corn-sickroom-king",
+    "category": "nutrition",
+    "title": "Rice-water, rice jelly, and corn gruel",
+    "summary": "King compares several textures and uses for rice and corn in his sickroom diet chapter. He discusses rice-water and rice jelly in connection with digestive complaints, and corn gruel for convalescents.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 60,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 61,
+        "label": "Corn as staple and polenta"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares several textures and uses for rice and corn in his sickroom diet chapter. He discusses rice-water and rice jelly in connection with digestive complaints, and corn gruel for convalescents.",
+      "aliases": [
+        "rice-water",
+        "rice jelly",
+        "Indian meal",
+        "corn gruel",
+        "maize",
+        "polenta"
+      ]
+    }
+  },
+  {
+    "id": "bread-fermentation-king",
+    "category": "nutrition",
+    "title": "Leaven, bread fermentation, and Graham bread",
+    "summary": "King explains rising dough as gas retained by gluten, then distinguishes conventional wheat bread from Graham bread containing bran. He discusses both baking and what he thought each bread did during digestion.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 61,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 63,
+        "label": "Brown or Graham bread"
+      },
+      {
+        "book": "king-1858",
+        "page": 64,
+        "label": "Toast and unfermented biscuit"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King explains rising dough as gas retained by gluten, then distinguishes conventional wheat bread from Graham bread containing bran. He discusses both baking and what he thought each bread did during digestion.",
+      "aliases": [
+        "bread fermentation",
+        "yeast",
+        "leaven",
+        "Graham bread",
+        "whole wheat"
+      ]
+    }
+  },
+  {
+    "id": "bakery-adulteration-king",
+    "category": "nutrition",
+    "title": "Alum, sour flour, and baker’s bread",
+    "summary": "King distinguishes his accusations of adulterating flour from his complaints about sour fermentation. He reports family anecdotes and names substances he believed some bakers used, including alum and copper sulfate.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 62,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 61,
+        "label": "The bakery discussion opens"
+      },
+      {
+        "book": "king-1858",
+        "page": 63,
+        "label": "Additional adulterants discussed"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes his accusations of adulterating flour from his complaints about sour fermentation. He reports family anecdotes and names substances he believed some bakers used, including alum and copper sulfate.",
+      "aliases": [
+        "alum in bread",
+        "sour flour",
+        "blue vitriol",
+        "bakery adulteration"
+      ]
+    }
+  },
+  {
+    "id": "sago-king",
+    "category": "nutrition",
+    "title": "Sago in King’s sickroom diet",
+    "summary": "King distinguishes sago flour, pearl sago, and larger-grain sago made from palm pith, and compares sago with arrowroot in his description of light foods for convalescents.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 65,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes sago flour, pearl sago, and larger-grain sago made from palm pith, and compares sago with arrowroot in his description of light foods for convalescents.",
+      "aliases": [
+        "sago flour",
+        "pearl sago",
+        "palm pith",
+        "arrowroot"
+      ]
+    }
+  },
+  {
+    "id": "scurvy-foods-king",
+    "category": "nutrition",
+    "title": "Potatoes, sauerkraut, and lemons in King’s scurvy notes",
+    "summary": "King lists potatoes and sauerkraut as antiscorbutic foods and later discusses lemon juice. He attributes the effect of the potato to citric acid; the card records that as his explanation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 66,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 74,
+        "label": "Lemon juice in scorbutic disease"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King lists potatoes and sauerkraut as antiscorbutic foods and later discusses lemon juice. He attributes the effect of the potato to citric acid; the card records that as his explanation.",
+      "aliases": [
+        "antiscorbutic",
+        "scurvy",
+        "potatoes",
+        "sauerkraut",
+        "lemon juice"
+      ]
+    }
+  },
+  {
+    "id": "vegetable-oyster-king",
+    "category": "nutrition",
+    "title": "Salsify, the “vegetable oyster”",
+    "summary": "King uses vegetable oyster for the long, tapering root of salsify, compares it with parsnip, and says the taste reminded him of oysters. The next page finishes the account.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 68,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 69,
+        "label": "Cooking and texture"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King uses vegetable oyster for the long, tapering root of salsify, compares it with parsnip, and says the taste reminded him of oysters. The next page finishes the account.",
+      "aliases": [
+        "salsify",
+        "vegetable oyster",
+        "Tragopogon porrifolius"
+      ]
+    }
+  },
+  {
+    "id": "copper-pickles-king",
+    "category": "nutrition",
+    "title": "Copper and the color of pickles",
+    "summary": "King distinguishes suspected intentional coloring from contact with copper or brass vessels. He presents both as ways pickles might acquire copper, not as reasons green color by itself would identify it.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 68,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 78,
+        "label": "Pickles and vinegar"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes suspected intentional coloring from contact with copper or brass vessels. He presents both as ways pickles might acquire copper, not as reasons green color by itself would identify it.",
+      "aliases": [
+        "copper pickles",
+        "green pickles",
+        "brass vessels",
+        "food adulteration"
+      ]
+    }
+  },
+  {
+    "id": "market-fruit-king",
+    "category": "nutrition",
+    "title": "Ripeness and fruit at nineteenth-century markets",
+    "summary": "King argues that ripe fruits should not be treated as one cause of bowel illness. He separately discusses bruised or deteriorating produce, unfamiliar quantities, and cases he associated with particular combinations of foods.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 71,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 70,
+        "label": "King introduces his four distinctions"
+      },
+      {
+        "book": "king-1858",
+        "page": 72,
+        "label": "Pear, peach, plum and cherry"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King argues that ripe fruits should not be treated as one cause of bowel illness. He separately discusses bruised or deteriorating produce, unfamiliar quantities, and cases he associated with particular combinations of foods.",
+      "aliases": [
+        "market fruit",
+        "fruit ripeness",
+        "overripe fruit",
+        "fruit and digestion"
+      ]
+    }
+  },
+  {
+    "id": "prunes-king",
+    "category": "nutrition",
+    "title": "Stewed prunes and other fruit preparations",
+    "summary": "King distinguishes raw plums, dried plums, and stewed prunes. He records using the cooked fruit when discussing constipation and describes prune tea as a separate drink for the sickroom.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 72,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 70,
+        "label": "Cooked and dried apples"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes raw plums, dried plums, and stewed prunes. He records using the cooked fruit when discussing constipation and describes prune tea as a separate drink for the sickroom.",
+      "aliases": [
+        "prunes",
+        "plums",
+        "prune tea",
+        "stewed fruit",
+        "constipation"
+      ]
+    }
+  },
+  {
+    "id": "condiments-king",
+    "category": "nutrition",
+    "title": "Beaumont and six groups of condiments",
+    "summary": "King quotes William Beaumont and arranges seasonings into six groups, from salt and acids to oils, sweeteners, pungent spices, and prepared sauces. Later pages discuss the period concern that powdered seasonings could be adulterated.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 77,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 76,
+        "label": "How King defines a condiment"
+      },
+      {
+        "book": "king-1858",
+        "page": 78,
+        "label": "Vinegar and suspected mineral acids"
+      },
+      {
+        "book": "king-1858",
+        "page": 79,
+        "label": "Mustard and horseradish"
+      },
+      {
+        "book": "king-1858",
+        "page": 80,
+        "label": "Nutmeg, pepper, cloves and cinnamon"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King quotes William Beaumont and arranges seasonings into six groups, from salt and acids to oils, sweeteners, pungent spices, and prepared sauces. Later pages discuss the period concern that powdered seasonings could be adulterated.",
+      "aliases": [
+        "condiments",
+        "William Beaumont",
+        "salt",
+        "vinegar",
+        "spices"
       ]
     }
   }

@@ -358,6 +358,190 @@
     ]
   },
   {
+    "id": "king-1858-vegetable-foods",
+    "book": "king-1858",
+    "title": "King on grains, bread, fruit, and seasonings",
+    "first": 56,
+    "last": 80,
+    "method": "Digital pages 56–80 (printed pages 50–74), reviewed in sequence from the transcription. The notes follow the plant-food chapters through the ongoing seasoning discussion.",
+    "pages": [
+      {
+        "page": 56,
+        "text": "Figure 5 illustrates starch. King distinguishes several grain and tuber sources from plant gums, then compares sugar as food with Liebig’s interpretation and raises concerns about added confectionery dyes."
+      },
+      {
+        "page": 57,
+        "text": "Names several nineteenth-century pigments before comparing molasses and honey. He discusses fillings or dilutions in honey and begins explaining how wheat is ground and sorted by fineness."
+      },
+      {
+        "page": 58,
+        "text": "Completes the account of bran. King compares oat bread and gruel, distinguishes pearl barley from patent barley, and introduces plain barley-water as a period sickroom drink."
+      },
+      {
+        "page": 59,
+        "text": "Continues barley-water, including the compound version with licorice and dried fruit. King then distinguishes ergot-affected rye from ordinary rye, records a rash some people experienced after buckwheat cakes, and begins the rice account."
+      },
+      {
+        "page": 60,
+        "text": "Describes rice-water, rice jelly, and puddings before turning to maize. King compares corn gruel, mush, and bread and records differences in how people tolerated them."
+      },
+      {
+        "page": 61,
+        "text": "Finishes corn with polenta and a household cost calculation. King then describes the role of leaven and retained gas in wheat dough and opens his criticism of commercial bread."
+      },
+      {
+        "page": 62,
+        "text": "Separates sour flour and fermentation from what King believed was adulteration. He recounts seeing families change from purchased to home-baked bread; the account is anecdotal."
+      },
+      {
+        "page": 63,
+        "text": "Discusses more suspected adulterants and period tests, then compares fermentation and storage. King distinguishes bran-containing Graham bread from finer wheat bread."
+      },
+      {
+        "page": 64,
+        "text": "Continues toast and fresh bread before distinguishing moldy bread, unfermented biscuit, pastry, fritters, and several puddings and batters."
+      },
+      {
+        "page": 65,
+        "text": "Records King’s observations about gingerbread and seasickness, then identifies three grades of sago. Opens Chapter V with potato texture and cooking."
+      },
+      {
+        "page": 66,
+        "text": "Explains how swollen starch relates to mealy versus waxy potatoes. King compares sweet potatoes and Jerusalem artichokes, then describes cabbage and sauerkraut as shipboard food."
+      },
+      {
+        "page": 67,
+        "text": "Compares brassicas, globe artichoke, asparagus, greens, beets, and turnips. King notes asparagus’s effect on urine odor and describes different greens as foods and remedies."
+      },
+      {
+        "page": 68,
+        "text": "Discusses parsnips, carrots, radishes, cucumbers, tomatoes, eggplant, and salsify. King separately raises concerns about added copper color and contact with copper or brass vessels."
+      },
+      {
+        "page": 69,
+        "text": "Finishes salsify and discusses the difficulty of distinguishing edible and poisonous mushrooms. Moves through onions, leek, shallot, garlic, peas, beans, celery, and lettuce."
+      },
+      {
+        "page": 70,
+        "text": "Continues lettuce and cresses, notes oxalic acid in rhubarb stalks, and compares raw and cooked apples. Begins King’s argument against blaming ripe fruits as a class for bowel disease."
+      },
+      {
+        "page": 71,
+        "text": "Distinguishes underripe produce, deteriorating produce, quantity, and food combinations. King uses anecdotes to illustrate the distinctions and calls for better oversight of market produce."
+      },
+      {
+        "page": 72,
+        "text": "Compares pears, peaches, and plums, raw and cooked. King separates dried plums from stewed prunes and prune tea, then discusses cherries and begins dates."
+      },
+      {
+        "page": 73,
+        "text": "Covers dates, quince, red and black currants, cranberries, gooseberries, and whortleberries. King distinguishes fresh berries and sauces from dried preparations and ends by introducing grapes."
+      },
+      {
+        "page": 74,
+        "text": "Continues grapes and raisins and discusses figs, oranges, lemons, and limes. King distinguishes fruit pulp, juice, peel, and the citric acid sometimes substituted for lemon juice."
+      },
+      {
+        "page": 75,
+        "text": "Closes the lime discussion and compares pineapple, strawberry, raspberry, melons, pumpkins, squash, and mulberries as foods or sources of sickroom drinks."
+      },
+      {
+        "page": 76,
+        "text": "Finishes mulberries and discusses tamarind, oily nuts, coconut, bitter almonds, and chestnuts. King then defines condiments as flavoring and, in his interpretation, aids to digestion."
+      },
+      {
+        "page": 77,
+        "text": "Quotes William Beaumont on seasonings, groups them into six types, and discusses table salt, preserving salt, and the role King assigned to acid sauces."
+      },
+      {
+        "page": 78,
+        "text": "Separates culinary vinegar from its habitual use in attempts to lose weight. King discusses vinegar fraud and reports period tests involving acids rather than ordinary household inspection."
+      },
+      {
+        "page": 79,
+        "text": "Distinguishes mustard, horseradish, and ginger as pungent condiments with different sources and preparation traditions. King also records fillers and coloring used in commercial mustard."
+      },
+      {
+        "page": 80,
+        "text": "Continues King’s historical discussion of ginger, then describes nutmeg, pepper, cloves, and cinnamon. Includes his concerns about spent spices and substances used in ground pepper."
+      }
+    ],
+    "threads": [
+      {
+        "page": 56,
+        "label": "Starch and gum arabic",
+        "text": "King illustrates starch granules and distinguishes starchy foods from plant gums. He uses demulcent for a preparation intended to soothe an irritated surface.",
+        "topic": "starches-gums-king"
+      },
+      {
+        "page": 57,
+        "label": "Color in sweets",
+        "text": "King objects to colorants in sweets and names chrome yellow, vermilion, and Scheele’s green as examples. His account gives a window into nineteenth-century food adulteration debates.",
+        "topic": "dyed-candy-king"
+      },
+      {
+        "page": 58,
+        "label": "Plain and compound barley-water",
+        "text": "King identifies patent barley as ground pearl barley and marks a difference between plain barley-water and a compound version flavored with dried fruit and licorice. Both appear in his sickroom diet discussion.",
+        "topic": "barley-water-king"
+      },
+      {
+        "page": 59,
+        "label": "The danger King attributed to spurred rye",
+        "text": "King calls affected rye spurred rye or ergot and distinguishes it from ordinary rye flour. He associates eating affected grain with convulsions and mortification of the limbs.",
+        "topic": "spurred-rye-king"
+      },
+      {
+        "page": 60,
+        "label": "Rice and corn in the sickroom",
+        "text": "King compares several textures and uses for rice and corn in his sickroom diet chapter. He discusses rice-water and rice jelly in connection with digestive complaints, and corn gruel for convalescents.",
+        "topic": "rice-corn-sickroom-king"
+      },
+      {
+        "page": 61,
+        "label": "Why dough rises",
+        "text": "King explains rising dough as gas retained by gluten, then distinguishes conventional wheat bread from Graham bread containing bran. He discusses both baking and what he thought each bread did during digestion.",
+        "topic": "bread-fermentation-king"
+      },
+      {
+        "page": 62,
+        "label": "What King said about bakery adulteration",
+        "text": "King distinguishes his accusations of adulterating flour from his complaints about sour fermentation. He reports family anecdotes and names substances he believed some bakers used, including alum and copper sulfate.",
+        "topic": "bakery-adulteration-king"
+      },
+      {
+        "page": 66,
+        "label": "Period foods used for scurvy",
+        "text": "King lists potatoes and sauerkraut as antiscorbutic foods and later discusses lemon juice. He attributes the effect of the potato to citric acid; the card records that as his explanation.",
+        "topic": "scurvy-foods-king"
+      },
+      {
+        "page": 68,
+        "label": "Salsify and the name vegetable oyster",
+        "text": "King uses vegetable oyster for the long, tapering root of salsify, compares it with parsnip, and says the taste reminded him of oysters. The next page finishes the account.",
+        "topic": "vegetable-oyster-king"
+      },
+      {
+        "page": 71,
+        "label": "Ripeness, storage and market fruit",
+        "text": "King argues that ripe fruits should not be treated as one cause of bowel illness. He separately discusses bruised or deteriorating produce, unfamiliar quantities, and cases he associated with particular combinations of foods.",
+        "topic": "market-fruit-king"
+      },
+      {
+        "page": 72,
+        "label": "Prunes in the sickroom",
+        "text": "King distinguishes raw plums, dried plums, and stewed prunes. He records using the cooked fruit when discussing constipation and describes prune tea as a separate drink for the sickroom.",
+        "topic": "prunes-king"
+      },
+      {
+        "page": 77,
+        "label": "Six groups of seasonings",
+        "text": "King quotes William Beaumont and arranges seasonings into six groups, from salt and acids to oils, sweeteners, pungent spices, and prepared sauces. Later pages discuss the period concern that powdered seasonings could be adulterated.",
+        "topic": "condiments-king"
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",
