@@ -594,74 +594,64 @@
   {
     "id": "trall-cookbook-guide",
     "category": "nutrition",
-    "title": "Trall’s Hydropathic Cook-Book: food reform and recipes",
-    "summary": "Trall describes two projects in his preface: condensing the chemistry and physiology he believed relevant to diet, and offering recipes for readers unfamiliar with reform cooking. He explicitly treats food as part of the Water-Cure system, second to no other element, even water. The book’s contents separate discussions of ingredients and preservation from the recipe chapters; the index is the quicker way to find a particular ingredient. His longer encyclopedia includes a separate cookery division and is not the same book.",
+    "title": "Why Trall Put Chemistry Before Recipes",
+    "summary": "Trall considered food part of his water-cure system, not just something served alongside it. In the preface, he says he aims first to explain the chemistry and physiology behind his diet, then to show readers how to cook by those principles. The contents follow that plan: the opening chapters cover diet and food constituents; later chapters give recipes for breads, cakes, mushes and porridges. The final index even gives separate entries for apples as produce, prepared apples, apple bread, apple custard and apple pie. That structure makes the book both an argument for diet reform and a practical nineteenth-century cookbook.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 7,
-        "label": "Trall’s preface"
+        "label": "Preface: food and water-cure"
       },
       {
         "book": "trall-1854",
         "page": 19,
-        "label": "Opening of the contents"
+        "label": "Contents: early chapters on diet and food"
       },
       {
         "book": "trall-1854",
         "page": 21,
-        "label": "Cakes, biscuits, and related chapters"
+        "label": "Contents: cakes, mushes and porridges"
       },
       {
         "book": "trall-1854",
         "page": 225,
-        "label": "Opening of the index"
-      },
-      {
-        "book": "trall-encyclopedia-1854-v1",
-        "page": 22,
-        "label": "Hydropathic cookery in the encyclopedia contents"
+        "label": "Index: apple preparations"
       }
     ]
   },
   {
     "id": "trall-bread-kitchen",
     "category": "nutrition",
-    "title": "From potato bread to pumpkin bread",
-    "summary": "Trall treats bread as a family of doughs, not a single recipe. The rye-and-corn entry distinguishes stiff, rye-heavy dough that can be molded into loaves from softer, corn-heavy dough baked in a deep vessel. “Indian” here means cornmeal. He also records wheat doughs mixed with potato or cooked apple, a pumpkin version stiffened with cornmeal, and a rice bread that still contains wheat. His earlier page on flour shows why he spent time on the grain itself: he suspected stale or adulterated meal.",
+    "title": "Potato, Apple and Pumpkin Bread in Trall’s Kitchen",
+    "summary": "These were grain breads made with cooked produce, not modern sweet quick breads. Trall sieved boiled potato into flour or meal, combined cooked apple pulp with wheat flour or meal, and thickened stewed pumpkin with cornmeal and wheat flour before adding potato yeast. His opening distinction explains the method: fermented bread gets its lift from yeast; chemically raised bread uses acids and alkalis; unleavened bread uses neither. The produce changes the dough, but the recipes still belong to his fermented-bread category.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 152,
-        "label": "Opening of Bread and Bread-Making"
-      },
-      {
-        "book": "trall-1854",
-        "page": 159,
-        "label": "Flour and setting the sponge"
+        "label": "Three kinds of bread"
       },
       {
         "book": "trall-1854",
         "page": 167,
-        "label": "Bread variations"
+        "label": "Recipes 14, 16 and 17"
       }
     ]
   },
   {
     "id": "trall-fruit-table",
     "category": "nutrition",
-    "title": "Fruit as food, not just a preserve",
-    "summary": "Trall argues that cookbooks treated fruit largely as the raw material for candy, brandied pickles, jams, and marmalade. He begins his counterexample with baked apples, comparing moderately tart and juicy sweet varieties, then moves to stewed and boiled fruit. The chapter’s point is not to invent an elaborate preserve; it is to show how ordinary fruit could be served directly at the table.",
+    "title": "Fruit at the Table, Not Just in the Jam Jar",
+    "summary": "Trall complained that cookbooks treated fruit mainly as raw material for sweets and preserves. His own fruit chapter opens with plain baked and stewed apples. For baking he distinguishes moderately tart apples from juicy sweet ones, giving the latter more time; for stewing he notes that sweet apples tend to darken even though some diners prefer them. The contents then range from uncooked peaches to berries and even tomatoes. The reform is not a ban on sugar: Trall still allows sugar to taste in his stewed green apples.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 22,
-        "label": "Prepared fruits in the contents"
+        "label": "Contents of the prepared-fruits chapter"
       },
       {
         "book": "trall-1854",
         "page": 205,
-        "label": "Opening of Prepared Fruits and baked apples"
+        "label": "Opening of Chapter XIII; recipes 201–202"
       }
     ]
   },
@@ -1068,23 +1058,28 @@
   {
     "id": "digestive-system",
     "category": "anatomy",
-    "title": "Digestive system",
-    "summary": "Follow Trall’s Fig. 93 as a route: food travels from the mouth through the pharynx and esophagus, into the stomach, then through the small and large intestines. The liver, gallbladder and pancreas join the work through ducts rather than by passing food through their own tissue. Trall sometimes called successive portions of the small intestine ‘stomachs’ in a functional sense; the drawing does not show three extra stomach organs.",
+    "title": "The Digestive Tract Is a Route, Not a Single Organ",
+    "summary": "Follow the route through Trall’s figures: food passes from the throat into the esophagus, enters the stomach, and exits through the pylorus into the duodenum. His drawing shows the liver and gallbladder beside the tract, but food does not pass through either organ; their ducts deliver bile to the small intestine. Trall compares the later intestinal segments to extra stomachs to emphasize that digestion continues past the stomach. That is a metaphor, not a claim that a person has four stomachs.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 130,
-        "label": "Mouth and pharynx"
+        "label": "Figure 86: mouth, throat, and esophagus"
       },
       {
         "book": "trall-1854",
         "page": 134,
-        "label": "Stomach and duodenum"
+        "label": "Stomach opening into the duodenum"
+      },
+      {
+        "book": "trall-1854",
+        "page": 142,
+        "label": "Ducts and divisions of the intestine"
       },
       {
         "book": "trall-1854",
         "page": 143,
-        "label": "Illustrated alimentary canal"
+        "label": "Figure 93 and the multiple-stomach analogy"
       }
     ],
     "reference": {
@@ -1111,18 +1106,18 @@
   {
     "id": "stomach",
     "category": "anatomy",
-    "title": "Stomach",
-    "summary": "Trall’s drawing names the entrance from the esophagus, the small and large curves of the stomach, and the pylorus where it opens into the duodenum. He illustrates circular and longitudinal muscle fibers and describes their different effects on the shape of the stomach during mixing. In the facing view, the folded stomach lining and the folds of the duodenum are separate landmarks. The figure is useful even where the text incorrectly describes the stomach lining as having villi.",
+    "title": "How the Stomach Mixes Food and Releases It",
+    "summary": "In Trall’s diagram, food enters through the opening he calls the cardiac orifice. The name refers to its location, not to a passage through the heart. Longitudinal muscle shortens the stomach wall while circular muscle narrows it, helping turn and squeeze the contents. At the other end, the pylorus controls passage into the duodenum. The numbered drawing also identifies the folds of the stomach lining, called rugae; these are not the absorptive villi characteristic of the small intestine, despite Trall’s use of the word for the stomach lining.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 134,
-        "label": "Stomach, pylorus, and duodenum"
+        "label": "Stomach openings and muscle layers"
       },
       {
         "book": "trall-1854",
         "page": 135,
-        "label": "Trall on the stomach wall and gastric juice"
+        "label": "Figure 89: lining and pylorus"
       }
     ],
     "reference": {
@@ -1148,28 +1143,28 @@
   {
     "id": "small-intestine",
     "category": "anatomy",
-    "title": "Small intestine",
-    "summary": "The duodenum starts at the outlet of the stomach; the jejunum and ileum follow it. Trall shows circular folds inside the jejunum in Fig. 94 and lacteal branches on adjacent leaves. Lacteals are lymph vessels that take up much of the digested fat; those terms do not mean all absorbed nutrients go through lymph. The drawings help explain how the small intestine is both a passage and an absorptive surface.",
+    "title": "Three Parts of the Small Intestine",
+    "summary": "Trall names the duodenum, jejunum and ileum in the order food reaches them. The duodenum receives stomach contents and secretions from the pancreas and bile duct. His next drawing shows folds running across the inside of the jejunum, which he says slow the progress of its contents without stopping them. Those folds help explain why it would be misleading to picture the small intestine as the smooth pipe drawn in a simple whole-body diagram.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 140,
-        "label": "The duodenum"
+        "label": "Chyme passing into the duodenum"
       },
       {
         "book": "trall-1854",
-        "page": 143,
-        "label": "The alimentary canal"
+        "page": 142,
+        "label": "Names of the three segments and duct openings"
       },
       {
         "book": "trall-1854",
         "page": 144,
-        "label": "The jejunum and its folds"
+        "label": "Figure 94: folds inside the jejunum"
       }
     ],
     "reference": {
       "kind": "Digestive anatomy",
-      "meaning": "The small intestine follows the stomach and absorbs most of the nutrients from food. Its three sections are the duodenum, jejunum, and ileum.",
+      "meaning": "The part of the digestive tract that absorbs most nutrients.",
       "aliases": [
         "small bowel",
         "duodenum",
@@ -1192,23 +1187,13 @@
   {
     "id": "large-intestine",
     "category": "anatomy",
-    "title": "Large intestine",
-    "summary": "Trall’s Fig. 98 traces the large intestine from the cecum to the ascending, transverse (called its ‘arch’), and descending colon, then the sigmoid and rectum. He explicitly says the sigmoid is not well represented. The plate gives the physical route, while King’s diarrhea and constipation entries show how period observers described changes in stool and bowel habits. Trall’s nearby theory of stool formation is not modern physiology.",
+    "title": "Trace the Large Intestine Around the Abdomen",
+    "summary": "Trall’s Figure 98 starts the large intestine at the cecum, the pouch where the small intestine empties. From there the colon rises on the right, crosses the abdomen, and descends on the left before bending into the sigmoid colon and ending at the rectum. Trall calls the sigmoid flexure poorly represented in his own plate. His drawing is useful for tracing the route, but his separate theory that refined flour was a major cause of numerous bowel ailments is not part of the anatomy.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 148,
-        "label": "Trall’s large-intestine illustration"
-      },
-      {
-        "book": "king-1858",
-        "page": 429,
-        "label": "Diarrhea"
-      },
-      {
-        "book": "king-1858",
-        "page": 433,
-        "label": "Constipation"
+        "label": "Figure 98 and Trall’s discussion of bowel disease"
       }
     ],
     "reference": {
@@ -1410,28 +1395,23 @@
   {
     "id": "trachea-and-bronchi",
     "category": "anatomy",
-    "title": "Trachea and bronchi",
-    "summary": "Trall’s Fig. 86 distinguishes the trachea, No. 9, from the esophagus, No. 12. The trachea is the front air passage and divides into a main bronchus for each lung; the esophagus behind it carries swallowed material. Searle’s second plate carries the drawing further, showing the branching windpipe apart from nearby blood vessels. King’s looser use of ‘windpipe’ in his bronchitis entry can include these branches.",
+    "title": "The Windpipe and the Food Pipe Are Not the Same Tube",
+    "summary": "A side view in Trall puts two tubes close together: the trachea in front and the esophagus behind it. The trachea continues toward the lungs and splits into the right and left main bronchi; the esophagus continues to the stomach. Trall’s preceding discussion describes how the airway is protected during the brief passage of food through the throat. Read those two pages together to see why the throat acts as a crossroads rather than a single passage to the chest.",
     "refs": [
       {
         "book": "trall-1854",
+        "page": 129,
+        "label": "Airway protection during swallowing"
+      },
+      {
+        "book": "trall-1854",
         "page": 130,
-        "label": "Figure 86: trachea and esophagus"
-      },
-      {
-        "book": "king-1858",
-        "page": 270,
-        "label": "King’s entry on the bronchial tubes"
-      },
-      {
-        "book": "searle-1860",
-        "page": 19,
-        "label": "Explanation of plate II"
+        "label": "Figure 86, labels 9 and 12"
       }
     ],
     "reference": {
       "kind": "Respiratory anatomy",
-      "meaning": "The trachea, or windpipe, carries air from the larynx toward the lungs. It divides into two main bronchi, one to each lung, which branch into smaller airways.",
+      "meaning": "The trachea is the main airway into the chest; the bronchi are its branches into the lungs.",
       "aliases": [
         "windpipe",
         "airway",
@@ -1502,18 +1482,18 @@
   {
     "id": "mouth-and-salivary-glands",
     "category": "anatomy",
-    "title": "Mouth and salivary glands",
-    "summary": "Trall’s Fig. 83 identifies three major salivary glands on one side: the parotid near the ear, the submaxillary under the jaw (now submandibular), and the sublingual under the tongue. He draws the first two glands’ ducts separately. Fig. 86 shows the tongue and glands in relation to the throat. Taken together, the figures show how saliva enters the mouth where food is chewed, rather than arriving from the stomach.",
+    "title": "Three Salivary Glands, Three Locations",
+    "summary": "Trall’s Figure 83 labels the large parotid gland and its duct separately from the submaxillary gland and its duct. Submaxillary is the older name for submandibular, which means beneath the jaw. The third major gland, the sublingual, sits under the tongue, as the next side-view plate makes clear. Glands make saliva; ducts deliver it into the mouth, where it moistens food and helps form a swallowable mass.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 127,
-        "label": "Figure 83: salivary glands beside the teeth and chewing discussion"
+        "label": "Figure 83: glands and ducts"
       },
       {
         "book": "trall-1854",
         "page": 130,
-        "label": "Figure 86: tongue and glands"
+        "label": "Figure 86, labels 4 and 5"
       }
     ],
     "reference": {
@@ -1542,28 +1522,28 @@
   {
     "id": "esophagus",
     "category": "anatomy",
-    "title": "Esophagus",
-    "summary": "Trall calls swallowing ‘deglutition.’ He distinguishes chewing, which a person can pause at will, from the rapid passage through the pharynx, when openings toward the nose and airway close. His Fig. 86 shows the esophagus behind the trachea; Fig. 93 follows the separate food tube down to the stomach. The figures make the spatial distinction that the older term alone does not explain.",
+    "title": "What Happens After Food Leaves the Mouth",
+    "summary": "Trall separates voluntary chewing from the rapid movement of food through the throat. His drawing shows where the esophagus continues behind the trachea once the paths separate. The esophagus moves food by waves of muscular contraction rather than depending on gravity; Trall’s stomach plate follows it to its opening into the stomach. The esophagus does not deliver food directly to the duodenum: that is the job of the stomach outlet.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 129,
-        "label": "Trall on deglutition, or swallowing"
+        "label": "Chewing and the swallowing reflex"
       },
       {
         "book": "trall-1854",
         "page": 130,
-        "label": "Figure 86: the esophagus behind the trachea"
+        "label": "Figure 86: position of the esophagus"
       },
       {
         "book": "trall-1854",
-        "page": 143,
-        "label": "Figure 93: the alimentary canal"
+        "page": 134,
+        "label": "Esophagus and stomach inlet"
       }
     ],
     "reference": {
       "kind": "Digestive anatomy",
-      "meaning": "The esophagus is the muscular tube that carries swallowed food and drink from the throat to the stomach. Waves of muscle contraction, called peristalsis, move the contents downward.",
+      "meaning": "A muscular tube behind the windpipe; it carries food and drink, not air.",
       "aliases": [
         "oesophagus",
         "gullet",
@@ -1587,23 +1567,18 @@
   {
     "id": "liver-and-bile",
     "category": "anatomy",
-    "title": "Liver and bile",
-    "summary": "Trall’s drawing sets the gallbladder against the underside of the liver. He knew that bile entered the intestine, but much of his discussion asks whether it was merely waste being expelled. He allowed that it might affect fatty material, whereas today bile is understood to help emulsify fats so intestinal enzymes can digest them. Howard’s older account supplies another comparison without implying that either author had modern physiology.",
+    "title": "Why Trall Disagreed With the Bile-Duct Experiments",
+    "summary": "Experimenters Trall cites tied animals’ common bile ducts and later failed to find chyle, the milky fluid associated with fat absorption, in the intestines or lacteals. They took that as evidence that bile was needed for the process. Trall argued the operation itself might have interrupted digestion through inflammation and fever; he considered bile mainly waste. Modern physiology distinguishes the two roles: bile carries waste products and its bile salts also help the intestine absorb fats. The argument is an early example of how a result can have more than one explanation.",
     "refs": [
       {
         "book": "trall-1854",
-        "page": 136,
-        "label": "Liver and gallbladder beside the stomach"
+        "page": 135,
+        "label": "Figure 89: bile enters the duodenum"
       },
       {
         "book": "trall-1854",
         "page": 141,
-        "label": "Trall’s historical debate over the function of bile"
-      },
-      {
-        "book": "howard-1832-v1",
-        "page": 33,
-        "label": "Howard on bile and digestion"
+        "label": "Competing explanations of the duct experiment"
       }
     ],
     "reference": {
@@ -1630,23 +1605,23 @@
   {
     "id": "gallbladder",
     "category": "anatomy",
-    "title": "Gallbladder",
-    "summary": "Find No. 5 in Trall’s Fig. 98 for the gallbladder and its ducts, and No. 6 for the adjacent pancreas. The gallbladder stores and concentrates bile that the liver makes; it does not make the bile itself. Trall’s Fig. 89 further distinguishes the hepatic duct from the liver and the cystic duct from the gallbladder as the two paths join toward the duodenum.",
+    "title": "Follow Bile From Liver to Gallbladder to Intestine",
+    "summary": "Trall’s stomach-and-duodenum plate labels the hepatic duct coming from the liver, the cystic duct coming from the gallbladder, and the common bile duct heading into the duodenum. The gallbladder stores and concentrates bile rather than making it. That explains why a drawing of the gallbladder merely attached beneath the liver, as in Trall’s next plate, is not enough to show how bile reaches the digestive tract.",
     "refs": [
       {
         "book": "trall-1854",
-        "page": 136,
-        "label": "Gallbladder in connection with the liver"
+        "page": 135,
+        "label": "Figure 89: hepatic, cystic, and common bile ducts"
       },
       {
         "book": "trall-1854",
-        "page": 148,
-        "label": "Figure 98: gallbladder and ducts, No. 5"
+        "page": 136,
+        "label": "Gallbladder beneath the liver"
       }
     ],
     "reference": {
       "kind": "Digestive anatomy",
-      "meaning": "The gallbladder sits beneath the liver. It stores bile made by the liver and releases it through a duct into the small intestine, where the bile helps digest fats.",
+      "meaning": "A bile-storage sac tucked beneath the liver.",
       "aliases": [
         "gall bladder",
         "gall-bladder",
@@ -1668,28 +1643,23 @@
   {
     "id": "pancreas",
     "category": "anatomy",
-    "title": "Pancreas",
-    "summary": "Trall puts the pancreas behind the stomach among the organs surrounding the duodenum and labels its duct in Fig. 98. He likens its digestive juice to saliva and locates where it enters the intestine near the bile duct. In modern terms, this is the exocrine function: enzymes and bicarbonate carried in ducts to aid digestion. The gland’s separate hormone-producing function does not send its products through that duct.",
+    "title": "Where the Pancreas Delivers Its Digestive Juice",
+    "summary": "The pancreas lies near the stomach, but Trall’s Figure 89 shows its duct emptying into the duodenum, not into the stomach. He notes that the bile duct reaches the intestine at the same point and compares pancreatic juice with saliva. Modern physiology explains the broader job Trall was trying to describe: pancreatic enzymes digest carbohydrates, fats and proteins, and bicarbonate helps neutralize the acid arriving from the stomach.",
     "refs": [
       {
         "book": "trall-1854",
-        "page": 136,
-        "label": "Pancreas, duodenum, and neighboring organs"
+        "page": 135,
+        "label": "Figure 89: pancreatic and bile duct openings"
       },
       {
         "book": "trall-1854",
         "page": 142,
-        "label": "Trall on pancreatic juice and the duodenum"
-      },
-      {
-        "book": "trall-1854",
-        "page": 148,
-        "label": "Figure 98: pancreas and duct, No. 6"
+        "label": "Trall’s description of pancreatic juice"
       }
     ],
     "reference": {
       "kind": "Digestive anatomy",
-      "meaning": "The pancreas makes digestive fluid containing enzymes that break down carbohydrates, proteins, and fats. The fluid travels through ducts into the first part of the small intestine, the duodenum.",
+      "meaning": "A gland with two kinds of output: digestive secretions sent to the intestine and hormones, such as insulin, released into the bloodstream.",
       "aliases": [
         "pancreatic duct",
         "pancreatic juice",
@@ -1746,9 +1716,9 @@
   },
   {
     "id": "still-anatomy-and-art",
-    "title": "Andrew Taylor Still: Anatomy as a working picture",
+    "title": "The body as a living picture in Still’s anatomy lessons",
     "category": "physicians",
-    "summary": "Still told students to carry in mind the kind of living picture a painter holds before applying a brush. He names joints, ligaments, glands, arteries, veins, lymphatics and layers of fascia, asking how each structure is supplied and what it does. His preface distinguishes this method from a rulebook that says which structure to manipulate for a named disease. The analogy explains Still’s teaching goal; it does not establish the broad medical claims he made for his system.",
+    "summary": "Still compared a student’s knowledge of anatomy to a painter’s mental picture of a subject. He wanted students to remember not only where ligaments, arteries, glands and layers of fascia lay, but also how each part was supplied and what it did. This is why the preface refuses to give a list of bones to pull or push for named diseases: the book sets out his principles rather than a set of maneuvers.",
     "refs": [
       {
         "book": "still-1899",
@@ -1769,9 +1739,9 @@
   },
   {
     "id": "still-fascia-in-history",
-    "title": "Fascia in Still’s 1899 book",
+    "title": "What Still meant by fascia, and where his theory went beyond anatomy",
     "category": "anatomy",
-    "summary": "Still gave the connective tissues that surround and divide structures their own chapter. The historical value of this chapter is in how prominently he placed fascia in his system. His broader claims about disease are not established anatomical findings. McConnell’s introduction is a useful companion for identifying which ideas about tissue structure and disorder were shared with Still’s school at the time.",
+    "summary": "Still notices that fascia surrounds and extends into muscles, and discusses it alongside vessels and lymphatics. He then makes a much bigger leap, treating fascia as central to disease and to his spiritual understanding of the body. McConnell’s introduction shows another early osteopathic explanation: he blamed displaced or strained tissues for disturbing blood, lymph and nerves. These pages separate a description of where tissue lies from the authors’ much broader explanations of illness.",
     "refs": [
       {
         "book": "still-1899",
@@ -4352,23 +4322,23 @@
   {
     "id": "spleen",
     "category": "anatomy",
-    "title": "The Spleen Beside the Stomach in Trall’s Anatomical Plates",
-    "summary": "Trall’s Figure 91 identifies the spleen at No. 5 among the stomach’s neighboring organs and blood vessels. Figure 98 identifies it at No. 3 next to the stomach. Its appearance in the digestive-region drawing locates the organ; it does not mean food passes through the spleen.",
+    "title": "The Spleen Sits Beside the Stomach, Not Inside the Digestive Tract",
+    "summary": "Trall placed the spleen beside the stomach in one plate to show their blood supply, and labeled it again in a broader view of the abdomen. Trace the labeled organs in the second plate: the stomach continues into the duodenum, while the spleen has no opening into that path. The distinction matters because a plate of the digestive region may also contain organs with other jobs. The spleen filters blood and participates in immune responses; it does not deliver digestive juices.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 136,
-        "label": "Figure 91: spleen labeled No. 5"
+        "label": "Figure 90: blood vessels and neighboring organs"
       },
       {
         "book": "trall-1854",
         "page": 148,
-        "label": "Figure 98: spleen labeled No. 3"
+        "label": "Figure 98: spleen beside, not in, the food route"
       }
     ],
     "reference": {
       "kind": "Anatomy",
-      "meaning": "An organ in the upper left abdomen involved in filtering blood and in immune function. It sits close to the stomach but is not part of the digestive tract.",
+      "meaning": "An organ in the upper left abdomen near the stomach.",
       "aliases": [
         "splenic"
       ],
@@ -4381,28 +4351,23 @@
   {
     "id": "lacteals",
     "category": "anatomy",
-    "title": "Lacteals",
-    "summary": "Trall shows lymph vessels emerging from the small intestine, gathering through the mesentery, then joining larger vessels that drain through the thoracic duct into venous blood. Howard’s older ‘absorbents’ vocabulary describes this same route when applied to lacteals. They are intestinal lymph vessels that carry much of the fat absorbed from a meal, rather than a separate passage for the food itself.",
+    "title": "The Lymphatic Route for Dietary Fat",
+    "summary": "Trall describes intestinal lacteals looking swollen with pale chyle after a meal. His diagrams follow smaller vessels through the intestinal wall into the mesentery, through lymph nodes, and then up the thoracic duct. The duct empties where the left internal jugular and subclavian veins join. The sequence shows why the lacteal route is not the same as the direct route into intestinal blood capillaries: much of the fat absorbed from a meal travels first through lymph.",
     "refs": [
       {
         "book": "trall-1854",
         "page": 145,
-        "label": "Small and large branches of the lacteals"
+        "label": "Small lacteal vessels merge into larger branches"
       },
       {
         "book": "trall-1854",
         "page": 146,
-        "label": "Mesenteric glands and their vessels"
+        "label": "Figures 96–97: mesenteric nodes and chyle receptacle"
       },
       {
         "book": "trall-1854",
         "page": 147,
-        "label": "Thoracic duct and the wider pathway"
-      },
-      {
-        "book": "howard-1832-v1",
-        "page": 28,
-        "label": "Lacteal absorbents and their route"
+        "label": "Thoracic duct and entry into the veins"
       }
     ],
     "reference": {
@@ -4427,23 +4392,28 @@
   {
     "id": "mesentery",
     "category": "anatomy",
-    "title": "Mesentery",
-    "summary": "The mesentery is the fold that supports the intestines and carries their blood, lymph vessels and nerves. Trall describes the lacteals joining within this fold and two rows of ‘mesenteric glands,’ the smaller group nearer the intestine. The old term ‘glands’ here refers to lymph nodes, not digestive glands that empty into the bowel.",
+    "title": "The Mesentery Carries Vessels to and From the Bowel",
+    "summary": "Trall’s plates show lymphatic vessels passing out of the intestine and between the layers of the mesentery, where they travel through groups of nodes. The mesentery is the fold of tissue that attaches the bowel to the abdominal wall and carries vessels and nerves. The fold is not itself a vessel; it is the support through which those vessels pass. Figure 97 follows the lymph route beyond the fold into the thoracic duct.",
     "refs": [
       {
         "book": "trall-1854",
+        "page": 145,
+        "label": "Intestinal vessels entering the mesenteric fold"
+      },
+      {
+        "book": "trall-1854",
         "page": 146,
-        "label": "Mesenteric vessels and glands"
+        "label": "Vessels and nodes within the mesentery"
       },
       {
         "book": "trall-1854",
         "page": 147,
-        "label": "Description of the two sets of glands"
+        "label": "Figure 97: drainage beyond the mesentery"
       }
     ],
     "reference": {
       "kind": "Anatomy",
-      "meaning": "A fold of tissue that supports the intestines and carries vessels, lymphatics, and nerves. The mesentery is not inside the passage through which food moves.",
+      "meaning": "A supporting fold, not part of the hollow passage through which food moves.",
       "aliases": [
         "intestinal support",
         "mesenteric vessels",
@@ -8816,8 +8786,8 @@
   {
     "id": "x-rays-early-medicine",
     "category": "physicians",
-    "title": "X-rays in early medical books",
-    "summary": "Still’s 1899 volume ends with an institutional announcement of a Roentgen machine. McConnell reports its use at the American School of Osteopathy, attaching interpretations that belong to that school’s practice. The later Thomas text discusses X-rays for locating some kidney stones, showing how authors began linking the images to clinical questions.",
+    "title": "Early X-rays: from an infirmary notice to a kidney-stone chapter",
+    "summary": "An 1899 notice at the back of Still’s book advertises a new Roentgen apparatus for examining difficult surgical cases. The same year, McConnell says his school used X-rays to examine pelvic bones and interpreted the images through its theory of displacement. By 1907 Thomas described using X-rays to look for a urinary stone when the symptoms were less obvious. One is an institutional advertisement; the other two show how writers interpreted and used images.",
     "refs": [
       {
         "book": "still-1899",
@@ -9177,8 +9147,8 @@
   {
     "id": "vermiform-appendix",
     "category": "anatomy",
-    "title": "Vermiform appendix",
-    "summary": "Still gives the appendix a section within his chapter on reasoning and discusses surgery and possible functions. His text asks whether the structure contracts in particular ways; those questions illustrate the historical debate and should not be confused with settled anatomy.",
+    "title": "The appendix: an autopsy finding and Still’s explanation were not the same",
+    "summary": "Still reports that seeds and other material had sometimes been found inside the appendix at autopsy. He then asks whether its opening has a sphincter like those elsewhere in the digestive tract and whether it can expel those contents. The finding and the explanation are different things: seeing seeds did not establish that they caused the inflammation or that the appendix worked the way he proposed.",
     "refs": [
       {
         "book": "still-1899",
