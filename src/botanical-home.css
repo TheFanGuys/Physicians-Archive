@@ -51,8 +51,7 @@
  .cover-index a{font-size:14px;min-height:40px}
 }
 @media(max-width:570px){
- .cover-heading p{max-width:24ch;margin:0 auto 14px;text-wrap:balance}
- .cover-heading p br{display:none}
+ .cover-heading p{max-width:260px;margin:0 auto 14px;text-wrap:balance}
  .cover-content #search{background:#fff4d7ee}
  .cover-content #search input::placeholder{letter-spacing:-.025em}
 }
