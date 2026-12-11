@@ -1745,7 +1745,27 @@
     "buchan-cold-bath-discrimination-buchan-1825",
     "gunn1834-tennessee-edition",
     "gunn1834-medicine-not-secret",
-    "gunn1834-body-mind"
+    "gunn1834-body-mind",
+    "clinical-thermometer",
+    "scudder-evidence-and-observation",
+    "howard-two-volume-guide",
+    "howard-materia-medica",
+    "animal-heat",
+    "thomson-two-parts",
+    "thomson-patent-accounts",
+    "mcconnell-and-still",
+    "spine-and-curvature",
+    "thoracic-duct",
+    "physiomedicalism-vital-force",
+    "nerve-cell-plate",
+    "just-and-lust",
+    "fruit-culture-in-just",
+    "scarlet-fever",
+    "skin-desquamation",
+    "beard-family-medical-education",
+    "scudder-three-reference-books",
+    "fyfe-and-scudder",
+    "webster-clinical-index"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -3134,7 +3154,27 @@
     "buchan-cold-bath-discrimination-buchan-1825",
     "gunn1834-tennessee-edition",
     "gunn1834-medicine-not-secret",
-    "gunn1834-body-mind"
+    "gunn1834-body-mind",
+    "clinical-thermometer",
+    "scudder-evidence-and-observation",
+    "howard-two-volume-guide",
+    "howard-materia-medica",
+    "animal-heat",
+    "thomson-two-parts",
+    "thomson-patent-accounts",
+    "mcconnell-and-still",
+    "spine-and-curvature",
+    "thoracic-duct",
+    "physiomedicalism-vital-force",
+    "nerve-cell-plate",
+    "just-and-lust",
+    "fruit-culture-in-just",
+    "scarlet-fever",
+    "skin-desquamation",
+    "beard-family-medical-education",
+    "scudder-three-reference-books",
+    "fyfe-and-scudder",
+    "webster-clinical-index"
   ],
   "unresolved": [
     {
@@ -4873,6 +4913,25 @@
           "subject": "Madisonville title and copyright leaves",
           "why": "Let readers see the imprint and the earlier copyright date separately",
           "sourceLead": "Gunn 1834 front matter"
+        }
+      ]
+    },
+    {
+      "start": 120,
+      "end": 139,
+      "sha": "99de850944dd0f18d9e86f35ccf9aad097915905",
+      "imageNeeds": [
+        {
+          "id": "thoracic-duct",
+          "subject": "Trall’s intestinal absorbent or lacteal visualization",
+          "why": "Shows the collection route and transition to the thoracic duct.",
+          "sourceLead": "Trall 1854 d146–147; select exact figure, retain its source caption."
+        },
+        {
+          "id": "nerve-cell-plate",
+          "subject": "Barker nerve-cell plate",
+          "why": "The card’s teaching is scale and should show the cells it names.",
+          "sourceLead": "Thurston 1900 d259; use plate index d429 to cross-check subject and attribution."
         }
       ]
     }

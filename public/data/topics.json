@@ -4838,8 +4838,8 @@
   {
     "id": "clinical-thermometer",
     "category": "conditions",
-    "title": "Temperature and the clinical thermometer",
-    "summary": "Scudder contrasts the older practice of feeling the surface by hand with use of the thermometer. A few pages earlier he compares temperature and pulse and records that the numbers do not change in lockstep, an example of separating two observations rather than treating them as the same sign. Munde’s earlier description pairs a sensation of heat with a rapid pulse, before the numerical emphasis in the later Scudder text. The two passages show the difference between recording impressions and measuring them.",
+    "title": "From Feeling the Skin to Measuring Its Temperature",
+    "summary": "Scudder compares an older bedside habit of judging warmth by touch with taking a thermometer reading. In another passage, pulse and temperature fail to rise and fall together. Munde’s earlier account records felt heat and rapid pulse without the same numerical comparison: perceived warmth, measured temperature and pulse are three distinct observations.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -4859,7 +4859,7 @@
     ],
     "reference": {
       "kind": "Clinical observation",
-      "meaning": "A thermometer gives a numerical temperature. It adds a measurement to what someone reports feeling or what an observer judges by touch.",
+      "meaning": "Scudder compares an older bedside habit of judging warmth by touch with taking a thermometer reading. In another passage, pulse and temperature fail to rise and fall together. Munde’s earlier account records felt heat and rapid pulse without the same numerical comparison: perceived warmth, measured temperature and pulse are three distinct observations.",
       "aliases": [
         "fever reading",
         "body temperature",
@@ -4874,8 +4874,8 @@
   {
     "id": "scudder-evidence-and-observation",
     "category": "physicians",
-    "title": "What counted as an observation in Scudder’s clinic",
-    "summary": "The chapter on methods asks where expressions of illness can be found. In the following pages, Scudder worries about reports that cannot be confirmed and stresses examination. The useful comparison is between his method of collecting evidence and the confidence with which he later interpreted some signs. Fyfe echoes the call for direct observation in his later account. Scudder’s general practice book frames the same issue as establishing a standard for what healthy structure and function look like.",
+    "title": "What Scudder Wanted a Clinician to Verify",
+    "summary": "Scudder asks where a sign of illness can be found and gives direct examination a role when a report cannot be confirmed. His later practice book adds a comparison with healthy structure and function, and Fyfe revisits observation. This emphasis on observing should be separated from whether a particular interpretation actually followed.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -4905,7 +4905,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Scudder separates what a person reports feeling from what the examiner can observe. Modern clinicians also use those two kinds of information, but test explanations differently.",
+      "meaning": "Scudder asks where a sign of illness can be found and gives direct examination a role when a report cannot be confirmed. His later practice book adds a comparison with healthy structure and function, and Fyfe revisits observation. This emphasis on observing should be separated from whether a particular interpretation actually followed.",
       "aliases": [
         "methods of diagnosis",
         "bedside observation"
@@ -4919,8 +4919,8 @@
   {
     "id": "howard-two-volume-guide",
     "category": "physicians",
-    "title": "Horton Howard’s two-volume manual",
-    "summary": "The introduction to Volume II tells readers that the principles were set out in the first volume. The change from Part I to Part II makes it possible to read Howard’s observations on the body separately from his proposed remedies. Compare the title leaves before relying on a citation that says only Howard, 1832.",
+    "title": "How Howard Divided His Two-Volume Medical Manual",
+    "summary": "Howard’s second-volume introduction sends the reader back to the first for the principles already stated. The shift makes it possible to compare the explanations of bodily function with the proposed remedies rather than read one as proof of the other. A citation needs the volume as well as the year.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -4940,7 +4940,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Howard’s first volume gives anatomy and his general theory; the second presents diseases, medicinal materials, and plates.",
+      "meaning": "Howard’s second-volume introduction sends the reader back to the first for the principles already stated. The shift makes it possible to compare the explanations of bodily function with the proposed remedies rather than read one as proof of the other. A citation needs the volume as well as the year.",
       "aliases": [
         "Horton Howard",
         "improved system of botanic medicine",
@@ -4955,8 +4955,8 @@
   {
     "id": "howard-materia-medica",
     "category": "preparations",
-    "title": "Materia medica in Howard’s Volume II",
-    "summary": "Howard’s section combines observation of the materials with practical knowledge taken from many writers. His atlas pages are later in the volume, so a printed note under a plate can point backward to the entry it depicts. The plate caption is not the full monograph. Compare Howard’s botanical chapter organization to Coxe’s broader separation of materia medica, preparations, and official standards. The label does not determine which kinds of information a section includes.",
+    "title": "What ‘Materia Medica’ Includes in Howard’s Second Volume",
+    "summary": "Howard places descriptions of medicinal materials beside experience reported by other writers. His illustrated atlas comes later: a plate’s brief caption can send a reader back to the fuller entry. Coxe and Scudder organize similar terms differently, so the heading is a starting point rather than a guarantee of what follows.",
     "refs": [
       {
         "book": "howard-1832-v2",
@@ -4986,7 +4986,7 @@
     ],
     "reference": {
       "kind": "Reference term",
-      "meaning": "Materia medica was a body of knowledge about substances used in medicine. A chapter under that name is not necessarily a single formula book.",
+      "meaning": "Howard places descriptions of medicinal materials beside experience reported by other writers. His illustrated atlas comes later: a plate’s brief caption can send a reader back to the fuller entry. Coxe and Scudder organize similar terms differently, so the heading is a starting point rather than a guarantee of what follows.",
       "aliases": [
         "materia medica",
         "botanical materia medica",
@@ -5001,8 +5001,8 @@
   {
     "id": "animal-heat",
     "category": "anatomy",
-    "title": "Animal heat",
-    "summary": "Howard frames the subject as a question about the origin of heat and discusses the blood in his explanation. Thomson gives heat a larger role in his theory of disease. Scudder, later, focuses on measuring temperature at the bedside. The same word leads to three different discussions.",
+    "title": "Animal Heat: Origin, Disease Theory, and Measurement",
+    "summary": "Howard discusses the origin of bodily heat and the blood’s role in his explanation. Thomson makes heat part of a larger theory of disease. Scudder’s bedside discussion instead concerns measuring temperature. These are different questions even when writers use the same word.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -5022,7 +5022,7 @@
     ],
     "reference": {
       "kind": "History of physiology",
-      "meaning": "Animal heat was a term for heat produced and maintained by a living body. Today, heat production and regulation are discussed separately.",
+      "meaning": "Howard discusses the origin of bodily heat and the blood’s role in his explanation. Thomson makes heat part of a larger theory of disease. Scudder’s bedside discussion instead concerns measuring temperature. These are different questions even when writers use the same word.",
       "aliases": [
         "body heat",
         "heat of the blood",
@@ -5038,8 +5038,8 @@
   {
     "id": "thomson-two-parts",
     "category": "physicians",
-    "title": "Thomson’s Narrative and Guide",
-    "summary": "The Narrative opens with a first-person account. After its index, a new title page starts the Guide, which has its own introduction and index. Citations to the original printed page numbers can only be understood if the part is also named.",
+    "title": "The Separate Narrative and Guide in Samuel Thomson’s 1835 Edition",
+    "summary": "The Narrative starts as a first-person account and ends with its own index. The Guide opens at another title leaf and has an introduction and index of its own. A printed page number without the part can point to the wrong passage in this bound copy.",
     "refs": [
       {
         "book": "thomson-1835",
@@ -5064,7 +5064,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "The 1835 printing contains two separately paginated works: the account of Thomson’s life and the practical Guide.",
+      "meaning": "The Narrative starts as a first-person account and ends with its own index. The Guide opens at another title leaf and has an introduction and index of its own. A printed page number without the part can point to the wrong passage in this bound copy.",
       "aliases": [
         "Samuel Thomson",
         "Botanic Family Physician",
@@ -5080,8 +5080,8 @@
   {
     "id": "thomson-patent-accounts",
     "category": "physicians",
-    "title": "Thomson on his patent and practice",
-    "summary": "The additions to the Narrative discuss disputes over Thomson’s patent and the value of the information conveyed to buyers. The Guide’s closing pages return to claims about whether he had profited from it. These passages show how selling access and publishing the method became part of the authorship story.",
+    "title": "Selling Access to a Medical Method in Thomson’s Own Account",
+    "summary": "Thomson’s Narrative additions discuss disputes over the patent and what buyers received. The Guide returns to the question of his personal profit. Together they describe his view of the difference between owning or selling an account of the method and publishing it for readers.",
     "refs": [
       {
         "book": "thomson-1835",
@@ -5101,7 +5101,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "The Narrative is an autobiographical and polemical source. Thomson’s story about his practice is not the same kind of evidence as a clinical study.",
+      "meaning": "Thomson’s Narrative additions discuss disputes over the patent and what buyers received. The Guide returns to the question of his personal profit. Together they describe his view of the difference between owning or selling an account of the method and publishing it for readers.",
       "aliases": [
         "botanic patent",
         "early American medical publishing"
@@ -5114,8 +5114,8 @@
   {
     "id": "mcconnell-and-still",
     "category": "physicians",
-    "title": "Still and McConnell: two books from 1899",
-    "summary": "McConnell identifies his intended audience and acknowledges Still at the start of his book. Later section titles divide the material by diagnosis, regional methods, and diseases across different organ systems. Still’s introduction makes a natural book-length contrast, not a duplicate holding.",
+    "title": "Still and McConnell Wrote Different Osteopathic Books in 1899",
+    "summary": "McConnell names Still and organizes his material around diagnosis, body regions and disorders of different systems. Still’s introduction offers an independent book-length account. The shared year and subject do not make their texts interchangeable or duplicate records.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -5140,7 +5140,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Both books date to 1899, but Still presents the philosophy of a system while McConnell addresses practitioners and students.",
+      "meaning": "McConnell names Still and organizes his material around diagnosis, body regions and disorders of different systems. Still’s introduction offers an independent book-length account. The shared year and subject do not make their texts interchangeable or duplicate records.",
       "aliases": [
         "Still",
         "McConnell",
@@ -5156,8 +5156,8 @@
   {
     "id": "spine-and-curvature",
     "category": "anatomy",
-    "title": "Spine and spinal curvature",
-    "summary": "McConnell distinguishes expected curves from deviations at the start of his chapter. Howard introduces the spine from a different direction, describing how the spinal cord runs in the column. Use the references as two period explanations of structure, not a guide to correcting alignment.",
+    "title": "Normal Spinal Curves and the Cord Inside the Column",
+    "summary": "McConnell starts his curvature chapter by separating expected contours from departures from them. Howard approaches the column as the structure surrounding the spinal cord. The shape of the column and the tissue it protects are related but separate anatomical subjects.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -5172,7 +5172,7 @@
     ],
     "reference": {
       "kind": "Anatomy",
-      "meaning": "The vertebral column supports the trunk and protects the spinal cord. A spine normally curves; the word curvature alone does not identify a disorder.",
+      "meaning": "McConnell starts his curvature chapter by separating expected contours from departures from them. Howard approaches the column as the structure surrounding the spinal cord. The shape of the column and the tissue it protects are related but separate anatomical subjects.",
       "aliases": [
         "vertebral column",
         "spinal alignment",
@@ -5187,8 +5187,8 @@
   {
     "id": "thoracic-duct",
     "category": "anatomy",
-    "title": "Thoracic duct",
-    "summary": "Howard uses the word absorbents when describing collecting vessels from the intestines. Trall’s series follows the same route in greater visual detail, through the mesenteric vessels to the thoracic duct. Their older naming makes the two descriptions harder to match without a cross-reference.",
+    "title": "From Intestinal ‘Absorbents’ to the Thoracic Duct",
+    "summary": "Howard calls the intestinal collecting vessels absorbents. Trall’s illustrated sequence makes their course easier to follow through mesenteric vessels toward the thoracic duct. Comparing the two accounts is easier when the older vessel names are treated as clues to the route, not as extra structures.",
     "refs": [
       {
         "book": "howard-1832-v1",
@@ -5208,7 +5208,7 @@
     ],
     "reference": {
       "kind": "Anatomy",
-      "meaning": "The thoracic duct is the main channel carrying lymph from much of the body back to the venous circulation.",
+      "meaning": "Howard calls the intestinal collecting vessels absorbents. Trall’s illustrated sequence makes their course easier to follow through mesenteric vessels toward the thoracic duct. Comparing the two accounts is easier when the older vessel names are treated as clues to the route, not as extra structures.",
       "aliases": [
         "chyle duct",
         "lymphatic duct",
@@ -5223,8 +5223,8 @@
   {
     "id": "physiomedicalism-vital-force",
     "category": "physicians",
-    "title": "Thurston’s physiomedical theory",
-    "summary": "In his preface he explains his aim of systematizing the school’s principles. The first part states the theorem; the next part derives his definitions of disease, inflammation, and other concepts from it. Read in that order to see which ideas are assumptions and which are conclusions within the system.",
+    "title": "How Thurston Built Physiomedicalism From First Principles",
+    "summary": "Thurston says he wanted to put the school’s principles into a system. He states a general theorem before deriving definitions of disease and inflammation. Reading in that order helps distinguish the propositions the system assumes from the conclusions it claims to reach.",
     "refs": [
       {
         "book": "thurston-1900",
@@ -5244,7 +5244,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Thurston organized his medical philosophy around an assumed vital force. That historical theory is not a structure or mechanism in modern physiology.",
+      "meaning": "Thurston says he wanted to put the school’s principles into a system. He states a general theorem before deriving definitions of disease and inflammation. Reading in that order helps distinguish the propositions the system assumes from the conclusions it claims to reach.",
       "aliases": [
         "physio-medical",
         "physiomedicalism",
@@ -5260,8 +5260,8 @@
   {
     "id": "nerve-cell-plate",
     "category": "anatomy",
-    "title": "A nerve cell in a 1900 medical plate",
-    "summary": "The caption credits L. F. Barker and depicts nerve cells in the context of a historical experiment. Compare it with Thurston’s illustrated index and with Howard’s earlier account, which works mainly at the level of visible brain and spinal structures. The plates show what different scales of observation meant to each writer.",
+    "title": "How a 1900 Medical Plate Made Nerve Cells Visible",
+    "summary": "Thurston’s caption credits L. F. Barker and places the pictured nerve cells in the context of an experiment. His plate index helps locate the material. Howard’s earlier attention to the visible brain and spinal column provides a contrast in scale, not a competing picture of the same structures.",
     "refs": [
       {
         "book": "thurston-1900",
@@ -5281,7 +5281,7 @@
     ],
     "reference": {
       "kind": "Historical anatomy",
-      "meaning": "A neuron is a specialized cell that receives and transmits signals. The labeled picture in Thurston is a historical illustration, not a measurement of all neurons.",
+      "meaning": "Thurston’s caption credits L. F. Barker and places the pictured nerve cells in the context of an experiment. His plate index helps locate the material. Howard’s earlier attention to the visible brain and spinal column provides a contrast in scale, not a competing picture of the same structures.",
       "aliases": [
         "neuron",
         "nerve cell",
@@ -5301,8 +5301,8 @@
   {
     "id": "just-and-lust",
     "category": "physicians",
-    "title": "Just, Lust, and the English Return to Nature",
-    "summary": "Lust’s preface presents the book to English-speaking readers; Just’s preface places his original in the context of opening the Jungborn. The publisher’s notice at the back talks about a second English volume as a future possibility, so it should not be treated as part of this 1903 copy. The portrait of Kneipp in Just’s translation gives a recognizable connection to another part of the collection. The 1893 preface to Kneipp’s own book addresses a different publisher and translation history.",
+    "title": "Adolf Just, Benedict Lust, and the English Return to Nature",
+    "summary": "Lust’s preface introduces the book to English readers, while Just’s situates it around his work at the Jungborn. A notice at the end proposes another English volume rather than including it in this copy. The portrait of Kneipp connects the work’s intellectual circle without making the two writers’ books the same edition.",
     "refs": [
       {
         "book": "just-1903",
@@ -5337,7 +5337,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "The English volume is Benedict Lust’s translation from an enlarged German edition. The translator and the author speak in separate voices.",
+      "meaning": "Lust’s preface introduces the book to English readers, while Just’s situates it around his work at the Jungborn. A notice at the end proposes another English volume rather than including it in this copy. The portrait of Kneipp connects the work’s intellectual circle without making the two writers’ books the same edition.",
       "aliases": [
         "Adolf Just",
         "Benedict Lust",
@@ -5353,8 +5353,8 @@
   {
     "id": "fruit-culture-in-just",
     "category": "nutrition",
-    "title": "Fruit culture in Just’s nature-cure book",
-    "summary": "Near the end of the English volume, Just turns from bodily practices to acquiring and working a piece of land. Compare that discussion with the separate chapters on what to drink and the effect he attributed to diet. The contents page helps keep growing food, eating it, and his philosophical claims distinct.",
+    "title": "Fruit Growing Was a Separate Subject in Just’s Return to Nature",
+    "summary": "Near the end of the volume, Just turns to acquiring and working land. That material has a different focus from his chapters on drinking and diet. Reading them separately helps distinguish food production from his views about eating and the broader nature-cure philosophy.",
     "refs": [
       {
         "book": "just-1903",
@@ -5374,7 +5374,7 @@
     ],
     "reference": {
       "kind": "Historical diet",
-      "meaning": "In this book, fruit culture means growing fruit as well as eating it. The subject joins household land use to a theory about diet.",
+      "meaning": "Near the end of the volume, Just turns to acquiring and working land. That material has a different focus from his chapters on drinking and diet. Reading them separately helps distinguish food production from his views about eating and the broader nature-cure philosophy.",
       "aliases": [
         "fruit culture",
         "orchard",
@@ -5389,8 +5389,8 @@
   {
     "id": "scarlet-fever",
     "category": "conditions",
-    "title": "Scarlet fever (scarlatina)",
-    "summary": "Munde says explicitly that the two words name the same illness. He divides his description into stages and pays attention to the rash and later peeling. Compare that account with King’s chapter; both describe recognizable signs, but their books predate modern testing and treatment.",
+    "title": "Scarlatina, Scarlet Fever, and the Progression Munde Described",
+    "summary": "Munde treats scarlet fever and scarlatina as names for the same illness. He organizes his description by stages, noting the eruption and the peeling that may follow. King’s separate chapter provides a comparison in period observation rather than modern tests or treatment.",
     "refs": [
       {
         "book": "munde-1857",
@@ -5430,7 +5430,7 @@
     ],
     "reference": {
       "kind": "Condition",
-      "meaning": "Scarlet fever is caused by group A streptococcal bacteria. Scarlatina is another name for the same illness, not a distinct mild form.",
+      "meaning": "Munde treats scarlet fever and scarlatina as names for the same illness. He organizes his description by stages, noting the eruption and the peeling that may follow. King’s separate chapter provides a comparison in period observation rather than modern tests or treatment.",
       "aliases": [
         "scarlatina",
         "scarlet rash",
@@ -5455,8 +5455,8 @@
   {
     "id": "skin-desquamation",
     "category": "conditions",
-    "title": "Desquamation (skin peeling)",
-    "summary": "Munde gives a separate heading to peeling after the rash of scarlet fever. He describes small scales over some parts of the body and larger pieces where the skin was thicker. The examples are observations from his chapter, not a way to diagnose a rash from peeling alone.",
+    "title": "What Munde Observed When a Scarlet-Fever Rash Peeled",
+    "summary": "Munde treats desquamation as a later change following the eruption. He notes fine scaling on some areas and larger pieces where skin is thicker. The passage describes texture and timing, not a rule that peeling by itself identifies the earlier illness.",
     "refs": [
       {
         "book": "munde-1857",
@@ -5471,7 +5471,7 @@
     ],
     "reference": {
       "kind": "Clinical observation",
-      "meaning": "Desquamation means shedding of outer skin. The word describes what the skin is doing, not what caused it.",
+      "meaning": "Munde treats desquamation as a later change following the eruption. He notes fine scaling on some areas and larger pieces where skin is thicker. The passage describes texture and timing, not a rule that peeling by itself identifies the earlier illness.",
       "aliases": [
         "peeling",
         "desquamation",
@@ -5486,8 +5486,8 @@
   {
     "id": "beard-family-medical-education",
     "category": "physicians",
-    "title": "Beard’s case for a home medical library",
-    "summary": "The introduction explains why readers outside the professions should know basic medical science. Beard begins his anatomy by asking readers to imagine what structures a human body would need. That approach is different from Howard’s concise accounting of organs and their functions.",
+    "title": "Why Beard Wanted Medical Science in the Home Library",
+    "summary": "Beard argues that readers outside medicine can learn basic anatomy, then invites them to reason from what a body would need to do to the structures that do it. Howard instead introduces a more concise list of structures and duties. The contrast is one of teaching approach.",
     "refs": [
       {
         "book": "beard-1869",
@@ -5507,7 +5507,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Beard wrote for households and treats access to medical knowledge as part of a wider movement to teach science to the public.",
+      "meaning": "Beard argues that readers outside medicine can learn basic anatomy, then invites them to reason from what a body would need to do to the structures that do it. Howard instead introduces a more concise list of structures and duties. The contrast is one of teaching approach.",
       "aliases": [
         "George Beard",
         "home physician",
@@ -5523,8 +5523,8 @@
   {
     "id": "scudder-three-reference-books",
     "category": "physicians",
-    "title": "How to read Scudder’s Eclectic books together",
-    "summary": "The 1874 book opens by arguing that diagnosis should be more than naming a disorder. The 1883 volume starts by defining materia medica and therapeutics; the 1891 volume opens with what it takes to study medical practice. This is a map of the sources so readers can start with the part they actually want. Niederkorn explicitly names Scudder’s publications among the sources for his pocket reference. He keeps the subject headings concrete, grouping material by organ or part of the body.",
+    "title": "Which Scudder Book to Read for Diagnosis, Drugs, or Practice",
+    "summary": "The 1874 title opens with diagnosis as more than naming an illness. The 1883 volume starts by distinguishing materia medica from therapeutics, while the 1891 book introduces medical practice. Niederkorn later uses Scudder among his sources and reorganizes qualifying material by parts of the body.",
     "refs": [
       {
         "book": "scudder-1874",
@@ -5549,7 +5549,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Scudder’s books overlap, but a bedside observation, a drug reference, and a general book on practice are distinct types of material.",
+      "meaning": "The 1874 title opens with diagnosis as more than naming an illness. The 1883 volume starts by distinguishing materia medica from therapeutics, while the 1891 book introduces medical practice. Niederkorn later uses Scudder among his sources and reorganizes qualifying material by parts of the body.",
       "aliases": [
         "Eclectic medicine",
         "Scudder series",
@@ -5565,8 +5565,8 @@
   {
     "id": "fyfe-and-scudder",
     "category": "physicians",
-    "title": "Fyfe’s 1909 revision of specific diagnosis",
-    "summary": "The preface distinguishes his starting plan from the resulting book. He keeps separate parts on diagnosis and medication, draws on earlier authors, and adds other material. An Archive citation to Fyfe should not be read as a verbatim citation to Scudder.",
+    "title": "Fyfe’s Specific Diagnosis Is Not a Verbatim Reprint of Scudder",
+    "summary": "Fyfe’s preface distinguishes the initial plan from the book he published. The resulting volume uses earlier writers, adds material and separates diagnosis from medication. A reference to Fyfe establishes what is in his edition, not necessarily what Scudder wrote.",
     "refs": [
       {
         "book": "fyfe-1909",
@@ -5586,7 +5586,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Fyfe intended to combine two Scudder books but wrote a broader edition because he thought Eclectic practice had changed substantially.",
+      "meaning": "Fyfe’s preface distinguishes the initial plan from the book he published. The resulting volume uses earlier writers, adds material and separates diagnosis from medication. A reference to Fyfe establishes what is in his edition, not necessarily what Scudder wrote.",
       "aliases": [
         "John William Fyfe",
         "specific medication",
@@ -5600,8 +5600,8 @@
   {
     "id": "webster-clinical-index",
     "category": "physicians",
-    "title": "Webster’s clinical index",
-    "summary": "Webster explains his decision to publish his principles and specific therapeutics together. The later clinical index points readers back into the book by topic. Printed index numbers belong to the book’s pagination, not the reader’s digital page number.",
+    "title": "Webster’s Clinical Index and Its Printed Page Numbers",
+    "summary": "Webster explains why principles and specific therapeutics appear in the same volume. His clinical index is organized by topic to send readers back to the relevant entries. Its numbers refer to the printed volume; they need translation before they can be used as digital leaf numbers.",
     "refs": [
       {
         "book": "webster-1893",
@@ -5621,7 +5621,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "A clinical index is an index that starts from symptoms or conditions instead of a list of authors or drug names. It is a finding aid, not evidence that a listed treatment worked.",
+      "meaning": "Webster explains why principles and specific therapeutics appear in the same volume. His clinical index is organized by topic to send readers back to the relevant entries. Its numbers refer to the printed volume; they need translation before they can be used as digital leaf numbers.",
       "aliases": [
         "Herbert Webster",
         "Dynamical Therapeutics",
