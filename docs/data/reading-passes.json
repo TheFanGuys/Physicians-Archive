@@ -1368,6 +1368,206 @@
     "method": "Digital pages 175–180 (printed 167–172), read in sequence from the transcription, including legible captions."
   },
   {
+    "id": "king-1858-fever-foundations",
+    "title": "King on the signs, causes, and nursing of fever",
+    "book": "king-1858",
+    "first": 181,
+    "last": 192,
+    "method": "Digital pages 181–192 (printed pages 173–184), reviewed in order from the transcription. Observations, proposed causes and period treatments are recorded separately.",
+    "pages": [
+      {
+        "page": 181,
+        "text": "Opens the disease section with fatigue, poor sleep, aches, and chills, including gooseflesh and severe shaking. King lists environmental and person-associated exposures he thought might trigger fever."
+      },
+      {
+        "page": 182,
+        "text": "Describes the hot stage and subsequent abatement or sweating. Distinguishes a profoundly weakened state he calls typhoid from the disease typhoid fever. Acknowledges uncertainty about fever’s underlying nature."
+      },
+      {
+        "page": 183,
+        "text": "King rejects his former view of fever as a healthy effort. Proposes a framework of vital, chemical and electrical action and links the chill to retained or introduced material in bodily fluids."
+      },
+      {
+        "page": 184,
+        "text": "Continues his explanation of heat production and applies the theory to continuing, remitting, and intermittent fever. Discusses prognosis and contrasts treatments intended to evacuate material with medicines he thought neutralized it."
+      },
+      {
+        "page": 185,
+        "text": "Discusses the supposed shock produced by emetics, their diminishing place in practice, and the distinction between clearing the bowel and treating the fever itself."
+      },
+      {
+        "page": 186,
+        "text": "Weighs purging against giving quinine without delay in severe cases, credits I. G. Jones for a particular use of quinine, and argues against routinely repeating severe purges."
+      },
+      {
+        "page": 187,
+        "text": "Defines sweating medicines and explains why King preferred promoting perspiration to venesection. Warns against excessive sweating and distinguishes internal and external historical approaches."
+      },
+      {
+        "page": 188,
+        "text": "Connects scant urine with his theory of retained substances, relates this to his account of suppressed urine, and begins measures intended to ease individual symptoms."
+      },
+      {
+        "page": 189,
+        "text": "Catalogues period responses to nausea, headache, sore mouth, cough and scant urine. Finishes with symptoms King associated with profound weakness and altered awareness."
+      },
+      {
+        "page": 190,
+        "text": "Continues period responses to weakness and diarrhea. Starts his numbered scheme for interpreting tongue color, moisture and coating in fever."
+      },
+      {
+        "page": 191,
+        "text": "Completes the tongue account, including differences between King and other physicians. Reports requests for cold or sour drinks and turns to fresh air, clean clothing, and light sickroom foods."
+      },
+      {
+        "page": 192,
+        "text": "Describes nurses’ work, family and visiting behavior, gradual convalescence, and harm King saw when rural families delayed sending for a doctor."
+      }
+    ],
+    "threads": [
+      {
+        "page": 181,
+        "topic": "fever-stages-king",
+        "label": "Chill, heat, and sweating in King’s fever descriptions",
+        "text": "King separates an early period of fatigue and aches from the chill, the hot phase, and later abatement or sweating. He notes that not all cases followed this pattern and that some instead developed profound prostration."
+      },
+      {
+        "page": 183,
+        "topic": "fever-cause-model-king",
+        "label": "Why King thought fevers produced both chills and heat",
+        "text": "King acknowledges that the nature of fever was unsettled, then proposes retained waste or introduced noxious matter acting on what he called vital, chemical, and electrical forces. His sequence of cold followed by heat is an attempt at explanation, not a demonstrated mechanism."
+      },
+      {
+        "page": 185,
+        "topic": "fever-evacuation-debate-king",
+        "label": "Fever care: evacuation versus stopping the next attack",
+        "text": "King contrasts purging or sweating with attempts to interrupt a fever’s pattern using quinine. He cautions against indiscriminate repeated purging and rejects venesection in intermittent fever, while still recording other now-obsolete interventions."
+      },
+      {
+        "page": 190,
+        "topic": "fever-tongue-king",
+        "label": "What King thought the tongue showed in fever",
+        "text": "King examines not just color but moisture, edge redness, and changing coatings. He describes disagreements about whether a dark coating was ominous. The classifications document his bedside interpretation rather than a dependable diagnosis."
+      },
+      {
+        "page": 192,
+        "topic": "fever-nursing-king",
+        "label": "Nursing work, rural delays, and recovery after fever",
+        "text": "King gives the nurse responsibility for food, drink, bedding, quiet, and ventilation. He argues that some farm families waited until their workday ended to send for a physician, and discusses the difference between initial improvement and full recovery."
+      }
+    ]
+  },
+  {
+    "id": "king-1858-periodic-fevers",
+    "title": "King on ague, remittent fever, and severe recurring chills",
+    "book": "king-1858",
+    "first": 193,
+    "last": 206,
+    "method": "Digital pages 193–206 (printed pages 185–198), reviewed in order from the transcription. Observations, proposed causes and period treatments are recorded separately.",
+    "pages": [
+      {
+        "page": 193,
+        "text": "Completes the point about delayed care. Defines periodic attacks with symptom-free intervals; distinguishes daily, alternate-day, and every-third-day patterns and names some irregular variants."
+      },
+      {
+        "page": 194,
+        "text": "Follows the cold, hot and sweating stages in detail. Records that some cases he called masked ague presented as periodic pain with little obvious chill. Opens the discussion of marsh districts."
+      },
+      {
+        "page": 195,
+        "text": "Reviews competing explanations for marsh-associated fever, including miasma, minute living forms and spores. King does not establish which was responsible. Records his observations from the summers of 1854 and 1855."
+      },
+      {
+        "page": 196,
+        "text": "Discusses period care during chills and explicitly rejects bleeding. Introduces an especially dangerous form with a prolonged chill, weak pulse, delayed warming, and other severe symptoms."
+      },
+      {
+        "page": 197,
+        "text": "Quotes a description of severe chills and then distinguishes care during heat or sweating from King’s attempt to prevent the next attack. Explains why he attributed ague-cake and dropsy to repeated fever rather than quinine."
+      },
+      {
+        "page": 198,
+        "text": "Discusses suspected quinine adulteration, competing period preparations, and the principle that stopping an attack does not prevent new illness if exposure continues."
+      },
+      {
+        "page": 199,
+        "text": "Finishes intermittent fever with convalescence and the problem of persistent liver or spleen enlargement. Defines remittent fever by an abatement that is not a symptom-free interval."
+      },
+      {
+        "page": 200,
+        "text": "Explains why King rejected the implication that bilious fever began with the bile. Describes febrile signs, digestive disturbance, and variability in the timing and depth of remission."
+      },
+      {
+        "page": 201,
+        "text": "Distinguishes severe prostration from a separate diagnosis of typhoid. Attributes remittent fever to marsh and other environmental exhalations, while separating fatigue or cold from what he considered its cause."
+      },
+      {
+        "page": 202,
+        "text": "Describes period responses to remissions and additional symptoms. Distinguishes approaches used early from the supportive measures King favored when serious weakness developed."
+      },
+      {
+        "page": 203,
+        "text": "Finishes remittent fever with nursing, visitors, and convalescence. Opens congestive fever and records its resemblance to what some practitioners called typhus."
+      },
+      {
+        "page": 204,
+        "text": "Describes variable pulse and skin temperature, disturbed awareness that can outlast the peak of fever, scant urine, and bleeding or livid spots. Refers the cause back to remittent fever."
+      },
+      {
+        "page": 205,
+        "text": "Continues period treatment and compares whole blackroot with its concentrated preparation, leptandrin. Ends with light sickroom foods and cross-references to remittent fever."
+      },
+      {
+        "page": 206,
+        "text": "Describes pernicious fever: cold limbs or skin sometimes contrasting with a hot trunk, variable pulse, vomiting, and worsening attacks. Refers its cause back to intermittent and remittent fevers."
+      }
+    ],
+    "threads": [
+      {
+        "page": 193,
+        "topic": "tertian-fever-king",
+        "label": "Tertian fever: attacks on alternate days",
+        "text": "King calls a pattern with attacks every forty-eight hours tertian. He distinguishes it from daily quotidian and every-third-day quartan patterns; he also records double attacks within the same cycle."
+      },
+      {
+        "page": 194,
+        "topic": "masked-ague-king",
+        "label": "Masked ague, dumb ague, and periodic pain",
+        "text": "King reports examples he called masked or dumb ague in which recurring pain, sometimes in the head, face or teeth, was more conspicuous than the chill. The timing is central to his historical reasoning but does not establish a present-day diagnosis."
+      },
+      {
+        "page": 197,
+        "topic": "quinine-and-ague-cake-king",
+        "label": "Quinine and the argument over ague-cake",
+        "text": "King records a dispute over hard or enlarged spleens after repeated chills. He attributes the finding to repeated disease rather than to genuine quinine and separately raises concerns about adulterated medicine. He distinguishes stopping an episode from preventing renewed exposure."
+      },
+      {
+        "page": 200,
+        "topic": "remittent-fever-king",
+        "label": "Remittent or bilious fever: between attacks, still ill",
+        "text": "In King’s account a remittent fever eases but does not leave a symptom-free interval. He distinguishes it from intermittent fever and rejects the implication that disrupted bile is its cause."
+      },
+      {
+        "page": 201,
+        "topic": "typhoid-stage-king",
+        "label": "A typhoid state was not always typhoid fever",
+        "text": "King uses typhoid state to describe severe prostration or altered awareness during other fevers, not as proof that the patient had typhoid fever. He makes the distinction repeatedly in his general and remittent accounts."
+      },
+      {
+        "page": 204,
+        "topic": "congestive-fever-king",
+        "label": "Congestive fever and disturbed awareness",
+        "text": "King describes sluggish responses, drowsiness or low delirium that can persist through a remission. He notes variable pulse and temperature and says bleeding or livid spots were ominous in his account."
+      },
+      {
+        "page": 206,
+        "topic": "pernicious-fever-king",
+        "label": "Pernicious fever: cold extremities and worsening attacks",
+        "text": "King describes a severe periodic fever in which the extremities may feel cold even when the trunk is hot. He records marked restlessness, weak pulse, vomiting, and attacks that worsen; the historical label does not identify a single present-day diagnosis."
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",
