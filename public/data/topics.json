@@ -26846,5 +26846,3262 @@
         "postpartum infection"
       ]
     }
+  },
+  {
+    "id": "mr1890-public-hygiene",
+    "title": "Hygiene and community health",
+    "category": "history",
+    "summary": "The 1890 author organizes hygiene around external conditions that affect individuals and whole communities. He treats proximity and shared surroundings as reasons to look beyond an individual's habits.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 571,
+        "label": "Part II introduction"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 572,
+        "label": "Limits and scope of hygiene"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The 1890 author organizes hygiene around external conditions that affect individuals and whole communities. He treats proximity and shared surroundings as reasons to look beyond an individual's habits.",
+      "aliases": [
+        "public hygiene",
+        "sanitary science"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-historical-calorimetry",
+    "title": "Calorimetry and food energy",
+    "category": "reference",
+    "summary": "The book moves from heat and mechanical work to measuring heat with a calorimeter, then compares foods by gross energy while distinguishing heat release from the work the body can do.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 577,
+        "label": "Heat units"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 578,
+        "label": "Calorimeter"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 579,
+        "label": "Food as a store of energy"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 581,
+        "label": "Limit of direct comparison"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The book moves from heat and mechanical work to measuring heat with a calorimeter, then compares foods by gross energy while distinguishing heat release from the work the body can do.",
+      "aliases": [
+        "calorimeter",
+        "food combustion",
+        "mechanical equivalent"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-proteid",
+    "title": "Proteid foods and nitrogen balance",
+    "category": "reference",
+    "summary": "‘Proteid’ is the book's historical protein terminology. The author contrasts nitrogenous food material with fats and sugars, and illustrates the difference between measured nitrogen balance and inferred tissue gain.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 586,
+        "label": "Food classification"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 587,
+        "label": "Functions of salines and proteid foods"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 588,
+        "label": "Nitrogen balance example"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 589,
+        "label": "Summary of roles"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "‘Proteid’ is the book's historical protein terminology. The author contrasts nitrogenous food material with fats and sugars, and illustrates the difference between measured nitrogen balance and inferred tissue gain.",
+      "aliases": [
+        "proteid",
+        "nitrogenous foods",
+        "nitrogen balance"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-food-composition-plate",
+    "title": "Food composition plate (Plate IX)",
+    "category": "reference",
+    "summary": "The visual plate compares constituent proportions in different foods by color bands. Its companion text explains the color scheme and begins composition of animal foods; OCR alone does not reconstruct the graphic.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 591,
+        "label": "Plate IX"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 593,
+        "label": "Plate key and animal-food composition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 594,
+        "label": "Variation and bone"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The visual plate compares constituent proportions in different foods by color bands. Its companion text explains the color scheme and begins composition of animal foods; OCR alone does not reconstruct the graphic.",
+      "aliases": [
+        "food composition",
+        "plate IX",
+        "animal foods"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-fracture-causes",
+    "title": "Fracture causes and types",
+    "category": "Conditions",
+    "summary": "McGregor-Robertson distinguishes background susceptibility and force or contraction that causes a bone to break. Fracture patterns include greenstick, comminuted, open, and impacted.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 69,
+        "label": "Digital leaf 69"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 70,
+        "label": "Digital leaf 70"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "McGregor-Robertson distinguishes background susceptibility and force or contraction that causes a bone to break. Fracture patterns include greenstick, comminuted, open, and impacted.",
+      "aliases": [
+        "diastasis",
+        "greenstick fracture",
+        "impacted fracture",
+        "comminuted fracture"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-compound-fracture",
+    "title": "Compound fracture",
+    "category": "Conditions",
+    "summary": "The book reserves compound fracture for a break communicating with the outside through a wound, not simply one with a nearby cut. It stresses complications and the need for skilled care.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 69,
+        "label": "Digital leaf 69"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 72,
+        "label": "Digital leaf 72"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book reserves compound fracture for a break communicating with the outside through a wound, not simply one with a nearby cut. It stresses complications and the need for skilled care.",
+      "aliases": [
+        "open fracture"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-fracture-callus",
+    "title": "Fracture callus and non-union",
+    "category": "Conditions",
+    "summary": "New repair tissue bridges a break and later remodels. The author discusses incomplete union, including formation of a false joint instead of bony union.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 70,
+        "label": "Digital leaf 70"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 72,
+        "label": "Digital leaf 72"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "New repair tissue bridges a break and later remodels. The author discusses incomplete union, including formation of a false joint instead of bony union.",
+      "aliases": [
+        "external callus",
+        "provisional callus",
+        "false joint",
+        "non-union"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-colles",
+    "title": "Colles’ fracture",
+    "category": "Conditions",
+    "summary": "A distal radius break the book relates to falling on the outstretched hand and to a characteristic change in wrist contour. The name is traced to Colles in Dublin in 1814.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 78,
+        "label": "Digital leaf 78"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 79,
+        "label": "Digital leaf 79"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 80,
+        "label": "Digital leaf 80"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "A distal radius break the book relates to falling on the outstretched hand and to a characteristic change in wrist contour. The name is traced to Colles in Dublin in 1814.",
+      "aliases": [
+        "distal radius fracture",
+        "wrist fracture"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-spinal-trauma",
+    "title": "Spinal fracture and level of injury",
+    "category": "Conditions",
+    "summary": "The author links differences in movement, sensation, breathing and bladder function to injury level and discusses pressure sores in prolonged immobility. Period survival predictions are not modern prognosis.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 54,
+        "label": "Digital leaf 54"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 80,
+        "label": "Digital leaf 80"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 81,
+        "label": "Digital leaf 81"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author links differences in movement, sensation, breathing and bladder function to injury level and discusses pressure sores in prolonged immobility. Period survival predictions are not modern prognosis.",
+      "aliases": [
+        "spinal fracture",
+        "pressure sores",
+        "vertebral injury"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-femoral-neck-fracture",
+    "title": "Femoral-neck fracture",
+    "category": "Conditions",
+    "summary": "The text distinguishes the two sides of the hip capsule and describes shortened external rotation among the signs, which it notes can be delayed. It connects the frequency in older adults to weakened bone.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 70,
+        "label": "Digital leaf 70"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 82,
+        "label": "Digital leaf 82"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 83,
+        "label": "Digital leaf 83"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text distinguishes the two sides of the hip capsule and describes shortened external rotation among the signs, which it notes can be delayed. It connects the frequency in older adults to weakened bone.",
+      "aliases": [
+        "hip fracture",
+        "intracapsular",
+        "extracapsular"
+      ]
+    }
+  },
+  {
+    "id": "house-drain-plate-mcgregor-1890",
+    "category": "conditions",
+    "title": "Faulty versus satisfactory house drainage",
+    "summary": "The illustrated comparison traces faults in vents, branch traps and pipe connections and then shows how a separate connection and ventilation change the layout.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 764,
+        "label": "McGregor-Robertson 1890, digital leaf 764"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 766,
+        "label": "McGregor-Robertson 1890, digital leaf 766"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 767,
+        "label": "McGregor-Robertson 1890, digital leaf 767"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 769,
+        "label": "McGregor-Robertson 1890, digital leaf 769"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 770,
+        "label": "McGregor-Robertson 1890, digital leaf 770"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 774,
+        "label": "McGregor-Robertson 1890, digital leaf 774"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 775,
+        "label": "McGregor-Robertson 1890, digital leaf 775"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The illustrated comparison traces faults in vents, branch traps and pipe connections and then shows how a separate connection and ventilation change the layout.",
+      "aliases": [
+        "House drainage",
+        "Floor plan",
+        "Victorian sanitation"
+      ]
+    }
+  },
+  {
+    "id": "drinking-cisterns-mcgregor-1890",
+    "category": "conditions",
+    "title": "When household drainage threatened stored drinking water",
+    "summary": "The author illustrates a route by which a poorly placed waste connection could let sewage gas and contamination reach water stored in the dwelling; he discusses the additional hazard of lead-lined cisterns separately.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 772,
+        "label": "McGregor-Robertson 1890, digital leaf 772"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 777,
+        "label": "McGregor-Robertson 1890, digital leaf 777"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 778,
+        "label": "McGregor-Robertson 1890, digital leaf 778"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 779,
+        "label": "McGregor-Robertson 1890, digital leaf 779"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author illustrates a route by which a poorly placed waste connection could let sewage gas and contamination reach water stored in the dwelling; he discusses the additional hazard of lead-lined cisterns separately.",
+      "aliases": [
+        "Cistern",
+        "Cross-connection",
+        "Lead"
+      ]
+    }
+  },
+  {
+    "id": "wool-trapped-air-mcgregor-1890",
+    "category": "anatomy",
+    "title": "Why compressed wool loses insulation",
+    "summary": "The author uses cooling experiments with loose and compressed wool to distinguish the insulating value of trapped air from the fiber alone and relates it to garment fit.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 782,
+        "label": "McGregor-Robertson 1890, digital leaf 782"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 784,
+        "label": "McGregor-Robertson 1890, digital leaf 784"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 785,
+        "label": "McGregor-Robertson 1890, digital leaf 785"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 786,
+        "label": "McGregor-Robertson 1890, digital leaf 786"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The author uses cooling experiments with loose and compressed wool to distinguish the insulating value of trapped air from the fiber alone and relates it to garment fit.",
+      "aliases": [
+        "Insulation",
+        "Wool",
+        "Clothing"
+      ]
+    }
+  },
+  {
+    "id": "poisonous-dyes-and-soap-mcgregor-1890",
+    "category": "conditions",
+    "title": "Harmful Victorian textile dyes and cosmetic colorants",
+    "summary": "McGregor-Robertson identifies toxic materials in some Victorian clothing dyes and then warns about some red and magenta soaps while distinguishing natural skin oil from external dirt.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 790,
+        "label": "McGregor-Robertson 1890, digital leaf 790"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 791,
+        "label": "McGregor-Robertson 1890, digital leaf 791"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 792,
+        "label": "McGregor-Robertson 1890, digital leaf 792"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "McGregor-Robertson identifies toxic materials in some Victorian clothing dyes and then warns about some red and magenta soaps while distinguishing natural skin oil from external dirt.",
+      "aliases": [
+        "History of cosmetics",
+        "Arsenic",
+        "Colored soap"
+      ]
+    }
+  },
+  {
+    "id": "water-seal-and-vent-mcgregor-1890",
+    "category": "conditions",
+    "title": "Why a drain trap also needed ventilation",
+    "summary": "The historical account distinguishes a water seal from a path for air movement and describes how pressure, sediment and neglected maintenance could defeat the intended protection.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 758,
+        "label": "McGregor-Robertson 1890, digital leaf 758"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 759,
+        "label": "McGregor-Robertson 1890, digital leaf 759"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 760,
+        "label": "McGregor-Robertson 1890, digital leaf 760"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 761,
+        "label": "McGregor-Robertson 1890, digital leaf 761"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The historical account distinguishes a water seal from a path for air movement and describes how pressure, sediment and neglected maintenance could defeat the intended protection.",
+      "aliases": [
+        "Water trap",
+        "Drainage",
+        "House ventilation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-vocal-folds-and-voice",
+    "title": "Vocal Folds and Voice",
+    "category": "Anatomy",
+    "summary": "Vocal-fold vibration produces voice in this account, which distinguishes pitch and quality from the articulation of words.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 301,
+        "label": "Vocal Folds and Voice"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 302,
+        "label": "Vocal Folds and Voice"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 303,
+        "label": "Vocal Folds and Voice"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Vocal-fold vibration produces voice in this account, which distinguishes pitch and quality from the articulation of words.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-pleurisy-and-pleural-fluid",
+    "title": "Pleurisy and Pleural Fluid",
+    "category": "Conditions",
+    "summary": "The author distinguishes the pleural lining from the lung and describes painful breathing, rubbing and changes after pleural fluid accumulates.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 304,
+        "label": "Pleurisy and Pleural Fluid"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 305,
+        "label": "Pleurisy and Pleural Fluid"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 306,
+        "label": "Pleurisy and Pleural Fluid"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes the pleural lining from the lung and describes painful breathing, rubbing and changes after pleural fluid accumulates.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-consumption-symptoms-and-historical-causes",
+    "title": "Consumption: Symptoms and Historical Causes",
+    "category": "Conditions",
+    "summary": "The author compares abrupt febrile galloping consumption with other wasting presentations, and discusses germ and susceptibility hypotheses alongside older conjectures about bleeding.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 315,
+        "label": "Consumption: Symptoms and Historical Causes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 316,
+        "label": "Consumption: Symptoms and Historical Causes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 317,
+        "label": "Consumption: Symptoms and Historical Causes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 318,
+        "label": "Consumption: Symptoms and Historical Causes"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author compares abrupt febrile galloping consumption with other wasting presentations, and discusses germ and susceptibility hypotheses alongside older conjectures about bleeding.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-blood-brought-up-from-the-airways",
+    "title": "Blood Brought Up from the Airways",
+    "category": "Symptoms",
+    "summary": "The author notes that blood brought up through the mouth need not originate in the lungs and considers nasal and throat sources.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 320,
+        "label": "Blood Brought Up from the Airways"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 321,
+        "label": "Blood Brought Up from the Airways"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author notes that blood brought up through the mouth need not originate in the lungs and considers nasal and throat sources.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-clergymans-sore-throat",
+    "title": "Clergyman’s Sore Throat",
+    "category": "Conditions",
+    "summary": "A historical voice-use complaint discussed for clergy and other habitual speakers, including teachers and singers.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 324,
+        "label": "Clergyman’s Sore Throat"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 325,
+        "label": "Clergyman’s Sore Throat"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "A historical voice-use complaint discussed for clergy and other habitual speakers, including teachers and singers.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-kidney-cortex-medulla-and-tubules",
+    "title": "Kidney Cortex, Medulla and Tubules",
+    "category": "Anatomy",
+    "summary": "The renal illustrations and text trace the arrangement of urinary tubules and renal vessels and describe the filtering structures.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 327,
+        "label": "Kidney Cortex, Medulla and Tubules"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 328,
+        "label": "Kidney Cortex, Medulla and Tubules"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 329,
+        "label": "Kidney Cortex, Medulla and Tubules"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The renal illustrations and text trace the arrangement of urinary tubules and renal vessels and describe the filtering structures.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-brights-disease-and-swelling",
+    "title": "Bright’s Disease and Swelling",
+    "category": "Conditions",
+    "summary": "Under this historical kidney-disease label, the author notes eyelid puffiness, ankle swelling, diminished urine and urinary albumin, blood or casts.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 333,
+        "label": "Bright’s Disease and Swelling"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 334,
+        "label": "Bright’s Disease and Swelling"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 335,
+        "label": "Bright’s Disease and Swelling"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Under this historical kidney-disease label, the author notes eyelid puffiness, ankle swelling, diminished urine and urinary albumin, blood or casts.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-urinary-stones-and-gravel",
+    "title": "Urinary Stones and Gravel",
+    "category": "Conditions",
+    "summary": "The author calls smaller deposits gravel and discusses stone movement, obstruction and distension above a blockage.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 336,
+        "label": "Urinary Stones and Gravel"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 337,
+        "label": "Urinary Stones and Gravel"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author calls smaller deposits gravel and discusses stone movement, obstruction and distension above a blockage.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-skin-layers-glands-and-follicles",
+    "title": "Skin Layers, Glands and Follicles",
+    "category": "Anatomy",
+    "summary": "Figure 144 and the following pages describe glands and follicles; the author relates evaporating sweat and circulation to heat regulation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 345,
+        "label": "Skin Layers, Glands and Follicles"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 346,
+        "label": "Skin Layers, Glands and Follicles"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 347,
+        "label": "Skin Layers, Glands and Follicles"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 348,
+        "label": "Skin Layers, Glands and Follicles"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Figure 144 and the following pages describe glands and follicles; the author relates evaporating sweat and circulation to heat regulation.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-skin-lesion-vocabulary-and-plates",
+    "title": "Skin Lesion Vocabulary and Plates",
+    "category": "Anatomy",
+    "summary": "The author groups lesions by elevation and contents. Plates IV and V illustrate different appearances under period terms.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 349,
+        "label": "Skin Lesion Vocabulary and Plates"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 350,
+        "label": "Skin Lesion Vocabulary and Plates"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 351,
+        "label": "Skin Lesion Vocabulary and Plates"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 353,
+        "label": "Skin Lesion Vocabulary and Plates"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 363,
+        "label": "Skin Lesion Vocabulary and Plates"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author groups lesions by elevation and contents. Plates IV and V illustrate different appearances under period terms.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-erythema-nodosum",
+    "title": "Erythema Nodosum",
+    "category": "Conditions",
+    "summary": "The text describes raised areas that change color like bruises, and reports their having been mistaken for injuries.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 351,
+        "label": "Erythema Nodosum"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 353,
+        "label": "Erythema Nodosum"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 354,
+        "label": "Erythema Nodosum"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text describes raised areas that change color like bruises, and reports their having been mistaken for injuries.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-scabies-mites-and-lice",
+    "title": "Scabies Mites and Lice",
+    "category": "Conditions",
+    "summary": "The author identifies a mite in scabies and distinguishes it from head, body and crab lice, with drawings.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 365,
+        "label": "Scabies Mites and Lice"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 366,
+        "label": "Scabies Mites and Lice"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 367,
+        "label": "Scabies Mites and Lice"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author identifies a mite in scabies and distinguishes it from head, body and crab lice, with drawings.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-retina-and-optical-blind-spot",
+    "title": "Retina and Optical Blind Spot",
+    "category": "Anatomy",
+    "summary": "An eye cross-section locates the lens and retina; the text distinguishes rods and cones and describes the blind spot.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 382,
+        "label": "Retina and Optical Blind Spot"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 383,
+        "label": "Retina and Optical Blind Spot"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 384,
+        "label": "Retina and Optical Blind Spot"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "An eye cross-section locates the lens and retina; the text distinguishes rods and cones and describes the blind spot.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-short-sight-and-long-sight",
+    "title": "Short Sight and Long Sight",
+    "category": "Anatomy",
+    "summary": "The section compares where light focuses relative to the retina and illustrates contrasting optics for long and short sight.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 388,
+        "label": "Short Sight and Long Sight"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 389,
+        "label": "Short Sight and Long Sight"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The section compares where light focuses relative to the retina and illustrates contrasting optics for long and short sight.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-double-vision-and-the-stereoscope",
+    "title": "Double Vision and the Stereoscope",
+    "category": "Anatomy",
+    "summary": "The stereoscope illustrates how the eyes receive different views and how these contribute to the perception of depth.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 390,
+        "label": "Double Vision and the Stereoscope"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 391,
+        "label": "Double Vision and the Stereoscope"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 392,
+        "label": "Double Vision and the Stereoscope"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The stereoscope illustrates how the eyes receive different views and how these contribute to the perception of depth.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "mr1890-patellar-fracture",
+    "title": "Patellar fracture",
+    "category": "Conditions",
+    "summary": "The book distinguishes a blow or fall from sudden thigh-muscle contraction as possible mechanisms. It connects the break to loss of active knee straightening and difficulty supporting weight.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 70,
+        "label": "Digital leaf 70"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 86,
+        "label": "Digital leaf 86"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book distinguishes a blow or fall from sudden thigh-muscle contraction as possible mechanisms. It connects the break to loss of active knee straightening and difficulty supporting weight.",
+      "aliases": [
+        "kneecap fracture",
+        "knee-pan"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-potts-ankle",
+    "title": "Pott’s fracture near the ankle",
+    "category": "Conditions",
+    "summary": "This 1890 entry describes a lower fibular fracture with outward partial dislocation of the foot. It is a separate entity from Pott’s spinal curvature.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 57,
+        "label": "Digital leaf 57"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 87,
+        "label": "Digital leaf 87"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "This 1890 entry describes a lower fibular fracture with outward partial dislocation of the foot. It is a separate entity from Pott’s spinal curvature.",
+      "aliases": [
+        "Pott's fracture",
+        "fibular fracture",
+        "clasp-bone"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dislocation-types",
+    "title": "Dislocation and partial dislocation",
+    "category": "Conditions",
+    "summary": "The author classifies displaced joints by remaining contact, wound, mechanism and whether present at birth. Historical comparison tables stress loss of motion and the altered relationship of bony landmarks.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 76,
+        "label": "Digital leaf 76"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 77,
+        "label": "Digital leaf 77"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 88,
+        "label": "Digital leaf 88"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 89,
+        "label": "Digital leaf 89"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author classifies displaced joints by remaining contact, wound, mechanism and whether present at birth. Historical comparison tables stress loss of motion and the altered relationship of bony landmarks.",
+      "aliases": [
+        "subluxation",
+        "joint dislocation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-jaw-dislocation",
+    "title": "Lower jaw dislocation",
+    "category": "Conditions",
+    "summary": "The 1890 description explains why the jaw may lock open after slipping in front of a bony prominence and how one-sided displacement differs from two-sided displacement.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 90,
+        "label": "Digital leaf 90"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 91,
+        "label": "Digital leaf 91"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The 1890 description explains why the jaw may lock open after slipping in front of a bony prominence and how one-sided displacement differs from two-sided displacement.",
+      "aliases": [
+        "TMJ",
+        "temporomandibular joint",
+        "locked open"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-shoulder-dislocation",
+    "title": "Shoulder dislocation: anatomical directions",
+    "category": "Conditions",
+    "summary": "The author names the observed positions relative to the scapula: subglenoid below, subcoracoid in front, and subspinous behind. The site and contour are used to distinguish historical subtypes.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 75,
+        "label": "Digital leaf 75"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 76,
+        "label": "Digital leaf 76"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 92,
+        "label": "Digital leaf 92"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 93,
+        "label": "Digital leaf 93"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 94,
+        "label": "Digital leaf 94"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author names the observed positions relative to the scapula: subglenoid below, subcoracoid in front, and subspinous behind. The site and contour are used to distinguish historical subtypes.",
+      "aliases": [
+        "subglenoid",
+        "subcoracoid",
+        "subspinous"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-hip-dislocation",
+    "title": "Hip dislocation: four pelvic landmarks",
+    "category": "Conditions",
+    "summary": "The text maps posterior dislocation to the ilium or sciatic notch and anterior dislocation to the obturator foramen or pubis. It distinguishes characteristic differences in limb length and rotation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 83,
+        "label": "Digital leaf 83"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 95,
+        "label": "Digital leaf 95"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 96,
+        "label": "Digital leaf 96"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 97,
+        "label": "Digital leaf 97"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 98,
+        "label": "Digital leaf 98"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text maps posterior dislocation to the ilium or sciatic notch and anterior dislocation to the obturator foramen or pubis. It distinguishes characteristic differences in limb length and rotation.",
+      "aliases": [
+        "posterior hip dislocation",
+        "anterior hip dislocation",
+        "obturator foramen"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-knee-dislocation",
+    "title": "Kneecap and tibiofemoral dislocation",
+    "category": "Conditions",
+    "summary": "The book separates a shifted kneecap from displacement between the major bones of the knee and emphasizes the danger to structures behind the knee in the latter.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 86,
+        "label": "Digital leaf 86"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 98,
+        "label": "Digital leaf 98"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 99,
+        "label": "Digital leaf 99"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 100,
+        "label": "Digital leaf 100"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book separates a shifted kneecap from displacement between the major bones of the knee and emphasizes the danger to structures behind the knee in the latter.",
+      "aliases": [
+        "patellar dislocation",
+        "tibial dislocation",
+        "tibiofemoral dislocation"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-semilunar-cartilage",
+    "title": "Semilunar cartilage and the locked knee",
+    "category": "Conditions",
+    "summary": "The text describes the crescent-shaped knee cartilages and associates their displacement with sudden pain and inability to straighten the knee. This is a historical description, not a diagnosis rule.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 99,
+        "label": "Digital leaf 99"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 100,
+        "label": "Digital leaf 100"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text describes the crescent-shaped knee cartilages and associates their displacement with sudden pain and inability to straighten the knee. This is a historical description, not a diagnosis rule.",
+      "aliases": [
+        "meniscus",
+        "menisci",
+        "knee locking"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-dry-vapour-baths",
+    "title": "Dry hot-air baths and vapour baths",
+    "category": "history",
+    "summary": "The author distinguishes dry air, where sweat can evaporate more readily, from moist vapour, in which the heat can feel harder to tolerate. He discusses bathing rooms and observations of pulse and breathing, not modern safety protocols.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 793,
+        "label": "Warm and hot air"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 794,
+        "label": "Dry heat and pulse"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 796,
+        "label": "Vapour bath comparison"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author distinguishes dry air, where sweat can evaporate more readily, from moist vapour, in which the heat can feel harder to tolerate. He discusses bathing rooms and observations of pulse and breathing, not modern safety protocols.",
+      "aliases": [
+        "Turkish bath",
+        "vapour bath"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-exercise-disuse",
+    "title": "Exercise and muscular disuse",
+    "category": "reference",
+    "summary": "A blacksmith's frequently used arm and the loss of condition during immobilization illustrate the book's comparison of regular muscular work with disuse. The author links these changes to contraction and circulation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 801,
+        "label": "Chemical changes during contraction"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 802,
+        "label": "Effects on muscle"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 803,
+        "label": "Blacksmith and immobilization"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "A blacksmith's frequently used arm and the loss of condition during immobilization illustrate the book's comparison of regular muscular work with disuse. The author links these changes to contraction and circulation.",
+      "aliases": [
+        "muscular exercise",
+        "disuse"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-rowing-breathing",
+    "title": "Rowing, breathing and fatigue",
+    "category": "reference",
+    "summary": "The book describes the stroke as work chiefly for the legs, hips and back, and distinguishes breathlessness caused by disrupted breathing rhythm from fatigue due to muscle work alone.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 813,
+        "label": "Racing changes"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 814,
+        "label": "Muscles used"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 815,
+        "label": "Breath and fatigue"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The book describes the stroke as work chiefly for the legs, hips and back, and distinguishes breathlessness caused by disrupted breathing rhythm from fatigue due to muscle work alone.",
+      "aliases": [
+        "rowing stroke",
+        "rowing fatigue"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-balanced-gymnastics",
+    "title": "Balanced gymnastics versus feats",
+    "category": "history",
+    "summary": "The author criticizes gymnastics taught chiefly to accomplish a jump or other feat. His home program instead uses several illustrated movement groups; directed medical gymnastics appears as a separate category.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 818,
+        "label": "Purpose of gymnastics"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 819,
+        "label": "Historical class drills"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 830,
+        "label": "Medical gymnastics"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author criticizes gymnastics taught chiefly to accomplish a jump or other feat. His home program instead uses several illustrated movement groups; directed medical gymnastics appears as a separate category.",
+      "aliases": [
+        "gymnastics",
+        "physical education"
+      ]
+    }
+  },
+  {
+    "id": "mcg-leukerbad",
+    "category": "reference",
+    "title": "Games at the Leukerbad baths",
+    "summary": "A firsthand-style resort account describes games of dominoes and chess during bathing, an unusual instance of social life preserved between discussions of mineral content.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 993,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "A firsthand-style resort account describes games of dominoes and chess during bathing, an unusual instance of social life preserved between discussions of mineral content.",
+      "aliases": [
+        "Leukerbad",
+        "spa"
+      ]
+    }
+  },
+  {
+    "id": "mcg-vichy",
+    "category": "reference",
+    "title": "Vichy meant more than one spring",
+    "summary": "The author sets named Vichy springs side by side in a chemical table and describes the elaborate facilities that served thousands of visits.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1005,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1006,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author sets named Vichy springs side by side in a chemical table and describes the elaborate facilities that served thousands of visits.",
+      "aliases": [
+        "Vichy",
+        "mineral waters"
+      ]
+    }
+  },
+  {
+    "id": "mcg-resort-factors",
+    "category": "reference",
+    "title": "What did the resort contribute beyond the spring?",
+    "summary": "In the Carlsbad account, the author includes air, exercise and rest. In the sulphur chapter he questions whether mountain air explains some effects credited to the waters.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1001,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1008,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "In the Carlsbad account, the author includes air, exercise and rest. In the sulphur chapter he questions whether mountain air explains some effects credited to the waters.",
+      "aliases": [
+        "Carlsbad",
+        "spa medicine"
+      ]
+    }
+  },
+  {
+    "id": "mcg-bandage-geometries",
+    "category": "reference",
+    "title": "Why bandages had different geometries",
+    "summary": "The diagrams compare simple spiral, reversed spiral and figure-of-eight shapes. The accompanying prose relates the shapes to the changing contours of joints and limbs.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1020,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1023,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1024,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The diagrams compare simple spiral, reversed spiral and figure-of-eight shapes. The accompanying prose relates the shapes to the changing contours of joints and limbs.",
+      "aliases": [
+        "bandage",
+        "figure-of-eight"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-climate-averages",
+    "title": "Mean temperature and resort microclimates",
+    "category": "reference",
+    "summary": "The author distinguishes an average from a location's daily range and relates perceived climate to exposure, altitude and moisture. Two nearby resorts could differ because of slope or shelter.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 835,
+        "label": "Elevation and local exposure"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 836,
+        "label": "Mean temperature"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 837,
+        "label": "Moisture and daily variation"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "The author distinguishes an average from a location's daily range and relates perceived climate to exposure, altitude and moisture. Two nearby resorts could differ because of slope or shelter.",
+      "aliases": [
+        "climate averages",
+        "microclimate"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-historical-consumption-resorts",
+    "title": "Climatic treatment of consumption in 1890",
+    "category": "history",
+    "summary": "The book compares sea-level and high-altitude stays by weather, season and symptom tolerance. These were period attempts at managing consumption; they are distinct from the chapter's earlier evidence for infection.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 435,
+        "label": "Historical germ account of consumption"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 841,
+        "label": "Resorts for lung conditions"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 853,
+        "label": "Alpine environment"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 854,
+        "label": "Historical timing and Davos"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The book compares sea-level and high-altitude stays by weather, season and symptom tolerance. These were period attempts at managing consumption; they are distinct from the chapter's earlier evidence for infection.",
+      "aliases": [
+        "consumption",
+        "health resort",
+        "sanatorium"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-american-resort-geography",
+    "title": "California, Colorado and Florida as historic health resorts",
+    "category": "history",
+    "summary": "The directory compares California's coastal and valley locations, Colorado's dry high elevations and Florida's coastal winter conditions. Its local weather observations can be read apart from the period's assumptions about whom a resort could benefit.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 858,
+        "label": "California"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 859,
+        "label": "Santa Clara and Colorado"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 860,
+        "label": "High-altitude discussion and Florida"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 861,
+        "label": "Florida coast"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The directory compares California's coastal and valley locations, Colorado's dry high elevations and Florida's coastal winter conditions. Its local weather observations can be read apart from the period's assumptions about whom a resort could benefit.",
+      "aliases": [
+        "Santa Clara Valley",
+        "Colorado resorts",
+        "Florida resorts"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-skeletal-muscle-structure",
+    "title": "Skeletal muscle: fibre, fibril and fascicle",
+    "category": "Anatomy",
+    "summary": "Drawings and description explain levels of structure beneath the outer muscle sheath and contrast striated with smooth muscle.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 101,
+        "label": "Digital leaf 101"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 102,
+        "label": "Digital leaf 102"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 103,
+        "label": "Digital leaf 103"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 105,
+        "label": "Digital leaf 105"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "Drawings and description explain levels of structure beneath the outer muscle sheath and contrast striated with smooth muscle.",
+      "aliases": [
+        "sarcolemma",
+        "fasciculus",
+        "fibril"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-muscle-plate",
+    "title": "The Muscles of the Human Body, Plate 2",
+    "category": "Anatomy",
+    "summary": "The labelled plate introduces the muscle groups that the nearby text organizes by region, action and attachment.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 104,
+        "label": "Digital leaf 104"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 105,
+        "label": "Digital leaf 105"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 107,
+        "label": "Digital leaf 107"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 108,
+        "label": "Digital leaf 108"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 109,
+        "label": "Digital leaf 109"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 110,
+        "label": "Digital leaf 110"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The labelled plate introduces the muscle groups that the nearby text organizes by region, action and attachment.",
+      "aliases": [
+        "muscle atlas",
+        "Plate II",
+        "J. W. Lowry"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-facial-muscles",
+    "title": "Muscles of expression and mastication",
+    "category": "Anatomy",
+    "summary": "This entry groups facial muscles by facial movement, chewing or opening the jaw, and notes that the unaffected side pulls visibly in unilateral facial paralysis.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 104,
+        "label": "Digital leaf 104"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 105,
+        "label": "Digital leaf 105"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "This entry groups facial muscles by facial movement, chewing or opening the jaw, and notes that the unaffected side pulls visibly in unilateral facial paralysis.",
+      "aliases": [
+        "temporalis",
+        "masseter",
+        "pterygoid",
+        "digastric"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-achilles-anatomy",
+    "title": "Achilles tendon",
+    "category": "Anatomy",
+    "summary": "The gastrocnemius and soleus contribute to the thick tendon at the heel, which transmits force when walking and rising on the toes. The book also supplies the classical story behind its name.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 105,
+        "label": "Digital leaf 105"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 110,
+        "label": "Digital leaf 110"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 115,
+        "label": "Digital leaf 115"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "The gastrocnemius and soleus contribute to the thick tendon at the heel, which transmits force when walking and rising on the toes. The book also supplies the classical story behind its name.",
+      "aliases": [
+        "tendo Achillis",
+        "calf muscles",
+        "calcaneus"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-tendon-sheath-bursa",
+    "title": "Tendon sheath and bursa",
+    "category": "Anatomy",
+    "summary": "Both reduce friction, but the sheath surrounds a sliding tendon and a bursa lies between moving surfaces. The book contrasts their forms of inflammation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 113,
+        "label": "Digital leaf 113"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 114,
+        "label": "Digital leaf 114"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "Both reduce friction, but the sheath surrounds a sliding tendon and a bursa lies between moving surfaces. The book contrasts their forms of inflammation.",
+      "aliases": [
+        "synovial sheath",
+        "synovial sac",
+        "bursae"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-muscular-wasting",
+    "title": "Muscle wasting versus apparent enlargement",
+    "category": "Conditions",
+    "summary": "The author separates wasting after disuse or nerve injury from muscular enlargement, and from apparent enlargement due to fat and connective tissue rather than functional muscle.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 112,
+        "label": "Digital leaf 112"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author separates wasting after disuse or nerve injury from muscular enlargement, and from apparent enlargement due to fat and connective tissue rather than functional muscle.",
+      "aliases": [
+        "muscular atrophy",
+        "hypertrophy",
+        "pseudohypertrophy"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-writers-cramp",
+    "title": "Writer’s cramp and pianist’s cramp",
+    "category": "Conditions",
+    "summary": "The book describes difficulty during a repeated skilled task, with jerky movement or inability to continue. It attributes these patterns to exertion or fatigue as a period explanation.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 112,
+        "label": "Digital leaf 112"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 113,
+        "label": "Digital leaf 113"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book describes difficulty during a repeated skilled task, with jerky movement or inability to continue. It attributes these patterns to exertion or fatigue as a period explanation.",
+      "aliases": [
+        "occupational cramp",
+        "pianist's cramp"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-whitlow",
+    "title": "Whitlow in the historical hand chapter",
+    "category": "Conditions",
+    "summary": "The author describes severe fingertip pain, swelling, and possible extension through the tendon sheath, emphasizing danger to nearby joints and bones.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 113,
+        "label": "Digital leaf 113"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 114,
+        "label": "Digital leaf 114"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author describes severe fingertip pain, swelling, and possible extension through the tendon sheath, emphasizing danger to nearby joints and bones.",
+      "aliases": [
+        "hand infection",
+        "tendon sheath"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-prepatellar-bursitis",
+    "title": "Housemaid’s knee and miner’s elbow",
+    "category": "Conditions",
+    "summary": "Repetitive localized pressure is tied to bursae outside the joint. The author distinguishes swelling over the kneecap from swelling inside the knee.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 66,
+        "label": "Digital leaf 66"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 114,
+        "label": "Digital leaf 114"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Repetitive localized pressure is tied to bursae outside the joint. The author distinguishes swelling over the kneecap from swelling inside the knee.",
+      "aliases": [
+        "prepatellar bursitis",
+        "olecranon bursitis",
+        "miner’s elbow"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-body-levers",
+    "title": "Levers of the body",
+    "category": "Anatomy",
+    "summary": "Illustrations explain the relationship among fulcrum, effort and resistance using the head at the atlas, the triceps and biceps at the elbow, and the calf during a heel raise.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 103,
+        "label": "Digital leaf 103"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 108,
+        "label": "Digital leaf 108"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 111,
+        "label": "Digital leaf 111"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 116,
+        "label": "Digital leaf 116"
+      }
+    ],
+    "reference": {
+      "kind": "Anatomical reference",
+      "meaning": "Illustrations explain the relationship among fulcrum, effort and resistance using the head at the atlas, the triceps and biceps at the elbow, and the calf during a heel raise.",
+      "aliases": [
+        "biomechanics",
+        "mechanical advantage",
+        "levers"
+      ]
+    }
+  },
+  {
+    "id": "buchan1825-edition-family-herbal",
+    "title": "The 1825 Boston Edition and Family Herbal",
+    "category": "History",
+    "summary": "The title page identifies William Buchan, A. P. Buchan and American reviser John G. Coffin. Coffin explains the edition’s London basis and calls out the herbal and glossary.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 7,
+        "label": "The 1825 Boston Edition and Family Herbal"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 9,
+        "label": "The 1825 Boston Edition and Family Herbal"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 10,
+        "label": "The 1825 Boston Edition and Family Herbal"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 14,
+        "label": "The 1825 Boston Edition and Family Herbal"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The title page identifies William Buchan, A. P. Buchan and American reviser John G. Coffin. Coffin explains the edition’s London basis and calls out the herbal and glossary.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-plain-language",
+    "title": "Plain-Language Medicine",
+    "category": "History",
+    "summary": "Buchan argues that physicians should explain their intentions in ordinary language and that broad knowledge is one way to counter quackery.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 27,
+        "label": "Plain-Language Medicine"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 30,
+        "label": "Plain-Language Medicine"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 31,
+        "label": "Plain-Language Medicine"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 32,
+        "label": "Plain-Language Medicine"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan argues that physicians should explain their intentions in ordinary language and that broad knowledge is one way to counter quackery.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-children-cannot-describe",
+    "title": "Children Who Cannot Describe Symptoms",
+    "category": "History",
+    "summary": "Buchan explains why observing a child and asking the caregiver about changes matter when the child cannot describe the complaint.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 38,
+        "label": "Children Who Cannot Describe Symptoms"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 39,
+        "label": "Children Who Cannot Describe Symptoms"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan explains why observing a child and asking the caregiver about changes matter when the child cannot describe the complaint.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-regimen-vs-promise",
+    "title": "Regimen Rather Than Promises of Cure",
+    "category": "History",
+    "summary": "In the preface, Buchan contrasts basic household regimen with elaborate prescriptions and expresses skepticism about sweeping promises or reliance on medicines alone.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 23,
+        "label": "Regimen Rather Than Promises of Cure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 24,
+        "label": "Regimen Rather Than Promises of Cure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 25,
+        "label": "Regimen Rather Than Promises of Cure"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "In the preface, Buchan contrasts basic household regimen with elaborate prescriptions and expresses skepticism about sweeping promises or reliance on medicines alone.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-tight-clothing",
+    "title": "Infant Clothing and Freedom of Movement",
+    "category": "History",
+    "summary": "Buchan criticizes tight swaddling, argues for freedom of movement and offers period theories about breathing and convulsions.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 41,
+        "label": "Infant Clothing and Freedom of Movement"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 42,
+        "label": "Infant Clothing and Freedom of Movement"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 43,
+        "label": "Infant Clothing and Freedom of Movement"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 44,
+        "label": "Infant Clothing and Freedom of Movement"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 45,
+        "label": "Infant Clothing and Freedom of Movement"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan criticizes tight swaddling, argues for freedom of movement and offers period theories about breathing and convulsions.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-child-care-medication",
+    "title": "Historical Critique of Drugging Infants",
+    "category": "History",
+    "summary": "The book opposes using intoxicating drinks or sedating remedies to quiet children and criticizes reflex medication without attending to the child's circumstances.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 58,
+        "label": "Historical Critique of Drugging Infants"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 59,
+        "label": "Historical Critique of Drugging Infants"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 60,
+        "label": "Historical Critique of Drugging Infants"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 61,
+        "label": "Historical Critique of Drugging Infants"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book opposes using intoxicating drinks or sedating remedies to quiet children and criticizes reflex medication without attending to the child's circumstances.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-gymnastics",
+    "title": "Physical Education in the School",
+    "category": "History",
+    "summary": "The chapter advocates combining exercise with intellectual education and looks to European gymnastics programs as precedents.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 66,
+        "label": "Physical Education in the School"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 67,
+        "label": "Physical Education in the School"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 68,
+        "label": "Physical Education in the School"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 69,
+        "label": "Physical Education in the School"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The chapter advocates combining exercise with intellectual education and looks to European gymnastics programs as precedents.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-occupational-prevention",
+    "title": "Mines, Metals and Air in Indoor Trades",
+    "category": "History",
+    "summary": "Buchan distinguishes hazards by occupation and discusses mine and metal work, ventilation in crowded workshops, and employers’ role in worker safety.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 77,
+        "label": "Mines, Metals and Air in Indoor Trades"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 79,
+        "label": "Mines, Metals and Air in Indoor Trades"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 85,
+        "label": "Mines, Metals and Air in Indoor Trades"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 86,
+        "label": "Mines, Metals and Air in Indoor Trades"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan distinguishes hazards by occupation and discusses mine and metal work, ventilation in crowded workshops, and employers’ role in worker safety.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-shipboard-food",
+    "title": "Food, Water and Rest at Sea",
+    "category": "History",
+    "summary": "The author links sailors’ health to conditions aboard ship, including access to fresh provisions, good water and time for rest.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 83,
+        "label": "Food, Water and Rest at Sea"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 84,
+        "label": "Food, Water and Rest at Sea"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author links sailors’ health to conditions aboard ship, including access to fresh provisions, good water and time for rest.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-endemic-neck-swellings",
+    "title": "Endemic Neck Swellings",
+    "category": "History",
+    "summary": "The author compares the appearance of neck swellings in Alpine Switzerland and England’s Peak district and discusses competing environmental explanations, not an established modern cause.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 98,
+        "label": "Endemic Neck Swellings"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 99,
+        "label": "Endemic Neck Swellings"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author compares the appearance of neck swellings in Alpine Switzerland and England’s Peak district and discusses competing environmental explanations, not an established modern cause.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-enclosed-air",
+    "title": "Crowded Rooms, Jails and Enclosed Fires",
+    "category": "History",
+    "summary": "Buchan discusses air movement, conditions in jails and crowded assembly rooms, and fatal suffocation in small rooms with fires. Some of his explanations reflect the period’s language of unhealthy air.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 104,
+        "label": "Crowded Rooms, Jails and Enclosed Fires"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 105,
+        "label": "Crowded Rooms, Jails and Enclosed Fires"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 106,
+        "label": "Crowded Rooms, Jails and Enclosed Fires"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 107,
+        "label": "Crowded Rooms, Jails and Enclosed Fires"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan discusses air movement, conditions in jails and crowded assembly rooms, and fatal suffocation in small rooms with fires. Some of his explanations reflect the period’s language of unhealthy air.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-cleanliness-and-sewers",
+    "title": "Cleanliness and Municipal Sewers",
+    "category": "History",
+    "summary": "Buchan links public and household sanitation; he cites a historical example of municipal sewerage and discusses cleanliness in the supply of food.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 125,
+        "label": "Cleanliness and Municipal Sewers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 126,
+        "label": "Cleanliness and Municipal Sewers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 127,
+        "label": "Cleanliness and Municipal Sewers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 128,
+        "label": "Cleanliness and Municipal Sewers"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan links public and household sanitation; he cites a historical example of municipal sewerage and discusses cleanliness in the supply of food.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-household-infection",
+    "title": "Household Infection and Caregiver Exposure",
+    "category": "History",
+    "summary": "The infection chapter discusses crowded sickrooms, visitors, clothing and movement through seaports, and recounts a family in which illness followed a succession of relatives nursing their mother.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 129,
+        "label": "Household Infection and Caregiver Exposure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 130,
+        "label": "Household Infection and Caregiver Exposure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 131,
+        "label": "Household Infection and Caregiver Exposure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 132,
+        "label": "Household Infection and Caregiver Exposure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 133,
+        "label": "Household Infection and Caregiver Exposure"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 134,
+        "label": "Household Infection and Caregiver Exposure"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The infection chapter discusses crowded sickrooms, visitors, clothing and movement through seaports, and recounts a family in which illness followed a succession of relatives nursing their mother.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-urine-inspection",
+    "title": "Urine Appearance and Diagnostic Limits",
+    "category": "History",
+    "summary": "Buchan acknowledges numerous reasons urine quantity and appearance can change, and criticizes claims that inspection of a sample alone can reliably establish a diagnosis.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 143,
+        "label": "Urine Appearance and Diagnostic Limits"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 144,
+        "label": "Urine Appearance and Diagnostic Limits"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan acknowledges numerous reasons urine quantity and appearance can change, and criticizes claims that inspection of a sample alone can reliably establish a diagnosis.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-taking-a-history",
+    "title": "Questions Before Treating Illness",
+    "category": "History",
+    "summary": "The opening of Part II emphasizes age, diet, lifestyle and bodily functions when trying to understand illness and closes by defending plain language.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 151,
+        "label": "Questions Before Treating Illness"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 152,
+        "label": "Questions Before Treating Illness"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 153,
+        "label": "Questions Before Treating Illness"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 154,
+        "label": "Questions Before Treating Illness"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 155,
+        "label": "Questions Before Treating Illness"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The opening of Part II emphasizes age, diet, lifestyle and bodily functions when trying to understand illness and closes by defending plain language.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-fever-classification",
+    "title": "How Buchan Classified Fevers",
+    "category": "History",
+    "summary": "Buchan separates continuing fevers, further divided into acute, slow and malignant, from recurring fevers or agues. The categories describe period patterns and do not each map to a single modern diagnosis.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 156,
+        "label": "How Buchan Classified Fevers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 157,
+        "label": "How Buchan Classified Fevers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 158,
+        "label": "How Buchan Classified Fevers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 161,
+        "label": "How Buchan Classified Fevers"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 162,
+        "label": "How Buchan Classified Fevers"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Buchan separates continuing fevers, further divided into acute, slow and malignant, from recurring fevers or agues. The categories describe period patterns and do not each map to a single modern diagnosis.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-ague-conditions",
+    "title": "Ague: Recurring Fever and Historical Explanations",
+    "category": "Conditions",
+    "summary": "Ague is presented as a fever with recurring attacks. Buchan relates it to particular places and exposures using the environmental explanations of his time, includes children among those affected, and criticizes unsupported remedies.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 161,
+        "label": "Ague: Recurring Fever and Historical Explanations"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 162,
+        "label": "Ague: Recurring Fever and Historical Explanations"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 167,
+        "label": "Ague: Recurring Fever and Historical Explanations"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 168,
+        "label": "Ague: Recurring Fever and Historical Explanations"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Ague is presented as a fever with recurring attacks. Buchan relates it to particular places and exposures using the environmental explanations of his time, includes children among those affected, and criticizes unsupported remedies.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "buchan1825-fever-regimen",
+    "title": "Fever and Routine Sweating in Historical Care",
+    "category": "History",
+    "summary": "The author describes thirst and dryness and criticizes making people sweat as an automatic response to fever. The surrounding chapter also records medical practices that have since been superseded.",
+    "refs": [
+      {
+        "book": "buchan-1825",
+        "page": 157,
+        "label": "Fever and Routine Sweating in Historical Care"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 158,
+        "label": "Fever and Routine Sweating in Historical Care"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 159,
+        "label": "Fever and Routine Sweating in Historical Care"
+      },
+      {
+        "book": "buchan-1825",
+        "page": 160,
+        "label": "Fever and Routine Sweating in Historical Care"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author describes thirst and dryness and criticizes making people sweat as an automatic response to fever. The surrounding chapter also records medical practices that have since been superseded.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "measles-rash-sequence-north-1830",
+    "category": "conditions",
+    "title": "Measles rash and cough in North’s account",
+    "summary": "North describes preceding fever, sharp cough, watery eyes and spots appearing first on the face, spreading downward and rising less than smallpox pustules.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 169,
+        "label": "North 1830, digital leaf 169"
+      },
+      {
+        "book": "north-1830",
+        "page": 170,
+        "label": "North 1830, digital leaf 170"
+      },
+      {
+        "book": "north-1830",
+        "page": 171,
+        "label": "North 1830, digital leaf 171"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North describes preceding fever, sharp cough, watery eyes and spots appearing first on the face, spreading downward and rising less than smallpox pustules.",
+      "aliases": [
+        "Measles",
+        "Rubeola"
+      ]
+    }
+  },
+  {
+    "id": "north-cow-pock-north-1830",
+    "category": "conditions",
+    "title": "How the book described cow-pock vaccination",
+    "summary": "The handbook describes the expected local change in a cow-pock lesion and reports period attempts to tell whether vaccination had taken; historical challenge procedures are not reproduced.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 181,
+        "label": "North 1830, digital leaf 181"
+      },
+      {
+        "book": "north-1830",
+        "page": 182,
+        "label": "North 1830, digital leaf 182"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The handbook describes the expected local change in a cow-pock lesion and reports period attempts to tell whether vaccination had taken; historical challenge procedures are not reproduced.",
+      "aliases": [
+        "Cowpox",
+        "Cow-pock",
+        "Vaccination"
+      ]
+    }
+  },
+  {
+    "id": "croup-warnings-north-1830",
+    "category": "conditions",
+    "title": "Croup’s ringing cough and breathing changes",
+    "summary": "The description starts with hoarse or ringing cough and distinguishes the turn toward dangerous illness with changes such as visible blueness and weak pulse.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 182,
+        "label": "North 1830, digital leaf 182"
+      },
+      {
+        "book": "north-1830",
+        "page": 183,
+        "label": "North 1830, digital leaf 183"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The description starts with hoarse or ringing cough and distinguishes the turn toward dangerous illness with changes such as visible blueness and weak pulse.",
+      "aliases": [
+        "Croup",
+        "Hoarseness",
+        "Livid lips"
+      ]
+    }
+  },
+  {
+    "id": "north-moist-dry-asthma-north-1830",
+    "category": "conditions",
+    "title": "Moist and dry asthma",
+    "summary": "North classifies attacks according to whether sputum is regularly brought up, calling the groups humoral and nervous. These terms describe the historical scheme rather than modern causes.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 175,
+        "label": "North 1830, digital leaf 175"
+      },
+      {
+        "book": "north-1830",
+        "page": 176,
+        "label": "North 1830, digital leaf 176"
+      },
+      {
+        "book": "north-1830",
+        "page": 177,
+        "label": "North 1830, digital leaf 177"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North classifies attacks according to whether sputum is regularly brought up, calling the groups humoral and nervous. These terms describe the historical scheme rather than modern causes.",
+      "aliases": [
+        "Asthma",
+        "Expectoration"
+      ]
+    }
+  },
+  {
+    "id": "lead-workers-colic-north-1830",
+    "category": "conditions",
+    "title": "The dry bellyache of lead workers",
+    "summary": "The book associates severe, prolonged colic and constipation with occupations including lead mining, smelting, plumbing, and making white lead. It records a work-related disease pattern independently of the obsolete remedies catalogued alongside it.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 192,
+        "label": "North 1830, digital leaf 192"
+      },
+      {
+        "book": "north-1830",
+        "page": 193,
+        "label": "North 1830, digital leaf 193"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book associates severe, prolonged colic and constipation with occupations including lead mining, smelting, plumbing, and making white lead. It records a work-related disease pattern independently of the obsolete remedies catalogued alongside it.",
+      "aliases": [
+        "Lead colic",
+        "Dry bellyache",
+        "Occupational exposure"
+      ]
+    }
+  },
+  {
+    "id": "consumption-progression-north-1830",
+    "category": "conditions",
+    "title": "How North described consumption’s progression",
+    "summary": "The account moves from persistent dry cough to wasting, swollen legs and late loss of strength. North and Thomson supply different pre-microbial causal explanations for signs that the book describes in detail.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 193,
+        "label": "North 1830, digital leaf 193"
+      },
+      {
+        "book": "north-1830",
+        "page": 194,
+        "label": "North 1830, digital leaf 194"
+      },
+      {
+        "book": "north-1830",
+        "page": 195,
+        "label": "North 1830, digital leaf 195"
+      },
+      {
+        "book": "north-1830",
+        "page": 196,
+        "label": "North 1830, digital leaf 196"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The account moves from persistent dry cough to wasting, swollen legs and late loss of strength. North and Thomson supply different pre-microbial causal explanations for signs that the book describes in detail.",
+      "aliases": [
+        "Consumption",
+        "Wasting",
+        "Pulmonary disease"
+      ]
+    }
+  },
+  {
+    "id": "north-cholera-morbus-north-1830",
+    "category": "conditions",
+    "title": "Cholera morbus in North’s 1830 text",
+    "summary": "North uses the term for sudden violent vomiting and purging with abdominal gripes, explaining it in terms of bile and irritation rather than a bacteriological diagnosis.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 198,
+        "label": "North 1830, digital leaf 198"
+      },
+      {
+        "book": "north-1830",
+        "page": 199,
+        "label": "North 1830, digital leaf 199"
+      },
+      {
+        "book": "north-1830",
+        "page": 200,
+        "label": "North 1830, digital leaf 200"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North uses the term for sudden violent vomiting and purging with abdominal gripes, explaining it in terms of bile and irritation rather than a bacteriological diagnosis.",
+      "aliases": [
+        "Cholera morbus",
+        "Vomiting"
+      ]
+    }
+  },
+  {
+    "id": "apothecary-units-north-1830",
+    "category": "preparations",
+    "title": "Reading North’s apothecaries’ weights",
+    "summary": "The book follows its alphabetical drug list with a weight key, separating historical scruples, drachms and grains. These are useful when reading the source, not modern dosing conventions.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 203,
+        "label": "North 1830, digital leaf 203"
+      },
+      {
+        "book": "north-1830",
+        "page": 204,
+        "label": "North 1830, digital leaf 204"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book follows its alphabetical drug list with a weight key, separating historical scruples, drachms and grains. These are useful when reading the source, not modern dosing conventions.",
+      "aliases": [
+        "Apothecaries’ weights",
+        "Drachm",
+        "Scruple",
+        "Grain"
+      ]
+    }
+  },
+  {
+    "id": "north-pill-compounding-north-1830",
+    "category": "preparations",
+    "title": "Why the pills were compounded",
+    "summary": "The text says a pill could cover an unpleasant taste and be prepared in advance; it describes how powder, gums and mucilage became a form separate from wine, tincture and infusion.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 205,
+        "label": "North 1830, digital leaf 205"
+      },
+      {
+        "book": "north-1830",
+        "page": 207,
+        "label": "North 1830, digital leaf 207"
+      },
+      {
+        "book": "north-1830",
+        "page": 208,
+        "label": "North 1830, digital leaf 208"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text says a pill could cover an unpleasant taste and be prepared in advance; it describes how powder, gums and mucilage became a form separate from wine, tincture and infusion.",
+      "aliases": [
+        "Pills",
+        "Mucilage",
+        "Dispensatory"
+      ]
+    }
+  },
+  {
+    "id": "north-jonas-rishel-north-1830",
+    "category": "physicians",
+    "title": "How North compared Rishel and Thomson",
+    "summary": "North introduces a class of preparations from Jonas Rishel’s work on medical plants and says the two men’s steaming approaches were similar. He gives them separate preparation tables rather than treating the entire systems as identical.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 221,
+        "label": "North 1830, digital leaf 221"
+      },
+      {
+        "book": "north-1830",
+        "page": 222,
+        "label": "North 1830, digital leaf 222"
+      },
+      {
+        "book": "north-1830",
+        "page": 223,
+        "label": "North 1830, digital leaf 223"
+      },
+      {
+        "book": "north-1830",
+        "page": 234,
+        "label": "North 1830, digital leaf 234"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North introduces a class of preparations from Jonas Rishel’s work on medical plants and says the two men’s steaming approaches were similar. He gives them separate preparation tables rather than treating the entire systems as identical.",
+      "aliases": [
+        "Jonas Rishel",
+        "Samuel Thomson",
+        "Botanical medicine"
+      ]
+    }
+  },
+  {
+    "id": "patent-coffee-numbering-north-1830",
+    "category": "preparations",
+    "title": "The “patent coffee” was Thomson’s No. 3",
+    "summary": "North records a numbered system for Thomson’s preparations. No. 3 was dubbed patent coffee and grouped with an older concept of canker; the name did not indicate a coffee bean preparation.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 235,
+        "label": "North 1830, digital leaf 235"
+      },
+      {
+        "book": "north-1830",
+        "page": 236,
+        "label": "North 1830, digital leaf 236"
+      },
+      {
+        "book": "north-1830",
+        "page": 237,
+        "label": "North 1830, digital leaf 237"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North records a numbered system for Thomson’s preparations. No. 3 was dubbed patent coffee and grouped with an older concept of canker; the name did not indicate a coffee bean preparation.",
+      "aliases": [
+        "Patent coffee",
+        "Thomsonian medicine",
+        "Canker"
+      ]
+    }
+  },
+  {
+    "id": "north-sinapism-north-1830",
+    "category": "preparations",
+    "title": "Sinapism: a mustard poultice",
+    "summary": "The book distinguishes mustard poultices from soothing poultices and discusses their intentionally irritating action. This is a historical pharmaceutical term rather than a recommendation.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 219,
+        "label": "North 1830, digital leaf 219"
+      },
+      {
+        "book": "north-1830",
+        "page": 220,
+        "label": "North 1830, digital leaf 220"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book distinguishes mustard poultices from soothing poultices and discusses their intentionally irritating action. This is a historical pharmaceutical term rather than a recommendation.",
+      "aliases": [
+        "Mustard plaster",
+        "Poultice",
+        "Counterirritant"
+      ]
+    }
+  },
+  {
+    "id": "north-opodeldoc-north-1830",
+    "category": "preparations",
+    "title": "Opodeldoc as a historical liniment",
+    "summary": "North records opodeldoc as a soap-and-spirit liniment with camphor and aromatic oils, distinct from dry powders and ointments listed immediately before it.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 212,
+        "label": "North 1830, digital leaf 212"
+      },
+      {
+        "book": "north-1830",
+        "page": 213,
+        "label": "North 1830, digital leaf 213"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North records opodeldoc as a soap-and-spirit liniment with camphor and aromatic oils, distinct from dry powders and ointments listed immediately before it.",
+      "aliases": [
+        "Liniment",
+        "Camphor",
+        "Rosemary"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-symptom-versus-cause",
+    "title": "Why a symptom does not identify its cause",
+    "category": "reference",
+    "summary": "Taking cough as the example, McGregor-Robertson argues that a symptom alone cannot justify a routine drug answer. He distinguishes normal function, the process behind a particular illness and what an intervention was observed to do.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 867,
+        "label": "Cough illustration"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 868,
+        "label": "Physiology and circumstances"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 870,
+        "label": "Observed effect versus known mechanism"
+      }
+    ],
+    "reference": {
+      "kind": "reference",
+      "meaning": "Taking cough as the example, McGregor-Robertson argues that a symptom alone cannot justify a routine drug answer. He distinguishes normal function, the process behind a particular illness and what an intervention was observed to do.",
+      "aliases": [
+        "treatment reasoning",
+        "empirical treatment"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-iron-haematinics",
+    "title": "Haematinics and iron in the 1890 manual",
+    "category": "history",
+    "summary": "The term haematinic refers here to a medicine intended to restore perceived deficiencies affecting blood color or red corpuscles. The author distinguishes that use of iron from a direct action on other organs and records digestive intolerance.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 875,
+        "label": "Meaning of haematinics"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 876,
+        "label": "Anaemia and iron"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The term haematinic refers here to a medicine intended to restore perceived deficiencies affecting blood color or red corpuscles. The author distinguishes that use of iron from a direct action on other organs and records digestive intolerance.",
+      "aliases": [
+        "blood tonic",
+        "haematinic",
+        "anemia"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-antipyretic-language",
+    "title": "Antipyretics and the idea of 'cooling the blood'",
+    "category": "history",
+    "summary": "The book defines antipyretics by observed reduction of fever rather than literal cooling of blood. Quinine, salicin and antipyrin appear as historically distinct examples, not interchangeable products.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 877,
+        "label": "Opening distinction"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 878,
+        "label": "Antipyretic definition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 879,
+        "label": "Quinine and salicin"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 880,
+        "label": "Antipyrin"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The book defines antipyretics by observed reduction of fever rather than literal cooling of blood. Quinine, salicin and antipyrin appear as historically distinct examples, not interchangeable products.",
+      "aliases": [
+        "antifebrile",
+        "salicin",
+        "antipyrin"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-digitalis-uses",
+    "title": "Digitalis as a historical heart medicine",
+    "category": "history",
+    "summary": "The author uses foxglove-derived digitalis as an example of targeting the strength and frequency of heart action, distinguishing those effects from stomach and bowel adverse effects and warning of dangerous cardiac toxicity.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 869,
+        "label": "Role in treatment reasoning"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 890,
+        "label": "Desired action and digestive effects"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 891,
+        "label": "Toxicity and comparison"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author uses foxglove-derived digitalis as an example of targeting the strength and frequency of heart action, distinguishing those effects from stomach and bowel adverse effects and warning of dangerous cardiac toxicity.",
+      "aliases": [
+        "foxglove",
+        "digitalis",
+        "cardiac tonic"
+      ]
+    }
+  },
+  {
+    "id": "mr1890-monkshood-toxicity",
+    "title": "Monkshood (aconite) in historical pharmacology",
+    "category": "botanical",
+    "summary": "The book treats aconite as a potent drug historically grouped with heart sedatives, not a safe household herb. It warns that its action can dangerously weaken the heart.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 892,
+        "label": "Monkshood and cardiac risk"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 895,
+        "label": "Continuation"
+      }
+    ],
+    "reference": {
+      "kind": "botanical",
+      "meaning": "The book treats aconite as a potent drug historically grouped with heart sedatives, not a safe household herb. It warns that its action can dangerously weaken the heart.",
+      "aliases": [
+        "aconite",
+        "monkshood"
+      ]
+    }
+  },
+  {
+    "id": "mcg-wound-union",
+    "category": "reference",
+    "title": "First and second intention: two kinds of wound healing",
+    "summary": "The text distinguishes neighboring wound surfaces joining directly from a gap gradually filling with new tissue. The comparison is central to why the author separated clean cuts from tissue-damaging injuries.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1034,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1035,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1036,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The text distinguishes neighboring wound surfaces joining directly from a gap gradually filling with new tissue. The comparison is central to why the author separated clean cuts from tissue-damaging injuries.",
+      "aliases": [
+        "first intention",
+        "second intention",
+        "granulation"
+      ]
+    }
+  },
+  {
+    "id": "mcg-burn-contracture",
+    "category": "conditions",
+    "title": "Why an old burn scar could restrict motion",
+    "summary": "The author distinguishes closing a wound from recovering function: the replacement tissue can contract, and some nineteenth-century surgeons considered transplantation to restore movement.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1068,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1071,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author distinguishes closing a wound from recovering function: the replacement tissue can contract, and some nineteenth-century surgeons considered transplantation to restore movement.",
+      "aliases": [
+        "contracture",
+        "cicatrix"
+      ]
+    }
+  },
+  {
+    "id": "mcg-history-resuscitation",
+    "category": "reference",
+    "title": "The illustrated resuscitation methods before CPR",
+    "summary": "The book describes and illustrates two once-taught manual breathing schemes, the Sylvester and Howard methods. The plate documents how Victorian popular medicine taught resuscitation; it is not the present-day technique.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1082,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1083,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1085,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The book describes and illustrates two once-taught manual breathing schemes, the Sylvester and Howard methods. The plate documents how Victorian popular medicine taught resuscitation; it is not the present-day technique.",
+      "aliases": [
+        "Howard method",
+        "Sylvester method"
+      ]
+    }
+  },
+  {
+    "id": "mcg-ambulance-system",
+    "category": "reference",
+    "title": "Ambulance work before motor ambulances",
+    "summary": "The chapter goes from military bearer companies and dressing stations to civilian training organizations, then describes a collapsible stretcher that doubled as a field bed.",
+    "refs": [
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1109,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1110,
+        "label": "Open the 1890 digitized edition"
+      },
+      {
+        "book": "mcgregor-robertson-1890",
+        "page": 1111,
+        "label": "Open the 1890 digitized edition"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The chapter goes from military bearer companies and dressing stations to civilian training organizations, then describes a collapsible stretcher that doubled as a field bed.",
+      "aliases": [
+        "St. John Ambulance",
+        "St. Andrew’s Ambulance",
+        "stretcher drill"
+      ]
+    }
+  },
+  {
+    "id": "north-heat-theory-north-1830",
+    "category": "physicians",
+    "title": "Thomson’s theory of heat and disease",
+    "summary": "North records Thomson’s view that fever was a consequence of an obstruction created by cold, and that loss or unequal distribution of internal heat lay beneath disease. The book’s steaming discussion follows this account.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 243,
+        "label": "North 1830, digital leaf 243"
+      },
+      {
+        "book": "north-1830",
+        "page": 244,
+        "label": "North 1830, digital leaf 244"
+      },
+      {
+        "book": "north-1830",
+        "page": 245,
+        "label": "North 1830, digital leaf 245"
+      },
+      {
+        "book": "north-1830",
+        "page": 246,
+        "label": "North 1830, digital leaf 246"
+      },
+      {
+        "book": "north-1830",
+        "page": 247,
+        "label": "North 1830, digital leaf 247"
+      },
+      {
+        "book": "north-1830",
+        "page": 248,
+        "label": "North 1830, digital leaf 248"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North records Thomson’s view that fever was a consequence of an obstruction created by cold, and that loss or unequal distribution of internal heat lay beneath disease. The book’s steaming discussion follows this account.",
+      "aliases": [
+        "Samuel Thomson",
+        "Fever",
+        "Thomsonianism"
+      ]
+    }
+  },
+  {
+    "id": "north-infusion-decoction-north-1830",
+    "category": "preparations",
+    "title": "Infusion versus decoction in North’s herbal",
+    "summary": "North distinguishes covered steeping from boiling during extraction and argues that prolonged heat can disperse a plant’s volatile aroma. The same introduction discusses when botanical material was gathered and dried.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 249,
+        "label": "North 1830, digital leaf 249"
+      },
+      {
+        "book": "north-1830",
+        "page": 250,
+        "label": "North 1830, digital leaf 250"
+      },
+      {
+        "book": "north-1830",
+        "page": 251,
+        "label": "North 1830, digital leaf 251"
+      },
+      {
+        "book": "north-1830",
+        "page": 252,
+        "label": "North 1830, digital leaf 252"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North distinguishes covered steeping from boiling during extraction and argues that prolonged heat can disperse a plant’s volatile aroma. The same introduction discusses when botanical material was gathered and dried.",
+      "aliases": [
+        "Extraction",
+        "Decoction",
+        "Infusion",
+        "Harvest"
+      ]
+    }
+  },
+  {
+    "id": "north-fir-balsam-north-1830",
+    "category": "botanicals",
+    "title": "Fir balsam from blisters in the bark",
+    "summary": "North describes collecting balsam from small blisters in fir bark, then differentiates other aromatic tree material. The book’s old Latin name needs to be read in historical context rather than applied to a modern specimen.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 260,
+        "label": "North 1830, digital leaf 260"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North describes collecting balsam from small blisters in fir bark, then differentiates other aromatic tree material. The book’s old Latin name needs to be read in historical context rather than applied to a modern specimen.",
+      "aliases": [
+        "Balsam of fir",
+        "Tree resin",
+        "Blister"
+      ]
+    }
+  },
+  {
+    "id": "north-bloodroot-sap-north-1830",
+    "category": "botanicals",
+    "title": "Recognizing bloodroot by its colored sap",
+    "summary": "The plant description describes how its leaves initially surround the stalk, the early white flower, and orange-colored sap from a broken root. This is a separate observation from its hazardous medicinal uses in the book.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 262,
+        "label": "North 1830, digital leaf 262"
+      },
+      {
+        "book": "north-1830",
+        "page": 263,
+        "label": "North 1830, digital leaf 263"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The plant description describes how its leaves initially surround the stalk, the early white flower, and orange-colored sap from a broken root. This is a separate observation from its hazardous medicinal uses in the book.",
+      "aliases": [
+        "Bloodroot",
+        "Sanguinaria",
+        "Orange sap"
+      ]
+    }
+  },
+  {
+    "id": "north-maranta-jelly-north-1830",
+    "category": "botanicals",
+    "title": "Maranta arrowroot as a convalescent food",
+    "summary": "North identifies Maranta arundinacea as an imported druggist’s powder and describes the clear jelly as food during bouts of diarrhoea and dysentery in the book’s historical practice.",
+    "refs": [
+      {
+        "book": "north-1830",
+        "page": 254,
+        "label": "North 1830, digital leaf 254"
+      },
+      {
+        "book": "north-1830",
+        "page": 255,
+        "label": "North 1830, digital leaf 255"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "North identifies Maranta arundinacea as an imported druggist’s powder and describes the clear jelly as food during bouts of diarrhoea and dysentery in the book’s historical practice.",
+      "aliases": [
+        "Arrowroot",
+        "Maranta",
+        "Convalescent food"
+      ]
+    }
   }
 ]
