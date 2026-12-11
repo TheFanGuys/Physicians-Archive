@@ -1166,6 +1166,208 @@
     ]
   },
   {
+    "id": "king-1858-bowels-kidneys-passions",
+    "title": "King on bowel routines, urine testing, and emotions",
+    "book": "king-1858",
+    "first": 159,
+    "last": 166,
+    "pages": [
+      {
+        "page": 159,
+        "text": "Work schedules, travel, and embarrassment can lead people to defer bowel movements, King says. He lists symptoms he associated with constipation and turns to routines, activity, massage, and diet."
+      },
+      {
+        "page": 160,
+        "text": "Names fruit, greens, coarse breads, whey and buttermilk. Quotes Locke and Coles on regular habits, then distinguishes unloading the bowel with a purge from correcting why the constipation returns."
+      },
+      {
+        "page": 161,
+        "text": "Distinguishes unusually frequent stool from diarrhea and refers chronic cases to the disease section. Describes urine constituents and changes in frequency, amount, appearance and discomfort."
+      },
+      {
+        "page": 162,
+        "text": "Contrasts chemical and microscopic analysis with diagnosis by sight alone. Notes that apparently similar samples may differ; begins the discussion of the relationship between mind and body."
+      },
+      {
+        "page": 163,
+        "text": "Discusses love, jealousy, grief and what King considered their effects. Describes distinct responses to sudden fear, including pallor, tremor, restlessness and changes in speech."
+      },
+      {
+        "page": 164,
+        "text": "Concludes the account of fear, including King’s historical epidemic interpretation and examples of learned fears. Turns to the immediate signs he associated with anger."
+      },
+      {
+        "page": 165,
+        "text": "Distinguishes a short fit of anger from lingering irritability, argues against harsh discipline, and introduces appetite, sleep, and other changes he associates with persistent grief."
+      },
+      {
+        "page": 166,
+        "text": "Says grief can accompany either sleeplessness or a tendency to sleep. Discusses companionship and how to convey difficult news, then distinguishes ordinary joy from abrupt excitement."
+      }
+    ],
+    "threads": [
+      {
+        "page": 159,
+        "topic": "bowel-routines-king",
+        "label": "Costiveness, interrupted routines, and the limits of purges",
+        "text": "King notices constipation when travelers lack a private place or when people habitually defer going. He contrasts regular routines and foods such as prunes and coarse breads with repeated purging, which he says may empty the bowel without addressing the tendency."
+      },
+      {
+        "page": 162,
+        "topic": "urine-doctors-king",
+        "label": "Urine doctors versus chemical and microscopic examination",
+        "text": "King distinguishes the color and apparent deposits of a urine sample from what can be determined by examination. He criticizes practitioners who said they could diagnose any disease by sight alone."
+      },
+      {
+        "page": 162,
+        "topic": "mind-body-king",
+        "label": "What King said he did not know about mind and body",
+        "text": "King argues that mental and bodily states affect each other and explicitly says their mechanism is unresolved. The later examples illustrate what he believed he observed, not a demonstrated mechanism."
+      },
+      {
+        "page": 163,
+        "topic": "fear-bodily-signs-king",
+        "label": "Fear, pallor, trembling, and variable responses",
+        "text": "King records different visible responses to fright: some people talk, some fall silent, and some pace. He also describes pallor, tremor, and involuntary elimination. His epidemic-era explanation for cholera-like symptoms is historical, not an explanation for cholera itself."
+      },
+      {
+        "page": 165,
+        "topic": "grief-sleep-king",
+        "label": "Grief, appetite, and opposite changes in sleep",
+        "text": "King associates prolonged grief with poor appetite, loss of weight and disturbance of sleep. He specifically records wakefulness in some people and greater sleepiness in others. He also discusses companionship and how loved ones convey sad news."
+      }
+    ],
+    "method": "Digital pages 159–166 (printed 151–158), read in sequence from the transcription, including legible captions."
+  },
+  {
+    "id": "king-1858-occupations",
+    "title": "King on the health of nineteenth-century trades",
+    "book": "king-1858",
+    "first": 167,
+    "last": 174,
+    "pages": [
+      {
+        "page": 167,
+        "text": "Summarizes King’s account of prolonged emotional strain and criticizes coercive treatment of children. Opens the occupations section with the roles of posture, activity, and workplace air."
+      },
+      {
+        "page": 168,
+        "text": "Discusses repetitive labor, exertion, and apprenticeship. Describes flour dust, heat changes, night work, and a hand eruption he calls baker’s itch."
+      },
+      {
+        "page": 169,
+        "text": "Continues the history of baker’s itch; discusses charcoal in bookbinding and brushmaking, brass fumes and dust, brewing gases, lime dust, and dusty cabinet shops."
+      },
+      {
+        "page": 170,
+        "text": "Connects some workplace symptoms with mercury used by gilders, steam and heat in cooking, hammering in cooperages, posture in gardens, and fumes and glare in glass houses."
+      },
+      {
+        "page": 171,
+        "text": "Continues glass-working; compares grocer’s itch with baker’s itch, then discusses hatters, iron workers, masons and millers in terms of acids, fumes, dust, and physical strain."
+      },
+      {
+        "page": 172,
+        "text": "Describes lead exposure in painting, mining, plumbing and pottery. Discusses printing-metal exposure, prolonged standing and fine work, and compares compositors with press operators."
+      },
+      {
+        "page": 173,
+        "text": "Contrasts the stooped work of shoemakers and tailors with clerks’ sitting, irregular meals, and long hours. Adds examples from smithing, starch manufacture, study, and writing."
+      },
+      {
+        "page": 174,
+        "text": "Completes tailoring and discusses tanners, tin workers, tobacconists, turners, watchmakers, engravers and weavers. Identifies dust, dampness, posture, and sustained near work as recurring concerns."
+      }
+    ],
+    "threads": [
+      {
+        "page": 168,
+        "topic": "bakers-grocers-itch-king",
+        "label": "Baker’s itch and grocer’s itch",
+        "text": "King describes an eruption of bakers’ hands associated with working dough. He compares it with grocers’ irritation from handling sugar or molasses, mentioning both repeated irritation and possible mites in his historical explanation."
+      },
+      {
+        "page": 169,
+        "topic": "brewers-fermentation-air-king",
+        "label": "Brewers and fermentation air",
+        "text": "King singles out carbonic acid gas from fermentation as distinct from the heat changes and alcohol-related problems he also describes among brewers. He places the gas under workplace exposures, not ingredients."
+      },
+      {
+        "page": 170,
+        "topic": "metal-fumes-king",
+        "label": "Brass fumes, quicksilver, and glass-shop exposures",
+        "text": "King distinguishes working brass from gilding with quicksilver and from glass work involving possible lead or arsenic exposure. He describes throat, lung or stomach complaints in the different trades and gives workshop air a central role."
+      },
+      {
+        "page": 171,
+        "topic": "grain-wood-dust-king",
+        "label": "Dust in mills, cabinet shops, and textile rooms",
+        "text": "King compares dusty trades rather than treating all coughs as the same. He links mill dust with wheezing and cough, cabinet-shop dust with throat and lung complaints, and dusty, damp weaving rooms with breathing and other symptoms."
+      },
+      {
+        "page": 172,
+        "topic": "workshop-posture-king",
+        "label": "Work posture, standing compositors, and cooperage noise",
+        "text": "King describes back and thigh pain in stooping coopers, hearing trouble among new workers in noisy cooperages, and swollen legs in standing compositors. He compares the same trade’s work stations rather than giving a single explanation for all workers."
+      }
+    ],
+    "method": "Digital pages 167–174 (printed 159–166), read in sequence from the transcription, including legible captions."
+  },
+  {
+    "id": "king-1858-microscope",
+    "title": "King’s microscope: blood cells, food fraud, and home instruments",
+    "book": "king-1858",
+    "first": 175,
+    "last": 180,
+    "pages": [
+      {
+        "page": 175,
+        "text": "Finishes with questions a worker could ask about posture, ventilation and exertion. Opens the microscope chapter with the achromatic instrument and living forms in a drop of water."
+      },
+      {
+        "page": 176,
+        "text": "Discusses microscopic life and fossils, anatomy and diagnosis. Identifies several urine deposits and mentions fungal growths described in some historical skin conditions."
+      },
+      {
+        "page": 177,
+        "text": "Describes red cells and their coin-like stacks, contrasts white corpuscles, and illustrates frog blood in Figure 12. Separates cheaper substitutions in food from dangerous color additives."
+      },
+      {
+        "page": 178,
+        "text": "Promotes microscopy as a family activity. Distinguishes clarity and detail from magnification and compares the optics of student instruments and several makers."
+      },
+      {
+        "page": 179,
+        "text": "Figure 13 shows a Spencer student microscope. King lists packages, historical prices, objectives and ways to expand the instrument; compares it with Grunow’s model."
+      },
+      {
+        "page": 180,
+        "text": "Figure 14 shows the Grunow student instrument. Finishes comparing the inclined tripod, stage clamp, and mirror; points readers to King’s separate microscopy manual."
+      }
+    ],
+    "threads": [
+      {
+        "page": 177,
+        "topic": "frog-blood-rouleaux-king",
+        "label": "Microscopic blood cells and rouleaux",
+        "text": "King describes red cells grouping in stacks he compares with coins and distinguishes the white corpuscles by appearance. Figure 12 is captioned as frog blood; it is an illustration, not a modern clinical test."
+      },
+      {
+        "page": 177,
+        "topic": "food-fraud-microscopy-king",
+        "label": "What household microscopy was supposed to reveal about food fraud",
+        "text": "King distinguishes inferior grades, cheaper substitutions, and dangerous additions. Among his examples are roasted fillers in ground coffee, flour in mustard, substitute tea leaves, and lead pigment in cayenne."
+      },
+      {
+        "page": 179,
+        "topic": "student-microscopes-king",
+        "label": "Spencer and Grunow student microscopes",
+        "text": "King compares American student microscopes by objectives, clarity, hardware, and 1858 prices. The book illustrates the two designs and insists that a large image is not useful without definition."
+      }
+    ],
+    "method": "Digital pages 175–180 (printed 167–172), read in sequence from the transcription, including legible captions."
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",

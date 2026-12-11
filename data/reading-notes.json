@@ -311,6 +311,21 @@
         "book": "king-1905-v1",
         "page": 13,
         "label": "Illustration credits"
+      },
+      {
+        "book": "king-1858",
+        "page": 177,
+        "label": "Compare King’s earlier chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 179,
+        "label": "Compare King’s earlier chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 180,
+        "label": "Compare King’s earlier chapter"
       }
     ]
   },
@@ -840,6 +855,21 @@
         "book": "trall-1854",
         "page": 148,
         "label": "Trall’s illustration of the large intestine"
+      },
+      {
+        "book": "king-1858",
+        "page": 159,
+        "label": "Compare King’s earlier chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 160,
+        "label": "Compare King’s earlier chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 161,
+        "label": "Compare King’s earlier chapter"
       }
     ],
     "reference": {
@@ -11758,6 +11788,11 @@
         "book": "king-1858",
         "page": 150,
         "label": "Lead in Twiggs’ historical hair dye"
+      },
+      {
+        "book": "king-1858",
+        "page": 172,
+        "label": "Compare King’s earlier chapter"
       }
     ],
     "reference": {
@@ -12048,6 +12083,16 @@
         "book": "king-1858",
         "page": 442,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 161,
+        "label": "Compare King’s earlier chapter"
+      },
+      {
+        "book": "king-1858",
+        "page": 162,
+        "label": "Compare King’s earlier chapter"
       }
     ],
     "reference": {
@@ -15403,6 +15448,484 @@
         "split lenses",
         "myopia",
         "Spencer and Eaton"
+      ]
+    }
+  },
+  {
+    "id": "bowel-routines-king",
+    "category": "conditions",
+    "title": "Costiveness, interrupted routines, and the limits of purges",
+    "summary": "King notices constipation when travelers lack a private place or when people habitually defer going. He contrasts regular routines and foods such as prunes and coarse breads with repeated purging, which he says may empty the bowel without addressing the tendency.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 159,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 160,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 161,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King notices constipation when travelers lack a private place or when people habitually defer going. He contrasts regular routines and foods such as prunes and coarse breads with repeated purging, which he says may empty the bowel without addressing the tendency.",
+      "aliases": [
+        "costiveness",
+        "constipation",
+        "travel",
+        "prunes",
+        "cathartics"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 159,
+        "causePage": 159,
+        "treatmentPage": 160,
+        "observed": "King reports gas, poor appetite and irregular bowel movements.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King names delayed toilet visits, sedentary habits, diet and irregular schedules, with possible organ disease discussed separately.",
+        "approach": "King describes food and daily routines, and warns that repeatedly purging may not correct the underlying tendency."
+      }
+    ]
+  },
+  {
+    "id": "urine-doctors-king",
+    "category": "physicians",
+    "title": "Urine doctors versus chemical and microscopic examination",
+    "summary": "King distinguishes the color and apparent deposits of a urine sample from what can be determined by examination. He criticizes practitioners who said they could diagnose any disease by sight alone.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 161,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 162,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 176,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes the color and apparent deposits of a urine sample from what can be determined by examination. He criticizes practitioners who said they could diagnose any disease by sight alone.",
+      "aliases": [
+        "uroscopy",
+        "urine doctors",
+        "urinalysis",
+        "urinary deposits"
+      ]
+    }
+  },
+  {
+    "id": "mind-body-king",
+    "category": "physicians",
+    "title": "What King said he did not know about mind and body",
+    "summary": "King argues that mental and bodily states affect each other and explicitly says their mechanism is unresolved. The later examples illustrate what he believed he observed, not a demonstrated mechanism.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 162,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 163,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 167,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King argues that mental and bodily states affect each other and explicitly says their mechanism is unresolved. The later examples illustrate what he believed he observed, not a demonstrated mechanism.",
+      "aliases": [
+        "mind body",
+        "passions",
+        "emotion",
+        "vital powers"
+      ]
+    }
+  },
+  {
+    "id": "fear-bodily-signs-king",
+    "category": "conditions",
+    "title": "Fear, pallor, trembling, and variable responses",
+    "summary": "King records different visible responses to fright: some people talk, some fall silent, and some pace. He also describes pallor, tremor, and involuntary elimination. His epidemic-era explanation for cholera-like symptoms is historical, not an explanation for cholera itself.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 163,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 164,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records different visible responses to fright: some people talk, some fall silent, and some pace. He also describes pallor, tremor, and involuntary elimination. His epidemic-era explanation for cholera-like symptoms is historical, not an explanation for cholera itself.",
+      "aliases": [
+        "fright",
+        "tremors",
+        "pallor",
+        "fear"
+      ]
+    }
+  },
+  {
+    "id": "grief-sleep-king",
+    "category": "conditions",
+    "title": "Grief, appetite, and opposite changes in sleep",
+    "summary": "King associates prolonged grief with poor appetite, loss of weight and disturbance of sleep. He specifically records wakefulness in some people and greater sleepiness in others. He also discusses companionship and how loved ones convey sad news.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 165,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 166,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King associates prolonged grief with poor appetite, loss of weight and disturbance of sleep. He specifically records wakefulness in some people and greater sleepiness in others. He also discusses companionship and how loved ones convey sad news.",
+      "aliases": [
+        "bereavement",
+        "grief",
+        "wakefulness",
+        "appetite"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 165,
+        "causePage": 165,
+        "treatmentPage": 166,
+        "observed": "King describes poor appetite and loss of weight, with examples of both wakefulness and greater sleepiness.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King attributes these changes to prolonged grief in his period account without establishing a biological mechanism.",
+        "approach": "King discusses companionship and reassuring communication, alongside obsolete sedating approaches."
+      }
+    ]
+  },
+  {
+    "id": "anger-education-king",
+    "category": "physicians",
+    "title": "Anger, child discipline, and the difference between a fit and a habit",
+    "summary": "King distinguishes sudden anger from sustained irritability. He describes visible changes in speech and movement and rejects arbitrary punishment as a way to teach children self-control.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 164,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 165,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 167,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes sudden anger from sustained irritability. He describes visible changes in speech and movement and rejects arbitrary punishment as a way to teach children self-control.",
+      "aliases": [
+        "anger",
+        "irritability",
+        "child discipline",
+        "punishment"
+      ]
+    }
+  },
+  {
+    "id": "bakers-grocers-itch-king",
+    "category": "conditions",
+    "title": "Baker’s itch and grocer’s itch",
+    "summary": "King describes an eruption of bakers’ hands associated with working dough. He compares it with grocers’ irritation from handling sugar or molasses, mentioning both repeated irritation and possible mites in his historical explanation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 168,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 169,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 171,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes an eruption of bakers’ hands associated with working dough. He compares it with grocers’ irritation from handling sugar or molasses, mentioning both repeated irritation and possible mites in his historical explanation.",
+      "aliases": [
+        "baker’s itch",
+        "grocer’s itch",
+        "hand rash",
+        "flour",
+        "acari"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 168,
+        "causePage": 171,
+        "treatmentPage": 169,
+        "observed": "King describes a hand eruption in bakers and compares it with irritation in grocers.",
+        "causeLabel": "Explanation in the source",
+        "cause": "King links baker’s itch with kneading and grocer’s itch with handling sugar or molasses; he also speculates about mites.",
+        "approach": "King records historical topical approaches, including irritant or potentially toxic preparations used at the time."
+      }
+    ]
+  },
+  {
+    "id": "metal-fumes-king",
+    "category": "conditions",
+    "title": "Brass fumes, quicksilver, and glass-shop exposures",
+    "summary": "King distinguishes working brass from gilding with quicksilver and from glass work involving possible lead or arsenic exposure. He describes throat, lung or stomach complaints in the different trades and gives workshop air a central role.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 169,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 170,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 171,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes working brass from gilding with quicksilver and from glass work involving possible lead or arsenic exposure. He describes throat, lung or stomach complaints in the different trades and gives workshop air a central role.",
+      "aliases": [
+        "braziers",
+        "gilders",
+        "mercury",
+        "foundries",
+        "glass workers"
+      ]
+    }
+  },
+  {
+    "id": "grain-wood-dust-king",
+    "category": "conditions",
+    "title": "Dust in mills, cabinet shops, and textile rooms",
+    "summary": "King compares dusty trades rather than treating all coughs as the same. He links mill dust with wheezing and cough, cabinet-shop dust with throat and lung complaints, and dusty, damp weaving rooms with breathing and other symptoms.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 169,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 171,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 174,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares dusty trades rather than treating all coughs as the same. He links mill dust with wheezing and cough, cabinet-shop dust with throat and lung complaints, and dusty, damp weaving rooms with breathing and other symptoms.",
+      "aliases": [
+        "millers",
+        "cabinet-makers",
+        "weavers",
+        "wood dust",
+        "flour dust"
+      ]
+    }
+  },
+  {
+    "id": "workshop-posture-king",
+    "category": "anatomy",
+    "title": "Work posture, standing compositors, and cooperage noise",
+    "summary": "King describes back and thigh pain in stooping coopers, hearing trouble among new workers in noisy cooperages, and swollen legs in standing compositors. He compares the same trade’s work stations rather than giving a single explanation for all workers.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 170,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 172,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 173,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 174,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes back and thigh pain in stooping coopers, hearing trouble among new workers in noisy cooperages, and swollen legs in standing compositors. He compares the same trade’s work stations rather than giving a single explanation for all workers.",
+      "aliases": [
+        "coopers",
+        "hammering",
+        "typesetters",
+        "compositors",
+        "standing",
+        "work posture"
+      ]
+    }
+  },
+  {
+    "id": "brewers-fermentation-air-king",
+    "category": "conditions",
+    "title": "Brewers and fermentation air",
+    "summary": "King singles out carbonic acid gas from fermentation as distinct from the heat changes and alcohol-related problems he also describes among brewers. He places the gas under workplace exposures, not ingredients.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 169,
+        "label": "Open King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King singles out carbonic acid gas from fermentation as distinct from the heat changes and alcohol-related problems he also describes among brewers. He places the gas under workplace exposures, not ingredients.",
+      "aliases": [
+        "breweries",
+        "carbon dioxide",
+        "carbonic acid gas",
+        "fermentation"
+      ]
+    }
+  },
+  {
+    "id": "frog-blood-rouleaux-king",
+    "category": "anatomy",
+    "title": "Microscopic blood cells and rouleaux",
+    "summary": "King describes red cells grouping in stacks he compares with coins and distinguishes the white corpuscles by appearance. Figure 12 is captioned as frog blood; it is an illustration, not a modern clinical test.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 177,
+        "label": "Open King’s original account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes red cells grouping in stacks he compares with coins and distinguishes the white corpuscles by appearance. Figure 12 is captioned as frog blood; it is an illustration, not a modern clinical test.",
+      "aliases": [
+        "blood corpuscles",
+        "frog blood",
+        "rouleaux",
+        "red cells",
+        "white cells"
+      ]
+    }
+  },
+  {
+    "id": "food-fraud-microscopy-king",
+    "category": "preparations",
+    "title": "What household microscopy was supposed to reveal about food fraud",
+    "summary": "King distinguishes inferior grades, cheaper substitutions, and dangerous additions. Among his examples are roasted fillers in ground coffee, flour in mustard, substitute tea leaves, and lead pigment in cayenne.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 177,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 178,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes inferior grades, cheaper substitutions, and dangerous additions. Among his examples are roasted fillers in ground coffee, flour in mustard, substitute tea leaves, and lead pigment in cayenne.",
+      "aliases": [
+        "food adulteration",
+        "Hassall",
+        "ground coffee",
+        "mustard",
+        "cayenne",
+        "microscopy"
+      ]
+    }
+  },
+  {
+    "id": "student-microscopes-king",
+    "category": "preparations",
+    "title": "Spencer and Grunow student microscopes",
+    "summary": "King compares American student microscopes by objectives, clarity, hardware, and 1858 prices. The book illustrates the two designs and insists that a large image is not useful without definition.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 178,
+        "label": "Open King’s original account"
+      },
+      {
+        "book": "king-1858",
+        "page": 179,
+        "label": "Continue King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 180,
+        "label": "Continue King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares American student microscopes by objectives, clarity, hardware, and 1858 prices. The book illustrates the two designs and insists that a large image is not useful without definition.",
+      "aliases": [
+        "Spencer & Eaton",
+        "Grunow",
+        "achromatic microscope",
+        "object glass",
+        "Canastota"
       ]
     }
   }
