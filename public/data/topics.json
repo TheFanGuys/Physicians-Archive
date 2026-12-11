@@ -5506,8 +5506,8 @@
   {
     "id": "beard-family-medical-education",
     "category": "physicians",
-    "title": "Why Beard Wanted Medical Science in the Home Library",
-    "summary": "Beard argues that readers outside medicine can learn basic anatomy, then invites them to reason from what a body would need to do to the structures that do it. Howard instead introduces a more concise list of structures and duties. The contrast is one of teaching approach.",
+    "title": "Beard’s case for a home medical library",
+    "summary": "Beard starts anatomy with a thought experiment: imagine giving a mind a body. What would it need in order to interact with the material world? His first answer is a brain, which he casts as the seat of the mind and the body's governor. He explicitly admits that some parts and functions were still unexplained. This lets the reader see where his 1869 account moves between anatomy, unanswered physiological questions and his own belief in divine design.",
     "refs": [
       {
         "book": "beard-1869",
@@ -5527,7 +5527,7 @@
     ],
     "reference": {
       "kind": "Reading guide",
-      "meaning": "Beard argues that readers outside medicine can learn basic anatomy, then invites them to reason from what a body would need to do to the structures that do it. Howard instead introduces a more concise list of structures and duties. The contrast is one of teaching approach.",
+      "meaning": "Beard wrote for households and treats access to medical knowledge as part of a wider movement to teach science to the public.",
       "aliases": [
         "George Beard",
         "home physician",
@@ -8442,8 +8442,8 @@
   {
     "id": "medicine-for-the-general-reader",
     "category": "physicians",
-    "title": "Whom Beard and Paine expected to read domestic medicine",
-    "summary": "Beard uses the growing public interest in astronomy, geology and chemistry as an argument for making health knowledge accessible too. Paine contrasts works for practicing physicians with books for lay readers, and his surgical introduction explicitly includes students and nonmedical readers.",
+    "title": "Who were the household doctors writing for?",
+    "summary": "Beard noticed that newspapers were already carrying astronomy, geology and chemistry to readers without scientific training. He singled out a new journal trying to reach people who most enjoyed reading fiction. Paine identified a parallel gap on the medical bookshelf: books written for trained physicians on one side, and books aimed solely at lay readers on the other. His surgery introduction names both students and readers outside medicine.",
     "refs": [
       {
         "book": "beard-1869",
@@ -8688,8 +8688,8 @@
   {
     "id": "quinsy-historical",
     "category": "conditions",
-    "title": "Quinsy and the older meaning of ‘inflammatory sore throat’",
-    "summary": "Ewell uses quinsy as a heading for inflammatory sore throat, describing pain or difficulty swallowing and potential breathing trouble. That broad historical usage should not be used to identify every such case as a modern diagnosis.",
+    "title": "Quinsy",
+    "summary": "Beard used quinsy for an inflamed throat, often with one tonsil more swollen than the other. He describes painful swallowing despite a constant urge to swallow, a nasal voice, thick mucus, and sometimes difficulty opening the mouth far enough to see the throat. Ewell pairs quinsy with inflammatory sore throat in his heading. The two books’ terminology is broader than a modern diagnosis of a peritonsillar abscess.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -51081,8 +51081,8 @@
   {
     "id": "beard-lesperance",
     "category": "history",
-    "title": "Lesperance’s ventilator for windows and railway cars",
-    "summary": "The drawings show a ventilator fitted in place of a pane, with charcoal and a marked route for air. The accompanying text gives the inventor’s explanation of filtration and railway exhaust; it does not show measured filtration performance.",
+    "title": "Lesperance’s window and railway ventilator",
+    "summary": "Lesperance’s window ventilator replaced a pane. Arrows in the cross-section trace incoming air up through charcoal and wire gauze, rather than directly across the room. The inventor also describes perforated tin and a chamber for a sponge to intercept damp. In the railway version, air entered high and displaced stale air into lower outlets that led up through the roof. The drawings explain the airflow design; the inventor’s assertion that it removed all impure gas was not demonstrated by the illustration.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51107,7 +51107,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The drawings show a ventilator fitted in place of a pane, with charcoal and a marked route for air. The accompanying text gives the inventor’s explanation of filtration and railway exhaust; it does not show measured filtration performance.",
+      "meaning": "The drawings show a pane-replacement ventilator with charcoal and the direction of airflow. The accompanying inventor’s account describes filtration and railway exhaust; it is a historical design, not verification of filtration performance.",
       "aliases": [
         "Lesperance ventilator",
         "Charcoal",
@@ -51118,8 +51118,8 @@
   {
     "id": "beard-coal-stoves",
     "category": "history",
-    "title": "Was the problem with coal stoves dry air or combustion fumes?",
-    "summary": "Beard records an argument about indoor headaches and rooms warmed by coal stoves. He compares Morin’s chemical observations about ‘carbonic oxide’ with Derby’s arguments about humidity.",
+    "title": "Coal stoves, headaches and ‘carbonic oxide’",
+    "summary": "People in tightly shut coal-heated rooms reported headaches, low spirits or general discomfort. One popular explanation was dry air. Boston physician George Derby disputed that stove iron took moisture out of the air. In France, General Morin chemically examined air near heated stoves and reported carbonic oxide, the older name for carbon monoxide. Their arguments address different questions: whether the stove removed moisture, and whether combustion gas reached the room.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51129,7 +51129,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard records an argument about indoor headaches and rooms warmed by coal stoves. He compares Morin’s chemical observations about ‘carbonic oxide’ with Derby’s arguments about humidity.",
+      "meaning": "The author reports the debate over dryness versus combustion products in rooms with coal stoves, citing Morin’s chemical observations and Derby’s arguments about humidity.",
       "aliases": [
         "Carbon monoxide",
         "Anthracite and Health",
@@ -51142,7 +51142,7 @@
     "id": "beard-velocipede",
     "category": "history",
     "title": "Velocipedes and recreational exercise",
-    "summary": "Beard compares early cycle riding with skating because both require balance and reward practice. He notes injury potential and proposes weather-sheltered rinks that remain open to daylight.",
+    "summary": "Beard had tried the velocipede only a few times, so he also watched riders at public rinks and spoke with experienced cyclists. He compared riding to skating: both require learned balance, give the exhilaration of speed and can cause bruises or worse. A velocipede, unlike skating on ice, could be ridden in any season. He pictured rinks that admitted sunlight but kept off storms.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51174,7 +51174,7 @@
     "id": "beard-exercise-moderation",
     "category": "history",
     "title": "Physical exercise without exhaustion",
-    "summary": "The author cautions sedentary readers against vigorous treatment regimens and distinguishes muscle size from fitness. He seeks an enjoyable, varied routine rather than one numerical dose.",
+    "summary": "Beard objected to making exhausted students and sedentary workers lift heavy dumbbells or cram strenuous exercise into a short session. He had encountered people he described as nervously exhausted despite their powerful muscles, so he did not treat muscle size as a measure of health. He saw rowing as enjoyable outdoor exercise but said American racing was too new for him to assess its effects on hearts or longevity. He favored activities people liked over a fixed amount of work.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51216,7 +51216,7 @@
     "id": "beard-plant-etiolation",
     "category": "botanical",
     "title": "Etiolation in tansy and kitchen plants",
-    "summary": "Beard reproduces Winslow’s examples of growth with limited light, including pale celery and sea kale and a mine specimen recognized as tansy only after new growth.",
+    "summary": "In Winslow’s account, a plant from a coal mine looked and smelled so unlike familiar tansy that Professor Robinson did not recognize it. The pale growth died in his garden, but the root sent up shoots with the leaf shape and scent he knew. Pale celery, sea kale and endive illustrate the same phenomenon, called etiolation or blanching. The contrast shows why the appearance of a plant grown in deep shade may be a poor clue to its identity.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51248,7 +51248,7 @@
     "id": "beard69-medical-literacy",
     "category": "reference",
     "title": "Why Beard wanted physicians to teach the public",
-    "summary": "Beard argues that physicians should share practical knowledge of health rather than treating it as private professional property. He distinguishes a wider scientific education from giving readers allegiance to a single medical school.",
+    "summary": "Beard wanted children to learn anatomy and the laws of health at school and at home, and adults to encounter those subjects in newspapers, lectures and even sermons. He thought physicians’ reluctance to teach ordinary readers had left the field to salesmen of cure-alls and narrow medical systems. His alternative was not allegiance to his own school: in his account of the scientific habit, even a cherished explanation should be abandoned if the facts contradict it.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51293,8 +51293,8 @@
   {
     "id": "beard69-druggist-boundary",
     "category": "reference",
-    "title": "What Beard did not want families to do with his manual",
-    "summary": "Beard explains how the reference is organized, then draws a practical line: he assigns the compounding of medicines to trained druggists rather than asking readers to prepare them at home.",
+    "title": "A limit Beard put on a family medical manual",
+    "summary": "Beard expected families to use the volume as a reference, but drew a line at mixing complex prescriptions: that work belonged to a competent druggist. He criticized the habit of giving many medicines at once and contrasted it with nursing, ventilation and simpler prescriptions. He also observed that many fevers followed their own course, regardless of what a physician could do to support the patient.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51309,7 +51309,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard explains how the reference is organized, then draws a practical line: he assigns the compounding of medicines to trained druggists rather than asking readers to prepare them at home.",
+      "meaning": "Beard explains how the departments are arranged and identifies a practical limit: the compounding of medicines belongs to competent druggists, not to patients working from a home reference.",
       "aliases": [
         "druggist",
         "household manuals"
@@ -51319,8 +51319,8 @@
   {
     "id": "beard69-brain-section",
     "category": "anatomy",
-    "title": "Brain anatomy: Beard’s vertical section",
-    "summary": "A side-on section shows structures hidden beneath the brain’s outer surface. In Beard’s plate, look for the cerebellum at the back and the pons just in front of it, in the brainstem. The small mammillary bodies lie farther forward, underneath the brain. Follow those three labels from back to front to get oriented.",
+    "title": "The labeled vertical section of the brain",
+    "summary": "This vertical section shows the brain and passages of the head in a single view. The drawing puts the pons between the rest of the brainstem and the structures above it, and labels the medulla below the pons on the way to the spinal cord. A reader can also locate the hard palate, epiglottis, windpipe and esophagus in the same section, rather than trying to fit separate organ diagrams together.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51330,24 +51330,19 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A side-on section shows structures hidden beneath the brain’s outer surface. In Beard’s plate, look for the cerebellum at the back and the pons just in front of it, in the brainstem. The small mammillary bodies lie farther forward, underneath the brain. Follow those three labels from back to front to get oriented.",
+      "meaning": "Before the first chapter, Beard presents a labeled view of a head in section, including the cerebellum, mammillary bodies and pons. The position makes the image a visual entry to the systematic body lectures.",
       "aliases": [
         "brain plate",
         "cerebellum",
         "pons"
       ]
-    },
-    "plate": {
-      "book": "beard-1869",
-      "page": 42,
-      "label": "Beard’s vertical section of the human brain"
     }
   },
   {
     "id": "beard69-skull-vault",
     "category": "anatomy",
-    "title": "The skull vault and its sutures",
-    "summary": "Beard compares the roof and upper sides of the skull to a vault. The curved bones enclose the brain, but the vault is not one solid piece: its bones meet at joints called sutures. The next page describes how their irregular edges interlock. The vault is the protective enclosure; the sutures are the seams across it.",
+    "title": "Why the skull reminded Beard of a vault",
+    "summary": "Beard’s braincase is a vault made from eight bones, not one hollow shell. He describes a stronger outer plate and a lattice-like layer between the two plates of bone. At the seams, growing edges meet in serrations like dovetails. He distinguishes this account of how sutures form from guesses about their purpose, such as stopping a fracture from spreading, which he says were contested.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51362,7 +51357,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard compares the roof and upper sides of the skull to a vault. The curved bones enclose the brain, but the vault is not one solid piece: its bones meet at joints called sutures. The next page describes how their irregular edges interlock. The vault is the protective enclosure; the sutures are the seams across it.",
+      "meaning": "Beard compares the skull's shape to a vault protecting what it contains and separately describes interlocking seams between adjoining bones. His architectural analogy is distinct from the preceding remarks on growth.",
       "aliases": [
         "skull",
         "cranial sutures"
@@ -51372,8 +51367,8 @@
   {
     "id": "beard69-walking-running",
     "category": "anatomy",
-    "title": "Walking and running: When both feet leave the ground",
-    "summary": "Beard explains the difference by following the body’s weight rather than measuring speed. In ordinary walking, the new supporting foot comes down before the old one lifts away, so there is a brief overlap. In ordinary running there is a phase when neither foot supports the body. That is why a brisk walk can still look different from a slow run.",
+    "title": "The moment neither foot is on the ground",
+    "summary": "In walking, one foot stays in contact with the ground while the other swings forward. The calf muscles pull on the Achilles tendon, lifting the heel so the ball of the foot acts as the support for push-off. In Beard’s running comparison the bent hip and knee straighten, springing the body briefly clear of the ground. A two-footed jump uses both limbs together rather than alternating them.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51388,7 +51383,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard explains the difference by following the body’s weight rather than measuring speed. In ordinary walking, the new supporting foot comes down before the old one lifts away, so there is a brief overlap. In ordinary running there is a phase when neither foot supports the body. That is why a brisk walk can still look different from a slow run.",
+      "meaning": "Beard compares ordinary walking with running and leaping by tracking where the body is supported and when its stance changes. The distinction is presented as the mechanics of a familiar motion.",
       "aliases": [
         "gait",
         "walking",
@@ -51537,8 +51532,8 @@
   {
     "id": "beard69-cheselden",
     "category": "reference",
-    "title": "Cheselden’s case and learning to judge distance",
-    "summary": "Beard separates the optics of seeing from learning to interpret an image. One page follows light through the eye to the surface that receives it; the next cites William Cheselden’s account of a patient gaining sight after surgery. Beard uses it to discuss how a person learns to judge distance. Lenses, covered on the following page, address the separate problem of bringing an image into focus.",
+    "title": "How a surgeon’s report entered Beard’s account of vision",
+    "summary": "Beard compares the eye to a camera obscura: the retina receives an inverted image, but receiving an image is not the same as judging its distance or shape. He quotes surgeon William Cheselden’s report of a young patient who said newly visible objects seemed to touch his eyes and could not at first judge their shape. The book then makes a different distinction: accommodation changes focus for near objects, while concave lenses correct a different optical problem in a short-sighted eye.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51558,7 +51553,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard separates the optics of seeing from learning to interpret an image. One page follows light through the eye to the surface that receives it; the next cites William Cheselden’s account of a patient gaining sight after surgery. Beard uses it to discuss how a person learns to judge distance. Lenses, covered on the following page, address the separate problem of bringing an image into focus.",
+      "meaning": "Beard distinguishes how light reaches the eye from how a person learns to judge what it shows. He cites Cheselden’s historical report from surgery when discussing visual learning, then treats optical correction separately.",
       "aliases": [
         "William Cheselden",
         "visual perception"
@@ -51568,8 +51563,8 @@
   {
     "id": "beard69-blood-clot",
     "category": "anatomy",
-    "title": "Blood clots and the liquid they release",
-    "summary": "Beard separates looking at the particles in blood from watching blood coagulate. He describes a clot becoming firmer and drawing together while liquid separates around it. The liquid left around a formed clot is called serum. Plasma, by contrast, can be separated from blood that has not been allowed to clot.",
+    "title": "What the fluid around a clot meant to Beard",
+    "summary": "Beard calls the firm, red mass the clot and the clear liquid around it the serum. His account describes a mesh of fibrine holding the red globules; as the mesh contracts, droplets gather on the surface and the clot shrinks. That visible separation is the point of the example. His nineteenth-century account does not explain the full modern clotting process.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51584,7 +51579,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard separates looking at the particles in blood from watching blood coagulate. He describes a clot becoming firmer and drawing together while liquid separates around it. The liquid left around a formed clot is called serum. Plasma, by contrast, can be separated from blood that has not been allowed to clot.",
+      "meaning": "The book distinguishes blood globules from the process of clotting and notes that liquid separates as a clot becomes firmer and smaller.",
       "aliases": [
         "coagulation",
         "serum"
