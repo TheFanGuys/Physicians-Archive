@@ -52132,7 +52132,7 @@
     "id": "beard-tous-les-mois",
     "category": "botanical",
     "title": "Tous les mois, a canna starch",
-    "summary": "The text identifies the food as starch made from Canna rhizomes and compares it with arrowroot, which it separately identifies as Maranta arundinacea.",
+    "summary": "Despite its French name, tous les mois in this book is a starch from a canna rhizome. True arrowroot is starch from Maranta arundinacea; the two are not the same plant. The author compares them because both yield a smooth, thickened liquid, and argues that canna starch had no special advantage over arrowroot.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52154,7 +52154,7 @@
     "id": "beard-irish-iceland-moss",
     "category": "botanical",
     "title": "Iceland moss and carrageen are different organisms",
-    "summary": "Beard distinguishes Iceland moss, a lichen he calls Cetraria islandica, from carrageen or Irish moss, the seaweed Chondrus crispus. Both appear as sources of mucilage; he explicitly disputes the claim that Iceland moss cures consumption.",
+    "summary": "Iceland moss is a lichen, Cetraria islandica. Irish moss, or carrageen, is the marine red alga Chondrus crispus, gathered from rocks along the Irish coast. Their shared market name conceals different origins and kitchen properties: the lichen had a bitter component, while the seaweed gave a nearly tasteless jelly. The book explicitly rejects the idea that Iceland moss cured consumption.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52169,7 +52169,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Beard distinguishes Iceland moss, a lichen he calls Cetraria islandica, from carrageen or Irish moss, the seaweed Chondrus crispus. Both appear as sources of mucilage; he explicitly disputes the claim that Iceland moss cures consumption.",
+      "meaning": "The text identifies Iceland moss as Cetraria islandica and Irish moss as the seaweed Chondrus crispus, discussing both as sources of mucilage. It specifically rejects a consumption-cure claim for Iceland moss.",
       "aliases": [
         "Iceland moss",
         "Irish moss",
@@ -52181,7 +52181,7 @@
     "id": "beard-beef-tea-history",
     "category": "history",
     "title": "Beef tea and other sickroom broths",
-    "summary": "Beard compares Liebig’s beef tea with Marcel’s preparation, then distinguishes veal and mutton teas from chicken broth. These preparations appear alongside separate foods intended for convalescence.",
+    "summary": "‘Beef tea’ was strained meat extract, not a leaf infusion and not the meat used to make it. Beard prints Liebig’s version alongside Marcel’s chemically treated version and Ellis’s richer beef extract with eggs, cream and sago. Veal-knuckle liquor could set to a jelly; Ellis’s chicken broth included rice. The distinctions show what nineteenth-century cooks were trying to supply: something light enough to drink, or something more substantial.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52201,7 +52201,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard compares Liebig’s beef tea with Marcel’s preparation, then distinguishes veal and mutton teas from chicken broth. These preparations appear alongside separate foods intended for convalescence.",
+      "meaning": "Beard distinguishes concentrated meat teas, gelatinous veal stock and more substantial chicken broth. He credits variants to Liebig, Marcel and Ellis; historical nutrition assumptions should not be read as substitute medical diets.",
       "aliases": [
         "Beef tea",
         "Chicken broth",
@@ -52213,7 +52213,7 @@
     "id": "beard-flaxseed-mucilage",
     "category": "botanical",
     "title": "Flaxseed husk mucilage versus kernel oil",
-    "summary": "Beard separates the mucilage of the flaxseed husk from the fixed oil in the kernel. He records flaxseed tea as a historical demulcent, or soothing preparation, in discussions of cough and urinary irritation.",
+    "summary": "The plant's useful materials are in different places: the book locates the slippery mucilage in the flaxseed coat and the fixed oil in the kernel. It wanted the former for a soothing drink and saw the latter as a change in the character of the preparation. Beard reports that the drink was classed as a demulcent for cough or urinary complaints and notes that it became ropy quickly.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52223,7 +52223,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Beard separates the mucilage of the flaxseed husk from the fixed oil in the kernel. He records flaxseed tea as a historical demulcent, or soothing preparation, in discussions of cough and urinary irritation.",
+      "meaning": "The author distinguishes the mucilage of the husk from the fixed oil of the kernel and historically records the tea as a demulcent in cough and urinary complaints.",
       "aliases": [
         "Flaxseed",
         "Demulcent"
@@ -52234,7 +52234,7 @@
     "id": "beard-flummery",
     "category": "history",
     "title": "Oat flummery or sowans",
-    "summary": "Beard lists oat flummery, or sowans, as a sour oat-starch preparation in his convalescent cookery. It appears next to oatmeal porridge and molded arrowroot, rather than as another name for either.",
+    "summary": "Sowans, called flummery here, was a sour oat preparation. The strained oat liquid left a pale layer of starch on standing, and that starch gave the dish its jelly texture. The book distinguishes this from porridge that retains the meal. On the same page, arrowroot blancmange gets a similar molded texture from an entirely different source of starch.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52254,7 +52254,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard lists oat flummery, or sowans, as a sour oat-starch preparation in his convalescent cookery. It appears next to oatmeal porridge and molded arrowroot, rather than as another name for either.",
+      "meaning": "The author groups a sour oat starch preparation with porridge and molded starch foods considered suitable for recovery. This is a description of historical food culture, not clinical nutrition.",
       "aliases": [
         "Sowans",
         "Oats"
@@ -52265,7 +52265,7 @@
     "id": "beard-water-souchy",
     "category": "history",
     "title": "Water-souchy, a historical fish preparation",
-    "summary": "In a convalescent cookery section, flounder is the first choice in this fish broth, with soles, whitings and small haddocks as alternatives.",
+    "summary": "This water-souchy is fish served in its own clear stock, not fish on a plate with a separate sauce. One batch of flounder supplied the stock; the dish used a second batch kept in pieces, seasoned with parsley and a little cayenne. Soles, whitings or small haddocks stood in when flounders were out of season. The book places it in the return from thin sickroom broths to more substantial food.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52291,7 +52291,7 @@
     "id": "beard-occupational-mortality",
     "category": "history",
     "title": "Occupational mortality records and their limits",
-    "summary": "Beard compares register data from Boston, Massachusetts, Rhode Island and England. He notes that Rhode Island occupational averages drawn from only one or two deaths tell little about a trade. His conclusion that certain professions were healthier was not an adjusted comparison.",
+    "summary": "The Boston register lists age at death among people recorded in each trade, not the expected lifespan of everyone who entered that trade. Rhode Island’s one-year report contained fewer than 800 deaths with occupations listed, and a handful of trades had only one or two. Beard omitted some of those tiny groups; his later ranking of occupations still reflects registered deaths, not an age- or workforce-adjusted comparison.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52326,7 +52326,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard compares register data from Boston, Massachusetts, Rhode Island and England. He notes that Rhode Island occupational averages drawn from only one or two deaths tell little about a trade. His conclusion that certain professions were healthier was not an adjusted comparison.",
+      "meaning": "Beard cites Boston, Massachusetts, Rhode Island and English records and notices how one or two registered deaths can make an occupational average uninformative. Later claims about the advantages of particular professions are his interpretations, not adjusted comparisons.",
       "aliases": [
         "Thackrah",
         "Jarvis",
