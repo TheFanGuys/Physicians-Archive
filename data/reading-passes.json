@@ -1,5 +1,165 @@
 [
   {
+    "id": "king-1858-preface",
+    "book": "king-1858",
+    "title": "King’s title, audience, and preface",
+    "first": 5,
+    "last": 12,
+    "method": "Digital pages 5–12. The title, dedication, digitization imprint, and preface were reviewed in order. Earlier cover and illustration leaves remain outside this text pass.",
+    "pages": [
+      {
+        "page": 5,
+        "text": "The title page identifies John King, M.D., the Cincinnati publisher Longley Brothers, and the year 1858. It names physicians, families, plantations, ships, and travelers as audiences and lists King’s prior teaching and writing."
+      },
+      {
+        "page": 6,
+        "text": "The copyright notice records an 1857 entry by Longley Brothers in the Southern District of Ohio, distinct from the date on the 1858 title page."
+      },
+      {
+        "page": 7,
+        "text": "The author dedicates the book to the American people. The transcription scrambles some of the display lettering."
+      },
+      {
+        "page": 8,
+        "text": "This contains the Internet Archive digitization imprint from 2013, not material written by King."
+      },
+      {
+        "page": 9,
+        "text": "King begins by saying the book is not intended to replace a physician or to make practitioners out of readers. He discusses formal training and quotes Richard Reece on public access to medical knowledge."
+      },
+      {
+        "page": 10,
+        "text": "King argues that public knowledge can help people recognize competence and describes the problem of reaching a doctor from farms, plantations, or ships."
+      },
+      {
+        "page": 11,
+        "text": "King describes the introduction and four parts: diseases, surgical conditions, medicinal agents and pharmacy, and W. S. Bush’s section on hydropathic appliances. He points readers to the glossary and index."
+      },
+      {
+        "page": 12,
+        "text": "The last preface page lists authors King consulted for medicine, surgery, nursing, obstetrics, children’s diseases, medicinal preparations, and definitions. The list helps identify material King did not always attribute inline."
+      }
+    ],
+    "threads": [
+      {
+        "page": 10,
+        "label": "Why King wrote for people far from a doctor",
+        "text": "The preface lays out the intended audience and the practical problem of getting care in remote places or at sea.",
+        "topic": "king-domestic-guide"
+      }
+    ]
+  },
+  {
+    "id": "king-1858-opening",
+    "book": "king-1858",
+    "title": "King on temperaments, air, and ventilation",
+    "first": 15,
+    "last": 28,
+    "method": "Digital pages 15–28, read in order from the archive transcription. This follows chapter I from its opening through the start of chapter II on the last leaf. King’s observations and his causal theories are kept distinct.",
+    "pages": [
+      {
+        "page": 15,
+        "text": "Opens the introduction with King’s idea of health as coordinated activity among organs. He puts ordinary habits at the center of his explanation of illness."
+      },
+      {
+        "page": 16,
+        "text": "King lists air, food, clothing, activity, sleep and other habits. He introduces Buchanan’s comparison of temperaments classified by bodily fluids with a system classified by bodily regions."
+      },
+      {
+        "page": 17,
+        "text": "Buchanan, quoted by King, describes cephalic, muscular, abdominal, and thoracic types. He attaches predictions about character and illness to anatomical prominence."
+      },
+      {
+        "page": 18,
+        "text": "The quotation describes mixed types and supposed changes with age, then acknowledges that the four basic types cannot express the range of variation among individuals."
+      },
+      {
+        "page": 19,
+        "text": "Buchanan returns to sanguine, bilious, nervous and lymphatic categories and links them to supposed brain regions. King then begins the air section with atmospheric pressure and altitude."
+      },
+      {
+        "page": 20,
+        "text": "King calls oxygen vital air and nitrogen azote. He names respiration and combustion as sources of carbonic acid gas and outlines his period account of how blood changes in the lungs."
+      },
+      {
+        "page": 21,
+        "text": "King continues with estimates of circulation and then connects air quality to crowded hospitals and low, damp districts. He reads those observations through his own theory of disease."
+      },
+      {
+        "page": 22,
+        "text": "On room ventilation King discusses assemblies, headache or faintness in crowded rooms, and air in sickrooms. The page also begins his criticism of nineteenth-century schooling."
+      },
+      {
+        "page": 23,
+        "text": "King argues for cleaner, better ventilated schoolrooms, shorter stretches of sitting, and more movement. He also makes much broader causal claims about childhood disease."
+      },
+      {
+        "page": 24,
+        "text": "King turns to smoke from lamps, fuel burned indoors, crowded bedrooms, and confined locations such as wells and ship holds. The page includes an obsolete candle test, recorded here as part of the history rather than a method to use."
+      },
+      {
+        "page": 25,
+        "text": "Household cellars and privies enter a discussion of street waste and local government. King explains the term sulphuretted hydrogen and argues for systematic refuse removal."
+      },
+      {
+        "page": 26,
+        "text": "King distinguishes daytime and nighttime air and offers an electrical explanation involving sunlight. For marsh districts he compares noxious gases with a theory of microscopic spores."
+      },
+      {
+        "page": 27,
+        "text": "King describes periodic illness in marsh districts, household routines people used there, and a farmer’s account of a seasonal tonic. These are observations and anecdotes, not comparisons that establish a cause."
+      },
+      {
+        "page": 28,
+        "text": "King discusses seaside air and then ozone, including an early chemical color test and a proposed connection to cholera. The leaf ends by opening the next chapter on food."
+      }
+    ],
+    "threads": [
+      {
+        "page": 16,
+        "label": "Two rival systems for describing temperament",
+        "text": "King quotes Buchanan comparing the older terms based on fluids with a classification based on regions of the body.",
+        "topic": "temperaments-king"
+      },
+      {
+        "page": 20,
+        "label": "What “azote” meant",
+        "text": "The chapter’s older terminology can make the discussion of oxygen, nitrogen and respiration harder to follow.",
+        "topic": "azote-vital-air"
+      },
+      {
+        "page": 23,
+        "label": "Fresh air in the classroom",
+        "text": "King criticized crowded rooms and long periods without movement.",
+        "topic": "school-ventilation-king"
+      },
+      {
+        "page": 24,
+        "label": "Indoor fuel and foul air",
+        "text": "King discusses smoke and enclosed rooms in the same chapter as ventilation.",
+        "topic": "indoor-combustion-king"
+      },
+      {
+        "page": 25,
+        "label": "Waste removal as a public responsibility",
+        "text": "King asks what happens when households are prohibited from dumping waste but given no system to remove it.",
+        "topic": "municipal-sanitation-king"
+      },
+      {
+        "page": 26,
+        "label": "Competing explanations for marsh fever",
+        "text": "King considers gases and microscopic spores. His descriptions of periodic illness are separate from either theory.",
+        "topic": "marsh-air-king"
+      },
+      {
+        "page": 28,
+        "label": "Ozone and the atmosphere",
+        "text": "King recounts a chemical detection method and a much less certain disease theory.",
+        "topic": "ozone-king"
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",

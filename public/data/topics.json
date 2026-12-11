@@ -12385,5 +12385,256 @@
         "cause": "He lists a stone, prostate disease, and injury, and mentions medications including cantharides and turpentine as possible triggers. He says some cases had no assignable cause."
       }
     ]
+  },
+  {
+    "id": "king-domestic-guide",
+    "title": "King’s purpose for a domestic guide",
+    "category": "physicians",
+    "summary": "The preface says the guide was meant for emergencies and for readers far from a doctor, not to turn readers into physicians.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 9,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 10,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 11,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 12,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The preface says the guide was meant for emergencies and for readers far from a doctor, not to turn readers into physicians.",
+      "aliases": [
+        "American Family Physician preface",
+        "home medical manuals",
+        "domestic medicine"
+      ]
+    }
+  },
+  {
+    "id": "temperaments-king",
+    "title": "Temperaments in King and Buchanan",
+    "category": "physicians",
+    "summary": "King reproduces J. R. Buchanan’s comparison of the older humoral temperament labels with a classification based on the relative prominence of bodily regions. It is a record of nineteenth-century medical theory, not an anatomy-based way to judge character.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 16,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 17,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 18,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 19,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King reproduces J. R. Buchanan’s comparison of the older humoral temperament labels with a classification based on the relative prominence of bodily regions. It is a record of nineteenth-century medical theory, not an anatomy-based way to judge character.",
+      "aliases": [
+        "sanguine",
+        "bilious",
+        "phlegmatic",
+        "lymphatic",
+        "cephalic",
+        "thoracic",
+        "muscular",
+        "abdominal temperament"
+      ]
+    }
+  },
+  {
+    "id": "azote-vital-air",
+    "title": "Azote and vital air",
+    "category": "anatomy",
+    "summary": "In King’s vocabulary, azote means nitrogen and vital air means oxygen. He describes respiration and gas exchange using the physiology and estimates available to him in 1858.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 20,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 19,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 21,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "In King’s vocabulary, azote means nitrogen and vital air means oxygen. He describes respiration and gas exchange using the physiology and estimates available to him in 1858.",
+      "aliases": [
+        "vital air",
+        "azote",
+        "nitrogen",
+        "oxygen",
+        "mephitic air",
+        "carbonic acid gas"
+      ]
+    }
+  },
+  {
+    "id": "school-ventilation-king",
+    "title": "Ventilation in nineteenth-century schools",
+    "category": "physicians",
+    "summary": "King objects to long periods of sitting still in crowded classrooms and describes schoolroom cleanliness, ventilation, and brief intervals for movement. His claims about which diseases school conditions caused went beyond the observations he reports.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 23,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 22,
+        "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 24,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King objects to long periods of sitting still in crowded classrooms and describes schoolroom cleanliness, ventilation, and brief intervals for movement. His claims about which diseases school conditions caused went beyond the observations he reports.",
+      "aliases": [
+        "school ventilation",
+        "crowded classrooms",
+        "school hygiene",
+        "recess"
+      ]
+    }
+  },
+  {
+    "id": "indoor-combustion-king",
+    "title": "Lamps, stoves, and indoor air in King’s account",
+    "category": "physicians",
+    "summary": "King records concern about smoky lamps, fires in bedrooms, and fatal incidents involving fuel burned in enclosed rooms. He attributes the danger to what he calls carbonic acid gas.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 24,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King records concern about smoky lamps, fires in bedrooms, and fatal incidents involving fuel burned in enclosed rooms. He attributes the danger to what he calls carbonic acid gas.",
+      "aliases": [
+        "charcoal smoke",
+        "stoves",
+        "lamps",
+        "indoor combustion",
+        "foul air"
+      ]
+    }
+  },
+  {
+    "id": "municipal-sanitation-king",
+    "title": "Cellars, privies, and municipal sanitation",
+    "category": "physicians",
+    "summary": "King puts household cleanliness and municipal sanitation in the same discussion. He argues that towns need a way to remove waste, not merely a rule against putting it in the street.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 25,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 26,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King puts household cleanliness and municipal sanitation in the same discussion. He argues that towns need a way to remove waste, not merely a rule against putting it in the street.",
+      "aliases": [
+        "privies",
+        "cellars",
+        "refuse",
+        "sulphuretted hydrogen",
+        "city sanitation"
+      ]
+    }
+  },
+  {
+    "id": "marsh-air-king",
+    "title": "Marsh air and periodic fever",
+    "category": "physicians",
+    "summary": "King discusses recurring fever in marsh districts. He compares the prevailing explanation by noxious vapors with his own hypothesis about microscopic plant spores, which he did not demonstrate as the cause.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 26,
+        "label": "Read King’s account"
+      },
+      {
+        "book": "king-1858",
+        "page": 27,
+        "label": "Continue in the source"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King discusses recurring fever in marsh districts. He compares the prevailing explanation by noxious vapors with his own hypothesis about microscopic plant spores, which he did not demonstrate as the cause.",
+      "aliases": [
+        "marsh air",
+        "marsh miasma",
+        "ague",
+        "intermittent fever",
+        "cryptogamic spores"
+      ]
+    }
+  },
+  {
+    "id": "ozone-king",
+    "title": "Ozone in King’s ventilation chapter",
+    "category": "physicians",
+    "summary": "King credits Schönbein with identifying ozone and describes a contemporary paper color test. He repeats a proposed connection between a lack of ozone and epidemic disease, separately from the chemical observation.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 28,
+        "label": "Read King’s account"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King credits Schönbein with identifying ozone and describes a contemporary paper color test. He repeats a proposed connection between a lack of ozone and epidemic disease, separately from the chemical observation.",
+      "aliases": [
+        "Schönbein",
+        "ozone paper",
+        "epidemic air"
+      ]
+    }
   }
 ]
