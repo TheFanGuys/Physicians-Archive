@@ -11655,8 +11655,8 @@
   {
     "id": "ringworm-scalp",
     "category": "conditions",
-    "title": "Ringworm of the scalp",
-    "summary": "King distinguishes expanding, scaling scalp rings and associated hair loss from favus. Separate patches could join; the following leaf discusses a fungus in scalp ringworm.",
+    "title": "Why King’s ‘scaldhead’ was not one scalp disease",
+    "summary": "King uses ‘scaldhead’ for more than one condition. Under scalp ringworm he describes patches that enlarge in circles, sometimes joining, with crusts and hair loss. He also reports a pattern of additional patches after scratching. The detail is useful because searching only the old name can lead to a different scalp chapter.",
     "refs": [
       {
         "book": "king-1858",
@@ -15032,8 +15032,8 @@
   {
     "id": "cosmetic-metals-king",
     "category": "preparations",
-    "title": "Lead and mercury compounds in historical complexion cosmetics",
-    "summary": "King lists white lead, sugar of lead, and corrosive sublimate among ingredients he encountered in nineteenth-century washes and powders. He opposes staining and irritating preparations and compares commercial cosmetics with ordinary bathing.",
+    "title": "Hidden metals in King’s cosmetics chapter",
+    "summary": "King warns that products sold for the complexion or hair might contain metallic ingredients, and that repeated use could hide damage the product itself helped cause. His example of a hair dye sold under Twiggs’s name identifies a lead compound and reports damage to jewelry or watches. The branded name told the buyer much less than the ingredients did.",
     "refs": [
       {
         "book": "king-1858",
@@ -15060,8 +15060,8 @@
   {
     "id": "sickroom-air-king",
     "category": "preparations",
-    "title": "Sickroom cleanliness before modern infection control",
-    "summary": "King recommends moving soiled materials away, changing bedding, and ventilating the room. He also records historical attempts to fumigate sickrooms and dry out contaminated institutions. The described vapors could irritate the lungs.",
+    "title": "What King grouped with airing the sickroom",
+    "summary": "King puts ventilation beside changing bedclothes, removing soiled material and keeping the room quiet. In the same passage he discusses chemical fumigation, a separate idea that tried to alter or disinfect air already in the room. The historical interest is the contrast between routine nursing and the much more hazardous chemistry then used in the belief it cleaned the air.",
     "refs": [
       {
         "book": "king-1858",
@@ -15072,21 +15072,6 @@
         "book": "king-1858",
         "page": 145,
         "label": "Ventilation and historical fumigation"
-      },
-      {
-        "book": "king-1858",
-        "page": 191,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 192,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 203,
-        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -15103,8 +15088,8 @@
   {
     "id": "hair-follicle-king",
     "category": "anatomy",
-    "title": "Hair shafts, roots, bulbs, and Coale’s twig analogy",
-    "summary": "Figure 10 labels the shaft, root, bulb and papilla of a magnified hair, as well as nearby oil ducts. Coale compares its middle, supporting fibers and overlapping scales with the pith, wood and bark of a twig.",
+    "title": "How King pictured the hair root and its oil ducts",
+    "summary": "King describes a hair passing up a tube toward the surface, with one or two oil ducts opening into the tube. He distinguishes the finer hair on much of the body from the coarser strands people notice and names palms and soles as exceptions. His drawing and account put the oil beside the hair shaft, not inside it.",
     "refs": [
       {
         "book": "king-1858",
@@ -15132,8 +15117,8 @@
   {
     "id": "hair-after-fever-king",
     "category": "conditions",
-    "title": "Hair loss after fever in King",
-    "summary": "King distinguishes age-related baldness from thinning after prolonged illness or severe fever. He says hair often returned months after fever and cautions readers about advertised restorers; the chapter also includes outdated explanations of thinning.",
+    "title": "Hair loss after fever versus advertised restorers",
+    "summary": "King distinguishes hair falling out after a fever from the broader problem of hair loss that sellers of patent preparations promised to reverse. He notes that hair lost after illness can come back, and warns that some advertised mixtures appeared to hasten loss. In that setting, return of the hair after applying something would not by itself show that the product caused regrowth.",
     "refs": [
       {
         "book": "king-1858",
@@ -15178,8 +15163,8 @@
   {
     "id": "twiggs-hair-dye-king",
     "category": "preparations",
-    "title": "Twiggs’ hair dye and stained pocket watches",
-    "summary": "King identifies sugar of lead as an ingredient in Twiggs’ dye and recalls damage to watches or other metal worn by users. He contrasts this preparation with silver-based dyes, which he also opposed.",
+    "title": "Twiggs’s dye: what the darkening ingredients could also stain",
+    "summary": "King identifies Twiggs’s product as containing sugar of lead and sulfur. He says it could fail to give the promised result on hair while still discoloring metal carried or worn by the user. The gold-watch story is a concrete example of staining outside the intended surface, and the metal ingredient is a more meaningful identifier than the brand name.",
     "refs": [
       {
         "book": "king-1858",
@@ -15206,8 +15191,8 @@
   {
     "id": "shoe-pressure-king",
     "category": "conditions",
-    "title": "Shoe fit, corns, and ingrown toenails in King",
-    "summary": "King links repeated pressure from misshapen shoes to corns, bunions, and nails growing into the flesh. He distinguishes that pressure from rubbing and blisters, and from discomfort caused by stocking seams.",
+    "title": "Where a high heel shifted pressure in King’s account",
+    "summary": "King argues that a raised heel shifts weight forward onto the toes. He connects that crowding with corns and repeatedly separates fit from fashion. The book later discusses nails under continued pressure. These are linked observations about where a shoe presses, not claims about one shoe style curing a foot disorder.",
     "refs": [
       {
         "book": "king-1858",
@@ -15235,8 +15220,8 @@
   {
     "id": "cork-insoles-king",
     "category": "preparations",
-    "title": "Cork insoles, wool liners, and rubber overshoes",
-    "summary": "King describes cork under a layer of wool and rubber barriers inside shoes. He distinguishes keeping external water out from letting perspiration escape, though his broader explanations of illnesses attributed to damp feet are historical.",
+    "title": "Why King did not treat cork and rubber as interchangeable",
+    "summary": "King distinguishes a material placed inside the shoe from an India-rubber overshoe intended to block water outside it. He accepts that an overshoe can keep outside wet out while objecting to its effect on warmth. The comparison shows that ‘keeping feet dry’ and ‘keeping feet warm’ were different design problems in his discussion.",
     "refs": [
       {
         "book": "king-1858",
@@ -15259,8 +15244,8 @@
   {
     "id": "nail-bed-king",
     "category": "anatomy",
-    "title": "The nail bed, root, and regrowth after injury",
-    "summary": "Figure 11 shows a cross-section through the nail and labels the bed and horny layer. King distinguishes thickening from forward growth and notes that regrowth depends on whether the injury damages the tissue that makes the nail.",
+    "title": "What the pale half-moon meant in King’s nail illustration",
+    "summary": "King’s figure separates the hard nail from the tissue underneath. He points out the paler half-moon near the root and describes it as part of the growing end. He then contrasts loss of the nail with damage to its producing surface: in his account, the nail could grow back if that surface remained intact.",
     "refs": [
       {
         "book": "king-1858",
@@ -15288,8 +15273,8 @@
   {
     "id": "lamp-glare-king",
     "category": "anatomy",
-    "title": "Gas lamps, glare, and fine print in King",
-    "summary": "King considers lamp height, reflected light, and the readability of fine type. He mentions engravers, watchmakers, and a clerk working on yellow bills, and calls for more readable printing instead of crowding several volumes into one.",
+    "title": "Why King wanted light on the page instead of in the reader’s eyes",
+    "summary": "King contrasts a dim lamp set very close to the work with light falling on a page or sewing from above. In the first arrangement he says light can shine directly into the eyes without lighting the work well. His remarks on paint and reflected light extend the same point to a room: where the light goes can matter as much as how much there is.",
     "refs": [
       {
         "book": "king-1858",
@@ -15322,8 +15307,8 @@
   {
     "id": "barrister-spectacles-king",
     "category": "anatomy",
-    "title": "Barrister’s spectacles and early near-distance split lenses",
-    "summary": "King describes semicircular reading lenses a wearer could look over for distance, and a divided lens with convex glass below and concave above. The next page discusses concave lenses for myopia and names Spencer and Eaton of Canastota.",
+    "title": "Which way King said spectacle lenses should curve",
+    "summary": "King distinguishes convex reading glasses from concave lenses for nearsighted eyes. He objects to purchasers simply ordering strong glasses from a jeweler without matching the lens to the task. His examples make the essential distinction concrete: a lens intended for reading close by does not solve the same focusing problem as one intended for distance.",
     "refs": [
       {
         "book": "king-1858",
@@ -15351,8 +15336,8 @@
   {
     "id": "bowel-routines-king",
     "category": "conditions",
-    "title": "Costiveness, interrupted routines, and the limits of purges",
-    "summary": "King notices constipation when travelers lack a private place or when people habitually defer going. He contrasts regular routines and foods such as prunes and coarse breads with repeated purging, which he says may empty the bowel without addressing the tendency.",
+    "title": "Why King treated bowel regularity as more than a purge",
+    "summary": "King describes workers or travelers who repeatedly postponed a bowel movement because it was inconvenient. He distinguishes those habits from the effect of a purge that emptied the bowel once. The food and schedule examples reveal what he was trying to change over time, rather than just treating one delayed bowel movement.",
     "refs": [
       {
         "book": "king-1858",
@@ -15397,8 +15382,8 @@
   {
     "id": "urine-doctors-king",
     "category": "physicians",
-    "title": "Urine doctors versus chemical and microscopic examination",
-    "summary": "King criticizes ‘urine doctors’ who claimed to recognize any disease by looking at a sample. He distinguishes color and visible deposits from what chemical analysis and microscopy might reveal; even similar-looking samples could differ.",
+    "title": "Why King objected to diagnosing by looking at a bottle",
+    "summary": "King warns that merely looking at a urine sample cannot identify a patient’s illness. He contrasts that sales pitch with examining constituents through chemistry and microscopy where useful, and places both inside a broader examination. His chapter makes a distinction between a test aimed at a particular substance and a claim to diagnose from color alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -15408,11 +15393,6 @@
       {
         "book": "king-1858",
         "page": 162,
-        "label": "Continue King’s account"
-      },
-      {
-        "book": "king-1858",
-        "page": 176,
         "label": "Continue King’s account"
       }
     ],
@@ -15430,8 +15410,8 @@
   {
     "id": "mind-body-king",
     "category": "physicians",
-    "title": "What King said he did not know about mind and body",
-    "summary": "King argues that mental and bodily states affect each other and explicitly says their mechanism is unresolved. The later examples illustrate what he believed he observed, not a demonstrated mechanism.",
+    "title": "Where King thought emotion could change what the body did",
+    "summary": "King describes shifts between excitement and prolonged low spirits and links them to appetite, sleep and the ability to continue ordinary activities. He treats an extended state differently from a brief feeling. Some of his causal claims go well beyond his observations, so the useful historical evidence is which bodily changes he associated with those experiences.",
     "refs": [
       {
         "book": "king-1858",
@@ -15463,8 +15443,8 @@
   {
     "id": "fear-bodily-signs-king",
     "category": "conditions",
-    "title": "Fear, pallor, trembling, and variable responses",
-    "summary": "King records different visible responses to fright: some people talk, some fall silent, and some pace. He also describes pallor, tremor, and involuntary elimination. His epidemic-era explanation for cholera-like symptoms is historical, not an explanation for cholera itself.",
+    "title": "Fear: observable signs and what King inferred from them",
+    "summary": "King records bodily changes during fear, then argues that fear could itself produce what looked like signs of cholera. The observation of an acute physical response and his explanation of an epidemic are different claims. He also connects fear to discipline and criticizes teachers and parents who rely on it.",
     "refs": [
       {
         "book": "king-1858",
@@ -15491,8 +15471,8 @@
   {
     "id": "grief-sleep-king",
     "category": "conditions",
-    "title": "Grief, appetite, and opposite changes in sleep",
-    "summary": "King associates prolonged grief with poor appetite and weight loss, but not with one fixed sleep pattern: some people stayed awake, while others slept more. The chapter also considers companionship and how loved ones communicate distressing news.",
+    "title": "Grief and sleep: two directions King recorded",
+    "summary": "King does not say grief makes everyone sleepless. He describes wakefulness in some people but a strong tendency to sleep in others. His discussion of breaking sad news gradually and finding company or occupation captures the social setting of his account without making these opposite sleep responses one fixed symptom.",
     "refs": [
       {
         "book": "king-1858",
@@ -15531,8 +15511,8 @@
   {
     "id": "anger-education-king",
     "category": "physicians",
-    "title": "Anger, child discipline, and the difference between a fit and a habit",
-    "summary": "King distinguishes sudden anger from sustained irritability. He describes visible changes in speech and movement and rejects arbitrary punishment as a way to teach children self-control.",
+    "title": "The kind of discipline King thought bred anger",
+    "summary": "King argues that children have rights and objects to treating them as machines expected to obey without thinking. He describes unequal or arbitrary discipline alongside the ways adults model anger. These are beliefs about upbringing recorded in his health book; his separate claims about anger directly causing illness in other people are not established by them.",
     "refs": [
       {
         "book": "king-1858",
@@ -15564,8 +15544,8 @@
   {
     "id": "bakers-grocers-itch-king",
     "category": "conditions",
-    "title": "Baker’s itch and grocer’s itch",
-    "summary": "King describes an eruption of bakers’ hands associated with working dough. He compares it with grocers’ irritation from handling sugar or molasses, mentioning both repeated irritation and possible mites in his historical explanation.",
+    "title": "Two trades, two exposures in King’s descriptions of itching",
+    "summary": "King compares bakers with irritated hands after working dough and grocers with an itch associated with frequent handling of sugar and molasses. He gives them separate occupational names and describes where exposure occurred. The named job is a clue to what touched the worker’s skin, not a current diagnosis by itself.",
     "refs": [
       {
         "book": "king-1858",
@@ -15610,14 +15590,9 @@
   {
     "id": "metal-fumes-king",
     "category": "conditions",
-    "title": "Brass fumes, quicksilver, and glass-shop exposures",
-    "summary": "King distinguishes working brass from gilding with quicksilver and from glass work involving possible lead or arsenic exposure. He describes throat, lung or stomach complaints in the different trades and gives workshop air a central role.",
+    "title": "Quicksilver and lead: what King noticed in metal trades",
+    "summary": "King points to mercury, then called quicksilver, in some gilding work and separately describes lead exposure in painting and metal-related occupations. He gives symptoms such as vomiting, constipation and severe colic particularly in the lead discussion. Putting these pages together brings out the role of the particular substance, not simply the fact that someone worked with metal.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 169,
-        "label": "Open King’s original account"
-      },
       {
         "book": "king-1858",
         "page": 170,
@@ -15625,8 +15600,8 @@
       },
       {
         "book": "king-1858",
-        "page": 171,
-        "label": "Continue King’s account"
+        "page": 172,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -15644,8 +15619,8 @@
   {
     "id": "grain-wood-dust-king",
     "category": "conditions",
-    "title": "Dust in mills, cabinet shops, and textile rooms",
-    "summary": "King describes different work exposures under one heading: mill dust with coughing or wheezing, cabinet-shop dust with throat and lung complaints, and damp, dusty weaving rooms with breathing problems. The accounts are observations by trade, not comparative risk estimates.",
+    "title": "How King distinguished dust from posture in trade hazards",
+    "summary": "King lists dusty air separately from working bent over or standing for hours. His chapters move among trades rather than treating every workshop as the same, noting dust exposure as one way the air could differ even where two jobs both involved bending or standing. That separation is what makes his survey of occupations useful.",
     "refs": [
       {
         "book": "king-1858",
@@ -15678,18 +15653,13 @@
   {
     "id": "workshop-posture-king",
     "category": "anatomy",
-    "title": "Work posture, standing compositors, and cooperage noise",
-    "summary": "King describes back and thigh pain in stooping coopers, hearing trouble among new workers in noisy cooperages, and swollen legs in standing compositors. He compares the same trade’s work stations rather than giving a single explanation for all workers.",
+    "title": "Why King described how a shoemaker sat at work",
+    "summary": "For shoemakers King describes a constrained position maintained for much of the job, often in a close workshop. He makes similar observations about carvers or tailors but also discusses what the worker breathed. He distinguishes the arrangement of the work from the material worked on, although he attributed more illnesses to posture than his descriptions can establish.",
     "refs": [
       {
         "book": "king-1858",
         "page": 170,
         "label": "Open King’s original account"
-      },
-      {
-        "book": "king-1858",
-        "page": 172,
-        "label": "Continue King’s account"
       },
       {
         "book": "king-1858",
@@ -15718,8 +15688,8 @@
   {
     "id": "brewers-fermentation-air-king",
     "category": "conditions",
-    "title": "Brewers and fermentation air",
-    "summary": "In his account of brewing hazards, King singles out ‘carbonic acid gas,’ the older name for carbon dioxide, released during fermentation. He treats this as a workplace-air exposure distinct from the heat changes and habitual drinking he also discusses.",
+    "title": "A brewery hazard King separated from drinking beer",
+    "summary": "King mentions carbonic acid gas, the period term for carbon dioxide, escaping during brewery fermentation. He treats inhalation of the gas as a distinct exposure from drinking too much malt liquor and also notes changes in working temperature. The different hazards in the same paragraph belonged to different parts of the workday.",
     "refs": [
       {
         "book": "king-1858",
@@ -15741,8 +15711,8 @@
   {
     "id": "frog-blood-rouleaux-king",
     "category": "anatomy",
-    "title": "Microscopic blood cells and rouleaux",
-    "summary": "King describes red cells that align like stacks of coins, now called rouleaux, and distinguishes white corpuscles by their appearance. Figure 12 is specifically labeled frog blood; it does not depict a human clinical specimen.",
+    "title": "What ‘rouleaux’ looks like under a microscope",
+    "summary": "King tells readers to picture red blood cells lined up like stacks of coins. He describes other cells as less numerous, larger and more irregular. On the same leaf he applies observation of cell shape to a suspected bloodstain. This is a historical example of using a recognizable pattern; cell shape alone is not modern proof of a specimen’s origin.",
     "refs": [
       {
         "book": "king-1858",
@@ -15765,8 +15735,8 @@
   {
     "id": "food-fraud-microscopy-king",
     "category": "preparations",
-    "title": "What household microscopy was supposed to reveal about food fraud",
-    "summary": "King distinguishes inferior grades, cheaper substitutions, and dangerous additions. Among his examples are roasted fillers in ground coffee, flour in mustard, substitute tea leaves, and lead pigment in cayenne.",
+    "title": "Not all food fraud meant adding a poisonous substance",
+    "summary": "King’s microscope discussion distinguishes a lower grade of the same material, cheaper ingredients substituted for the product, and dangerous substances mixed in. Those are different reasons why something sold under a familiar name could be wrong. The instrument could help spot some structures, but the chapter’s classification is broader than anything visible in one glance.",
     "refs": [
       {
         "book": "king-1858",
@@ -15795,8 +15765,8 @@
   {
     "id": "student-microscopes-king",
     "category": "preparations",
-    "title": "Spencer and Grunow student microscopes",
-    "summary": "King compares American student microscopes by objectives, clarity, hardware, and 1858 prices. The book illustrates the two designs and insists that a large image is not useful without definition.",
+    "title": "What $53 bought in King’s 1858 microscope guide",
+    "summary": "King lists a Spencer & Eaton student microscope at $53 with an eyepiece and two objectives, or $30 with just the stronger objective. He also illustrates a Grunow instrument and describes a stage clamp and a mirror. The examples show a buyer which parts came with the instrument and what the advertised magnification measured, rather than just naming the maker.",
     "refs": [
       {
         "book": "king-1858",
