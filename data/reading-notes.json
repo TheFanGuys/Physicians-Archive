@@ -1702,7 +1702,7 @@
     "id": "scudder-specific-medication",
     "title": "Scudder’s “specific medication”",
     "category": "conditions",
-    "summary": "Scudder treated a named illness as a collection of distinct changes rather than a single target. Compare his opening theory with the later discussion of what a symptom did and did not tell him. This records a historical system of reasoning, not an account of present-day practice.",
+    "summary": "Scudder’s method began with the particular function he thought was disturbed, rather than with the disease name. For him, a fast pulse alone was not enough: he looked separately at its strength, circulation in small vessels, and signs he attributed to the nervous system. His example shows how the Eclectic physician tried to match patterns rather than prescribe by symptom name. The pairings he proposed are historical, not a present-day way to select a medicine.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -1720,7 +1720,7 @@
     "id": "scudder-office-pharmacy",
     "title": "The nineteenth-century office pharmacy",
     "category": "preparations",
-    "summary": "Scudder saw knowing how preparations were made as part of a physician’s education. He described the equipment for a small office pharmacy and treated neatness as a sign of skilled work.",
+    "summary": "Scudder argued that a country physician who knew how a preparation was made could judge a seller’s stock and supervise work instead of relying on the label. His orderly office image is concrete: a cupboard with tin percolators, a mortar, and separately stocked liquid and crude material. He preferred a tidy working setup to an office full of discarded roots and barks. The chapter treats pharmacy as a practical part of training, not a demand to make every medicine on site.",
     "refs": [
       {
         "book": "scudder-1870",
@@ -1738,7 +1738,7 @@
     "id": "still-anatomy-and-art",
     "title": "Andrew Taylor Still: Anatomy as a working picture",
     "category": "physicians",
-    "summary": "Still compares studying anatomy to an artist carrying a picture in mind. His preface and opening chapter explain that he is setting out his own organizing principles, not compiling a conventional anatomy textbook.",
+    "summary": "Still told students to carry in mind the kind of living picture a painter holds before applying a brush. He names joints, ligaments, glands, arteries, veins, lymphatics and layers of fascia, asking how each structure is supplied and what it does. His preface distinguishes this method from a rulebook that says which structure to manipulate for a named disease. The analogy explains Still’s teaching goal; it does not establish the broad medical claims he made for his system.",
     "refs": [
       {
         "book": "still-1899",
@@ -1784,7 +1784,7 @@
     "id": "rafinesque-illustrated-handbook",
     "title": "Rafinesque: An illustrated handbook for readers",
     "category": "botanicals",
-    "summary": "Rafinesque compares medical botany books with and without figures. He praises different strengths in Bigelow and Barton, then argues that the cost of publishing illustrated books limits who can use them. In Volume II he explains why he shifted toward a lexicon of plants instead of repeating the first volume’s approach.",
+    "summary": "Rafinesque distinguishes reference works that describe medicinal plants in words from illustrated books that let readers inspect their shape. He judged Bigelow stronger in learning and precision, while often preferring Barton’s figures. Against their expensive volumes, he calls for a book that is accurate, portable and affordable, with modest but correct figures. He also objects to illustrations with invented or misplaced features: a cheap image is useful only if it depicts the right plant.",
     "refs": [
       {
         "book": "rafinesque-1828",
@@ -1812,7 +1812,7 @@
     "id": "heartburn",
     "category": "conditions",
     "title": "Heartburn",
-    "summary": "King files pyrosis and heartburn in his stomach chapters, near discussion of regurgitation and gastric fermentation. Trall’s account of gastric juice shows why nineteenth-century writers were interested in acidity, even when their explanations differed from modern ones.",
+    "summary": "The older word pyrosis can occur around discussion of heartburn and watery regurgitation; it does not make the two symptoms identical. King’s pages also discuss a distinct theory about stomach fermentation, so a reader should not mistake neighboring prose for his definition of heartburn. Trall’s gastric-juice text supplies a different historical comparison. In current usage, heartburn describes burning behind the breastbone and can occur when stomach contents reach the esophagus.",
     "refs": [
       {
         "book": "king-1858",
@@ -1879,7 +1879,7 @@
     "id": "vomiting",
     "category": "conditions",
     "title": "Vomiting",
-    "summary": "King gives vomiting its own short heading but also records it in accounts of other disorders. The jaundice section follows it on the same leaf: a reminder that a book’s order is not a claim that the two signs have a single cause. Scudder organizes the sign around what is ejected from the stomach, where King uses a compact standalone heading. The two approaches show how a symptom becomes either a topic in its own right or an observation within a longer diagnostic chapter.",
+    "summary": "King distinguishes vomiting with no clear cause from vomiting he associates with acidity, constipation, an irritable stomach, or the motion of a vessel at sea. Scudder examines what was brought up, turning the same symptom into an observation within a diagnostic account. King’s separate heading for jaundice begins nearby on the page, not as a synonym or explanation for vomiting. His old lists of remedies are separate from the observations.",
     "refs": [
       {
         "book": "king-1858",
@@ -1930,7 +1930,7 @@
     "id": "nausea",
     "category": "conditions",
     "title": "Nausea",
-    "summary": "Compare the scattered appearances of nausea in King’s condition chapters with his separate heading for vomiting. The book’s portrait of a disorder usually combines patient-reported sensations with visible signs.",
+    "summary": "Nausea is what the person feels; vomiting is the visible event of stomach contents being expelled. King mentions nausea among the signs that can accompany jaundice and describes it alongside vomiting in his indigestion account. Elsewhere he files vomiting under its own heading. Searching the symptom across disease chapters therefore retrieves more evidence than looking for a stand-alone title. Neither observation by itself identifies a cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -1941,6 +1941,16 @@
         "book": "king-1858",
         "page": 418,
         "label": "Separate heading for vomiting"
+      },
+      {
+        "book": "king-1858",
+        "page": 404,
+        "label": "Nausea and sometimes vomiting in dyspepsia"
+      },
+      {
+        "book": "king-1858",
+        "page": 419,
+        "label": "Nausea and vomiting in jaundice"
       }
     ],
     "reference": {
@@ -1960,7 +1970,7 @@
     "id": "jaundice",
     "category": "conditions",
     "title": "Jaundice",
-    "summary": "King describes changes in the eyes and skin and a darker form he calls black jaundice. He puts jaundice beside gallstones in his account of the liver, though the two terms are not interchangeable. Howard discusses the shape of concretions alongside the discoloration. Reading his account next to King’s list of possible causes shows that neither author intended all yellowing to mean gallstones. Scudder’s 1891 account adds observations of urine, stool, and the order in which yellowing appears. Those descriptions can be compared with King’s and Howard’s without adopting their proposed causes or remedies.",
+    "summary": "King records yellow eyes and skin together with dark urine, greyish stool and sometimes itching, then distinguishes the period color categories ‘green’ and ‘black’ jaundice. His list of suspected causes includes gallstones, pressure on the bile duct and liver disease as well as theories that have not held up. Howard’s discussion of concretions and Scudder’s attention to urine, stool and the sequence of yellowing add corroborating observations, but the skin color alone does not show whether a stone is present.",
     "refs": [
       {
         "book": "king-1858",
@@ -2020,7 +2030,7 @@
     "id": "colic",
     "category": "conditions",
     "title": "Colic",
-    "summary": "The three categories in King’s account include flatulent, bilious, and painter’s colic. Painter’s colic was associated with lead exposure, so its occupational name carries information lost if all three are indexed simply as stomachache.",
+    "summary": "King uses colic, or enteralgia, as an umbrella term for severe griping pain. He divides it into common or flatulent colic, bilious colic, and painter’s colic. The last name is an occupational clue to lead exposure and should not be flattened into an entry for ordinary stomachache. These were historical groupings of patterns and proposed causes, not three interchangeable names for one diagnosis.",
     "refs": [
       {
         "book": "king-1858",
@@ -2080,7 +2090,7 @@
     "id": "fainting",
     "category": "conditions",
     "title": "Fainting",
-    "summary": "King prints syncope and fainting as equivalents under one heading. The entry describes signs observers could reach for without instruments, including a change in the pulse.",
+    "summary": "King prints ‘syncope’ and ‘fainting’ together. In his account, color and pulse are things an observer can notice alongside the temporary loss of awareness. The label describes the event, not the trigger; the same visible collapse might have more than one explanation. In modern use, syncope is more specific than collapse: it is brief loss of consciousness with spontaneous recovery due to a temporary fall in blood flow to the brain.",
     "refs": [
       {
         "book": "king-1858",
@@ -2126,7 +2136,7 @@
     "id": "hiccups",
     "category": "conditions",
     "title": "Hiccups",
-    "summary": "Look for the older spelling hiccough in King’s contents and disease text. His description connects it to the diaphragm but also folds in period explanations about nearby organs.",
+    "summary": "Search King’s text for ‘hiccough’ and ‘singultus.’ He described a spasm of the stomach and midriff, sometimes after eating rapidly; elsewhere his glossary defines the midriff as the diaphragm. The older explanation groups nearby organs together. The familiar sound itself is now understood to follow an involuntary breathing-muscle contraction when the glottis closes abruptly.",
     "refs": [
       {
         "book": "king-1858",
@@ -2167,12 +2177,12 @@
     "id": "hoarseness",
     "category": "conditions",
     "title": "Hoarseness",
-    "summary": "King records a husky voice in his account of chronic inflammation of the larynx. Reading the separate throat sections shows why a title-based search for hoarseness alone misses some relevant observations. Scudder treats the sound and strength of the voice as observations to consider when entering a sickroom. His account is broader than King’s passage on a husky voice in laryngeal illness.",
+    "summary": "King distinguishes the acute laryngeal pattern of a hoarse voice, whisper or loss of speech from longer-lasting huskiness. In the chronic section he discusses prolonged voice use and inhaled dust, alongside unsupported period theories. Scudder uses the voice more broadly as an observation when first entering a sickroom. Hoarseness describes how a voice sounds; it does not establish which vocal or airway condition caused the change.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 266,
-        "label": "Changes in the voice"
+        "page": 265,
+        "label": "Chronic laryngitis, hoarseness, and voice use"
       },
       {
         "book": "king-1858",
@@ -2233,7 +2243,7 @@
     "id": "edema",
     "category": "conditions",
     "title": "Edema (dropsy)",
-    "summary": "King’s dropsical diseases include localized fluid collections and a generalized pattern. Separate names for abdominal and generalized dropsy helped describe where fluid was seen, before the underlying cause was always clear.",
+    "summary": "King begins his general dropsy description with swelling in the feet and ankles, more obvious toward evening after standing; when pressed, he describes a temporary pit. He calls widespread tissue swelling ‘anasarca’ and contrasts it with fluid collected in particular sites. His separate abdominal dropsy entry refers to fluid in a body cavity, not the same finding as edema under the skin.",
     "refs": [
       {
         "book": "king-1858",
@@ -2265,7 +2275,7 @@
     "id": "ascites",
     "category": "conditions",
     "title": "Ascites",
-    "summary": "King gives abdominal dropsy its own heading under dropsical diseases. Compare that heading with his index entry for ascites and his nearby description of swelling outside the abdomen.",
+    "summary": "Under ‘abdominal dropsy,’ King treats ascites as a collection of fluid in the abdomen rather than generalized swelling in the tissues. The index uses the Latin-derived name; the next leaves deal separately with the author’s proposed causes and with general dropsy. Read across those entries to distinguish where the fluid was understood to be from what King thought made it accumulate.",
     "refs": [
       {
         "book": "king-1858",
@@ -2312,7 +2322,7 @@
     "id": "muscle-cramps",
     "category": "conditions",
     "title": "Muscle cramps",
-    "summary": "King begins with painful muscle contraction and describes the lower limbs as common sites. He then stretches the same label to symptoms attributed to the stomach, a broader scope than the everyday term muscle cramp.",
+    "summary": "King calls cramp a sudden, often violent, involuntary contraction and says he commonly saw it in the lower limbs. He extends the term to contraction he attributed to the stomach, a broader use than the modern expression ‘muscle cramp.’ His listed influences include cold exposure and ideas of nervous debility current in the period. The language describes the sensation and believed process without identifying a modern cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -2343,7 +2353,7 @@
     "id": "neuralgia",
     "category": "conditions",
     "title": "Neuralgia",
-    "summary": "King describes attacks of nerve pain and makes a separate effort to distinguish neuralgia from rheumatism. The comparison belongs to the author’s period system, not to a checklist for identifying the cause of pain now.",
+    "summary": "King contrasts brief, intense attacks easily brought on by touch with the more continuous pain he associated with chronic rheumatism. In his acute rheumatism comparison he looked for redness, heat, swelling or fever. He admits that neuralgia’s causes were not well understood, even while proposing a digestive connection. These are historical distinctions based on observations, not a rule for deciding the cause of facial pain or tooth pain today.",
     "refs": [
       {
         "book": "king-1858",
@@ -2372,7 +2382,7 @@
     "id": "asthma",
     "category": "conditions",
     "title": "Asthma",
-    "summary": "King pays close attention to when attacks begin and how long they last. He records hay and smoke among reported triggers, alongside other explanations common in his period. Howard uses the same heading a generation earlier. His description of cough, difficult breathing, and difficulty lying down gives a useful comparison with King’s emphasis on timing and triggers. Their treatment theories should not be inferred from that descriptive overlap.",
+    "summary": "King records asthma as a pattern of attacks with an onset, a duration, and intervals between them. He reports hay and smoke among triggers. Howard also describes coughing, difficult breathing, and inability to lie comfortably during an attack. The separate observations matter: a reported trigger, a breathing sensation, and the duration of an attack are not interchangeable, and the authors’ older explanations do not establish how an individual’s asthma works.",
     "refs": [
       {
         "book": "king-1858",
@@ -2424,7 +2434,7 @@
     "id": "pneumonia",
     "category": "conditions",
     "title": "Pneumonia",
-    "summary": "King groups pneumonia under inflammation of the lungs. His terminology distinguishes inflammation in the lung from pleurisy, a separate heading a few pages later.",
+    "summary": "King calls pneumonia ‘lung fever’ in some places and defines it as inflammation of the substance of the lung. His opening account describes chill, fever, hurried breathing and a dull chest pain made worse by cough or a deep breath. He treats pleurisy separately as inflammation around the lung and notes that it may accompany pneumonia. The location distinction remains useful even though the historical book could not identify causative organisms with modern tests.",
     "refs": [
       {
         "book": "king-1858",
@@ -40718,9 +40728,9 @@
   },
   {
     "id": "ewell1847-eastern-bark-ague",
-    "title": "American barks mentioned for ague",
+    "title": "American Tree Barks Discussed as Alternatives for Ague",
     "category": "Botanicals",
-    "summary": "The source names black and red oak, dogwood, wild cherry and tulip tree as period alternatives to imported bark. The account documents use and does not establish equivalence with quinine; common names are kept as printed.",
+    "summary": "Ewell lists black oak, red oak, dogwood, wild cherry and tulip tree while discussing alternatives to imported bark. The entry shows how many local sources were investigated; listing them together does not establish that any was equivalent to cinchona or quinine.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40735,7 +40745,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The source names black and red oak, dogwood, wild cherry and tulip tree as period alternatives to imported bark. The account documents use and does not establish equivalence with quinine; common names are kept as printed.",
+      "meaning": "Ewell lists black oak, red oak, dogwood, wild cherry and tulip tree while discussing alternatives to imported bark. The entry shows how many local sources were investigated; listing them together does not establish that any was equivalent to cinchona or quinine.",
       "aliases": [
         "oak",
         "dogwood",
@@ -40746,9 +40756,9 @@
   },
   {
     "id": "ewell1847-ague-cake",
-    "title": "Ague cake in the 1847 fever chapter",
+    "title": "An ‘Ague Cake’ Was a Hardened, Enlarged Spleen",
     "category": "Conditions",
-    "summary": "The term is used for a swollen, hardened spleen associated with recurrent ague in the older literature.",
+    "summary": "In Ewell’s fever chapter, the term describes a spleen felt to be swollen and hard after recurrent ague. The phrase keeps an old bedside observation searchable, not a separate illness or a present-day name for every enlarged spleen.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40763,7 +40773,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The term is used for a swollen, hardened spleen associated with recurrent ague in the older literature.",
+      "meaning": "In Ewell’s fever chapter, the term describes a spleen felt to be swollen and hard after recurrent ague. The phrase keeps an old bedside observation searchable, not a separate illness or a present-day name for every enlarged spleen.",
       "aliases": [
         "enlarged spleen",
         "ague",
@@ -40773,9 +40783,9 @@
   },
   {
     "id": "ewell1847-remittent-bilious-fever",
-    "title": "Remittent versus intermittent fever",
+    "title": "Remittent Fever Diminished Without Clearing",
     "category": "Conditions",
-    "summary": "Ewell contrasts a fever that diminishes but does not fully clear with one that has distinct intervals. Bilious vomiting and deterioration are in the period description, not an independent modern diagnosis.",
+    "summary": "Ewell uses intermittent fever when a recognizable break separates bouts and remittent when symptoms ease but continue. Vomiting and deterioration enter his account of the bilious form, but neither the vomiting nor the name provides a modern diagnosis.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40795,7 +40805,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell contrasts a fever that diminishes but does not fully clear with one that has distinct intervals. Bilious vomiting and deterioration are in the period description, not an independent modern diagnosis.",
+      "meaning": "Ewell uses intermittent fever when a recognizable break separates bouts and remittent when symptoms ease but continue. Vomiting and deterioration enter his account of the bilious form, but neither the vomiting nor the name provides a modern diagnosis.",
       "aliases": [
         "bilious fever",
         "remittent fever"
@@ -40804,9 +40814,9 @@
   },
   {
     "id": "gunn1863-sleep-age-season",
-    "title": "Sleep, age and season in Gunn's household manual",
+    "title": "Sleep, Age, and Season in Gunn’s 1863 Household Manual",
     "category": "history",
-    "summary": "Gunn argues that children and younger people need more sleep than adults and sets out a period view about differences by season. His surrounding narratives of exceptional prolonged sleep are not confirmed diagnoses.",
+    "summary": "Gunn argues that children and younger readers need more sleep than adults, then proposes seasonal differences. His extreme examples of people sleeping for unusual periods are reported stories, not confirmation that they had the same disorder.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40826,7 +40836,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn argues that children and younger people need more sleep than adults and sets out a period view about differences by season. His surrounding narratives of exceptional prolonged sleep are not confirmed diagnoses.",
+      "meaning": "Gunn argues that children and younger readers need more sleep than adults, then proposes seasonal differences. His extreme examples of people sleeping for unusual periods are reported stories, not confirmation that they had the same disorder.",
       "aliases": [
         "sleep",
         "nervous sleeplessness"
@@ -40835,9 +40845,9 @@
   },
   {
     "id": "gunn1863-farm-bathrooms",
-    "title": "Bathing as farm household infrastructure",
+    "title": "Gunn’s Argument for a Bathing Room on the Farm",
     "category": "history",
-    "summary": "Gunn argues for a dedicated bathing room over relying on streams or improvised facilities, and distinguishes ordinary skin cleanliness from claims made for water treatment.",
+    "summary": "Gunn argues that reliable access to washing should not depend on the weather, a nearby stream or an improvised tub. His support for a dedicated room treats bathing as part of household infrastructure, separate from stronger claims made for medicinal water treatment.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40857,7 +40867,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn argues for a dedicated bathing room over relying on streams or improvised facilities, and distinguishes ordinary skin cleanliness from claims made for water treatment.",
+      "meaning": "Gunn argues that reliable access to washing should not depend on the weather, a nearby stream or an improvised tub. His support for a dedicated room treats bathing as part of household infrastructure, separate from stronger claims made for medicinal water treatment.",
       "aliases": [
         "farm hygiene",
         "bathing facilities"
@@ -40866,9 +40876,9 @@
   },
   {
     "id": "gunn1863-ague-stages-later",
-    "title": "The three stages of ague in Gunn's 1863 manual",
+    "title": "Cold, Heat, and Sweating in Gunn’s Later Ague Chapter",
     "category": "ailment",
-    "summary": "The author separates the cold onset, hot phase and sweating phase, then treats weakness between recurrences as a separate concern. He contrasts the return of apparent wellness with the course of remittent fever.",
+    "summary": "Gunn follows a recurring bout through chills, heat and sweat, then gives weakness between attacks its own attention. The apparent return of wellness helps distinguish the pattern from a fever that recedes without fully stopping.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40893,7 +40903,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "The author separates the cold onset, hot phase and sweating phase, then treats weakness between recurrences as a separate concern. He contrasts the return of apparent wellness with the course of remittent fever.",
+      "meaning": "Gunn follows a recurring bout through chills, heat and sweat, then gives weakness between attacks its own attention. The apparent return of wellness helps distinguish the pattern from a fever that recedes without fully stopping.",
       "aliases": [
         "ague",
         "intermittent fever",
@@ -40903,9 +40913,9 @@
   },
   {
     "id": "gunn1863-remittent-fever-debility",
-    "title": "Remittent fever and misleading weakness in Gunn",
+    "title": "Two Explanations Gunn Offered for Apparent Weakness in Fever",
     "category": "ailment",
-    "summary": "Gunn argues that apparent weakness could have different causes and distinguishes an exhausted patient from his period category of 'oppression'. He follows altered sleep and delirium as progression signs rather than a universal basis for treatment.",
+    "summary": "Gunn argues that two equally weak-looking patients might be experiencing either exhaustion or what he calls oppression. He follows changes in sleep and delirium as the illness proceeds rather than making a single observation decide the explanation.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40925,7 +40935,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn argues that apparent weakness could have different causes and distinguishes an exhausted patient from his period category of 'oppression'. He follows altered sleep and delirium as progression signs rather than a universal basis for treatment.",
+      "meaning": "Gunn argues that two equally weak-looking patients might be experiencing either exhaustion or what he calls oppression. He follows changes in sleep and delirium as the illness proceeds rather than making a single observation decide the explanation.",
       "aliases": [
         "remittent fever",
         "bilious fever"
@@ -40934,9 +40944,9 @@
   },
   {
     "id": "gunn1863-typhus-nursing-environment",
-    "title": "Typhus labels and sick-room care in 1863",
+    "title": "Typhus Names and Sickroom Conditions in Gunn’s 1863 Edition",
     "category": "history",
-    "summary": "Gunn lists nervous, jail and hospital fever as historical names, follows weakness and respiration, and emphasizes the sick room's ventilation and cleanliness. His period yeast report is not proof of efficacy.",
+    "summary": "Gunn records names such as nervous, jail and hospital fever and observes weakness and changes in breathing. He discusses cleanliness and ventilation alongside the historical medicines. The accompanying yeast story remains an anecdote, not evidence of a fever treatment.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40961,7 +40971,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn lists nervous, jail and hospital fever as historical names, follows weakness and respiration, and emphasizes the sick room's ventilation and cleanliness. His period yeast report is not proof of efficacy.",
+      "meaning": "Gunn records names such as nervous, jail and hospital fever and observes weakness and changes in breathing. He discusses cleanliness and ventilation alongside the historical medicines. The accompanying yeast story remains an anecdote, not evidence of a fever treatment.",
       "aliases": [
         "typhus",
         "jail fever",
@@ -40971,9 +40981,9 @@
   },
   {
     "id": "gunn1863-yellow-fever-apparent-remission",
-    "title": "Yellow fever and apparent remission in Gunn",
+    "title": "The Temporary Lull in Gunn’s Yellow-Fever Account",
     "category": "ailment",
-    "summary": "Gunn describes a short easing of symptoms that can precede another severe phase and warns against mistaking it for recovery. He links exposure to atmospheric conditions in the original text; that explanation is historical.",
+    "summary": "Gunn cautions that a short easing of fever can precede more severe illness, so apparent relief is not the same as recovery. His recognition of the different phases is separable from the atmospheric explanation of exposure he gives in the same chapter.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -40993,7 +41003,7 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn describes a short easing of symptoms that can precede another severe phase and warns against mistaking it for recovery. He links exposure to atmospheric conditions in the original text; that explanation is historical.",
+      "meaning": "Gunn cautions that a short easing of fever can precede more severe illness, so apparent relief is not the same as recovery. His recognition of the different phases is separable from the atmospheric explanation of exposure he gives in the same chapter.",
       "aliases": [
         "yellow fever",
         "apparent remission"
@@ -41002,9 +41012,9 @@
   },
   {
     "id": "gunn1863-historical-fever-progress",
-    "title": "Fever prognosis: combined signs rather than one finding",
+    "title": "Why Gunn Looked for Several Changes Before Calling a Fever Better",
     "category": "reference",
-    "summary": "Gunn follows pulse firmness, complexion, breathing, appetite, tongue and stool changes together. He also notes that a serious finding need not determine an individual outcome.",
+    "summary": "Gunn follows pulse firmness, complexion, breathing, appetite, the tongue and bowel changes together. Several signs changing in the same direction matter more to him than a single finding, and he does not assume that a severe sign fixes one patient’s outcome.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41029,7 +41039,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn follows pulse firmness, complexion, breathing, appetite, tongue and stool changes together. He also notes that a serious finding need not determine an individual outcome.",
+      "meaning": "Gunn follows pulse firmness, complexion, breathing, appetite, the tongue and bowel changes together. Several signs changing in the same direction matter more to him than a single finding, and he does not assume that a severe sign fixes one patient’s outcome.",
       "aliases": [
         "prognosis",
         "pulse"
@@ -41038,9 +41048,9 @@
   },
   {
     "id": "gunn1863-beaumont-gastric",
-    "title": "Beaumont's direct observations of digestion",
+    "title": "What Beaumont Could See Directly in the Stomach",
     "category": "history",
-    "summary": "Gunn discusses direct observation of a stomach through a persistent wound and uses Beaumont's account to contrast visible gastric changes with speculation. The author draws his own dietary lessons from that evidence.",
+    "summary": "Gunn describes Beaumont’s observations through Alexis St. Martin’s persistent stomach opening and contrasts visible changes with earlier conjecture. Gunn’s dietary inferences go beyond the observations and should be read separately.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41065,7 +41075,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn discusses direct observation of a stomach through a persistent wound and uses Beaumont's account to contrast visible gastric changes with speculation. The author draws his own dietary lessons from that evidence.",
+      "meaning": "Gunn describes Beaumont’s observations through Alexis St. Martin’s persistent stomach opening and contrasts visible changes with earlier conjecture. Gunn’s dietary inferences go beyond the observations and should be read separately.",
       "aliases": [
         "William Beaumont",
         "gastric juice"
@@ -41074,9 +41084,9 @@
   },
   {
     "id": "gunn1863-fast-digestion-tolerance",
-    "title": "Digesting faster is not the same as tolerating food",
+    "title": "Food Can Dissolve Quickly Without Being Well Tolerated",
     "category": "reference",
-    "summary": "The book includes a historical table of digestion times, but Gunn cautions that a food's rate of dissolution does not establish that it is suitable for a person with a sensitive stomach.",
+    "summary": "Gunn reproduces a table of digestion times but warns against choosing food from that ranking alone. A short time in the table does not tell how a person with a sensitive stomach will experience that food.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41096,7 +41106,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The book includes a historical table of digestion times, but Gunn cautions that a food's rate of dissolution does not establish that it is suitable for a person with a sensitive stomach.",
+      "meaning": "Gunn reproduces a table of digestion times but warns against choosing food from that ranking alone. A short time in the table does not tell how a person with a sensitive stomach will experience that food.",
       "aliases": [
         "digestibility",
         "food tolerance"
@@ -41106,8 +41116,8 @@
   {
     "id": "gunn-placenta-afterpains-gunn-1863",
     "category": "anatomy",
-    "title": "Placenta and after-pains in Gunn’s midwifery chapter",
-    "summary": "Gunn describes an after-birth with a placental attachment and pulsating cord vessels connected to the child’s heartbeat. He separates the after-pains from the pains of birth and placental delivery.",
+    "title": "Placenta, Cord, and After-Pains in Gunn’s Midwifery Chapter",
+    "summary": "Gunn describes the placenta and the cord, noting that the cord vessels pulsate with the child’s heartbeat. He treats after-pains as a separate experience following the pains of birth and placental delivery.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41127,7 +41137,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn describes an after-birth with a placental attachment and pulsating cord vessels connected to the child’s heartbeat. He separates the after-pains from the pains of birth and placental delivery.",
+      "meaning": "Gunn describes the placenta and the cord, noting that the cord vessels pulsate with the child’s heartbeat. He treats after-pains as a separate experience following the pains of birth and placental delivery.",
       "aliases": [
         "After-birth",
         "Placenta",
@@ -41138,8 +41148,8 @@
   {
     "id": "gunn-kisteine-pregnancy-gunn-1863",
     "category": "conditions",
-    "title": "Kisteine: a historical urine-film pregnancy test",
-    "summary": "Gunn records a nineteenth-century attempt to recognize pregnancy by a whitish film on stored urine and notes its possible resemblance to mold and later crystals. This identification method is obsolete.",
+    "title": "Kisteine and the Obsolete Urine-Film Test for Pregnancy",
+    "summary": "The historical test looked for a whitish film in stored urine. Gunn notes that the film could resemble mold and that crystals could appear later. Those ambiguities help explain why the observation was not reliable evidence of pregnancy.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41154,7 +41164,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn records a nineteenth-century attempt to recognize pregnancy by a whitish film on stored urine and notes its possible resemblance to mold and later crystals. This identification method is obsolete.",
+      "meaning": "The historical test looked for a whitish film in stored urine. Gunn notes that the film could resemble mold and that crystals could appear later. Those ambiguities help explain why the observation was not reliable evidence of pregnancy.",
       "aliases": [
         "Kisteine",
         "Pregnancy detection",
@@ -41165,8 +41175,8 @@
   {
     "id": "gunn-quickening-gunn-1863",
     "category": "conditions",
-    "title": "Quickening meant movements the pregnant woman could feel",
-    "summary": "Gunn records when the first movements were typically felt in his account and distinguishes this observation from earlier signs such as missed menstruation and morning nausea.",
+    "title": "Quickening Was Movement the Pregnant Person Could Feel",
+    "summary": "Gunn distinguishes the first felt movements from signs noticed earlier, such as a missed period or morning nausea. Quickening refers to awareness of that movement, not the moment the developing fetus first began to move.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41186,7 +41196,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn records when the first movements were typically felt in his account and distinguishes this observation from earlier signs such as missed menstruation and morning nausea.",
+      "meaning": "Gunn distinguishes the first felt movements from signs noticed earlier, such as a missed period or morning nausea. Quickening refers to awareness of that movement, not the moment the developing fetus first began to move.",
       "aliases": [
         "Quickening",
         "Fetal movement"
@@ -41196,8 +41206,8 @@
   {
     "id": "gunn-dysmenorrhea-vocabulary-gunn-1863",
     "category": "conditions",
-    "title": "Dysmenorrhea as painful menstruation",
-    "summary": "The book differentiates a very painful, sometimes profuse menstrual episode from missed or suppressed menstruation and uses catamenia and courses as alternate period words for the cycle.",
+    "title": "Dysmenorrhea Meant Painful, Not Absent, Menstruation",
+    "summary": "Gunn separates a painful menstrual period, sometimes with a profuse flow, from a period that is missed or suppressed. Catamenia and courses are the older words for menstruation used in the same discussion.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41222,7 +41232,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book differentiates a very painful, sometimes profuse menstrual episode from missed or suppressed menstruation and uses catamenia and courses as alternate period words for the cycle.",
+      "meaning": "Gunn separates a painful menstrual period, sometimes with a profuse flow, from a period that is missed or suppressed. Catamenia and courses are the older words for menstruation used in the same discussion.",
       "aliases": [
         "Dysmenorrhea",
         "Catamenia",
@@ -41233,8 +41243,8 @@
   {
     "id": "gunn-flooding-patterns-gunn-1863",
     "category": "conditions",
-    "title": "Different patterns behind the old term “flooding”",
-    "summary": "Gunn distinguishes bleeding that recurs too frequently, flows too heavily or persists, and describes why earlier short episodes could be overlooked before weakness became marked.",
+    "title": "Different Patterns of Bleeding Called ‘Flooding’",
+    "summary": "Gunn distinguishes unusually frequent recurrence, excessive volume and bleeding that continues too long. He explains how a pattern of brief episodes might be missed until weakness becomes more evident.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41254,7 +41264,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn distinguishes bleeding that recurs too frequently, flows too heavily or persists, and describes why earlier short episodes could be overlooked before weakness became marked.",
+      "meaning": "Gunn distinguishes unusually frequent recurrence, excessive volume and bleeding that continues too long. He explains how a pattern of brief episodes might be missed until weakness becomes more evident.",
       "aliases": [
         "Flooding",
         "Uterine bleeding"
@@ -41264,8 +41274,8 @@
   {
     "id": "gunn-milk-leg-gunn-1863",
     "category": "conditions",
-    "title": "The postpartum condition called milk leg",
-    "summary": "Gunn describes a swollen, painful limb after delivery and uses the term phlegmasia dolens. His explanations for the condition were period theories, not a substitute for modern identification.",
+    "title": "Postpartum ‘Milk Leg’ in Gunn’s 1863 Manual",
+    "summary": "Gunn records a painful swollen limb after childbirth under the terms milk leg and phlegmasia dolens. The terms name the historical presentation; the author’s explanations should not be used to decide the cause of postpartum leg swelling today.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41280,7 +41290,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn describes a swollen, painful limb after delivery and uses the term phlegmasia dolens. His explanations for the condition were period theories, not a substitute for modern identification.",
+      "meaning": "Gunn records a painful swollen limb after childbirth under the terms milk leg and phlegmasia dolens. The terms name the historical presentation; the author’s explanations should not be used to decide the cause of postpartum leg swelling today.",
       "aliases": [
         "Phlegmasia dolens",
         "Milk leg",
@@ -41291,8 +41301,8 @@
   {
     "id": "gunn-childbed-fever-gunn-1863",
     "category": "conditions",
-    "title": "Gunn treats child-bed fever as a distinct danger",
-    "summary": "The handbook identifies a dangerous febrile illness emerging after delivery and distinguishes its timing from ordinary after-pains and separate breast complaints.",
+    "title": "When Gunn Distinguished Childbed Fever From Ordinary After-Pains",
+    "summary": "Gunn separates fever emerging after childbirth from the pains described as part of ordinary recovery. He also keeps the chapter apart from the breast complaints discussed nearby. The timing and grouping reveal what Gunn regarded as a distinct danger.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41317,7 +41327,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The handbook identifies a dangerous febrile illness emerging after delivery and distinguishes its timing from ordinary after-pains and separate breast complaints.",
+      "meaning": "Gunn separates fever emerging after childbirth from the pains described as part of ordinary recovery. He also keeps the chapter apart from the breast complaints discussed nearby. The timing and grouping reveal what Gunn regarded as a distinct danger.",
       "aliases": [
         "Child-bed fever",
         "Puerperal fever"
@@ -41327,8 +41337,8 @@
   {
     "id": "gunn-fluor-albus-gunn-1863",
     "category": "conditions",
-    "title": "Fluor albus named a discharge rather than one disease",
-    "summary": "Gunn gives alternate terms and describes variation in the fluid and circumstances. Readers should not use the historical label alone to assign a cause.",
+    "title": "Fluor Albus Named a Discharge, Not a Single Cause",
+    "summary": "Gunn records alternative names and describes the discharge changing in appearance and accompanying circumstances. The period term organizes similar reports, but cannot determine what caused the discharge in an individual case.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41348,7 +41358,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn gives alternate terms and describes variation in the fluid and circumstances. Readers should not use the historical label alone to assign a cause.",
+      "meaning": "Gunn records alternative names and describes the discharge changing in appearance and accompanying circumstances. The period term organizes similar reports, but cannot determine what caused the discharge in an individual case.",
       "aliases": [
         "Leucorrhea",
         "Whites",
@@ -41359,8 +41369,8 @@
   {
     "id": "gunn-1863-melancholy-loss-and-diversion",
     "category": "physicians",
-    "title": "Melancholy, loss and social withdrawal",
-    "summary": "Gunn groups several presentations under melancholy or hypochondria. He describes bereavement and other losses before some episodes, alongside withdrawal, recurring fears and bodily complaints; he gives company and meaningful diversion an important place in his period approach.",
+    "title": "Melancholy, Bereavement, and Withdrawal in Gunn’s Manual",
+    "summary": "Bereavement and other losses precede some episodes Gunn places under melancholy or hypochondria. He records withdrawal, repeated fears and bodily complaints, and gives company and meaningful occupation a role in his response. The broad labels do not correspond to a single modern condition.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41385,7 +41395,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn groups several presentations under melancholy or hypochondria. He describes bereavement and other losses before some episodes, alongside withdrawal, recurring fears and bodily complaints; he gives company and meaningful diversion an important place in his period approach.",
+      "meaning": "Bereavement and other losses precede some episodes Gunn places under melancholy or hypochondria. He records withdrawal, repeated fears and bodily complaints, and gives company and meaningful occupation a role in his response. The broad labels do not correspond to a single modern condition.",
       "aliases": [
         "Melancholy, loss and social withdrawal"
       ]
@@ -41394,8 +41404,8 @@
   {
     "id": "gunn-1863-common-itch-barbers-itch",
     "category": "physicians",
-    "title": "Common itch and barber’s itch",
-    "summary": "Gunn describes common itch as a contagious eruption often beginning between the fingers. He separates it by appearance and location from the pustules and scaling he calls barber’s itch, although he groups them together for historical treatment.",
+    "title": "Common Itch and Barber’s Itch Appeared in Different Places",
+    "summary": "Gunn describes contagious common itch with an eruption often beginning between the fingers. He contrasts the location and appearance with pustules and scaling under barber’s itch. Similar grouping of historical remedies does not make the presentations identical.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41410,7 +41420,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes common itch as a contagious eruption often beginning between the fingers. He separates it by appearance and location from the pustules and scaling he calls barber’s itch, although he groups them together for historical treatment.",
+      "meaning": "Gunn describes contagious common itch with an eruption often beginning between the fingers. He contrasts the location and appearance with pustules and scaling under barber’s itch. Similar grouping of historical remedies does not make the presentations identical.",
       "aliases": [
         "Common itch and barber’s itch"
       ]
@@ -41419,8 +41429,8 @@
   {
     "id": "gunn-1863-framboesia-mother-yaw",
     "category": "physicians",
-    "title": "Framboesia and the ‘mother yaw’",
-    "summary": "Gunn explains the raspberry-derived name from the lesions’ appearance and calls an especially large and persistent lesion the ‘mother yaw.’ He describes contact transmission within an outdated racial framing.",
+    "title": "Why Gunn Called One Yaws Lesion the ‘Mother Yaw’",
+    "summary": "The term framboesia refers to a raspberry-like appearance, and Gunn calls a particularly large persistent lesion the mother yaw. His description of spread by contact is separable from the obsolete racial explanations surrounding it.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41435,7 +41445,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn explains the raspberry-derived name from the lesions’ appearance and calls an especially large and persistent lesion the ‘mother yaw.’ He describes contact transmission within an outdated racial framing.",
+      "meaning": "The term framboesia refers to a raspberry-like appearance, and Gunn calls a particularly large persistent lesion the mother yaw. His description of spread by contact is separable from the obsolete racial explanations surrounding it.",
       "aliases": [
         "Framboesia and the ‘mother yaw’"
       ]
@@ -41444,8 +41454,8 @@
   {
     "id": "gunn-1863-quinsy-versus-putrid-sore-throat",
     "category": "physicians",
-    "title": "Quinsy and putrid sore throat",
-    "summary": "Gunn contrasted swelling of the tonsils and threatened breathing in quinsy with the comparatively smaller swelling and prominent ulcers he described under ‘putrid sore throat.’ These terms represent his historical categories.",
+    "title": "Quinsy and Putrid Sore Throat in Gunn’s 1863 Account",
+    "summary": "Gunn associates quinsy with marked tonsil swelling that can threaten breathing, and describes putrid sore throat by more prominent ulceration with less swelling. The comparison is useful for reading the two entries, not for diagnosing throat symptoms today.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41460,7 +41470,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasted swelling of the tonsils and threatened breathing in quinsy with the comparatively smaller swelling and prominent ulcers he described under ‘putrid sore throat.’ These terms represent his historical categories.",
+      "meaning": "Gunn associates quinsy with marked tonsil swelling that can threaten breathing, and describes putrid sore throat by more prominent ulceration with less swelling. The comparison is useful for reading the two entries, not for diagnosing throat symptoms today.",
       "aliases": [
         "Quinsy and putrid sore throat"
       ]
@@ -41469,8 +41479,8 @@
   {
     "id": "gunn-1863-summer-complaint-cholera-infantum",
     "category": "physicians",
-    "title": "Summer complaint and cholera infantum",
-    "summary": "Gunn describes a childhood summer diarrheal illness under both names, distinguishing watery or frothy stools from the smaller, more frequent bloody discharges he called dysentery or flux.",
+    "title": "Watery Summer Complaint Versus the Bloody Flux",
+    "summary": "Gunn calls one childhood summer illness both summer complaint and cholera infantum, describing watery or frothy stools. He separates that description from smaller frequent bloody discharges under dysentery or flux.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41480,7 +41490,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a childhood summer diarrheal illness under both names, distinguishing watery or frothy stools from the smaller, more frequent bloody discharges he called dysentery or flux.",
+      "meaning": "Gunn calls one childhood summer illness both summer complaint and cholera infantum, describing watery or frothy stools. He separates that description from smaller frequent bloody discharges under dysentery or flux.",
       "aliases": [
         "Summer complaint and cholera infantum"
       ]
@@ -41489,8 +41499,8 @@
   {
     "id": "gunn-1863-milk-sickness-dairy-theories",
     "category": "physicians",
-    "title": "Milk sickness: the dairy link and disputed causes",
-    "summary": "Gunn associated illness with milk, butter and cheese from affected cows. He records competing plant and mineral theories for what poisoned the cattle and states that his favored mineral-vapor theory was only an opinion.",
+    "title": "Milk Sickness: A Food Link Before Its Cause Was Settled",
+    "summary": "Gunn links illness in people to milk, butter or cheese from affected cattle. He also reports disagreement over what made the animals ill. His preference for a mineral-vapor explanation was explicitly an opinion, distinct from the dairy association.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41500,7 +41510,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn associated illness with milk, butter and cheese from affected cows. He records competing plant and mineral theories for what poisoned the cattle and states that his favored mineral-vapor theory was only an opinion.",
+      "meaning": "Gunn links illness in people to milk, butter or cheese from affected cattle. He also reports disagreement over what made the animals ill. His preference for a mineral-vapor explanation was explicitly an opinion, distinct from the dairy association.",
       "aliases": [
         "Milk sickness: the dairy link and disputed causes"
       ]
@@ -41508,9 +41518,9 @@
   },
   {
     "id": "gunn1863-slippery-elm-mucilage",
-    "title": "Slippery Elm as Historical Mucilage",
+    "title": "Why Gunn Valued the Inner Bark of Slippery Elm",
     "category": "Botanical",
-    "summary": "Gunn lists slippery elm as Ulmus fulva, describing the inner bark as mucilaginous and historically used as a demulcent in bowel complaints. The entry is historical, not a recommendation for children.",
+    "summary": "The entry uses the name Ulmus fulva and describes inner bark that gives a slippery, mucilaginous material. Gunn calls its historical role demulcent: the intended action was to soothe an irritated surface, not to identify or remove the cause of a bowel complaint.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41520,15 +41530,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn lists slippery elm as Ulmus fulva, describing the inner bark as mucilaginous and historically used as a demulcent in bowel complaints. The entry is historical, not a recommendation for children.",
+      "meaning": "The entry uses the name Ulmus fulva and describes inner bark that gives a slippery, mucilaginous material. Gunn calls its historical role demulcent: the intended action was to soothe an irritated surface, not to identify or remove the cause of a bowel complaint.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-sage-and-spearmint",
-    "title": "Sage and Spearmint in Gunn’s Medical Flora",
+    "title": "Sage and Spearmint Are Separate Entries in Gunn’s Flora",
     "category": "Botanical",
-    "summary": "Gunn describes sage leaves and spearmint in separate entries and records remedies historically assigned to each. Spearmint is listed under Mentha viridis.",
+    "summary": "Gunn records sage leaves and spearmint separately and attaches different historical uses to each. He prints Mentha viridis for spearmint, an anchor for comparing its older names across editions.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41543,15 +41553,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes sage leaves and spearmint in separate entries and records remedies historically assigned to each. Spearmint is listed under Mentha viridis.",
+      "meaning": "Gunn records sage leaves and spearmint separately and attaches different historical uses to each. He prints Mentha viridis for spearmint, an anchor for comparing its older names across editions.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-double-sarsaparilla",
-    "title": "Two Different Plants Called Sarsaparilla",
+    "title": "Smilax and Aralia Were Both Called Sarsaparilla",
     "category": "Botanical",
-    "summary": "The main sarsaparilla entry lists Smilax; the added American sarsaparilla is assigned to Aralia nudicaulis. A shared common name does not make the plants interchangeable.",
+    "summary": "Gunn’s main entry associates sarsaparilla with Smilax, while the added American entry specifies Aralia nudicaulis. The comparison explains why a source citation using only the shared common name can point a reader to the wrong plant.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41566,15 +41576,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The main sarsaparilla entry lists Smilax; the added American sarsaparilla is assigned to Aralia nudicaulis. A shared common name does not make the plants interchangeable.",
+      "meaning": "Gunn’s main entry associates sarsaparilla with Smilax, while the added American entry specifies Aralia nudicaulis. The comparison explains why a source citation using only the shared common name can point a reader to the wrong plant.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-wintergreen",
-    "title": "Wintergreen Under Gaultheria",
+    "title": "Gunn’s Wintergreen Was Gaultheria Procumbens",
     "category": "Botanical",
-    "summary": "Gunn’s wintergreen entry gives Gaultheria procumbens, distinguishing this named source from historical uses of ‘winter green’ for other plants such as pipsissewa.",
+    "summary": "Gunn names Gaultheria procumbens in his wintergreen entry. Other historical writers applied winter green to different plants, including pipsissewa, so the scientific name is useful when comparing accounts.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41589,7 +41599,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn’s wintergreen entry gives Gaultheria procumbens, distinguishing this named source from historical uses of ‘winter green’ for other plants such as pipsissewa.",
+      "meaning": "Gunn names Gaultheria procumbens in his wintergreen entry. Other historical writers applied winter green to different plants, including pipsissewa, so the scientific name is useful when comparing accounts.",
       "aliases": []
     }
   },
@@ -50248,8 +50258,8 @@
   {
     "id": "stout-stout-gastralgia",
     "category": "symptom",
-    "title": "Gastralgia or neuralgia of the stomach",
-    "summary": "Describes intermittent pain centered near the pit of the stomach that can extend to the back and chest. The listed neurological, digestive and menstrual explanations belong to the author’s framework.",
+    "title": "Pain at the pit of the stomach in Stout’s ‘gastralgia’ entry",
+    "summary": "Stout describes intermittent pain that starts high in the abdomen and may extend to the back or chest. He discusses nerve, digestive, and menstrual explanations rather than assigning all such pain to one cause.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50274,7 +50284,7 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Describes intermittent pain centered near the pit of the stomach that can extend to the back and chest. The listed neurological, digestive and menstrual explanations belong to the author’s framework.",
+      "meaning": "Stout describes intermittent pain that starts high in the abdomen and may extend to the back or chest. He discusses nerve, digestive, and menstrual explanations rather than assigning all such pain to one cause.",
       "aliases": [
         "Stomach neuralgia",
         "Epigastric pain"
@@ -50310,8 +50320,8 @@
   {
     "id": "stout-stout-colic-types",
     "category": "history",
-    "title": "Three historical varieties of colic",
-    "summary": "Stout sorts intermittent abdominal pain into common or flatulent, bilious and lead-associated patterns, recording differing symptoms and explanations. These groupings do not map directly to modern diagnoses.",
+    "title": "Stout’s three historical varieties of colic",
+    "summary": "Stout separates common or flatulent colic, bilious colic, and colic associated with lead. Their separate headings show how he organized intermittent abdominal pain, not three directly equivalent modern diagnoses.",
     "refs": [
       {
         "book": "stout-1885",
@@ -50331,7 +50341,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Stout sorts intermittent abdominal pain into common or flatulent, bilious and lead-associated patterns, recording differing symptoms and explanations. These groupings do not map directly to modern diagnoses.",
+      "meaning": "Stout separates common or flatulent colic, bilious colic, and colic associated with lead. Their separate headings show how he organized intermittent abdominal pain, not three directly equivalent modern diagnoses.",
       "aliases": [
         "Enteralgia",
         "Bilious colic",
@@ -50341,9 +50351,9 @@
   },
   {
     "id": "gunn1867-sleep-conditions",
-    "title": "Sleep, Work and Environmental Conditions",
+    "title": "What Gunn thought interrupted sleep",
     "category": "History",
-    "summary": "The revised edition describes sleep as restoration and notes that light, sound, strong emotions and other conditions may interfere with rest.",
+    "summary": "Gunn describes sleep as restorative. He considers the room’s light and noise, the day’s work, and strong emotions as circumstances that could interfere with it.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50383,15 +50393,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition describes sleep as restoration and notes that light, sound, strong emotions and other conditions may interfere with rest.",
+      "meaning": "Gunn describes sleep as restorative. He considers the room’s light and noise, the day’s work, and strong emotions as circumstances that could interfere with it.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-repetitive-work",
-    "title": "Outdoor Exercise and Repetitive Trades",
+    "title": "What repeated movements at work left out",
     "category": "History",
-    "summary": "Gunn contrasts moderate outdoor activity with trades that repeat certain movements and leave other parts relatively inactive.",
+    "summary": "Gunn contrasts moderate outdoor activity with occupations that keep the same muscles working and leave other parts comparatively idle.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50426,7 +50436,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasts moderate outdoor activity with trades that repeat certain movements and leave other parts relatively inactive.",
+      "meaning": "Gunn contrasts moderate outdoor activity with occupations that keep the same muscles working and leave other parts comparatively idle.",
       "aliases": []
     }
   },
@@ -50450,9 +50460,9 @@
   },
   {
     "id": "gunn1867-beaumont-digestion",
-    "title": "Beaumont’s Direct Observations of Digestion",
+    "title": "What Beaumont saw during digestion",
     "category": "History",
-    "summary": "The revised edition names Beaumont and discusses changes in stomach appearance and function he observed under differing conditions.",
+    "summary": "Gunn names William Beaumont and describes changes Beaumont reported observing in the stomach under different conditions. The account moves beyond guesses from symptoms by discussing direct observation.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50482,15 +50492,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition names Beaumont and discusses changes in stomach appearance and function he observed under differing conditions.",
+      "meaning": "Gunn names William Beaumont and describes changes Beaumont reported observing in the stomach under different conditions. The account moves beyond guesses from symptoms by discussing direct observation.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-dysentery-bloody-flux",
-    "title": "Dysentery or Bloody Flux",
+    "title": "Dysentery, or ‘bloody flux,’ had its own chapter",
     "category": "History",
-    "summary": "The revised edition distinguishes this section from the preceding discussion of diarrhoea, and records both milder cases and historical accounts of epidemic disease.",
+    "summary": "Gunn treats dysentery separately from diarrhea. The chapter records milder presentations as well as historical accounts of epidemic disease.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50520,15 +50530,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition distinguishes this section from the preceding discussion of diarrhoea, and records both milder cases and historical accounts of epidemic disease.",
+      "meaning": "Gunn treats dysentery separately from diarrhea. The chapter records milder presentations as well as historical accounts of epidemic disease.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-piles-prolapse-fistula",
-    "title": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters",
+    "title": "Hemorrhoids, prolapse, and fistula were separate entries",
     "category": "Conditions",
-    "summary": "The chapter separates hemorrhoidal swellings, protrusion of the bowel and fistula. It classifies the latter by the location of its openings; the old procedures are not given as instructions.",
+    "summary": "Gunn describes swollen hemorrhoids, protrusion of the bowel, and fistula as distinct conditions. He subdivides fistulas by where their openings lie.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50563,7 +50573,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The chapter separates hemorrhoidal swellings, protrusion of the bowel and fistula. It classifies the latter by the location of its openings; the old procedures are not given as instructions.",
+      "meaning": "Gunn describes swollen hemorrhoids, protrusion of the bowel, and fistula as distinct conditions. He subdivides fistulas by where their openings lie.",
       "aliases": []
     }
   },
@@ -50602,9 +50612,9 @@
   },
   {
     "id": "gunn1867-jaundice-signs",
-    "title": "Yellow Color and Clay-Colored Stool in Jaundice",
+    "title": "Jaundice, pale stool, and the flow of bile",
     "category": "Conditions",
-    "summary": "The author records yellow discoloration and clay-colored stool and links these observations to disturbed passage of bile alongside less sound period theories.",
+    "summary": "Gunn describes yellow discoloration and clay-colored stool, then explains some cases through interrupted passage of bile. The observed color changes can be separated from other theories he gives about the cause.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50624,15 +50634,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author records yellow discoloration and clay-colored stool and links these observations to disturbed passage of bile alongside less sound period theories.",
+      "meaning": "Gunn describes yellow discoloration and clay-colored stool, then explains some cases through interrupted passage of bile. The observed color changes can be separated from other theories he gives about the cause.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-diphtheria-and-other-sore-throats",
-    "title": "Diphtheria Versus Other Throat Complaints",
+    "title": "How Gunn separated diphtheria from other sore throats",
     "category": "Conditions",
-    "summary": "The revised edition distinguishes inflammatory and putrid sore throats from the disease it spells diptheria, noting swallowing behavior and the appearance of the throat. It does not endorse the historical measures in the adjacent text.",
+    "summary": "Gunn discusses inflammatory and ‘putrid’ sore throats separately from what the 1867 edition spells ‘diptheria.’ He compares the throat’s appearance and the way swallowing changes.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50662,7 +50672,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised edition distinguishes inflammatory and putrid sore throats from the disease it spells diptheria, noting swallowing behavior and the appearance of the throat. It does not endorse the historical measures in the adjacent text.",
+      "meaning": "Gunn discusses inflammatory and ‘putrid’ sore throats separately from what the 1867 edition spells ‘diptheria.’ He compares the throat’s appearance and the way swallowing changes.",
       "aliases": []
     }
   },
@@ -50691,9 +50701,9 @@
   },
   {
     "id": "gunn1867-consumption-susceptibility",
-    "title": "Consumption, Environment and Historical Susceptibility",
+    "title": "How Gunn explained susceptibility to ‘consumption’",
     "category": "Conditions",
-    "summary": "The author discusses living conditions and family susceptibility, admits varied presentations, and uses occupation and ventilation in his historical explanation of wasting lung disease.",
+    "summary": "Gunn describes a wasting lung illness with varied presentations. In looking for reasons it affected some people more than others, he considers family patterns alongside living conditions, work, and ventilation.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50723,15 +50733,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author discusses living conditions and family susceptibility, admits varied presentations, and uses occupation and ventilation in his historical explanation of wasting lung disease.",
+      "meaning": "Gunn describes a wasting lung illness with varied presentations. In looking for reasons it affected some people more than others, he considers family patterns alongside living conditions, work, and ventilation.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-urinary-distinction",
-    "title": "Urinary Retention, Incontinence and Excessive Flow",
+    "title": "When urine is hard to pass, hard to hold, or excessive",
     "category": "Conditions",
-    "summary": "The revised book separates difficulty passing urine, difficulty keeping it back, and excessive flow with repeated nighttime voiding. The boundaries of its diabetes category differ from modern classification.",
+    "summary": "The revised edition discusses retention, incontinence, and unusually high output as separate complaints. It also records frequent nighttime urination and groups some findings differently from modern diabetes classifications.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -50761,15 +50771,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The revised book separates difficulty passing urine, difficulty keeping it back, and excessive flow with repeated nighttime voiding. The boundaries of its diabetes category differ from modern classification.",
+      "meaning": "The revised edition discusses retention, incontinence, and unusually high output as separate complaints. It also records frequent nighttime urination and groups some findings differently from modern diabetes classifications.",
       "aliases": []
     }
   },
   {
     "id": "goodenough-eustachian-tube-ear-goodenough-1904",
     "category": "anatomy",
-    "title": "The middle ear communicates with the throat",
-    "summary": "Goodenough’s ear chapter locates the Eustachian tube between the middle ear and throat and distinguishes its role from the vibration of the ossicles and reception in the inner ear.",
+    "title": "How the middle ear connects to the back of the throat",
+    "summary": "Goodenough’s ear chapter traces the Eustachian tube from the middle ear to the throat. Its role is different from that of the tiny bones that transmit sound vibrations and the inner-ear structures that receive them.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -50784,7 +50794,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Goodenough’s ear chapter locates the Eustachian tube between the middle ear and throat and distinguishes its role from the vibration of the ossicles and reception in the inner ear.",
+      "meaning": "Goodenough’s ear chapter traces the Eustachian tube from the middle ear to the throat. Its role is different from that of the tiny bones that transmit sound vibrations and the inner-ear structures that receive them.",
       "aliases": [
         "Eustachian tube",
         "Ossicles",
@@ -50795,8 +50805,8 @@
   {
     "id": "goodenough-tears-nose-goodenough-1904",
     "category": "anatomy",
-    "title": "Where the tears drain",
-    "summary": "The eye description follows the openings near the inner corner through the tear sac toward the nose, and notes tears can overflow when that route is obstructed.",
+    "title": "Where tears drain from the inner corner of the eye",
+    "summary": "The eye chapter follows tears through small openings near the inner corner, into the tear sac, and toward the nose. The text explains why tears can overflow if that route is blocked.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -50811,7 +50821,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The eye description follows the openings near the inner corner through the tear sac toward the nose, and notes tears can overflow when that route is obstructed.",
+      "meaning": "The eye chapter follows tears through small openings near the inner corner, into the tear sac, and toward the nose. The text explains why tears can overflow if that route is blocked.",
       "aliases": [
         "Lacrimal duct",
         "Tear sac"
@@ -50989,8 +50999,8 @@
   {
     "id": "goodenough-malarial-parasite-history-goodenough-1904",
     "category": "conditions",
-    "title": "A blood parasite appears in the malaria chapter",
-    "summary": "The text names a malarial parasite and distinguishes intermittent, remittent and continuous fever patterns yet still repeats an incorrect marsh-and-decay account of transmission.",
+    "title": "Malaria: a blood parasite paired with a mistaken transmission theory",
+    "summary": "Goodenough’s contributors name a blood parasite and compare fevers that come and go with fevers that ease or persist. The same chapter retains an explanation involving marshes and decay, showing how a newer observation could coexist with an older false theory.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -51025,7 +51035,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text names a malarial parasite and distinguishes intermittent, remittent and continuous fever patterns yet still repeats an incorrect marsh-and-decay account of transmission.",
+      "meaning": "Goodenough’s contributors name a blood parasite and compare fevers that come and go with fevers that ease or persist. The same chapter retains an explanation involving marshes and decay, showing how a newer observation could coexist with an older false theory.",
       "aliases": [
         "Malaria",
         "Ague",
@@ -51036,8 +51046,8 @@
   {
     "id": "beard-lesperance",
     "category": "history",
-    "title": "Lesperance’s window and railway ventilator",
-    "summary": "The drawings show a pane-replacement ventilator with charcoal and the direction of airflow. The accompanying inventor’s account describes filtration and railway exhaust; it is a historical design, not verification of filtration performance.",
+    "title": "Lesperance’s ventilator for windows and railway cars",
+    "summary": "The drawings show a ventilator fitted in place of a pane, with charcoal and a marked route for air. The accompanying text gives the inventor’s explanation of filtration and railway exhaust; it does not show measured filtration performance.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51062,7 +51072,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The drawings show a pane-replacement ventilator with charcoal and the direction of airflow. The accompanying inventor’s account describes filtration and railway exhaust; it is a historical design, not verification of filtration performance.",
+      "meaning": "The drawings show a ventilator fitted in place of a pane, with charcoal and a marked route for air. The accompanying text gives the inventor’s explanation of filtration and railway exhaust; it does not show measured filtration performance.",
       "aliases": [
         "Lesperance ventilator",
         "Charcoal",
@@ -51073,8 +51083,8 @@
   {
     "id": "beard-coal-stoves",
     "category": "history",
-    "title": "Coal stoves, headaches and ‘carbonic oxide’",
-    "summary": "The author reports the debate over dryness versus combustion products in rooms with coal stoves, citing Morin’s chemical observations and Derby’s arguments about humidity.",
+    "title": "Was the problem with coal stoves dry air or combustion fumes?",
+    "summary": "Beard records an argument about indoor headaches and rooms warmed by coal stoves. He compares Morin’s chemical observations about ‘carbonic oxide’ with Derby’s arguments about humidity.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51084,7 +51094,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author reports the debate over dryness versus combustion products in rooms with coal stoves, citing Morin’s chemical observations and Derby’s arguments about humidity.",
+      "meaning": "Beard records an argument about indoor headaches and rooms warmed by coal stoves. He compares Morin’s chemical observations about ‘carbonic oxide’ with Derby’s arguments about humidity.",
       "aliases": [
         "Carbon monoxide",
         "Anthracite and Health",
@@ -51248,8 +51258,8 @@
   {
     "id": "beard69-druggist-boundary",
     "category": "reference",
-    "title": "A limit Beard put on a family medical manual",
-    "summary": "Beard explains how the departments are arranged and identifies a practical limit: the compounding of medicines belongs to competent druggists, not to patients working from a home reference.",
+    "title": "What Beard did not want families to do with his manual",
+    "summary": "Beard explains how the reference is organized, then draws a practical line: he assigns the compounding of medicines to trained druggists rather than asking readers to prepare them at home.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51264,7 +51274,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard explains how the departments are arranged and identifies a practical limit: the compounding of medicines belongs to competent druggists, not to patients working from a home reference.",
+      "meaning": "Beard explains how the reference is organized, then draws a practical line: he assigns the compounding of medicines to trained druggists rather than asking readers to prepare them at home.",
       "aliases": [
         "druggist",
         "household manuals"
@@ -54922,7 +54932,7 @@
     "id": "gd-eczema-erysipelas-goodenough-1904",
     "category": "conditions",
     "title": "How the book distinguishes eczema from erysipelas",
-    "summary": "Both can get raised or blistered spots, but the author contrasts degree of heat, swelling, red color and the border with healthy skin. The distinction is historical, not a way to self-diagnose a rash.",
+    "summary": "Goodenough contrasts eczema and erysipelas by the look of the border, redness, swelling and heat. Longstanding eczema could thicken or harden the skin in his account. Blisters alone do not account for the distinction he draws.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54937,7 +54947,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Both can get raised or blistered spots, but the author contrasts degree of heat, swelling, red color and the border with healthy skin. The distinction is historical, not a way to self-diagnose a rash.",
+      "meaning": "Goodenough contrasts eczema and erysipelas by the look of the border, redness, swelling and heat. Longstanding eczema could thicken or harden the skin in his account. Blisters alone do not account for the distinction he draws.",
       "aliases": [
         "Salt rheum",
         "Erysipelas",
@@ -54949,7 +54959,7 @@
     "id": "gd-ringworm-favus-goodenough-1904",
     "category": "conditions",
     "title": "Ringworm, barber's itch and scalp favus",
-    "summary": "The book distinguishes ring-shaped lesions, lumpy involvement in the beard and cup-shaped pale crusts around scalp hairs. It notes that advanced follicle injury may produce lasting hair loss.",
+    "summary": "The book separates ring-shaped skin patches, lumpy beard involvement and pale cup-shaped crusts around scalp hairs. In the favus account, hair becomes brittle, and lasting loss could follow damage to follicles.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54969,7 +54979,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book distinguishes ring-shaped lesions, lumpy involvement in the beard and cup-shaped pale crusts around scalp hairs. It notes that advanced follicle injury may produce lasting hair loss.",
+      "meaning": "The book separates ring-shaped skin patches, lumpy beard involvement and pale cup-shaped crusts around scalp hairs. In the favus account, hair becomes brittle, and lasting loss could follow damage to follicles.",
       "aliases": [
         "Tinea",
         "Favus",
@@ -54981,7 +54991,7 @@
     "id": "gd-zoster-belt-goodenough-1904",
     "category": "conditions",
     "title": "Shingles and its one-sided belt",
-    "summary": "The text explains zoster using the belt-like distribution and describes patches along the path of a nerve, typically on one side. It separates that pattern from other eruptions then called herpes.",
+    "summary": "Goodenough explains the name zoster by its belt-like appearance. He describes groups of spots following a nerve’s course, usually on one side, and distinguishes that pattern from other eruptions he also calls herpes.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -54996,7 +55006,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text explains zoster using the belt-like distribution and describes patches along the path of a nerve, typically on one side. It separates that pattern from other eruptions then called herpes.",
+      "meaning": "Goodenough explains the name zoster by its belt-like appearance. He describes groups of spots following a nerve’s course, usually on one side, and distinguishes that pattern from other eruptions he also calls herpes.",
       "aliases": [
         "Herpes zoster",
         "Shingles"
@@ -55039,7 +55049,7 @@
     "id": "goodenough1904-menopause-plain-language",
     "title": "A Plain-Language Menopause Chapter",
     "category": "History",
-    "summary": "The 1904 chapter directly addresses apprehension, irregular changes, hot flashes and other discomforts. It illustrates advice given then; its historical assumptions are not established modern management.",
+    "summary": "Goodenough addresses apprehension about menopause, irregular changes and hot flashes directly. He also distinguishes changes readers could observe from uncertainty about what those changes meant for fertility.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55069,7 +55079,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The 1904 chapter directly addresses apprehension, irregular changes, hot flashes and other discomforts. It illustrates advice given then; its historical assumptions are not established modern management.",
+      "meaning": "Goodenough addresses apprehension about menopause, irregular changes and hot flashes directly. He also distinguishes changes readers could observe from uncertainty about what those changes meant for fertility.",
       "aliases": []
     }
   },
@@ -55077,7 +55087,7 @@
     "id": "goodenough1904-labor-puerperal-complications",
     "title": "Distinct Historical Obstetric Emergencies",
     "category": "Conditions",
-    "summary": "The manual treats bleeding from placenta previa, postpartum bleeding, childbed fever and puerperal convulsions in distinct sections. These cross-references preserve the categories without repeating period procedures.",
+    "summary": "Goodenough files bleeding attributed to placenta previa separately from bleeding after delivery, and discusses childbed fever and puerperal convulsions under their own headings. These sections distinguish the settings and observations without making period obstetric procedures into instructions.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55117,7 +55127,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual treats bleeding from placenta previa, postpartum bleeding, childbed fever and puerperal convulsions in distinct sections. These cross-references preserve the categories without repeating period procedures.",
+      "meaning": "Goodenough files bleeding attributed to placenta previa separately from bleeding after delivery, and discusses childbed fever and puerperal convulsions under their own headings. These sections distinguish the settings and observations without making period obstetric procedures into instructions.",
       "aliases": []
     }
   },
@@ -55226,7 +55236,7 @@
     "id": "goodenough1904-infant-mouth-pain",
     "title": "Infant Mouth Soreness and Nursing",
     "category": "Conditions",
-    "summary": "The text considers mouth cleanliness, white or inflamed lesions and feeding refusal, while distinguishing several conditions that its historical chapter grouped under mouth disease.",
+    "summary": "Goodenough separates thrush and other infant mouth conditions, including a more severe form following general illness. He notes that mouth pain could interrupt nursing, not merely change the appearance of the mouth.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55246,7 +55256,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The text considers mouth cleanliness, white or inflamed lesions and feeding refusal, while distinguishing several conditions that its historical chapter grouped under mouth disease.",
+      "meaning": "Goodenough separates thrush and other infant mouth conditions, including a more severe form following general illness. He notes that mouth pain could interrupt nursing, not merely change the appearance of the mouth.",
       "aliases": []
     }
   },
@@ -55395,7 +55405,7 @@
     "id": "goodenough1904-foxglove-dual-placement",
     "title": "Foxglove in Both Herbal Illustrations and Poison Listings",
     "category": "History",
-    "summary": "Foxglove appears under digitalis in the poison department and as a labeled illustration just before Herb Remedies. Reading both entries preserves an important part of the source’s treatment of the plant.",
+    "summary": "Goodenough includes digitalis or foxglove in his list of poisons as well as in a labeled illustration near the start of Herb Remedies. Reading both places shows why the plant has both a pharmacy and a toxicity history.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55415,7 +55425,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Foxglove appears under digitalis in the poison department and as a labeled illustration just before Herb Remedies. Reading both entries preserves an important part of the source’s treatment of the plant.",
+      "meaning": "Goodenough includes digitalis or foxglove in his list of poisons as well as in a labeled illustration near the start of Herb Remedies. Reading both places shows why the plant has both a pharmacy and a toxicity history.",
       "aliases": []
     }
   },
@@ -55423,7 +55433,7 @@
     "id": "goodenough1904-bittersweet-caption",
     "title": "Bittersweet in the Herbal and Its Illustration",
     "category": "Botanical",
-    "summary": "The book identifies bittersweet as Solanum dulcamara and separately captions a figure. It records historic uses for skin and other conditions, not a modern recommendation.",
+    "summary": "Goodenough identifies this bittersweet as Solanum dulcamara. The full-page color plate illustrates the plant discussed in the herbal entry, where he records historical uses for skin complaints and other conditions.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55433,7 +55443,8 @@
       {
         "book": "goodenough-1904",
         "page": 577,
-        "label": "Bittersweet in the Herbal and Its Illustration"
+        "label": "Color plate: bittersweet (Solanum dulcamara)",
+        "view": "plate"
       },
       {
         "book": "goodenough-1904",
@@ -55443,8 +55454,14 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book identifies bittersweet as Solanum dulcamara and separately captions a figure. It records historic uses for skin and other conditions, not a modern recommendation.",
+      "meaning": "Goodenough identifies this bittersweet as Solanum dulcamara. The full-page color plate illustrates the plant discussed in the herbal entry, where he records historical uses for skin complaints and other conditions.",
       "aliases": []
+    },
+    "plate": {
+      "book": "goodenough-1904",
+      "page": 577,
+      "label": "Color plate: bittersweet (Solanum dulcamara)",
+      "view": "plate"
     }
   },
   {
@@ -55484,7 +55501,7 @@
     "id": "goodenough1904-two-bittersweets",
     "title": "Bittersweet and False Bittersweet Were Separate Entries",
     "category": "Botanical",
-    "summary": "The manual distinguishes bittersweet (Solanum dulcamara) from false bittersweet (Celastrus scandens), despite similar names. The bittersweet illustration caption supplies its own historical description.",
+    "summary": "The herbal gives the name bittersweet to Solanum dulcamara and false bittersweet to Celastrus scandens. The linked color plate illustrates the former, not the latter.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55494,7 +55511,8 @@
       {
         "book": "goodenough-1904",
         "page": 577,
-        "label": "Bittersweet and False Bittersweet Were Separate Entries"
+        "label": "Color plate: true bittersweet (Solanum dulcamara)",
+        "view": "plate"
       },
       {
         "book": "goodenough-1904",
@@ -55504,15 +55522,21 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual distinguishes bittersweet (Solanum dulcamara) from false bittersweet (Celastrus scandens), despite similar names. The bittersweet illustration caption supplies its own historical description.",
+      "meaning": "The herbal gives the name bittersweet to Solanum dulcamara and false bittersweet to Celastrus scandens. The linked color plate illustrates the former, not the latter.",
       "aliases": []
+    },
+    "plate": {
+      "book": "goodenough-1904",
+      "page": 577,
+      "label": "Color plate: true bittersweet (Solanum dulcamara)",
+      "view": "plate"
     }
   },
   {
     "id": "goodenough1904-romanchamomile-mayweed",
     "title": "Roman Chamomile and Wild Chamomile",
     "category": "Botanical",
-    "summary": "The main chamomile account names Anthemis nobilis and has a separate caption; Mayweed is listed under Anthemis cotula with the name wild chamomile. The shared name does not make the entries equivalent.",
+    "summary": "The plate accompanies the entry for Roman chamomile (Anthemis nobilis). Elsewhere ‘wild chamomile’ is a name for mayweed (Anthemis cotula). Goodenough treats them as separate plants despite the shared name.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55522,7 +55546,8 @@
       {
         "book": "goodenough-1904",
         "page": 595,
-        "label": "Roman Chamomile and Wild Chamomile"
+        "label": "Color plate: Roman chamomile",
+        "view": "plate"
       },
       {
         "book": "goodenough-1904",
@@ -55532,15 +55557,21 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The main chamomile account names Anthemis nobilis and has a separate caption; Mayweed is listed under Anthemis cotula with the name wild chamomile. The shared name does not make the entries equivalent.",
+      "meaning": "The plate accompanies the entry for Roman chamomile (Anthemis nobilis). Elsewhere ‘wild chamomile’ is a name for mayweed (Anthemis cotula). Goodenough treats them as separate plants despite the shared name.",
       "aliases": []
+    },
+    "plate": {
+      "book": "goodenough-1904",
+      "page": 595,
+      "label": "Color plate: Roman chamomile",
+      "view": "plate"
     }
   },
   {
     "id": "goodenough1904-hemlock-tree",
     "title": "Hemlock Tree Is Not the Name of a Poison Hemlock Entry",
     "category": "Botanical",
-    "summary": "The historical entry names hemlock tree Pinus canadensis and describes a conifer’s bark and pith. The old name should not be confused with the unrelated poisonous plants also known as hemlocks.",
+    "summary": "Goodenough’s ‘hemlock tree,’ listed under the older name Pinus canadensis, is a conifer discussed for bark and pith. It is not poison hemlock or water hemlock, which are unrelated plants.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55550,7 +55581,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The historical entry names hemlock tree Pinus canadensis and describes a conifer’s bark and pith. The old name should not be confused with the unrelated poisonous plants also known as hemlocks.",
+      "meaning": "Goodenough’s ‘hemlock tree,’ listed under the older name Pinus canadensis, is a conifer discussed for bark and pith. It is not poison hemlock or water hemlock, which are unrelated plants.",
       "aliases": []
     }
   },
@@ -55568,7 +55599,8 @@
       {
         "book": "goodenough-1904",
         "page": 629,
-        "label": "Indian Turnip, Lobelia and Marshmallow Plate Captions"
+        "label": "Color plate: Indian turnip",
+        "view": "plate"
       },
       {
         "book": "goodenough-1904",
@@ -55595,6 +55627,12 @@
       "kind": "Historical reference",
       "meaning": "Three illustrations are identifiable by their captions. The text gives separate entries for Indian turnip, lobelia and marshmallow; the captions link illustrations to historical uses without making them current remedies.",
       "aliases": []
+    },
+    "plate": {
+      "book": "goodenough-1904",
+      "page": 629,
+      "label": "Color plate: Indian turnip",
+      "view": "plate"
     }
   },
   {
@@ -55652,7 +55690,7 @@
     "id": "goodenough1904-red-root",
     "title": "New Jersey tea (Ceanothus americanus)",
     "category": "botanical",
-    "summary": "The author identifies this white-flowering shrub as red root and describes the root bark coloring water red. Its historical placement under cough and respiratory complaints reflects the author's period use, not evidence of effectiveness.",
+    "summary": "The herbal lists New Jersey tea, also called red root, separately from nettle. Goodenough describes the shrub as Ceanothus americanus and records its root bark and historical use as an expectorant.",
     "refs": [
       {
         "book": "goodenough-1904",
@@ -55673,7 +55711,7 @@
     "id": "beard-teacher-selection",
     "category": "history",
     "title": "When age at death misleads: teachers and conductors",
-    "summary": "Beard recognizes that more youthful occupations and leaving a trade before old age can lower the age of those registered as dying in it without proving the trade itself shortens life.",
+    "summary": "Beard notes that people sometimes leave teaching or railroad work before old age. Registers that record an occupation at death can therefore make such trades appear to have lower ages at death; that does not establish that the work shortened lives.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55698,7 +55736,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard recognizes that more youthful occupations and leaving a trade before old age can lower the age of those registered as dying in it without proving the trade itself shortens life.",
+      "meaning": "Beard notes that people sometimes leave teaching or railroad work before old age. Registers that record an occupation at death can therefore make such trades appear to have lower ages at death; that does not establish that the work shortened lives.",
       "aliases": [
         "Selection bias",
         "Teachers",
@@ -55710,7 +55748,7 @@
     "id": "beard-tannery-phthisis",
     "category": "history",
     "title": "Tannery air and consumption: a disputed claim",
-    "summary": "The author records clinicians who believed the smells could help consumption, then cites hospital tuberculosis and pneumonia reports as reasons not to infer protection. He also considers whether changed activity explains anecdotes.",
+    "summary": "Beard contrasts claims that tannery air helped consumption with hospital accounts of tuberculosis and pneumonia among workers. He considers whether activity and other circumstances explain individual stories rather than inferring protection from the odor.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55725,7 +55763,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author records clinicians who believed the smells could help consumption, then cites hospital tuberculosis and pneumonia reports as reasons not to infer protection. He also considers whether changed activity explains anecdotes.",
+      "meaning": "Beard contrasts claims that tannery air helped consumption with hospital accounts of tuberculosis and pneumonia among workers. He considers whether activity and other circumstances explain individual stories rather than inferring protection from the odor.",
       "aliases": [
         "Curriers",
         "Tanners",
@@ -55737,7 +55775,7 @@
     "id": "beard-grinders-dust",
     "category": "history",
     "title": "Stonecutters, knife grinders and respiratory dust",
-    "summary": "Beard attributes persistent respiratory problems to inhalation of particles and cites Sheffield figures alongside observations of stonecutters. The reported cohort ages are historical, not modern risk estimates.",
+    "summary": "Beard links respiratory illness in stonecutters and Sheffield knife grinders to inhaled fine particles. He distinguishes those observations from crude historical age summaries, which cannot alone measure the risk from the work.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55752,7 +55790,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard attributes persistent respiratory problems to inhalation of particles and cites Sheffield figures alongside observations of stonecutters. The reported cohort ages are historical, not modern risk estimates.",
+      "meaning": "Beard links respiratory illness in stonecutters and Sheffield knife grinders to inhaled fine particles. He distinguishes those observations from crude historical age summaries, which cannot alone measure the risk from the work.",
       "aliases": [
         "Knife grinders",
         "Stone dust",
@@ -55812,7 +55850,7 @@
     "id": "beard-sewing-occupation",
     "category": "history",
     "title": "Operating a sewing machine as an occupation",
-    "summary": "Beard explicitly says the exposure was too new for firm lifespan results. He instead describes cramped posture, repetitive muscle use and anecdotal fatigue.",
+    "summary": "Beard says sewing-machine work was too new for a firm conclusion about lifespan. Instead he describes cramped posture, repetitive activity and fatigue reported in individual accounts.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55827,7 +55865,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard explicitly says the exposure was too new for firm lifespan results. He instead describes cramped posture, repetitive muscle use and anecdotal fatigue.",
+      "meaning": "Beard says sewing-machine work was too new for a firm conclusion about lifespan. Instead he describes cramped posture, repetitive activity and fatigue reported in individual accounts.",
       "aliases": [
         "Sewing-machine operators",
         "Repetitive work"
@@ -55838,7 +55876,7 @@
     "id": "beard-tree-rings",
     "category": "botanical",
     "title": "Tree rings, palm scars and aging a long-lived plant",
-    "summary": "The author reproduces historical age estimates and explains why assuming uniform growth by diameter is unreliable. Where palms lack ordinary tree rings, leaf scars are considered, but scar persistence limits their use.",
+    "summary": "Beard contrasts tree-ring counts with estimates based on uniform annual growth, which can mislead because growth changes over time. Palm leaf scars offer a different record, but old scars may not remain visible.",
     "refs": [
       {
         "book": "beard-1869",
@@ -55863,7 +55901,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author reproduces historical age estimates and explains why assuming uniform growth by diameter is unreliable. Where palms lack ordinary tree rings, leaf scars are considered, but scar persistence limits their use.",
+      "meaning": "Beard contrasts tree-ring counts with estimates based on uniform annual growth, which can mislead because growth changes over time. Palm leaf scars offer a different record, but old scars may not remain visible.",
       "aliases": [
         "Tree rings",
         "Palm scars",
