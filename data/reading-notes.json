@@ -20021,9 +20021,9 @@
   },
   {
     "id": "thomson-plant-lookalike-poisoning",
-    "title": "When poisonous plants were mistaken for familiar foods",
+    "title": "Three food lookalikes in Thomson’s poisoning chapter",
     "category": "conditions",
-    "summary": "Thomson warned that hemlock could be mistaken for parsley and nightshade berries for wild cherries. He reported digestive and nervous symptoms after ingestion. The examples document misidentification, not a way to identify an unfamiliar plant safely.",
+    "summary": "Thomson records hemlock mistaken for parsley in salads, hemlock-dropwort roots mistaken for carrots, and children taking deadly nightshade berries for wild cherries. The examples vary by plant part: leafy tops, roots and berries each created a different opportunity for a mix-up.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20043,7 +20043,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson warned that hemlock could be mistaken for parsley and nightshade berries for wild cherries. He reported digestive and nervous symptoms after ingestion. The examples document misidentification, not a way to identify an unfamiliar plant safely.",
+      "meaning": "These are historical case patterns, not visual criteria for identifying safe plants.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20061,9 +20061,9 @@
   },
   {
     "id": "thomson-kettering-report",
-    "title": "What the publisher’s Kettering rabies report actually records",
+    "title": "Kettering’s rabies remedy was testimony, not a verified cure",
     "category": "conditions",
-    "summary": "The Pennsylvania committee report records Valentine Kettering’s testimony about red pimpernel and names Muhlenberg as a botanical informant. It was inserted by the publisher, not a verified finding by Thomson. Thomson’s own chapter records spread through an animal bite and acknowledges that the original cause and any dependable cure remained unknown.",
+    "summary": "The publisher inserted a Pennsylvania legislative report dated March 6, 1802. Valentine Kettering told the committee he used red chickweed; botanist Henry Muhlenberg supplied names including red pimpernel. In his own bite chapter Thomson explicitly says experience had not demonstrated a uniformly successful cure.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20083,7 +20083,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "The Pennsylvania committee report records Valentine Kettering’s testimony about red pimpernel and names Muhlenberg as a botanical informant. It was inserted by the publisher, not a verified finding by Thomson. Thomson’s own chapter records spread through an animal bite and acknowledges that the original cause and any dependable cure remained unknown.",
+      "meaning": "The committee reported a speaker’s assertions and a plant-name identification, not clinical outcomes verified by the committee.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20101,9 +20101,9 @@
   },
   {
     "id": "thomson-venereal-classification",
-    "title": "Local and constitutional ‘venereal disease’ labels",
+    "title": "Why Thomson grouped gonorrhoea and syphilis together",
     "category": "conditions",
-    "summary": "Thomson distinguishes urethral discharge, a hard ulcer and later signs involving the throat, skin or bones. His broad 1802 category of venereal disease grouped signs that cannot be used to identify one modern infection. The following pages show disagreement over historical attempts to treat discharge.",
+    "summary": "Thomson puts urethral discharge, burning urination and chancre under local signs of what he calls venereal disease. He distinguishes these from the condition he calls constitutional or confirmed pox. The same chapter notes disputes among practitioners over how to respond.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20123,7 +20123,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes urethral discharge, a hard ulcer and later signs involving the throat, skin or bones. His broad 1802 category of venereal disease grouped signs that cannot be used to identify one modern infection. The following pages show disagreement over historical attempts to treat discharge.",
+      "meaning": "Gonorrhea and syphilis are separate infections; Thomson’s grouping reflects the categories of 1802, not one disease progressing through those stages.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20141,9 +20141,9 @@
   },
   {
     "id": "thomson-scirrhus-cancer",
-    "title": "Scirrhus, occult cancer, and ulcerated cancer",
+    "title": "Scirrhus, occult cancer and an open ulcer in 1802",
     "category": "conditions",
-    "summary": "Thomson uses different names for a hard glandular swelling, a painful closed mass and a lesion that has broken down into an ulcer. He offered possible explanations, including injury and grief, but did not demonstrate a cause or claim that medicine could reliably remove advanced disease.",
+    "summary": "Thomson uses scirrhus for a hard swelling, commonly in a gland. If it became irregular, discolored and painful without broken skin, he called it occult cancer; once the skin broke and an ulcer formed, he called it open or ulcerated cancer. He reports no reliable radical cure.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20163,7 +20163,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson uses different names for a hard glandular swelling, a painful closed mass and a lesion that has broken down into an ulcer. He offered possible explanations, including injury and grief, but did not demonstrate a cause or claim that medicine could reliably remove advanced disease.",
+      "meaning": "‘Occult’ here means concealed or not open at the skin, not supernatural; these descriptive terms are not modern stages.",
       "aliases": []
     },
     "historicalAccounts": [
@@ -20182,8 +20182,8 @@
   {
     "id": "first-milk-meconium-thomson",
     "category": "conditions",
-    "title": "First milk and meconium in Thomson’s newborn chapter",
-    "summary": "Thomson describes meconium, the newborn’s dark first stool, and objects to withholding the mother’s first milk. He believed the first milk helped the infant pass that stool. The early feeding custom and his explanation are both identifiable on the same page.",
+    "title": "First milk and the newborn’s first dark stools",
+    "summary": "Thomson describes meconium as thick black material passed in the first two or three days after birth. He objects to nurses withholding the breast until the early milk had been drawn off, because he believed the first milk helped the infant pass that material.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20193,7 +20193,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson describes meconium, the newborn’s dark first stool, and objects to withholding the mother’s first milk. He believed the first milk helped the infant pass that stool. The early feeding custom and his explanation are both identifiable on the same page.",
+      "meaning": "Meconium is the newborn’s first stool; Thomson’s explanation of the first milk is given as a period rationale.",
       "aliases": [
         "first milk",
         "meconium",
@@ -20216,8 +20216,8 @@
   {
     "id": "yellow-gum-thomson",
     "category": "conditions",
-    "title": "Yellow gum and infant jaundice in Thomson",
-    "summary": "Thomson contrasts newborn yellowing he regarded as ordinary with a more concerning presentation involving yellow eyes. He speculates about interrupted bile flow, while his account also offers an outdated explanation involving milk.",
+    "title": "Yellow gum and the distinction Thomson drew in newborns",
+    "summary": "Thomson notes yellow skin appearing around the third day and says some called it yellow gum. He contrasts that observation with what he called true jaundice, marked in his account by yellow eyes, and gives blocked gall ducts as his period explanation.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20227,7 +20227,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson contrasts newborn yellowing he regarded as ordinary with a more concerning presentation involving yellow eyes. He speculates about interrupted bile flow, while his account also offers an outdated explanation involving milk.",
+      "meaning": "The two names capture Thomson’s distinction; they are not a reliable way to judge newborn jaundice today.",
       "aliases": [
         "yellow gum",
         "newborn jaundice",
@@ -20250,8 +20250,8 @@
   {
     "id": "watery-gripes-thomson",
     "category": "conditions",
-    "title": "Watery gripes and early watery stools",
-    "summary": "Thomson used ‘watery gripes’ when a child’s stools were watery from the start. He distinguished that from looseness that became watery later and discussed possible triggers without establishing one cause.",
+    "title": "Watery gripes meant watery stools from the start",
+    "summary": "Thomson notes that stool could turn watery after several days in other infant bowel illnesses. In his watery-gripes category it was watery very early, the child looked particularly ill, and food seemed to pass almost at once. He uses the adult term lientery for comparison.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20271,7 +20271,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson used ‘watery gripes’ when a child’s stools were watery from the start. He distinguished that from looseness that became watery later and discussed possible triggers without establishing one cause.",
+      "meaning": "The word ‘gripes’ in this entry belongs to a specific historical bowel pattern, not simply any stomach cramp.",
       "aliases": [
         "watery gripes",
         "looseness",
@@ -20294,8 +20294,8 @@
   {
     "id": "teething-attribution-thomson",
     "category": "conditions",
-    "title": "Teething: what Thomson observed and what he attributed to it",
-    "summary": "Thomson lists drooling, gum changes and red cheeks among signs observed around tooth eruption. He also attributes other illnesses to irritation from teething but does not consistently explain every case that way. Their inclusion shows how broadly the term was used.",
+    "title": "Teething: what Thomson timed and what he wrongly inferred",
+    "summary": "Thomson places the beginning of teething commonly between the fifth and tenth months and records changes and soreness around the gums. He also blames teething for serious symptoms including continuing fever and breathing difficulty, using case anecdotes to support the attribution.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20315,7 +20315,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson lists drooling, gum changes and red cheeks among signs observed around tooth eruption. He also attributes other illnesses to irritation from teething but does not consistently explain every case that way. Their inclusion shows how broadly the term was used.",
+      "meaning": "The local observation and the proposed cause are different: dangerous illness should not be explained away as teething.",
       "aliases": [
         "dentition",
         "teething",
@@ -20339,8 +20339,8 @@
   {
     "id": "hydrocephalus-thomson",
     "category": "conditions",
-    "title": "Water in the head: Thomson’s two historical forms",
-    "summary": "Thomson’s ‘water in the head’ covered fluid near the surface of the brain and fluid deeper inside. He describes headache, changes in vision or alertness and an uneven course. Injury and tumors appear among his proposed explanations rather than as one cause for all cases.",
+    "title": "‘Water in the head’ and Thomson’s two locations",
+    "summary": "Thomson places one form of ‘water in the head’ on the surface of the brain and the other deeper. He describes fever, weakness and then headache, dullness, double vision or sensitivity to light. Falls and tumors appear among his proposed causes, alongside his period’s theories about the state of the blood.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20355,7 +20355,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson’s ‘water in the head’ covered fluid near the surface of the brain and fluid deeper inside. He describes headache, changes in vision or alertness and an uneven course. Injury and tumors appear among his proposed explanations rather than as one cause for all cases.",
+      "meaning": "These are Thomson’s historical forms; they do not map directly to a modern classification of hydrocephalus.",
       "aliases": [
         "hydrocephalus",
         "water in the head"
@@ -20377,8 +20377,8 @@
   {
     "id": "cowpox-dairy-observation-thomson",
     "category": "physicians",
-    "title": "Dairy workers and the early Jenner cowpox account",
-    "summary": "Thomson describes dairy workers’ observations and Jenner’s public account of cowpox and protection from smallpox. He distinguishes it from other udder sores and reports that attempts to substantiate a proposed link with horses were unsuccessful.",
+    "title": "Dairy workers, cowpox and the early Jenner account",
+    "summary": "Thomson recounts dairy workers acquiring lesions after handling affected cows and the possibility of transmission by their hands to other animals in a herd. He then reports Jenner’s suggestion that a horse ailment might be involved, but explicitly says that origin story still required more observations.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20398,7 +20398,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Thomson describes dairy workers’ observations and Jenner’s public account of cowpox and protection from smallpox. He distinguishes it from other udder sores and reports that attempts to substantiate a proposed link with horses were unsuccessful.",
+      "meaning": "The documented dairy contact and the conjecture about horses have different evidentiary status in the source.",
       "aliases": [
         "Edward Jenner",
         "Woodville",
@@ -20411,8 +20411,8 @@
   {
     "id": "smallpox-distinct-confluent-thomson",
     "category": "conditions",
-    "title": "Distinct and confluent smallpox in Thomson",
-    "summary": "Thomson distinguishes scattered smallpox pustules from a confluent eruption, in which spots ran together. His account regards the confluent form as more serious and follows the lesions from their appearance through drying and pitting.",
+    "title": "What made smallpox ‘distinct’ or ‘confluent’",
+    "summary": "Thomson says the first spots could resemble flea bites. In distinct smallpox, separate pustules had red bases and filled as they developed; in confluent smallpox they ran together, a feature he considered unfavorable. The following page describes drying, scaling and sometimes permanent pits.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20427,7 +20427,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson distinguishes scattered smallpox pustules from a confluent eruption, in which spots ran together. His account regards the confluent form as more serious and follows the lesions from their appearance through drying and pitting.",
+      "meaning": "Confluent literally means running together; the classifier was describing the arrangement of lesions.",
       "aliases": [
         "smallpox",
         "confluent",
@@ -20451,8 +20451,8 @@
   {
     "id": "scald-head-thomson",
     "category": "conditions",
-    "title": "Scald-head: Thomson’s description of crusted scalp sores",
-    "summary": "Thomson uses ‘scald-head’ for sores around hair roots that could develop thick, foul-smelling crusts. He distinguishes local scalp disease from a wider complaint and considered some cases contagious. The historical label does not identify one modern diagnosis.",
+    "title": "Scald-head: sores at the roots of the hair",
+    "summary": "Thomson describes little ulcers that discharged a fluid drying into pale scabs or thick scales, often with an offensive smell. He says the condition could spread and distinguishes limited patches from cases he interpreted as involving the patient’s general constitution.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20467,7 +20467,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson uses ‘scald-head’ for sores around hair roots that could develop thick, foul-smelling crusts. He distinguishes local scalp disease from a wider complaint and considered some cases contagious. The historical label does not identify one modern diagnosis.",
+      "meaning": "Scald-head was a historical umbrella name for scalp disease, not evidence that a burn or one particular organism caused it.",
       "aliases": [
         "scald-head",
         "crusted scalp",
@@ -20490,8 +20490,8 @@
   {
     "id": "miliary-fever-thomson",
     "category": "conditions",
-    "title": "Miliary fever and the millet-seed comparison",
-    "summary": "Thomson compares the rash with millet seeds and describes sweating, chills or prickling around the time it appeared. He distinguishes an illness carrying that name from a similar eruption during another fever or during overheated nursing.",
+    "title": "Miliary fever was named after the size of millet seeds",
+    "summary": "Thomson describes small red or white pimples or blisters, often on the breast, neck or back. He records prickling and sweating before the eruption and sometimes a second crop after symptoms returned. Although he occasionally treated it as its own disease, he also reported it during illnesses such as measles and smallpox.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20511,7 +20511,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Thomson compares the rash with millet seeds and describes sweating, chills or prickling around the time it appeared. He distinguishes an illness carrying that name from a similar eruption during another fever or during overheated nursing.",
+      "meaning": "‘Miliary’ is a size comparison, not a statement about which illness caused the eruption.",
       "aliases": [
         "miliary fever",
         "millet seeds",
@@ -20534,8 +20534,8 @@
   {
     "id": "putrid-fever-thomson",
     "category": "conditions",
-    "title": "Putrid fever, crowding, and foul-air theory",
-    "summary": "Under ‘putrid fever,’ Thomson groups weakness, purple spots and sometimes delirium. He links outbreaks with crowded hospitals, camps and jails and suspects foul air and food; the observed settings do not prove his proposed mechanism.",
+    "title": "What crowding had to do with Thomson’s ‘putrid fever’",
+    "summary": "Thomson lists dizziness followed by heat, weakness and sometimes purple spots or delirium. He links the fever with crowded camps, prisons and similar confined places, but explains the association using foul air and putrid vapors.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20550,7 +20550,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Under ‘putrid fever,’ Thomson groups weakness, purple spots and sometimes delirium. He links outbreaks with crowded hospitals, camps and jails and suspects foul air and food; the observed settings do not prove his proposed mechanism.",
+      "meaning": "The settings are historical observations; the proposed foul-air mechanism and aromatic countermeasures should not be treated as proof.",
       "aliases": [
         "putrid fever",
         "malignant fever",
@@ -20573,8 +20573,8 @@
   {
     "id": "remitting-v-intermitting-thomson",
     "category": "conditions",
-    "title": "Remitting fever eases; intermittent ague has a fever-free interval",
-    "summary": "In remitting fever, Thomson says the symptoms ease without fully disappearing. He uses intermittent ague when there is an interval free of fever, followed by another attack. His marsh-vapor explanation was a period theory.",
+    "title": "Remittent and intermittent fevers differ in what happens between attacks",
+    "summary": "Thomson defines a remittent fever as one that eases without ceasing. With intermittent fever or ague, one attack ends before the next begins. He distinguishes recurring patterns by daily, alternate-day or every-fourth-day inclusive counting and describes an attack moving through chills, heat and sweating.",
     "refs": [
       {
         "book": "thomson-1802",
@@ -20590,11 +20590,16 @@
         "book": "thomson-1802",
         "page": 152,
         "label": "Thomson’s original account, printed page 148"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 147,
+        "label": "Definition of remittent fever"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "In remitting fever, Thomson says the symptoms ease without fully disappearing. He uses intermittent ague when there is an interval free of fever, followed by another attack. His marsh-vapor explanation was a period theory.",
+      "meaning": "Remission means a decline in intensity; intermission means a break between episodes.",
       "aliases": [
         "remittent fever",
         "intermittent fever",
