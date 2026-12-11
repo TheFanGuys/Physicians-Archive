@@ -9,27 +9,27 @@
     "pages": [
       {
         "page": 1,
-        "text": "No OCR text was extracted."
+        "text": "Red exterior front cover."
       },
       {
         "page": 2,
-        "text": "Contains a Surgeon General’s Office ownership mark rather than book text."
+        "text": "Front pastedown with ownership and library bookplates."
       },
       {
         "page": 3,
-        "text": "No OCR text was extracted."
+        "text": "Blank front end leaf."
       },
       {
         "page": 4,
-        "text": "No OCR text was extracted."
+        "text": "Blank front end leaf."
       },
       {
         "page": 5,
-        "text": "Only stray marks were extracted."
+        "text": "Repaired leaf with handwritten ownership inscription."
       },
       {
         "page": 6,
-        "text": "Only partial stray marks are legible."
+        "text": "Reverse of repaired front leaf with faint manuscript traces."
       },
       {
         "page": 7,
@@ -2880,7 +2880,7 @@
       },
       {
         "page": 548,
-        "text": "No OCR text was extracted at this position between the diet conclusion and appendix; leaf type is unverified."
+        "text": "Unprinted reverse with mirrored show-through, before the Appendix opening."
       }
     ],
     "threads": [
@@ -3522,19 +3522,19 @@
       },
       {
         "page": 671,
-        "text": "No OCR text is extracted at this final digital position; leaf type is unverified."
+        "text": "Blank rear end leaf."
       },
       {
         "page": 672,
-        "text": "No OCR text is extracted at this final digital position; leaf type is unverified."
+        "text": "Blank rear end leaf."
       },
       {
         "page": 673,
-        "text": "No OCR text is extracted at this final digital position; leaf type is unverified."
+        "text": "Blank rear end leaf."
       },
       {
         "page": 674,
-        "text": "No OCR text is extracted at this final digital position; leaf type is unverified."
+        "text": "Red exterior back cover with National Library of Medicine barcode."
       }
     ],
     "threads": [
@@ -3543,6 +3543,944 @@
         "topic": "buchan1825-boston-back-matter",
         "label": "Boston Book and Apothecary Advertisements",
         "text": "Four back-matter pages advertise local pharmacy goods, ink, and printed or stationery items. They belong to the Boston edition’s commercial context, not to the clinical chapters."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-001-022",
+    "book": "ewell-1847",
+    "title": "Tenth-edition front matter and the case for public medical knowledge",
+    "first": 1,
+    "last": 22,
+    "method": "Body review of legible OCR; blank or severely fragmentary OCR has not been confirmed against scans.",
+    "pages": [
+      {
+        "page": 9,
+        "text": "Title page: the tenth revised and enlarged edition advertises US diseases, family medicine, a glossary, anatomy, hygiene, an American materia medica and a nursing guide, plus three added treatment systems."
+      },
+      {
+        "page": 10,
+        "text": "Copyright notice gives 1847 and names E. Kingman and the District of Columbia clerk. The printer and stereotyper names are partly degraded in OCR."
+      },
+      {
+        "page": 11,
+        "text": "Colin Mackenzie’s 1822 letter praises the sixth edition’s wider disease coverage, Nurse’s Guide and added material on women’s complaints."
+      },
+      {
+        "page": 12,
+        "text": "Ashton Alexander invokes Benjamin Rush’s unrealized plan for a household manual fitted to the United States; Nathaniel Chapman’s 1816 endorsement emphasizes a locally focused third edition."
+      },
+      {
+        "page": 13,
+        "text": "Charles Caldwell recommends the American materia medica for readers remote from physicians and pharmacies; anatomy professor William Shippen gives an earlier endorsement."
+      },
+      {
+        "page": 14,
+        "text": "Barton, Woodhouse and Davidge comment on compact scope, accessible language and a household guide suited to families without ready access to physicians."
+      },
+      {
+        "page": 15,
+        "text": "Brown & Mackenzie, John Shaw and David Ramsay describe the domestic medical work as practical for readers remote from care; repeatedly compare it with European manuals."
+      },
+      {
+        "page": 16,
+        "text": "Prioleau emphasizes the dispensatory’s intent to reduce errors; Jefferson’s March 1808 acknowledgement mentions his friendship with Ewell’s father and praises the readable design."
+      },
+      {
+        "page": 17,
+        "text": "Hyde de Neuville’s 1819 letter emphasizes readers distant from care; the reproduced New York Medical Repository review opens with disagreement about circulating medical knowledge outside the profession."
+      },
+      {
+        "page": 18,
+        "text": "The review contrasts open medical manuals with secret nostrums and recounts objections that incomplete medical knowledge could lead readers to prescribe unwisely; editors favour access."
+      },
+      {
+        "page": 19,
+        "text": "The review explains the book’s condition-by-condition arrangement, indexes, and symptom/cause/treatment/regimen structure, including separate medicines and compound preparations sections."
+      },
+      {
+        "page": 21,
+        "text": "Ewell dedicates the original work to Thomas Jefferson, addressing the 1807 president and invoking the patriot of 1776."
+      },
+      {
+        "page": 22,
+        "text": "The dedication closes with Ewell’s account of Jefferson’s friendship with his late father and introductions among Georgians, and wishes for health, peace and competence."
+      }
+    ],
+    "unresolved": [
+      {
+        "page": 1,
+        "reason": "Severely fragmentary OCR; scan content not determined."
+      },
+      {
+        "page": 2,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 3,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 4,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 5,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 6,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 7,
+        "reason": "Empty OCR; scan content not determined."
+      },
+      {
+        "page": 8,
+        "reason": "Severely fragmentary OCR; scan content not determined."
+      },
+      {
+        "page": 20,
+        "reason": "Empty OCR; scan content not determined."
+      }
+    ],
+    "threads": [
+      {
+        "page": 9,
+        "topic": "ewell1847-medical-companion-tenth",
+        "label": "The revised tenth edition",
+        "text": "Distinguishes edition scope from earlier letter dates."
+      },
+      {
+        "page": 17,
+        "topic": "ewell1847-open-knowledge-early-medicine",
+        "label": "Who gets to read about medicine?",
+        "text": "The review weighs access, professional secrecy, and superficial understanding."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-023-038",
+    "book": "ewell-1847",
+    "title": "Author memoir, editorial history and the evidentiary case against nostrums",
+    "first": 23,
+    "last": 38,
+    "method": "Full-body OCR review, preserving attribution to memoir, preface and editor rather than conflating voices.",
+    "pages": [
+      {
+        "page": 23,
+        "text": "Opens the tenth-edition memoir with Ewell’s 1773 birth at Belle Air in Prince William County, his family and the friendship between Jesse Ewell and Thomas Jefferson."
+      },
+      {
+        "page": 24,
+        "text": "Traces Ewell’s studies with James Craik and Stevenson and in Philadelphia under a school associated with Rush and Barton. Records marriage to Margaret McIntosh Robertson and introduces her father."
+      },
+      {
+        "page": 25,
+        "text": "Continues Andrew Robertson’s practice and describes Ewell’s move from Lancaster County and Dumfries toward Savannah. The memoir attributes early Savannah vaccination to vaccine material received through Jefferson."
+      },
+      {
+        "page": 26,
+        "text": "Connects the manual to the difficulties of reaching patients outside Savannah and advice from Mason L. Weems. Describes first publication in Philadelphia and the move to Washington in 1809."
+      },
+      {
+        "page": 27,
+        "text": "Reports household medicine chests accompanying editions, the unsuccessful bid for an army medical appointment, and the inclusion and later removal of an account under Camp Fever."
+      },
+      {
+        "page": 28,
+        "text": "Continues the memoir’s account of Ewell tending wounded people in Washington and lists the 1822 sixth and 1826 seventh editions."
+      },
+      {
+        "page": 29,
+        "text": "Chronicles Ewell’s New Orleans practice, fatal cholera in Covington in 1832, and surviving family. The biography’s assessment of his clinical skill and temperament is a memorial account."
+      },
+      {
+        "page": 30,
+        "text": "Identifies the likeness used for an engraved portrait, names Mason L. Weems, M.D., as editor of the eighth and ninth editions, and reports two physicians overseeing the next enlargement."
+      },
+      {
+        "page": 31,
+        "text": "Introduces intended readers in places without easy access to care, including ships and rural homes. Lays out the method: common names, signs, causes, management, regimen and prevention."
+      },
+      {
+        "page": 32,
+        "text": "Describes the glossary, family medicine table and hygiene topics; defines the period ‘non-naturals’ broadly as means of preserving health. It references the eighth edition within the tenth-edition copy."
+      },
+      {
+        "page": 33,
+        "text": "Describes prognosis, prevention, recognizing when an illness required professional help, family and children’s sections, Nurse’s Guide, dispensatory and detailed index."
+      },
+      {
+        "page": 34,
+        "text": "Mentions the removal of some earlier hygiene illustrations, recounts Barton’s recommendations and explicitly lists sources the editor used for later notes and additions."
+      },
+      {
+        "page": 35,
+        "text": "Opens preliminary observations with professional exemplars including Hippocrates, Sydenham and Rush, followed by an argument that the absence of public knowledge protects impostors."
+      },
+      {
+        "page": 36,
+        "text": "Urges readers to study the body and local plants and distinguishes informed practice from commercial nostrums."
+      },
+      {
+        "page": 37,
+        "text": "Warns that occasional recoveries are paraded while failures and deaths go unrecorded, and distinguishes powerful ingredients from indiscriminate universal claims."
+      },
+      {
+        "page": 38,
+        "text": "Argues that effects depend on the patient, condition and circumstances; illustrates the benefits and dangers the author attributed to strong remedies and contrasts experience with lottery-like success."
+      }
+    ],
+    "threads": [
+      {
+        "page": 25,
+        "topic": "ewell1847-ewell-vaccination",
+        "label": "Vaccination story in the author’s memoir",
+        "text": "Distinguishes the memoir’s account from the author’s own preface."
+      },
+      {
+        "page": 32,
+        "topic": "ewell1847-family-medicine-chests",
+        "label": "Earlier preface in a later edition",
+        "text": "Avoid reading the reference to the eighth as the date or edition of this copy."
+      },
+      {
+        "page": 37,
+        "topic": "ewell1847-selective-cure-reports",
+        "label": "Publicized successes and missing failures",
+        "text": "The author asks readers to consider all outcomes, not just the ones promoters announce."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-039-052",
+    "book": "ewell-1847",
+    "title": "Hospital hygiene, the human machine and circulation",
+    "first": 39,
+    "last": 52,
+    "method": "Full body OCR review; case accounts and period claims attributed; advice about strong remedies and harmful treatments omitted.",
+    "pages": [
+      {
+        "page": 39,
+        "text": "Continues criticism of selectively advertised results and discusses period ideas of variable response to drugs and repeated use. Criticizes habituation to alcoholic cordials."
+      },
+      {
+        "page": 40,
+        "text": "Contrasts cold and warm baths according to the period model of stimulation, perspiration and spasm, acknowledging that the author thought cold bathing unsuitable in some cases."
+      },
+      {
+        "page": 41,
+        "text": "Links household linen, washing and sickroom cleanliness to health; extends these arguments to enslaved people, through paternalist and racial assumptions of the author’s slaveholding setting."
+      },
+      {
+        "page": 42,
+        "text": "Proposes an infirmary model for enslaved people, motivated by a mix of humanitarian and property interests. Reports an uncontrolled personal account of a Savannah seamen’s hospital in 1805 and mentions a later public hospital."
+      },
+      {
+        "page": 43,
+        "text": "Closes preliminary observations with an appeal for public hospitals in American ports, especially for seamen."
+      },
+      {
+        "page": 44,
+        "text": "Frames anatomy as contemplation of divine workmanship, quoting Young and praising Galen’s anatomical study as devotion."
+      },
+      {
+        "page": 45,
+        "text": "Uses clockwork and architecture as teaching models and credits Cheselden and Hervey. Introduces bones, periosteum, the skull, rib cage and vertebral column."
+      },
+      {
+        "page": 46,
+        "text": "Describes limbs and feet as supports adapted for motion. Separates cartilage’s role at moving surfaces from ligaments that hold parts together."
+      },
+      {
+        "page": 47,
+        "text": "Compares tendons to cords moved by contracting muscle and distinguishes voluntary, involuntary and partly voluntary motion. Introduces nerve signaling and arteries."
+      },
+      {
+        "page": 48,
+        "text": "Compares arterial and venous structure, pulse and valves. Outlines secretion, gland examples, membranes and fibres, then starts the skin."
+      },
+      {
+        "page": 49,
+        "text": "Distinguishes scarf skin from true skin and connects sensory nerves and perspiration to the skin, within a historical model of humours."
+      },
+      {
+        "page": 50,
+        "text": "Expands the book’s now-obsolete model of impaired perspiration as a contributor to internal illness and uses complexion and body sensation as supposed signs."
+      },
+      {
+        "page": 51,
+        "text": "Returns to bathing and outward signs of internal illness, then introduces the loose ‘cellular membrane’ as a tissue in which air can spread."
+      },
+      {
+        "page": 52,
+        "text": "Uses historical examples about tissue spaces and swelling, then moves to the head and the eye’s protection by bone, brow and lids."
+      }
+    ],
+    "threads": [
+      {
+        "page": 42,
+        "topic": "ewell1847-savannah-seamen",
+        "label": "Cleanliness and care in a port-city hospital",
+        "text": "Separates observed institutional practices, Ewell’s outcome attribution and the surrounding slaveholding context."
+      },
+      {
+        "page": 45,
+        "topic": "ewell1847-human-machine",
+        "label": "Lay anatomy by analogy",
+        "text": "Follows metaphors for support, movement and protection."
+      },
+      {
+        "page": 48,
+        "topic": "ewell1847-pulse-veins",
+        "label": "Pulse and one-way flow",
+        "text": "Compares arterial pulsation and venous valves."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-053-058",
+    "book": "ewell-1847",
+    "title": "The senses, thorax and Harvey’s circulation",
+    "first": 53,
+    "last": 58,
+    "method": "Full-body OCR review and internal check of pulmonary circulation context.",
+    "pages": [
+      {
+        "page": 53,
+        "text": "Finishes the protective function of the eyelids and contrasts eye and ear. Describes the outer-ear funnel, tympanum, three named ossicles and the auditory nerve in mechanical language."
+      },
+      {
+        "page": 54,
+        "text": "Describes smell, taste and touch; combines poetic illustrations of fragrance with an account of the role of saliva. Presents the senses as filters for food in the period text."
+      },
+      {
+        "page": 55,
+        "text": "Relates tactile sensitivity to nerves in fingertips and explains the tongue as a flexible instrument of speech. Transitions to theological reflections on body and soul."
+      },
+      {
+        "page": 56,
+        "text": "Concludes the theological digression, begins the thorax, and introduces mammary gland, pleura and the vessels connected with the lungs."
+      },
+      {
+        "page": 57,
+        "text": "Distinguishes the heart’s cavities, pericardium, systole and diastole, then estimates rates of flow from period assumptions; the preceding short pulmonary description conflicts with the more complete flow path on leaf 58."
+      },
+      {
+        "page": 58,
+        "text": "Uses rivers for an analogy and credits William Harvey for the circulation, correctly tracing the flow from pulmonary veins into the left auricle before the left ventricle."
+      }
+    ],
+    "threads": [
+      {
+        "page": 58,
+        "topic": "ewell1847-harvey-circulation",
+        "label": "Harvey’s circulation",
+        "text": "Use the more detailed flow pathway on leaf 58 for the pulmonary-vein destination."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-059-082",
+    "book": "ewell-1847",
+    "title": "Body systems, hygiene and the air we breathe",
+    "first": 59,
+    "last": 82,
+    "method": "Body OCR review, separating period physiological models and quoted case narratives from structural information. Unsafe practices omitted.",
+    "pages": [
+      {
+        "page": 59,
+        "text": "Discusses oxygenation during pulmonary circulation and theories connecting circulation and body heat. Applies a clockwork metaphor to first respiration, with period assumptions about fetal circulation."
+      },
+      {
+        "page": 60,
+        "text": "Describes components of settled blood, secretion and the action of the diaphragm, and introduces peritoneum and stomach."
+      },
+      {
+        "page": 61,
+        "text": "Explains airway protection during swallowing through a drawbridge metaphor. Follows food into the first three small-bowel divisions and locates bile and pancreatic drainage."
+      },
+      {
+        "page": 62,
+        "text": "Describes the caecum, colon, rectum, sphincter, mesentery and mesocolon, connecting bowel length and layout to the period model of digestion."
+      },
+      {
+        "page": 63,
+        "text": "Follows period concepts of gastric digestion and chyle through lacteals toward a large vein. The author applies the word chyle to stomach contents as well, unlike current usage."
+      },
+      {
+        "page": 64,
+        "text": "Discusses historical stomach ‘sympathy’ with other organs and introduces omentum and liver. Distinguishes hepatic position from assumption that right upper back discomfort is always renal."
+      },
+      {
+        "page": 65,
+        "text": "Places gall-bladder, pancreas, spleen, kidneys, ureters and bladder, and starts uterine anatomy. The account combines structural descriptions with obsolete theories of bile."
+      },
+      {
+        "page": 66,
+        "text": "Describes historical reproductive and urinary anatomy, with period conjecture concerning the prostate and origins of fetal development."
+      },
+      {
+        "page": 67,
+        "text": "Concludes the anatomical section with an analogy to the many members of one body and distinguishes voluntarily controlled motions from vital processes."
+      },
+      {
+        "page": 68,
+        "text": "Uses lever, piano and flute comparisons to discuss the automatic execution of complex voluntary actions and the expressive voice."
+      },
+      {
+        "page": 69,
+        "text": "Continues the theological reading of anatomy and asks why essential bodily processes remain independent of continual choices."
+      },
+      {
+        "page": 70,
+        "text": "Frames involuntary movement as providential and relates dignity of the body to Christian incarnation and spiritual life."
+      },
+      {
+        "page": 71,
+        "text": "Concludes the theological anatomy essay with resurrection, scriptural imagery and a passage from Akenside."
+      },
+      {
+        "page": 72,
+        "text": "Introduces ‘hygieine’ through air, food, exercise, sleep, evacuations and passions, grouped as the period non-naturals."
+      },
+      {
+        "page": 73,
+        "text": "Starts the air chapter with first breathing, historical ideas of placental support and a balance demonstration of air’s weight."
+      },
+      {
+        "page": 74,
+        "text": "Discusses pressure in rooms and fluids and the effect of equal pressure acting in different directions. The numerical atmospheric assumptions are period estimates."
+      },
+      {
+        "page": 75,
+        "text": "Names oxygen, azote and fixed air and contrasts their effects on respiration and combustion; period percentages are unreliable."
+      },
+      {
+        "page": 76,
+        "text": "Associates fixed air with mineral waters and fermentation, describes convection and distinguishes actual replacement by fresh air from apparent purification in a heated room."
+      },
+      {
+        "page": 77,
+        "text": "Uses a crowded gathering and a colonial prison narrative as ventilation illustrations; the prison account is the author’s use of a reported historical narrative."
+      },
+      {
+        "page": 78,
+        "text": "Continues the prison account as an illustration of overcrowding, heat, thirst and difficulty breathing, without adopting the account as independently verified."
+      },
+      {
+        "page": 79,
+        "text": "Closes the confinement narrative and condemns the slave trade, citing Cowper; distinguish this from the author’s paternalist treatment of people enslaved on plantations earlier."
+      },
+      {
+        "page": 80,
+        "text": "Connects air renewal to Dublin maternity hospital observations and other reported incidents in enclosed spaces. Lists fixed and combustible gases as different problems."
+      },
+      {
+        "page": 81,
+        "text": "Mentions stove and charcoal fumes and the period misconceptions around them. Credits Priestley and Ingenhousz for work on plants, air composition, green tissues and sunlight."
+      },
+      {
+        "page": 82,
+        "text": "Distinguishes seasonal and atmospheric conditions in nineteenth-century hygiene. Connects warmth, cold and damp to historical explanations for symptoms, rather than endorsing the humoral model."
+      }
+    ],
+    "threads": [
+      {
+        "page": 63,
+        "topic": "ewell1847-food-passage",
+        "label": "The route from digestive contents to blood",
+        "text": "Follows the historical model of absorption and notes changing terminology."
+      },
+      {
+        "page": 76,
+        "topic": "ewell1847-ventilation-exchange",
+        "label": "Stale air is removed rather than purified in place",
+        "text": "Explains the author’s ventilation principle."
+      },
+      {
+        "page": 81,
+        "topic": "ewell1847-confined-air",
+        "label": "Plants, sunlight and air composition",
+        "text": "Names Priestley and Ingenhousz and records the observations they are credited with."
+      }
+    ]
+  },
+  {
+    "id": "ewell1847-181-219",
+    "title": "Remittent, nervous, and inflammatory fevers",
+    "first": 181,
+    "last": 219,
+    "pages": [
+      {
+        "page": 181,
+        "text": "Remittent fever treatment groups purgatives and sweating medicines by intended action; period antimony and mercury preparations are not abstracted as instructions."
+      },
+      {
+        "page": 182,
+        "text": "The author considers headache, vomiting and sleep separately, with clinical choices varying according to the patient's presentation."
+      },
+      {
+        "page": 183,
+        "text": "Discusses bowel pain and possible progression to a weak irregular pulse with drowsiness, then introduces the author's personal experience treating fever."
+      },
+      {
+        "page": 184,
+        "text": "Records the author's use of laxatives and tonics, including Colombo or chamomile, and his reasoning about timing relative to fever and feeding."
+      },
+      {
+        "page": 185,
+        "text": "Intermission or changing weakness prompted different historical choices. A footnote remarks that sulphate of quinine had not yet acquired its later reputation."
+      },
+      {
+        "page": 186,
+        "text": "The author distinguishes flatulence and abdominal discomfort from declining weakness and recounts period warming and nourishment measures."
+      },
+      {
+        "page": 187,
+        "text": "Clean linen and other nursing provisions are described alongside treatment of a debilitated patient with extensive back sores."
+      },
+      {
+        "page": 188,
+        "text": "The patient could not retain some medicines. The author credits Dr. Bailey Washington with surgical help for the sores and reports later recovery."
+      },
+      {
+        "page": 189,
+        "text": "Transitions from the author's case to general prevention and to separate care for signs such as diarrhea attributable to or complicating a fever."
+      },
+      {
+        "page": 190,
+        "text": "Records historical diarrhea substances and differences in digestibility of foods, then argues for maintaining skin cleanliness and mild perspiration."
+      },
+      {
+        "page": 191,
+        "text": "Washing and preventive habits close the southern fever discussion; the author named some historical bitters for weak digestion."
+      },
+      {
+        "page": 192,
+        "text": "Defines the period category 'nervous fever' through older names including typhus; initial headache, uneven cold sensation and slowly developing symptoms are noted."
+      },
+      {
+        "page": 193,
+        "text": "Follows increasingly quick and weak pulse and variable tongue findings, distinguishing the author’s favorable signs from changes he judged ominous."
+      },
+      {
+        "page": 194,
+        "text": "Lists purple spots, laborious breathing, cold partial sweats, delirium and a weak tremulous pulse among grave signs. The early bleeding discussion begins."
+      },
+      {
+        "page": 195,
+        "text": "The author contrasts the period theory of putrid blood with signs pointing against further depletion and turns to attempts to moderate fever."
+      },
+      {
+        "page": 196,
+        "text": "Discusses mild sweating and quotes Edward Cartwright's yeast case, identifying it as reported observation rather than a comparative result."
+      },
+      {
+        "page": 197,
+        "text": "The cold affusion discussion distinguishes patients by heat and chilliness and introduces tepid affusion as a less forceful historical alternative."
+      },
+      {
+        "page": 198,
+        "text": "Describes a reported fall in measured temperature and pulse after affusion; the author interprets the sequence as evidence but also notes changes over several days."
+      },
+      {
+        "page": 199,
+        "text": "The author emphasizes nourishment and preserving strength, introduces quinine and bark as period tonics, and reports recovery cases."
+      },
+      {
+        "page": 200,
+        "text": "Quotes Armstrong on acid preparations and describes obsolete arsenic and alcohol use in severe illness; no doses or procedures reproduced."
+      },
+      {
+        "page": 201,
+        "text": "Considers whether alcohol was given inappropriately despite stimulation and discusses delirium and restlessness apart from pulse strength."
+      },
+      {
+        "page": 202,
+        "text": "Historically contrasted unusual coldness in legs with other heat states; expressly treats bloody stools as a sign calling for additional consideration."
+      },
+      {
+        "page": 203,
+        "text": "Discusses recurring spots and bleeding from several sites as grave findings and distinguishes ordinary urine changes from painful retention."
+      },
+      {
+        "page": 204,
+        "text": "Considers urine volume and sediment, hygienic care of the mouth, and historical ways the author tried to support weak patients."
+      },
+      {
+        "page": 205,
+        "text": "Emphasizes that severely ill patients were not always beyond recovery and warns against continuing convalescent stimulants on the same terms as in severe illness."
+      },
+      {
+        "page": 206,
+        "text": "Prioritizes ventilation, clean linens and the sickroom environment. Obsolete vapour practices appear later on the leaf without procedural abstraction."
+      },
+      {
+        "page": 207,
+        "text": "Continues obsolete room disinfection ideas and closes with a note on Benjamin Rush's death attributed to this fever."
+      },
+      {
+        "page": 208,
+        "text": "Introduces inflammatory fever by high sustained heat and circulation signs, distinguishing it from prominent remissions in other historical fever categories."
+      },
+      {
+        "page": 209,
+        "text": "Continues the old depletion approach, describes nausea and headache separately, and weighs generalized versus partial sweating."
+      },
+      {
+        "page": 210,
+        "text": "Discusses attempts to redistribute heat and induce perspiration, then observations of congestion and disturbed sleep; historical interventions are not instructions."
+      },
+      {
+        "page": 211,
+        "text": "The author interprets congestion and appearance of the tongue alongside fever, thirst and sleep rather than using one sign in isolation."
+      },
+      {
+        "page": 212,
+        "text": "A falling fever and steadier pulse with skin changes are treated as a historical 'crisis'; the book then opens broader prognostic observations."
+      },
+      {
+        "page": 213,
+        "text": "The author links chills, cough, complexion, appetite and habits with different proposed illness trajectories, reflecting period disease categories."
+      },
+      {
+        "page": 214,
+        "text": "Considers age and observations of breathing and circulation in prognosis; historical pulse terms begin to be differentiated."
+      },
+      {
+        "page": 215,
+        "text": "Explains why a sharply striking pulse need not be the same as a firm resistant one and distinguishes patterns of breathing by sound and effort."
+      },
+      {
+        "page": 216,
+        "text": "Continues breathing sounds such as stridor and rattling, then discusses how timing and severity change the interpretation of other symptoms."
+      },
+      {
+        "page": 217,
+        "text": "Treats confusion, fainting and abnormal sleep as historical prognostic signs and discusses persistent digestive symptoms separately."
+      },
+      {
+        "page": 218,
+        "text": "Examines sweating, weakness and historical interpretations of urine color and sediment, noting that they were read alongside the rest of the case."
+      },
+      {
+        "page": 219,
+        "text": "Continues urine and stool observations and lists several combined findings that the author judged favorable in acute illness."
+      }
+    ],
+    "threads": [
+      {
+        "page": 183,
+        "topic": "ewell1847-remittent-care",
+        "label": "Remittent fever, stages and nursing in Ewell",
+        "text": "Ewell distinguishes active illness from intermission and decline. His period pharmacology appears next to observations on strength, sleep, cleanliness, nutrition and care of pressure sores."
+      },
+      {
+        "page": 192,
+        "topic": "ewell1847-nervous-fever-signs",
+        "label": "Ewell's nervous-fever signs",
+        "text": "Ewell's historical category includes early headache and gradually changing pulse as well as severe laborious breathing, purple marks, cold sweats and delirium. A historical label does not identify a single modern infection."
+      },
+      {
+        "page": 196,
+        "topic": "ewell1847-cartwright-reported-case",
+        "label": "Edward Cartwright's reported fever case",
+        "text": "Ewell records Cartwright's report of trying yeast during a boy's illness. The analogy that prompted the attempt and the observation of recovery are documented separately from evidence of effect."
+      },
+      {
+        "page": 211,
+        "topic": "ewell1847-historical-fever-crisis",
+        "label": "A fever 'crisis' in Ewell's prognostic notes",
+        "text": "The author did not count sweating alone as a turn for recovery. He looked for concurrent easing of pulse, heat, thirst and tongue changes and weighed other signs such as breathing and sleep."
+      }
+    ],
+    "book": "ewell-1847"
+  },
+  {
+    "id": "ewell-1847-historical-surgery",
+    "book": "ewell-1847",
+    "title": "Joint injuries, fractures and obsolete surgical practices",
+    "first": 371,
+    "last": 380,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 371,
+        "text": "Contrasts how jaw and shoulder dislocations presented, including altered speech, pain, and an apparent depression near the shoulder."
+      },
+      {
+        "page": 372,
+        "text": "Turns from elbow to thigh injuries and compares reduced motion and an apparent change of limb length in different dislocations."
+      },
+      {
+        "page": 373,
+        "text": "Separates badly injured head cases from simpler falls by emphasizing possible injury during movement and the difficulty of assessing consciousness."
+      },
+      {
+        "page": 374,
+        "text": "Uses the arrangement of the bed to illustrate why support mattered in the old fracture chapter; distinguishes uncomplicated injuries as a separate class."
+      },
+      {
+        "page": 375,
+        "text": "Discusses age and stability as factors the author thought affected healing, warning against assuming that early motion proved complete recovery."
+      },
+      {
+        "page": 376,
+        "text": "Contrasts fractures with a skin wound and those without one, then turns to the rib cage and the place where ribs commonly broke."
+      },
+      {
+        "page": 377,
+        "text": "Introduces venous bloodletting as a period household practice and remarks on the difficulty of controlling bleeding."
+      },
+      {
+        "page": 378,
+        "text": "Distinguishes period local bloodletting with leeches or cups from opening a vein; notes that unwanted consequences can follow."
+      },
+      {
+        "page": 379,
+        "text": "Moves from injury to blood vessels into the now-obsolete practice of maintaining an artificial discharge through an issue or seton."
+      },
+      {
+        "page": 380,
+        "text": "Closes the period description of an issue or seton and mentions irritation as a hazard."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "ewell-1847-malignant-fever",
+    "book": "ewell-1847",
+    "title": "Malignant fever in Natchez and Washington",
+    "first": 381,
+    "last": 402,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 381,
+        "text": "Reprints a correspondent's account of severe regional fever and explains why the author initially declined to advise on an illness he had not observed."
+      },
+      {
+        "page": 382,
+        "text": "Credits source essays in the Medical Recorder and describes an advanced fever stage in which some conspicuous signs were paradoxically absent."
+      },
+      {
+        "page": 383,
+        "text": "Separates first-stage symptoms from later “reaction” and explicitly notes that a patient might feel heat while the skin felt cold."
+      },
+      {
+        "page": 384,
+        "text": "Compares the disparate approaches taken by physicians and introduces the writer’s category of “broken” or uneven reaction."
+      },
+      {
+        "page": 385,
+        "text": "Continues the historical discussion of the author’s interpretation of skin response, pulse and secretion as indications of changing stage."
+      },
+      {
+        "page": 386,
+        "text": "Contrasts mild disease with more intense presentations and relates “general excitement” to the author’s historical selection of care."
+      },
+      {
+        "page": 387,
+        "text": "Uses a physician’s own illness to illustrate the claim that visible symptoms could conceal severity."
+      },
+      {
+        "page": 388,
+        "text": "Begins a close case narrative organized by decreased activity, absent secretions, pain and later changes in the skin."
+      },
+      {
+        "page": 389,
+        "text": "Continues the case with exact days, urinary changes and the author’s interpretation of how incomplete the general reaction remained."
+      },
+      {
+        "page": 390,
+        "text": "Records first-person observations and notes adverse effects a physician attributed to blood loss in certain stages."
+      },
+      {
+        "page": 391,
+        "text": "Discusses appetite, sleep and sweating as signs tracked alongside the historical medicine debate, noting inconvenience attributed to some formulations."
+      },
+      {
+        "page": 392,
+        "text": "Introduces competing historical views of stimulants, including bark and wine, and records a case used to illustrate rapid deterioration."
+      },
+      {
+        "page": 393,
+        "text": "Moves from unusual sensations during an attempted warming regimen to geographic comparison between Natchez Under the Hill and nearby Washington."
+      },
+      {
+        "page": 394,
+        "text": "Describes Washington’s elevation and drainage and gives the layout of a wooden house in an effort to explain where illness clustered."
+      },
+      {
+        "page": 395,
+        "text": "Uses reported coldness, hot skin and reaction to covering as examples of how the Natchez and Washington cases could confound observers."
+      },
+      {
+        "page": 396,
+        "text": "Contrasts how the epidemic appeared in the two towns and begins a new named case to illustrate atypical early symptoms."
+      },
+      {
+        "page": 397,
+        "text": "Discusses the case record kept by McPheeters and why the historical writers distinguished stages rather than assuming all people responded alike."
+      },
+      {
+        "page": 398,
+        "text": "Continues differentiation of reported bodily reactions and compares the descriptive character of evacuations and other case observations."
+      },
+      {
+        "page": 399,
+        "text": "Emphasizes that a physician’s written prescription did not always match what could actually be administered or tolerated."
+      },
+      {
+        "page": 400,
+        "text": "Switches from the authors’ therapeutic debate to an outbreak near Haughton’s and Shears’s taverns; describes the region’s winding bayous."
+      },
+      {
+        "page": 401,
+        "text": "Returns to the earlier outbreak on the hill at Natchez and records significant disagreements among physicians practicing under different assumptions."
+      },
+      {
+        "page": 402,
+        "text": "Closes the fever chapter by opposing visibly severe cases to less obvious early changes and restates the investigators’ historical atmospheric theory."
+      }
+    ],
+    "threads": [
+      {
+        "page": 381,
+        "topic": "ewell47-fever-no-advice",
+        "label": "Why the author first declined to advise about a fever outbreak",
+        "text": "The volume prints a request for help about a serious fever. The editor says he had no personal experience of that disorder and subsequently turned to published reports instead."
+      },
+      {
+        "page": 382,
+        "topic": "ewell47-fever-heat-cold",
+        "label": "Feeling hot when the skin felt cold",
+        "text": "The fever account distinguishes a patient's report of heat or cold from what an observer could feel. It also notes that not all patients showed the same symptoms in the same order."
+      },
+      {
+        "page": 393,
+        "topic": "ewell47-natchez-hill",
+        "label": "Natchez on the hill and under it",
+        "text": "The author separates outbreaks on the Mississippi riverbank, higher in Natchez, and at nearby Washington. House layouts, drainage and bayous appear as evidence in the investigators’ historical argument."
+      }
+    ]
+  },
+  {
+    "book": "ewell-1847",
+    "id": "ewell-1847-561-580",
+    "title": "Materia medica: horehound through pinkroot",
+    "first": 561,
+    "last": 580,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 561,
+        "text": "Closes household brewing with hops and spruce tops and introduces horehound in the historical treatment of cough."
+      },
+      {
+        "page": 562,
+        "text": "Compares cultivated and wild horehound, then discusses other cough syrups and begins the plant the edition calls ice-plant."
+      },
+      {
+        "page": 563,
+        "text": "Describes ice-plant appearance and opens an emetic root credited to Barton and Colonel Byrd, with different reported respiratory applications."
+      },
+      {
+        "page": 564,
+        "text": "Concludes the previous root, introduces wild indigo, continues historical use of several roots, and distinguishes preparations for weakened digestion."
+      },
+      {
+        "page": 565,
+        "text": "Cross-references lambkill and laurel, describes coastal lavender thrift, then discusses lemon drinks and begins the garden lettuce entry."
+      },
+      {
+        "page": 566,
+        "text": "Credits Duncan’s bitter lettuce concentrate and describes its milky juice; opens the oak-bark lichen known as lungwort."
+      },
+      {
+        "page": 567,
+        "text": "Compares lungwort to Iceland moss, recounts a warning about mistaken plant identity around lobelia and discusses madder pigments."
+      },
+      {
+        "page": 568,
+        "text": "Examines regional names for magnolia, attributes one traditional use geographically and describes mucilaginous leaves and mandrake."
+      },
+      {
+        "page": 569,
+        "text": "Notes harvesting mandrake in autumn, then lists historic uses of bitter preparations in intermittent complaints."
+      },
+      {
+        "page": 570,
+        "text": "Cross-references mayapple to mandrake, distinguishes mayweed and discusses the use of another root as a substitute for rattlesnake root."
+      },
+      {
+        "page": 571,
+        "text": "Identifies mistletoe on oak and distinguishes motherwort and another plant used for ulceration of the mouth."
+      },
+      {
+        "page": 572,
+        "text": "Challenges the mouth-ulcer reputation of one bitter, then discusses black mulberry and historical use of mullein."
+      },
+      {
+        "page": 573,
+        "text": "Distinguishes black and white mustard and digestive and topical uses, then starts a nightshade entry with description of its fruit."
+      },
+      {
+        "page": 574,
+        "text": "Warns explicitly that its nightshade was poisonous, especially its attractive berries; gives further separate historical plant applications."
+      },
+      {
+        "page": 575,
+        "text": "Continues disputed traditional uses and recounts a report of oak-bark use after a sailor’s severe illness."
+      },
+      {
+        "page": 576,
+        "text": "Continues Barton’s historical puncture and gangrene account and records stories about onions used in different illnesses."
+      },
+      {
+        "page": 577,
+        "text": "Reports anecdotes attributed to Crawford and discusses manufacture of an orange drink; the footnote commemorates Woodhouse."
+      },
+      {
+        "page": 578,
+        "text": "Identifies another plant through Barton’s account of its Ohio Valley habitat, including a leaf-syrup historical use."
+      },
+      {
+        "page": 579,
+        "text": "Continues reported urinary uses and illustrates a mint application in a case; includes a note on physician James Craik."
+      },
+      {
+        "page": 580,
+        "text": "Concludes red pepper and opens the pinkroot discussion under historical use as a vermifuge."
+      }
+    ],
+    "threads": [
+      {
+        "page": 573,
+        "label": "The attractive berries of poisonous nightshade",
+        "text": "The handbook describes the berries changing color and specifically warns that appealing fruit had led to fatal childhood poisoning. Its historical therapeutic claims are not advice.",
+        "topic": "ewell-poisonous-nightshade-berries-ewell-1847"
+      },
+      {
+        "page": 566,
+        "label": "A lichen known as lungwort",
+        "text": "Ewell records a lichen found on oak bark and associated its name with a lung-like appearance, comparing its traditional use to Iceland moss. The name lungwort can refer to unrelated organisms.",
+        "topic": "ewell-lungwort-lichen-ewell-1847"
+      },
+      {
+        "page": 565,
+        "label": "Garden lettuce sap in Ewell’s materia medica",
+        "text": "Ewell credits Dr. Duncan and describes a concentrated milky lettuce sap once compared with opium as a sedative, not ordinary lettuce eaten in a meal.",
+        "topic": "ewell-lettuce-concentrate-ewell-1847"
+      },
+      {
+        "page": 567,
+        "label": "Ewell warns about a locally misidentified plant",
+        "text": "Ewell’s historical discussion notes the risk of people calling a different botanical “lobelia.” A vernacular name alone was not enough to establish what source a practitioner was describing.",
+        "topic": "ewell-lobelia-name-warning-ewell-1847"
       }
     ]
   },
@@ -4361,7 +5299,7 @@
     "pages": [
       {
         "page": 1,
-        "text": "No OCR was extracted; the leaf type is unverified."
+        "text": "Exterior front leather cover."
       },
       {
         "page": 2,
@@ -4369,11 +5307,11 @@
       },
       {
         "page": 3,
-        "text": "No OCR was extracted at this digital position."
+        "text": "Blank stained front leaf."
       },
       {
         "page": 4,
-        "text": "No OCR was extracted at this digital position."
+        "text": "Blank stained front leaf."
       },
       {
         "page": 5,
@@ -4397,7 +5335,7 @@
       },
       {
         "page": 10,
-        "text": "No OCR was extracted after the index."
+        "text": "Blank reverse following the index, with faint show-through."
       },
       {
         "page": 11,
@@ -4437,7 +5375,7 @@
       },
       {
         "page": 20,
-        "text": "No OCR was extracted between the introductory essay and the main text."
+        "text": "Blank reverse with foxing before the main text."
       }
     ],
     "threads": [
@@ -4658,6 +5596,520 @@
     ]
   },
   {
+    "id": "gunn1834-61-89",
+    "title": "Melancholy and the religious essay",
+    "book": "gunn-1834",
+    "first": 61,
+    "last": 89,
+    "method": "Digital reader OCR; religious, medical and psychological assertions presented as Gunn's own historical framework.",
+    "pages": [
+      {
+        "page": 61,
+        "text": "Develops a period theory of how the constitution and repeated impressions can affect mood."
+      },
+      {
+        "page": 62,
+        "text": "Discusses intense grief, repeated emotional injury and the author’s concerns about the misuse of opium."
+      },
+      {
+        "page": 63,
+        "text": "Links use of spirits to physical and mental distress and criticizes physicians who consider only bodily signs."
+      },
+      {
+        "page": 64,
+        "text": "Argues for asking about emotional circumstances and discusses the effect of grief and hope."
+      },
+      {
+        "page": 65,
+        "text": "Begins a case account used to illustrate the author’s understanding of mind and body."
+      },
+      {
+        "page": 66,
+        "text": "Continues the injury case and turns to irritability in people experiencing prolonged melancholy."
+      },
+      {
+        "page": 67,
+        "text": "Closes the account of melancholy and opens an explicitly religious essay."
+      },
+      {
+        "page": 68,
+        "text": "Discusses human functions and the capacity to contemplate ideas beyond physical existence."
+      },
+      {
+        "page": 69,
+        "text": "Continues reflection on humanity and uses transport as an example of invention."
+      },
+      {
+        "page": 70,
+        "text": "Uses speech and improving transport to discuss the transmission of knowledge."
+      },
+      {
+        "page": 71,
+        "text": "Contrasts speech with written literature and reflects on the limits of human reason."
+      },
+      {
+        "page": 72,
+        "text": "Introduces the question of the future existence of the soul."
+      },
+      {
+        "page": 73,
+        "text": "Continues reasoning about immortality, divine wisdom and uncertainty."
+      },
+      {
+        "page": 74,
+        "text": "Reflects on imagined future joy or suffering and the fear those ideas can evoke."
+      },
+      {
+        "page": 75,
+        "text": "Challenges frightening religious representations and asks how they affect moral conduct."
+      },
+      {
+        "page": 76,
+        "text": "Argues against a restrictive notion of who can receive divine mercy."
+      },
+      {
+        "page": 77,
+        "text": "Continues the argument about religious exclusion and humanity before and after Gospel teaching."
+      },
+      {
+        "page": 78,
+        "text": "Considers the consequences of sectarian exclusiveness."
+      },
+      {
+        "page": 79,
+        "text": "Concludes an argument about reason and revelation and returns to the influence of extreme passions."
+      },
+      {
+        "page": 80,
+        "text": "Connects the study of the passions with moral and religious ideas."
+      },
+      {
+        "page": 81,
+        "text": "Discusses compassion and challenges harsh religious teaching."
+      },
+      {
+        "page": 82,
+        "text": "Continues the challenge and emphasizes well-being and gratitude."
+      },
+      {
+        "page": 83,
+        "text": "Reflects on desire, satisfaction and human enjoyment."
+      },
+      {
+        "page": 84,
+        "text": "Connects unsatisfied desire with religious views about the future and distinguishes reason and religion."
+      },
+      {
+        "page": 85,
+        "text": "Reflects on the limits of reason and illustrates them with disagreement about law."
+      },
+      {
+        "page": 86,
+        "text": "Continues legal examples and contrasts them with the author’s account of piety and mortality."
+      },
+      {
+        "page": 87,
+        "text": "Criticizes sectarianism and religion used as a cover for harmful behavior."
+      },
+      {
+        "page": 88,
+        "text": "Introduces a personal observation of someone approaching death."
+      },
+      {
+        "page": 89,
+        "text": "Continues the account of composure in dying and emphasizes compassion."
+      }
+    ],
+    "threads": [
+      {
+        "page": 61,
+        "topic": "gunn1834-mental-history",
+        "label": "Asking About Grief Alongside Bodily Symptoms",
+        "text": "Gunn criticizes hearing a full list of physical symptoms without asking what losses or stresses surrounded the illness. Several of his specific links between suffering and disease reflect period speculation."
+      }
+    ]
+  },
+  {
+    "id": "gunn1834-90-110",
+    "title": "Temperance, imagination and underlying causes",
+    "book": "gunn-1834",
+    "first": 90,
+    "last": 110,
+    "method": "Digital reader OCR; religious, medical and psychological assertions presented as Gunn's own historical framework.",
+    "pages": [
+      {
+        "page": 90,
+        "text": "Closes the religious essay and defines temperance more broadly than abstaining from drink."
+      },
+      {
+        "page": 91,
+        "text": "Describes intemperance as misuse of the powers or passions rather than simply one appetite."
+      },
+      {
+        "page": 92,
+        "text": "Extends the author’s temperance argument to habits of thought and intellect."
+      },
+      {
+        "page": 93,
+        "text": "Relates excess to both suffering and pleasures and distinguishes healthy from excessive action."
+      },
+      {
+        "page": 94,
+        "text": "Continues the broader theory and connects physical debility and mental excitement."
+      },
+      {
+        "page": 95,
+        "text": "Discusses nineteenth-century speculation about intellectual activity and bodily strength."
+      },
+      {
+        "page": 96,
+        "text": "Uses an acquaintance as an example and discusses the interaction of mental and bodily activity."
+      },
+      {
+        "page": 97,
+        "text": "Connects activity with mental vigor and broadens the possible sources of intemperance."
+      },
+      {
+        "page": 98,
+        "text": "Questions whether a physician can address the effects of harmful habits without their circumstances."
+      },
+      {
+        "page": 99,
+        "text": "Continues the historical argument and turns to pleasure, youth and conversation."
+      },
+      {
+        "page": 100,
+        "text": "Discusses the effects of sensory impressions and memory on pleasurable experience."
+      },
+      {
+        "page": 101,
+        "text": "Uses the life of Robert Burns as an example in the account of dissipation and survival."
+      },
+      {
+        "page": 102,
+        "text": "Considers different kinds of pleasure and distress in imagination and understanding."
+      },
+      {
+        "page": 103,
+        "text": "Discusses the anticipation of mortality and the place of religious expectations."
+      },
+      {
+        "page": 104,
+        "text": "Continues religious and moral reflection and introduces imagination as a separate power."
+      },
+      {
+        "page": 105,
+        "text": "Considers imagination through historical and literary analogies."
+      },
+      {
+        "page": 106,
+        "text": "Contrasts poetic invention with enjoyment grounded in ordinary experience."
+      },
+      {
+        "page": 107,
+        "text": "Discusses the author’s idea of balancing imagination with rational attachments and looks for underlying causes of misconduct."
+      },
+      {
+        "page": 108,
+        "text": "Rejects explanations that merely name effects and distinguishes moral inquiry from punishment."
+      },
+      {
+        "page": 109,
+        "text": "Argues that physical punishment does not always reach the reasons behind behavior."
+      },
+      {
+        "page": 110,
+        "text": "Continues the discussion of disappointment and applies it to imagined ideals in marriage."
+      }
+    ],
+    "threads": [
+      {
+        "page": 90,
+        "topic": "gunn1834-temperance-beyond-alcohol",
+        "label": "Temperance Beyond Alcohol",
+        "text": "The text defines temperance more broadly than abstaining from alcohol and applies the idea to habits, ambitions and repeated responses to pleasure or distress."
+      },
+      {
+        "page": 107,
+        "topic": "gunn1834-causes-versus-effects",
+        "label": "Looking for the Cause Instead of Merely Naming the Effect",
+        "text": "In his discussion of intemperance, Gunn compares moral reform with medicine: he rejects focusing solely on visible effects and argues that punishment may miss the circumstances underlying behavior."
+      }
+    ]
+  },
+  {
+    "id": "gunn1834-111-124",
+    "title": "Ambition and the introduction to the medical text",
+    "book": "gunn-1834",
+    "first": 111,
+    "last": 124,
+    "method": "Digital OCR page positions; historical treatments and theories reported without instructions.",
+    "pages": [
+      {
+        "page": 111,
+        "text": "Continues the author's theory of disappointment following idealization in marriage."
+      },
+      {
+        "page": 112,
+        "text": "Applies the contrast between realistic and imagined attachments to friendships and other passions."
+      },
+      {
+        "page": 113,
+        "text": "Turns from avarice and deceptive desires to ambition and its effects."
+      },
+      {
+        "page": 114,
+        "text": "Distinguishes ambition within moral limits from ambition that injures others."
+      },
+      {
+        "page": 115,
+        "text": "Generalizes the discussion of ambition and returns to making medical science intelligible."
+      },
+      {
+        "page": 116,
+        "text": "Introduces the medical portion and explains the length given to certain passions."
+      },
+      {
+        "page": 117,
+        "text": "Argues that medical language can be plain and that obscurity need not reflect complexity."
+      },
+      {
+        "page": 118,
+        "text": "Praises a small number of simple medicines and sets out to explain what plant materials were used."
+      },
+      {
+        "page": 119,
+        "text": "Promises descriptions of local plants and roots and criticizes fraud and quackery."
+      },
+      {
+        "page": 120,
+        "text": "Gives examples equating taxonomic and local plant names, including Lobelia inflata and sweet fern."
+      },
+      {
+        "page": 121,
+        "text": "Continues examples of naming and calls for wider distribution of useful medical information."
+      },
+      {
+        "page": 122,
+        "text": "Distinguishes learning more from spreading existing knowledge and discusses exploitation of credulity."
+      },
+      {
+        "page": 123,
+        "text": "Criticizes deliberately concealing useful information and commends clearer writing."
+      },
+      {
+        "page": 124,
+        "text": "Concludes the preliminary remarks, emphasizing accessible medical language and sympathy."
+      }
+    ],
+    "threads": [
+      {
+        "page": 116,
+        "topic": "gunn1834-plant-names",
+        "label": "Scientific and Local Plant Names in Gunn’s Manual",
+        "text": "Gunn explains local plant names alongside technical ones, citing Lobelia inflata and several other native plants as examples. These local labels are historical and not a substitute for identifying a specimen."
+      }
+    ]
+  },
+  {
+    "id": "gunn1834-125-149",
+    "title": "Sleep, exercise and baths",
+    "book": "gunn-1834",
+    "first": 125,
+    "last": 149,
+    "method": "Digital OCR page positions; historical treatments and theories reported without instructions.",
+    "pages": [
+      {
+        "page": 125,
+        "text": "Opens sleep and considers the usual reduction of sensory attention while falling asleep."
+      },
+      {
+        "page": 126,
+        "text": "Distinguishes the unknown instant of falling asleep from the effects of sleep in his medical theory."
+      },
+      {
+        "page": 127,
+        "text": "Continues disease-specific period claims about sleep and introduces personal observations on duration."
+      },
+      {
+        "page": 128,
+        "text": "Continues personal and military anecdotes about sleep and discusses sleeping conditions."
+      },
+      {
+        "page": 129,
+        "text": "Discusses beds, air and historical views about breathing symptoms at night."
+      },
+      {
+        "page": 130,
+        "text": "Continues an anecdote on sleeplessness and discusses individualized conditions for rest."
+      },
+      {
+        "page": 131,
+        "text": "Finishes sleep and introduces exercise in relation to constitution."
+      },
+      {
+        "page": 132,
+        "text": "Links exercise and moderation and criticizes abandoning ordinary habits for unnecessary medicines."
+      },
+      {
+        "page": 133,
+        "text": "Presents illness as open to observation rather than magic and introduces an exercise anecdote."
+      },
+      {
+        "page": 134,
+        "text": "Continues the anecdote and considers changes in occupation or level of physical activity."
+      },
+      {
+        "page": 135,
+        "text": "Contrasts sedentary habits with regular activity and discusses how exercise should be matched to the person."
+      },
+      {
+        "page": 136,
+        "text": "Lists complaints he associates with inactivity, including poor sleep and constipation."
+      },
+      {
+        "page": 137,
+        "text": "Continues the effects attributed to exercise and opens the warm or tepid bath."
+      },
+      {
+        "page": 138,
+        "text": "Discusses the relative lack of bath facilities in the western country and records a personal anecdote."
+      },
+      {
+        "page": 139,
+        "text": "Lists conditions for which the author considered warm bathing helpful, including skin eruptions."
+      },
+      {
+        "page": 140,
+        "text": "Continues attributed uses and introduces regular washing and hygiene."
+      },
+      {
+        "page": 141,
+        "text": "Compares household cleanliness with decorative spending and advocates making bathing convenient."
+      },
+      {
+        "page": 142,
+        "text": "Continues advocacy and compares other historical bathing traditions."
+      },
+      {
+        "page": 143,
+        "text": "Describes a high-heat bathing tradition and cites earlier medical writers."
+      },
+      {
+        "page": 144,
+        "text": "Contrasts historic warm-bath enthusiasm with the opening discussion of cold bathing."
+      },
+      {
+        "page": 145,
+        "text": "Discusses adverse sensations historically associated with cold bathing."
+      },
+      {
+        "page": 146,
+        "text": "Continues warnings about cold bathing in particular circumstances."
+      },
+      {
+        "page": 147,
+        "text": "Contrasts historical uses and introduces the practice known as shower bathing."
+      },
+      {
+        "page": 148,
+        "text": "Continues the historical comparison of shower and other baths."
+      },
+      {
+        "page": 149,
+        "text": "Concludes bath comparisons and turns to food and the place of animal foods."
+      }
+    ],
+    "threads": [
+      {
+        "page": 125,
+        "topic": "gunn1834-sleep-observations",
+        "label": "Gunn on Sleep and Sleeplessness",
+        "text": "Gunn examines the loss of sensory attention at sleep onset and mixes reports about sleeplessness, bedding and surroundings with anecdotal preferences. His own sleep schedule is not a universal recommendation."
+      },
+      {
+        "page": 131,
+        "topic": "gunn1834-exercise-effects",
+        "label": "Exercise, Inactivity and Daily Habits",
+        "text": "Gunn compares activity with sedentary habits and reports an association with sleep and bowel complaints. His account emphasizes matching activity to the individual and carries several historical explanations involving bodily secretions."
+      },
+      {
+        "page": 137,
+        "topic": "gunn1834-bath-comparison",
+        "label": "Warm, Cold and Shower Baths in the 1834 Manual",
+        "text": "The book compares social adoption and reported responses to different bathing types and discusses objections to indiscriminate use. The therapeutic accounts and physiology are historical."
+      }
+    ]
+  },
+  {
+    "id": "gunn1834-150-160",
+    "title": "Diet, fever, examining patients and the pulse",
+    "book": "gunn-1834",
+    "first": 150,
+    "last": 160,
+    "method": "Digital OCR page positions; historical treatments and theories reported without instructions.",
+    "pages": [
+      {
+        "page": 150,
+        "text": "Discusses digestive transformation and introducing absorption as he understood it."
+      },
+      {
+        "page": 151,
+        "text": "Traces historical chyle physiology and tells a story about pickled cabbage in the British navy."
+      },
+      {
+        "page": 152,
+        "text": "Continues the scurvy example and discusses seasoning and tolerance of foods."
+      },
+      {
+        "page": 153,
+        "text": "Notes how local customs influence reactions to foods and opens the discussion of pork."
+      },
+      {
+        "page": 154,
+        "text": "Continues animal foods and distinguishes their historical reputations for digestibility."
+      },
+      {
+        "page": 155,
+        "text": "Contrasts oily fish with other foods and introduces observations about indigestion."
+      },
+      {
+        "page": 156,
+        "text": "Continues dyspepsia and opens general remarks on fever and on the stomach."
+      },
+      {
+        "page": 157,
+        "text": "Discusses bodily symptoms and explains how to begin listening to a patient."
+      },
+      {
+        "page": 158,
+        "text": "Lists concrete questions about the start and site of symptoms, earlier feelings, mental distress and routine habits."
+      },
+      {
+        "page": 159,
+        "text": "Uses an early professional anecdote to contrast practical observation with abstract training."
+      },
+      {
+        "page": 160,
+        "text": "Opens pulse examination and distinguishes pulse rates at different ages."
+      }
+    ],
+    "threads": [
+      {
+        "page": 150,
+        "topic": "gunn1834-scurvy-cabbage",
+        "label": "Pickled Cabbage and the British Navy’s Scurvy Account",
+        "text": "The diet chapter tells a historical account of pickled cabbage and scurvy among sailors. It is an observation about provisions from before the discovery of vitamin C; the book’s exact reward anecdote is not independently verified here."
+      },
+      {
+        "page": 156,
+        "topic": "gunn1834-first-patient-questions",
+        "label": "The First Questions Gunn Asked a Patient",
+        "text": "Gunn recommends determining when and how symptoms started, where the first pain appeared, how the person felt before onset and what else was changing in their habits or state of mind. He distinguishes asking and observing from assuming a cause."
+      }
+    ]
+  },
+  {
     "id": "gunn1834-161-200",
     "title": "Pulse, fevers, colic, rheumatism and dyspepsia",
     "first": 161,
@@ -4665,11 +6117,11 @@
     "pages": [
       {
         "page": 161,
-        "text": "No extractable OCR on digital 161. Exact scan contents not determined from text."
+        "text": "Color plate captioned View of the Heart, verified in the original scan."
       },
       {
         "page": 162,
-        "text": "No extractable OCR on digital 162; numbered prose resumes on the next leaf."
+        "text": "Blank reverse of the heart plate with foxing and show-through."
       },
       {
         "page": 163,
@@ -4857,6 +6309,2370 @@
       }
     ],
     "book": "gunn-1834"
+  },
+  {
+    "id": "gunn1834-201-242",
+    "title": "Consumption accounts, liver disease, and intestinal complaints",
+    "first": 201,
+    "last": 242,
+    "pages": [
+      {
+        "page": 201,
+        "text": "Continues the author's consumption signs with recurring flush, sweats and changes in appearance as illness advances."
+      },
+      {
+        "page": 202,
+        "text": "Gunn lists exposures and habits alongside an inherited predisposition; outward constitution features are historical theories, not reliable tests."
+      },
+      {
+        "page": 203,
+        "text": "The author puts special weight on avoiding repeated temperature changes and records relocation to a warm climate as a period approach."
+      },
+      {
+        "page": 204,
+        "text": "Discusses cough relief and free expectoration, then protective dress and avoidance of damp or abrupt exposure in the nineteenth-century approach."
+      },
+      {
+        "page": 205,
+        "text": "Distinguishes exertion that exhausts a patient from carriage, riding and other motion historically proposed as gentler alternatives."
+      },
+      {
+        "page": 206,
+        "text": "Gunn gives a contemporary view of the lungs' functions and turns to proposed methods for preventing the progression of early chest disease."
+      },
+      {
+        "page": 207,
+        "text": "Contains bloodletting and antimonial remedies in the author's historical consumption practice; their intended targets were cough, fever and irritation."
+      },
+      {
+        "page": 208,
+        "text": "Separates the debilitating recurrence of fever and sweating from cough itself, then records period sedative and expectorant practices."
+      },
+      {
+        "page": 209,
+        "text": "Cross-refers to garden lettuce and names preparations used by the author for perceived support of cough and digestion."
+      },
+      {
+        "page": 210,
+        "text": "Distinguishes lungwort and liverwort in the author's discussion, and introduces a physician's case communications about treating consumption."
+      },
+      {
+        "page": 211,
+        "text": "First quoted clinical observations argue that consumption did not always end in death; the reports combine several treatments and cannot establish an individual effect."
+      },
+      {
+        "page": 212,
+        "text": "A named treatment program is tried on a patient with chest pain, cough, purulent sputum and emaciation; symptoms and the treating author's interpretation are distinct."
+      },
+      {
+        "page": 213,
+        "text": "Describes improved posture, deeper breathing and little remaining cough in the quoted report following a course of period treatments."
+      },
+      {
+        "page": 214,
+        "text": "Introduces submitted testimony in support of the preceding clinical opinion, including family experiences of coughing blood and long illness."
+      },
+      {
+        "page": 215,
+        "text": "Patient testimony describes earlier treatments and a changing chest complaint; attempts to interpret a surface sore as evidence of disease inside are the narrator's own view."
+      },
+      {
+        "page": 216,
+        "text": "Documents severe pain, fever and suffocating sensations before the attending doctor's change in treatment."
+      },
+      {
+        "page": 217,
+        "text": "Reports prolonged invasive and blistering care and recurrence of pain when attempting to travel; particulars are not abstracted as directions."
+      },
+      {
+        "page": 218,
+        "text": "Reports gradual improvement and restricted diet, with the patient attributing recurrence to foods and changes in care."
+      },
+      {
+        "page": 219,
+        "text": "Closes testimony with limited exercise, effects of travel and persistent intolerance of some foods. This remains firsthand testimony, not a controlled comparison."
+      },
+      {
+        "page": 220,
+        "text": "Liver disease opens with Gunn's sweeping hypothesis that the liver influences mental state and behavior as well as physical function."
+      },
+      {
+        "page": 221,
+        "text": "The author discusses alcohol use as both potential cause and consequence in his liver-disease theory and cites Benjamin Rush; this is a period theory of compulsive drinking."
+      },
+      {
+        "page": 222,
+        "text": "The acute account describes vomiting, bowel changes, strongly colored urine and variation in blood appearance as interpreted in period medicine."
+      },
+      {
+        "page": 223,
+        "text": "Describes chronic liver complaints, complexion, urine changes and stool changes; Gunn separates the pattern from an abrupt painful illness."
+      },
+      {
+        "page": 224,
+        "text": "Warm climate and habits are among Gunn's proposed influences; the period acute regimen included depletion and mercury purgatives."
+      },
+      {
+        "page": 225,
+        "text": "Bathing and friction are included in historic care; mercury enters as a remedy the author defends for chronic disease."
+      },
+      {
+        "page": 226,
+        "text": "Describes differing mercurial approaches historically selected by stage and severity, consistent with contemporary medical practice."
+      },
+      {
+        "page": 227,
+        "text": "Uses gum effects and salivation as treatment markers, while recording griping and unintended bowel effects; these are signs of mercury exposure, not advice."
+      },
+      {
+        "page": 228,
+        "text": "The author discusses mixed personal experience and introduces non-mercurial historical approaches reportedly endorsed by other practitioners."
+      },
+      {
+        "page": 229,
+        "text": "Describes an obsolete acid-based approach and a distinction the author made between stronger and weaker patients. No preparations or procedures reproduced."
+      },
+      {
+        "page": 230,
+        "text": "Introduces the case of Mrs. Stoner, whose prior clinicians had treated her as having consumption and whose family asked Gunn for help."
+      },
+      {
+        "page": 231,
+        "text": "Gunn says he reached a different interpretation by taking the history and judging the liver to be the primary seat; his historical bathing procedure is not reproduced."
+      },
+      {
+        "page": 232,
+        "text": "Reports breathing improvement in Mrs. Stoner and continued observation over ensuing weeks. This is his case testimony rather than evidence of diagnosis or efficacy."
+      },
+      {
+        "page": 233,
+        "text": "Contains historical information on preparation and handling of corrosive acids; no process, concentrations or directions are abstracted."
+      },
+      {
+        "page": 234,
+        "text": "Continues the obsolete acid-bath account and the author's observations of tolerance; historical reports are not safety evidence."
+      },
+      {
+        "page": 235,
+        "text": "Closes liver disease with named plant preparations and warm bathing; the next leaf moves to dysentery."
+      },
+      {
+        "page": 236,
+        "text": "Dysentery or flux is associated with tenesmus, straining, bloody discharges and soreness; the author discusses seasonal occurrence."
+      },
+      {
+        "page": 237,
+        "text": "Includes historical chalk, bathing and interventions chosen by tenderness and persistence. The period recipes are not abstracted."
+      },
+      {
+        "page": 238,
+        "text": "Closes dysentery and opens 'lax' or continuing looseness. Gunn contrasts this afebrile presentation with the preceding inflammatory or contagious picture."
+      },
+      {
+        "page": 239,
+        "text": "Historically the author considered diet and exposure as contributors to ongoing looseness; friction and protective clothing recur in his approach."
+      },
+      {
+        "page": 240,
+        "text": "Inflammation of the stomach is associated with pain when swallowing, rapid rejection and weakness. Corrosive injury and trauma appear among the proposed causes."
+      },
+      {
+        "page": 241,
+        "text": "Discusses light foods and the author's hazardous approach to suspected worsening, then introduces inflammation of the intestines."
+      },
+      {
+        "page": 242,
+        "text": "Continues historical intestinal inflammation treatment with bleeding and other period measures; these are not reproduced as instructions."
+      }
+    ],
+    "threads": [
+      {
+        "page": 210,
+        "topic": "gunn1834-liverwort-case-reports",
+        "label": "Liverwort and consumption case testimony",
+        "text": "Gunn distinguishes a discussion of lungwort from an introduction to other physicians' reports on liverwort. The quoted cases use multiple interventions; improvements reported in them do not identify the role of an individual plant."
+      },
+      {
+        "page": 230,
+        "topic": "gunn1834-stoner-differential",
+        "label": "Mrs. Stoner: a historical diagnostic disagreement",
+        "text": "Gunn relates that earlier clinicians treated Mrs. Stoner for consumption, while he interpreted her history as indicating a liver disorder. The improvement is reported as Gunn's case and not independent confirmation of either diagnosis."
+      },
+      {
+        "page": 236,
+        "topic": "gunn1834-tenesmus",
+        "label": "Tenesmus in the 1834 account of dysentery",
+        "text": "Gunn treats repeated ineffective straining, soreness and bloody discharges as part of the dysentery picture. He distinguishes this from 'lax', his description of continuing looseness without fever in the next section."
+      }
+    ],
+    "book": "gunn-1834"
+  },
+  {
+    "id": "gunn1834-243-280",
+    "title": "Inflammation, dropsy, scurvy, and disorders of urine and skin",
+    "first": 243,
+    "last": 280,
+    "pages": [
+      {
+        "page": 243,
+        "text": "Closes intestinal inflammation with recurrence and the author's historic approach to convalescence, protective clothing and diet."
+      },
+      {
+        "page": 244,
+        "text": "Introduces inflammation of the brain with an anatomical preface. The historical depletion methods on the page are not reproduced."
+      },
+      {
+        "page": 245,
+        "text": "Finishes the brain account and begins suspected splenic inflammation, locating the author's characteristic signs at the left side."
+      },
+      {
+        "page": 246,
+        "text": "Concludes the spleen discussion and distinguishes kidney-region pain from colic by its location nearer the loins and spine."
+      },
+      {
+        "page": 247,
+        "text": "Kidney inflammation care in the period ranges from bleeding to mucilaginous drinks; flax seed and slippery elm are identified in the latter group."
+      },
+      {
+        "page": 248,
+        "text": "The author considers reduced pain and urine changes as progress indicators, introduces bearberry, and opens urinary bladder complaints."
+      },
+      {
+        "page": 249,
+        "text": "Cites a traveler who retained urine out of embarrassment. The historical discussion distinguishes acute urinary obstruction from inflammation."
+      },
+      {
+        "page": 250,
+        "text": "Ends the urinary apparatus cross-reference and introduces Philadelphia authorities' printed warnings about cold water during overheating."
+      },
+      {
+        "page": 251,
+        "text": "Gunn links sudden symptoms after cold water or iced drinks to spasm or stomach inflammation; this is a nineteenth-century attribution, not demonstrated by the cases."
+      },
+      {
+        "page": 252,
+        "text": "Further historic observations about drinking in hot working conditions precede ordinary colds. The author's warming and spirits advice is not modern heat-illness guidance."
+      },
+      {
+        "page": 253,
+        "text": "Describes cold and catarrhal exposure as Gunn understood it, and introduces historic warming approaches at the onset."
+      },
+      {
+        "page": 254,
+        "text": "Continues catarrhal fever, distinguishing a remaining cough after fever has subsided and recording period use of copaiba."
+      },
+      {
+        "page": 255,
+        "text": "Opens dropsy with persistent indentation after pressure, separating this observable sign from the location and underlying process."
+      },
+      {
+        "page": 256,
+        "text": "Discusses several dropsy locations and defends Gunn's view of dropsy as a whole-system disorder rather than a condition confined to one cavity."
+      },
+      {
+        "page": 257,
+        "text": "Continues dropsy with the author's defense of domestic plants and accounts of improvement when other treatments had failed."
+      },
+      {
+        "page": 258,
+        "text": "Quotes a historical remedy for dropsy, without abstraction of its preparation, and moves to the role of limited vegetable food in scurvy."
+      },
+      {
+        "page": 259,
+        "text": "Describes soft, easily bleeding gums and later ulcers among scurvy signs; cleanliness enters separately as one of Gunn's proposed factors."
+      },
+      {
+        "page": 260,
+        "text": "Discusses historically credited antiscorbutic practices and exercise, distinguishing the author's observations from his theories."
+      },
+      {
+        "page": 261,
+        "text": "Pleurisy is described through painful fever, a short dry cough and sometimes thick expectoration, which the author treats as part of an inflammatory pattern."
+      },
+      {
+        "page": 262,
+        "text": "Abrupt changes in pain, expectoration and appearance may have ominous meaning in Gunn's account; he resorts to period depletion treatments."
+      },
+      {
+        "page": 263,
+        "text": "Continues care of pleurisy and distinguishes lingering cough after the acute fever from the inflammatory stage."
+      },
+      {
+        "page": 264,
+        "text": "Closes pleurisy convalescence and introduces gravel and stone, with symptoms tied to the material's position and movement."
+      },
+      {
+        "page": 265,
+        "text": "Small particles may pass after severe pain. Bladder stones are distinguished by urgency, painful dribbling and a stream that can stop abruptly."
+      },
+      {
+        "page": 266,
+        "text": "Discusses anatomical differences in the urethra and historically considered operations, not procedures for self-treatment."
+      },
+      {
+        "page": 267,
+        "text": "Records period symptomatic relief and introduces the author's case material on bearberry for urinary complaints."
+      },
+      {
+        "page": 268,
+        "text": "A quoted case describes extremely painful urination and blood or other material, followed by improvement after use of uva ursi with other changes."
+      },
+      {
+        "page": 269,
+        "text": "Concludes oral testimony about passing grit or small stones and severe pain during descent; anecdote is not proof a plant dissolved stone."
+      },
+      {
+        "page": 270,
+        "text": "Gunn discusses urinary retention and circumstances he believed precipitated it, including prolonged holding and constipation."
+      },
+      {
+        "page": 271,
+        "text": "'Great flow of urine' is labeled diabetes; Gunn describes gradual onset, frequent water and other changing symptoms."
+      },
+      {
+        "page": 272,
+        "text": "Describes decreasing thirst and altered appetite as indicators the author considered favorable; anatomical observations prompted a kidney-focused historical interpretation."
+      },
+      {
+        "page": 273,
+        "text": "Continues period remedies used for great urinary flow, including unsafe mineral preparations; the page is indexed as medical history."
+      },
+      {
+        "page": 274,
+        "text": "An Academy memoir distinguishes bladder nerve response from muscular contraction. The reported invasive historical experiment is not reproduced."
+      },
+      {
+        "page": 275,
+        "text": "Opens cutaneous disorders and shows Gunn's theory that suppressing visible eruption can drive disease inward, an obsolete explanatory model."
+      },
+      {
+        "page": 276,
+        "text": "Treats an eruption alongside headache and inflammatory symptoms and records external applications used in the era."
+      },
+      {
+        "page": 277,
+        "text": "Scald head is described by changes to the scalp; Gunn discusses apparent spread through shared hats, combs, bedding or contact."
+      },
+      {
+        "page": 278,
+        "text": "The author argues against assuming all toothache comes from a visibly diseased tooth and describes cases in which healthy teeth had been proposed for extraction."
+      },
+      {
+        "page": 279,
+        "text": "Treats filling and types of dental pain differently; discusses historical materials rather than recommending them."
+      },
+      {
+        "page": 280,
+        "text": "Moves from tooth pain to 'the itch', describing a characteristic distribution, worse itching in warmth and spread within households."
+      }
+    ],
+    "threads": [
+      {
+        "page": 255,
+        "topic": "gunn1834-dropsy-pitting",
+        "label": "Pitting as a sign of dropsy",
+        "text": "Gunn describes a dent that remains briefly after pressure is removed from swollen tissue. He distinguishes the observation from his broader theory about the origin and sites of dropsy."
+      },
+      {
+        "page": 258,
+        "topic": "gunn1834-scurvy-gums",
+        "label": "Soft bleeding gums in Gunn's scurvy account",
+        "text": "Gunn links scurvy to prolonged lack of vegetable foods and describes gums that bleed easily, then ulceration. His account also includes other causes commonly proposed in the 1830s."
+      },
+      {
+        "page": 264,
+        "topic": "gunn1834-stone-symptom-patterns",
+        "label": "Gravel and stone in Gunn's urinary differential",
+        "text": "Gunn distinguishes pain when small particles travel from the kidneys from urgency, painful drops, or interruption of the stream when a stone is in the bladder. Reports of bearberry use are case testimony, not evidence of stone dissolution."
+      },
+      {
+        "page": 271,
+        "topic": "gunn1834-diabetes-great-flow",
+        "label": "Great flow of urine and historical diabetes",
+        "text": "Gunn uses diabetes as the title for gradual greatly increased urination, with thirst and appetite changes. His explanations center on contemporary anatomical observations and do not distinguish today's different causes."
+      },
+      {
+        "page": 277,
+        "topic": "gunn1834-scald-head-sharing",
+        "label": "Scald head and shared belongings",
+        "text": "The author describes a contagious scalp condition under a broad historical name, warning about shared hats, combs and bedding. The terminology does not establish one specific modern diagnosis."
+      }
+    ],
+    "book": "gunn-1834"
+  },
+  {
+    "id": "gunn1834-281-320",
+    "title": "Tobacco, neurologic complaints, sore throat, vaccination and venereal disease",
+    "first": 281,
+    "last": 320,
+    "pages": [
+      {
+        "page": 281,
+        "text": "Continues itch with historical dock remedies and pivots to a criticism of habitual tobacco use."
+      },
+      {
+        "page": 282,
+        "text": "Criticizes combining smoking or chewing habits with snuff used as a tooth powder. The language and causal claims are distinctly those of the period."
+      },
+      {
+        "page": 283,
+        "text": "Quotes Benjamin Rush and uses a portrait of a habitual snuff user to illustrate supposed effects on appearance and stamina."
+      },
+      {
+        "page": 284,
+        "text": "Separates Gunn's description of acute poisoning from an expansive list of chronic consequences he associates with tobacco."
+      },
+      {
+        "page": 285,
+        "text": "Opens apoplectic fits and groups triggers he believed caused excessive blood flow to the brain. The historical causal framework and interventions are obsolete."
+      },
+      {
+        "page": 286,
+        "text": "Concludes apoplexy with the author's recovery recommendations including chalybeate spring water, then moves into recurrent fits."
+      },
+      {
+        "page": 287,
+        "text": "Epileptic fits are distinguished by features and recurrence, then Gunn divides what he understands as congenital and acquired causes, some now obsolete."
+      },
+      {
+        "page": 288,
+        "text": "Continues uncertain causes and period attempts to manage fits; no procedural directions are abstracted."
+      },
+      {
+        "page": 289,
+        "text": "Defines palsy around impaired movement and considers various suspected causes of lost nerve action, rather than a single fixed disorder."
+      },
+      {
+        "page": 290,
+        "text": "The author argues for moderation in feeding and handling palsy but uses mercury and period tonics; no regimen included."
+      },
+      {
+        "page": 291,
+        "text": "Printed page 269. Gunn describes the intervals of easier breathing between asthma attacks, wheezing and thick sputum. He cites Rostan's postmortem observations as evidence that some cases he called asthma involved disease of the heart or arteries as well as congestion in the lungs."
+      },
+      {
+        "page": 292,
+        "text": "The asthma continuation discusses oppressive breathing symptoms, abdominal fullness and low spirits. Gunn argues against bleeding, including in older people."
+      },
+      {
+        "page": 293,
+        "text": "Treats ulcerated legs as an occasionally longstanding disorder and contrasts local causes with Rush's broader theory of debility."
+      },
+      {
+        "page": 294,
+        "text": "Poor OCR but identifiable closing passages on leg ulcers, then opening of the description of piles and the increased occurrence late in pregnancy."
+      },
+      {
+        "page": 295,
+        "text": "Distinguishes locations of piles and associates the condition historically with constipation, prolonged sitting, diet, alcohol and repeated aloes use."
+      },
+      {
+        "page": 296,
+        "text": "Putrid sore throat is treated as a contagious illness with spreading discoloration, throat spots becoming ulcers and a changed appearance."
+      },
+      {
+        "page": 297,
+        "text": "Gunn recalls an outbreak in Knox County in autumn 1827, distinguishing his own clinical impressions from families' later reports."
+      },
+      {
+        "page": 298,
+        "text": "Concludes period sore-throat practices and opens inflammation of the eyes as a broad topic."
+      },
+      {
+        "page": 299,
+        "text": "Distinguishes inflammation by different coats of the eye and uses severe discomfort with light and tearing as signs of deeper involvement."
+      },
+      {
+        "page": 300,
+        "text": "Gunn considers particles, trauma and other period explanations for eye inflammation. Mentions an infection the author connects with severe loss of sight."
+      },
+      {
+        "page": 301,
+        "text": "Concludes historically attempted eye remedies and begins the discussion of sick headache and potential associated causes."
+      },
+      {
+        "page": 302,
+        "text": "Describes a remedy anecdote, then begins ear complaints and historical care; the reported interventions do not establish reliable effects."
+      },
+      {
+        "page": 303,
+        "text": "Mumps is described as common in childhood but also occurring in adults; the author notes fever and swelling outside the original region, including testicular swelling."
+      },
+      {
+        "page": 304,
+        "text": "Defines whitlow by its painful position at the fingertip. The cited hospital account compares methods used at the time, not advice for home drainage."
+      },
+      {
+        "page": 305,
+        "text": "Continues the quoted hand and thumb reports, then opens discussion of protection against smallpox by cowpox vaccination."
+      },
+      {
+        "page": 306,
+        "text": "Gunn attributes failures in some vaccination cases to unsuccessful local effects and considers increased trade and steamboat travel relevant to future outbreaks."
+      },
+      {
+        "page": 307,
+        "text": "Closes the vaccination section by emphasizing practitioner judgment, then opens smallpox with the severity of its illness and scarring."
+      },
+      {
+        "page": 308,
+        "text": "Distinguishes separated lesions with declining fever from confluent, darker and flatter lesions with persistent fever and more severe course."
+      },
+      {
+        "page": 309,
+        "text": "The smallpox account closes; 'venereal diseases' opens with Gunn's moral argument and concern over transmission to family members."
+      },
+      {
+        "page": 310,
+        "text": "Discusses primarily sexual transmission under the general historical category of venereal disease and closes a brief account of the subject's history."
+      },
+      {
+        "page": 311,
+        "text": "Gunn discusses variable appearance after exposure and claims the infection can be conveyed by injury with contaminated instruments."
+      },
+      {
+        "page": 312,
+        "text": "Continues purported inoculation incidents and debates whether early local signs prove a systemic condition."
+      },
+      {
+        "page": 313,
+        "text": "Gunn objects to routine destructive mercury courses and warns that a presumed case may not actually be pox, though his alternatives also include hazardous substances."
+      },
+      {
+        "page": 314,
+        "text": "Discusses injuries to the face, nose and palate and contrasts conditions he reports in France with the United States. His social claims are historical."
+      },
+      {
+        "page": 315,
+        "text": "The author describes nursing and French policy as observations, then says he will discuss pox and clap separately."
+      },
+      {
+        "page": 316,
+        "text": "Gunn compares lesions of pox with painful urinary discharge and chordee in the separate account of clap."
+      },
+      {
+        "page": 317,
+        "text": "The clap description continues for women before the remedies for chancres or buboes open. No local application or regimen is reproduced."
+      },
+      {
+        "page": 318,
+        "text": "Contains further period treatment discussion and introduces a seriously ill person in a case account."
+      },
+      {
+        "page": 319,
+        "text": "Printed page 297. Gunn reports recovery in one case but discusses why prior mercury treatment might itself produce sores and discolorations confused with the disease. He contrasts his own experience with European hospital reports; this is historical testimony, not proof for his proposed substitutes."
+      },
+      {
+        "page": 320,
+        "text": "Compares so-called mild and mercurial approaches to venereal disease and discusses an obsolete toxic-fume bath. No instructions reproduced."
+      }
+    ],
+    "threads": [
+      {
+        "page": 281,
+        "topic": "gunn1834-tobacco-1834",
+        "label": "Tobacco use and poisoning in Gunn's 1834 manual",
+        "text": "Gunn describes smoking, chewing and snuff, condemns their use, and distinguishes acute poisoning from the broad chronic consequences he attributed to tobacco. His social commentary is not the same as measured evidence."
+      },
+      {
+        "page": 296,
+        "topic": "gunn1834-knox-sore-throat-1827",
+        "label": "Putrid sore throat and the 1827 Knox County account",
+        "text": "Gunn describes a contagious illness producing throat spots and ulcers and changes to the skin. He recalls many deaths in Knox County and separately conveys treatment outcomes as reported by the families involved."
+      },
+      {
+        "page": 303,
+        "topic": "gunn1834-gunn-mumps-complications",
+        "label": "Mumps and complications recognized in adults",
+        "text": "Gunn emphasizes that mumps is not exclusive to children. Alongside the common swelling and fever, he records testicular swelling in some adult cases."
+      },
+      {
+        "page": 306,
+        "topic": "gunn1834-gunn-smallpox-travel",
+        "label": "Smallpox, vaccination and steamboat travel in 1834",
+        "text": "Gunn links trade and new steamboat routes to the potential for smallpox spread and favors vaccination over false security. His next pages distinguish separated eruptions and declining fever from darker confluent lesions with continued fever."
+      },
+      {
+        "page": 313,
+        "topic": "gunn1834-gunn-pox-clap",
+        "label": "Distinguishing pox and clap in Gunn",
+        "text": "Gunn warns against treating all venereal complaints as one disease and separates chancres and buboes from discharge, painful urination and chordee. His critique of routine mercury reflects a historical dispute, not current testing or care."
+      }
+    ],
+    "book": "gunn-1834"
+  },
+  {
+    "id": "gunn-1834-d321",
+    "title": "Gunn: Venereal disease, poisoning, wounds and burns",
+    "book": "gunn-1834",
+    "first": 321,
+    "last": 334,
+    "method": "Read full substantive OCR in digital leaf order. Historical context and terminology are summarized without unsafe doses or techniques. Digital leaf 336 has no OCR and appears to be the reverse of a section title; its image is not yet checked.",
+    "pages": [
+      {
+        "page": 321,
+        "text": "Continues pox treatment with reported signs of mercury exposure, cites observations from Knoxville and New Orleans, then begins remedies for clap."
+      },
+      {
+        "page": 322,
+        "text": "Continues clap remedies, discussing bathing, activity, and distinct preparations assigned to Chapman of Philadelphia; notes chordee as a complication."
+      },
+      {
+        "page": 323,
+        "text": "Finishes chordee and denounces then-old lead injections; defines gleet as a persistent egg-white-like discharge and discusses period causal assumptions."
+      },
+      {
+        "page": 324,
+        "text": "Continues gleet and defines iron-bearing chalybeate water; starts poisons with dose and route distinctions."
+      },
+      {
+        "page": 325,
+        "text": "Distinguishes mineral, vegetable and animal poisons by expected presentation; notes Jamestown weed separately and starts obsolete poisoning procedures."
+      },
+      {
+        "page": 326,
+        "text": "Records gaslight exposure and deadly charcoal fires in closed rooms, and describes near-misses from emetic tartar mistaken for cream of tartar."
+      },
+      {
+        "page": 327,
+        "text": "Closes another misdispensing case, then gathers animal bite practices and begins anecdotes involving enslaved snakebite patients."
+      },
+      {
+        "page": 328,
+        "text": "Continues snakebite testimonials and then describes brief, severe facial nerve pain triggered by touch or mouth movement without cheek swelling."
+      },
+      {
+        "page": 329,
+        "text": "Acknowledges poor results with prior neuralgia remedies, cites Eberle and Marcet on stramonium, and quotes contemporary journal material."
+      },
+      {
+        "page": 330,
+        "text": "Defines tetanus as rigidity and involuntary muscular contraction, describing its association with even minor wounds and its progression to jaw stiffness."
+      },
+      {
+        "page": 331,
+        "text": "Continues historical tetanus management and begins cancer, used for various ulcerating lesions of breast, lip, nose and sometimes womb."
+      },
+      {
+        "page": 332,
+        "text": "Records destructive past preparations and a first-person Virginia cancer-surgery narrative involving the lower lip."
+      },
+      {
+        "page": 333,
+        "text": "Ends cancer with an untested report; opens burns, emphasizing readily available care and contrasting immediate oil with his cooling-first approach."
+      },
+      {
+        "page": 334,
+        "text": "Relates a major burn treated with Dr. Joseph Miller near Christiansburg and connects Gunn’s case narrative to his advocacy for Turner’s cerate; follows with corns."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d335",
+    "title": "Gunn: Women’s health, anatomy and pregnancy",
+    "book": "gunn-1834",
+    "first": 335,
+    "last": 364,
+    "method": "Read full substantive OCR in digital leaf order. Historical context and terminology are summarized without unsafe doses or techniques. Digital leaf 336 has no OCR and appears to be the reverse of a section title; its image is not yet checked.",
+    "pages": [
+      {
+        "page": 335,
+        "text": "Divider title for diseases of women and children."
+      },
+      {
+        "page": 336,
+        "text": "Blank foxed reverse of the title leaf for Diseases of Women and Children; no further printed text."
+      },
+      {
+        "page": 337,
+        "text": "Opens women’s diseases with an extended argument contrasting unpaid domestic duties and public recognition."
+      },
+      {
+        "page": 338,
+        "text": "Continues its gendered introduction and distinguishes inexperienced or interventionist attendants from competent midwives who seek help when needed."
+      },
+      {
+        "page": 339,
+        "text": "Finishes discussion of skilled assistance, discourages habitual unnecessary intervention and cites a preceptor’s advice not to rush or retard labor."
+      },
+      {
+        "page": 340,
+        "text": "Explains external reproductive anatomy and distinguishes the urinary opening from the vaginal entrance for lay readers."
+      },
+      {
+        "page": 341,
+        "text": "Notes variation in hymenal tissue and distinguishes its absence from proof of sexual history; discusses obstruction and defines labor and normal presentation."
+      },
+      {
+        "page": 342,
+        "text": "Divides labor into lingering, preternatural and complex; gives a lay description of the pelvic bones and the uterus’s position and shape."
+      },
+      {
+        "page": 343,
+        "text": "Describes the ovaries and Fallopian tubes alongside the edition’s period reasoning about fertilization and quickening."
+      },
+      {
+        "page": 344,
+        "text": "Begins courses, reporting historical and scientifically unreliable generalizations about climate, and noting varied experience at onset."
+      },
+      {
+        "page": 345,
+        "text": "Lists symptoms he associated with first menstruation and describes initially lighter, less regular cycles alongside historical beliefs about reproductive timing."
+      },
+      {
+        "page": 346,
+        "text": "Discusses variation in duration and amount of menstruation and the point at which it ceases, while overstating climate as an explanation."
+      },
+      {
+        "page": 347,
+        "text": "Cautions readers against forceful medication at puberty and begins a separate discussion of previously regular cycles that stop."
+      },
+      {
+        "page": 348,
+        "text": "Connects menstruation to many systemic symptoms through his theory of sympathy between organs; distinguishes historical management when general weakness predominates."
+      },
+      {
+        "page": 349,
+        "text": "Lists methods and ingredients used then for suppressed menstruation, including Seneca root, madder associated with Barton, and guaiacum associated with Dewees."
+      },
+      {
+        "page": 350,
+        "text": "Finishes reported remedies and describes chlorosis or green sickness through pallor, exertional palpitations, shaky knees and weakness."
+      },
+      {
+        "page": 351,
+        "text": "Continues chlorosis with bitters and iron-bearing springs; begins excessive menstruation and attributes it to a now-obsolete circulation model."
+      },
+      {
+        "page": 352,
+        "text": "Continues dangerous historical methods for heavy bleeding and opens menopause as cessation at a later period of life."
+      },
+      {
+        "page": 353,
+        "text": "Describes irregular flow, flushing, dizziness and headache around menopause, alongside historic and unreliable beliefs about exposure to damp."
+      },
+      {
+        "page": 354,
+        "text": "Finishes menopause with household and medical practices of the time, including obsolete invasive and mineral treatments."
+      },
+      {
+        "page": 355,
+        "text": "Defines fluor albus or whites, ties it to his period theories of birth injury and general debility, and attempts to distinguish it from clap."
+      },
+      {
+        "page": 356,
+        "text": "Classifies historical discharge by appearance and odor; lists accompanying pain and systemic signs within Gunn’s obsolete progression model."
+      },
+      {
+        "page": 357,
+        "text": "Continues historical approaches for whites and mentions iron-bearing western springs, pine turpentine and oak bark; does not establish safety of these remedies."
+      },
+      {
+        "page": 358,
+        "text": "Closes whites with a mineral-water imitation and names uterine polyp as another possible explanation; opens pregnancy with placenta, membranes, fluid and cord."
+      },
+      {
+        "page": 359,
+        "text": "Describes early fetal development with Gunn’s historical estimates and observations of cardiac movement."
+      },
+      {
+        "page": 360,
+        "text": "Discusses fetal position changes, quickening and rise of the uterus as pregnancy advances, alongside historical diagnosis."
+      },
+      {
+        "page": 361,
+        "text": "Discusses labor onset, variations in reported waters, placenta size and historical cord anatomy; the text reverses the modern count of umbilical arteries and veins."
+      },
+      {
+        "page": 362,
+        "text": "Completes fetal circulation as then described and surveys possible pregnancy signs, including nausea, missed courses and breast changes."
+      },
+      {
+        "page": 363,
+        "text": "Acknowledges that symptoms such as missed courses may be deceptive; discusses quickening and distinguishes what he calls falling down of the womb."
+      },
+      {
+        "page": 364,
+        "text": "Opens pregnancy cautions and emphasizes bowel care through historical theories of irritation and evacuation; compares purges with the house equipment of the period."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d365",
+    "title": "Gunn: Pregnancy complaints, childbirth and the postpartum period",
+    "book": "gunn-1834",
+    "first": 365,
+    "last": 401,
+    "method": "Read full substantive OCR in digital leaf order. Historical context and terminology are summarized without unsafe doses or techniques. Digital leaf 336 has no OCR and appears to be the reverse of a section title; its image is not yet checked.",
+    "pages": [
+      {
+        "page": 365,
+        "text": "Concludes pregnancy cautions in religious and temperamental terms, and begins the diseases of pregnancy under his theories of bowel regularity and organ sympathy."
+      },
+      {
+        "page": 366,
+        "text": "Describes cravings and presents now-rejected maternal-impression ideas, using stories about compulsive theft to launch a wider argument."
+      },
+      {
+        "page": 367,
+        "text": "Digresses into irresistible impulses and medical jurisprudence, questioning punishment and capital punishment in a period discussion of partial mental disorder."
+      },
+      {
+        "page": 368,
+        "text": "Presents a counterexample in which pregnancy coincided with reduced theft impulses, then opens historical notes on nausea early in pregnancy."
+      },
+      {
+        "page": 369,
+        "text": "Finishes pregnancy nausea preparations; discusses wind-related colic and starts headache and drowsiness."
+      },
+      {
+        "page": 370,
+        "text": "Contrasts historical circulation explanations for headache in different constitutions, and treats heartburn as arising from acidity in some cases."
+      },
+      {
+        "page": 371,
+        "text": "Continues heartburn, associates leg swelling with pressure from the enlarged womb, and records timing and location of cramps."
+      },
+      {
+        "page": 372,
+        "text": "Finishes cramps; differentiates frequent urge from painful retention and gives an anatomical account of pressure on the bladder."
+      },
+      {
+        "page": 373,
+        "text": "Continues retention, referring persistent cases to a physician; opens disturbed sleep and breathlessness late in pregnancy."
+      },
+      {
+        "page": 374,
+        "text": "Finishes disturbed sleep, discusses piles alongside constipation, and opens false pains that resemble labor."
+      },
+      {
+        "page": 375,
+        "text": "Distinguishes so-called false pains from labor by cervical change in Gunn’s account; opens flooding and stresses skilled attendance for dangerous bleeding."
+      },
+      {
+        "page": 376,
+        "text": "Lists placental separation among possible reasons for hemorrhage and distinguishes bleeding sources within his period reasoning."
+      },
+      {
+        "page": 377,
+        "text": "Finishes the flooding account, recognizing risk of recurrence and life-threatening bleeding. Historical invasive and chemical measures are not reproduced."
+      },
+      {
+        "page": 378,
+        "text": "Defines miscarriage or abortion by early expulsion and lists contemporary explanations and signs, mixing observations with historically unreliable theories."
+      },
+      {
+        "page": 379,
+        "text": "Traces progression of bleeding and pain in miscarriage and discusses what Gunn distinguished as non-intervention and historic supportive measures."
+      },
+      {
+        "page": 380,
+        "text": "Credits Beard for a historical intervention in severe hemorrhage. This leaf concerns invasive management and is summarized without technique."
+      },
+      {
+        "page": 381,
+        "text": "Continues Beard’s description of the historical emergency and Gunn’s focus on judgment, caution and avoiding force."
+      },
+      {
+        "page": 382,
+        "text": "Concludes severe flooding and advises experienced help; opens labor by describing contractions and the bloody show followed by cervical opening."
+      },
+      {
+        "page": 383,
+        "text": "Distinguishes earlier pains from bearing-down efforts and explicitly argues against hurrying ordinary labor with premature intervention."
+      },
+      {
+        "page": 384,
+        "text": "Discusses membrane rupture, slow birth and injury from force, then turns to the newborn, cord and placenta in historical practice."
+      },
+      {
+        "page": 385,
+        "text": "Warns that forced placental removal could cause hemorrhage and lasting injury, then discusses historic care of newborns and uterine contractions following birth."
+      },
+      {
+        "page": 386,
+        "text": "Continues retained-placenta history; discusses difficult labor, including headache and visual disturbance preceding convulsions, and opens the twins chapter."
+      },
+      {
+        "page": 387,
+        "text": "Discusses difficulty recognizing twins before birth and historic obstetric reasoning about a second delivery and possible presentations."
+      },
+      {
+        "page": 388,
+        "text": "Finishes twins and opens plain-language Directions for Midwives, emphasizing responsibility, restraint and escalation when in doubt."
+      },
+      {
+        "page": 389,
+        "text": "Continues the historical midwife sequence with signs of cervical change, membrane observations, and concern about tearing and excessive force."
+      },
+      {
+        "page": 390,
+        "text": "Discusses the historical interval before cutting the cord and then emphasizes bleeding risk if an adherent placenta is pulled away prematurely."
+      },
+      {
+        "page": 391,
+        "text": "Concludes midwife directions; opens post-labor nursing and describes delayed lactation after substantial blood loss, alongside period bandaging and purging."
+      },
+      {
+        "page": 392,
+        "text": "Discusses early confinement after birth and criticizes overheating and closing off fresh air; includes obsolete theories about lochia and fever."
+      },
+      {
+        "page": 393,
+        "text": "Defines lochia, discusses the changing color of postpartum discharge, and considers fainting and chills separately, notably checking for hemorrhage."
+      },
+      {
+        "page": 394,
+        "text": "Explains after-pains as uterine contractions and records inflammation and swelling after difficult birth with obsolete preparations."
+      },
+      {
+        "page": 395,
+        "text": "Describes painful breast distention, marks possible abscess and then treats so-called milk fever as a change associated with milk production."
+      },
+      {
+        "page": 396,
+        "text": "Finishes milk fever; distinguishes postpartum swelled leg by localized pain and swelling with systemic signs, and opens puerperal fever."
+      },
+      {
+        "page": 397,
+        "text": "Describes timing, chills, heat, thirst and severe abdominal tenderness after delivery; includes historically incorrect causes and urges immediate assistance."
+      },
+      {
+        "page": 398,
+        "text": "Distinguishes severe childbed fever with dark tongue and purple spots from its initial phase within period ‘typhus’ theory; documents unsafe remedies without directions."
+      },
+      {
+        "page": 399,
+        "text": "Discusses historical nourishment and tonics and starts collecting testimonials for turpentine after dissatisfaction with bleeding."
+      },
+      {
+        "page": 400,
+        "text": "Compares Payne’s two case accounts, including an episode of altered mental state, and begins Lucas’s Georgia report after prolonged labor."
+      },
+      {
+        "page": 401,
+        "text": "Finishes Lucas’s report and Gunn’s favorable historical conclusion about turpentine, which is not established by the case reports."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d402",
+    "title": "Gunn: Opening of children’s diseases and newborn care",
+    "book": "gunn-1834",
+    "first": 402,
+    "last": 405,
+    "method": "Read full substantive OCR in digital leaf order. Historical context and terminology are summarized without unsafe doses or techniques. Digital leaf 336 has no OCR and appears to be the reverse of a section title; its image is not yet checked.",
+    "pages": [
+      {
+        "page": 402,
+        "text": "Opens diseases of children by admitting uncertainty about intestinal irritability and criticizing routine sedation with opium-containing proprietary cordials and drops."
+      },
+      {
+        "page": 403,
+        "text": "Continues infant feeding critique and introduces historical ‘still born’ descriptions for babies born with no apparent signs of life."
+      },
+      {
+        "page": 404,
+        "text": "Continues old resuscitation efforts and distinguishes dusky appearance and poor breathing; transitions to newborn washing customs."
+      },
+      {
+        "page": 405,
+        "text": "Challenges scrubbing away the newborn’s natural coating or rubbing with spirits, and discusses the role he attributed to this protective covering."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d406",
+    "title": "Gunn: Children’s conditions, contagion and intestinal worms",
+    "book": "gunn-1834",
+    "first": 406,
+    "last": 433,
+    "method": "Read the source transcription in digital leaf order. The notes describe historical reasoning without unsafe doses or techniques.",
+    "pages": [
+      {
+        "page": 406,
+        "text": "Finishes newborn washing with a comparison to contemporary maternity institutions, then defines meconium and connects its passage with first milk."
+      },
+      {
+        "page": 407,
+        "text": "Continues first stool and distinguishes possible anatomical obstruction from delayed passage; begins the historical congenital-condition section."
+      },
+      {
+        "page": 408,
+        "text": "Finishes newborn hernia and discusses tongue-tie, warning that some infants had undergone unnecessary procedures; distinguishes cleft lip from extension into palate."
+      },
+      {
+        "page": 409,
+        "text": "Discusses early repair of cleft lip and the observations that guided old surgery; opens clubfoot, emphasizing age and tissue flexibility."
+      },
+      {
+        "page": 410,
+        "text": "Argues for children’s exercise and open air in opposition to constant indoor confinement, embedding those views in a period theory of hardening."
+      },
+      {
+        "page": 411,
+        "text": "Discusses moisture-related chafing and begins snuffles and red gum, distinguishing nasal blockage during feeding from an early infant rash."
+      },
+      {
+        "page": 412,
+        "text": "Finishes red gum and describes yellow gum by skin color, urine and sleepiness; opens thrush, describing painful feeding and white mouth patches."
+      },
+      {
+        "page": 413,
+        "text": "Uses a comparison with milk curds to describe thrush, offers an obsolete acidity explanation, then distinguishes constipation from normal variation."
+      },
+      {
+        "page": 414,
+        "text": "Continues historical infant constipation and theories about food and maternal milk, then begins infant colic."
+      },
+      {
+        "page": 415,
+        "text": "Acknowledges temporary relief and recurrence with opium cordials, quotes contemporary authorities and describes crying with knees drawn up."
+      },
+      {
+        "page": 416,
+        "text": "Continues food/acidity interpretation of infant colic, then describes early sore eyes and possible vision damage, giving historical explanations."
+      },
+      {
+        "page": 417,
+        "text": "Finishes discussion of sore eyes; describes drooling, mouthing, tender gums and disrupted sleep alongside the many illnesses then blamed on teething."
+      },
+      {
+        "page": 418,
+        "text": "Continues teething theories, promoting historic evacuations and describing an unsafe dental intervention without directions."
+      },
+      {
+        "page": 419,
+        "text": "Distinguishes abrupt from gradually developing infant convulsions, noting color change, eye movement, clenched hands and a drowsy recovery."
+      },
+      {
+        "page": 420,
+        "text": "Continues historical seizure explanations and opens croup as a rapidly worsening condition with hard breathing, coughing and risk of suffocation."
+      },
+      {
+        "page": 421,
+        "text": "Illustrates the sharp crowing sound and progression of airway difficulty in croup; summarizes the period treatment dispute without giving techniques."
+      },
+      {
+        "page": 422,
+        "text": "Continues croup and quotes John D. Goodman of Charlottesville on a remedy he adopted after a household experience, illustrating reliance on anecdote."
+      },
+      {
+        "page": 423,
+        "text": "Finishes the Goodman account and discusses fever in children through the author’s broad irritability theory."
+      },
+      {
+        "page": 424,
+        "text": "Describes scald head by crusts and sticky discharge; opens cholera infantum with striking seasonal patterns and geographic observations."
+      },
+      {
+        "page": 425,
+        "text": "Rejects teething as the sole cause of cholera infantum and describes summer onset, sudden vomiting and diarrhea, severe thirst and rapid wasting."
+      },
+      {
+        "page": 426,
+        "text": "Continues severe infantile summer diarrhea with sunken eyes, restlessness and stool changes; records historical treatments of limited basis without instructions."
+      },
+      {
+        "page": 427,
+        "text": "Closes the childhood summer disorder and opens contagious whooping cough with note of winter and spring patterns, noisy breathing and mucus."
+      },
+      {
+        "page": 428,
+        "text": "Continues whooping cough and quotes Robertson’s historical practice; opens measles with respiratory signs and rash spreading from face and neck."
+      },
+      {
+        "page": 429,
+        "text": "Closes measles, notes possible simultaneous whooping cough, and begins worm classification with the long roundworm."
+      },
+      {
+        "page": 430,
+        "text": "Catalogues threadworms and tapeworms by appearance and site with original names, while retaining historical inaccuracies about sizes and behavior."
+      },
+      {
+        "page": 431,
+        "text": "Continues broad tapeworm and fluke; credits Robley Dunglison and acknowledges uncertainty about origins, despite obsolete dietary theories."
+      },
+      {
+        "page": 432,
+        "text": "Completes the worm symptom list and records period agents such as Carolina pink root; notes eye irritation suspected from a co-collected root."
+      },
+      {
+        "page": 433,
+        "text": "Concludes childhood worms with Gunn’s period rationale for preventing recurrence and European claims about charcoal."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d434",
+    "title": "Gunn: Domestic materia medica: evidence, trade and identifications",
+    "book": "gunn-1834",
+    "first": 434,
+    "last": 457,
+    "method": "Read the source transcription in digital leaf order. The notes describe historical reasoning without unsafe doses or techniques.",
+    "pages": [
+      {
+        "page": 434,
+        "text": "Transition to the materia medica: Gunn tells subscribers the book exceeded its promised length and says he will omit plants included solely to fill space."
+      },
+      {
+        "page": 435,
+        "text": "Introduces Seneca snakeroot through John Tenant’s account of Indigenous knowledge, admits doubt about rattlesnake efficacy and cites its newer reputation for pleurisy, dropsy and croup."
+      },
+      {
+        "page": 436,
+        "text": "Continues historical applications of Seneca root, including menstrual obstruction and other period indications, while noting stomach intolerance."
+      },
+      {
+        "page": 437,
+        "text": "Concludes Seneca root with Hartshorn and dropsy claims; opens sassafras, noting its roots, bark, flowers and distilled oil in western practice; begins sarsaparilla."
+      },
+      {
+        "page": 438,
+        "text": "Follows recurrent debate and changing opinion of sarsaparilla, including historical accounts of skin, liver and stomach complaints and mercury harm."
+      },
+      {
+        "page": 439,
+        "text": "Compares imported and western sarsaparilla by root appearance and then introduces Jimson weed under several names and an early colonial poisoning narrative."
+      },
+      {
+        "page": 440,
+        "text": "Continues Beverley’s soldiers’ poisoning story and begins Storck’s contrasting eighteenth-century self-experiment with thorn apple."
+      },
+      {
+        "page": 441,
+        "text": "Describes Storck’s contrapuntal hypothesis about delirium and reports one child’s case, which does not establish efficacy or modern safety."
+      },
+      {
+        "page": 442,
+        "text": "Continues a second hospital case in which agitation improved but dizziness persisted, followed by death and a postmortem comparison of findings."
+      },
+      {
+        "page": 443,
+        "text": "Finishes Storck’s case and Gunn’s argument against importing costly drugs where local alternatives exist. Calls thorn apple a powerful narcotic poison despite historical medicinal enthusiasm."
+      },
+      {
+        "page": 444,
+        "text": "Lists named and unnamed authorities for period thorn-apple use, describing interest in epilepsy, sciatica, asthma and painful swellings without reproducing methods."
+      },
+      {
+        "page": 445,
+        "text": "Finishes the thorn-apple entry and begins dogwood, preferring fresh local bark to imported Peruvian bark partly because of possible adulteration."
+      },
+      {
+        "page": 446,
+        "text": "Describes dogwood dental sticks, mentions Black users in the American South and Caribbean and Indigenous use of flowers, and records veterinary and ink uses."
+      },
+      {
+        "page": 447,
+        "text": "Finishes dogwood and introduces Carolina pink root with Cherokee attribution, Knoxville trade and a description of color, leaves and roots."
+      },
+      {
+        "page": 448,
+        "text": "Continues the historical worm remedy and reports eye irritation, noting another plant could be mistaken for or gathered with it; mentions Barton’s other use."
+      },
+      {
+        "page": 449,
+        "text": "Introduces alum root as a strong historical astringent and switches to trade in Tennessee ginseng, describing shipment east and onward to China."
+      },
+      {
+        "page": 450,
+        "text": "Finishes ginseng by contrasting trade reputation with physicians’ modest characterization; introduces tobacco as a familiar cultivated plant and cites Barton."
+      },
+      {
+        "page": 451,
+        "text": "Continues tobacco with historical uses, then distinguishes two ideas of abdominal dropsy and starts Cutbush’s case with widely conflicting diagnoses."
+      },
+      {
+        "page": 452,
+        "text": "Continues Cutbush’s account, discussing lack of palpable fluid fluctuation, prior failure of mercury and systemic signs after tobacco exposure."
+      },
+      {
+        "page": 453,
+        "text": "Connects tobacco’s striking weakness and muscle relaxation with its historical use; begins Gunn’s own experience of severe colic and constipation."
+      },
+      {
+        "page": 454,
+        "text": "Finishes Gunn’s adverse tobacco account with profound weakness, sweating and trouble breathing; warns of its strength, then introduces uva ursi."
+      },
+      {
+        "page": 455,
+        "text": "Describes bearberry using flower and seed characteristics to distinguish it from bilberry; recounts claimed urinary uses and disputes North American identity."
+      },
+      {
+        "page": 456,
+        "text": "Continues the identification disagreement and starts a case about painful or suppressed urination, with symptoms reportedly improving."
+      },
+      {
+        "page": 457,
+        "text": "Concludes uva ursi case reports, including a patient whose symptoms improved even though examination still found his bladder stone."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-d458",
+    "title": "Gunn: Domestic materia medica: slippery elm through senna",
+    "book": "gunn-1834",
+    "first": 458,
+    "last": 480,
+    "method": "Read the source transcription in digital leaf order. The notes describe historical reasoning without unsafe doses or techniques.",
+    "pages": [
+      {
+        "page": 458,
+        "text": "Praises slippery elm inner bark for mucilage and describes historical wound and bowel uses, including a Revolutionary War account; opens Jerusalem oak."
+      },
+      {
+        "page": 459,
+        "text": "Identifies Jerusalem oak as the source of wormseed oil, warns against adulteration with turpentine, and begins pennyroyal."
+      },
+      {
+        "page": 460,
+        "text": "Distinguishes English and American pennyroyal despite a shared name, describes regional dittany uses and introduces mayapple with several aliases."
+      },
+      {
+        "page": 461,
+        "text": "Describes mayapple leaf, fruit and root distinctions and contrasts its historical reputation as a purge with jalap; do not use as a harvesting or dosing guide."
+      },
+      {
+        "page": 462,
+        "text": "Describes leafless beechdrops under beeches and relates the cancer remedy’s Fort Pitt history. Quotes Rush reporting failures and injuries as well as successes."
+      },
+      {
+        "page": 463,
+        "text": "Continues the beechdrops story with Rush’s discovery that the powder was compounded with arsenic; opens tulip-tree poplar and gives its botanical name."
+      },
+      {
+        "page": 464,
+        "text": "Discusses tulip-tree bark as a period substitute for imported Peruvian bark between fever bouts, and quotes Young about several historical uses."
+      },
+      {
+        "page": 465,
+        "text": "Finishes Young’s observations and introduces spicewood, also called spice berry or fever bush, and its regional reputation."
+      },
+      {
+        "page": 466,
+        "text": "Admits uncertainty about specifically which Indigenous complaints were treated with spicewood, then describes boneset’s leaves, flowers and wet habitat."
+      },
+      {
+        "page": 467,
+        "text": "Continues boneset and its alternate name ague weed, distinguishing its period stimulating profile from Peruvian bark."
+      },
+      {
+        "page": 468,
+        "text": "References Hopkins’s New Jersey fever practice alongside claims about rheumatism; distinguishes historical use reports from evidence of modern efficacy."
+      },
+      {
+        "page": 469,
+        "text": "Introduces blackberry bush and differentiates historical root preparations from culinary-type fruit forms; describes its reputation for diarrhea."
+      },
+      {
+        "page": 470,
+        "text": "Compares button snakeroot with Seneca root, adds hops and its reported effect on sleep, and begins the cultivated chamomile entry."
+      },
+      {
+        "page": 471,
+        "text": "Discusses chamomile as a bitter, gives historical differences in how it was used, and adds chinkapin/dwarf chestnut bark."
+      },
+      {
+        "page": 472,
+        "text": "Identifies foxglove as Digitalis and notes reported effects on pulse and its use in period theories of hemorrhage and inflammation."
+      },
+      {
+        "page": 473,
+        "text": "Continues foxglove with a historical distinction between diffuse swelling and cavity fluid, warns about poison effects, and opens imported ipecac."
+      },
+      {
+        "page": 474,
+        "text": "Describes imported ipecac’s wrinkled ringed root, brittle outer bark, historical adoption account and its reputation as an emetic."
+      },
+      {
+        "page": 475,
+        "text": "Continues distinctions between ipecac as an emetic and as a smaller-amount historical expectorant or sweating agent, and introduces tansy."
+      },
+      {
+        "page": 476,
+        "text": "Touches on tansy’s garden uses and historical applications, then discusses sage, rue and balm in older sweating and fever practice."
+      },
+      {
+        "page": 477,
+        "text": "Describes American columbo, including Marietta columbo and wild columbo names, and surveys historical digestive indications for its bitter root."
+      },
+      {
+        "page": 478,
+        "text": "Continues columbo and begins bloodroot/puccoon, describing red sap, a lone white flower and early bloom; follows with notes on old toxicity distinctions."
+      },
+      {
+        "page": 479,
+        "text": "Compares bloodroot with Seneca and foxglove and gives an account of its broad historical uses, such as croup and jaundice, without reproducing formulas."
+      },
+      {
+        "page": 480,
+        "text": "Closes bloodroot with nasal polyp and tetter claims, then opens the comparison between imported senna and a domestic plant with the same common name."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-local-botany",
+    "book": "gunn-1834",
+    "title": "Plants, trade, and American substitutes",
+    "first": 481,
+    "last": 502,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 481,
+        "text": "Opens the senna entry with the Alexandria name, the Nile trade and a historical account of harvesting and commerce."
+      },
+      {
+        "page": 482,
+        "text": "Warns of adulteration in the commercial senna trade and contrasts imported leaf with the American plant Gunn favored."
+      },
+      {
+        "page": 483,
+        "text": "Describes American senna by leaf arrangement and branching and invokes Benjamin Smith Barton’s hospital experience as historical support."
+      },
+      {
+        "page": 484,
+        "text": "Closes Gunn’s purgative discussion of senna and begins manna by explaining that its name denotes a gift."
+      },
+      {
+        "page": 485,
+        "text": "Distinguishes the finest and lesser commercial grades of manna by color, stickiness and texture and compares its source with tapped maple sap."
+      },
+      {
+        "page": 486,
+        "text": "Records Gunn’s opinion of white walnut or butternut bark before moving to rhubarb and the question of domestic cultivation."
+      },
+      {
+        "page": 487,
+        "text": "Uses a Knoxville garden as evidence that rhubarb could grow locally and sets out the imported varieties familiar in the trade."
+      },
+      {
+        "page": 488,
+        "text": "Distinguishes commercial rhubarb by texture and color and discusses the tension Gunn perceived between its astringent and purgative actions."
+      },
+      {
+        "page": 489,
+        "text": "Concludes rhubarb and opens Indian physic through its geographic range and the appearance of its shoots."
+      },
+      {
+        "page": 490,
+        "text": "Describes the perennial root of Indian physic and moves to a distinct plant sold or described as American ipecacuanha."
+      },
+      {
+        "page": 491,
+        "text": "Uses the three-part leaf and spring flowering as historical points of identification and attributes comparative experiments to Barton."
+      },
+      {
+        "page": 492,
+        "text": "Explains the appeal of an American alternative to imported ipecacuanha in the face of possible adulteration; begins butterfly weed."
+      },
+      {
+        "page": 493,
+        "text": "Distinguishes butterfly weed from look-alike plants by blossom color and seed down; discusses its traditional use under the name pleurisy root."
+      },
+      {
+        "page": 494,
+        "text": "Continues the old account of pleurisy root and quotes authorities who classified it by its perceived effects on perspiration and the respiratory system."
+      },
+      {
+        "page": 495,
+        "text": "Traces jalap’s commercial name to Xalapa and discusses the historical root’s use and reputation."
+      },
+      {
+        "page": 496,
+        "text": "Continues the comparison of plants described as jalap or its substitutes, and reports a period observation used to argue for a domestic alternative."
+      },
+      {
+        "page": 497,
+        "text": "Describes prickly ash by the delayed sensation produced by its bark and documents its historical associations with toothache and rheumatism."
+      },
+      {
+        "page": 498,
+        "text": "Discusses an acrid three-leaved root and the author’s historical classification of it among expectorant materials."
+      },
+      {
+        "page": 499,
+        "text": "Discusses wild cherry bark and also warns that the tree’s wilted leaves could poison cattle before opening the next entry."
+      },
+      {
+        "page": 500,
+        "text": "Describes the next bitter root by its opposing leaves and flower clusters, then turns to the related but separate horse mint entry."
+      },
+      {
+        "page": 501,
+        "text": "Distinguishes peppermint as a historically classified carminative and then introduces ginger as a plant of warm climates."
+      },
+      {
+        "page": 502,
+        "text": "Discusses grading ginger by the character of its rhizome before turning to Gunn's extended account of opium."
+      }
+    ],
+    "threads": [
+      {
+        "page": 481,
+        "topic": "gunn34-senna-trade",
+        "label": "Alexandria senna and the problem of adulteration",
+        "text": "Gunn traces the commercial name to Mediterranean trade, warns that imports were sometimes mixed with other leaves and compares American senna through natural history and the published example of Benjamin Smith Barton."
+      },
+      {
+        "page": 484,
+        "topic": "gunn34-manna-grades",
+        "label": "Why apothecaries graded manna by feel and color",
+        "text": "The manual describes the best commercial grade as pale, brittle and crumbly, and contrasts it with darker sticky grades. It compares the source with sap from tapped maple trees."
+      },
+      {
+        "page": 486,
+        "topic": "gunn34-domestic-rhubarb",
+        "label": "Rhubarb in the Knoxville garden",
+        "text": "Gunn reports seeing rhubarb flourishing locally and uses that example to argue that North American cultivation could reduce dependence on imported medicinal plants."
+      },
+      {
+        "page": 492,
+        "topic": "gunn34-butterfly-weed",
+        "label": "Butterfly weed or pleurisy root in Gunn",
+        "text": "Gunn distinguishes the plant by conspicuous flowers and downy seeds. The period name pleurisy root also records why historical practitioners discussed it alongside complaints of the chest and lungs."
+      }
+    ]
+  },
+  {
+    "id": "gunn-1834-plant-trade",
+    "book": "gunn-1834",
+    "title": "Opium in historical commerce and the closing plant entries",
+    "first": 503,
+    "last": 513,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 503,
+        "text": "Distinguishes traded Turkish from Indian opium by quality, texture and look; notes its inclusion in popular proprietary medicines."
+      },
+      {
+        "page": 504,
+        "text": "Argues for a domestic supply of commercial drugs and discusses the poppy as a crop in the context of the international opium trade."
+      },
+      {
+        "page": 505,
+        "text": "Quotes a Harrisburg address by Webster Lewis and a separate argument for domestic manufacture with reference to overseas commerce."
+      },
+      {
+        "page": 506,
+        "text": "Compares the mental effects attributed to opium and alcohol, using language that documents historical attitudes rather than treatment."
+      },
+      {
+        "page": 507,
+        "text": "Contrasts the short-lived feelings Gunn attributed to opium with effects he described following habituation and intoxication."
+      },
+      {
+        "page": 508,
+        "text": "Closes the opium account and introduces garden lettuce extract as a substance that nineteenth-century authors compared with it."
+      },
+      {
+        "page": 509,
+        "text": "Distinguishes two garden lettuce varieties and records the period analogy between the milky plant juice and opium."
+      },
+      {
+        "page": 510,
+        "text": "Separates the leaves, flowers and gum of the peach tree in the historical account, then introduces castor oil as a distinct plant product."
+      },
+      {
+        "page": 511,
+        "text": "Compares the characteristics of commercial castor oils and discusses which parts of the plant were used; no extraction directions given here."
+      },
+      {
+        "page": 512,
+        "text": "Concludes castor oil, considers the limited palliative role Gunn attributed to a separate common cough remedy and begins the section on preservation."
+      },
+      {
+        "page": 513,
+        "text": "Explains why Gunn distinguished drying conditions for roots, herbs, and flowers and why visible color was considered worth preserving."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-historical-instruments",
+    "book": "gunn-1834",
+    "title": "Historical apparatus and obsolete surgical practices",
+    "first": 514,
+    "last": 530,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 514,
+        "text": "Begins sulphurous fumigation and relates a long-standing complaint through a physician’s historical reports, not current therapy."
+      },
+      {
+        "page": 515,
+        "text": "Continues the period discussion and compares fumigation in the chapter with simpler warm baths."
+      },
+      {
+        "page": 516,
+        "text": "Introduces bloodletting as practiced in Gunn’s day and acknowledges the need for knowledge of blood vessels and avoidance of harm."
+      },
+      {
+        "page": 517,
+        "text": "Facsimile-verified plate titled Arteries of the Arm, with red vessels superimposed on a figure of the arm."
+      },
+      {
+        "page": 518,
+        "text": "Facsimile-verified blank reverse of the arterial plate; stains and show-through are visible."
+      },
+      {
+        "page": 519,
+        "text": "Continues bloodletting by distinguishing puncture sites and finishes with the author’s transition to related practices."
+      },
+      {
+        "page": 520,
+        "text": "Discusses cup-based bloodletting and introduces related historical distinctions between venous and arterial approaches."
+      },
+      {
+        "page": 521,
+        "text": "Contrasts the feel or behavior Gunn associated with arteries and veins, then turns to historical clysters."
+      },
+      {
+        "page": 522,
+        "text": "Relates an anecdote in which Gunn credited a rectal preparation after other measures had failed."
+      },
+      {
+        "page": 523,
+        "text": "Discusses slippery elm among materials used and compares the effects Gunn expected from different formulations."
+      },
+      {
+        "page": 524,
+        "text": "Describes chronic constipation as it appeared in Gunn’s household practice and connects it to discomfort and general mood."
+      },
+      {
+        "page": 525,
+        "text": "Includes a period apparatus innovation described as a pewter syringe and places it in the wider setting of household self-treatment."
+      },
+      {
+        "page": 526,
+        "text": "Introduces friction or rubbing as a historical practice and records how Gunn explained its effects."
+      },
+      {
+        "page": 527,
+        "text": "Discusses the cases Gunn associated with long-standing artificial drainage, an obsolete historical practice."
+      },
+      {
+        "page": 528,
+        "text": "Continues the obsolete practice, distinguishing a blister from other types of artificially maintained discharge."
+      },
+      {
+        "page": 529,
+        "text": "Begins urinary catheterization in the period surgery section and describes traditional instruments."
+      },
+      {
+        "page": 530,
+        "text": "Continues the historic urinary instrument account and records physical limitations and danger in use."
+      }
+    ],
+    "threads": [
+      {
+        "page": 517,
+        "topic": "gunn34-arterial-plate",
+        "label": "The arm’s arteries in color",
+        "text": "The original volume interrupts the historical surgery chapter with an illustration color-marking the major vessels of the arm. The digital plate and its blank reverse are preserved in the NLM facsimile."
+      }
+    ]
+  },
+  {
+    "id": "gunn-1834-dispensatory",
+    "book": "gunn-1834",
+    "title": "Gunn’s household dispensatory and closing remarks",
+    "first": 531,
+    "last": 556,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 531,
+        "text": "Opens the dispensatory by contrasting the many substances known to physicians with the relatively small number they actually used."
+      },
+      {
+        "page": 532,
+        "text": "Discusses the variable effects of medicines in terms of habit and patient constitution and signals the start of named preparation categories."
+      },
+      {
+        "page": 533,
+        "text": "Begins the catalogue of preparations assigned to emetics and refers to single materials as well as old compounds."
+      },
+      {
+        "page": 534,
+        "text": "Treats the stomach as a central organ in Gunn’s explanatory system and describes why he valued emetics."
+      },
+      {
+        "page": 535,
+        "text": "Continues the historical emetic discussion and notes that Gunn himself regarded some effects as troublesome."
+      },
+      {
+        "page": 536,
+        "text": "Moves into laxatives and purgatives and lists some old compound names."
+      },
+      {
+        "page": 537,
+        "text": "Catalogues several purgative names, showing that mineral salts and plants appeared together in the dispensatory."
+      },
+      {
+        "page": 538,
+        "text": "Continues with more entries, including charcoal and their assigned places in the early nineteenth-century repertoire."
+      },
+      {
+        "page": 539,
+        "text": "Continues the catalogue of historical purgatives, with salts and senna recurring in the naming."
+      },
+      {
+        "page": 540,
+        "text": "Closes the purgative group and defines stimulants by the effect Gunn attributed to them."
+      },
+      {
+        "page": 541,
+        "text": "Classifies a series of familiar substances by their historically intended stimulant or absorbent effects."
+      },
+      {
+        "page": 542,
+        "text": "Discusses circumstances in which stimulants were thought to worsen illness and introduces the extent of disagreement over timing."
+      },
+      {
+        "page": 543,
+        "text": "Moves from what he called stimulants into antispasmodics and includes asafetida among the historical materials."
+      },
+      {
+        "page": 544,
+        "text": "Discusses Peruvian bark and black snake root in adjacent entries on historically classified strength-restoring medicines."
+      },
+      {
+        "page": 545,
+        "text": "Continues the tonic entries, often noting individual tolerance and distinguishing severe from long-standing cases."
+      },
+      {
+        "page": 546,
+        "text": "Discusses a wide range of bitter herbs, including wormwood, tansy and chamomile, in one historical grouping."
+      },
+      {
+        "page": 547,
+        "text": "Places iron among the period remedies for which processing and patient context mattered."
+      },
+      {
+        "page": 548,
+        "text": "Discusses a group called sudorifics according to the observable response intended by the author."
+      },
+      {
+        "page": 549,
+        "text": "Turns to local applications that the author classified as keeping the surface soft versus those meant to provoke a stronger reaction."
+      },
+      {
+        "page": 550,
+        "text": "Records the trade and historical use of plasters and notes an imported material associated with blistering."
+      },
+      {
+        "page": 551,
+        "text": "Creates a separate mercury section and distinguishes calomel from a preparation known as Blue Pill."
+      },
+      {
+        "page": 552,
+        "text": "Continues the mercury heading with ointment and other old preparations before comparing their historical reputations."
+      },
+      {
+        "page": 553,
+        "text": "Gunn directly addresses his readers, thanks them for support and explains the organizing aim of his domestic book."
+      },
+      {
+        "page": 554,
+        "text": "Returns to the argument that domestic roots and herbs could replace costly or harsh imported remedies."
+      },
+      {
+        "page": 555,
+        "text": "Connects conservative practice, patient disposition and the author's thoughts on the influence of mind on illness."
+      },
+      {
+        "page": 556,
+        "text": "Continues Gunn’s final remarks on chronic illness and on relying on fewer, less distressing remedies."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-injuries",
+    "book": "gunn-1834",
+    "title": "Historical classification of accidents and injuries",
+    "first": 557,
+    "last": 585,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 557,
+        "text": "Begins Accidents by considering blows and temporary loss of consciousness; cites rubbing among now-historical approaches."
+      },
+      {
+        "page": 558,
+        "text": "Includes accidents seen by the author and begins the problem of what was possible before skilled surgical help arrived."
+      },
+      {
+        "page": 559,
+        "text": "Distinguishes a bruise or swelling from fracture and points out that more than one injury can occur at the same site."
+      },
+      {
+        "page": 560,
+        "text": "Opens Wounds with a classification distinguishing clean, punctured and blunt or projectile injury."
+      },
+      {
+        "page": 561,
+        "text": "Continues historical discussion of vessels and bleeding, using period surgical instruments as examples."
+      },
+      {
+        "page": 562,
+        "text": "Moves from initial bleeding to later inflammatory changes and explains why the author treated wounds differently when they could not close directly."
+      },
+      {
+        "page": 563,
+        "text": "Discusses reconciling tissue edges and why their tendency to separate mattered in the author's approach to wounds."
+      },
+      {
+        "page": 564,
+        "text": "Focuses on embedded foreign material and introduces a remembered case as evidence of the difficulty."
+      },
+      {
+        "page": 565,
+        "text": "Continues historical projectile injuries and remarks on the presence of cloth or other debris carried into a wound."
+      },
+      {
+        "page": 566,
+        "text": "Distinguishes superficial injuries from injuries traversing a cavity or organs, with reference to inflammation."
+      },
+      {
+        "page": 567,
+        "text": "Records an unusual historical recovery case involving penetrating injury and Gunn’s explanation of the course."
+      },
+      {
+        "page": 568,
+        "text": "Turns from wound types to injuries described by site, including wounds of the ears and nose."
+      },
+      {
+        "page": 569,
+        "text": "Includes repair of some wounds near the face and then begins injuries of the chest."
+      },
+      {
+        "page": 570,
+        "text": "Moves into abdominal or intestinal injuries; records exceptionally invasive practices as historical material only."
+      },
+      {
+        "page": 571,
+        "text": "Discusses an injury associated with jumping or falling and introduces the wider fracture topic."
+      },
+      {
+        "page": 572,
+        "text": "Begins fractures by looking at how they were recognized and then separates a fracture of the nose from other cases."
+      },
+      {
+        "page": 573,
+        "text": "Continues jaw and collarbone injuries, comparing the external signs of injury in each region."
+      },
+      {
+        "page": 574,
+        "text": "Opens the upper-limb fracture examples and uses fragments and splint positions to describe the period rationale."
+      },
+      {
+        "page": 575,
+        "text": "Continues through the arm and finger and raises different considerations when Gunn suspects a broken rib."
+      },
+      {
+        "page": 576,
+        "text": "Describes a period fracture apparatus made of several wooden elements and explains what it was intended to stabilize."
+      },
+      {
+        "page": 577,
+        "text": "Discusses limb-length comparison and gives an example of equipment associated with Philadelphia physician Philip Syng Physick."
+      },
+      {
+        "page": 578,
+        "text": "Finishes the long splint and describes the period attention to support and pressure at the joints."
+      },
+      {
+        "page": 579,
+        "text": "Concludes examples involving lower-limb fractures and bandaging before shifting to dislocations."
+      },
+      {
+        "page": 580,
+        "text": "Opens dislocations by distinguishing a joint displaced from its socket from a broken bone and noting difficulties of recognition."
+      },
+      {
+        "page": 581,
+        "text": "Uses jaw and shoulder cases to illustrate why the presenting shape varied by joint."
+      },
+      {
+        "page": 582,
+        "text": "Continues the shoulder and nearby arm joints, describing the circumstances in which period treatment became more difficult."
+      },
+      {
+        "page": 583,
+        "text": "Turns to dislocation of the hip and characterizes it as an injury for which elaborate historical equipment could be used."
+      },
+      {
+        "page": 584,
+        "text": "Moves from knee dislocation to lower parts of the limb and discusses co-existing tearing or other tissue injury."
+      },
+      {
+        "page": 585,
+        "text": "Defines compound accidents as combinations such as a fracture with dislocation and stresses that signs of more than one injury may coexist."
+      }
+    ],
+    "threads": [
+      {
+        "page": 559,
+        "topic": "gunn34-compound-injury",
+        "label": "What Gunn called a compound accident",
+        "text": "Gunn separates injuries occurring together from simple examples that can be discussed one body part at a time. His example considers a fracture and a dislocation in the same event."
+      }
+    ]
+  },
+  {
+    "id": "gunn-1834-surgery",
+    "book": "gunn-1834",
+    "title": "Historical surgical cases and equipment",
+    "first": 586,
+    "last": 596,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 586,
+        "text": "Opens amputation through the problem of deciding whether the operation was justified when professional help was unavailable."
+      },
+      {
+        "page": 587,
+        "text": "Lists the instruments and assistants that would form part of a period operation; no procedure supplied here."
+      },
+      {
+        "page": 588,
+        "text": "Continues the historical operation account, naming skin flaps as a separate consideration from the underlying limb."
+      },
+      {
+        "page": 589,
+        "text": "Discusses complications that could appear during a period operation, including vessels that were not easily recognized or controlled."
+      },
+      {
+        "page": 590,
+        "text": "Compares the historical anatomy of thigh and lower leg operations; the lower leg’s two bones are explicitly distinguished."
+      },
+      {
+        "page": 591,
+        "text": "Moves to injuries of the arm and forearm and notes that the forearm likewise contains two bones."
+      },
+      {
+        "page": 592,
+        "text": "Continues contemporary discussion of complications after operations, including renewed bleeding."
+      },
+      {
+        "page": 593,
+        "text": "Finishes the period account of tissue death and shifts to historic catheter use, with separate instruments identified by patient anatomy."
+      },
+      {
+        "page": 594,
+        "text": "Continues the historical catheter discussion and separates difficult from straightforward cases."
+      },
+      {
+        "page": 595,
+        "text": "Records a case in which bruising and swelling made attempted bladder drainage harder than expected."
+      },
+      {
+        "page": 596,
+        "text": "Closes with a case anecdote and Gunn’s notes on circumstances that made house calls difficult."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-scarlet-fever",
+    "book": "gunn-1834",
+    "title": "Gunn’s scarlet fever chapter",
+    "first": 597,
+    "last": 598,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 597,
+        "text": "Introduces scarlet fever through the recent western outbreaks Gunn observed and distinguishes its eruption and throat signs from measles."
+      },
+      {
+        "page": 598,
+        "text": "Follows the historical course of throat symptoms and includes Gunn’s treatment discussion without restating its formulas."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn-1834-cholera",
+    "book": "gunn-1834",
+    "title": "Epidemic cholera: spread, historical observations and debate",
+    "first": 599,
+    "last": 622,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 599,
+        "text": "Opens epidemic cholera by tracing the spread reported from Asia from 1817 onward and using burial totals to evoke scale."
+      },
+      {
+        "page": 600,
+        "text": "Explains which social circumstances Gunn thought accompanied higher mortality, reflecting his own contemporary assumptions about poverty and cleanliness."
+      },
+      {
+        "page": 601,
+        "text": "Calls the first stage premonitory symptoms and describes early bowel disturbance and discomfort before marked collapse."
+      },
+      {
+        "page": 602,
+        "text": "Cites experience from a large number of patients and explains why he chose to summarize accounts from multiple locales."
+      },
+      {
+        "page": 603,
+        "text": "Describes the altered appearance of skin and extremities during serious illness, contrasting observations from European reports."
+      },
+      {
+        "page": 604,
+        "text": "Distinguishes successive appearances of vomit and watery discharge in the period descriptive account."
+      },
+      {
+        "page": 605,
+        "text": "Discusses variation in vomiting and notes that its absence or cessation was not necessarily a reassuring sign."
+      },
+      {
+        "page": 606,
+        "text": "Notes that some rapidly fatal cases did not follow the expected sequence, so obvious purging was not the author's only concern."
+      },
+      {
+        "page": 607,
+        "text": "Describes painful cramps and their distribution, comparing several places and patient groups."
+      },
+      {
+        "page": 608,
+        "text": "Distinguishes changes in pulse and circulation at onset from the signs of later collapse."
+      },
+      {
+        "page": 609,
+        "text": "Concludes the descriptive comparison across Indian and European districts and opens a survey of proposed treatments."
+      },
+      {
+        "page": 610,
+        "text": "Acknowledges different apparent severity across places and presents early attention as the theme of Gunn's transition to practical discussion."
+      },
+      {
+        "page": 611,
+        "text": "Introduces discrepant reports from medical writers and notes that their proposed measures did not always agree."
+      },
+      {
+        "page": 612,
+        "text": "Quotes contemporaries on the difficulty of bloodletting when circulation failed and distinguishes supporting measures in the literature."
+      },
+      {
+        "page": 613,
+        "text": "Returns to signs of severe disease, including chest discomfort, difficulty breathing and spasms, in context of historic debates."
+      },
+      {
+        "page": 614,
+        "text": "Discusses several hot or irritating local applications proposed at the time, not contemporary cholera care."
+      },
+      {
+        "page": 615,
+        "text": "Records the role of attendants and moves through period approaches grouped under topical stimulation."
+      },
+      {
+        "page": 616,
+        "text": "Continues conversations about heat and cites a source connected with the British commission at Danzig."
+      },
+      {
+        "page": 617,
+        "text": "Compares conflicting historical ways physicians used mercury compounds rather than adopting any as an endorsed cure."
+      },
+      {
+        "page": 618,
+        "text": "Notes limited and inconsistent evidence and illustrates the problems of comparing outcomes by the stage of disease when a patient was first seen."
+      },
+      {
+        "page": 619,
+        "text": "Discusses varied outcomes attributed to stimulants and records Gunn’s warning that the results could be unfavorable."
+      },
+      {
+        "page": 620,
+        "text": "Discusses what some authorities thought irritated the digestive system further and notes different proposed routes of administering period preparations."
+      },
+      {
+        "page": 621,
+        "text": "Continues the survey of competing proposals and cites other medical writers rather than presenting evidence from a single trial."
+      },
+      {
+        "page": 622,
+        "text": "Contrasts positions on cold and warm drinks and closes the actual cholera chapter; the following pages are the sideways medicine tables."
+      }
+    ],
+    "threads": [
+      {
+        "page": 599,
+        "topic": "gunn34-cholera-opening",
+        "label": "Gunn's account of the early nineteenth-century cholera epidemic",
+        "text": "The chapter starts with reports of spread from 1817 and combines patient observations from many countries. Gunn separates geographic comparisons from his survey of the highly disputed period treatments."
+      },
+      {
+        "page": 601,
+        "topic": "gunn34-cholera-warning-signs",
+        "label": "Early signs and collapse in Gunn’s cholera chapter",
+        "text": "Gunn distinguishes early bowel trouble from later cramps and circulatory collapse. He notes that quickly fatal cases did not always show the expected sequence, an important detail in the historical description."
+      }
+    ]
+  },
+  {
+    "id": "gunn-1834-medicine-tables",
+    "book": "gunn-1834",
+    "title": "The original sideways tables of medicines",
+    "first": 623,
+    "last": 626,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 623,
+        "text": "First sideways original table leaf. The printed grid places medicine names alongside period classifications and measures; much OCR is badly misordered."
+      },
+      {
+        "page": 624,
+        "text": "Second sideways table leaf, with continuing columns; the actual facsimile confirms substantive printed content despite unreadable text ordering."
+      },
+      {
+        "page": 625,
+        "text": "Third sideways table leaf; original layout is visible while the public OCR recovers very little."
+      },
+      {
+        "page": 626,
+        "text": "Fourth and final searchable-position table leaf, confirmed by the facsimile; printed pagination ends at 604. It is a formulary table, not an alphabetical book index."
+      }
+    ],
+    "threads": [
+      {
+        "page": 623,
+        "topic": "gunn34-gunn-tables",
+        "label": "The sideways Tables of Medicines",
+        "text": "The final numbered leaves are four sideways printed tables. The transcription scrambles some columns; the facsimile establishes that these leaves contain period tabular content, not a printed book index."
+      }
+    ]
+  },
+  {
+    "id": "gunn-1834-rear-leaves",
+    "book": "gunn-1834",
+    "title": "NLM provenance and rear binding",
+    "first": 627,
+    "last": 632,
+    "method": "Reviewed digitized page text, distinguishing printed pagination from digital leaves and separating historical organization from practical directions.",
+    "pages": [
+      {
+        "page": 627,
+        "text": "Facsimile-verified unprinted rear leaf with age discoloration."
+      },
+      {
+        "page": 628,
+        "text": "Facsimile-verified unprinted rear leaf with age discoloration."
+      },
+      {
+        "page": 629,
+        "text": "Unprinted rear end leaf with a small handwritten mark, confirmed in the original."
+      },
+      {
+        "page": 630,
+        "text": "Unprinted marked rear end leaf, confirmed in the original."
+      },
+      {
+        "page": 631,
+        "text": "NLM gift bookplate naming the National Center for Homeopathy, not original authorial content."
+      },
+      {
+        "page": 632,
+        "text": "The worn mottled outer back cover of the digitized volume."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn1863-1-14",
+    "title": "Surviving preface and introduction",
+    "book": "gunn-1863",
+    "first": 1,
+    "last": 14,
+    "method": "Digital reader OCR by leaf. No surviving printed title asserted from marks or catalogue; historical anecdotes are not current evidence.",
+    "pages": [
+      {
+        "page": 1,
+        "text": "No OCR on the first digital position; leaf type unverified."
+      },
+      {
+        "page": 2,
+        "text": "Only isolated letter-like marks were extracted; no body text is legible."
+      },
+      {
+        "page": 3,
+        "text": "Only isolated letter-like marks were extracted; no body text is legible."
+      },
+      {
+        "page": 4,
+        "text": "OCR contains the mark WBA 1863, not a recoverable printed title leaf."
+      },
+      {
+        "page": 5,
+        "text": "The author introduces his Family Physician as an affordable guide in plain language and discusses how lack of knowledge leaves people exposed to quacks."
+      },
+      {
+        "page": 6,
+        "text": "Closes the preface by defending independent thinking about health and thanking supporters of earlier work."
+      },
+      {
+        "page": 7,
+        "text": "Opens the introduction with a religious interpretation of suffering and disease."
+      },
+      {
+        "page": 8,
+        "text": "Uses a pilgrim image to contrast present trials with future hopes."
+      },
+      {
+        "page": 9,
+        "text": "Reflects on prosperity and mortality and the contrast between worldly success and lasting happiness."
+      },
+      {
+        "page": 10,
+        "text": "Continues reflections on mortality and introduces sympathy for people facing hardship."
+      },
+      {
+        "page": 11,
+        "text": "Uses contemporary social examples and begins an account of physical expression and distress."
+      },
+      {
+        "page": 12,
+        "text": "Considers what changes in expression may convey and argues for active moral and intellectual improvement."
+      },
+      {
+        "page": 13,
+        "text": "Discusses self-education and regulation of desires, moral and physical."
+      },
+      {
+        "page": 14,
+        "text": "Concludes the introduction with Christian duty, peace of mind and immortality."
+      }
+    ],
+    "threads": [
+      {
+        "page": 5,
+        "topic": "gunn1863-plain-family-guide",
+        "label": "A Plain-Language Family Physician",
+        "text": "The surviving preface explains Gunn’s aim to supply an affordable household book without obscure professional wording. The opening scan has no recoverable printed title leaf."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-15-40",
+    "title": "General remarks: expectation, nursing and health education",
+    "book": "gunn-1863",
+    "first": 15,
+    "last": 40,
+    "method": "Digital reader OCR by leaf. No surviving printed title asserted from marks or catalogue; historical anecdotes are not current evidence.",
+    "pages": [
+      {
+        "page": 15,
+        "text": "Opens general remarks with usefulness and kindness and turns to the influence of the mind in health."
+      },
+      {
+        "page": 16,
+        "text": "Criticizes excessive drugging and discusses mental rest; begins a disturbing anecdote used to illustrate suggestion."
+      },
+      {
+        "page": 17,
+        "text": "Continues that anecdote about fear and bodily response and turns to trances."
+      },
+      {
+        "page": 18,
+        "text": "Considers different responses to pain and begins an anecdote involving confidence in a physician."
+      },
+      {
+        "page": 19,
+        "text": "Finishes the story about expectation and introduces a purported treatment for paralysis associated with Beddoes and Davy."
+      },
+      {
+        "page": 20,
+        "text": "Recounts Davy's observation that a patient initially mistook a thermometer for the promised treatment."
+      },
+      {
+        "page": 21,
+        "text": "Reflects on the uncertainty of proposed mechanisms, mentions cholera fear, and introduces purported metallic tractors."
+      },
+      {
+        "page": 22,
+        "text": "Discusses reported improvement with sham tractors and distinguishes the deception from the apparent response."
+      },
+      {
+        "page": 23,
+        "text": "Continues a separate anecdote about changes in consciousness and introduces a case about expectation of medicines."
+      },
+      {
+        "page": 24,
+        "text": "Concludes the case and quotes a coercive and unverified story about expectation and cholera."
+      },
+      {
+        "page": 25,
+        "text": "Continues a description of long-standing aversion and introduces reports of different responses to preparations."
+      },
+      {
+        "page": 26,
+        "text": "Quotes Dunglison about unusual drug responses and opens discussion of the limits of medicine."
+      },
+      {
+        "page": 27,
+        "text": "Lists caregiving factors such as sleep, diet, air and good nursing alongside treatment."
+      },
+      {
+        "page": 28,
+        "text": "Rejects the notion that the materia medica supplies a remedy for every case and turns to overwork."
+      },
+      {
+        "page": 29,
+        "text": "Discusses the costs of incessant work before returning to the relationship of mental and physical life."
+      },
+      {
+        "page": 30,
+        "text": "Describes bodily signs Gunn associates with distress and criticizes concealment of medical knowledge."
+      },
+      {
+        "page": 31,
+        "text": "Defends accessible science, then introduces a story about professional conduct and a creditor."
+      },
+      {
+        "page": 32,
+        "text": "Continues anecdotes about medical practitioners and criticizes unnecessarily elaborate treatment."
+      },
+      {
+        "page": 33,
+        "text": "Continues criticism of complex prescriptions and introduces an attributed opinion of Benjamin Rush."
+      },
+      {
+        "page": 34,
+        "text": "Discusses early education and the author's view that everyday health deserves attention from childhood."
+      },
+      {
+        "page": 35,
+        "text": "Advocates teaching young people about health and criticizes excessive reliance on medicine."
+      },
+      {
+        "page": 36,
+        "text": "Continues opposition to overmedication and considers period ideas about inherited illness."
+      },
+      {
+        "page": 37,
+        "text": "Continues the nineteenth-century account of inheritance and contrasts town and rural life."
+      },
+      {
+        "page": 38,
+        "text": "Discusses childhood habits and education and introduces examples of what the author calls inherited constitution."
+      },
+      {
+        "page": 39,
+        "text": "Offers examples claimed to show family transmission and favors maternal inheritance, a period generalization."
+      },
+      {
+        "page": 40,
+        "text": "Summarizes a period case for taking individual constitution and habits into account, then closes in a religious register."
+      }
+    ],
+    "threads": [
+      {
+        "page": 18,
+        "topic": "gunn1863-sham-tractors",
+        "label": "Expectation and Sham Metallic Tractors",
+        "text": "Gunn recounts a patient mistaking a thermometer for a promised gas treatment and reports simulated metallic-tractor responses. The anecdotes document early attempts to separate expectation from a purported treatment, not evidence that suggestion can cure paralysis."
+      },
+      {
+        "page": 26,
+        "topic": "gunn1863-regimen-and-nursing",
+        "label": "Good Nursing and the Limits of Medicines",
+        "text": "Gunn argues that an inventory of medicines does not supply a remedy for every disease, and emphasizes nursing, sleep, diet and the patient's ordinary circumstances."
+      },
+      {
+        "page": 28,
+        "topic": "gunn1863-overwork-and-health-education",
+        "label": "Overwork and Early Health Education",
+        "text": "The chapter contrasts persistent overwork with the author's call to give young readers useful information about preserving their health."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-41-55",
+    "title": "The passions, love and religion",
+    "book": "gunn-1863",
+    "first": 41,
+    "last": 55,
+    "method": "Digital reader OCR by leaf. No surviving printed title asserted from marks or catalogue; historical anecdotes are not current evidence.",
+    "pages": [
+      {
+        "page": 41,
+        "text": "Opens the passions with the author's argument that feelings should be regulated rather than extinguished."
+      },
+      {
+        "page": 42,
+        "text": "Discusses the relationship between fear, hope and sadness and reflects on memory."
+      },
+      {
+        "page": 43,
+        "text": "Considers the desire to be remembered and the author's view of balance among capacities."
+      },
+      {
+        "page": 44,
+        "text": "Continues peace of mind and introduces love as a spiritual faculty in the author's view."
+      },
+      {
+        "page": 45,
+        "text": "Discusses cultivation of affection and presents a religious theory of married love."
+      },
+      {
+        "page": 46,
+        "text": "Contrasts ideal union with less enduring attachment and describes the feeling of being loved."
+      },
+      {
+        "page": 47,
+        "text": "Continues the description of affection awakening in different circumstances."
+      },
+      {
+        "page": 48,
+        "text": "Discusses expressions of love and the author's period generalizations about sensibility."
+      },
+      {
+        "page": 49,
+        "text": "Continues the social costs of devotion and introduces a seasonal metaphor for courtship."
+      },
+      {
+        "page": 50,
+        "text": "Concludes the seasons-of-love metaphor and begins a discussion of religion."
+      },
+      {
+        "page": 51,
+        "text": "Discusses divine rule and presents Christian charity as central."
+      },
+      {
+        "page": 52,
+        "text": "Continues the author's argument for consolation in adversity."
+      },
+      {
+        "page": 53,
+        "text": "Asks what can provide dependable support and discusses Christian expectations about the future."
+      },
+      {
+        "page": 54,
+        "text": "Describes the author's conception of heavenly rest and reunion."
+      },
+      {
+        "page": 55,
+        "text": "Continues the theme of rest and rejects religion as merely abstract."
+      }
+    ],
+    "threads": []
   },
   {
     "id": "helme-1852-front-facsimile",
