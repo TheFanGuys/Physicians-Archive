@@ -1679,9 +1679,9 @@
   },
   {
     "id": "rafinesque-illustrated-handbook",
-    "title": "Rafinesque: An illustrated handbook for readers",
+    "title": "Why Rafinesque wanted affordable plant illustrations",
     "category": "botanicals",
-    "summary": "Rafinesque distinguishes reference works that describe medicinal plants in words from illustrated books that let readers inspect their shape. He judged Bigelow stronger in learning and precision, while often preferring Barton’s figures. Against their expensive volumes, he calls for a book that is accurate, portable and affordable, with modest but correct figures. He also objects to illustrations with invented or misplaced features: a cheap image is useful only if it depicts the right plant.",
+    "summary": "Rafinesque judged Bigelow the more learned and accurate author, while often preferring Barton’s pictures. He objected both to expensive illustrated volumes and to cheaper books with invented or misapplied figures. His own second volume adds an alphabetic plant lexicon meant to bring older and newer observers together. Good pictures and easy lookup addressed different problems.",
     "refs": [
       {
         "book": "rafinesque-1828",
@@ -4809,8 +4809,8 @@
   {
     "id": "thomson-two-parts",
     "category": "physicians",
-    "title": "The Separate Narrative and Guide in Samuel Thomson’s 1835 Edition",
-    "summary": "The Narrative starts as a first-person account and ends with its own index. The Guide opens at another title leaf and has an introduction and index of its own. A printed page number without the part can point to the wrong passage in this bound copy.",
+    "title": "Thomson’s life story and his family guide have separate indexes",
+    "summary": "The Narrative begins with Thomson reflecting on the difficulty of writing his own life. It has its own index, followed later by a new title page for the Guide and then a different index of plants and complaints. A printed page number can refer to either sequence, so record the part as well as the number when citing this copy.",
     "refs": [
       {
         "book": "thomson-1835",
@@ -4851,8 +4851,8 @@
   {
     "id": "thomson-patent-accounts",
     "category": "physicians",
-    "title": "Selling Access to a Medical Method in Thomson’s Own Account",
-    "summary": "Thomson’s Narrative additions discuss disputes over the patent and what buyers received. The Guide returns to the question of his personal profit. Together they describe his view of the difference between owning or selling an account of the method and publishing it for readers.",
+    "title": "Thomson’s distinction between a patent and selling instruction",
+    "summary": "In the Narrative, Thomson reports that Judge Story rejected a suit because the patent did not make clear which parts of the system he claimed to have invented. Thomson argued separately that information supplied to a buyer could still have value apart from the patent. The Guide’s conclusion names legal costs, unfaithful agents, and travel as drains on the revenue. These passages give his side of the dispute.",
     "refs": [
       {
         "book": "thomson-1835",
@@ -4885,8 +4885,8 @@
   {
     "id": "mcconnell-and-still",
     "category": "physicians",
-    "title": "Still and McConnell Wrote Different Osteopathic Books in 1899",
-    "summary": "McConnell names Still and organizes his material around diagnosis, body regions and disorders of different systems. Still’s introduction offers an independent book-length account. The shared year and subject do not make their texts interchangeable or duplicate records.",
+    "title": "Two osteopathy books from 1899: McConnell and Still",
+    "summary": "McConnell explicitly credits Still, but opens by saying his book is for students and practitioners and organizes it around examination and diagnosis. Still’s own preface explains why he had waited to write his account of osteopathy. The books share a subject and year without doing the same job: McConnell systematizes practice for readers, while Still introduces his own treatment of the subject.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -4927,8 +4927,8 @@
   {
     "id": "spine-and-curvature",
     "category": "anatomy",
-    "title": "Normal Spinal Curves and the Cord Inside the Column",
-    "summary": "McConnell starts his curvature chapter by separating expected contours from departures from them. Howard approaches the column as the structure surrounding the spinal cord. The shape of the column and the tissue it protects are related but separate anatomical subjects.",
+    "title": "The spine’s curves and the cord inside it",
+    "summary": "McConnell starts from the healthy contours of the vertebral column and defines a deviation across consecutive bones as a curvature of interest. Howard describes a different structure: the cord extending from the brain through the hollow passage in the spine. Put the passages side by side to distinguish the column’s shape from the nervous tissue it surrounds.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -4993,8 +4993,8 @@
   {
     "id": "physiomedicalism-vital-force",
     "category": "physicians",
-    "title": "How Thurston Built Physiomedicalism From First Principles",
-    "summary": "Thurston says he wanted to put the school’s principles into a system. He states a general theorem before deriving definitions of disease and inflammation. Reading in that order helps distinguish the propositions the system assumes from the conclusions it claims to reach.",
+    "title": "Thurston’s ‘vital force’ was a premise, not an observed organ",
+    "summary": "Thurston starts with the claim that living tissue has a vital force, then assigns it resisting, eliminating, and rebuilding functions. Only after stating that premise does he set out definitions of disease and inflammation. The book’s order matters: the definitions follow from the framework he chose, rather than independently demonstrating the force.",
     "refs": [
       {
         "book": "thurston-1900",
@@ -5030,8 +5030,8 @@
   {
     "id": "nerve-cell-plate",
     "category": "anatomy",
-    "title": "How a 1900 Medical Plate Made Nerve Cells Visible",
-    "summary": "Thurston’s caption credits L. F. Barker and places the pictured nerve cells in the context of an experiment. His plate index helps locate the material. Howard’s earlier attention to the visible brain and spinal column provides a contrast in scale, not a competing picture of the same structures.",
+    "title": "Reading Thurston’s nerve-cell figure and its key",
+    "summary": "Thurston’s Figure 5 credits L. F. Barker for an image of nerve cells in an arsenic experiment. The key separates the cell’s living material, its nucleus, and the start of a nerve fiber, which the caption calls a dendron. An earlier anatomy text such as Howard’s shows the location of whole structures; Thurston’s plate changes the scale to what a researcher could see in or around a cell.",
     "refs": [
       {
         "book": "thurston-1900",
@@ -5147,8 +5147,8 @@
   {
     "id": "scarlet-fever",
     "category": "conditions",
-    "title": "Scarlatina, Scarlet Fever, and the Progression Munde Described",
-    "summary": "Munde treats scarlet fever and scarlatina as names for the same illness. He organizes his description by stages, noting the eruption and the peeling that may follow. King’s separate chapter provides a comparison in period observation rather than modern tests or treatment.",
+    "title": "Scarlet fever and scarlatina: one name pair, several stages",
+    "summary": "Munde starts with fever, a rapid pulse, and severe throat involvement alongside an eruption. He prints scarlet fever and scarlatina as alternatives for the same illness, then distinguishes the rash itself from the later shedding of surface skin. The sequence matters because the appearance of the skin changes as the illness progresses.",
     "refs": [
       {
         "book": "munde-1857",
@@ -5213,8 +5213,8 @@
   {
     "id": "skin-desquamation",
     "category": "conditions",
-    "title": "What Munde Observed When a Scarlet-Fever Rash Peeled",
-    "summary": "Munde treats desquamation as a later change following the eruption. He notes fine scaling on some areas and larger pieces where skin is thicker. The passage describes texture and timing, not a rule that peeling by itself identifies the earlier illness.",
+    "title": "Desquamation: fine scurf on the face, larger flakes on hands and feet",
+    "summary": "Munde uses desquamation for shedding of the outer skin after the rash of scarlet fever. On thinner skin, he describes dry, small scales. On palms and soles, thicker pieces could come away, which he compares to gloves or slippers. Texture and timing are the observations; peeling by itself does not identify what caused the original rash.",
     "refs": [
       {
         "book": "munde-1857",
@@ -5357,8 +5357,8 @@
   {
     "id": "webster-clinical-index",
     "category": "physicians",
-    "title": "Webster’s Clinical Index and Its Printed Page Numbers",
-    "summary": "Webster explains why principles and specific therapeutics appear in the same volume. His clinical index is organized by topic to send readers back to the relevant entries. Its numbers refer to the printed volume; they need translation before they can be used as digital leaf numbers.",
+    "title": "How Webster’s clinical index leads back to the printed text",
+    "summary": "Webster originally considered issuing principles and therapeutics separately, then put them in one binding with a clinical index compiled by Dr. Liftchild. The index lists terms such as amenorrhea followed by several different entries and their printed page numbers. Each number is a destination in the book, not the digital scan position or a ranking of those entries.",
     "refs": [
       {
         "book": "webster-1893",
@@ -5424,8 +5424,8 @@
   {
     "id": "kneipp-two-english-books",
     "category": "physicians",
-    "title": "Why Kneipp’s 1893 and 1894 English Books Are Separate Works",
-    "summary": "The 1893 preface describes confusion over translations. The 1894 opening instead takes up a broad set of conditions of daily life and health. Their title pages and opening arguments provide better identification than the author’s surname or a shared interest in health.",
+    "title": "Which English Kneipp book are you reading?",
+    "summary": "The 1893 preface tries to explain why more than one English issue of My Water-Cure was advertised as authorized. Thus Shalt Thou Live has a separate title leaf and organizes a wider subject, with chapters on light and air as conditions of health. Check the English title as well as the date; different books and rival translations are two separate distinctions.",
     "refs": [
       {
         "book": "kneipp-1893",
@@ -5460,8 +5460,8 @@
   {
     "id": "kneipp-books-light",
     "category": "nutrition",
-    "title": "How Kneipp Used the Contrast Between Daylight and a Dark Room",
-    "summary": "Kneipp places light near the beginning of the conditions he believes promote health. He uses ordinary experiences, including bright midday and a darkened room, to explain why he considered it separately. Peebles’s organization of air and sleep gives a comparison rather than another chapter of Kneipp’s book.",
+    "title": "How Kneipp made light an everyday health subject",
+    "summary": "Kneipp opens with bright midday versus midnight, then likens a well-lit place to a splendid hall and a dark one to a dungeon. He treats light as a separate subject before air in the contents. The examples show how his lecture argues from experience and mood, rather than giving a tested amount of light as a prescription.",
     "refs": [
       {
         "book": "kneipp-1894",
@@ -5496,8 +5496,8 @@
   {
     "id": "peebles-on-aging",
     "category": "nutrition",
-    "title": "How Peebles Presented Active Old Age",
-    "summary": "Peebles opens with a portrait of his mother at eighty-seven, then addresses practical readers in nontechnical language. His contents link aging to recurring matters such as breathing, sleep, food, dress and family care. The portrait makes his ideal of old age concrete without establishing the causes of her longevity.",
+    "title": "Peebles’s example of aging at eighty-seven",
+    "summary": "Peebles dedicates the book to his mother, describing her opening windows, airing bedding, baking, and working with her hands at eighty-seven. The contents broaden out to breathing, sleep, food, and other habits. The dedication gives readers a person to picture; it does not show which habit accounted for her longevity.",
     "refs": [
       {
         "book": "peebles-1884",
@@ -5870,8 +5870,8 @@
   {
     "id": "pericardium",
     "category": "anatomy",
-    "title": "The Heart’s Covering and the Diaphragm Below It",
-    "summary": "Searle distinguishes the pericardium from the muscle of the heart and locates it above the diaphragm. Gardner and Aylworth describe the diaphragm as the partition between chest and abdomen. The two passages help orient a reader rather than using heart and pericardium as interchangeable names.",
+    "title": "Pericardium: the covering around the heart in Searle’s plate",
+    "summary": "Searle labels the heart inside its bag-like pericardium and places it above the diaphragm. Gardner and Aylworth call that muscle the partition between the chest and abdomen. Together the passages locate three things: the heart muscle, the sac around it, and the muscular floor beneath it.",
     "refs": [
       {
         "book": "searle-1860",
@@ -5902,8 +5902,8 @@
   {
     "id": "anemia-impoverished-blood",
     "category": "conditions",
-    "title": "Why Weaver Indexed Anemia as ‘Impoverished Blood’",
-    "summary": "The alphabetical index uses a period phrase for anemia and sends readers to entry 134. The wording tells us how Weaver grouped conditions; it does not identify an individual’s symptoms or laboratory findings. The numbered entry belongs to the book’s prescribing system, not present-day care.",
+    "title": "What ‘impoverished blood’ points to in Weaver",
+    "summary": "Weaver’s index uses ‘impoverished blood’ for anemia and points to numbered entry 134. In the body text, that entry sits between ringing in the ears and angina and gives an attributed prescription, not findings from a patient examination or blood count. The old phrase helps find the text but does not explain the type or cause of an individual’s anemia.",
     "refs": [
       {
         "book": "weaver-1907",
@@ -5934,8 +5934,8 @@
   {
     "id": "weaver-numbered-index",
     "category": "physicians",
-    "title": "Weaver’s Entry Number Is Not the Page Number",
-    "summary": "Under Anemia in the index, 134 points to a numbered body entry rather than the 134th printed or digital page. The opening pages also define prescription shorthand. This is a practical example of three different numbering systems in one digitized book.",
+    "title": "Weaver’s ‘134’ is an entry number, not a page number",
+    "summary": "The index gives anemia as number 134. On the source page labeled 12, the short entry actually begins ‘No. 134,’ between entries 133 and 135. This clear example distinguishes the numbered entries from printed pages and from the digital leaves that include front matter.",
     "refs": [
       {
         "book": "weaver-1907",
@@ -6284,8 +6284,8 @@
   {
     "id": "niederkorn-organ-index",
     "category": "physicians",
-    "title": "How Niederkorn organized his pocket guide by symptoms",
-    "summary": "The introduction demonstrates looking under body regions such as bladder and heart and names Scudder’s books and Eclectic periodicals among its sources. Abdominal pain is one of the first headings, showing that the guide was designed for symptom lookup, not as an alphabetized list of remedies.",
+    "title": "Niederkorn designed his reference around organs and symptoms",
+    "summary": "For a bladder complaint, the introduction sends readers to ‘Bladder’ or ‘Urinary Organs,’ not ‘Cystitis.’ For a heart complaint it sends them to ‘Heart,’ not ‘Palpitation.’ The text then opens with abdominal pain as a practical entry point. The book’s aim was to find material by the part of the body or the symptom even before the reader picked a disease name.",
     "refs": [
       {
         "book": "niederkorn-1892",
@@ -6354,8 +6354,8 @@
   {
     "id": "leffler-curative-gymnastics",
     "category": "physicians",
-    "title": "Leffler, Ling and the origins of ‘curative gymnastics’",
-    "summary": "The title identifies this English text as a translation from a German manuscript. Leffler credits Ling’s movements and argues for organizing exercise around anatomy and physiology. King’s separate discussion of exercise for sedentary workers shows a broader period interest without making the two writers’ systems identical.",
+    "title": "Ling’s movement system as taught by Leffler",
+    "summary": "Leffler’s English book is translated from a German manuscript. When he sums up Ling’s method, he says exercises were meant to be organized according to anatomy and physiology, not collected as unrelated movements. The passage names the principle behind his choice of motions rather than establishing that the system cured the conditions he discusses.",
     "refs": [
       {
         "book": "leffler-1878",
@@ -6660,8 +6660,8 @@
   {
     "id": "thomas-1907-revision",
     "category": "physicians",
-    "title": "How Thomas organized the 1907 practice of medicine",
-    "summary": "The reader preserves two signed prefaces together. The disease material moves through infections and body systems, including a respiratory division. Its structure lets readers compare how Thomas separated definition, cause, symptoms and diagnosis, rather than looking up a remedy first.",
+    "title": "What Thomas changed for the 1907 edition",
+    "summary": "Thomas says the first edition sold out within a year and that most of the second edition only needed minor fixes. He names one substantive change: he rewrote yellow fever after newer evidence on transmission. The two signed prefaces let a reader identify that specific revision rather than assuming a new edition meant every chapter was rewritten.",
     "refs": [
       {
         "book": "thomas-1907-reader",
@@ -6699,8 +6699,8 @@
   {
     "id": "kuhne-dated-preface",
     "category": "physicians",
-    "title": "Kuhne’s English preface and the testimonials at the end",
-    "summary": "The opening preface and plan explain how Kuhne presented his system; the closing testimonials record how supporters described it. They are different kinds of primary evidence, and neither the testimonials nor the reset reader’s limited imprint identify a precise printing or verify the treatment theory.",
+    "title": "Dating Kühne’s book: a preface and a testimonial are not imprints",
+    "summary": "One opening preface is signed at Leipzig on June 24, 1891, while a testimonial near the back is dated April 12, 1890. The dates identify correspondence and an author's introduction, not necessarily the year in which this exact bound copy was printed. The contents show how the lectures are arranged separately from that testimony.",
     "refs": [
       {
         "book": "kuhne-c1892-reader",
@@ -6856,8 +6856,8 @@
   {
     "id": "locke-lecture-to-book",
     "category": "physicians",
-    "title": "How Locke’s lectures became the 1895 Syllabus",
-    "summary": "The title credits Locke’s lectures, Felter’s pharmacological additions and Lloyd’s notes. The preface describes the editors’ compilation, and the opening definitions provide an example of how that lecture material was turned into a reference.",
+    "title": "From Locke’s lecture notes to a three-contributor handbook",
+    "summary": "The preface says the book replaces a limited set of class notes with corrected and expanded material. The title distinguishes Locke’s lectures, Felter’s editorial and pharmacological additions, and Lloyd’s notes on specific medicines. The opening also separates materia medica, the study of substances, from therapeutics, their application.",
     "refs": [
       {
         "book": "locke-felter-1895",
@@ -6894,8 +6894,8 @@
   {
     "id": "thornton-index-and-engravers",
     "category": "botanicals",
-    "title": "Thornton’s plant index and Bewick’s wood engravings",
-    "summary": "The title credits Henderson’s drawings and Thomas Bewick’s engraving. The alphabetical plant table connects names with historical classes and orders, while the ginger engraving gives a specific example of the book’s visual method. Some indexed pages are not present in the archive’s available scan.",
+    "title": "Thornton’s herbal: why the names, classes, and engravings work together",
+    "summary": "The title credits drawings and wood engravings, naming Thomas Bewick for the engraving. The alphabetical table supplies class and order alongside plant names; the narrow-leaved ginger article shows how these labels reappear next to a picture and a description. A title in the index can exist even when the available scan does not contain its corresponding leaf.",
     "refs": [
       {
         "book": "thornton-1810-incomplete",
@@ -6969,8 +6969,8 @@
   {
     "id": "kneipp-my-will-imprint",
     "category": "physicians",
-    "title": "Kneipp’s My Will: the English 1896 edition",
-    "summary": "The London title leaf dates this English copy to 1896 and identifies My Will as distinct from My Water-Cure and Thus Shalt Thou Live. Its table of contents follows the main text instead of preceding it.",
+    "title": "How to recognize the 1896 English edition of My Will",
+    "summary": "This title page calls the book a translation of a ninth German edition, advertises twenty-nine photographs from life, and gives an 1896 London imprint. The main work begins with ‘General Remarks’; the contents are at the back. These are reliable ways to distinguish it from Kneipp’s other English books about water or daily health.",
     "refs": [
       {
         "book": "kneipp-my-will-1896",
@@ -7007,8 +7007,8 @@
   {
     "id": "purinton-publication-leaves",
     "category": "physicians",
-    "title": "Purinton’s Philosophy of Fasting opens as a personal argument",
-    "summary": "The title and copyright leaves date the New York Public Library copy to the early twentieth century. The personal prologue sets out the author’s reasons for writing, identifying the work as a period argument rather than a neutral presentation of dietary evidence.",
+    "title": "What Purinton’s 1906 fasting book says about its own purpose",
+    "summary": "The New York title and copyright leaves both date the book to 1906. In the personal prologue, Purinton says the book grew from experiences he believed he had lived and presents it as a plea for sincerity and wholeness. Those are the aims of a personal argument; they do not make the book a clinical trial or a neutral comparison of diets.",
     "refs": [
       {
         "book": "purinton-1906",
@@ -8323,8 +8323,8 @@
   {
     "id": "quartan-fever",
     "category": "conditions",
-    "title": "Quartan fever: why ‘every fourth day’ meant a 72-hour interval",
-    "summary": "Thomas and Paine distinguish daily, alternate-day and longer fever cycles. In quartan fever, an attack on Monday and another on Thursday are three days apart, but Thursday is the fourth day when Monday is counted as day one.",
+    "title": "Quartan fever: attacks three days apart, counted to day four",
+    "summary": "Thomas defines quartan by a 72-hour cycle. An attack on Monday and then Thursday is three elapsed days apart, but Thursday is the fourth day if Monday is counted first. Paine records the same interval alongside daily and alternate-day patterns. The older label describes how the attacks were spaced, not what caused them.",
     "refs": [
       {
         "book": "thomas-1907-reader",
@@ -8358,8 +8358,8 @@
   {
     "id": "quotidian-fever",
     "category": "conditions",
-    "title": "Quotidian fever: the daily recurrence pattern",
-    "summary": "Thomas, Paine and the third cited account classify intermittent fever by the timing of attacks. Quotidian means roughly daily recurrence, distinct from the two-day interval of tertian and the three-day interval of quartan. The schedule is how the old textbooks grouped attacks, not a cause by itself.",
+    "title": "Quotidian fever: a new attack about once a day",
+    "summary": "Thomas calls a fever that repeats a full cycle in 24 hours quotidian. Paine lists it beside 48- and 72-hour cycles in his intermittent fever account. In those chapters, the key is a repeating bout and interval; the term does not simply mean a fever that stays present over several days.",
     "refs": [
       {
         "book": "thomas-1907-reader",
@@ -8635,8 +8635,8 @@
   {
     "id": "yellow-fever-period-accounts",
     "category": "conditions",
-    "title": "Yellow fever in period accounts",
-    "summary": "Thomas groups Yellow Jack, Black Vomit and Febris Flava under yellow fever. Gunn links outbreaks to maritime quarantine and emphasizes foul air in his period explanation. King describes late-summer seaport outbreaks and notes that brief apparent improvement could precede jaundice or bleeding.",
+    "title": "Yellow fever: old names and changing explanations",
+    "summary": "Thomas lists ‘Yellow Jack’ and ‘Black Vomit’ as names for yellow fever and describes the latter as dark blood brought up by vomiting, with yellowing in some cases. Gunn’s older account instead emphasizes the dangers of an infected atmosphere. The texts show how descriptions of the visible illness could persist while accounts of how people caught it changed.",
     "refs": [
       {
         "book": "thomas-1907-reader",
@@ -8765,8 +8765,8 @@
   {
     "id": "uvula",
     "category": "anatomy",
-    "title": "Uvula",
-    "summary": "The uvula is the small projection hanging from the middle of the soft palate. McConnell names it separately from the tonsils, palate and pharynx in his account of a sore-throat examination.",
+    "title": "Uvula: the small part of the soft palate named in a throat exam",
+    "summary": "The uvula is the projection at the middle of the soft palate. In discussing sore throat, McConnell names the uvula separately from the tonsils and pharynx, then mentions that enlargement can reduce the visible opening. His description shows why ‘swollen throat’ is less precise than naming the structure that is swollen.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -8888,8 +8888,8 @@
   {
     "id": "valves-of-the-heart",
     "category": "anatomy",
-    "title": "Valves of the heart",
-    "summary": "Thomas distinguishes two valve problems by their effect on blood flow: ‘incompetency’ means the valve does not close fully, whereas ‘stenosis’ means the opening has narrowed. The original passages discuss these as separate mechanical problems.",
+    "title": "A leaking heart valve is not the same as a narrowed one",
+    "summary": "Thomas uses ‘incompetency’ or regurgitation when the tricuspid valve does not shut fully and blood can flow backward. In stenosis, thickened or partly fused segments can narrow the opening and obstruct forward flow. The two descriptions identify different mechanical problems even where some symptoms overlap.",
     "refs": [
       {
         "book": "thomas-1907-reader",
@@ -8953,8 +8953,8 @@
   {
     "id": "keratitis-historical",
     "category": "conditions",
-    "title": "Keratitis",
-    "summary": "Keratitis is inflammation of the cornea, the transparent front surface of the eye. Webster uses additional words to distinguish corneal conditions and treats them separately from inflammation of the conjunctiva or the iris.",
+    "title": "Keratitis: which part of the eye is inflamed?",
+    "summary": "Keratitis names inflammation of the cornea, the eye’s transparent front surface. In Webster’s index of practice, modifiers separate deeper corneal inflammation from cases accompanied by material collecting behind the cornea. He lists conjunctival inflammation and iris involvement separately, so one red or uncomfortable eye does not identify which tissue his text refers to.",
     "refs": [
       {
         "book": "webster-1893",
@@ -8977,9 +8977,14 @@
   {
     "id": "kyphosis-historical",
     "category": "anatomy",
-    "title": "Kyphosis in early osteopathic writing",
-    "summary": "McConnell describes a range under this heading and then discusses kyphosis, lordosis, and scoliosis separately. The historical passages show how terms about the direction of a curve were kept distinct from claims about its cause.",
+    "title": "Kyphosis and other directions of spinal curvature in McConnell",
+    "summary": "McConnell calls a curve convex backward kyphosis, a curve convex forward lordosis, and a lateral deviation scoliosis. In describing the last he notes rotation of the vertebrae and differences between the two sides of the rib cage. These are descriptions of direction and shape; his explanation linking some curvature to handedness goes beyond those observations.",
     "refs": [
+      {
+        "book": "mcconnell-1899",
+        "page": 705,
+        "label": "Definitions of kyphosis, lordosis and scoliosis"
+      },
       {
         "book": "mcconnell-1899",
         "page": 706,
@@ -9008,8 +9013,8 @@
   {
     "id": "ossification",
     "category": "anatomy",
-    "title": "Ossification",
-    "summary": "Ossification usually refers to bone formation, as in McConnell’s ‘line of ossification’ within a growing shaft. Scudder also uses the term while describing changes in the aorta of older patients; the tissue and passage determine what the historical word means.",
+    "title": "Ossification: a growing bone versus a finding in an old aorta",
+    "summary": "McConnell uses ‘line of ossification’ when examining a growing bone and describes it as soft and irregular in the disorder under discussion. Scudder uses ‘ossification’ in reporting changes to the aorta in older cases. The tissue tells the reader whether the word refers to bone formation or an abnormal hardening described in an entirely different structure.",
     "refs": [
       {
         "book": "mcconnell-1899",
@@ -9135,8 +9140,8 @@
   {
     "id": "intercostal",
     "category": "anatomy",
-    "title": "Intercostal spaces",
-    "summary": "McConnell uses the phrase as a chest landmark in a discussion of the position of the ribs. Elsewhere he uses the same adjective for the nerves running through the region. The word identifies a location, not a diagnosis.",
+    "title": "Intercostal: between the ribs, whether a space or a nerve",
+    "summary": "McConnell calls the gap between neighboring ribs the intercostal space. Elsewhere he uses ‘intercostal’ for nerves running in that region when discussing pain from pressure. The adjective is a location clue: it can name a space, a nerve, or another structure between ribs, not a disease in itself.",
     "refs": [
       {
         "book": "mcconnell-1899",
