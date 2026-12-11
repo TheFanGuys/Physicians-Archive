@@ -1381,33 +1381,13 @@
   {
     "id": "diaphragm",
     "category": "anatomy",
-    "title": "Diaphragm",
-    "summary": "‘Midriff’ in King and Gardner–Aylworth means the muscular partition now called the diaphragm. Howard uses its position to distinguish the chest from the abdomen; Searle places it directly below the heart in his first plate. King’s rib-fracture account uses it to distinguish movement of the diaphragm from movement of the ribs. Modern anatomy explains the connection: the dome descends as it contracts during inhalation, increasing the space in the chest.",
+    "title": "Diaphragm: what King meant by ‘midriff’",
+    "summary": "King’s hiccough chapter uses the name ‘midriff’ for the diaphragm. The muscle lies below the lungs, separating the chest from the abdomen. Its movement changes the space available in the chest during a breath; an abrupt involuntary contraction helps explain why a hiccup interrupts breathing rather than being simply a noise in the throat.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 790,
-        "label": "King’s glossary: diaphragm or midriff"
-      },
-      {
-        "book": "king-1858",
-        "page": 573,
-        "label": "King distinguishes rib movement from the action of the diaphragm"
-      },
-      {
-        "book": "howard-1832-v1",
-        "page": 28,
-        "label": "Howard’s description of the thorax"
-      },
-      {
-        "book": "gardner-aylworth-1836",
-        "page": 18,
-        "label": "The midriff"
-      },
-      {
-        "book": "searle-1860",
-        "page": 18,
-        "label": "Plate I explanation"
+        "page": 400,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -2015,18 +1995,13 @@
   {
     "id": "hiccups",
     "category": "conditions",
-    "title": "Hiccups",
-    "summary": "Search King’s text for ‘hiccough’ and ‘singultus.’ He described a spasm of the stomach and midriff, sometimes after eating rapidly; elsewhere his glossary defines the midriff as the diaphragm. The older explanation groups nearby organs together. The familiar sound itself is now understood to follow an involuntary breathing-muscle contraction when the glottis closes abruptly.",
+    "title": "Why King called hiccups ‘singultus’",
+    "summary": "King’s hiccough entry also calls it singultus and places it in the diaphragm, which he calls the midriff, as well as the stomach. He distinguishes brief bouts after eating quickly from persistent hiccups he noted at the end of serious illnesses. His entry therefore uses one name for a recognizable spasm in very different circumstances.",
     "refs": [
       {
         "book": "king-1858",
         "page": 400,
         "label": "Hiccough in King’s handbook"
-      },
-      {
-        "book": "king-1858",
-        "page": 790,
-        "label": "Diaphragm in King’s glossary"
       }
     ],
     "reference": {
@@ -10897,8 +10872,8 @@
   {
     "id": "erysipelas",
     "category": "conditions",
-    "title": "Erysipelas",
-    "summary": "In King’s description, chills can be followed by a painful, hot, swollen red area that spreads. He treats the skin changes and general illness separately, then offers distinct historical explanations for individual cases and epidemics.",
+    "title": "Erysipelas, also called ‘St. Anthony’s fire’ by King",
+    "summary": "King describes a patch of skin with a distinct edge, heat and itching that could spread across the face or leg. His entry follows several outcomes: the skin might peel as the swelling subsided, or in severe cases the tissue might break down. The old nickname points to this entry in King, and the description gives the reader more to go on than the nickname alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -10933,8 +10908,8 @@
   {
     "id": "conjunctivitis",
     "category": "conditions",
-    "title": "Catarrhal ophthalmia",
-    "summary": "King compares forms of surface-eye inflammation by their redness, discharge, swelling and pain. He also considers whether a foreign particle or irritating exposure might explain the symptoms, and distinguishes active irritation from lingering inflammation.",
+    "title": "What King called catarrhal ophthalmia",
+    "summary": "King describes a bloodshot eye with hot tears and a gritty sensation as though sand had got under the lid. He also separates his ‘catarrhal’ chapter from his chapter on purulent ophthalmia. The recurring word ‘ophthalmia’ simply places the complaint in the eye; the additional word tells you what sort of presentation he meant.",
     "refs": [
       {
         "book": "king-1858",
@@ -10973,8 +10948,8 @@
   {
     "id": "iritis",
     "category": "conditions",
-    "title": "Inflammation of the iris",
-    "summary": "King distinguishes iritis from irritation of the eye’s surface. Pain around the brow, watering and intolerance of light occur in his account, alongside iris color change, pupil contraction and possible adhesion.",
+    "title": "Iritis: how King linked inflammation to a changing pupil",
+    "summary": "King describes redness and painful sensitivity to light, then follows what recurrent inflammation can do inside the eye. He notes a pupil that becomes more constricted as adhesions form between the iris and the capsule behind it. His interest is not simply that the eye looked red, but that the moving opening and sight itself could be affected.",
     "refs": [
       {
         "book": "king-1858",
@@ -11010,8 +10985,8 @@
   {
     "id": "oral-inflammation",
     "category": "conditions",
-    "title": "Inflammation of the mouth",
-    "summary": "In King’s account, follicular inflammation makes the mouth and tongue red, hot and sore. Some mouths became dry; others produced abundant saliva. The chapter distinguishes local symptoms from illnesses in which mouth soreness accompanied other changes.",
+    "title": "Stomatitis: when a sore mouth made feeding painful",
+    "summary": "King describes a red, hot and tender mouth in children. Sometimes the soreness covered the whole lining; sometimes it was limited to the tongue, gums or cheeks. He looked at whether touching the lining hurt and whether an infant fussed while suckling. ‘Stomatitis’ in this chapter describes the site of inflammation, not a single explanation for it.",
     "refs": [
       {
         "book": "king-1858",
@@ -11042,8 +11017,8 @@
   {
     "id": "oral-thrush",
     "category": "conditions",
-    "title": "Thrush and muguet",
-    "summary": "King’s heading ‘muguet’ describes small white, curd-like patches, especially inside an infant’s lips and at the tongue tip. He separates this appearance from ulcerating conditions rather than applying one name to every sore mouth.",
+    "title": "Why King’s ‘white thrush’ was mistaken for milk",
+    "summary": "King’s muguet entry describes small curd-like patches starting near the lips and tongue. They could be mistaken for milk at first, then join into irregular patches and leave a red surface when shed. He contrasts those patches with an ulcerating condition he separately calls ‘true thrush.’ That naming distinction belongs to the book; it is not the way all authors use ‘thrush.’",
     "refs": [
       {
         "book": "king-1858",
@@ -11074,8 +11049,8 @@
   {
     "id": "laryngitis",
     "category": "conditions",
-    "title": "Laryngitis",
-    "summary": "King describes acute laryngeal inflammation with rapid hoarseness or loss of voice, painful breathing and fever. The next leaf distinguishes laryngitis from croup and notes vocal strain and irritants among his explanations.",
+    "title": "Acute laryngitis: what King heard in the voice and cough",
+    "summary": "King describes a muffled, wheezy cough together with a voice that can shrink to a whisper and swallowing that becomes painful. For comparison, his croup account emphasizes a ringing or metallic cough. The acute larynx chapter also describes severe difficulty getting air. He uses the combination of voice, swallow and breathing to locate the complaint, rather than writing about any sore throat.",
     "refs": [
       {
         "book": "king-1858",
@@ -11111,8 +11086,8 @@
   {
     "id": "chronic-laryngitis",
     "category": "conditions",
-    "title": "Chronic laryngitis",
-    "summary": "King describes persistent dryness and tickling, repeated throat clearing and lingering hoarseness. He discusses repeated acute attacks, voice-intensive occupations and irritants including limestone dust, and reports improvement with C. P. Bronson’s speaking method in some cases.",
+    "title": "Why chronic laryngitis was called ‘clergyman’s sore throat’",
+    "summary": "King groups clergymen with lawyers, teachers and auctioneers because their work demanded prolonged loud speaking. He begins the chronic account with a tickling, dry throat and repeated attempts to clear it, often worse in winter or on first speaking after silence. He identifies dusty streets as another exposure, and says ‘chronic bronchitis’ was the wrong name for the condition he is describing.",
     "refs": [
       {
         "book": "king-1858",
@@ -11151,8 +11126,8 @@
   {
     "id": "catarrh",
     "category": "conditions",
-    "title": "Catarrh and the common cold",
-    "summary": "King uses catarrh for a cold-like illness with forehead heaviness, watery eyes, nasal fullness and sometimes chest discomfort. He distinguishes it from epidemic influenza and notes that infants’ nasal obstruction could interrupt feeding.",
+    "title": "Catarrh: a fresh cold or a flare of an existing cough?",
+    "summary": "King uses catarrh in his chapter on colds, but cautions against calling every increase in cough a fresh cold. He describes people with chronic laryngitis or bronchitis whose symptoms worsened when the weather changed without necessarily beginning a new illness. The distinction explains why ‘catarrh’ and any passing increase in cough are not interchangeable in the manual.",
     "refs": [
       {
         "book": "king-1858",
@@ -11192,8 +11167,8 @@
   {
     "id": "acute-gastritis",
     "category": "conditions",
-    "title": "Acute inflammation of the stomach",
-    "summary": "Burning stomach pain, swelling, nausea and vomiting appear in King’s acute gastritis account. He lists ingested irritants and trauma among suspected contributors and treats suspected poisoning as a distinct circumstance.",
+    "title": "The severe stomach inflammation King called acute gastritis",
+    "summary": "King describes burning in the region of the stomach, thirst so strong it was hard to satisfy, and vomiting that could follow even drinking. His chapter also considers a sudden attack after corrosive poisoning, which he separates from a slower course. The description reflects his use of ‘acute gastritis’ for serious illness, not merely discomfort after an ordinary meal.",
     "refs": [
       {
         "book": "king-1858",
@@ -11229,8 +11204,8 @@
   {
     "id": "chronic-gastritis",
     "category": "conditions",
-    "title": "Chronic inflammation of the stomach",
-    "summary": "King distinguishes chronic inflammation of the stomach from broader indigestion. His description includes discomfort after meals, tenderness, variable appetite and poor digestion; he thought some cases followed acute illness or fever.",
+    "title": "Chronic stomach inflammation versus ordinary indigestion in King",
+    "summary": "King describes pain after eating or with pressure, erratic appetite and nausea after only a mouthful or two. He tells readers not to assume the same approach fits this picture and ordinary dyspepsia, although the words overlap in symptoms. His warning shows the practical distinction he wanted the chapter to make; it does not validate the remedies he chose.",
     "refs": [
       {
         "book": "king-1858",
@@ -11269,8 +11244,8 @@
   {
     "id": "chronic-rheumatism",
     "category": "conditions",
-    "title": "Chronic rheumatism",
-    "summary": "King contrasts chronic rheumatism’s slower course and often shifting large-joint pain with the acute form’s fever. In prolonged cases he records stiffness, deformity and muscle wasting.",
+    "title": "The clue King used to separate chronic from acute rheumatism",
+    "summary": "King says chronic rheumatism could begin without a preceding acute attack and usually lacked the conspicuous fever of the acute form. In long cases he describes stiff joints, changes in tendons and wasting of the surrounding muscle. He distinguishes relief of pain from preventing a return of pain, two different aims in his treatment chapter.",
     "refs": [
       {
         "book": "king-1858",
@@ -11306,8 +11281,8 @@
   {
     "id": "vertigo",
     "category": "conditions",
-    "title": "Vertigo",
-    "summary": "King describes vertigo as apparent turning of the surroundings, sometimes with dim vision and staggering. He presents it as a symptom with several possible sources, not as a single disease.",
+    "title": "When the room seemed to turn: King’s description of vertigo",
+    "summary": "King describes objects appearing dim and seeming to turn, with the person staggering or falling. The sensation might clear in minutes. He calls it ‘giddiness’ and puts it near fainting, but his emphasis here is on apparent motion and unsteadiness rather than on loss of awareness. His explanation about fullness of blood vessels reflects nineteenth-century theory.",
     "refs": [
       {
         "book": "king-1858",
@@ -11338,8 +11313,8 @@
   {
     "id": "water-brash",
     "category": "conditions",
-    "title": "Water brash",
-    "summary": "King describes discomfort at the pit of the stomach followed by recurring watery regurgitation, often when the stomach was empty. He compares this liquid with frothy material he examined under a microscope and treats water brash separately from heartburn.",
+    "title": "Water-brash: why King used the word ‘watery’",
+    "summary": "King writes that repeated belches could bring up a thin liquid shortly after a feeling of constriction or burning at the pit of the stomach. The fluid might taste of little or be quite sour. ‘Water-brash’ refers to that watery return, rather than to the burning sensation by itself. He noted the episodes could occur even on an empty stomach.",
     "refs": [
       {
         "book": "king-1858",
@@ -11378,8 +11353,8 @@
   {
     "id": "nosebleed",
     "category": "conditions",
-    "title": "Nosebleed",
-    "summary": "King writes that nosebleeds could start without warning or follow heat or itching in the nose. He distinguishes injury or irritation from bleeding he associated with exertion or another illness, and discusses severe or persistent episodes separately.",
+    "title": "Epistaxis: how King described the range of a nosebleed",
+    "summary": "King describes everything from a few drops from one nostril to prolonged bleeding from both, and notes that heat or itching in the nose might precede an episode or nothing might warn of it. The nearby discussion of applying pressure or using packing shows why the location of bleeding mattered to an old practitioner. ‘Epistaxis’ is the index term to look up.",
     "refs": [
       {
         "book": "king-1858",
@@ -11390,11 +11365,6 @@
         "book": "king-1858",
         "page": 461,
         "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 216,
-        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -11434,8 +11404,8 @@
   {
     "id": "deafness",
     "category": "conditions",
-    "title": "Deafness and diminished hearing",
-    "summary": "King separates diminished hearing by the site of the suspected obstruction or disorder. He also acknowledges that identifying the cause in an individual could be difficult and reserves instrument-based examination for a practiced operator.",
+    "title": "Hearing loss: wax, the eardrum or the auditory nerve?",
+    "summary": "King lists an obstruction by wax, trouble involving the eardrum and impairment of the auditory nerve as separate possibilities. He admits the reason was often difficult to determine, so the approach in his manual was sometimes based on trial rather than a confirmed explanation. The list puts problems at different points along the hearing pathway instead of making ‘deafness’ one disorder.",
     "refs": [
       {
         "book": "king-1858",
@@ -11465,9 +11435,14 @@
   {
     "id": "shingles",
     "category": "conditions",
-    "title": "Shingles",
-    "summary": "King describes shingles as a bandlike eruption, contrasting it with the ring-shaped lesions in the following entries. He rejects the superstition that a rash becomes fatal if it circles the body.",
+    "title": "Shingles: the half-belt and the myth King disputed",
+    "summary": "King describes clusters of fluid-filled blisters arranged in a partial belt, sometimes preceded by burning pain. He observes that the clear blisters later darken and shrivel into scabs. He also rejects the popular belief that a rash that went all the way around the body necessarily meant death. His nearby ringworm entry describes round patches rather than the band that names shingles.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 499,
+        "label": "Original discussion in King"
+      },
       {
         "book": "king-1858",
         "page": 500,
@@ -11496,17 +11471,12 @@
   {
     "id": "chilblains",
     "category": "conditions",
-    "title": "Chilblains",
-    "summary": "King and Gunn both describe itchy, swollen, red-to-purple chilblains after cold exposure. King distinguishes cases in which skin remained intact from cases with ulceration; Gunn describes a similar range of severity.",
+    "title": "Chilblains, or pernio: why fingers and toes show up in King",
+    "summary": "King describes painful red or purplish swelling in exposed fingers, toes or heels after cold, often with itching and shooting pain. He records intact skin in some cases and broken skin in others. His use of ‘frost-bite’ was broader than the title ‘pernio’ now suggests; it helps to compare the actual skin changes and exposure before equating old and modern labels.",
     "refs": [
       {
         "book": "king-1858",
         "page": 513,
-        "label": "Symptoms described"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 752,
         "label": "Symptoms described"
       }
     ],
@@ -11540,8 +11510,8 @@
   {
     "id": "acne",
     "category": "conditions",
-    "title": "Acne and blotched face",
-    "summary": "King’s ‘blotched face’ section distinguishes several acne forms. In discussing persistent redness and visible small vessels, he does not require alcohol use as the explanation.",
+    "title": "Why King’s ‘acne rosacea’ was not just a pimple",
+    "summary": "King describes persistent redness, visible veins and bumps that developed slowly, especially at the nose. He notes the redness could increase after a meal and that the surface sometimes stayed rough afterward. The chapter’s historical use of ‘acne rosacea’ combines words later used for separate categories; the details tell you which appearance he meant.",
     "refs": [
       {
         "book": "king-1858",
@@ -11572,8 +11542,8 @@
   {
     "id": "sprains",
     "category": "conditions",
-    "title": "Sprains",
-    "summary": "King distinguishes a sprain, with pain and swelling around a joint, from the displacement described in his dislocation chapter. Wrists and ankles are among the sites he discusses.",
+    "title": "What gradual swelling meant in King’s sprain chapter",
+    "summary": "King names the wrist and ankle as common sites and describes swelling that may build rather than appear all at once. He warns that a partial displacement of the bones can be overlooked. This card follows his comparison with dislocation; the practical difference in the book is whether the joint’s parts stayed in place, not just whether the injury hurt.",
     "refs": [
       {
         "book": "king-1858",
@@ -11604,8 +11574,8 @@
   {
     "id": "wounds",
     "category": "conditions",
-    "title": "Cuts and wounds",
-    "summary": "King sorts wounds by how the injury occurred, distinguishing cuts, crush injuries and punctures. In discussing a clean cut, the author separates bleeding, embedded foreign material and the separation of the cut surfaces.",
+    "title": "Why King sorted cuts, punctures and lacerations separately",
+    "summary": "King puts a clean cut from a sharp edge in a different category from torn, bruised tissue or from a narrow puncture. The distinction is about what the instrument does to tissue: it slices, tears, or penetrates. He also flags wounds involving large vessels, joints or tendons as a separate concern, even if the surface opening is not large.",
     "refs": [
       {
         "book": "king-1858",
