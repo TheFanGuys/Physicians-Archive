@@ -8507,13 +8507,13 @@
   {
     "id": "gunn-medical-flora-1863",
     "category": "botanicals",
-    "title": "Why Gunn gave the Medical Flora a separate opening",
-    "summary": "The 1863 book shifts from medical topics to a section headed ‘Introduction to Medical Flora.’ Gunn uses contrasts between roots, barks and herbs and the mineral medicines he distrusted to explain his preference for botanical practice. His argument describes a system of medicine, not the safety of individual plants.",
+    "title": "Why Gunn begins his medical flora by arguing against mineral remedies",
+    "summary": "Gunn opens the flora with a contrast between repeated ‘dosing and drugging’ and the use of roots, barks and herbs he believed gave the body a chance to recover. He presents those plants as gifts from God and treats his objections to frequent mineral dosing as a case for botanical medicine. His introduction tells readers why he arranged his practice around plants; it does not test which plants help with which illnesses.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 740,
-        "label": "Introduction to Medical Flora"
+        "label": "Gunn 1863, digital leaf 740"
       }
     ],
     "plate": {
@@ -8523,8 +8523,7 @@
       "view": "plate"
     },
     "reference": {
-      "kind": "Reading the historical books",
-      "meaning": "In this book, “medical flora” names an organized section about plants discussed for medicinal use."
+      "kind": "Reading the historical books"
     }
   },
   {
@@ -34737,8 +34736,8 @@
   {
     "id": "buchan-hidden-hernia-buchan-1825",
     "category": "conditions",
-    "title": "A hidden groin rupture and bowel obstruction",
-    "summary": "The book warns that trapped bowel in a groin hernia could cause abdominal pain and severe constipation even when the hernia went unrecognized. It distinguishes the obstruction from the mere presence of an external swelling.",
+    "title": "When Buchan looked for a hidden groin hernia",
+    "summary": "Buchan’s chapter explains that a ‘rupture’ need not mean a torn organ: tissue can protrude and form a swelling while still being covered by skin. A footnote asks practitioners to examine the groin and other usual hernia sites when abdominal pain and obstinate constipation occur together. The bowel symptoms, not merely the presence of a lump, prompted him to look for an obstructed hernia.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -34749,16 +34748,10 @@
         "book": "buchan-1825",
         "page": 479,
         "label": "Buchan 1825, digital leaf 479"
-      },
-      {
-        "book": "buchan-1825",
-        "page": 480,
-        "label": "Buchan 1825, digital leaf 480"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book warns that trapped bowel in a groin hernia could cause abdominal pain and severe constipation even when the hernia went unrecognized. It distinguishes the obstruction from the mere presence of an external swelling.",
       "aliases": [
         "Incarcerated hernia",
         "Rupture",
@@ -34769,8 +34762,8 @@
   {
     "id": "buchan-household-coal-fumes-buchan-1825",
     "category": "conditions",
-    "title": "Four deaths in a room heated by a small fire",
-    "summary": "Buchan recalls four people found suffocated after sleeping near a fire in a poorly ventilated room. He records competing explanations for coal fumes; the common exposure was the fire in an enclosed room.",
+    "title": "Four people suffocated by a small coal fire",
+    "summary": "Buchan recounts finding four people suffocated after they slept in a room where a small coal fire had been left burning. He contrasts two explanations then in circulation: oily sulfurous fumes or air charged with ‘phlogiston,’ a now-abandoned theory. The cause of the danger was still debated in the book, but the shared exposure was clear: burning fuel in a poorly ventilated room. His suggested candle test did not establish that air was safe.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -34781,16 +34774,10 @@
         "book": "buchan-1825",
         "page": 489,
         "label": "Buchan 1825, digital leaf 489"
-      },
-      {
-        "book": "buchan-1825",
-        "page": 490,
-        "label": "Buchan 1825, digital leaf 490"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Buchan recalls four people found suffocated after sleeping near a fire in a poorly ventilated room. He records competing explanations for coal fumes; the common exposure was the fire in an enclosed room.",
       "aliases": [
         "Coal fumes",
         "Enclosed fires",
@@ -34801,8 +34788,8 @@
   {
     "id": "buchan-breathing-case-buchan-1825",
     "category": "physicians",
-    "title": "A maid’s account of learning to supply breath from midwives",
-    "summary": "A domestic attendant described trying to revive an apparently lifeless woman using an idea she had seen midwives employ. The anecdote shows how knowledge moved outside formal medicine, and Buchan uses the discussion to question reflex bloodletting.",
+    "title": "How midwives’ experience reached Buchan’s account of resuscitation",
+    "summary": "Buchan quotes Dr. Engleman’s story of a woman who fainted after childbirth and lay apparently lifeless for more than fifteen minutes. While the physician was on the way, her maid tried breathing into her mouth, something she had seen midwives in Allenburgh do with newborns. In the surrounding discussion Buchan questions using the lancet on an already exhausted patient. The account shows both where the maid learned the method and why he did not assume every collapse called for bloodletting.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -34822,7 +34809,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "A domestic attendant described trying to revive an apparently lifeless woman using an idea she had seen midwives employ. The anecdote shows how knowledge moved outside formal medicine, and Buchan uses the discussion to question reflex bloodletting.",
       "aliases": [
         "Artificial respiration",
         "Midwifery",
@@ -34833,8 +34819,8 @@
   {
     "id": "buchan-cold-bath-discrimination-buchan-1825",
     "category": "conditions",
-    "title": "Cold bathing was not one prescription",
-    "summary": "Buchan opens the essay by comparing different responses to the same cold exposure. He distinguishes bathing undertaken to prevent illness from bathing offered as a remedy and notes special concern when a person is extremely weak.",
+    "title": "Why Buchan did not prescribe the same cold bath to everyone",
+    "summary": "Buchan separates cold bathing as a general health habit from using it as a remedy for an ill person. He retells a Roman example in which the approach credited with helping Augustus was said to harm his heir. He also contrasts a reported pleasant warmth after bathing with chills, headache and loss of strength, and regarded great weakness as a reason to avoid a sudden cold shock. This is his argument for judging responses separately, not evidence that the Roman story happened as told.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -34864,7 +34850,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Buchan opens the essay by comparing different responses to the same cold exposure. He distinguishes bathing undertaken to prevent illness from bathing offered as a remedy and notes special concern when a person is extremely weak.",
       "aliases": [
         "Cold bathing",
         "Sea bathing",
@@ -37992,490 +37977,362 @@
   },
   {
     "id": "gunn1863-plain-family-guide",
-    "title": "Why Gunn Wrote a Plain-Language Family Medical Guide",
+    "title": "Why Gunn wanted a low-cost family medical book in plain language",
     "category": "History",
-    "summary": "Gunn’s surviving opening pages explain that the book should be affordable and understandable without professional vocabulary. That aim comes from the preface, not from a transcription of a complete printed title leaf, which the opening scan does not supply.",
+    "summary": "Gunn’s preface describes an inexpensive book for families who could not follow professional medical terms. He thought that making the laws of health and illness understandable would make it harder for quacks to exploit them. He credits experience from outside the profession while still valuing skilled physicians. Later he distinguishes learning things from learning words: the point of plain language was to let a reader judge a distinction, not just repeat its name.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 5,
-        "label": "A Plain-Language Family Physician"
+        "label": "Gunn 1863, digital leaf 5"
       },
       {
         "book": "gunn-1863",
         "page": 6,
-        "label": "A Plain-Language Family Physician"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 30,
-        "label": "A Plain-Language Family Physician"
+        "label": "Gunn 1863, digital leaf 6"
       },
       {
         "book": "gunn-1863",
         "page": 31,
-        "label": "A Plain-Language Family Physician"
+        "label": "Gunn 1863, digital leaf 31"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn’s surviving opening pages explain that the book should be affordable and understandable without professional vocabulary. That aim comes from the preface, not from a transcription of a complete printed title leaf, which the opening scan does not supply.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-sham-tractors",
-    "title": "The Thermometer and the Sham Metallic Tractors",
+    "title": "The thermometer and wooden rods that tested expectation",
     "category": "History",
-    "summary": "Gunn describes a patient who interpreted a thermometer as the gas treatment he had been expecting. He pairs the incident with responses to look-alike metallic tractors. The anecdotes question whether the instrument or the expectation accounts for what the patient reported.",
+    "summary": "Gunn relates that Humphry Davy put a thermometer under a patient’s tongue before giving an experimental gas; the man reported feeling the gas already, though it had not yet been given. In a second case, wooden rods painted to resemble Perkins’s metal ‘tractors’ drew reports of relief, including easier walking. Similar-looking substitutes undermined the explanation that the metal alone accounted for what patients experienced.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 18,
-        "label": "Expectation and Sham Metallic Tractors"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 19,
-        "label": "Expectation and Sham Metallic Tractors"
-      },
-      {
-        "book": "gunn-1863",
         "page": 20,
-        "label": "Expectation and Sham Metallic Tractors"
+        "label": "Gunn 1863, digital leaf 20"
       },
       {
         "book": "gunn-1863",
         "page": 21,
-        "label": "Expectation and Sham Metallic Tractors"
+        "label": "Gunn 1863, digital leaf 21"
       },
       {
         "book": "gunn-1863",
         "page": 22,
-        "label": "Expectation and Sham Metallic Tractors"
+        "label": "Gunn 1863, digital leaf 22"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a patient who interpreted a thermometer as the gas treatment he had been expecting. He pairs the incident with responses to look-alike metallic tractors. The anecdotes question whether the instrument or the expectation accounts for what the patient reported.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-regimen-and-nursing",
-    "title": "What Gunn Thought Medicines Could Not Replace",
+    "title": "Why Gunn put nursing alongside medicine",
     "category": "History",
-    "summary": "Gunn says a long list of medicines does not supply an effective replacement for good nursing. He discusses sleep, food and a patient’s ordinary circumstances as part of care in their own right, not merely as background to a prescription.",
+    "summary": "Gunn says an experienced physician looks at a patient’s remaining strength, sleep, diet and drink rather than asking only which drug to add. He quotes Chapman on a pattern familiar to families: if the first treatment failed, each consultation brought another set of prescriptions, until extra drugs made the situation worse. The contrast is between care that supports a patient and prescribing more simply to look as though more is being done.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 26,
-        "label": "Good Nursing and the Limits of Medicines"
-      },
-      {
-        "book": "gunn-1863",
         "page": 27,
-        "label": "Good Nursing and the Limits of Medicines"
+        "label": "Gunn 1863, digital leaf 27"
       },
       {
         "book": "gunn-1863",
         "page": 28,
-        "label": "Good Nursing and the Limits of Medicines"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 33,
-        "label": "Good Nursing and the Limits of Medicines"
+        "label": "Gunn 1863, digital leaf 28"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn says a long list of medicines does not supply an effective replacement for good nursing. He discusses sleep, food and a patient’s ordinary circumstances as part of care in their own right, not merely as background to a prescription.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-overwork-and-health-education",
-    "title": "Overwork and the Case for Teaching Health Early",
+    "title": "What young readers were supposed to learn before they fell ill",
     "category": "History",
-    "summary": "Gunn contrasts mounting exhaustion from persistent overwork with the value of learning about health before becoming ill. He wants useful instruction for young readers rather than waiting to discuss everyday habits only after sickness forces the subject.",
+    "summary": "Gunn contrasts habits learned in childhood with reaching for a remedy after years of overwork. He pictures people wearing themselves out to provide for their families, and says young readers should learn enough about everyday health to recognize changes in their own strength and be useful to others in an emergency. His four-part list begins with temperance and exercise: he places those topics in education, not in the medicine cupboard.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 28,
-        "label": "Overwork and Early Health Education"
+        "label": "Gunn 1863, digital leaf 28"
       },
       {
         "book": "gunn-1863",
         "page": 29,
-        "label": "Overwork and Early Health Education"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 33,
-        "label": "Overwork and Early Health Education"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 34,
-        "label": "Overwork and Early Health Education"
+        "label": "Gunn 1863, digital leaf 29"
       },
       {
         "book": "gunn-1863",
         "page": 35,
-        "label": "Overwork and Early Health Education"
+        "label": "Gunn 1863, digital leaf 35"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn contrasts mounting exhaustion from persistent overwork with the value of learning about health before becoming ill. He wants useful instruction for young readers rather than waiting to discuss everyday habits only after sickness forces the subject.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-fear-as-discipline",
-    "title": "Why Gunn Objected to Frightening Children",
+    "title": "Why Gunn rejected frightening children as discipline",
     "category": "History",
-    "summary": "Gunn uses a severe example to argue against fear as amusement or discipline. He distinguishes a child’s alarm from patient correction, and objects to an adult provoking fright without reckoning with its effects.",
+    "summary": "Gunn recounts a seven-year-old locked overnight in a dark cellar despite her screams. He pairs that punishment with a Virginia child told as a joke that a rag man was coming to take them away. The stories are presented as severe examples, not verified medical case records; the common point is that adults used fear as if it were harmless without attending to the child’s distress.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 63,
-        "label": "Gunn’s Warning Against Frightening Children"
+        "label": "Gunn 1863, digital leaf 63"
       },
       {
         "book": "gunn-1863",
         "page": 64,
-        "label": "Gunn’s Warning Against Frightening Children"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 65,
-        "label": "Gunn’s Warning Against Frightening Children"
+        "label": "Gunn 1863, digital leaf 64"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses a severe example to argue against fear as amusement or discipline. He distinguishes a child’s alarm from patient correction, and objects to an adult provoking fright without reckoning with its effects.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-hope-and-grief",
-    "title": "Hope, Grief, and Christian Consolation in Gunn",
+    "title": "How Gunn’s Christian writing separates grief from despair",
     "category": "History",
-    "summary": "Gunn describes hope as support that can coexist with sorrow, whereas despair removes confidence about what comes next. The discussion belongs to the book’s explicitly Christian treatment of grief and consolation, distinct from a clinical diagnosis or therapy.",
+    "summary": "In the hope essay, Gunn describes hope as an anchor through a storm and locates it in the promise of reunion with loved ones in God’s presence. The grief essay says sorrow need not dry its tears to rise above despair. The distinction is not happiness instead of sadness: a person can mourn and still expect something beyond the loss.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 69,
-        "label": "Hope, Grief and Consolation in the Family Physician"
-      },
-      {
-        "book": "gunn-1863",
         "page": 70,
-        "label": "Hope, Grief and Consolation in the Family Physician"
+        "label": "Gunn 1863, digital leaf 70"
       },
       {
         "book": "gunn-1863",
         "page": 71,
-        "label": "Hope, Grief and Consolation in the Family Physician"
+        "label": "Gunn 1863, digital leaf 71"
       },
       {
         "book": "gunn-1863",
         "page": 72,
-        "label": "Hope, Grief and Consolation in the Family Physician"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 73,
-        "label": "Hope, Grief and Consolation in the Family Physician"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 74,
-        "label": "Hope, Grief and Consolation in the Family Physician"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 87,
-        "label": "Hope, Grief and Consolation in the Family Physician"
+        "label": "Gunn 1863, digital leaf 72"
       },
       {
         "book": "gunn-1863",
         "page": 88,
-        "label": "Hope, Grief and Consolation in the Family Physician"
+        "label": "Gunn 1863, digital leaf 88"
       },
       {
         "book": "gunn-1863",
         "page": 89,
-        "label": "Hope, Grief and Consolation in the Family Physician"
+        "label": "Gunn 1863, digital leaf 89"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes hope as support that can coexist with sorrow, whereas despair removes confidence about what comes next. The discussion belongs to the book’s explicitly Christian treatment of grief and consolation, distinct from a clinical diagnosis or therapy.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-jealousy-violence",
-    "title": "Jealousy and Escalating Violence in Gunn’s Household Story",
+    "title": "The hidden portrait in Gunn’s story of jealousy and abuse",
     "category": "History",
-    "summary": "Gunn uses a marriage case to show possessiveness followed by escalating harm. The narrative is a moral example about how jealousy can be expressed, not proof that jealousy alone explains violence in a household.",
+    "summary": "In Gunn’s account a husband found a portrait of a former suitor in his wife’s trunk, took her away from her friends and kept her isolated for nearly three years. He answered her entreaties by silently displaying the portrait; Gunn says she eventually died after he struck her. The portrait is the precipitating incident in the story, but isolation and assault are the concrete actions that explain the harm.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 90,
-        "label": "Jealousy and Violence in the Household"
+        "label": "Gunn 1863, digital leaf 90"
       },
       {
         "book": "gunn-1863",
         "page": 91,
-        "label": "Jealousy and Violence in the Household"
+        "label": "Gunn 1863, digital leaf 91"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses a marriage case to show possessiveness followed by escalating harm. The narrative is a moral example about how jealousy can be expressed, not proof that jealousy alone explains violence in a household.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-temperance-roots",
-    "title": "Why Gunn Asked What Set Intemperance in Motion",
+    "title": "Why the ‘social glass’ mattered to Gunn’s temperance argument",
     "category": "History",
-    "summary": "Gunn presents heavy drinking as a problem with both family and public consequences. His argument is that reacting to visible harm does not reveal how the behavior began or what kept it going; those questions call for separate attention.",
+    "summary": "Gunn’s temperance essay begins with the visible costs he associated with habitual drinking, including poverty, family disruption and reliance on poorhouses. His example starts earlier: a young man took the ‘social glass’ before the later troubles appeared. Gunn asks readers to address judgment and understanding, not merely denounce the result. His separate theories about harm inherited from an intoxicated parent are not demonstrated by the cases he tells.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 117,
-        "label": "Addressing the Causes of Intemperance"
+        "label": "Gunn 1863, digital leaf 117"
       },
       {
         "book": "gunn-1863",
         "page": 118,
-        "label": "Addressing the Causes of Intemperance"
+        "label": "Gunn 1863, digital leaf 118"
       },
       {
         "book": "gunn-1863",
         "page": 119,
-        "label": "Addressing the Causes of Intemperance"
+        "label": "Gunn 1863, digital leaf 119"
       },
       {
         "book": "gunn-1863",
         "page": 120,
-        "label": "Addressing the Causes of Intemperance"
+        "label": "Gunn 1863, digital leaf 120"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn presents heavy drinking as a problem with both family and public consequences. His argument is that reacting to visible harm does not reveal how the behavior began or what kept it going; those questions call for separate attention.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-habitual-drinking",
-    "title": "How Habitual Drinking Affected One Family in Gunn’s Account",
+    "title": "Repeated restarts in Gunn’s account of habitual drinking",
     "category": "History",
-    "summary": "Gunn follows repeated disruptions rather than telling a story of one bad evening: work, moves and family circumstances shift over time. His comparison with a cataract is a metaphor for the behavior gathering force, not a medical explanation.",
+    "summary": "The family Gunn follows did not decline in a single episode. After one recovery the husband lost his footing again; the family went down the Ohio and Mississippi to New Orleans and then to Texas, his wife staying with him as he tried to start over. Gunn compares the pattern to drifting toward a cataract: the current seems manageable long before its force becomes obvious. The metaphor concerns a habit gathering force, not a medical mechanism.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 121,
-        "label": "A Family’s Experience of Habitual Drinking"
+        "label": "Gunn 1863, digital leaf 121"
       },
       {
         "book": "gunn-1863",
         "page": 122,
-        "label": "A Family’s Experience of Habitual Drinking"
+        "label": "Gunn 1863, digital leaf 122"
       },
       {
         "book": "gunn-1863",
         "page": 123,
-        "label": "A Family’s Experience of Habitual Drinking"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 124,
-        "label": "A Family’s Experience of Habitual Drinking"
+        "label": "Gunn 1863, digital leaf 123"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn follows repeated disruptions rather than telling a story of one bad evening: work, moves and family circumstances shift over time. His comparison with a cataract is a metaphor for the behavior gathering force, not a medical explanation.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-marital-cooperation",
-    "title": "Gunn’s Marital Advice on Money, Kindness, and Hardship",
+    "title": "Mutual patience and shared decisions in Gunn’s marriage chapters",
     "category": "History",
-    "summary": "The sections speak separately to husbands and wives but return to sympathy during setbacks, gentleness in conflict and cooperation around money. Those common points can be read apart from the different gender duties assigned elsewhere in the chapters.",
+    "summary": "The chapter addressed to wives says a couple undertakes to be forgiving and patient with each other’s shortcomings, not merely agreeable when things go well. The companion chapter tells husbands to consult their wives before making plans and argues that no amount of individual industry substitutes for cooperation. Both passages make confidence in a partner practical, in spite of the era’s unequal division of marital duties.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 142,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
-      },
-      {
-        "book": "gunn-1863",
         "page": 143,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 147,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
+        "label": "Gunn 1863, digital leaf 143"
       },
       {
         "book": "gunn-1863",
         "page": 148,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
+        "label": "Gunn 1863, digital leaf 148"
       },
       {
         "book": "gunn-1863",
         "page": 149,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 150,
-        "label": "Kindness and Household Cooperation in Gunn’s Marital Advice"
+        "label": "Gunn 1863, digital leaf 149"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The sections speak separately to husbands and wives but return to sympathy during setbacks, gentleness in conflict and cooperation around money. Those common points can be read apart from the different gender duties assigned elsewhere in the chapters.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-memory-affect",
-    "title": "Why Places and Voices Bring Back Old Feelings",
+    "title": "What memory adds when you revisit the past",
     "category": "History",
-    "summary": "In Gunn’s essay, returning to a place or hearing a familiar voice can revive pain or pleasure connected to an event. He also distinguishes remembering the same event from reading it the same way: later understanding can alter what the memory means.",
+    "summary": "Gunn describes returning to a place associated with earlier worship and feeling old impressions briefly come back, then seeing the contrast with the present. He also notes that an episode barely noticed at the time can look decisive once you know what followed it. His examples distinguish the return of a memory from the new meaning that experience and imagination give it.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 152,
-        "label": "Memory, Place and Emotional Recall"
-      },
-      {
-        "book": "gunn-1863",
         "page": 153,
-        "label": "Memory, Place and Emotional Recall"
+        "label": "Gunn 1863, digital leaf 153"
       },
       {
         "book": "gunn-1863",
         "page": 154,
-        "label": "Memory, Place and Emotional Recall"
+        "label": "Gunn 1863, digital leaf 154"
       },
       {
         "book": "gunn-1863",
         "page": 155,
-        "label": "Memory, Place and Emotional Recall"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 156,
-        "label": "Memory, Place and Emotional Recall"
+        "label": "Gunn 1863, digital leaf 155"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In Gunn’s essay, returning to a place or hearing a familiar voice can revive pain or pleasure connected to an event. He also distinguishes remembering the same event from reading it the same way: later understanding can alter what the memory means.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-childhood-air-and-exercise",
-    "title": "Outdoor Exercise for Girls as Well as Boys",
+    "title": "Why Gunn wanted girls to have the same chance for outdoor exercise",
     "category": "History",
-    "summary": "Gunn objects to treating outdoor movement as inappropriate for girls while expecting it from boys. His advocacy of exercise and outdoor time is distinct from his broader period theory that a narrow set of habits caused most illness.",
+    "summary": "Gunn compares girls allowed vigorous outdoor exercise with those whose families called it unfeminine. He contrasts what he thought were the effects of that activity with indoor upbringing and later demands on adult strength. The chapter’s concrete social criticism is that girls were denied an opportunity boys were expected to use; its sweeping claim that ordinary habits explain most illness is a separate historical theory.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 172,
-        "label": "Outdoor Activity in Childhood"
+        "label": "Gunn 1863, digital leaf 172"
       },
       {
         "book": "gunn-1863",
         "page": 173,
-        "label": "Outdoor Activity in Childhood"
+        "label": "Gunn 1863, digital leaf 173"
       },
       {
         "book": "gunn-1863",
         "page": 174,
-        "label": "Outdoor Activity in Childhood"
+        "label": "Gunn 1863, digital leaf 174"
       },
       {
         "book": "gunn-1863",
         "page": 175,
-        "label": "Outdoor Activity in Childhood"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 176,
-        "label": "Outdoor Activity in Childhood"
+        "label": "Gunn 1863, digital leaf 175"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn objects to treating outdoor movement as inappropriate for girls while expecting it from boys. His advocacy of exercise and outdoor time is distinct from his broader period theory that a narrow set of habits caused most illness.",
       "aliases": []
     }
   },
   {
     "id": "gunn1863-sleep-consciousness",
-    "title": "What Continues When Conscious Attention Fades in Sleep",
+    "title": "What continues while conscious attention fades in sleep",
     "category": "History",
-    "summary": "Gunn distinguishes the disappearance of conscious attention from breathing and circulation, which carry on during sleep. He considers fatigue and persistent thoughts in his discussion of falling asleep; his proposed order for the senses becoming quiet remains a historical theory.",
+    "summary": "Gunn calls sleep a pause in conscious and voluntary activity, not a halt to the heart and lungs. He contrasts people who quickly stop attending to thoughts at bedtime with those kept awake by study, care or imagination. He also proposes that sight, taste, smell, hearing and touch go quiet in that order, a period model rather than a sequence demonstrated by the book.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 183,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
-      },
-      {
-        "book": "gunn-1863",
         "page": 184,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
+        "label": "Gunn 1863, digital leaf 184"
       },
       {
         "book": "gunn-1863",
         "page": 185,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
+        "label": "Gunn 1863, digital leaf 185"
       },
       {
         "book": "gunn-1863",
         "page": 186,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
+        "label": "Gunn 1863, digital leaf 186"
       },
       {
         "book": "gunn-1863",
         "page": 187,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 188,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 189,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 190,
-        "label": "Sleep, Consciousness and Continuing Body Functions"
+        "label": "Gunn 1863, digital leaf 187"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes the disappearance of conscious attention from breathing and circulation, which carry on during sleep. He considers fatigue and persistent thoughts in his discussion of falling asleep; his proposed order for the senses becoming quiet remains a historical theory.",
       "aliases": []
     }
   },
@@ -40659,29 +40516,23 @@
   },
   {
     "id": "gunn1863-sleep-age-season",
-    "title": "Sleep, Age, and Season in Gunn’s 1863 Household Manual",
+    "title": "Children, seasons and unusual sleep in Gunn’s chapter",
     "category": "history",
-    "summary": "Gunn argues that children and younger readers need more sleep than adults, then proposes seasonal differences. His extreme examples of people sleeping for unusual periods are reported stories, not confirmation that they had the same disorder.",
+    "summary": "Gunn argued that very young children needed more sleep than grown people and proposed that winter required more sleep than summer. He distinguishes ordinary differences in sleep duration from extraordinary reports, such as a severely emaciated man described as unresponsive for a prolonged time. Those anecdotes were accounts of unusual states, not evidence for one diagnosis or an ordinary sleep schedule.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 191,
-        "label": "Ordinary sleep variation"
+        "label": "Gunn 1863, digital leaf 191"
       },
       {
         "book": "gunn-1863",
         "page": 193,
-        "label": "Exceptional reports"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 194,
-        "label": "Involuntary functions in sleep"
+        "label": "Gunn 1863, digital leaf 193"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn argues that children and younger readers need more sleep than adults, then proposes seasonal differences. His extreme examples of people sleeping for unusual periods are reported stories, not confirmation that they had the same disorder.",
       "aliases": [
         "sleep",
         "nervous sleeplessness"
@@ -40690,29 +40541,23 @@
   },
   {
     "id": "gunn1863-farm-bathrooms",
-    "title": "Gunn’s Argument for a Bathing Room on the Farm",
+    "title": "Why Gunn wanted a bathroom on the farm",
     "category": "history",
-    "summary": "Gunn argues that reliable access to washing should not depend on the weather, a nearby stream or an improvised tub. His support for a dedicated room treats bathing as part of household infrastructure, separate from stronger claims made for medicinal water treatment.",
+    "summary": "Gunn contrasts city houses equipped for showers or plunge baths with farms that planned a barn, corn crib and springhouse but rarely a place to bathe. He describes houses beside a stream that had not made use of it and notes how much simpler washing could be with a dedicated space, even without piped water. His argument is as much about everyday access as about the cold bath praised elsewhere in the chapter.",
     "refs": [
       {
         "book": "gunn-1863",
-        "page": 195,
-        "label": "Hygiene and hydropathy"
-      },
-      {
-        "book": "gunn-1863",
         "page": 197,
-        "label": "Outdoor bathing context"
+        "label": "Gunn 1863, digital leaf 197"
       },
       {
         "book": "gunn-1863",
         "page": 198,
-        "label": "Bathing facilities on farms"
+        "label": "Gunn 1863, digital leaf 198"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn argues that reliable access to washing should not depend on the weather, a nearby stream or an improvised tub. His support for a dedicated room treats bathing as part of household infrastructure, separate from stronger claims made for medicinal water treatment.",
       "aliases": [
         "farm hygiene",
         "bathing facilities"
@@ -40721,34 +40566,33 @@
   },
   {
     "id": "gunn1863-ague-stages-later",
-    "title": "Cold, Heat, and Sweating in Gunn’s Later Ague Chapter",
+    "title": "The cold, hot and sweating stages of an ague attack",
     "category": "ailment",
-    "summary": "Gunn follows a recurring bout through chills, heat and sweat, then gives weakness between attacks its own attention. The apparent return of wellness helps distinguish the pattern from a fever that recedes without fully stopping.",
+    "summary": "Gunn describes a patient seeking warmth during a chill, then wanting cool air once heat and redness overtake the body. Sweating follows as thirst and heat subside; weakness can persist between attacks. He calls the time between fits the ‘intermission.’ In his classification, a remitting fever instead eases without the same clear break.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 209,
-        "label": "Ague opens"
+        "label": "Gunn 1863, digital leaf 209"
       },
       {
         "book": "gunn-1863",
         "page": 210,
-        "label": "Cold and hot phases"
+        "label": "Gunn 1863, digital leaf 210"
       },
       {
         "book": "gunn-1863",
         "page": 211,
-        "label": "Sweating and recovery"
+        "label": "Gunn 1863, digital leaf 211"
       },
       {
         "book": "gunn-1863",
         "page": 217,
-        "label": "Remittent fever"
+        "label": "Gunn 1863, digital leaf 217"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn follows a recurring bout through chills, heat and sweat, then gives weakness between attacks its own attention. The apparent return of wellness helps distinguish the pattern from a fever that recedes without fully stopping.",
       "aliases": [
         "ague",
         "intermittent fever",
@@ -40758,29 +40602,28 @@
   },
   {
     "id": "gunn1863-remittent-fever-debility",
-    "title": "Two Explanations Gunn Offered for Apparent Weakness in Fever",
+    "title": "Why weakness in remittent fever did not mean one thing to Gunn",
     "category": "ailment",
-    "summary": "Gunn argues that two equally weak-looking patients might be experiencing either exhaustion or what he calls oppression. He follows changes in sleep and delirium as the illness proceeds rather than making a single observation decide the explanation.",
+    "summary": "Gunn warns that obvious weakness could look the same in two people whom he judged differently: one exhausted, the other suffering what he called ‘oppression.’ He says confusing the two could lead a practitioner to purge an already depleted patient. As the fever changes, he tracks wakefulness, wandering speech or delirium, and the color of the tongue. His ‘oppression’ is a period explanation, not a modern diagnosis.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 217,
-        "label": "Incomplete relief and recurrence"
+        "label": "Gunn 1863, digital leaf 217"
       },
       {
         "book": "gunn-1863",
         "page": 220,
-        "label": "Oppression versus exhaustion"
+        "label": "Gunn 1863, digital leaf 220"
       },
       {
         "book": "gunn-1863",
         "page": 223,
-        "label": "Nervous progression"
+        "label": "Gunn 1863, digital leaf 223"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn argues that two equally weak-looking patients might be experiencing either exhaustion or what he calls oppression. He follows changes in sleep and delirium as the illness proceeds rather than making a single observation decide the explanation.",
       "aliases": [
         "remittent fever",
         "bilious fever"
@@ -40789,34 +40632,33 @@
   },
   {
     "id": "gunn1863-typhus-nursing-environment",
-    "title": "Typhus Names and Sickroom Conditions in Gunn’s 1863 Edition",
+    "title": "What ‘jail fever’ and ‘ship fever’ meant in Gunn’s book",
     "category": "history",
-    "summary": "Gunn records names such as nervous, jail and hospital fever and observes weakness and changes in breathing. He discusses cleanliness and ventilation alongside the historical medicines. The accompanying yeast story remains an anecdote, not evidence of a fever treatment.",
+    "summary": "Gunn lists jail, hospital and ship fever alongside nervous or typhus fever, and says these names sometimes also appeared under typhoid fever. His bedside account describes disturbed sleep, difficult breathing and a pale, sunken face. Clean rooms and fresh air were part of his discussion of care, alongside a report of yeast treatment. The terms reflect overlapping historical labels, not proof that modern typhus and typhoid are the same illness.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 224,
-        "label": "Historical names"
+        "label": "Gunn 1863, digital leaf 224"
       },
       {
         "book": "gunn-1863",
         "page": 225,
-        "label": "Clinical progression"
+        "label": "Gunn 1863, digital leaf 225"
       },
       {
         "book": "gunn-1863",
         "page": 229,
-        "label": "Yeast report"
+        "label": "Gunn 1863, digital leaf 229"
       },
       {
         "book": "gunn-1863",
         "page": 231,
-        "label": "Ventilation and cleaning"
+        "label": "Gunn 1863, digital leaf 231"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn records names such as nervous, jail and hospital fever and observes weakness and changes in breathing. He discusses cleanliness and ventilation alongside the historical medicines. The accompanying yeast story remains an anecdote, not evidence of a fever treatment.",
       "aliases": [
         "typhus",
         "jail fever",
@@ -40826,29 +40668,28 @@
   },
   {
     "id": "gunn1863-yellow-fever-apparent-remission",
-    "title": "The Temporary Lull in Gunn’s Yellow-Fever Account",
+    "title": "Why brief relief in Gunn’s yellow-fever chapter could be misleading",
     "category": "ailment",
-    "summary": "Gunn cautions that a short easing of fever can precede more severe illness, so apparent relief is not the same as recovery. His recognition of the different phases is separable from the atmospheric explanation of exposure he gives in the same chapter.",
+    "summary": "Gunn describes people who felt well enough to get out of bed and cases in which a short remission was followed by renewed symptoms. In a severe course he records confusion, bleeding from the mouth and dark material vomited that looked like coffee grounds. That sequence explains why the apparent improvement was not his endpoint. His explanation about exhalations from flooded soil was a period theory, separate from what he observed.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 232,
-        "label": "Historical causes"
+        "label": "Gunn 1863, digital leaf 232"
       },
       {
         "book": "gunn-1863",
         "page": 235,
-        "label": "Severe symptoms"
+        "label": "Gunn 1863, digital leaf 235"
       },
       {
         "book": "gunn-1863",
         "page": 236,
-        "label": "Brief remission"
+        "label": "Gunn 1863, digital leaf 236"
       }
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Gunn cautions that a short easing of fever can precede more severe illness, so apparent relief is not the same as recovery. His recognition of the different phases is separable from the atmospheric explanation of exposure he gives in the same chapter.",
       "aliases": [
         "yellow fever",
         "apparent remission"
@@ -40857,34 +40698,33 @@
   },
   {
     "id": "gunn1863-historical-fever-progress",
-    "title": "Why Gunn Looked for Several Changes Before Calling a Fever Better",
+    "title": "What Gunn looked for when a fever changed course",
     "category": "reference",
-    "summary": "Gunn follows pulse firmness, complexion, breathing, appetite, the tongue and bowel changes together. Several signs changing in the same direction matter more to him than a single finding, and he does not assume that a severe sign fixes one patient’s outcome.",
+    "summary": "In his prognosis chapter, a flushed cheek did not cancel out the pallor he saw around the lips and nose, and a pulse that initially seemed firm could lose force on closer examination. He also compared the patient’s breathing, alertness and changes in the tongue over time. He notes seeing recovery despite a sign he considered serious. The chapter teaches how he combined several changes instead of letting one sign decide the course.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 251,
-        "label": "Pulse character"
+        "label": "Gunn 1863, digital leaf 251"
       },
       {
         "book": "gunn-1863",
         "page": 252,
-        "label": "Circulation and appearance"
+        "label": "Gunn 1863, digital leaf 252"
       },
       {
         "book": "gunn-1863",
         "page": 253,
-        "label": "Grave findings aren't always fatal"
+        "label": "Gunn 1863, digital leaf 253"
       },
       {
         "book": "gunn-1863",
         "page": 254,
-        "label": "Appetite and tongue"
+        "label": "Gunn 1863, digital leaf 254"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn follows pulse firmness, complexion, breathing, appetite, the tongue and bowel changes together. Several signs changing in the same direction matter more to him than a single finding, and he does not assume that a severe sign fixes one patient’s outcome.",
       "aliases": [
         "prognosis",
         "pulse"
@@ -40893,34 +40733,33 @@
   },
   {
     "id": "gunn1863-beaumont-gastric",
-    "title": "What Beaumont Could See Directly in the Stomach",
+    "title": "What Beaumont could see through St. Martin’s stomach opening",
     "category": "history",
-    "summary": "Gunn describes Beaumont’s observations through Alexis St. Martin’s persistent stomach opening and contrasts visible changes with earlier conjecture. Gunn’s dietary inferences go beyond the observations and should be read separately.",
+    "summary": "Gunn recounts how Alexis St. Martin’s healed wound left an opening through which Army surgeon William Beaumont could watch the stomach and collect its juices. In Gunn’s account, gastric juice outside the body also acted on food, and during some bouts of illness Beaumont saw changes in the stomach lining. That was direct observation in one person; Gunn’s broader rules about food and fever were inferences drawn from it.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 261,
-        "label": "Wound and window into digestion"
+        "label": "Gunn 1863, digital leaf 261"
       },
       {
         "book": "gunn-1863",
         "page": 262,
-        "label": "Gastric juice between meals"
+        "label": "Gunn 1863, digital leaf 262"
       },
       {
         "book": "gunn-1863",
         "page": 263,
-        "label": "Fatigue and emotion"
+        "label": "Gunn 1863, digital leaf 263"
       },
       {
         "book": "gunn-1863",
         "page": 264,
-        "label": "Observation versus supposition"
+        "label": "Gunn 1863, digital leaf 264"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn describes Beaumont’s observations through Alexis St. Martin’s persistent stomach opening and contrasts visible changes with earlier conjecture. Gunn’s dietary inferences go beyond the observations and should be read separately.",
       "aliases": [
         "William Beaumont",
         "gastric juice"
@@ -40929,29 +40768,23 @@
   },
   {
     "id": "gunn1863-fast-digestion-tolerance",
-    "title": "Food Can Dissolve Quickly Without Being Well Tolerated",
+    "title": "Why a digestion-time table did not tell Gunn what someone could tolerate",
     "category": "reference",
-    "summary": "Gunn reproduces a table of digestion times but warns against choosing food from that ranking alone. A short time in the table does not tell how a person with a sensitive stomach will experience that food.",
+    "summary": "Gunn prints a table that compares foods and preparations, but immediately notes that the trials used small portions and that the fastest to dissolve need not suit a sensitive stomach. He also recognizes that portion size and a person’s condition can change the result. The table ranks observations made under particular conditions; it does not rank foods for every reader.",
     "refs": [
       {
         "book": "gunn-1863",
         "page": 276,
-        "label": "Historical digestion table"
+        "label": "Gunn 1863, digital leaf 276"
       },
       {
         "book": "gunn-1863",
         "page": 277,
-        "label": "Limits and role of mastication"
-      },
-      {
-        "book": "gunn-1863",
-        "page": 278,
-        "label": "Individual response"
+        "label": "Gunn 1863, digital leaf 277"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Gunn reproduces a table of digestion times but warns against choosing food from that ranking alone. A short time in the table does not tell how a person with a sensitive stomach will experience that food.",
       "aliases": [
         "digestibility",
         "food tolerance"
@@ -40961,14 +40794,9 @@
   {
     "id": "gunn-placenta-afterpains-gunn-1863",
     "category": "anatomy",
-    "title": "Placenta, Cord, and After-Pains in Gunn’s Midwifery Chapter",
-    "summary": "Gunn describes the placenta and the cord, noting that the cord vessels pulsate with the child’s heartbeat. He treats after-pains as a separate experience following the pains of birth and placental delivery.",
+    "title": "Placenta, umbilical cord and after-pains in Gunn’s account",
+    "summary": "Gunn describes two arteries and one vein in the umbilical cord and notes that the arteries pulse with the child’s heartbeat. He distinguishes birth, expulsion of the placenta and the later contractions he calls after-pains. His wording about blood passing from mother to child should not obscure the anatomical distinction: the cord vessels belong to the fetal circulation, not a direct mixing of maternal and fetal blood.",
     "refs": [
-      {
-        "book": "gunn-1863",
-        "page": 425,
-        "label": "Gunn 1863, digital leaf 425"
-      },
       {
         "book": "gunn-1863",
         "page": 436,
@@ -40982,7 +40810,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Gunn describes the placenta and the cord, noting that the cord vessels pulsate with the child’s heartbeat. He treats after-pains as a separate experience following the pains of birth and placental delivery.",
       "aliases": [
         "After-birth",
         "Placenta",
@@ -40993,8 +40820,8 @@
   {
     "id": "gunn-kisteine-pregnancy-gunn-1863",
     "category": "conditions",
-    "title": "Kisteine and the Obsolete Urine-Film Test for Pregnancy",
-    "summary": "The historical test looked for a whitish film in stored urine. Gunn notes that the film could resemble mold and that crystals could appear later. Those ambiguities help explain why the observation was not reliable evidence of pregnancy.",
+    "title": "Kisteine: the film once proposed as a pregnancy test",
+    "summary": "Gunn reports a proposed test based on a whitish film on standing urine. His source says it could resemble a mold film, that late-appearing crystals were not part of the supposed marker, and that the film eventually broke up and sank. The appearance changed as the sample aged, and the source had to distinguish it by sight from look-alikes. This documents a historical test, not a dependable way to establish pregnancy.",
     "refs": [
       {
         "book": "gunn-1863",
@@ -41009,7 +40836,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The historical test looked for a whitish film in stored urine. Gunn notes that the film could resemble mold and that crystals could appear later. Those ambiguities help explain why the observation was not reliable evidence of pregnancy.",
       "aliases": [
         "Kisteine",
         "Pregnancy detection",
