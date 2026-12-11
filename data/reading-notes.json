@@ -51896,8 +51896,8 @@
   {
     "id": "beard-bath-types",
     "category": "history",
-    "title": "Turkish and Russian baths: Dry heat versus steam",
-    "summary": "In Beard’s description, the distinction is the room itself: one uses dry hot air and the other uses vapor. His engraving shows bathers reclining on tiers under a domed ceiling. The ordinary hand-bath and shower-bath are pictured separately on the preceding page. Beard also objects to treating frail and robust customers alike, a sign that nineteenth-century enthusiasm for these establishments was not unanimous.",
+    "title": "Turkish hot-air and Russian vapor baths",
+    "summary": "New York's bathhouses offered two kinds of heat: the Turkish bath heated the bather with hot air, and the Russian bath used vapor. The illustrated account treats rubbing, showers and plunges as shared features, not what distinguishes the baths. Beard objected to giving newcomers and weak bathers the same heat exposure as habituated patrons and pictured establishments with rooms of different temperatures.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51917,24 +51917,19 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "In Beard’s description, the distinction is the room itself: one uses dry hot air and the other uses vapor. His engraving shows bathers reclining on tiers under a domed ceiling. The ordinary hand-bath and shower-bath are pictured separately on the preceding page. Beard also objects to treating frail and robust customers alike, a sign that nineteenth-century enthusiasm for these establishments was not unanimous.",
+      "meaning": "The book’s illustrated distinction is dry heat versus vapor, with similar subsequent routines; it records criticism of giving everyone the same heat exposure.",
       "aliases": [
         "Turkish bath",
         "Russian bath",
         "Vapor bath"
       ]
-    },
-    "plate": {
-      "book": "beard-1869",
-      "page": 297,
-      "label": "Beard’s engraving of the Turkish hot-air and Russian vapor baths"
     }
   },
   {
     "id": "beard-urine-retention",
     "category": "condition",
     "title": "Retention versus excessive urination",
-    "summary": "Beard distinguishes unusually large amounts of urine with thirst and wasting from urinary retention, in which the bladder is distended but cannot be emptied. He treats these as different presentations, not as interchangeable kinds of urinary trouble.",
+    "summary": "Beard contrasts abundant urination alongside thirst, loss of flesh and weakness with a bladder that fills but cannot empty. The former cluster appears under the historical heading of diabetes; the latter, he warns, may follow overdistension and requires prompt attention. His figures for ‘normal’ urine output and his account of how retained urine affected the fluids of the body belong to nineteenth-century physiology.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51955,7 +51950,7 @@
     "id": "beard-six-non-naturals",
     "category": "history",
     "title": "The six non-naturals in a perspiration theory",
-    "summary": "Beard distinguishes visible sweat from moisture lost without visible droplets. He explains variation using the historical ‘six non-naturals’: air, food and drink, sleep and waking, movement and rest, retention and excretion, and emotions.",
+    "summary": "‘Sensible’ perspiration meant visible beads of sweat; ‘insensible’ perspiration meant moisture thought to leave unseen. Beard discussed both through six paired or grouped influences: air; food and drink; sleep and waking; motion and rest; retention and excretion; and emotions. That checklist of daily influences was called the six non-naturals; it was not six abnormal symptoms, nor proof that sweating removed disease.",
     "refs": [
       {
         "book": "beard-1869",
@@ -51976,7 +51971,7 @@
     "id": "beard-atmospheric-electricity",
     "category": "history",
     "title": "Weather electricity and alleged health effects",
-    "summary": "Beard quotes Wislizenius’s timed measurements of atmospheric electricity in St. Louis. He separately speculates about fatigue, pain and the timing of work. The measurements do not establish those health effects, and he notes disagreement over electrical explanations of epidemics.",
+    "summary": "Wislizenius’s St. Louis table grouped atmospheric-electricity readings by hour over 1861–65. He reported two highs and two lows in a day and higher readings in the colder part of the year. Beard took the further step of attributing afternoon drowsiness, storm aches and winter productivity to electricity. The measurements were of the air, not of those symptoms, and Beard admits epidemic explanations were not generally accepted.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52002,7 +51997,7 @@
     "id": "beard-sickroom",
     "category": "history",
     "title": "Sickroom layout and quiet care",
-    "summary": "Beard organizes the sickroom to reduce disturbance: regularly used supplies near the bed, reserve items out of the way, and quiet doors and footsteps. He discusses curtain-free beds, clean linens and limiting unnecessary visitors without sacrificing the patient’s comfort.",
+    "summary": "Beard pictured a small bedside table for the things a patient needed often, and a larger table farther away for spare supplies. The arrangement was meant to stop people opening and shutting the door whenever they needed something. He associated a quiet room with comfort, even criticizing whispered conversations that might alarm a patient who could hear them but not make out the words.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52022,7 +52017,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard organizes the sickroom to reduce disturbance: regularly used supplies near the bed, reserve items out of the way, and quiet doors and footsteps. He discusses curtain-free beds, clean linens and limiting unnecessary visitors without sacrificing the patient’s comfort.",
+      "meaning": "The book separates frequently used supplies at the bedside from reserve materials, advocates quiet movement and essential visitors only, and emphasizes patient comfort during cleanup and linen changes.",
       "aliases": [
         "Sickroom management",
         "Nursing"
@@ -52033,7 +52028,7 @@
     "id": "beard-infection-terms",
     "category": "history",
     "title": "Infection and contagion in nineteenth-century usage",
-    "summary": "Beard uses ‘infection’ for harmful matter thought to travel through air and ‘contagion’ for contact. These are his historical definitions; his discussion of linens, room surfaces and ventilation does not establish safe modern distances.",
+    "summary": "In this book ‘infection’ could mean illness caused by harmful matter carried in the air, whether or not it came from a patient. ‘Contagion,’ in the strict sense Beard gives it, meant transfer by contact. Yet his examples include folded bedding from scarlet fever and smallpox rooms, showing that the practical problem did not fall neatly into two words. His suggested distances and airflow rules are not modern transmission limits.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52053,7 +52048,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard uses ‘infection’ for harmful matter thought to travel through air and ‘contagion’ for contact. These are his historical definitions; his discussion of linens, room surfaces and ventilation does not establish safe modern distances.",
+      "meaning": "The text uses infection for harmful matter conveyed by air and reserves contagion for contact, then compares airflow, linen and chemical measures. It does not provide modern transmission thresholds.",
       "aliases": [
         "Contagion",
         "Ventilation"
@@ -52064,7 +52059,7 @@
     "id": "beard-toxic-fumigation",
     "category": "history",
     "title": "Sickroom fumigation and the limits of deodorizing",
-    "summary": "Beard distinguishes a fresh smell from disinfection. He considers aromatic vinegar refreshing but weak and says chlorine could irritate the lungs. The chapter records a period debate about deodorizing and fumigation.",
+    "summary": "Beard distinguished taking away a smell from making a room safer. Camphor and scented pastilles could make a room more pleasant, but he did not consider them reliable against infection. He also records that chlorine fumes provoke cough and irritate the airway, though he still recounts their period use. He did not think fumigation replaced cleaning or fresh air.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52089,7 +52084,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard distinguishes a fresh smell from disinfection. He considers aromatic vinegar refreshing but weak and says chlorine could irritate the lungs. The chapter records a period debate about deodorizing and fumigation.",
+      "meaning": "Beard rejects scents as dependable infection control and acknowledges irritation from chlorine. The historical chemical lists are evidence of practice, not directions for creating or using toxic fumes.",
       "aliases": [
         "Aromatic vinegar",
         "Chlorine",
@@ -52101,7 +52096,7 @@
     "id": "beard-nursing-literacy",
     "category": "history",
     "title": "Nurse training, literacy and observation",
-    "summary": "Beard points to a shortage of trained nurses and argues that routine experience is not enough. He values the ability to read, observe and compare, along with reassurance and quiet, orderly work.",
+    "summary": "Beard observes that doctors had diplomas while nurses often had to learn by accident or by imperfect experience. He makes reading and writing concrete requirements: someone unable to read a written order might misidentify a medicine. He also distinguishes years in the job from expertise, which meant noticing changes, comparing observations and drawing conclusions. In the room, he valued quiet, orderly work over conspicuous bustle.",
     "refs": [
       {
         "book": "beard-1869",
@@ -52126,7 +52121,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Beard points to a shortage of trained nurses and argues that routine experience is not enough. He values the ability to read, observe and compare, along with reassurance and quiet, orderly work.",
+      "meaning": "The author complains about relying on informal experience and argues for literacy, observing carefully and comparing what is observed. He also stresses calmness and an organized room.",
       "aliases": [
         "Sick nurses",
         "Nursing education"
