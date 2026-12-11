@@ -43,3 +43,8 @@
 .account-label{font:700 .7rem system-ui;color:#f7d08a;text-transform:uppercase;letter-spacing:.10em}
 .paper>.historic-accounts .historical-account{background:#245040}
 @media(max-width:600px){.historical-account{grid-template-columns:1fr;gap:.55rem;padding:.7rem}}
+.reading-page-notes{list-style:none;padding:.1rem .65rem}
+.reading-page-notes li{padding:.44rem .15rem;border-bottom:1px solid #b7a078}
+.reading-page-notes a{font-weight:700}
+.reading-page-notes p{margin:.1rem 0}
+@media(min-width:700px){.historical-account:has(div:nth-of-type(3)){grid-template-columns:repeat(3,minmax(0,1fr))}}

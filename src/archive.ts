@@ -10,7 +10,7 @@ type Edition={id:string;row:string;title:string;author:string;year:number;publis
 type Data={rows:Row[];pages:string[];stats:{intake:number;acquired:number;pages:number;scansTotal?:number};pilot:Edition}
 type Note={book?:string;page:number;text:string}
 type Citation={book:string;page:number;label:string;view?:'plate'}
-type HistoricalAccount={book:string;descriptionPage:number;treatmentPage:number;observed:string;approach:string};
+type HistoricalAccount={book:string;descriptionPage:number;treatmentPage:number;observed:string;approach:string;causePage?:number;causeLabel?:string;cause?:string};
 type HistoricalUse={book:string;page:number;subject:string;text:string};
 type Topic={historicalAccounts?:HistoricalAccount[];conditionGroup?:string;historicalUses?:HistoricalUse[];id:string;category:string;title:string;summary:string;refs:Citation[];plate?:Citation;reference?:{kind:string;meaning:string;aliases?:string[];related?:string[]};botanical?:{name:string;latin:string;art:string;identification:string;related:string[];alt:string}}
 const $=<T extends HTMLElement=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
@@ -45,6 +45,8 @@ const pilotID='king-1858';
 let editions:Edition[]=[];
 let topics:Topic[]=[];
 let readingIndex:Record<string,{start:number;contents:{label:string;page:number}[]}>={};
+type ReviewPass={id:string;book:string;title:string;first:number;last:number;method:string;threads:{page:number;label:string;text:string;topic:string}[];pages:{page:number;text:string}[]};
+let reviews:ReviewPass[]=[];
 let textCoverage:Record<string,{pagePositions:number;nonemptyPages:number;ocrTokens:number;noText:number[]}>={};
 let corrections:Record<string,Record<number,string>>={};
 const loaded=new Map<string,Promise<string[]>>();
@@ -120,7 +122,7 @@ function rankedTopics(q:string){
    const uses=t.historicalUses||[];
    const exact=names.some(n=>n===needle), name=names.some(whole), nameWords=names.some(n=>terms.every(w=>n.includes(w)));
    const matchingUse=uses.find(u=>whole(comparable(u.subject)))||uses.find(u=>terms.every(w=>comparable(u.subject).includes(w)));
-   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary+' '+(t.historicalAccounts||[]).map(a=>a.observed+' '+a.approach).join(' '));
+   const meaning=comparable(t.reference?.meaning||t.summary), context=comparable(t.summary+' '+(t.historicalAccounts||[]).map(a=>a.observed+' '+a.approach+' '+(a.cause||'')).join(' '));
    const score=exact?110:name?87:nameWords?73:matchingUse?51:whole(meaning)?42:terms.every(w=>meaning.includes(w)||context.includes(w))?23:0;
    return score?[{t,score,matchingUse,named:score>=73}]:[];
  }).sort((a,b)=>b.score-a.score+(a.score===b.score?Number(!!b.t.historicalUses?.length)-Number(!!a.t.historicalUses?.length):0)||a.t.title.localeCompare(b.t.title));
@@ -198,7 +200,7 @@ function catalog(mode='catalog',shelfID=''){
  show(mode==='timeline'?'Publication timeline':section?section.name:'Library',mode==='timeline'?'Browse the requested editions by decade.':section?.summary||'Find a title or browse the shelves. Read online or download a copy.',`
  ${section?'<a class="stack-back" href="#catalog">‹ All library shelves</a>':''}
  <form class="archive-query" id="books-search" role="search"><input type="search" aria-label="Search book titles" placeholder="Find a book or author"><button>Search titles</button></form>
- ${!section&&mode==='catalog'?'<nav class="reference-tabs library-guides" aria-label="Library tools"><a href="#volume-guides">Whole-book guides</a><a href="#source-index">Book contents</a><a href="#book-cards">Topics by book</a><a href="#timeline">Publication timeline</a></nav>':''}
+ ${!section&&mode==='catalog'?'<nav class="reference-tabs library-guides" aria-label="Library tools"><a href="#volume-guides">Whole-book guides</a><a href="#source-index">Book contents</a><a href="#book-cards">Topics by book</a><a href="#timeline">Publication timeline</a><a href="#reading-notes">Reading notes</a></nav>':''}
  <p id="download-status" class="sr" role="status"></p>
  ${mode==='timeline'?byDecade.map(([decade,list])=>`<h2 class="shelf-heading">${esc(decade)}</h2><div class="book-shelf">${list.map(row).join('')}</div>`).join(''):section?`<p class="shelf-count">${entries.length} titles · Author and year on every book</p><div class="book-shelf">${entries.map(row).join('')}</div>`:libraryIndex}`);
  const form=$<HTMLFormElement>('#books-search');form.onsubmit=e=>{e.preventDefault();const q=form.querySelector('input')!.value.trim();if(q)location.hash=seek(q,'books');};
@@ -280,6 +282,17 @@ function sourceIndex(filter=''){
  <div class="source-index">${items.map(({b,contents})=>`<details ${filter?'open':''}><summary><strong>${esc(b.renditionLabel?b.title+' · '+b.renditionLabel:b.title)}</strong><small>${esc(b.author)} · ${esc(b.yearLabel||String(b.year))} · ${contents.length} headings</small></summary><ul class="book-toc">${contents.map(c=>`<li><a href="${readLink(b.id,c.page)}"><span>${esc(c.label)}</span><span>Page ${c.page}</span></a></li>`).join('')}</ul></details>`).join('')}</div>`);
  const form=$<HTMLFormElement>('#source-index-filter');form.onsubmit=e=>{e.preventDefault();location.hash='#source-index/'+encodeURIComponent(form.querySelector('input')!.value.trim());};
 }
+function readingNotes(id=''){
+ const r=reviews.find(x=>x.id===id);
+ if(!r){show('Reading Notes','Sections read in order and organized into notes with exact page links.',`<a class="stack-back" href="#catalog">‹ Library</a><div class="quick-results">${reviews.map(s=>`<article class="quick-result"><small>${esc(bookOf(s.book)?.title)} · pages ${s.first}–${s.last}</small><h2><a href="#reading-notes/${esc(s.id)}">${esc(s.title)}</a></h2><p>${s.pages.length} page notes · ${s.threads.length} topics to follow</p></article>`).join('')}</div>`);return;}
+ const b=bookOf(r.book);
+ show(r.title,`${b?.author||''} · ${b?.year||''} · Archive pages ${r.first}–${r.last}`,`
+ <nav class="reference-tabs" aria-label="Reading notes navigation"><a href="#reading-notes">‹ Reading notes</a><a href="${readLink(r.book,r.first)}">Read original section</a><a href="#book-cards/${esc(r.book)}">Book coverage</a></nav>
+ <section class="search-part"><h2>What comes up in this section</h2><div class="quick-results">${r.threads.map(t=>`<article class="quick-result"><h2>${esc(t.label)}</h2><p>${esc(t.text)}</p><nav><a href="${readLink(r.book,t.page)}">Read page ${t.page} →</a>${topics.some(x=>x.id===t.topic)?`<a href="#entry/${esc(t.topic)}">Topic card →</a>`:''}</nav></article>`).join('')}</div></section>
+ <details class="volume-audit"><summary>Page-by-page notes · ${r.pages.length} pages</summary><ol class="reading-page-notes">${r.pages.map(n=>`<li><a href="${readLink(r.book,n.page)}">Page ${n.page}</a><p>${esc(n.text)}</p></li>`).join('')}</ol></details>
+ <p class="shelf-count">${esc(r.method)}</p>
+ `);
+}
 function bookCards(id=''){
  const byBook=new Map<string,Topic[]>();
  const sourcePages=new Set<string>();
@@ -291,6 +304,8 @@ function bookCards(id=''){
  const books=editions.slice().sort((a,b)=>a.author.localeCompare(b.author)||a.year-b.year||a.title.localeCompare(b.title));
  const cards=selected?byBook.get(id)||[]:[];
  const coverage=selected?textCoverage[selected.id]:undefined;
+ const readSections=selected?reviews.filter(r=>r.book===selected.id):reviews;
+ const passLinks=readSections.length?`<section class="volume-audit"><p><strong>Reading notes</strong> · ${readSections.length} reviewed ${readSections.length===1?'section':'sections'}</p><div class="tools">${readSections.map(r=>`<a href="#reading-notes/${esc(r.id)}">${esc(r.title)} · ${r.first}–${r.last}</a>`).join('')}</div></section>`:'';
  const tally=Object.values(textCoverage);
  const texts=tally.reduce((acc,b)=>({text:acc.text+b.nonemptyPages,total:acc.total+b.pagePositions,words:acc.words+b.ocrTokens}),{text:0,total:0,words:0});
  const stats=coverage&&selected?`<details class="text-coverage"><summary>Text coverage</summary><p>${coverage.nonemptyPages.toLocaleString()} of ${coverage.pagePositions.toLocaleString()} digital pages have text; ${coverage.ocrTokens.toLocaleString()} word and number occurrences in the original transcription. This counts transcribed text, not editorial review.</p>${coverage.noText.length?`<p>Open digital pages without transcribed text:</p><div class="tools">${coverage.noText.map(n=>`<a href="${readLink(selected.id,n)}">Page ${n}</a>`).join('')}</div>`:''}</details>`:'';
@@ -299,11 +314,11 @@ function bookCards(id=''){
  show(selected?'Cards from this book':'Cards by book',selected?selected.title:'See what’s been turned into reference cards and follow those cards back to their books.',selected?
  `<nav class="reference-tabs" aria-label="Book links"><a href="#book-cards">‹ All volumes</a><a href="${primaryBook(selected)}">Read book</a></nav>
  <p class="shelf-count">${cards.length} source-linked ${cards.length===1?'card':'cards'} · ${selected.pages.toLocaleString()} digital pages</p>
- ${stats}${cards.length?`<div class="reference-grid">${cards.map(topicSummary).join('')}</div>`:'<p>The text is available, but no reference cards cite this volume yet.</p>'}`:
+ ${passLinks}${stats}${cards.length?`<div class="reference-grid">${cards.map(topicSummary).join('')}</div>`:'<p>The text is available, but no reference cards cite this volume yet.</p>'}`:
  `<nav class="reference-tabs" aria-label="Archive links"><a href="#category/all">‹ Encyclopedia</a><a href="#catalog">Library</a><a href="#source-index">Book contents</a></nav>
  <p class="shelf-count">${topics.length} cards cite ${sourcePages.size.toLocaleString()} distinct book pages across ${editions.length-noCards} of ${editions.length} volumes. Citation counts and editorial review are separate.</p>
  ${texts.total?`<p class="shelf-count">${texts.text.toLocaleString()} of ${texts.total.toLocaleString()} digital pages have searchable text. Open any volume below for its text coverage and the cards drawn from it.</p>`:''}
- <ul class="book-toc source-volume-list">${byTitle}</ul>`);
+ ${passLinks}<ul class="book-toc source-volume-list">${byTitle}</ul>`);
 }
 const conditionGroups=[
  ['breathing','Breathing and throat'],['digestion','Digestion'],['rash','Fevers and rashes'],
@@ -314,7 +329,7 @@ function ailmentDesk(group='',query=''){
  const label=conditionGroups.find(([k])=>k===group)?.[1];
  const all=topics.filter(t=>t.category==='conditions');
  const q=comparable(plainQuery(query));
- const rows=all.filter(t=>(!label||(t.conditionGroup||'Other ailments')===label)&&(!q||q.split(/\s+/).every(w=>comparable([t.title,t.summary,t.reference?.meaning,t.reference?.aliases?.join(' '),...(t.historicalAccounts||[]).map(x=>x.observed+' '+x.approach)].filter(Boolean).join(' ')).includes(w))))
+ const rows=all.filter(t=>(!label||(t.conditionGroup||'Other ailments')===label)&&(!q||q.split(/\s+/).every(w=>comparable([t.title,t.summary,t.reference?.meaning,t.reference?.aliases?.join(' '),...(t.historicalAccounts||[]).map(x=>x.observed+' '+x.approach+' '+(x.cause||''))].filter(Boolean).join(' ')).includes(w))))
    .sort((a,b)=>Number(!!b.historicalAccounts)-Number(!!a.historicalAccounts)||a.title.localeCompare(b.title));
  const route=(id:string)=>'#ailments/'+id+(query?'/'+encodeURIComponent(query):'');
  const presented=rows.map(t=>quickResult({t,score:100,named:true}));
@@ -332,6 +347,7 @@ function renderHistoricalAccounts(t:Topic){
   const b=bookOf(v.book);
   return `<section class="historical-account"><h3>${esc(b?.author)} · ${esc(b?.yearLabel||b?.year)}</h3><p><em>${esc(b?.title)}</em></p>
   <div><span class="account-label">Symptoms described</span><p>${esc(v.observed)}</p><a href="${readLink(v.book,v.descriptionPage)}">Read symptoms · page ${v.descriptionPage} →</a></div>
+  ${v.cause&&v.causePage?`<div><span class="account-label">Cause discussed</span><p><b>${esc(v.causeLabel)}</b> · ${esc(v.cause)}</p><a href="${readLink(v.book,v.causePage)}">Read cause · page ${v.causePage} →</a></div>`:''}
   <div><span class="account-label">Treatment described</span><p>${esc(v.approach)}</p><a href="${readLink(v.book,v.treatmentPage)}">Read treatment · page ${v.treatmentPage} →</a></div></section>`;
  }).join('')}</section>`;
 }
@@ -421,6 +437,7 @@ async function reader(n:number,q='',id=pilotID){
  const go=(v:number)=>readLink(id,v,q);
  const bookmark=()=>getNotes().find(n=>noteBook(n)===id&&n.page===p);
  const info=readingIndex[id];
+ const currentReview=reviews.find(r=>r.book===id&&r.first<=p&&r.last>=p);
  const contents=info?.contents||book.contents||[];
  const chapter=[...contents].filter(x=>x.page<=p).at(-1)?.label;
  const edited=corrections?.[id]?.[p];const raw=(pages[p-1]||'').trim();const blocks=readingBlocks(edited||raw);
@@ -449,6 +466,7 @@ async function reader(n:number,q='',id=pilotID){
  <p class="sr" id="reader-status" role="status"></p><p class="sr" id="download-status" role="status"></p>
  <section class="book-page" id="reading" aria-label="Book page">
   ${screen==='scan'?`<div class="page-image-tools"><a href="${go(p)}">‹ Read text</a><button aria-label="Zoom out" id="scan-smaller">−</button><button aria-label="Zoom in" id="scan-larger">+</button></div><div id="scan-area"></div>`:`
+   ${currentReview?`<p class="book-section-name"><a href="#reading-notes/${esc(currentReview.id)}">Notes on this section →</a></p>`:''}
    ${chapter?`<p class="book-section-name">${esc(chapter)}</p>`:''}
    ${blocks.length?blocks.map(x=>x.type==='heading'?'<h2>'+textMarkup(x.text,q)+'</h2>':'<p>'+textMarkup(x.text,q)+'</p>').join(''):`<p class="reader-empty">${hasImage?'This page has no transcribed text. <a href="'+readLink(id,p,q,'scan')+'">View page image</a>.':'There is no transcribed text on this page.'}</p>`}
   `}
@@ -510,6 +528,7 @@ function route(){
  else if(section==='reading-trails')readingTrails();
  else if(section==='volume-guides')volumeGuide(arg,arg2,decode(arg3),{show,read:readLink,asset,esc,fetch:readJSON,label:id=>bookOf(id)?.renditionLabel||String(bookOf(id)?.year||id),scan:(id,page)=>bookOf(id)?.scans[page],exists:id=>topics.some(t=>t.id===id)});
  else if(section==='book-cards')bookCards(arg);
+ else if(section==='reading-notes')readingNotes(arg);
  else if(section==='category'&&arg==='anatomy'){
  show('Human Anatomy','Explore the body by system, then read the original descriptions in the Archive.',anatomyAtlas(arg2,topics.filter(t=>t.category==='anatomy')));
  $('#view').querySelector('article')?.classList.add('paper-anatomy');
@@ -529,7 +548,7 @@ function route(){
   const core=await readJSON('catalog.json');
   if(core.editionIndex)starter=await readJSON(core.editionIndex);
   if(core.topicIndex)topics=await readJSON(core.topicIndex);
-  [readingIndex,corrections,textCoverage]=await Promise.all([readJSON('reading-index.json').catch(()=>({})),readJSON('corrected-pages.json').catch(()=>({})),readJSON('text-coverage.json').catch(()=>({}))]);
+  [readingIndex,corrections,textCoverage,reviews]=await Promise.all([readJSON('reading-index.json').catch(()=>({})),readJSON('corrected-pages.json').catch(()=>({})),readJSON('text-coverage.json').catch(()=>({})),readJSON('reading-passes.json').catch(()=>[])]);
   data={...core,pages:[]};
   data.pilot.ocrParts=core.ocrParts;
  }

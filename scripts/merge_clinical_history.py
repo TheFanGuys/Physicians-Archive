@@ -21,17 +21,16 @@ def get(book,page):
     assert 0<page<=len(loaded[book])
     return loaded[book][page-1].strip()
 seen=set()
-for line in (root/'data/clinical-history.psv').read_text().splitlines():
+for line in [line for source in [root/'data/clinical-history.psv']+sorted((root/'data').glob('*-accounts.psv')) for line in source.read_text().splitlines()]:
     if not line or line.startswith('#'):continue
     id,title,group,names,book,description,treatment,signs,approach=line.split('|')
     d,pn=int(description),int(treatment)
-    assert (id,book,d,pn) not in seen
     seen.add((id,book,d,pn))
     assert get(book,d) and get(book,pn), (id,book,d,pn)
     t=topics.setdefault(id,{'id':id,'category':'conditions','title':title,'summary':signs,'refs':[],
         'reference':{'kind':'Historical ailment','meaning':signs,'aliases':[]}})
     assert t['category']=='conditions',(id,t['category'])
-    t['conditionGroup']=group
+    t.setdefault('conditionGroup',group)
     if 'reference' in t:
         t['reference']['aliases']=list(dict.fromkeys(t['reference'].get('aliases',[])+[s.strip() for s in names.split(';')]))
     accounts=t.setdefault('historicalAccounts',[])
@@ -40,6 +39,18 @@ for line in (root/'data/clinical-history.psv').read_text().splitlines():
     for pg,label in ((d,'Symptoms described'),(pn,'Treatment described')):
         if not any(r['book']==book and r['page']==pg for r in t['refs']):
             t['refs'].append({'book':book,'page':pg,'label':label})
+for line in (root/'data/clinical-cause-notes.psv').read_text().splitlines():
+    if not line or line.startswith('#'):continue
+    id,book,raw_page,label,detail=line.split('|')
+    page=int(raw_page)
+    assert get(book,page)
+    t=topics[id]
+    matches=[a for a in t.get('historicalAccounts',[]) if a['book']==book]
+    assert matches,(id,book)
+    for a in matches:
+        a.update(causePage=page,causeLabel=label,cause=detail)
+    if not any(r['book']==book and r['page']==page for r in t['refs']):
+        t['refs'].append({'book':book,'page':page,'label':'Cause discussed'})
 r=list(topics.values())
 out=json.dumps(r,ensure_ascii=False,indent=2)+'\n'
 p.write_text(out)

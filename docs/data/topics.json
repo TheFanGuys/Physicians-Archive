@@ -649,6 +649,11 @@
         "book": "king-1858",
         "page": 407,
         "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 410,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -661,7 +666,8 @@
         "bloating",
         "dyspepsia",
         "indigestion",
-        "upset stomach"
+        "upset stomach",
+        "fullness after meals"
       ],
       "related": [
         "stomach",
@@ -676,7 +682,20 @@
         "descriptionPage": 403,
         "treatmentPage": 407,
         "observed": "King emphasizes how differently indigestion presented among patients instead of offering a single symptom pattern.",
-        "approach": "He divides management into medical and hygienic measures and says he cannot give one set of rules for every case."
+        "approach": "He divides management into medical and hygienic measures and says he cannot give one set of rules for every case.",
+        "causePage": 407,
+        "causeLabel": "Several proposed causes",
+        "cause": "King highlights hasty chewing and insufficient exercise, then discusses highly seasoned food, tobacco, late hours, and other influences. He does not give one cause for every case."
+      },
+      {
+        "book": "king-1858",
+        "descriptionPage": 404,
+        "treatmentPage": 410,
+        "observed": "King begins with a variable symptom list—fullness, sour belching, a changing appetite, and sometimes watery regurgitation—instead of assuming every patient feels the same thing.",
+        "approach": "He emphasizes plain meals in moderate amounts and taking time over them. He also discusses choosing foods according to what the individual found agreeable.",
+        "causePage": 407,
+        "causeLabel": "Several proposed causes",
+        "cause": "King highlights hasty chewing and insufficient exercise, then discusses highly seasoned food, tobacco, late hours, and other influences. He does not give one cause for every case."
       }
     ]
   },
@@ -740,7 +759,9 @@
         "head pain",
         "cephalalgia",
         "pain in head",
-        "sick headache"
+        "sick headache",
+        "headache with visual disturbance",
+        "light sensitivity"
       ],
       "related": [
         "palpitations",
@@ -750,18 +771,24 @@
     "conditionGroup": "Pain, mobility and injury",
     "historicalAccounts": [
       {
-        "book": "king-1858",
-        "descriptionPage": 435,
-        "treatmentPage": 435,
-        "observed": "King distinguishes different circumstances of headache and treats “sick headache” as its own pattern.",
-        "approach": "His historical examples for sick headache include inducing vomiting and proprietary or compounded mixtures. This is separate from his discussion of identifying contributing circumstances."
-      },
-      {
         "book": "gunn-1867",
         "descriptionPage": 333,
         "treatmentPage": 338,
         "observed": "Gunn devotes several sections to headache, distinguishing how it appeared and what he thought gave rise to it.",
-        "approach": "In the discussion of nervous headache, he begins with changing the activity he believed brought it on, such as prolonged study."
+        "approach": "In the discussion of nervous headache, he begins with changing the activity he believed brought it on, such as prolonged study.",
+        "causePage": 338,
+        "causeLabel": "Possible trigger in one pattern",
+        "cause": "For the type he calls nervous headache, Gunn starts by looking for what set it off, such as prolonged study or grief."
+      },
+      {
+        "book": "king-1858",
+        "descriptionPage": 435,
+        "treatmentPage": 435,
+        "observed": "In his account of sick headache, King describes visual disturbance followed by severe forehead pain, pallor, nausea, and sensitivity to light and noise.",
+        "approach": "A dark, quiet room and sleep are part of his account, separate from the medicines he names. He observes that some attacks passed in a few hours even without medicine.",
+        "causePage": 435,
+        "causeLabel": "Symptom with possible causes",
+        "cause": "King says headache often accompanied another illness. He linked some cases of “sick headache” to stomach trouble, while describing visual changes and nausea separately."
       }
     ]
   },
@@ -809,7 +836,10 @@
         "descriptionPage": 433,
         "treatmentPage": 434,
         "observed": "King discusses delayed or difficult bowel motions and uses the period word costiveness elsewhere in the book.",
-        "approach": "He points first to general measures earlier in the book, and discusses a rhubarb-based medicine for cases in which he thought medicine necessary."
+        "approach": "He points first to general measures earlier in the book, and discusses a rhubarb-based medicine for cases in which he thought medicine necessary.",
+        "causePage": 434,
+        "causeLabel": "Several proposed causes",
+        "cause": "King lists irregular bowel habits, opium, astringent medicines, and some foods. If an underlying disorder was responsible, he distinguished that from treating constipation alone."
       }
     ]
   },
@@ -828,6 +858,11 @@
         "book": "king-1858",
         "page": 431,
         "label": "The transition toward Summer Complaint"
+      },
+      {
+        "book": "king-1858",
+        "page": 430,
+        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -837,7 +872,8 @@
         "diarrhoea",
         "looseness of the bowels",
         "loose stools",
-        "loose bowels"
+        "loose bowels",
+        "lienteric"
       ],
       "related": [
         "constipation",
@@ -851,7 +887,20 @@
         "descriptionPage": 429,
         "treatmentPage": 431,
         "observed": "King describes frequent loose motions with rumbling and discomfort before a bowel movement.",
-        "approach": "He distinguishes the chronic form and records a sequence of purgative medication followed by astringents; blackberry root and geranium were among those astringents."
+        "approach": "He distinguishes the chronic form and records a sequence of purgative medication followed by astringents; blackberry root and geranium were among those astringents.",
+        "causePage": 429,
+        "causeLabel": "Several proposed causes",
+        "cause": "King lists food that irritated the patient, overfeeding, and other circumstances. He gives different explanations for his different stool-based categories."
+      },
+      {
+        "book": "king-1858",
+        "descriptionPage": 429,
+        "treatmentPage": 430,
+        "observed": "King describes what he saw in the stool and uses it to distinguish several types, including what he called lienteric diarrhea, with food visibly passing through.",
+        "approach": "His food section includes rice, barley water, arrowroot, sago, and toast water. He discusses a gradual return to other foods as appetite came back.",
+        "causePage": 429,
+        "causeLabel": "Several proposed causes",
+        "cause": "King lists food that irritated the patient, overfeeding, and other circumstances. He gives different explanations for his different stool-based categories."
       }
     ]
   },
@@ -941,7 +990,10 @@
         "descriptionPage": 270,
         "treatmentPage": 271,
         "observed": "King describes a cold-like beginning followed by fever, cough, fast breathing, and soreness behind the upper breastbone.",
-        "approach": "He treated mild adult cases differently from severe cases, writing about warmth and nursing in the former and additional measures in the latter."
+        "approach": "He treated mild adult cases differently from severe cases, writing about warmth and nursing in the former and additional measures in the latter.",
+        "causePage": 271,
+        "causeLabel": "Several proposed causes",
+        "cause": "King associates bronchitis with cold or wet weather and inhaled irritants. He also notes its occurrence with epidemic influenza."
       }
     ]
   },
@@ -1733,14 +1785,20 @@
         "descriptionPage": 417,
         "treatmentPage": 417,
         "observed": "King describes burning that starts near the stomach and may reach the throat.",
-        "approach": "He lists chalk, soda, and magnesia as examples of antacids, and explicitly calls the relief temporary."
+        "approach": "He lists chalk, soda, and magnesia as examples of antacids, and explicitly calls the relief temporary.",
+        "causePage": 417,
+        "causeLabel": "Author’s explanation",
+        "cause": "King usually attributes the burning to acidity in the stomach and names some foods and drinks as possible triggers."
       },
       {
         "book": "gunn-1867",
         "descriptionPage": 202,
         "treatmentPage": 203,
         "observed": "Gunn discusses heartburn and sour belching under related headings and describes them as symptoms rather than one uniform disease.",
-        "approach": "He records alkaline preparations and makes a distinction between attempts at temporary relief and the persistence of what he considered the underlying cause."
+        "approach": "He records alkaline preparations and makes a distinction between attempts at temporary relief and the persistence of what he considered the underlying cause.",
+        "causePage": 203,
+        "causeLabel": "Depends on the case",
+        "cause": "Gunn discusses tobacco and pregnancy separately as contexts for heartburn and sour belching, and treats relief in pregnancy as temporary while the circumstances persist."
       }
     ]
   },
@@ -1771,12 +1829,29 @@
       "meaning": "The forceful ejection of stomach contents. Nausea is the feeling of needing to vomit, and the two do not always occur together.",
       "aliases": [
         "emesis",
-        "emesis and nausea"
+        "emesis and nausea",
+        "seasickness",
+        "sea sickness",
+        "motion sickness",
+        "vomiting in pregnancy"
       ],
       "related": [
         "nausea"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 418,
+        "treatmentPage": 418,
+        "observed": "The section distinguishes vomiting from stomach complaints, sea motion, and pregnancy instead of treating the symptom as one illness.",
+        "approach": "King discusses lying quiet in sea travel and says there is no single specific remedy for vomiting in pregnancy.",
+        "causePage": 418,
+        "causeLabel": "Depends on the case",
+        "cause": "King opens by saying the cause is not always apparent. He divides his examples among cases he associated with acidity or bowel trouble, motion at sea, and pregnancy."
+      }
+    ]
   },
   {
     "id": "nausea",
@@ -1833,6 +1908,11 @@
         "book": "scudder-1891",
         "page": 455,
         "label": "Scudder’s observations of color and other signs"
+      },
+      {
+        "book": "king-1858",
+        "page": 418,
+        "label": "Symptoms described"
       }
     ],
     "reference": {
@@ -1841,13 +1921,27 @@
       "aliases": [
         "icterus",
         "yellow eyes",
-        "yellow skin"
+        "yellow skin",
+        "pale stools"
       ],
       "related": [
         "liver-and-bile",
         "gallstones"
       ]
-    }
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 418,
+        "treatmentPage": 419,
+        "observed": "King describes yellow skin and eyes, pale stools, and dark urine. He goes on to list several different potential explanations, including gallstones and pressure on a bile duct.",
+        "approach": "The methods discussed vary with the condition he thought was present. He makes a separate distinction for cases where he observed irritation of the stomach and bowels.",
+        "causePage": 419,
+        "causeLabel": "Several possible causes",
+        "cause": "King lists gallstones, pressure on the bile duct, and disease of the liver or heart, among other explanations. He does not trace every case to one cause."
+      }
+    ]
   },
   {
     "id": "colic",
@@ -1895,7 +1989,10 @@
         "descriptionPage": 411,
         "treatmentPage": 411,
         "observed": "King describes violent twisting or griping abdominal pain in the flatulent form and gives a separate entry to bilious colic.",
-        "approach": "He made his historical treatment depend on what he believed triggered the episode, discussing vomiting and purging where he attributed it to something eaten."
+        "approach": "He made his historical treatment depend on what he believed triggered the episode, discussing vomiting and purging where he attributed it to something eaten.",
+        "causePage": 411,
+        "causeLabel": "Several proposed causes",
+        "cause": "For the flatulent form, King lists wind, overdistension after eating, constipation, and foods he considered difficult to digest. He treats lead colic separately."
       },
       {
         "book": "gunn-1867",
@@ -2416,7 +2513,10 @@
         "descriptionPage": 296,
         "treatmentPage": 297,
         "observed": "King describes bowel distress and repeated straining; he distinguishes the passage of only a little material from ordinary loose stools.",
-        "approach": "He first tried to divide cases by what he believed caused them. The treatments on this page follow that distinction rather than giving one approach for every case."
+        "approach": "He first tried to divide cases by what he believed caused them. The treatments on this page follow that distinction rather than giving one approach for every case.",
+        "causePage": 297,
+        "causeLabel": "Several proposed causes",
+        "cause": "King lists cold and damp exposure and irritating foods among suggested causes. He explicitly rejects moderate use of ripe fruit as an explanation."
       }
     ]
   },
@@ -2469,7 +2569,10 @@
         "descriptionPage": 328,
         "treatmentPage": 330,
         "observed": "King describes cases with feverishness, thirst, and restlessness and also says some began without warning fever.",
-        "approach": "He expressly distinguishes taking away the pain from treating what he believed was the underlying disease."
+        "approach": "He expressly distinguishes taking away the pain from treating what he believed was the underlying disease.",
+        "causePage": 330,
+        "causeLabel": "Possible trigger, not sufficient on its own",
+        "cause": "King discusses cold and damp conditions but points out that many people experience the same exposures without developing rheumatism."
       }
     ]
   },
@@ -10504,7 +10607,10 @@
         "descriptionPage": 229,
         "treatmentPage": 230,
         "observed": "King describes catarrh-like symptoms and fever before the eruption, including shivering, headache, and sometimes a sore throat.",
-        "approach": "He wrote that mild cases needed little medicine. His account separates ordinary nursing and warm bathing from the much more involved treatment he discussed when lung inflammation complicated measles."
+        "approach": "He wrote that mild cases needed little medicine. His account separates ordinary nursing and warm bathing from the much more involved treatment he discussed when lung inflammation complicated measles.",
+        "causePage": 230,
+        "causeLabel": "Contagion suspected",
+        "cause": "King regards measles as epidemic and attributes it to a specific infectious or contagious influence, without identifying the agent."
       }
     ]
   },
@@ -10613,7 +10719,10 @@
         "descriptionPage": 247,
         "treatmentPage": 248,
         "observed": "King describes a scarlet or bloodshot surface of the eye, swelling, smarting, and pain.",
-        "approach": "He first considered whether a foreign particle was causing the irritation, then described baths and washes in his historical treatment section."
+        "approach": "He first considered whether a foreign particle was causing the irritation, then described baths and washes in his historical treatment section.",
+        "causePage": 247,
+        "causeLabel": "Several proposed causes",
+        "cause": "For catarrhal ophthalmia, King lists foreign particles, irritating vapors, injuries, and other exposures he thought could inflame the surface of the eye."
       }
     ]
   },
@@ -10788,7 +10897,10 @@
         "descriptionPage": 264,
         "treatmentPage": 265,
         "observed": "King describes a persistent tickle and throat dryness, with hacking or repeated attempts to clear the throat.",
-        "approach": "He reports that he saw more improvement from a speaking method taught by C. P. Bronson than from medication, and discusses dust and repeated irritation."
+        "approach": "He reports that he saw more improvement from a speaking method taught by C. P. Bronson than from medication, and discusses dust and repeated irritation.",
+        "causePage": 265,
+        "causeLabel": "Several proposed causes",
+        "cause": "King discusses lingering irritation after an acute attack, repeated colds, and ongoing exposure to dust, including limestone dust."
       }
     ]
   },
@@ -10826,7 +10938,10 @@
         "descriptionPage": 275,
         "treatmentPage": 276,
         "observed": "King lists forehead heaviness, watery eyes, nasal fullness, and chest discomfort. He uses catarrh for a cold-like illness in this passage.",
-        "approach": "He distinguished mild cases from ones with other complaints and wrote that purging was not ordinarily required unless he believed there was a separate bowel problem."
+        "approach": "He distinguished mild cases from ones with other complaints and wrote that purging was not ordinarily required unless he believed there was a separate bowel problem.",
+        "causePage": 275,
+        "causeLabel": "Author’s explanation",
+        "cause": "King stresses abrupt change from warmth to damp cold and related exposures. That is how his chapter explains the cold-like condition he calls catarrh."
       }
     ]
   },
@@ -10900,7 +11015,10 @@
         "descriptionPage": 290,
         "treatmentPage": 291,
         "observed": "King describes distress after eating, discomfort on pressure, variable appetite, and poor digestion.",
-        "approach": "The first point in his treatment section is how he adjusted diet. He names rice water, barley water, arrowroot, and toast among the foods he discussed during more active symptoms."
+        "approach": "The first point in his treatment section is how he adjusted diet. He names rice water, barley water, arrowroot, and toast among the foods he discussed during more active symptoms.",
+        "causePage": 291,
+        "causeLabel": "Several proposed causes",
+        "cause": "King says chronic stomach inflammation may follow an acute attack or develop after a fever. He distinguishes this from his more general description of indigestion."
       }
     ]
   },
@@ -11006,7 +11124,10 @@
         "descriptionPage": 415,
         "treatmentPage": 416,
         "observed": "King describes pain at the pit of the stomach and a constricted sensation, especially when the stomach was empty, in his water-brash entry.",
-        "approach": "The following page records remedies from his materia medica, including a senna preparation. He treats water brash separately from the next chapter on heartburn."
+        "approach": "The following page records remedies from his materia medica, including a senna preparation. He treats water brash separately from the next chapter on heartburn.",
+        "causePage": 416,
+        "causeLabel": "Several proposed causes",
+        "cause": "King associates it with anemia and indigestion and lists poor nutrition, loss of blood, prolonged exertion, and pregnancy among the circumstances in which it occurred."
       }
     ]
   },
@@ -11397,6 +11518,296 @@
         "treatmentPage": 504,
         "observed": "King describes circular patches on the scalp in this section and notes that separate patches could eventually meet.",
         "approach": "The account includes efforts to clean and soften crusts and discusses local preparations such as elm-bark poultices."
+      }
+    ]
+  },
+  {
+    "id": "lead-colic",
+    "category": "conditions",
+    "title": "Painters’ colic and lead exposure",
+    "summary": "King names painters, plumbers, miners, and type founders as at risk. He describes severe griping, constipation, and sometimes weakness of the forearm or a blue line at the gum.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 414,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 415,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King names painters, plumbers, miners, and type founders as at risk. He describes severe griping, constipation, and sometimes weakness of the forearm or a blue line at the gum.",
+      "aliases": [
+        "lead colic",
+        "lead poisoning",
+        "colica pictonum",
+        "blue gum line"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 414,
+        "treatmentPage": 415,
+        "observed": "King names painters, plumbers, miners, and type founders as at risk. He describes severe griping, constipation, and sometimes weakness of the forearm or a blue line at the gum.",
+        "approach": "King discusses separating work clothes from the home, keeping food away from contaminated areas, washing before meals, and better ventilation. His drug treatment discussion belongs to the nineteenth century.",
+        "causePage": 414,
+        "causeLabel": "Cause identified by the author",
+        "cause": "King attributes painters’ colic directly to lead and names exposure in painting, plumbing, type founding, and mining."
+      }
+    ]
+  },
+  {
+    "id": "epidemic-cholera-king",
+    "category": "conditions",
+    "title": "Epidemic cholera in King’s account",
+    "summary": "King distinguishes an early phase, an active phase with watery losses and painful cramps, and collapse. He also describes marked thirst even while the pulse became weak.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 421,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 425,
+        "label": "Treatment described"
+      },
+      {
+        "book": "king-1858",
+        "page": 422,
+        "label": "Cause discussed"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes an early phase, an active phase with watery losses and painful cramps, and collapse. He also describes marked thirst even while the pulse became weak.",
+      "aliases": [
+        "Asiatic cholera",
+        "epidemic cholera",
+        "rice-water stools",
+        "cholerine"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 421,
+        "treatmentPage": 425,
+        "observed": "King distinguishes an early phase, an active phase with watery losses and painful cramps, and collapse. He also describes marked thirst even while the pulse became weak.",
+        "approach": "At the end of the chapter King discusses a community response, including cleanup of dwellings and action by local boards of health. His bedside treatment discussions occupy the preceding pages.",
+        "causePage": 422,
+        "causeLabel": "Cause unknown to King",
+        "cause": "King explicitly says the cause remained uncertain. He lists rival theories, favors an atmospheric explanation, and notes where mortality was highest. These are his observations and hypotheses, not proof of the mechanism."
+      }
+    ]
+  },
+  {
+    "id": "cholera-morbus-king",
+    "category": "conditions",
+    "title": "Cholera morbus",
+    "summary": "King uses this separate historical heading for sudden vomiting, purging, and abdominal griping and distinguishes it from epidemic cholera and dysentery.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 426,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 427,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King uses this separate historical heading for sudden vomiting, purging, and abdominal griping and distinguishes it from epidemic cholera and dysentery.",
+      "aliases": [
+        "summer vomiting",
+        "cholera morbus",
+        "griping"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 426,
+        "treatmentPage": 427,
+        "observed": "King uses this separate historical heading for sudden vomiting, purging, and abdominal griping and distinguishes it from epidemic cholera and dysentery.",
+        "approach": "For recovery he describes quiet and a return to easily digested food. One period food he mentions here and later under diarrhea is an oatmeal drink made to resemble coffee.",
+        "causePage": 426,
+        "causeLabel": "Author’s explanation",
+        "cause": "King attributes this syndrome to irritation of the stomach and bowel, which he associates with food and drink and, in some accounts, heat. He separates it from epidemic cholera."
+      }
+    ]
+  },
+  {
+    "id": "milk-sickness",
+    "category": "conditions",
+    "title": "Milk sickness",
+    "summary": "King suspected that something eaten by cattle carried over into milk or butter. He records trembling in affected cattle and vomiting and weakness in people, and says the food could look ordinary.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 427,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 428,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King suspected that something eaten by cattle carried over into milk or butter. He records trembling in affected cattle and vomiting and weakness in people, and says the food could look ordinary.",
+      "aliases": [
+        "sick stomach",
+        "milk sickness",
+        "cattle-associated poisoning"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 427,
+        "treatmentPage": 428,
+        "observed": "King suspected that something eaten by cattle carried over into milk or butter. He records trembling in affected cattle and vomiting and weakness in people, and says the food could look ordinary.",
+        "approach": "He discusses trying to relieve vomiting and proposes that the vomited material be examined under a microscope. His account does not identify the plant responsible.",
+        "causePage": 427,
+        "causeLabel": "Source suspected; agent unknown",
+        "cause": "King suspects that something eaten by cows enters their milk and butter. He says he did not know what the substance was."
+      }
+    ]
+  },
+  {
+    "id": "summer-complaint",
+    "category": "conditions",
+    "title": "Summer complaint of children",
+    "summary": "King treats summer complaint as a separate illness in infants. He describes watery stools, intense thirst, sunken eyes, and rapid loss of strength in severe cases.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 432,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 433,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King treats summer complaint as a separate illness in infants. He describes watery stools, intense thirst, sunken eyes, and rapid loss of strength in severe cases.",
+      "aliases": [
+        "cholera infantum",
+        "infant diarrhea",
+        "summer complaint"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 432,
+        "treatmentPage": 433,
+        "observed": "King treats summer complaint as a separate illness in infants. He describes watery stools, intense thirst, sunken eyes, and rapid loss of strength in severe cases.",
+        "approach": "Alongside period remedies, he sets out household nursing measures such as airing the room and bedding and changing clothing and bedding.",
+        "causePage": 432,
+        "causeLabel": "Proposed factors, not a single cause",
+        "cause": "He associates the illness with summer heat, urban living conditions, poor sanitation, and infant feeding. He also treats teething as a possible contributor in the language of his time."
+      }
+    ]
+  },
+  {
+    "id": "tympanites",
+    "category": "conditions",
+    "title": "Tympanites (gas distension)",
+    "summary": "King distinguishes the drum-like abdominal swelling he called tympanites from ordinary passing gas, and considers a form without the passage of gas more serious.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 436,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 437,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King distinguishes the drum-like abdominal swelling he called tympanites from ordinary passing gas, and considers a form without the passage of gas more serious.",
+      "aliases": [
+        "gas distension",
+        "windy distension",
+        "drumlike abdomen",
+        "tympanitis"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 436,
+        "treatmentPage": 437,
+        "observed": "King distinguishes the drum-like abdominal swelling he called tympanites from ordinary passing gas, and considers a form without the passage of gas more serious.",
+        "approach": "His historical section describes a range of attempts to relieve the pressure and gas. He follows it with advice about diet and returning to ordinary activity after recovery.",
+        "causePage": 436,
+        "causeLabel": "Author’s explanation",
+        "cause": "King describes gas distension in people weakened by fever, intestinal illness, or other circumstances. He distinguishes gas within the bowel from the pattern he attributed to gas in the abdominal cavity."
+      }
+    ]
+  },
+  {
+    "id": "intestinal-worms-king",
+    "category": "conditions",
+    "title": "Intestinal worms",
+    "summary": "King warns that seeing worms during another illness did not automatically show they caused that illness. He gives particular attention to itching in the threadworm discussion.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 438,
+        "label": "Symptoms described"
+      },
+      {
+        "book": "king-1858",
+        "page": 439,
+        "label": "Treatment described"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King warns that seeing worms during another illness did not automatically show they caused that illness. He gives particular attention to itching in the threadworm discussion.",
+      "aliases": [
+        "vermes",
+        "threadworm",
+        "pinworm",
+        "tapeworm",
+        "intestinal worms"
+      ]
+    },
+    "conditionGroup": "Digestion",
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 438,
+        "treatmentPage": 439,
+        "observed": "King warns that seeing worms during another illness did not automatically show they caused that illness. He gives particular attention to itching in the threadworm discussion.",
+        "approach": "He divides treatment into removing worms and what he describes as restoring the strength of the bowels. The chapter uses different historical preparations for different situations.",
+        "causePage": 438,
+        "causeLabel": "Finding worms does not prove causation",
+        "cause": "King cautions that worms may be found while a patient is sick with something else. Their appearance during a fever did not by itself prove that the worms caused the fever."
       }
     ]
   }
