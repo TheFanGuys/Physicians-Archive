@@ -50076,5 +50076,1381 @@
       "meaning": "The supplement gives the historical name King's evil and discusses gland swelling and suppuration. It is a separate entry from the general index and preserves Stout's terminology.",
       "aliases": []
     }
+  },
+  {
+    "id": "stout-stout-phthisis",
+    "category": "condition",
+    "title": "Pulmonary consumption in successive stages",
+    "summary": "The manual describes a progression from slight dry cough to wasting, sweating and sometimes bleeding, and lists hereditary and environmental explanations common to the period.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 251,
+        "label": "Stout, 1885, digital leaf 251"
+      },
+      {
+        "book": "stout-1885",
+        "page": 252,
+        "label": "Stout, 1885, digital leaf 252"
+      },
+      {
+        "book": "stout-1885",
+        "page": 253,
+        "label": "Stout, 1885, digital leaf 253"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The manual describes a progression from slight dry cough to wasting, sweating and sometimes bleeding, and lists hereditary and environmental explanations common to the period.",
+      "aliases": [
+        "Phthisis pulmonalis",
+        "Consumption"
+      ]
+    }
+  },
+  {
+    "id": "stout-climate-resorts",
+    "category": "history",
+    "title": "Climates recommended for consumptives",
+    "summary": "The book recommends outdoor activity and a mild climate, naming places including New Mexico, northern Texas, Pau, Biarritz and Madeira. These are historical resort practices, not validated cures for pulmonary tuberculosis.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 253,
+        "label": "Stout, 1885, digital leaf 253"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The book recommends outdoor activity and a mild climate, naming places including New Mexico, northern Texas, Pau, Biarritz and Madeira. These are historical resort practices, not validated cures for pulmonary tuberculosis.",
+      "aliases": [
+        "Climate treatment",
+        "Consumption"
+      ]
+    }
+  },
+  {
+    "id": "stout-digestibility-table",
+    "category": "history",
+    "title": "Leared’s historical digestibility table",
+    "summary": "Stout attributes an edited three-tier food table to Dr. Leared. It helps explain historical diets for chronic indigestion but is not modern individualized nutrition guidance.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 261,
+        "label": "Stout, 1885, digital leaf 261"
+      },
+      {
+        "book": "stout-1885",
+        "page": 262,
+        "label": "Stout, 1885, digital leaf 262"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Stout attributes an edited three-tier food table to Dr. Leared. It helps explain historical diets for chronic indigestion but is not modern individualized nutrition guidance.",
+      "aliases": [
+        "Dyspepsia",
+        "Food digestibility"
+      ]
+    }
+  },
+  {
+    "id": "stout-persistent-dyspepsia",
+    "category": "condition",
+    "title": "Occasional versus habitual dyspepsia",
+    "summary": "The manual distinguishes one-off indigestion from prolonged symptoms. Its account includes sour eructation, pressure in the upper abdomen, variable appetite, constipation and sleep or mood complaints.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 259,
+        "label": "Stout, 1885, digital leaf 259"
+      },
+      {
+        "book": "stout-1885",
+        "page": 260,
+        "label": "Stout, 1885, digital leaf 260"
+      },
+      {
+        "book": "stout-1885",
+        "page": 261,
+        "label": "Stout, 1885, digital leaf 261"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The manual distinguishes one-off indigestion from prolonged symptoms. Its account includes sour eructation, pressure in the upper abdomen, variable appetite, constipation and sleep or mood complaints.",
+      "aliases": [
+        "Heartburn",
+        "Indigestion",
+        "Pyrosis",
+        "Water brash"
+      ]
+    }
+  },
+  {
+    "id": "stout-stout-motion-sickness",
+    "category": "condition",
+    "title": "Sea sickness and other motion",
+    "summary": "The manual identifies similar nausea and vomiting from sailing, riding backwards, rocking and waltzing; thus it distinguishes a pattern extending beyond sea travel.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 271,
+        "label": "Stout, 1885, digital leaf 271"
+      },
+      {
+        "book": "stout-1885",
+        "page": 272,
+        "label": "Stout, 1885, digital leaf 272"
+      },
+      {
+        "book": "stout-1885",
+        "page": 273,
+        "label": "Stout, 1885, digital leaf 273"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The manual identifies similar nausea and vomiting from sailing, riding backwards, rocking and waltzing; thus it distinguishes a pattern extending beyond sea travel.",
+      "aliases": [
+        "Motion sickness",
+        "Sea sickness"
+      ]
+    }
+  },
+  {
+    "id": "stout-stout-gastralgia",
+    "category": "symptom",
+    "title": "Gastralgia or neuralgia of the stomach",
+    "summary": "Describes intermittent pain centered near the pit of the stomach that can extend to the back and chest. The listed neurological, digestive and menstrual explanations belong to the author’s framework.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 273,
+        "label": "Stout, 1885, digital leaf 273"
+      },
+      {
+        "book": "stout-1885",
+        "page": 274,
+        "label": "Stout, 1885, digital leaf 274"
+      },
+      {
+        "book": "stout-1885",
+        "page": 275,
+        "label": "Stout, 1885, digital leaf 275"
+      },
+      {
+        "book": "stout-1885",
+        "page": 276,
+        "label": "Stout, 1885, digital leaf 276"
+      }
+    ],
+    "reference": {
+      "kind": "symptom",
+      "meaning": "Describes intermittent pain centered near the pit of the stomach that can extend to the back and chest. The listed neurological, digestive and menstrual explanations belong to the author’s framework.",
+      "aliases": [
+        "Stomach neuralgia",
+        "Epigastric pain"
+      ]
+    }
+  },
+  {
+    "id": "stout-painters-colic",
+    "category": "condition",
+    "title": "Painter’s colic and occupational lead exposure",
+    "summary": "The manual recognizes a lead-related syndrome in workers including painters, plumbers, miners and type founders, with twisting abdominal pain, constipation and possible forearm paralysis.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 277,
+        "label": "Stout, 1885, digital leaf 277"
+      },
+      {
+        "book": "stout-1885",
+        "page": 278,
+        "label": "Stout, 1885, digital leaf 278"
+      }
+    ],
+    "reference": {
+      "kind": "condition",
+      "meaning": "The manual recognizes a lead-related syndrome in workers including painters, plumbers, miners and type founders, with twisting abdominal pain, constipation and possible forearm paralysis.",
+      "aliases": [
+        "Lead colic",
+        "Occupational poisoning"
+      ]
+    }
+  },
+  {
+    "id": "stout-stout-colic-types",
+    "category": "history",
+    "title": "Three historical varieties of colic",
+    "summary": "Stout sorts intermittent abdominal pain into common or flatulent, bilious and lead-associated patterns, recording differing symptoms and explanations. These groupings do not map directly to modern diagnoses.",
+    "refs": [
+      {
+        "book": "stout-1885",
+        "page": 276,
+        "label": "Stout, 1885, digital leaf 276"
+      },
+      {
+        "book": "stout-1885",
+        "page": 277,
+        "label": "Stout, 1885, digital leaf 277"
+      },
+      {
+        "book": "stout-1885",
+        "page": 278,
+        "label": "Stout, 1885, digital leaf 278"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Stout sorts intermittent abdominal pain into common or flatulent, bilious and lead-associated patterns, recording differing symptoms and explanations. These groupings do not map directly to modern diagnoses.",
+      "aliases": [
+        "Enteralgia",
+        "Bilious colic",
+        "Flatulent colic"
+      ]
+    }
+  },
+  {
+    "id": "gunn1867-sleep-conditions",
+    "title": "Sleep, Work and Environmental Conditions",
+    "category": "History",
+    "summary": "The revised edition describes sleep as restoration and notes that light, sound, strong emotions and other conditions may interfere with rest.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 165,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 166,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 167,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 168,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 169,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 170,
+        "label": "Sleep, Work and Environmental Conditions"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 173,
+        "label": "Sleep, Work and Environmental Conditions"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised edition describes sleep as restoration and notes that light, sound, strong emotions and other conditions may interfere with rest.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-repetitive-work",
+    "title": "Outdoor Exercise and Repetitive Trades",
+    "category": "History",
+    "summary": "Gunn contrasts moderate outdoor activity with trades that repeat certain movements and leave other parts relatively inactive.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 188,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 189,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 190,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 191,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 192,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 193,
+        "label": "Outdoor Exercise and Repetitive Trades"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn contrasts moderate outdoor activity with trades that repeat certain movements and leave other parts relatively inactive.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-sickroom-trust",
+    "title": "Truth and Trust in the Sickroom",
+    "category": "History",
+    "summary": "Gunn objects to offering false reassurance and argues that deception undermines trust in caregivers.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 194,
+        "label": "Truth and Trust in the Sickroom"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn objects to offering false reassurance and argues that deception undermines trust in caregivers.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-beaumont-digestion",
+    "title": "Beaumont’s Direct Observations of Digestion",
+    "category": "History",
+    "summary": "The revised edition names Beaumont and discusses changes in stomach appearance and function he observed under differing conditions.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 204,
+        "label": "Beaumont’s Direct Observations of Digestion"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 205,
+        "label": "Beaumont’s Direct Observations of Digestion"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 206,
+        "label": "Beaumont’s Direct Observations of Digestion"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 207,
+        "label": "Beaumont’s Direct Observations of Digestion"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 208,
+        "label": "Beaumont’s Direct Observations of Digestion"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised edition names Beaumont and discusses changes in stomach appearance and function he observed under differing conditions.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-dysentery-bloody-flux",
+    "title": "Dysentery or Bloody Flux",
+    "category": "History",
+    "summary": "The revised edition distinguishes this section from the preceding discussion of diarrhoea, and records both milder cases and historical accounts of epidemic disease.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 221,
+        "label": "Dysentery or Bloody Flux"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 222,
+        "label": "Dysentery or Bloody Flux"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 223,
+        "label": "Dysentery or Bloody Flux"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 224,
+        "label": "Dysentery or Bloody Flux"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 225,
+        "label": "Dysentery or Bloody Flux"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised edition distinguishes this section from the preceding discussion of diarrhoea, and records both milder cases and historical accounts of epidemic disease.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-piles-prolapse-fistula",
+    "title": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters",
+    "category": "Conditions",
+    "summary": "The chapter separates hemorrhoidal swellings, protrusion of the bowel and fistula. It classifies the latter by the location of its openings; the old procedures are not given as instructions.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 231,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 232,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 233,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 239,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 240,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 241,
+        "label": "Three Distinct Conditions in Gunn’s Rectal Disease Chapters"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The chapter separates hemorrhoidal swellings, protrusion of the bowel and fistula. It classifies the latter by the location of its openings; the old procedures are not given as instructions.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-digestibility-table",
+    "title": "The Historical Table of Food and Digestion Time",
+    "category": "History",
+    "summary": "The revised edition pairs foods with preparation methods and observed digestion times, while noting the experiments used small amounts. These entries describe a period experiment rather than a fixed schedule for digestion.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 243,
+        "label": "The Historical Table of Food and Digestion Time"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 244,
+        "label": "The Historical Table of Food and Digestion Time"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 245,
+        "label": "The Historical Table of Food and Digestion Time"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 246,
+        "label": "The Historical Table of Food and Digestion Time"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised edition pairs foods with preparation methods and observed digestion times, while noting the experiments used small amounts. These entries describe a period experiment rather than a fixed schedule for digestion.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-jaundice-signs",
+    "title": "Yellow Color and Clay-Colored Stool in Jaundice",
+    "category": "Conditions",
+    "summary": "The author records yellow discoloration and clay-colored stool and links these observations to disturbed passage of bile alongside less sound period theories.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 251,
+        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 252,
+        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 253,
+        "label": "Yellow Color and Clay-Colored Stool in Jaundice"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author records yellow discoloration and clay-colored stool and links these observations to disturbed passage of bile alongside less sound period theories.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-diphtheria-and-other-sore-throats",
+    "title": "Diphtheria Versus Other Throat Complaints",
+    "category": "Conditions",
+    "summary": "The revised edition distinguishes inflammatory and putrid sore throats from the disease it spells diptheria, noting swallowing behavior and the appearance of the throat. It does not endorse the historical measures in the adjacent text.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 260,
+        "label": "Diphtheria Versus Other Throat Complaints"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 261,
+        "label": "Diphtheria Versus Other Throat Complaints"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 262,
+        "label": "Diphtheria Versus Other Throat Complaints"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 263,
+        "label": "Diphtheria Versus Other Throat Complaints"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 264,
+        "label": "Diphtheria Versus Other Throat Complaints"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised edition distinguishes inflammatory and putrid sore throats from the disease it spells diptheria, noting swallowing behavior and the appearance of the throat. It does not endorse the historical measures in the adjacent text.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-coughing-blood",
+    "title": "Bright or Frothy Blood Brought Up by Coughing",
+    "category": "Symptoms",
+    "summary": "Gunn calls the complaint spitting of blood and describes bright red blood, sometimes frothy, brought up by coughing. This differs in the text from the earlier chapter on vomiting blood.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 273,
+        "label": "Bright or Frothy Blood Brought Up by Coughing"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 274,
+        "label": "Bright or Frothy Blood Brought Up by Coughing"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Gunn calls the complaint spitting of blood and describes bright red blood, sometimes frothy, brought up by coughing. This differs in the text from the earlier chapter on vomiting blood.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-consumption-susceptibility",
+    "title": "Consumption, Environment and Historical Susceptibility",
+    "category": "Conditions",
+    "summary": "The author discusses living conditions and family susceptibility, admits varied presentations, and uses occupation and ventilation in his historical explanation of wasting lung disease.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 274,
+        "label": "Consumption, Environment and Historical Susceptibility"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 275,
+        "label": "Consumption, Environment and Historical Susceptibility"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 276,
+        "label": "Consumption, Environment and Historical Susceptibility"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 277,
+        "label": "Consumption, Environment and Historical Susceptibility"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 278,
+        "label": "Consumption, Environment and Historical Susceptibility"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The author discusses living conditions and family susceptibility, admits varied presentations, and uses occupation and ventilation in his historical explanation of wasting lung disease.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "gunn1867-urinary-distinction",
+    "title": "Urinary Retention, Incontinence and Excessive Flow",
+    "category": "Conditions",
+    "summary": "The revised book separates difficulty passing urine, difficulty keeping it back, and excessive flow with repeated nighttime voiding. The boundaries of its diabetes category differ from modern classification.",
+    "refs": [
+      {
+        "book": "gunn-1867",
+        "page": 291,
+        "label": "Urinary Retention, Incontinence and Excessive Flow"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 292,
+        "label": "Urinary Retention, Incontinence and Excessive Flow"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 293,
+        "label": "Urinary Retention, Incontinence and Excessive Flow"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 294,
+        "label": "Urinary Retention, Incontinence and Excessive Flow"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 295,
+        "label": "Urinary Retention, Incontinence and Excessive Flow"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "The revised book separates difficulty passing urine, difficulty keeping it back, and excessive flow with repeated nighttime voiding. The boundaries of its diabetes category differ from modern classification.",
+      "aliases": []
+    }
+  },
+  {
+    "id": "goodenough-eustachian-tube-ear-goodenough-1904",
+    "category": "anatomy",
+    "title": "The middle ear communicates with the throat",
+    "summary": "Goodenough’s ear chapter locates the Eustachian tube between the middle ear and throat and distinguishes its role from the vibration of the ossicles and reception in the inner ear.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 131,
+        "label": "Goodenough 1904, digital leaf 131"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 132,
+        "label": "Goodenough 1904, digital leaf 132"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Goodenough’s ear chapter locates the Eustachian tube between the middle ear and throat and distinguishes its role from the vibration of the ossicles and reception in the inner ear.",
+      "aliases": [
+        "Eustachian tube",
+        "Ossicles",
+        "Middle ear"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-tears-nose-goodenough-1904",
+    "category": "anatomy",
+    "title": "Where the tears drain",
+    "summary": "The eye description follows the openings near the inner corner through the tear sac toward the nose, and notes tears can overflow when that route is obstructed.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 143,
+        "label": "Goodenough 1904, digital leaf 143"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 144,
+        "label": "Goodenough 1904, digital leaf 144"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The eye description follows the openings near the inner corner through the tear sac toward the nose, and notes tears can overflow when that route is obstructed.",
+      "aliases": [
+        "Lacrimal duct",
+        "Tear sac"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-cataract-opacity-goodenough-1904",
+    "category": "conditions",
+    "title": "Cataract and the loss of lens transparency",
+    "summary": "The description distinguishes a slowly clouding lens from other eye complaints and names a separate form in which the remaining capsule becomes opaque after lens removal.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 151,
+        "label": "Goodenough 1904, digital leaf 151"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 152,
+        "label": "Goodenough 1904, digital leaf 152"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The description distinguishes a slowly clouding lens from other eye complaints and names a separate form in which the remaining capsule becomes opaque after lens removal.",
+      "aliases": [
+        "Cataract",
+        "Lens opacity",
+        "Secondary cataract"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-trachoma-foreign-body-goodenough-1904",
+    "category": "conditions",
+    "title": "Why granular lids can feel like something is in the eye",
+    "summary": "The book describes roughened inner lid surfaces and notes that swelling may temporarily hide the granulations even if irritation is already present.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 147,
+        "label": "Goodenough 1904, digital leaf 147"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 148,
+        "label": "Goodenough 1904, digital leaf 148"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 149,
+        "label": "Goodenough 1904, digital leaf 149"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The book describes roughened inner lid surfaces and notes that swelling may temporarily hide the granulations even if irritation is already present.",
+      "aliases": [
+        "Trachoma",
+        "Granular conjunctivitis"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-typhoid-peyer-goodenough-1904",
+    "category": "anatomy",
+    "title": "Peyer’s patches in the typhoid discussion",
+    "summary": "The collection locates clustered lymphoid structures in the small intestine and connects their involvement to its attempt to distinguish typhoid from other fevers.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 158,
+        "label": "Goodenough 1904, digital leaf 158"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 161,
+        "label": "Goodenough 1904, digital leaf 161"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 162,
+        "label": "Goodenough 1904, digital leaf 162"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 165,
+        "label": "Goodenough 1904, digital leaf 165"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The collection locates clustered lymphoid structures in the small intestine and connects their involvement to its attempt to distinguish typhoid from other fevers.",
+      "aliases": [
+        "Peyer’s patches",
+        "Small intestine",
+        "Typhoid"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-smallpox-varieties-goodenough-1904",
+    "category": "conditions",
+    "title": "Distinct, confluent and malignant smallpox",
+    "summary": "Goodenough separates lesions remaining apart from those running together, describes a central depression, and treats severe bleeding as a separate alarming form.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 167,
+        "label": "Goodenough 1904, digital leaf 167"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 168,
+        "label": "Goodenough 1904, digital leaf 168"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 169,
+        "label": "Goodenough 1904, digital leaf 169"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 170,
+        "label": "Goodenough 1904, digital leaf 170"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Goodenough separates lesions remaining apart from those running together, describes a central depression, and treats severe bleeding as a separate alarming form.",
+      "aliases": [
+        "Smallpox",
+        "Confluent smallpox",
+        "Umbilication"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-german-measles-distinct-goodenough-1904",
+    "category": "conditions",
+    "title": "German measles appeared under a separate heading",
+    "summary": "Goodenough distinguishes measles with a prolonged cough from the milder illness labeled German measles and describes how its rash may fade in upper parts as it reaches the limbs.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 172,
+        "label": "Goodenough 1904, digital leaf 172"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 173,
+        "label": "Goodenough 1904, digital leaf 173"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 174,
+        "label": "Goodenough 1904, digital leaf 174"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 175,
+        "label": "Goodenough 1904, digital leaf 175"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "Goodenough distinguishes measles with a prolonged cough from the milder illness labeled German measles and describes how its rash may fade in upper parts as it reaches the limbs.",
+      "aliases": [
+        "Rubella",
+        "German measles"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-malarial-parasite-history-goodenough-1904",
+    "category": "conditions",
+    "title": "A blood parasite appears in the malaria chapter",
+    "summary": "The text names a malarial parasite and distinguishes intermittent, remittent and continuous fever patterns yet still repeats an incorrect marsh-and-decay account of transmission.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 179,
+        "label": "Goodenough 1904, digital leaf 179"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 180,
+        "label": "Goodenough 1904, digital leaf 180"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 181,
+        "label": "Goodenough 1904, digital leaf 181"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 182,
+        "label": "Goodenough 1904, digital leaf 182"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 183,
+        "label": "Goodenough 1904, digital leaf 183"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 184,
+        "label": "Goodenough 1904, digital leaf 184"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text names a malarial parasite and distinguishes intermittent, remittent and continuous fever patterns yet still repeats an incorrect marsh-and-decay account of transmission.",
+      "aliases": [
+        "Malaria",
+        "Ague",
+        "Remittent fever"
+      ]
+    }
+  },
+  {
+    "id": "beard-lesperance",
+    "category": "history",
+    "title": "Lesperance’s window and railway ventilator",
+    "summary": "The drawings show a pane-replacement ventilator with charcoal and the direction of airflow. The accompanying inventor’s account describes filtration and railway exhaust; it is a historical design, not verification of filtration performance.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 271,
+        "label": "Beard, 1869, digital leaf 271"
+      },
+      {
+        "book": "beard-1869",
+        "page": 272,
+        "label": "Beard, 1869, digital leaf 272"
+      },
+      {
+        "book": "beard-1869",
+        "page": 273,
+        "label": "Beard, 1869, digital leaf 273"
+      },
+      {
+        "book": "beard-1869",
+        "page": 274,
+        "label": "Beard, 1869, digital leaf 274"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The drawings show a pane-replacement ventilator with charcoal and the direction of airflow. The accompanying inventor’s account describes filtration and railway exhaust; it is a historical design, not verification of filtration performance.",
+      "aliases": [
+        "Lesperance ventilator",
+        "Charcoal",
+        "Railway ventilation"
+      ]
+    }
+  },
+  {
+    "id": "beard-coal-stoves",
+    "category": "history",
+    "title": "Coal stoves, headaches and ‘carbonic oxide’",
+    "summary": "The author reports the debate over dryness versus combustion products in rooms with coal stoves, citing Morin’s chemical observations and Derby’s arguments about humidity.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 275,
+        "label": "Beard, 1869, digital leaf 275"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author reports the debate over dryness versus combustion products in rooms with coal stoves, citing Morin’s chemical observations and Derby’s arguments about humidity.",
+      "aliases": [
+        "Carbon monoxide",
+        "Anthracite and Health",
+        "George Derby",
+        "General Morin"
+      ]
+    }
+  },
+  {
+    "id": "beard-velocipede",
+    "category": "history",
+    "title": "Velocipedes and recreational exercise",
+    "summary": "Beard compares early cycle riding with skating because both require balance and reward practice. He notes injury potential and proposes weather-sheltered rinks that remain open to daylight.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 280,
+        "label": "Beard, 1869, digital leaf 280"
+      },
+      {
+        "book": "beard-1869",
+        "page": 281,
+        "label": "Beard, 1869, digital leaf 281"
+      },
+      {
+        "book": "beard-1869",
+        "page": 282,
+        "label": "Beard, 1869, digital leaf 282"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "Beard compares early cycle riding with skating because both require balance and reward practice. He notes injury potential and proposes weather-sheltered rinks that remain open to daylight.",
+      "aliases": [
+        "Riding velocipedes",
+        "Early bicycles",
+        "Exercise"
+      ]
+    }
+  },
+  {
+    "id": "beard-exercise-moderation",
+    "category": "history",
+    "title": "Physical exercise without exhaustion",
+    "summary": "The author cautions sedentary readers against vigorous treatment regimens and distinguishes muscle size from fitness. He seeks an enjoyable, varied routine rather than one numerical dose.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 277,
+        "label": "Beard, 1869, digital leaf 277"
+      },
+      {
+        "book": "beard-1869",
+        "page": 278,
+        "label": "Beard, 1869, digital leaf 278"
+      },
+      {
+        "book": "beard-1869",
+        "page": 279,
+        "label": "Beard, 1869, digital leaf 279"
+      },
+      {
+        "book": "beard-1869",
+        "page": 280,
+        "label": "Beard, 1869, digital leaf 280"
+      },
+      {
+        "book": "beard-1869",
+        "page": 281,
+        "label": "Beard, 1869, digital leaf 281"
+      }
+    ],
+    "reference": {
+      "kind": "history",
+      "meaning": "The author cautions sedentary readers against vigorous treatment regimens and distinguishes muscle size from fitness. He seeks an enjoyable, varied routine rather than one numerical dose.",
+      "aliases": [
+        "Muscular exercise",
+        "Recreation",
+        "Dr. Winship"
+      ]
+    }
+  },
+  {
+    "id": "beard-plant-etiolation",
+    "category": "botanical",
+    "title": "Etiolation in tansy and kitchen plants",
+    "summary": "Beard reproduces Winslow’s examples of growth with limited light, including pale celery and sea kale and a mine specimen recognized as tansy only after new growth.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 283,
+        "label": "Beard, 1869, digital leaf 283"
+      },
+      {
+        "book": "beard-1869",
+        "page": 284,
+        "label": "Beard, 1869, digital leaf 284"
+      },
+      {
+        "book": "beard-1869",
+        "page": 286,
+        "label": "Beard, 1869, digital leaf 286"
+      }
+    ],
+    "reference": {
+      "kind": "botanical",
+      "meaning": "Beard reproduces Winslow’s examples of growth with limited light, including pale celery and sea kale and a mine specimen recognized as tansy only after new growth.",
+      "aliases": [
+        "Tansy",
+        "Etiolation",
+        "Blanching"
+      ]
+    }
+  },
+  {
+    "id": "beard69-medical-literacy",
+    "category": "reference",
+    "title": "Why Beard wanted physicians to teach the public",
+    "summary": "Beard argues that physicians should share practical knowledge of health rather than treating it as private professional property. He distinguishes a wider scientific education from giving readers allegiance to a single medical school.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 19,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 20,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 23,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 26,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 29,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 31,
+        "label": "Open the Beard facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Beard argues that physicians should share practical knowledge of health rather than treating it as private professional property. He distinguishes a wider scientific education from giving readers allegiance to a single medical school.",
+      "aliases": [
+        "medical literacy",
+        "professional secrecy"
+      ]
+    }
+  },
+  {
+    "id": "beard69-druggist-boundary",
+    "category": "reference",
+    "title": "A limit Beard put on a family medical manual",
+    "summary": "Beard explains how the departments are arranged and identifies a practical limit: the compounding of medicines belongs to competent druggists, not to patients working from a home reference.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 33,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 34,
+        "label": "Open the Beard facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Beard explains how the departments are arranged and identifies a practical limit: the compounding of medicines belongs to competent druggists, not to patients working from a home reference.",
+      "aliases": [
+        "druggist",
+        "household manuals"
+      ]
+    }
+  },
+  {
+    "id": "beard69-brain-section",
+    "category": "anatomy",
+    "title": "The labeled vertical section of the brain",
+    "summary": "Before the first chapter, Beard presents a labeled view of a head in section, including the cerebellum, mammillary bodies and pons. The position makes the image a visual entry to the systematic body lectures.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 42,
+        "label": "Open the Beard facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Before the first chapter, Beard presents a labeled view of a head in section, including the cerebellum, mammillary bodies and pons. The position makes the image a visual entry to the systematic body lectures.",
+      "aliases": [
+        "brain plate",
+        "cerebellum",
+        "pons"
+      ]
+    }
+  },
+  {
+    "id": "beard69-skull-vault",
+    "category": "anatomy",
+    "title": "Why the skull reminded Beard of a vault",
+    "summary": "Beard compares the skull's shape to a vault protecting what it contains and separately describes interlocking seams between adjoining bones. His architectural analogy is distinct from the preceding remarks on growth.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 55,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 56,
+        "label": "Open the Beard facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Beard compares the skull's shape to a vault protecting what it contains and separately describes interlocking seams between adjoining bones. His architectural analogy is distinct from the preceding remarks on growth.",
+      "aliases": [
+        "skull",
+        "cranial sutures"
+      ]
+    }
+  },
+  {
+    "id": "beard69-walking-running",
+    "category": "anatomy",
+    "title": "The moment neither foot is on the ground",
+    "summary": "Beard compares ordinary walking with running and leaping by tracking where the body is supported and when its stance changes. The distinction is presented as the mechanics of a familiar motion.",
+    "refs": [
+      {
+        "book": "beard-1869",
+        "page": 89,
+        "label": "Open the Beard facsimile"
+      },
+      {
+        "book": "beard-1869",
+        "page": 90,
+        "label": "Open the Beard facsimile"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Beard compares ordinary walking with running and leaping by tracking where the body is supported and when its stance changes. The distinction is presented as the mechanics of a familiar motion.",
+      "aliases": [
+        "gait",
+        "walking",
+        "running"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-gallstone-duct-goodenough-1904",
+    "category": "conditions",
+    "title": "Why gallstones can cause sudden piercing pain",
+    "summary": "The text associates the onset with a stone entering a narrow duct and records temporary yellowing in some cases. Historical attempts to dissolve stones are a separate matter.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 190,
+        "label": "Goodenough 1904, digital leaf 190"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 191,
+        "label": "Goodenough 1904, digital leaf 191"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 192,
+        "label": "Goodenough 1904, digital leaf 192"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The text associates the onset with a stone entering a narrow duct and records temporary yellowing in some cases. Historical attempts to dissolve stones are a separate matter.",
+      "aliases": [
+        "Gallstones",
+        "Biliary colic",
+        "Gallbladder"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-gangrene-types-goodenough-1904",
+    "category": "conditions",
+    "title": "Dry and moist gangrene in the historical account",
+    "summary": "The collection describes dry or shrinking tissue separately from moist tissue after injury or inflammation, and notes that surviving tissue can form a visible boundary against the damaged area.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 195,
+        "label": "Goodenough 1904, digital leaf 195"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 196,
+        "label": "Goodenough 1904, digital leaf 196"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 197,
+        "label": "Goodenough 1904, digital leaf 197"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The collection describes dry or shrinking tissue separately from moist tissue after injury or inflammation, and notes that surviving tissue can form a visible boundary against the damaged area.",
+      "aliases": [
+        "Gangrene",
+        "Mortification",
+        "Demarcation"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-heart-hypertrophy-dilatation-goodenough-1904",
+    "category": "anatomy",
+    "title": "Thickened heart muscle versus enlarged chambers",
+    "summary": "The editor distinguishes increased muscle associated with added work from dilation of cavities without increased muscle, then connects abnormal valve opening and closure to altered blood flow.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 212,
+        "label": "Goodenough 1904, digital leaf 212"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 213,
+        "label": "Goodenough 1904, digital leaf 213"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 214,
+        "label": "Goodenough 1904, digital leaf 214"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 215,
+        "label": "Goodenough 1904, digital leaf 215"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The editor distinguishes increased muscle associated with added work from dilation of cavities without increased muscle, then connects abnormal valve opening and closure to altered blood flow.",
+      "aliases": [
+        "Hypertrophy",
+        "Dilation",
+        "Valve regurgitation"
+      ]
+    }
+  },
+  {
+    "id": "goodenough-heart-circulation-routes-goodenough-1904",
+    "category": "anatomy",
+    "title": "Blood through the right heart, lungs and left heart",
+    "summary": "The heart chapter follows venous blood back to the right side and through the lungs before it returns to the rest of the circulation; it also distinguishes similar sensations not necessarily caused by heart disease.",
+    "refs": [
+      {
+        "book": "goodenough-1904",
+        "page": 206,
+        "label": "Goodenough 1904, digital leaf 206"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 207,
+        "label": "Goodenough 1904, digital leaf 207"
+      },
+      {
+        "book": "goodenough-1904",
+        "page": 208,
+        "label": "Goodenough 1904, digital leaf 208"
+      }
+    ],
+    "reference": {
+      "kind": "Historical entry",
+      "meaning": "The heart chapter follows venous blood back to the right side and through the lungs before it returns to the rest of the circulation; it also distinguishes similar sensations not necessarily caused by heart disease.",
+      "aliases": [
+        "Pulmonary circulation",
+        "Venous blood",
+        "Cardiac anatomy"
+      ]
+    }
   }
 ]
