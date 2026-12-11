@@ -30285,9 +30285,9 @@
   },
   {
     "id": "mr1890-basal-brain-structures",
-    "title": "The basal brain in an 1890 anatomy plate",
+    "title": "The underside of the brain in an 1890 anatomy plate",
     "category": "Anatomy",
-    "summary": "The basal and median views situate the pons, medulla, thalami and cerebellar folds. The period nerve numbering and proposed functions are not substituted for modern terminology.",
+    "summary": "The basal and median views let readers locate the pons, medulla, thalami and cerebellum in relation to one another. Use the labeled structures to read the plate; its nerve numbering and some proposed functions reflect nineteenth-century conventions.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30312,7 +30312,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The basal and median views situate the pons, medulla, thalami and cerebellar folds. The period nerve numbering and proposed functions are not substituted for modern terminology.",
+      "meaning": "The basal and median views let readers locate the pons, medulla, thalami and cerebellum in relation to one another. Use the labeled structures to read the plate; its nerve numbering and some proposed functions reflect nineteenth-century conventions.",
       "aliases": [
         "pons Varolii",
         "basal ganglia",
@@ -30322,9 +30322,9 @@
   },
   {
     "id": "mr1890-medulla",
-    "title": "Medulla oblongata",
+    "title": "Medulla oblongata: between brain and spinal cord",
     "category": "Anatomy",
-    "summary": "The text places the medulla between brain and spinal cord, tracing crossing motor fibres and identifying its role in breathing and swallowing reflexes.",
+    "summary": "The book places the medulla at the junction of the brain and spinal cord. It describes crossing motor pathways and relates this compact region to functions that operate without deliberate effort, including breathing and swallowing reflexes.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30349,7 +30349,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The text places the medulla between brain and spinal cord, tracing crossing motor fibres and identifying its role in breathing and swallowing reflexes.",
+      "meaning": "The book places the medulla at the junction of the brain and spinal cord. It describes crossing motor pathways and relates this compact region to functions that operate without deliberate effort, including breathing and swallowing reflexes.",
       "aliases": [
         "decussation",
         "brainstem"
@@ -30358,9 +30358,9 @@
   },
   {
     "id": "mr1890-aphasia",
-    "title": "Aphasia and localization",
+    "title": "Aphasia: when forming words is the difficulty",
     "category": "Conditions",
-    "summary": "The text distinguishes difficulty putting ideas into words from weakness of the tongue and describes an association with injury in the left frontal region. It also records a period theory of compensation.",
+    "summary": "The author separates difficulty turning ideas into words from weakness of the tongue. He discusses patients with injury in the left frontal region and offers a historical theory for how other areas might compensate.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30375,7 +30375,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The text distinguishes difficulty putting ideas into words from weakness of the tongue and describes an association with injury in the left frontal region. It also records a period theory of compensation.",
+      "meaning": "The author separates difficulty turning ideas into words from weakness of the tongue. He discusses patients with injury in the left frontal region and offers a historical theory for how other areas might compensate.",
       "aliases": [
         "language impairment",
         "Ferrier"
@@ -30384,9 +30384,9 @@
   },
   {
     "id": "mr1890-phrenology",
-    "title": "Why localization is not phrenology",
+    "title": "Brain localization is not phrenology",
     "category": "History",
-    "summary": "The author rejects the notion that prominences visible through bone and scalp show the size or function of specific parts of the brain, while discussing evidence for functional localization.",
+    "summary": "Finding a relationship between damage to a region and a lost function is different from trying to infer a person’s abilities from skull shape. McGregor-Robertson discusses the former while rejecting the phrenological idea that surface bumps reveal the size or function of parts of the brain.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30401,7 +30401,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author rejects the notion that prominences visible through bone and scalp show the size or function of specific parts of the brain, while discussing evidence for functional localization.",
+      "meaning": "Finding a relationship between damage to a region and a lost function is different from trying to infer a person’s abilities from skull shape. McGregor-Robertson discusses the former while rejecting the phrenological idea that surface bumps reveal the size or function of parts of the brain.",
       "aliases": [
         "Gall",
         "Spurzheim"
@@ -30410,9 +30410,9 @@
   },
   {
     "id": "mr1890-spinal-roots",
-    "title": "Spinal roots and the cauda equina",
+    "title": "Spinal nerve roots and the cauda equina",
     "category": "Anatomy",
-    "summary": "Fig. 85 maps the junction of anterior and posterior roots; the author links those roots to motor and sensory signals and describes the bundle beneath the cord.",
+    "summary": "Figure 85 shows anterior and posterior roots joining. The author relates the two roots to outgoing motor signals and incoming sensory signals, then describes the bundle of long roots descending below the end of the spinal cord.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30432,7 +30432,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Fig. 85 maps the junction of anterior and posterior roots; the author links those roots to motor and sensory signals and describes the bundle beneath the cord.",
+      "meaning": "Figure 85 shows anterior and posterior roots joining. The author relates the two roots to outgoing motor signals and incoming sensory signals, then describes the bundle of long roots descending below the end of the spinal cord.",
       "aliases": [
         "anterior root",
         "posterior root",
@@ -30442,9 +30442,9 @@
   },
   {
     "id": "mr1890-sympathetic-chain",
-    "title": "Sympathetic nerve chain",
+    "title": "The sympathetic nerve chain",
     "category": "Anatomy",
-    "summary": "Describes paired ganglion chains and branches toward organs and blood vessels, explaining control outside voluntary action in period terms.",
+    "summary": "The book shows paired chains of ganglia beside the spine, with branches leading toward internal organs and blood vessels. It uses that arrangement to explain how nerves participate in functions that do not ordinarily require voluntary control.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30459,7 +30459,7 @@
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Describes paired ganglion chains and branches toward organs and blood vessels, explaining control outside voluntary action in period terms.",
+      "meaning": "The book shows paired chains of ganglia beside the spine, with branches leading toward internal organs and blood vessels. It uses that arrangement to explain how nerves participate in functions that do not ordinarily require voluntary control.",
       "aliases": [
         "sympathetic ganglia",
         "splanchnic",
@@ -30469,9 +30469,9 @@
   },
   {
     "id": "mr1890-meningitis",
-    "title": "Meningitis in the 1890 household manual",
+    "title": "Meningitis: inflammation of the brain’s coverings",
     "category": "Conditions",
-    "summary": "The author distinguishes inflammation of the covering membranes from inflammation of the brain, records longstanding ear disease and tubercular disease as routes or contexts, and describes severe headache, light sensitivity and depressed consciousness.",
+    "summary": "The text distinguishes inflammation of the membranes surrounding the brain from inflammation of the brain itself. It records severe headache, sensitivity to light and reduced consciousness, and discusses longstanding ear disease and tuberculosis as contexts in which meningeal inflammation could occur.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30491,7 +30491,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes inflammation of the covering membranes from inflammation of the brain, records longstanding ear disease and tubercular disease as routes or contexts, and describes severe headache, light sensitivity and depressed consciousness.",
+      "meaning": "The text distinguishes inflammation of the membranes surrounding the brain from inflammation of the brain itself. It records severe headache, sensitivity to light and reduced consciousness, and discusses longstanding ear disease and tuberculosis as contexts in which meningeal inflammation could occur.",
       "aliases": [
         "tubercular meningitis",
         "cerebritis"
@@ -30500,9 +30500,9 @@
   },
   {
     "id": "mr1890-cerebral-embolus",
-    "title": "Cerebral embolism and brain softening",
+    "title": "Cerebral embolism: blockage after a clot travels",
     "category": "Conditions",
-    "summary": "The text traces a travelling clot from a diseased heart to a narrower brain vessel and connects blocked blood flow with damaged tissue and abrupt opposite-sided weakness, distinguishing blockage from rupture.",
+    "summary": "McGregor-Robertson describes a clot traveling from the heart into a narrower vessel in the brain. The book connects loss of blood flow with damage to brain tissue and sudden weakness on the opposite side of the body, distinguishing this mechanism from rupture of a vessel.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30522,7 +30522,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The text traces a travelling clot from a diseased heart to a narrower brain vessel and connects blocked blood flow with damaged tissue and abrupt opposite-sided weakness, distinguishing blockage from rupture.",
+      "meaning": "McGregor-Robertson describes a clot traveling from the heart into a narrower vessel in the brain. The book connects loss of blood flow with damage to brain tissue and sudden weakness on the opposite side of the body, distinguishing this mechanism from rupture of a vessel.",
       "aliases": [
         "embolus",
         "apoplexy",
@@ -30532,9 +30532,9 @@
   },
   {
     "id": "mr1890-consciousness-injury",
-    "title": "Coma, compression and concussion",
+    "title": "Coma, brain compression and concussion",
     "category": "Conditions",
-    "summary": "The book distinguishes loss of consciousness from its cause. It contrasts pressure on the brain and a shock or shaking injury and cautions against assuming someone found unconscious is intoxicated.",
+    "summary": "The author separates being unresponsive from the process that made it happen. He contrasts pressure on the brain with a sudden shaking injury and cautions against assuming an unconscious person is intoxicated.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30554,7 +30554,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book distinguishes loss of consciousness from its cause. It contrasts pressure on the brain and a shock or shaking injury and cautions against assuming someone found unconscious is intoxicated.",
+      "meaning": "The author separates being unresponsive from the process that made it happen. He contrasts pressure on the brain with a sudden shaking injury and cautions against assuming an unconscious person is intoxicated.",
       "aliases": [
         "head injury",
         "stupor",
@@ -30564,9 +30564,9 @@
   },
   {
     "id": "mr1890-digestive-ferments",
-    "title": "Pepsin, pancreatic enzymes, and papain in period pharmacy",
+    "title": "Digestive ferments: pepsin, pancreatic enzymes and papain",
     "category": "reference",
-    "summary": "The book distinguishes gastric pepsin from pancreatic preparations and plant-derived papain. It presents these as different digestive ferments, not as interchangeable tonics.",
+    "summary": "The manual separates pepsin associated with the stomach, preparations from the pancreas and papain obtained from plants. The old category digestive ferments groups these by role without making them interchangeable.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30591,7 +30591,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The book distinguishes gastric pepsin from pancreatic preparations and plant-derived papain. It presents these as different digestive ferments, not as interchangeable tonics.",
+      "meaning": "The manual separates pepsin associated with the stomach, preparations from the pancreas and papain obtained from plants. The old category digestive ferments groups these by role without making them interchangeable.",
       "aliases": [
         "digestive ferments",
         "pepsin",
@@ -30601,9 +30601,9 @@
   },
   {
     "id": "mr1890-cascara-period-use",
-    "title": "Cascara sagrada and constipation",
+    "title": "Cascara sagrada and an uncertain effect on bile",
     "category": "botanical",
-    "summary": "The author describes cascara as a period mild laxative and questions whether observed changes show a direct effect on bile. The passage distinguishes a possible secondary effect from the drug's historically intended use.",
+    "summary": "The book presents cascara as a historical laxative. The author distinguishes the intended effect on bowel movement from a secondary change attributed to bile, and questions whether the observation demonstrated a direct effect on its production.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30618,7 +30618,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author describes cascara as a period mild laxative and questions whether observed changes show a direct effect on bile. The passage distinguishes a possible secondary effect from the drug's historically intended use.",
+      "meaning": "The book presents cascara as a historical laxative. The author distinguishes the intended effect on bowel movement from a secondary change attributed to bile, and questions whether the observation demonstrated a direct effect on its production.",
       "aliases": [
         "cascara",
         "constipation"
@@ -30627,9 +30627,9 @@
   },
   {
     "id": "mr1890-bile-reabsorption",
-    "title": "Why more bile in stools need not mean more was made",
+    "title": "Why more bile in stool does not prove greater production",
     "category": "reference",
-    "summary": "McGregor-Robertson reasons that faster passage may leave less time to take bile back up from the bowel, so seeing more in the stool does not by itself establish that the liver produced more.",
+    "summary": "The author reasons that faster transit could give the bowel less time to take up bile. He uses this possibility to show that a change in what comes out does not by itself establish that the liver made more.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30644,7 +30644,7 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "McGregor-Robertson reasons that faster passage may leave less time to take bile back up from the bowel, so seeing more in the stool does not by itself establish that the liver produced more.",
+      "meaning": "The author reasons that faster transit could give the bowel less time to take up bile. He uses this possibility to show that a change in what comes out does not by itself establish that the liver made more.",
       "aliases": [
         "bile transport",
         "laxatives",
@@ -30656,7 +30656,7 @@
     "id": "mr1890-oak-galls",
     "title": "Oak galls and tannin-rich astringents",
     "category": "botanical",
-    "summary": "The book explains the insect origin of oak galls and identifies tannic and gallic acids as distinct compounds historically grouped with plant astringents. It also separates pale catechu from dark cutch.",
+    "summary": "The book explains that oak galls form in response to insects and distinguishes tannic acid from gallic acid. It also distinguishes pale catechu from dark cutch, two materials discussed under historical plant astringents.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30676,7 +30676,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book explains the insect origin of oak galls and identifies tannic and gallic acids as distinct compounds historically grouped with plant astringents. It also separates pale catechu from dark cutch.",
+      "meaning": "The book explains that oak galls form in response to insects and distinguishes tannic acid from gallic acid. It also distinguishes pale catechu from dark cutch, two materials discussed under historical plant astringents.",
       "aliases": [
         "oak gall",
         "tannin",
@@ -30686,9 +30686,9 @@
   },
   {
     "id": "mr1890-cod-liver-nutrition",
-    "title": "Cod-liver oil and nutritional support in 1890",
+    "title": "Cod-liver oil: nourishment in historical wasting care",
     "category": "history",
-    "summary": "The author discusses cod-liver oil as nourishment in the context of wasting and gland disease rather than as a specific cure, and notes that poor tolerance can interfere with its use.",
+    "summary": "McGregor-Robertson discusses cod-liver oil as a food-like support in wasting and gland disease, not a remedy specific to the disease. He also notes that poor tolerance could prevent a patient from taking it.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30703,7 +30703,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author discusses cod-liver oil as nourishment in the context of wasting and gland disease rather than as a specific cure, and notes that poor tolerance can interfere with its use.",
+      "meaning": "McGregor-Robertson discusses cod-liver oil as a food-like support in wasting and gland disease, not a remedy specific to the disease. He also notes that poor tolerance could prevent a patient from taking it.",
       "aliases": [
         "cod-liver oil",
         "wasting"
@@ -30712,9 +30712,9 @@
   },
   {
     "id": "mr1890-marshmallow-coltsfoot",
-    "title": "Marsh-mallow and coltsfoot in historical cough remedies",
+    "title": "Marsh-mallow and coltsfoot in historical cough preparations",
     "category": "botanical",
-    "summary": "The author groups marsh-mallow and coltsfoot with traditional preparations intended to soothe irritated airways, distinguishing that intent from stimulating bronchial secretion or expelling phlegm.",
+    "summary": "The author associates these plants with preparations meant to soothe irritation. He treats that goal as distinct from stimulating airway secretions or helping bring up phlegm; these were different aims in historical cough care.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30734,7 +30734,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author groups marsh-mallow and coltsfoot with traditional preparations intended to soothe irritated airways, distinguishing that intent from stimulating bronchial secretion or expelling phlegm.",
+      "meaning": "The author associates these plants with preparations meant to soothe irritation. He treats that goal as distinct from stimulating airway secretions or helping bring up phlegm; these were different aims in historical cough care.",
       "aliases": [
         "marshmallow",
         "Tussilago farfara",
@@ -30744,9 +30744,9 @@
   },
   {
     "id": "mr1890-bearberry-arbutin",
-    "title": "Bearberry leaves and arbutin",
+    "title": "Bearberry leaf: the historical name uva ursi",
     "category": "botanical",
-    "summary": "The author identifies uva ursi as the leaf of an evergreen shrub and attributes historical urinary uses to a constituent named arbutin. He also reports vomiting and purging with excessive exposure.",
+    "summary": "The book identifies uva ursi as the leaf of an evergreen shrub and connects the older urinary use with arbutin, one of its constituents. It reports vomiting and purging with excessive exposure.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30761,7 +30761,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author identifies uva ursi as the leaf of an evergreen shrub and attributes historical urinary uses to a constituent named arbutin. He also reports vomiting and purging with excessive exposure.",
+      "meaning": "The book identifies uva ursi as the leaf of an evergreen shrub and connects the older urinary use with arbutin, one of its constituents. It reports vomiting and purging with excessive exposure.",
       "aliases": [
         "uva ursi",
         "Arctostaphylos uva-ursi",
@@ -30771,9 +30771,9 @@
   },
   {
     "id": "mr1890-opium-tolerance",
-    "title": "Opium tolerance and dependence in the 1890 manual",
+    "title": "Opium: short-term effects, tolerance and dependence",
     "category": "history",
-    "summary": "The book separates short-term reduction of pain from longer-term tolerance and distress when habitual use is interrupted. It specifically identifies children as especially susceptible to harm.",
+    "summary": "The author distinguishes the immediate reduction of pain from the effects of repeated use: a diminished response over time and distress when habitual use stops. The manual also notes particular susceptibility in children.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30793,7 +30793,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book separates short-term reduction of pain from longer-term tolerance and distress when habitual use is interrupted. It specifically identifies children as especially susceptible to harm.",
+      "meaning": "The author distinguishes the immediate reduction of pain from the effects of repeated use: a diminished response over time and distress when habitual use stops. The manual also notes particular susceptibility in children.",
       "aliases": [
         "morphia",
         "opium dependence",
@@ -30803,9 +30803,9 @@
   },
   {
     "id": "mr1890-conium-hemlock",
-    "title": "Poison hemlock (Conium maculatum)",
+    "title": "Poison hemlock is not eastern hemlock",
     "category": "botanical",
-    "summary": "The book's hemlock in the nervous-system chapter is Conium maculatum, not the evergreen eastern hemlock. Its pharmacology treatment belongs to the history of highly toxic plant drugs.",
+    "summary": "The hemlock in this nervous-system chapter is the poisonous flowering plant Conium maculatum. Eastern hemlock is an evergreen tree with a similar common name. The chapter discusses Conium as a toxic historical drug.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30820,7 +30820,7 @@
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book's hemlock in the nervous-system chapter is Conium maculatum, not the evergreen eastern hemlock. Its pharmacology treatment belongs to the history of highly toxic plant drugs.",
+      "meaning": "The hemlock in this nervous-system chapter is the poisonous flowering plant Conium maculatum. Eastern hemlock is an evergreen tree with a similar common name. The chapter discusses Conium as a toxic historical drug.",
       "aliases": [
         "Conium maculatum",
         "poison hemlock"
@@ -30829,9 +30829,9 @@
   },
   {
     "id": "mr1890-cantharides-blistering",
-    "title": "Cantharides and historical counter-irritation",
+    "title": "Cantharides and the Victorian theory of counter-irritation",
     "category": "history",
-    "summary": "Spanish fly was classified as a blistering agent under the period theory of relieving a deeper complaint through irritation of the skin. The book also describes adverse effects on the kidneys and bladder.",
+    "summary": "Spanish fly appears as a blistering agent in a theory that irritating the skin might relieve a deeper complaint. In the same discussion the manual records injury to the kidneys and bladder, separate from the claimed purpose.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30846,7 +30846,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Spanish fly was classified as a blistering agent under the period theory of relieving a deeper complaint through irritation of the skin. The book also describes adverse effects on the kidneys and bladder.",
+      "meaning": "Spanish fly appears as a blistering agent in a theory that irritating the skin might relieve a deeper complaint. In the same discussion the manual records injury to the kidneys and bladder, separate from the claimed purpose.",
       "aliases": [
         "Spanish fly",
         "cantharides",
@@ -30856,9 +30856,9 @@
   },
   {
     "id": "mr1890-spa-water-routine",
-    "title": "Mineral waters versus the spa routine",
+    "title": "Mineral water versus the spa routine",
     "category": "history",
-    "summary": "The author separates mineral content and water temperature from the environmental change, meals, exercise and rest that accompanied a resort stay. He also distinguishes mineral-rich and so-called indifferent waters.",
+    "summary": "The author distinguishes the measurable properties of spring water, including mineral content and temperature, from other parts of a visit such as meals, exercise and rest. The mineral-rich and so-called indifferent designations describe water categories, not a measure of benefit.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30883,7 +30883,7 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author separates mineral content and water temperature from the environmental change, meals, exercise and rest that accompanied a resort stay. He also distinguishes mineral-rich and so-called indifferent waters.",
+      "meaning": "The author distinguishes the measurable properties of spring water, including mineral content and temperature, from other parts of a visit such as meals, exercise and rest. The mineral-rich and so-called indifferent designations describe water categories, not a measure of benefit.",
       "aliases": [
         "mineral baths",
         "spa medicine",
@@ -30894,8 +30894,8 @@
   {
     "id": "mcg-nurses-notebook",
     "category": "reference",
-    "title": "The nurse’s notebook: recording changes by time",
-    "summary": "The author treats bedside observation as a skill in its own right and describes a notebook for logging changes and the time they occurred rather than relying on memory.",
+    "title": "The nurse’s notebook: recording when a change happened",
+    "summary": "The author recommends noting observations as they occur and logging their times. This preserves the order in which changes appeared and gives the reader a more reliable record than recalling them after the fact.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30910,7 +30910,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author treats bedside observation as a skill in its own right and describes a notebook for logging changes and the time they occurred rather than relying on memory.",
+      "meaning": "The author recommends noting observations as they occur and logging their times. This preserves the order in which changes appeared and gives the reader a more reliable record than recalling them after the fact.",
       "aliases": [
         "sick-nursing",
         "bedside observation"
@@ -30920,8 +30920,8 @@
   {
     "id": "mcg-sickroom-appliances",
     "category": "reference",
-    "title": "What a Victorian sick-room kept on hand",
-    "summary": "A full-page plate gathers inhalers, rubber apparatus, cushions, bottles and bedside vessels. The surrounding pages explain the place of such appliances in the old household manual.",
+    "title": "Inside a Victorian sick-room: equipment on one plate",
+    "summary": "The plate groups inhalers, cushions, bottles, bedside vessels and rubber appliances. It shows the kinds of equipment a household nursing manual expected its readers to recognize, rather than tools for one particular disease.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30941,7 +30941,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A full-page plate gathers inhalers, rubber apparatus, cushions, bottles and bedside vessels. The surrounding pages explain the place of such appliances in the old household manual.",
+      "meaning": "The plate groups inhalers, cushions, bottles, bedside vessels and rubber appliances. It shows the kinds of equipment a household nursing manual expected its readers to recognize, rather than tools for one particular disease.",
       "aliases": [
         "inhaler",
         "bedside equipment",
@@ -30952,8 +30952,8 @@
   {
     "id": "mcg-panada",
     "category": "reference",
-    "title": "Panada and Victorian sick-room cookery",
-    "summary": "The household recipes classify panada among soft foods and sit beside simple liquids intended for the sick-room. The passage records a domestic food category as distinct from the following medical formulary.",
+    "title": "Panada and other soft foods for the Victorian sick-room",
+    "summary": "McGregor-Robertson groups panada with soft foods and simple liquids intended for sick-room meals. It belongs to the cookery section, distinct from the medical formulary that follows.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30968,7 +30968,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The household recipes classify panada among soft foods and sit beside simple liquids intended for the sick-room. The passage records a domestic food category as distinct from the following medical formulary.",
+      "meaning": "McGregor-Robertson groups panada with soft foods and simple liquids intended for sick-room meals. It belongs to the cookery section, distinct from the medical formulary that follows.",
       "aliases": [
         "panada",
         "sick-room food"
@@ -30978,8 +30978,8 @@
   {
     "id": "mcg-chalybeate",
     "category": "reference",
-    "title": "What chalybeate meant",
-    "summary": "The word appears in the glossary as a name for iron-containing waters. The spring chapter compares waters by their measured iron and other constituents rather than by their labels alone.",
+    "title": "Chalybeate: the old term for iron-containing water",
+    "summary": "The glossary defines chalybeate by its iron content. The spring chapter compares waters using chemical analyses, which show that springs carrying the same broad label could differ in composition.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -30999,7 +30999,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The word appears in the glossary as a name for iron-containing waters. The spring chapter compares waters by their measured iron and other constituents rather than by their labels alone.",
+      "meaning": "The glossary defines chalybeate by its iron content. The spring chapter compares waters using chemical analyses, which show that springs carrying the same broad label could differ in composition.",
       "aliases": [
         "chalybeate",
         "iron waters"
@@ -31009,8 +31009,8 @@
   {
     "id": "mcg-tormina",
     "category": "reference",
-    "title": "Tormina: an old word for griping pain",
-    "summary": "The glossary defines the Latin-derived term as griping pains and places it among several terms readers might find in older accounts of abdominal illness.",
+    "title": "Tormina: a historical word for griping abdominal pain",
+    "summary": "The glossary uses tormina for griping pains. It names a sensation encountered in older descriptions of bowel illness, not a diagnosis of what caused it.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
@@ -31020,7 +31020,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The glossary defines the Latin-derived term as griping pains and places it among several terms readers might find in older accounts of abdominal illness.",
+      "meaning": "The glossary uses tormina for griping pains. It names a sensation encountered in older descriptions of bowel illness, not a diagnosis of what caused it.",
       "aliases": [
         "tormina",
         "griping pains"
@@ -31029,9 +31029,9 @@
   },
   {
     "id": "buchan1825-pleurisy",
-    "title": "Pricking Side Pain in Pleurisy",
+    "title": "Pleurisy in Buchan: chills and sharp pain in the side",
     "category": "Conditions",
-    "summary": "Buchan describes an illness beginning with chills and fever before a sharp pricking pain among the ribs, with several historical theories about its origin.",
+    "summary": "The account describes shivering and fever followed by sharp, pricking pain among the ribs. Buchan’s suggested explanations belong to the period; the pain’s quality and location are the observations the reader can find in the passage.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -31051,15 +31051,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Buchan describes an illness beginning with chills and fever before a sharp pricking pain among the ribs, with several historical theories about its origin.",
+      "meaning": "The account describes shivering and fever followed by sharp, pricking pain among the ribs. Buchan’s suggested explanations belong to the period; the pain’s quality and location are the observations the reader can find in the passage.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-pulmonary-consumption",
-    "title": "Pulmonary and Nervous Consumption",
+    "title": "Pulmonary and “nervous” consumption in Buchan",
     "category": "Conditions",
-    "summary": "The book distinguishes wasting accompanied by lung symptoms from the category nervous consumption, said to involve little fever, cough or breathing difficulty.",
+    "summary": "Buchan contrasts wasting with cough and other lung symptoms with a category called nervous consumption, said to have little fever, cough or breathing difficulty. The contrast shows how broadly the book could use consumption for wasting, rather than for a single modern diagnosis.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -31084,15 +31084,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book distinguishes wasting accompanied by lung symptoms from the category nervous consumption, said to involve little fever, cough or breathing difficulty.",
+      "meaning": "Buchan contrasts wasting with cough and other lung symptoms with a category called nervous consumption, said to have little fever, cough or breathing difficulty. The contrast shows how broadly the book could use consumption for wasting, rather than for a single modern diagnosis.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-consumption-prevention",
-    "title": "Historical Theories of Consumption Risk",
+    "title": "Buchan’s theories about susceptibility to consumption",
     "category": "History",
-    "summary": "The prevention essay contrasts hereditary theories and alleged bodily signs with occupational and geographical observations; these are the author's period hypotheses.",
+    "summary": "The prevention essay compares family patterns, alleged bodily signs, different trades and the character of indoor and outdoor work. It also records conflicting observations about geography. These were attempts to explain susceptibility, not proof of what causes tuberculosis.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -31127,15 +31127,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The prevention essay contrasts hereditary theories and alleged bodily signs with occupational and geographical observations; these are the author's period hypotheses.",
+      "meaning": "The prevention essay compares family patterns, alleged bodily signs, different trades and the character of indoor and outdoor work. It also records conflicting observations about geography. These were attempts to explain susceptibility, not proof of what causes tuberculosis.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-spotted-fever",
-    "title": "Malignant, Putrid or Spotted Fever",
+    "title": "Malignant, putrid and spotted fever in Buchan’s account",
     "category": "Conditions",
-    "summary": "The account describes severe weakness, faintness, nausea and petechiae and treats the illness as infectious. The historical names do not establish a single modern diagnosis.",
+    "summary": "Buchan groups these names in a discussion of serious febrile illness, describing profound weakness, faintness, nausea and small spots on the skin. He treats the illness as infectious, but the names are too broad to establish a single modern diagnosis.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -31165,15 +31165,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The account describes severe weakness, faintness, nausea and petechiae and treats the illness as infectious. The historical names do not establish a single modern diagnosis.",
+      "meaning": "Buchan groups these names in a discussion of serious febrile illness, describing profound weakness, faintness, nausea and small spots on the skin. He treats the illness as infectious, but the names are too broad to establish a single modern diagnosis.",
       "aliases": []
     }
   },
   {
     "id": "buchan1825-miliary-fever",
-    "title": "Miliary Fever and Its Eruption",
+    "title": "Miliary fever: the name comes from the eruption",
     "category": "Conditions",
-    "summary": "The book names miliary fever from milletlike skin eruptions and discusses contemporary explanations and care; the chapter's social assumptions are period interpretations.",
+    "summary": "The author likens the small spots in the eruption to millet seed. The name describes the appearance of the rash; the chapter’s theories about why it arose and who developed it reflect historical assumptions.",
     "refs": [
       {
         "book": "buchan-1825",
@@ -31193,7 +31193,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book names miliary fever from milletlike skin eruptions and discusses contemporary explanations and care; the chapter's social assumptions are period interpretations.",
+      "meaning": "The author likens the small spots in the eruption to millet seed. The name describes the appearance of the rash; the chapter’s theories about why it arose and who developed it reflect historical assumptions.",
       "aliases": []
     }
   },
@@ -56515,8 +56515,8 @@
   {
     "id": "beard-urinary-retention",
     "category": "Symptoms",
-    "title": "Painful urination and urinary retention",
-    "summary": "Beard's bladder chapter distinguishes painful frequency and passing only drops from inability to urinate with lower-abdominal swelling. He considered several possible sources, including stones, prostate swelling and irritation.",
+    "title": "Painful urination versus urinary retention",
+    "summary": "Beard separates frequent painful trips that produce only drops from an inability to pass urine with swelling of the lower abdomen. His discussion considers stones, an enlarged prostate, injury and irritation rather than attributing the signs to one cause.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56542,8 +56542,8 @@
   {
     "id": "beard-concussion-course",
     "category": "Conditions",
-    "title": "Concussion and apparently deceptive improvement",
-    "summary": "Beard uses falls and blows as examples of causes and distinguishes brief stunning from more sustained confusion or vomiting. He warns that seeming improvement was not always durable.",
+    "title": "Concussion and the danger of assuming recovery",
+    "summary": "Beard describes a fall or blow followed by a range of effects, from brief stunning to confusion and vomiting. The historical chapter notes that a person might appear to improve before the underlying trouble was clear.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56569,8 +56569,8 @@
   {
     "id": "beard-bronchitis-consumption",
     "category": "Conditions",
-    "title": "Bronchitis, consumption and misleading testimonials",
-    "summary": "The book notes that cough, poor appetite, weakness and night sweats overlapped in the two diagnoses and argues that claims of curing consumption could be based on a mistaken diagnosis.",
+    "title": "When bronchitis looked like consumption",
+    "summary": "Beard describes prolonged cough and sputum, often worse on waking, along with breathlessness on exertion. Because bronchitis and consumption shared symptoms, he argues that an apparent cure of consumption could instead reflect a mistaken original diagnosis.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56602,8 +56602,8 @@
   {
     "id": "beard-goitre-bronchocele",
     "category": "Conditions",
-    "title": "Goitre, bronchocele and Derbyshire neck",
-    "summary": "Beard identifies enlargement of the thyroid and describes how a large swelling might affect voice and breathing. He notes unresolved causal theories and reports the period's experiences with iodine.",
+    "title": "Goitre: thyroid enlargement and the name ‘Derbyshire neck’",
+    "summary": "Beard defines goitre, or bronchocele, as enlargement of the thyroid and reports hoarseness or difficulty breathing when the swelling is large. He says the cause was disputed and records both responses and adverse effects in the period’s use of iodine.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56635,8 +56635,8 @@
   {
     "id": "beard-flint-expectorants",
     "category": "Medical history",
-    "title": "Flint's caution about cough mixtures",
-    "summary": "The chapter quotes Austin Flint's concerns about opium habit and impaired clearing of mucus and records his doubts about nauseating or stimulating expectorants.",
+    "title": "Austin Flint’s doubts about cough mixtures",
+    "summary": "In material quoted by Beard, Flint worries that opium can become habitual and that quieting a cough may interfere with clearing mucus. He also questions the value of expectorants then intended to stimulate or nauseate the patient.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56662,8 +56662,8 @@
   {
     "id": "beard-cancer-secret-cures",
     "category": "Medical history",
-    "title": "Beard on secret cancer cures",
-    "summary": "Beard begins his cancer entry by criticizing sellers of supposed secret cures; distinct chapters address breast, stomach and what the book calls cancer of the womb, reflecting the observations and diagnostic limitations of 1869.",
+    "title": "Beard’s critique of secret cancer cures",
+    "summary": "Beard opens by condemning vendors who promised secret cures, then describes three different presentations. He notes hard or irregular breast growth, early stomach symptoms that could resemble indigestion, and unexpected bleeding or discharge in what he calls cancer of the womb. The emphasis is on diagnostic uncertainty, not on a shared symptom or cause.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56714,8 +56714,8 @@
   {
     "id": "beard-canella-wild-cinnamon",
     "category": "Botanicals",
-    "title": "Canella bark, or wild cinnamon",
-    "summary": "The 1869 text records an aromatic bark from the West Indies under the local name wild cinnamon and describes its historical role alongside strong purgatives, rather than as a stand-alone treatment.",
+    "title": "Canella bark: ‘wild cinnamon’ from the West Indies",
+    "summary": "Under canella, Beard records a West Indian aromatic bark called wild cinnamon. He discusses it as an accompaniment to purgatives in nineteenth-century practice, not as the principal agent; the common name is not proof it was the same bark as true cinnamon.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56735,9 +56735,9 @@
   },
   {
     "id": "beard1869-litharge-wine",
-    "title": "Litharge in wine and historical lead colic",
+    "title": "Lead colic and wine adulterated with litharge",
     "category": "history",
-    "summary": "The authors trace a historical source of lead poisoning to the adulteration of wine with litharge. They discuss lead as a particular exposure, not a general synonym for colic.",
+    "summary": "Beard connects a historical form of colic to lead exposure rather than to wine alone: litharge, a lead compound, had been used to adulterate some wines. This is an example of the poisoning chapter naming a specific source behind a familiar symptom.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56758,9 +56758,9 @@
   },
   {
     "id": "beard1869-aesthesiometer",
-    "title": "Aesthesiometer and sensory measurement",
+    "title": "The aesthesiometer: measuring whether two touches feel separate",
     "category": "reference",
-    "summary": "The book illustrates a device for examining tactile sensitivity and notes that different body sites vary, with fingertips and the tip of the tongue particularly sensitive.",
+    "summary": "Beard describes a graduated instrument used to compare two-point discrimination at different skin sites. Fingertips and tongue were more sensitive than the back or outer thigh; clinicians also tried to track the return of sensation over time.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56781,9 +56781,9 @@
   },
   {
     "id": "beard1869-cataract-congenital",
-    "title": "Congenital and later cataract",
+    "title": "Cataract and glaucoma in Beard’s eye chapter",
     "category": "ailment",
-    "summary": "The book distinguishes cataract already present at birth from the much more common occurrence later in life.",
+    "summary": "Beard contrasts the generally painless loss of sight described under cataract with the painful progression he discusses under glaucoma, which could be mistaken for neuralgia. These are contrasts in the historical text, not criteria for distinguishing the conditions today.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56799,9 +56799,9 @@
   },
   {
     "id": "beard1869-lead-dyes",
-    "title": "Lead identified in historical hair preparations",
+    "title": "Lead in ‘vegetable’ hair restorers",
     "category": "history",
-    "summary": "The hair-care discussion includes chemical analysis detecting lead compounds in hair preparations. It documents an exposure source rather than validating remedies elsewhere in the chapter.",
+    "summary": "Beard reproduces a chemical analysis that identified lead in commercial hair restorers, including one sold as vegetable. He also quotes a distinction between staining by silver nitrate and poisoning from lead; the failure of the marketing label to disclose the contents is the point.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56822,9 +56822,9 @@
   },
   {
     "id": "beard1869-bright-gradual",
-    "title": "Bright's disease and slow progression",
+    "title": "Bright’s disease and the use of urine examination",
     "category": "ailment",
-    "summary": "The authors distinguish transitory or congested kidney states from a chronic disease that can proceed slowly and insidiously.",
+    "summary": "Beard separates kidney congestion from established disease and considers urine examination alongside the course of illness instead of attributing isolated backache to the kidneys. ‘Bright’s disease’ was a historical umbrella term, not one modern diagnosis.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56845,9 +56845,9 @@
   },
   {
     "id": "beard1869-laryngeal-voice",
-    "title": "Voice changes and larynx disorders",
+    "title": "Hoarseness, loss of voice and the larynx",
     "category": "anatomy",
-    "summary": "The account connects hoarseness and voice loss with laryngeal disease and names paralysis of the vocal cords as one distinct possibility.",
+    "summary": "Beard starts with diseases of the larynx, illustrates period instruments for seeing it, and considers hoarseness or loss of voice in relation to breathing symptoms. The symptoms and the means used to inspect their source are presented side by side.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56873,9 +56873,9 @@
   },
   {
     "id": "beard1869-movement-cure",
-    "title": "The movement cure, active and passive",
+    "title": "Active and passive movements in the nineteenth-century movement cure",
     "category": "history",
-    "summary": "The authors distinguish daily exercise from directed active and passive therapy, with illustrations organized by implement rather than relying entirely on prose.",
+    "summary": "Beard distinguishes movements patients performed themselves from movements made for them. The accompanying illustrations record the apparatus of the period: Indian clubs, wands and dumbbells appear as part of the system.",
     "refs": [
       {
         "book": "beard-1869",

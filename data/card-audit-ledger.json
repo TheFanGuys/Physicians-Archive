@@ -1206,7 +1206,51 @@
     "goodenough04-lead-hair-analysis",
     "goodenough04-cosmetic-price-gap",
     "goodenough1904-soothing-syrup-opium",
-    "goodenough1904-painters-wrist"
+    "goodenough1904-painters-wrist",
+    "mr1890-basal-brain-structures",
+    "mr1890-medulla",
+    "mr1890-aphasia",
+    "mr1890-phrenology",
+    "mr1890-spinal-roots",
+    "mr1890-sympathetic-chain",
+    "mr1890-meningitis",
+    "mr1890-cerebral-embolus",
+    "mr1890-consciousness-injury",
+    "mr1890-digestive-ferments",
+    "mr1890-cascara-period-use",
+    "mr1890-bile-reabsorption",
+    "mr1890-oak-galls",
+    "mr1890-cod-liver-nutrition",
+    "mr1890-marshmallow-coltsfoot",
+    "mr1890-bearberry-arbutin",
+    "mr1890-opium-tolerance",
+    "mr1890-conium-hemlock",
+    "mr1890-cantharides-blistering",
+    "mr1890-spa-water-routine",
+    "mcg-nurses-notebook",
+    "mcg-sickroom-appliances",
+    "mcg-panada",
+    "mcg-chalybeate",
+    "mcg-tormina",
+    "buchan1825-pleurisy",
+    "buchan1825-pulmonary-consumption",
+    "buchan1825-consumption-prevention",
+    "buchan1825-spotted-fever",
+    "buchan1825-miliary-fever",
+    "beard-urinary-retention",
+    "beard-concussion-course",
+    "beard-bronchitis-consumption",
+    "beard-goitre-bronchocele",
+    "beard-flint-expectorants",
+    "beard-cancer-secret-cures",
+    "beard-canella-wild-cinnamon",
+    "beard1869-litharge-wine",
+    "beard1869-aesthesiometer",
+    "beard1869-cataract-congenital",
+    "beard1869-lead-dyes",
+    "beard1869-bright-gradual",
+    "beard1869-laryngeal-voice",
+    "beard1869-movement-cure"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -2105,7 +2149,51 @@
     "goodenough04-lead-hair-analysis",
     "goodenough04-cosmetic-price-gap",
     "goodenough1904-soothing-syrup-opium",
-    "goodenough1904-painters-wrist"
+    "goodenough1904-painters-wrist",
+    "mr1890-basal-brain-structures",
+    "mr1890-medulla",
+    "mr1890-aphasia",
+    "mr1890-phrenology",
+    "mr1890-spinal-roots",
+    "mr1890-sympathetic-chain",
+    "mr1890-meningitis",
+    "mr1890-cerebral-embolus",
+    "mr1890-consciousness-injury",
+    "mr1890-digestive-ferments",
+    "mr1890-cascara-period-use",
+    "mr1890-bile-reabsorption",
+    "mr1890-oak-galls",
+    "mr1890-cod-liver-nutrition",
+    "mr1890-marshmallow-coltsfoot",
+    "mr1890-bearberry-arbutin",
+    "mr1890-opium-tolerance",
+    "mr1890-conium-hemlock",
+    "mr1890-cantharides-blistering",
+    "mr1890-spa-water-routine",
+    "mcg-nurses-notebook",
+    "mcg-sickroom-appliances",
+    "mcg-panada",
+    "mcg-chalybeate",
+    "mcg-tormina",
+    "buchan1825-pleurisy",
+    "buchan1825-pulmonary-consumption",
+    "buchan1825-consumption-prevention",
+    "buchan1825-spotted-fever",
+    "buchan1825-miliary-fever",
+    "beard-urinary-retention",
+    "beard-concussion-course",
+    "beard-bronchitis-consumption",
+    "beard-goitre-bronchocele",
+    "beard-flint-expectorants",
+    "beard-cancer-secret-cures",
+    "beard-canella-wild-cinnamon",
+    "beard1869-litharge-wine",
+    "beard1869-aesthesiometer",
+    "beard1869-cataract-congenital",
+    "beard1869-lead-dyes",
+    "beard1869-bright-gradual",
+    "beard1869-laryngeal-voice",
+    "beard1869-movement-cure"
   ],
   "unresolved": [
     {
@@ -2151,6 +2239,50 @@
     {
       "id": "mr1890-monkshood-toxicity",
       "reason": "Repository guide did not expose d892 or d895; check original leaves for the exact location of the discussion."
+    },
+    {
+      "id": "mr1890-digestive-ferments",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-cascara-period-use",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-bile-reabsorption",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-oak-galls",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-cod-liver-nutrition",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-marshmallow-coltsfoot",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-bearberry-arbutin",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-opium-tolerance",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-conium-hemlock",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-cantharides-blistering",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
+    },
+    {
+      "id": "mr1890-spa-water-routine",
+      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
     }
   ],
   "excludedInvalidRefs": [],
@@ -3197,6 +3329,62 @@
       "end": 1773,
       "sha": "dcb3a70d228d282613932b941ef60572d7a78c6e",
       "imageNeeds": []
+    },
+    {
+      "start": 883,
+      "end": 912,
+      "sha": "1690a075beba19720f8f5f2134a82a07f767681f",
+      "imageNeeds": [
+        {
+          "id": "mr1890-basal-brain-structures",
+          "subject": "Basal and median brain plate",
+          "why": "Locate the pons, medulla and cerebellum without a modern substitute",
+          "sourceLead": "McGregor-Robertson d125–128"
+        },
+        {
+          "id": "mr1890-spinal-roots",
+          "subject": "Figure 85: spinal roots",
+          "why": "Show where anterior and posterior roots join",
+          "sourceLead": "McGregor-Robertson d132–134"
+        },
+        {
+          "id": "mcg-sickroom-appliances",
+          "subject": "Victorian sick-room tools plate",
+          "why": "Identify several historic equipment forms side by side",
+          "sourceLead": "McGregor-Robertson d1125, 1127–1128"
+        }
+      ]
+    },
+    {
+      "start": 1721,
+      "end": 1734,
+      "sha": "512a847c6e3d3518281e9c6194cd650b57063890",
+      "imageNeeds": [
+        {
+          "id": "beard1869-aesthesiometer",
+          "subject": "Beard’s graduated aesthesiometer",
+          "why": "The original device drawing shows how it differs from an ordinary pair of dividers and what was being compared.",
+          "sourceLead": "Beard 1869 digital 612"
+        },
+        {
+          "id": "beard1869-cataract-congenital",
+          "subject": "Labeled lens diagram paired with a clearly distinguished optic nerve",
+          "why": "A precise illustration can avoid confusing the lens with the other structures readers see mentioned in old eye chapters.",
+          "sourceLead": "Public-domain Gray/Sobotta section of the eye; verify labels"
+        },
+        {
+          "id": "beard1869-laryngeal-voice",
+          "subject": "Historical larynx examining instruments",
+          "why": "Readers can see how nineteenth-century authors tried to inspect the structure underlying loss of voice.",
+          "sourceLead": "Beard 1869 digital 697"
+        },
+        {
+          "id": "beard1869-movement-cure",
+          "subject": "Indian clubs, wands and dumbbell engravings",
+          "why": "An authentic equipment image clarifies the historical meaning of movement-cure apparatus without supplying exercise instructions.",
+          "sourceLead": "Beard 1869 digital 735 and 737"
+        }
+      ]
     }
   ]
 }
