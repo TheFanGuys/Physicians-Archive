@@ -5947,6 +5947,21 @@
         "book": "coles-1848",
         "page": 85,
         "label": "On sleeping"
+      },
+      {
+        "book": "king-1858",
+        "page": 128,
+        "label": "King’s discussion of wakefulness"
+      },
+      {
+        "book": "king-1858",
+        "page": 131,
+        "label": "King on differences in sleep by age and illness"
+      },
+      {
+        "book": "king-1858",
+        "page": 133,
+        "label": "King distinguishes nightmares from ordinary dreams"
       }
     ],
     "reference": {
@@ -6508,6 +6523,11 @@
         "book": "leffler-1878",
         "page": 160,
         "label": "Discussion of curative movements"
+      },
+      {
+        "book": "king-1858",
+        "page": 122,
+        "label": "Compare John King’s public-gymnasium proposal"
       }
     ],
     "reference": {
@@ -14425,5 +14445,441 @@
         "historical illustration"
       ]
     }
+  },
+  {
+    "id": "clothing-heat-king",
+    "category": "anatomy",
+    "title": "Clothing and body heat in King",
+    "summary": "King describes garments as slowing heat loss, not creating warmth. He compares the needs of people working outdoors, those who sit still, older people, and children.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 110,
+        "label": "Heat loss and seasonal clothing"
+      },
+      {
+        "book": "king-1858",
+        "page": 113,
+        "label": "Comparing fabrics and the role of nap"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King describes garments as slowing heat loss, not creating warmth. He compares the needs of people working outdoors, those who sit still, older people, and children.",
+      "aliases": [
+        "body heat",
+        "flannel",
+        "insulation",
+        "seasonal clothing"
+      ]
+    }
+  },
+  {
+    "id": "coale-damp-clothes-king",
+    "category": "physicians",
+    "title": "W. E. Coale on washable clothing",
+    "summary": "King quotes W. E. Coale’s Hints on Health on washing layers worn against the skin, laundering perspiration out of garments that do not look dirty, and airing boots. King separately attributes some illnesses to damp garments or bedding, reflecting period ideas about disease.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 111,
+        "label": "Coale quotation and King’s damp-clothing discussion"
+      },
+      {
+        "book": "king-1858",
+        "page": 130,
+        "label": "King’s advice to travelers about hotel and steamboat beds"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King quotes W. E. Coale’s Hints on Health on washing layers worn against the skin, laundering perspiration out of garments that do not look dirty, and airing boots. King separately attributes some illnesses to damp garments or bedding, reflecting period ideas about disease.",
+      "aliases": [
+        "Hints on Health",
+        "Coale",
+        "washable clothing",
+        "damp bedding"
+      ]
+    }
+  },
+  {
+    "id": "corsets-tight-clothing-king",
+    "category": "anatomy",
+    "title": "Corsets, garters, and clothing that restricted movement",
+    "summary": "King links tight garters with numb or swollen legs and chest compression with difficulty breathing. His broader disease attributions reflect nineteenth-century explanations. He discusses the fit of clothes separately from their material.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 111,
+        "label": "Movement and the fit of clothing"
+      },
+      {
+        "book": "king-1858",
+        "page": 112,
+        "label": "Compression, its effects and King’s interpretation"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King links tight garters with numb or swollen legs and chest compression with difficulty breathing. His broader disease attributions reflect nineteenth-century explanations. He discusses the fit of clothes separately from their material.",
+      "aliases": [
+        "corsets",
+        "tight garters",
+        "cravats",
+        "restricted breathing",
+        "numbness"
+      ]
+    }
+  },
+  {
+    "id": "wool-cotton-linen-king",
+    "category": "anatomy",
+    "title": "Wool flannel, cotton nap, silk, and linen",
+    "summary": "King compares wool flannel with cotton flannel, whose raised nap he credits for warmth. He discusses a cotton layer to avoid wool itching, contrasts silk and cotton, and attributes the chill of damp linen to its greater heat conduction.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 112,
+        "label": "Flannel and changing weather"
+      },
+      {
+        "book": "king-1858",
+        "page": 113,
+        "label": "Cotton nap, silk and linen"
+      },
+      {
+        "book": "king-1858",
+        "page": 114,
+        "label": "Damp linen and chilliness"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares wool flannel with cotton flannel, whose raised nap he credits for warmth. He discusses a cotton layer to avoid wool itching, contrasts silk and cotton, and attributes the chill of damp linen to its greater heat conduction.",
+      "aliases": [
+        "Canton flannel",
+        "cotton flannel",
+        "raised nap",
+        "silk",
+        "linen"
+      ]
+    }
+  },
+  {
+    "id": "hats-nightcaps-king",
+    "category": "conditions",
+    "title": "Hats, scalp irritation, and King’s theory of baldness",
+    "summary": "King links tight or heavy headwear to discomfort and speculates that trapped heat and perspiration weakened the structures involved in hair growth. His suggested redesign included multiple ventilation holes and a broad brim.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 114,
+        "label": "Symptoms, proposed cause and hat design"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King links tight or heavy headwear to discomfort and speculates that trapped heat and perspiration weakened the structures involved in hair growth. His suggested redesign included multiple ventilation holes and a broad brim.",
+      "aliases": [
+        "nightcaps",
+        "baldness",
+        "scalp irritation",
+        "ventilated hats"
+      ]
+    }
+  },
+  {
+    "id": "active-passive-exercise-king",
+    "category": "anatomy",
+    "title": "Active and passive exercise in King’s household manual",
+    "summary": "King distinguishes movement produced by one’s own muscles, such as walking and swimming, from movement supplied by a horse, swing, boat, or another person. He makes a separate case for recreation and a change of surroundings.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 115,
+        "label": "The blacksmith and using different muscles"
+      },
+      {
+        "book": "king-1858",
+        "page": 117,
+        "label": "The active and passive distinction"
+      },
+      {
+        "book": "king-1858",
+        "page": 118,
+        "label": "Carriage travel and rowing"
+      },
+      {
+        "book": "king-1858",
+        "page": 119,
+        "label": "Walking and terrain"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King distinguishes movement produced by one’s own muscles, such as walking and swimming, from movement supplied by a horse, swing, boat, or another person. He makes a separate case for recreation and a change of surroundings.",
+      "aliases": [
+        "active exercise",
+        "passive exercise",
+        "horseback riding",
+        "walking",
+        "rowing"
+      ]
+    }
+  },
+  {
+    "id": "standing-desk-king",
+    "category": "anatomy",
+    "title": "A standing desk for the nineteenth-century writer",
+    "summary": "King suggests a high writing desk and pacing while thinking for people unable to get outdoors. He explicitly says this is better than sitting still but not equivalent to what he calls proper exercise.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 120,
+        "label": "High writing desks and indoor movement"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King suggests a high writing desk and pacing while thinking for people unable to get outdoors. He explicitly says this is better than sitting still but not equivalent to what he calls proper exercise.",
+      "aliases": [
+        "standing desk",
+        "sedentary occupations",
+        "writers",
+        "indoor walking"
+      ]
+    }
+  },
+  {
+    "id": "school-exercise-king",
+    "category": "anatomy",
+    "title": "School exercise breaks and the 1855 homework debate",
+    "summary": "King argues that children should have running breaks between lessons. He quotes an 1855 medical-journal editorial that argued homework cut into recreation and sleep and described Boston’s decision to prohibit it in grammar schools.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 120,
+        "label": "Running breaks between lessons"
+      },
+      {
+        "book": "king-1858",
+        "page": 123,
+        "label": "King’s argument about school sitting"
+      },
+      {
+        "book": "king-1858",
+        "page": 124,
+        "label": "1855 Boston medical editorial"
+      },
+      {
+        "book": "king-1858",
+        "page": 125,
+        "label": "Boston grammar-school homework rule"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King argues that children should have running breaks between lessons. He quotes an 1855 medical-journal editorial that argued homework cut into recreation and sleep and described Boston’s decision to prohibit it in grammar schools.",
+      "aliases": [
+        "school exercise",
+        "physical education",
+        "homework",
+        "Boston grammar schools"
+      ]
+    }
+  },
+  {
+    "id": "shampooing-king",
+    "category": "preparations",
+    "title": "Shampooing meant kneading and rubbing the limbs",
+    "summary": "King uses shampooing to mean a person rubbing and kneading someone else’s limbs and body, not washing hair. He distinguishes it from skin friction, which may be self-administered.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 121,
+        "label": "Skin friction and its period uses"
+      },
+      {
+        "book": "king-1858",
+        "page": 122,
+        "label": "Shampooing distinguished from friction"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King uses shampooing to mean a person rubbing and kneading someone else’s limbs and body, not washing hair. He distinguishes it from skin friction, which may be self-administered.",
+      "aliases": [
+        "shampooing",
+        "massage",
+        "skin friction",
+        "flesh-brush"
+      ]
+    }
+  },
+  {
+    "id": "public-gymnasium-king",
+    "category": "anatomy",
+    "title": "Public gymnasiums, tradespeople, and calisthenics",
+    "summary": "King proposes a public gymnasium in every town, with a trained teacher and possible public funding. He argues that girls and women need exercise as much as men, although he uses calisthenics as a period term for a separate program.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 122,
+        "label": "Gyms for sedentary workers and tradespeople"
+      },
+      {
+        "book": "king-1858",
+        "page": 123,
+        "label": "Calisthenics and women’s access"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King proposes a public gymnasium in every town, with a trained teacher and possible public funding. He argues that girls and women need exercise as much as men, although he uses calisthenics as a period term for a separate program.",
+      "aliases": [
+        "public gymnasium",
+        "gymnastic clubs",
+        "calisthenics",
+        "women’s exercise"
+      ]
+    }
+  },
+  {
+    "id": "wakefulness-king",
+    "category": "conditions",
+    "title": "Wakefulness: what King thought kept people up",
+    "summary": "King associates wakefulness with anxiety, close study, strong tea or coffee, heavy evening meals and exertion near bedtime. He also distinguishes daytime inactivity from too much exertion late at night.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 128,
+        "label": "Triggers and observations"
+      },
+      {
+        "book": "king-1858",
+        "page": 129,
+        "label": "Historical approaches to sleeplessness"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King associates wakefulness with anxiety, close study, strong tea or coffee, heavy evening meals and exertion near bedtime. He also distinguishes daytime inactivity from too much exertion late at night.",
+      "aliases": [
+        "wakefulness",
+        "insomnia",
+        "caffeine",
+        "sleep"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 128,
+        "causePage": 128,
+        "treatmentPage": 129,
+        "observed": "King describes restless wakefulness and sleep that leaves the person unrefreshed.",
+        "causeLabel": "Contributors King named",
+        "cause": "King names inactivity, overexertion near bedtime, intense study, anxiety, heavy food, and strong tea or coffee.",
+        "approach": "King first discusses routines and moderate activity, then records historical use of hops, lettuce extract and skullcap and warns against unsupervised opiates."
+      }
+    ]
+  },
+  {
+    "id": "bedroom-bedding-king",
+    "category": "anatomy",
+    "title": "Ventilating bedrooms and choosing mattress fillings",
+    "summary": "King compares upper-floor bedrooms, daylight, windows, fireplaces and bed curtains. He prefers horsehair and other porous mattress fillings to feathers, which he thought trapped perspiration and heat.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 129,
+        "label": "Bedroom air and fireplace smoke"
+      },
+      {
+        "book": "king-1858",
+        "page": 130,
+        "label": "Mattress materials and aired bedding"
+      },
+      {
+        "book": "king-1858",
+        "page": 131,
+        "label": "Objections to bed curtains"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares upper-floor bedrooms, daylight, windows, fireplaces and bed curtains. He prefers horsehair and other porous mattress fillings to feathers, which he thought trapped perspiration and heat.",
+      "aliases": [
+        "bed curtains",
+        "horsehair mattress",
+        "feather bed",
+        "bedroom ventilation"
+      ]
+    }
+  },
+  {
+    "id": "dreams-mesmerism-king",
+    "category": "conditions",
+    "title": "Dreams, somnambulism, and King’s vital-force theory",
+    "summary": "King compares dreams and sleepwalking with an altered state described by mesmerists. He names his proposed mechanism nervaura or motive power and tries to connect the mixture of dream images with waking impressions.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 132,
+        "label": "Dreaming and the proposed vital-force mechanism"
+      },
+      {
+        "book": "king-1858",
+        "page": 133,
+        "label": "Waking impressions and sleepwalking"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "King compares dreams and sleepwalking with an altered state described by mesmerists. He names his proposed mechanism nervaura or motive power and tries to connect the mixture of dream images with waking impressions.",
+      "aliases": [
+        "nervaura",
+        "mesmerism",
+        "dreaming",
+        "sleepwalking",
+        "somnambulism"
+      ]
+    }
+  },
+  {
+    "id": "nightmare-king",
+    "category": "conditions",
+    "title": "Nightmare in King: pressure and inability to move",
+    "summary": "King describes pressure, inability to move, and difficult breathing under the term nightmare. He distinguishes this from ordinary dreaming and proposes digestive disturbances, heavy suppers, and lying on the back as triggers. The 1858 term does not establish a modern diagnosis.",
+    "refs": [
+      {
+        "book": "king-1858",
+        "page": 133,
+        "label": "Symptoms, proposed triggers and historical responses"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "King describes pressure, inability to move, and difficult breathing under the term nightmare. He distinguishes this from ordinary dreaming and proposes digestive disturbances, heavy suppers, and lying on the back as triggers. The 1858 term does not establish a modern diagnosis.",
+      "aliases": [
+        "nightmare",
+        "cannot move",
+        "difficult breathing",
+        "sleep paralysis",
+        "flatulence"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "king-1858",
+        "descriptionPage": 133,
+        "causePage": 133,
+        "treatmentPage": 133,
+        "observed": "King reports pressure, difficulty breathing and apparent inability to move.",
+        "causeLabel": "Triggers proposed by King",
+        "cause": "King emphasizes heavy suppers, flatulence and imperfect digestion, and says some people reported the experience when lying on their backs.",
+        "approach": "King discusses sleep position and meal habits, then mentions a historical antacid-and-aromatic preparation for cases he attributed to digestive symptoms."
+      }
+    ]
   }
 ]

@@ -754,6 +754,216 @@
     ]
   },
   {
+    "id": "king-1858-clothing",
+    "book": "king-1858",
+    "title": "King on clothing, warmth, and tight dress",
+    "first": 110,
+    "last": 114,
+    "method": "Digital pages 110–114 (printed pages 102–106), reviewed in order from the transcription. Transitional pages also note the end or opening of the neighboring chapter.",
+    "pages": [
+      {
+        "page": 110,
+        "text": "King explains that clothes slow the loss of body heat rather than generate it. He compares clothing needs by age, activity and season, and discusses gradual changes between winter and summer dress."
+      },
+      {
+        "page": 111,
+        "text": "King gives damp stockings and hotel and steamboat bedding as examples of what he thought caused illness. W. E. Coale urges washable layers against the skin. The page turns to restriction of movement by tight clothes."
+      },
+      {
+        "page": 112,
+        "text": "Compares tight garters, neckwear, corsets, and compression of the abdomen. King links particular complaints to pressure and restricted motion, then goes further in attributing diseases to dress. Opens his comparison of clothing fibers with wool flannel."
+      },
+      {
+        "page": 113,
+        "text": "Contrasts flannel with cotton, cotton flannel, silk, and linen. King discusses the warmth of raised nap, skin itching from wool, and a contrary preference for wearing flannel against the skin in the account he quotes."
+      },
+      {
+        "page": 114,
+        "text": "Finishes the account of linen and considers hats, nightcaps, brims and ventilation. King attributes scalp irritation to heat and friction, and speculates that warm hats cause premature baldness."
+      }
+    ],
+    "threads": [
+      {
+        "page": 110,
+        "label": "What clothes actually do",
+        "text": "King distinguishes a garment holding in heat from a garment producing it.",
+        "topic": "clothing-heat-king"
+      },
+      {
+        "page": 111,
+        "label": "A physician on washable layers",
+        "text": "King quotes Coale on perspiration and clothes worn next to the skin.",
+        "topic": "coale-damp-clothes-king"
+      },
+      {
+        "page": 112,
+        "label": "Garters, cravats, and corsets",
+        "text": "King explains symptoms through the type and location of pressure.",
+        "topic": "corsets-tight-clothing-king"
+      },
+      {
+        "page": 114,
+        "label": "A hat with air holes",
+        "text": "King’s hat design reflects his theories about scalp heat and irritation.",
+        "topic": "hats-nightcaps-king"
+      }
+    ]
+  },
+  {
+    "id": "king-1858-exercise",
+    "book": "king-1858",
+    "title": "King on exercise, standing desks, and physical education",
+    "first": 115,
+    "last": 124,
+    "method": "Digital pages 115–124 (printed pages 107–116), reviewed in order from the transcription. Transitional pages also note the end or opening of the neighboring chapter.",
+    "pages": [
+      {
+        "page": 115,
+        "text": "Closes the discussion of hats and opens Chapter IX. King uses a blacksmith’s arms and back to illustrate changes associated with repeatedly employing particular muscles, then presents exercise as recreation rather than a task."
+      },
+      {
+        "page": 116,
+        "text": "Continues King's exercise rules: regularity, gradual effort, fresh air, and room to move. He links hurried chewing and badly timed exercise around meals to dyspepsia in his period explanation."
+      },
+      {
+        "page": 117,
+        "text": "Finishes the rules with varied activity and cooling after exercise. Distinguishes self-powered activity from passive movement and explains why he thought companionship and changes of scene mattered to horseback exercise."
+      },
+      {
+        "page": 118,
+        "text": "Compares horseback riding, carriage travel, rowing and voyages. King sees different benefits in exertion and a change of scene. He criticizes sending people far from home late in consumption."
+      },
+      {
+        "page": 119,
+        "text": "Finishes his discussion of southern travel for consumption. Distinguishes taking a boat ride from exercising by rowing. Discusses walking for physical effort as well as variety of terrain, setting, and company."
+      },
+      {
+        "page": 120,
+        "text": "Describes standing desks and indoor walking for writers, running breaks between lessons for children, and dancing as recreation. He distinguishes ordinary dancing from late gatherings in hot, ill-ventilated rooms."
+      },
+      {
+        "page": 121,
+        "text": "Completes the account of dancing. Discusses swimming as recreation and a skill worth learning, then distinguishes activity from skin friction and begins to describe nineteenth-century uses of skin rubbing."
+      },
+      {
+        "page": 122,
+        "text": "Defines shampooing as having another person rub and knead the body. Shifts to supervised gymnastics, including exercise for sedentary workers and tradespeople whose work used only certain muscles. Proposes public gymnasiums."
+      },
+      {
+        "page": 123,
+        "text": "Discusses women’s exclusion from exercise facilities and distinguishes calisthenics from full gymnastic training. Returns to schoolchildren and argues that education should cultivate body and mind together."
+      },
+      {
+        "page": 124,
+        "text": "Continues the argument for physical education. Quotes an 1855 Boston Medical and Surgical Journal editorial that connected homework and long study hours with less outdoor recreation and sleep."
+      }
+    ],
+    "threads": [
+      {
+        "page": 117,
+        "label": "Active work versus passive movement",
+        "text": "King draws a line between moving yourself and being moved by a horse, boat or another person.",
+        "topic": "active-passive-exercise-king"
+      },
+      {
+        "page": 120,
+        "label": "A high desk for writers",
+        "text": "He distinguishes a fallback for a desk-bound writer from outdoor exercise.",
+        "topic": "standing-desk-king"
+      },
+      {
+        "page": 122,
+        "label": "What shampooing used to mean",
+        "text": "King describes kneading the limbs and body, not washing hair.",
+        "topic": "shampooing-king"
+      },
+      {
+        "page": 122,
+        "label": "A town gym open to everyone",
+        "text": "King proposes publicly funded facilities and trained teachers.",
+        "topic": "public-gymnasium-king"
+      },
+      {
+        "page": 124,
+        "label": "How homework became a health debate",
+        "text": "King quotes an 1855 editorial on lost sleep and outdoor play.",
+        "topic": "school-exercise-king"
+      }
+    ]
+  },
+  {
+    "id": "king-1858-sleep",
+    "book": "king-1858",
+    "title": "King on sleep, wakefulness, and nightmares",
+    "first": 125,
+    "last": 133,
+    "method": "Digital pages 125–133 (printed pages 117–125), reviewed in order from the transcription. Transitional pages also note the end or opening of the neighboring chapter.",
+    "pages": [
+      {
+        "page": 125,
+        "text": "Concludes the quoted editorial with the Boston grammar-school homework rule. Opens Chapter X by connecting sleep and rest with recovery from activity."
+      },
+      {
+        "page": 126,
+        "text": "Describes changes King associated with sleep, including slower circulation and breathing. Discusses when he thought sleep was most refreshing and contrasts night sleep with turning night into day."
+      },
+      {
+        "page": 127,
+        "text": "Continues the argument for night sleep using army marches and work in mines. Distinguishes quiet rest after a meal from sleep and gives a historical explanation for unpleasant symptoms after midday naps."
+      },
+      {
+        "page": 128,
+        "text": "Discusses wakefulness in relation to inactivity, overexertion, intense study, anxiety, heavy suppers, tea and coffee. Names moderate movement and skin friction among King’s period approaches."
+      },
+      {
+        "page": 129,
+        "text": "Reports speculative ideas about bed direction and magnetism, then lists historical sleep preparations and his reservations about narcotics. Turns to ventilation, bedroom fires, room occupancy and visiting a sickbed."
+      },
+      {
+        "page": 130,
+        "text": "Discusses how King thought body heat was shared by people sleeping together. Compares hair, straw, corn husks, moss and feather bedding, and connects airing bedding with his theories of perspiration and dampness."
+      },
+      {
+        "page": 131,
+        "text": "Finishes his objections to heavy bedding and bed curtains. Discusses differences in sleep by age, illness and occupation, and records exceptions to his preference for early rising."
+      },
+      {
+        "page": 132,
+        "text": "Closes the discussion of sleep duration and bedtime habits. King begins a speculative explanation of dreams that treats them as signs of disturbed equilibrium and compares them to somnambulism and mesmerism."
+      },
+      {
+        "page": 133,
+        "text": "Concludes his account of dreaming and sleepwalking. In the nightmare passage he describes pressure, difficulty breathing and inability to move, then proposes digestion and body position as triggers. The next chapter opens with skin and cleanliness."
+      }
+    ],
+    "threads": [
+      {
+        "page": 128,
+        "label": "Why King thought people lay awake",
+        "text": "The text distinguishes inactivity, late exertion, anxiety and stimulants.",
+        "topic": "wakefulness-king"
+      },
+      {
+        "page": 130,
+        "label": "What was inside the mattress",
+        "text": "King compares feathers with horsehair, straw and corn husks.",
+        "topic": "bedroom-bedding-king"
+      },
+      {
+        "page": 132,
+        "label": "Why King compared dreams to mesmerism",
+        "text": "His proposed vital-force mechanism is separate from his observations.",
+        "topic": "dreams-mesmerism-king"
+      },
+      {
+        "page": 133,
+        "label": "When nightmare meant being unable to move",
+        "text": "King’s term covered a sensation of weight, impaired breathing and immobility.",
+        "topic": "nightmare-king"
+      }
+    ]
+  },
+  {
     "id": "king-1858-digestive",
     "book": "king-1858",
     "title": "King on digestion, food, and household illness",
