@@ -1785,7 +1785,27 @@
     "eastern-teaberry",
     "kidneys",
     "ureters",
-    "bladder"
+    "bladder",
+    "coxe-pharmacopoeia-dispute",
+    "kneipp-two-english-books",
+    "kneipp-books-light",
+    "peebles-on-aging",
+    "alexander-and-samuel-thomson",
+    "coffin-family-herbal",
+    "bigelow-two-reference-books",
+    "plant-part-in-reference-books",
+    "demulcent",
+    "slippery-elm",
+    "sleep-in-family-books",
+    "ague-intermittent-fever",
+    "pericardium",
+    "anemia-impoverished-blood",
+    "weaver-numbered-index",
+    "helme-reading-farrier",
+    "culpeper-two-copies",
+    "culpeper-planet-catalog",
+    "catmint-nep",
+    "gunn-three-imprints"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -3214,7 +3234,27 @@
     "eastern-teaberry",
     "kidneys",
     "ureters",
-    "bladder"
+    "bladder",
+    "coxe-pharmacopoeia-dispute",
+    "kneipp-two-english-books",
+    "kneipp-books-light",
+    "peebles-on-aging",
+    "alexander-and-samuel-thomson",
+    "coffin-family-herbal",
+    "bigelow-two-reference-books",
+    "plant-part-in-reference-books",
+    "demulcent",
+    "slippery-elm",
+    "sleep-in-family-books",
+    "ague-intermittent-fever",
+    "pericardium",
+    "anemia-impoverished-blood",
+    "weaver-numbered-index",
+    "helme-reading-farrier",
+    "culpeper-two-copies",
+    "culpeper-planet-catalog",
+    "catmint-nep",
+    "gunn-three-imprints"
   ],
   "unresolved": [
     {
@@ -3344,6 +3384,14 @@
     {
       "id": "red-oak",
       "reason": "Scudder d197 unverified after timeout; no exact Quercus species added."
+    },
+    {
+      "id": "alexander-and-samuel-thomson",
+      "reason": "Baseline card mentions Samuel’s 1835 Narrative and Guide but its refs contain only Alexander’s 1802 pages and Day d13. Keep current refs; companion card thomson-two-parts provides exact Samuel links if integration supports association."
+    },
+    {
+      "id": "bigelow-two-reference-books",
+      "reason": "Baseline compares the earlier illustrated Medical Botany but refs only give Materia Medica 1822. No invented exact plate reference; collection-level association or a source exact leaf can be added separately."
     }
   ],
   "excludedInvalidRefs": [],
@@ -5023,6 +5071,25 @@
           "subject": "Urinary tract diagram",
           "why": "Distinguishes the two ureters from the urethra at a glance.",
           "sourceLead": "Existing anatomy atlas; use accurate kidney–ureter–bladder diagram if available."
+        }
+      ]
+    },
+    {
+      "start": 140,
+      "end": 159,
+      "sha": "3957cd5b5b56a8b3865699b2241869523ee2c751",
+      "imageNeeds": [
+        {
+          "id": "peebles-on-aging",
+          "subject": "Original portrait of Peebles’s mother at eighty-seven",
+          "why": "The portrait is a primary source used as the entry point for the author’s ideal of late life.",
+          "sourceLead": "Peebles 1884 d11."
+        },
+        {
+          "id": "pericardium",
+          "subject": "Labeled original heart/pericardium figure if the covering is visible",
+          "why": "An unlabelled whole-heart picture would not teach the location of its covering.",
+          "sourceLead": "Searle 1860 d18; compare Goodenough 1904 d278 plate 3 with partly uncovered heart."
         }
       ]
     }
