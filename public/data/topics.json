@@ -12570,9 +12570,9 @@
   },
   {
     "id": "king-domestic-guide",
-    "title": "King’s purpose for a domestic guide",
+    "title": "Why King wrote a medical book for people without a doctor nearby",
     "category": "physicians",
-    "summary": "King says the guide was for emergencies and places where qualified care might be hard to reach, including farms, plantations and ships. He does not present the book as a replacement for a physician and outlines four parts covering illnesses, surgery, pharmacy and water-cure equipment.",
+    "summary": "King opens by saying the book cannot turn a lay reader into a skilled practitioner. He makes two narrower arguments for publishing it anyway: knowing anatomy and the causes of illness could help a family tell a trained practitioner from a pretender, and some households were in places where help could not be obtained promptly. His preface makes that distinction before setting out the contents.",
     "refs": [
       {
         "book": "king-1858",
@@ -12588,11 +12588,6 @@
         "book": "king-1858",
         "page": 11,
         "label": "Continue in the source"
-      },
-      {
-        "book": "king-1858",
-        "page": 12,
-        "label": "Continue in the source"
       }
     ],
     "reference": {
@@ -12607,9 +12602,9 @@
   },
   {
     "id": "temperaments-king",
-    "title": "Temperaments in King and Buchanan",
+    "title": "Four ‘temperaments’ and what King objected to about them",
     "category": "physicians",
-    "summary": "King quotes J. R. Buchanan’s alternative to classifications based on body fluids. Buchanan’s cephalic, muscular, abdominal and thoracic types linked prominent body regions to character and illness. Buchanan himself allows that mixed types and individual variation do not fit the four groups neatly.",
+    "summary": "King discusses the old sanguine, bilious, nervous and lymphatic categories, but says abundance of blood does not produce a sanguine character and a large liver does not by itself make someone bilious. He compares the system with another based on supposedly dominant organs and still keeps the older terms as convenient shorthand. The passage records competing historical schemes, not a way to infer personality from anatomy.",
     "refs": [
       {
         "book": "king-1858",
@@ -12649,19 +12644,14 @@
   },
   {
     "id": "azote-vital-air",
-    "title": "Azote and vital air",
+    "title": "Azote and ‘vital air’: how to translate King’s chemistry",
     "category": "anatomy",
-    "summary": "In King’s vocabulary, azote means nitrogen and vital air means oxygen. He describes respiration and gas exchange using the physiology and estimates available to him in 1858.",
+    "summary": "‘Azote’ means nitrogen in King’s account, and ‘vital air’ means oxygen. He expresses air composition both by weight and by volume; the same mixture has different percentages in the two measurements. His chapter connects the oxygen portion to blood repeatedly passing through the lungs. Those translations make the older terminology readable without adopting every physiological estimate he gives.",
     "refs": [
       {
         "book": "king-1858",
         "page": 20,
         "label": "Read King’s account"
-      },
-      {
-        "book": "king-1858",
-        "page": 19,
-        "label": "Continue in the source"
       },
       {
         "book": "king-1858",
@@ -12684,19 +12674,19 @@
   },
   {
     "id": "school-ventilation-king",
-    "title": "Ventilation in nineteenth-century schools",
+    "title": "Why King complained about crowded nineteenth-century classrooms",
     "category": "physicians",
-    "summary": "King objects to long periods of sitting still in crowded classrooms and describes schoolroom cleanliness, ventilation, and brief intervals for movement. His claims about which diseases school conditions caused went beyond the observations he reports.",
+    "summary": "King pictures children sitting silently for hours in a close, crowded schoolroom while a teacher tried to keep them still. His objections were about both stale air and enforced inactivity. He went on to blame the arrangement for a long list of diseases, which the observations do not establish. The same chapter tells readers how he thought fuel and lamps could make indoor air worse.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 23,
-        "label": "Read King’s account"
-      },
       {
         "book": "king-1858",
         "page": 22,
         "label": "Continue in the source"
+      },
+      {
+        "book": "king-1858",
+        "page": 23,
+        "label": "Read King’s account"
       },
       {
         "book": "king-1858",
@@ -12717,9 +12707,9 @@
   },
   {
     "id": "indoor-combustion-king",
-    "title": "Lamps, stoves, and indoor air in King’s account",
+    "title": "What King saw as hazards from lamps, stoves and charcoal",
     "category": "physicians",
-    "summary": "King connects smoky lamps, bedroom fires and poorly ventilated spaces with indoor air hazards. His examples include fatal incidents involving fuel burned in enclosed rooms. He attributes these dangers to ‘carbonic acid gas’; that is his historical explanation, not a modern diagnosis of the incidents.",
+    "summary": "King distinguishes the visible smoke of a lamp whose wick is too long from the fatal danger he associated with charcoal burning in a closed bedroom. He also objects to using fuel without bringing in fresh air. His naming of the gas does not identify every modern combustion hazard correctly, but the passage shows why he treated a smoke-free-looking room as no guarantee of safety.",
     "refs": [
       {
         "book": "king-1858",
@@ -12741,9 +12731,9 @@
   },
   {
     "id": "municipal-sanitation-king",
-    "title": "Cellars, privies, and municipal sanitation",
+    "title": "Why King moved from the damp cellar to the city council",
     "category": "physicians",
-    "summary": "King puts household cleanliness and municipal sanitation in the same discussion. He argues that towns need a way to remove waste, not merely a rule against putting it in the street.",
+    "summary": "King describes a house kept clean upstairs while the cellar stayed damp and foul. He turns next to privies, naming sulfurous gas and describing its effect on metal. He then asks for city officers who understood such problems rather than treating them as private nuisances. The argument is about what municipal maintenance could change, not proof that odor itself caused the illnesses he lists.",
     "refs": [
       {
         "book": "king-1858",
@@ -12770,9 +12760,9 @@
   },
   {
     "id": "marsh-air-king",
-    "title": "Marsh air and periodic fever",
+    "title": "Why King linked marshes with fevers that came back at intervals",
     "category": "physicians",
-    "summary": "King discusses recurring fever in marsh districts. He compares the prevailing explanation by noxious vapors with his own hypothesis about microscopic plant spores, which he did not demonstrate as the cause.",
+    "summary": "King associated damp, low-lying places with fevers that recurred on a recognizable schedule. He called the timing ‘periodicity,’ and made it a clue even when the individual case looked different. His attention to where and when people fell ill is separable from his explanation that emanations from the ground were the cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -12783,16 +12773,6 @@
         "book": "king-1858",
         "page": 27,
         "label": "Continue in the source"
-      },
-      {
-        "book": "king-1858",
-        "page": 195,
-        "label": "Compare King’s fever chapters"
-      },
-      {
-        "book": "king-1858",
-        "page": 201,
-        "label": "Compare King’s fever chapters"
       }
     ],
     "reference": {
@@ -12809,9 +12789,9 @@
   },
   {
     "id": "ozone-king",
-    "title": "Ozone in King’s ventilation chapter",
+    "title": "What an ozone paper meant to King in 1858",
     "category": "physicians",
-    "summary": "King credits Schönbein with identifying ozone and describes a paper color test used at the time. He separately reports the hypothesis that less ozone in the air was associated with cholera; he does not establish that as the cause of an epidemic.",
+    "summary": "King treats ozone as an oxidizer and connects a change in treated test paper with its presence in the air. He compares reports of ozone after storms or near the sea and repeats the hypothesis that it disappeared during cholera seasons. The passage shows the gap between an observation of a chemical effect and a much larger conclusion about what prevented epidemics.",
     "refs": [
       {
         "book": "king-1858",
@@ -12831,9 +12811,9 @@
   },
   {
     "id": "appetite-king",
-    "title": "Natural and “artificial” appetite",
+    "title": "What King called an ‘artificial’ appetite",
     "category": "nutrition",
-    "summary": "King distinguishes appetite felt as hunger from appetite he believed was prompted by stimulants or fixed mealtimes. His explanations of what happened in the stomach are distinct from his observation that the same dish could affect different people differently.",
+    "summary": "King distinguishes being hungry from eating at a fixed hour without desire for food and from using a stimulant to create an appetite. He illustrates the distinction with people who say that eating seemed to do them no good. His opinion about what their stomachs were doing is part of his diet theory; the contrast between the habits tells the reader what ‘artificial’ meant.",
     "refs": [
       {
         "book": "king-1858",
@@ -12858,19 +12838,19 @@
   },
   {
     "id": "meals-king",
-    "title": "Meals and portions in King’s 1858 guide",
+    "title": "Why King did not use one fixed portion for every diner",
     "category": "nutrition",
-    "summary": "King describes how he varied his suggested meals with physical work, age, and climate. He uses breakfast, dinner and supper in their nineteenth-century sense and distinguishes people who dined early from those who worked late or did heavier labor.",
+    "summary": "King tells the reader to compare meals rather than follow a single rule for quantity. He considers the sense of satisfaction different from continuing to eat to fullness, and makes slow chewing part of the example. The question he is trying to answer is portion size, not whether the same menu suits all households.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 31,
-        "label": "Read King’s account"
-      },
       {
         "book": "king-1858",
         "page": 30,
         "label": "How he judged quantity"
+      },
+      {
+        "book": "king-1858",
+        "page": 31,
+        "label": "Read King’s account"
       },
       {
         "book": "king-1858",
@@ -12892,24 +12872,19 @@
   },
   {
     "id": "mastication-king",
-    "title": "Mastication, saliva, and hurried meals",
+    "title": "Why King put chewing and saliva before the stomach",
     "category": "nutrition",
-    "summary": "King connects chewing with breaking up food and mixing it with saliva. He contrasts his preferred leisurely meal with hurried steamship or hotel meals and ascribes more illness to haste than his observations establish.",
+    "summary": "King contrasts a rushed meal, with several courses swallowed before they are well broken up, with food slowly divided and mixed with saliva. He complains explicitly about the pace of business meals. The historical chapter is useful because it describes two physical processes, breaking food into smaller pieces and mixing it with fluid, rather than treating digestion as something that starts only after swallowing.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 36,
-        "label": "Read King’s account"
-      },
-      {
-        "book": "king-1858",
-        "page": 34,
-        "label": "Public dining and haste"
-      },
       {
         "book": "king-1858",
         "page": 35,
         "label": "The social meal"
+      },
+      {
+        "book": "king-1858",
+        "page": 36,
+        "label": "Read King’s account"
       },
       {
         "book": "king-1858",
@@ -12930,9 +12905,9 @@
   },
   {
     "id": "dental-decay-king",
-    "title": "Tooth decay in King’s domestic guide",
+    "title": "Waxed thread and the places a nineteenth-century toothbrush missed",
     "category": "conditions",
-    "summary": "King distinguishes tooth decay from debris caught between teeth and hard deposits near the gums. He describes cleaning with waxed thread, argues that a dentist should address stubborn tartar, and treats toothache relief as separate from attending to the tooth itself.",
+    "summary": "King says a brush or pick might leave material between teeth and discusses waxed floss silk or linen thread for those spaces. He also warns against biting hard objects and remarks on the quality of brushes then for sale. His chapter mixes such observations with dated ideas about extracts and tooth washes; the comparison of tools shows what each could reach.",
     "refs": [
       {
         "book": "king-1858",
@@ -12948,11 +12923,6 @@
         "book": "king-1858",
         "page": 39,
         "label": "Temporary relief and dentist referral"
-      },
-      {
-        "book": "king-1858",
-        "page": 40,
-        "label": "Wisdom teeth"
       }
     ],
     "reference": {
@@ -12982,9 +12952,9 @@
   },
   {
     "id": "dental-tartar-king",
-    "title": "Tartar and the gums",
+    "title": "Tartar was the hard deposit King distinguished from trapped food",
     "category": "conditions",
-    "summary": "King describes a hard deposit on the teeth, then discusses gum recession, exposure of the tooth neck, spongy gums and foul breath. He separates removal of persistent tartar from ordinary cleaning.",
+    "summary": "King separately describes a hard mineral deposit that he calls tartar. He places it near the gum line and associates it with the gum receding enough to expose the neck of the tooth. When brushing did not remove the deposit, his advice was to find a trained dentist. The passage makes a distinction between calculus on a tooth and loose material between teeth.",
     "refs": [
       {
         "book": "king-1858",
@@ -13018,9 +12988,9 @@
   },
   {
     "id": "cooking-methods-king",
-    "title": "Cooking methods in King’s diet chapter",
+    "title": "Why King separated simmering, roasting and baking",
     "category": "nutrition",
-    "summary": "King compares boiling and simmering with roasting, broiling, baking, stewing and frying. He is interested in how heat and water change the texture of meat and vegetables; his conclusions about digestion reflect period theory, not a nutritional experiment.",
+    "summary": "King discusses trying to keep meat tender and retain juices, not just making it hot. He distinguishes a brisk boil from a gentler simmer, and says too much oven heat could scorch fat or dry the surface. He compares properly covered baking with roasting for flavor. These are the outcomes he used to compare the methods, not a modern food-safety temperature chart.",
     "refs": [
       {
         "book": "king-1858",
@@ -13054,9 +13024,9 @@
   },
   {
     "id": "meat-teas-king",
-    "title": "Beef tea and mutton tea",
+    "title": "Beef tea and mutton tea: why they were ‘teas’ without leaves",
     "category": "nutrition",
-    "summary": "Beef tea and mutton tea are strained meat preparations, not leaves steeped like ordinary tea. King writes about them as sickroom foods; mutton tea can include barley in his description.",
+    "summary": "King’s beef tea was a liquid drawn from lean beef and strained away from the meat. He describes a similar preparation using lean mutton and distinguishes it from serving cured or smoked meat whole. These entries belong to the invalid diet section: the word ‘tea’ describes the way the liquid was extracted and served, not a beverage containing tea leaves.",
     "refs": [
       {
         "book": "king-1858",
@@ -13072,11 +13042,6 @@
         "book": "king-1858",
         "page": 47,
         "label": "Veal and calves’ feet jelly"
-      },
-      {
-        "book": "king-1858",
-        "page": 49,
-        "label": "Soup versus broth"
       }
     ],
     "reference": {
@@ -13092,19 +13057,19 @@
   },
   {
     "id": "measly-pork-king",
-    "title": "“Measly pork” in King’s food chapter",
+    "title": "What the hooklets in King’s ‘measly pork’ engraving show",
     "category": "nutrition",
-    "summary": "Figure 1 shows a magnified organism with hooklets in what King calls ‘measly pork.’ The illustrated finding is distinct from the broader claims he makes about pork and disease in the surrounding discussion.",
+    "summary": "King’s first food illustration enlarges a feature he asks readers to look for in affected pork, then shows a much larger view of one of its hooklets. His ordinary discussion of salted bacon and ham is separate from that depicted finding. This is a case where ‘measly’ is an old meat-inspection term, not a description of a person with measles.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 45,
-        "label": "Read King’s account"
-      },
       {
         "book": "king-1858",
         "page": 44,
         "label": "King’s discussion of pork"
+      },
+      {
+        "book": "king-1858",
+        "page": 45,
+        "label": "Read King’s account"
       },
       {
         "book": "king-1858",
@@ -13127,9 +13092,9 @@
   },
   {
     "id": "shellfish-reactions-king",
-    "title": "Nettle-rash and other reactions after shellfish",
+    "title": "What ‘nettle-rash’ meant in King’s shellfish chapter",
     "category": "conditions",
-    "summary": "King records that crab or lobster could be followed by nettle-rash, throat discomfort, digestive symptoms or vomiting in some people, even though others ate them without difficulty.",
+    "summary": "King reports that lobster or crab brought on a nettle-like rash in some people and that other cases involved vomiting or diarrhea. He describes similar trouble after mussels. The book puts these effects close together, but a rash and an upset stomach are different observations and the source does not show they always had the same cause.",
     "refs": [
       {
         "book": "king-1858",
@@ -13170,9 +13135,9 @@
   },
   {
     "id": "solidified-milk-king",
-    "title": "Solidified milk for ships and sickrooms",
+    "title": "Milk pressed into a brick: what travelers were being sold",
     "category": "nutrition",
-    "summary": "King quotes American Medical Monthly on a milk concentrate pressed into tablets. The report proposes it as a compact supply for sea voyages and a substitute for liquid milk in cooking; it is a description of a commercial product, not a comparison of health outcomes.",
+    "summary": "King reproduces a description of sweetened milk concentrated in steam-heated pans and pressed into foil-wrapped tablets about the size of a small brick. The writer reports grating a tablet into water and obtaining cream that could be churned into butter. The shape and the trial tell you what buyers were being offered for ships and journeys before modern packaging.",
     "refs": [
       {
         "book": "king-1858",
@@ -13198,19 +13163,14 @@
   },
   {
     "id": "milk-adulteration-king",
-    "title": "Milk adulteration in King’s account",
+    "title": "Water, starch and lead: three different problems in King’s milk chapter",
     "category": "nutrition",
-    "summary": "King distinguishes suspected adulteration with water, starch or chalk from his concerns about milk from unhealthy cattle. He describes contemporary color tests and compares microscope illustrations; the results he describes are not a present-day inspection protocol.",
+    "summary": "A seller might thin milk with water, use starch to imitate a thicker appearance, or add a lead compound that King explicitly identifies as poisonous. He discusses different observations for each, including the blue color associated with starch. The range of examples explains why an unusually thin, thick or discolored sample could not identify every form of adulteration by appearance alone.",
     "refs": [
       {
         "book": "king-1858",
         "page": 51,
         "label": "Read King’s account"
-      },
-      {
-        "book": "king-1858",
-        "page": 50,
-        "label": "Good milk illustration and city supply"
       },
       {
         "book": "king-1858",
@@ -13232,9 +13192,9 @@
   },
   {
     "id": "butter-inspection-king",
-    "title": "Butter, rancidity, and food inspection",
+    "title": "Why rancid butter was not the only problem King looked for",
     "category": "nutrition",
-    "summary": "King describes churning and discusses degraded butter sold as fresh or extended with lard. He argues that towns should appoint inspectors for basic foods, not leave buyers to determine quality on their own.",
+    "summary": "King first describes butter as the result of churning milk or cream. He then distinguishes rancidity from adulteration: a seller might mix sound butter with lard, or mix old butter into a fresher lot. His concern extends to pastry, where a buyer could no longer inspect the thing sold as butter directly.",
     "refs": [
       {
         "book": "king-1858",
@@ -13261,15 +13221,10 @@
   },
   {
     "id": "broth-eggs-king",
-    "title": "Broth, soup, and eggs in the sickroom",
+    "title": "What went into a plain sickroom broth",
     "category": "nutrition",
-    "summary": "King distinguishes strained broth from soup containing vegetables or grain. On the same leaf he compares the white and yolk of an egg. The two discussions show how the 1858 guide differentiated ingredients and textures when writing about convalescent meals.",
+    "summary": "King distinguishes a plain chicken broth, skimmed of fat, from heavily seasoned or rich soups. He names cracker, rice, barley or toast as additions that could change what the patient received without serving the same meat as a solid meal. The adjacent discussion of eggs is a separate food choice in the same section, not a required ingredient in the broth.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 49,
-        "label": "Read King’s account"
-      },
       {
         "book": "king-1858",
         "page": 48,
@@ -13277,8 +13232,8 @@
       },
       {
         "book": "king-1858",
-        "page": 47,
-        "label": "Calves’ feet jelly"
+        "page": 49,
+        "label": "Read King’s account"
       }
     ],
     "reference": {
@@ -13297,8 +13252,8 @@
   {
     "id": "starches-gums-king",
     "category": "nutrition",
-    "title": "Starch and gum arabic in the sickroom",
-    "summary": "King illustrates starch granules and distinguishes starchy foods from plant gums. He uses demulcent for a preparation intended to soothe an irritated surface.",
+    "title": "Starch, arrowroot and gum arabic were not one ingredient",
+    "summary": "King lists cereal grains, potatoes and legumes as sources of starch and notes a sickroom preparation made with arrowroot. He then describes gums from fruit trees and distinguishes the shop product gum arabic, which he ties to a different tree. Their use in smooth liquids explains their proximity in the chapter; the book does not give them the same source.",
     "refs": [
       {
         "book": "king-1858",
@@ -27054,388 +27009,368 @@
   },
   {
     "id": "mr1890-consumption-symptoms-and-historical-causes",
-    "title": "Consumption: wasting illness and competing explanations",
+    "title": "Why the Book Called Some Consumption ‘Galloping’",
     "category": "Conditions",
-    "summary": "Consumption was a historical label for wasting disease, often affecting the lungs. The book contrasts a rapid febrile form called galloping consumption with slower presentations. It discusses a germ explanation, individual susceptibility and an older idea about the role of bleeding as competing accounts, not equally established causes.",
+    "summary": "Robertson describes a fast-moving illness beginning with high fever and rapid pulse; cough might come later, and the early picture could resemble typhoid. He contrasts that course with chronic cases in which the signs emerge over a longer period. In discussing causes he distinguishes Koch’s organism from conditions that make someone susceptible and records an older theory involving bleeding. The adjective ‘galloping’ tells you about speed and severity, not which theory of causation is correct.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 315,
-        "label": "Consumption: Symptoms and Historical Causes"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 316,
-        "label": "Consumption: Symptoms and Historical Causes"
+        "label": "Koch’s bacillus and an alternative historical explanation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 317,
-        "label": "Consumption: Symptoms and Historical Causes"
+        "label": "Susceptibility distinguished from the germ"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 318,
-        "label": "Consumption: Symptoms and Historical Causes"
+        "label": "Rapid and chronic patterns compared"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Consumption was a historical label for wasting disease, often affecting the lungs. The book contrasts a rapid febrile form called galloping consumption with slower presentations. It discusses a germ explanation, individual susceptibility and an older idea about the role of bleeding as competing accounts, not equally established causes.",
+      "meaning": "Consumption was an older term for wasting disease, commonly applied to pulmonary tuberculosis.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-blood-brought-up-from-the-airways",
-    "title": "Blood from the lungs, nose or throat",
+    "title": "Why Blood in the Mouth Doesn’t Automatically Mean Lung Bleeding",
     "category": "Symptoms",
-    "summary": "Blood brought up through the mouth does not necessarily come from the lungs. McGregor-Robertson discusses bleeding from the nose and throat as alternative sources, distinguishing what the patient notices from where the blood originates.",
+    "summary": "Robertson separates blood coughed up from the chest from blood vomited from the stomach. He also describes another possibility: blood from higher in the nose or throat coming down the back of the pharynx before it is brought out through the mouth. The path matters because the place where blood becomes visible is not necessarily the place where bleeding began. He includes several possible lung causes rather than using this single finding as proof of consumption.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 320,
-        "label": "Blood Brought Up from the Airways"
+        "label": "Distinguishing coughing from vomiting of blood"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 321,
-        "label": "Blood Brought Up from the Airways"
+        "label": "Blood arriving from above and possible pulmonary sources"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Blood brought up through the mouth does not necessarily come from the lungs. McGregor-Robertson discusses bleeding from the nose and throat as alternative sources, distinguishing what the patient notices from where the blood originates.",
+      "meaning": "Hemoptysis means blood coughed up from the respiratory tract, not all blood from the mouth.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-clergymans-sore-throat",
-    "title": "Clergyman’s sore throat: a historical voice-use complaint",
+    "title": "Why ‘Clergyman’s Sore Throat’ Also Appeared in Teachers",
     "category": "Conditions",
-    "summary": "Under this period name, the book discusses persistent voice and throat complaints in clergy, but also in teachers and singers. The common thread is the demands each occupation placed on the voice, not a condition unique to clergy.",
+    "summary": "The title names one occupation, but Robertson explicitly includes lecturers, teachers and other public speakers. He describes persistent irritation or hoarseness and discusses using the voice too long or at an uncomfortable pitch, including when singing. A separate passage notes that changes to the spaces through which a voice resonates can alter the resulting sound. The historical label leads to a question about how the person used the voice, not what profession was written beside their name.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 324,
-        "label": "Clergyman’s Sore Throat"
+        "label": "Voice resonance and strain in singers and speakers"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 325,
-        "label": "Clergyman’s Sore Throat"
+        "label": "Teachers, lecturers, and prolonged voice use"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Under this period name, the book discusses persistent voice and throat complaints in clergy, but also in teachers and singers. The common thread is the demands each occupation placed on the voice, not a condition unique to clergy.",
+      "meaning": "A period name for persistent throat or voice complaints linked to heavy voice use.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-kidney-cortex-medulla-and-tubules",
-    "title": "Kidney structure: from cortex to collecting passages",
+    "title": "How a Kidney Tubule Loops From Cortex Into Medulla",
     "category": "Anatomy",
-    "summary": "The outer cortex and inner medulla are major regions of the kidney. The diagrams trace fine tubules through these regions and show their relationship to blood vessels and the small capsules that receive the filtrate.",
+    "summary": "The kidney diagram separates its outer cortex, deeper medulla and urine-collecting pelvis. Figure 139 follows a fine tubule from a capsule in the cortex, down into the medulla, back toward the cortex and then into a collecting route. The neighboring figure shows blood entering a tuft of capillaries and leaving by a second vessel; the tubule receives fluid outside that tuft. The drawings make clear that the urine route and blood route run beside one another without being one open pipe.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 327,
-        "label": "Kidney Cortex, Medulla and Tubules"
+        "label": "Figure 138 and the regions of the kidney"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 328,
-        "label": "Kidney Cortex, Medulla and Tubules"
+        "label": "Figure 139: the tubule and its loop"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 329,
-        "label": "Kidney Cortex, Medulla and Tubules"
+        "label": "Glomerulus, capsule and two blood vessels"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The outer cortex and inner medulla are major regions of the kidney. The diagrams trace fine tubules through these regions and show their relationship to blood vessels and the small capsules that receive the filtrate.",
+      "meaning": "The cortex is the outer region; the medulla is the inner tissue organized into pyramids.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-brights-disease-and-swelling",
-    "title": "Bright’s disease: swelling and changes in urine",
+    "title": "What Bright Connected: Swelling, Urine Protein and Kidney Changes",
     "category": "Conditions",
-    "summary": "Bright’s disease was a broad historical label for kidney disorders, not one modern diagnosis. The book records puffy eyelids, swollen ankles and reduced urine, and distinguishes outward swelling from findings on urine examination, such as albumin, blood or casts.",
+    "summary": "Robertson credits Bright with linking dropsy and albumin in the urine to changes in the kidneys. He describes a patient with visible swelling and tests that found albumin, blood or casts, then describes other kidney cases in which swelling was slight or absent. The comparisons are a better guide to the book’s vocabulary than assuming that every use of Bright’s disease means the same thing today. The swelling was a visible clue; the urine and kidney findings were distinct evidence.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 333,
-        "label": "Bright’s Disease and Swelling"
+        "label": "Bright’s association of albumin, dropsy and kidney changes"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 334,
-        "label": "Bright’s Disease and Swelling"
+        "label": "Urine findings during an acute illness"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 335,
-        "label": "Bright’s Disease and Swelling"
+        "label": "Patterns with little or no swelling"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Bright’s disease was a broad historical label for kidney disorders, not one modern diagnosis. The book records puffy eyelids, swollen ankles and reduced urine, and distinguishes outward swelling from findings on urine examination, such as albumin, blood or casts.",
+      "meaning": "Bright’s disease was a broad historical name for kidney disease associated with findings such as albumin in the urine.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-urinary-stones-and-gravel",
-    "title": "Urinary stones and gravel: movement and blockage",
+    "title": "Why a Moving Urinary Stone Could Change Symptoms",
     "category": "Conditions",
-    "summary": "The author calls small deposits gravel and describes how symptoms can change when a stone moves. A blockage can impede urine flow and distend the urinary tract above it.",
+    "summary": "Robertson uses gravel for small deposits and stone for larger ones, but says size alone does not describe what they do. Small particles might pass without symptoms; a larger stone may obstruct drainage when it moves into a narrower passage. He describes discomfort in the loins and urine that can contain blood, rather than attributing every deposit to identical symptoms. The position of the material relative to the outflow is the important part of the explanation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 336,
-        "label": "Urinary Stones and Gravel"
+        "label": "Obstruction and retained urine"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 337,
-        "label": "Urinary Stones and Gravel"
+        "label": "Size distinction and variable findings as deposits pass"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author calls small deposits gravel and describes how symptoms can change when a stone moves. A blockage can impede urine flow and distend the urinary tract above it.",
+      "meaning": "‘Gravel’ was the term for small urinary deposits or stones.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-skin-layers-glands-and-follicles",
-    "title": "Skin in section: sweat glands, oil glands and hair follicles",
+    "title": "How to Tell a Sweat Duct From a Hair Follicle on the Plate",
     "category": "Anatomy",
-    "summary": "Figure 144 shows glands and follicles below the surface of the skin. The following pages distinguish sweat ducts from oil glands and connect evaporating sweat and changes in skin blood flow with heat regulation.",
+    "summary": "Figure 144 shows structures reaching the skin surface by different paths. A sweat gland is coiled at depth and sends a narrow duct to a pore. A hair grows in a follicle, and an oil gland opens into that follicle instead of following the same route as a sweat duct. Robertson also explains why sweat matters when it evaporates rather than just when droplets collect. Taken together, the pages distinguish the structures by where their products go and what happens next.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 345,
-        "label": "Skin Layers, Glands and Follicles"
+        "label": "Figure 144: skin layers and glands"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 346,
-        "label": "Skin Layers, Glands and Follicles"
+        "label": "Hair follicles and glands associated with hair"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 347,
-        "label": "Skin Layers, Glands and Follicles"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 348,
-        "label": "Skin Layers, Glands and Follicles"
+        "label": "Sweat and evaporation"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 144 shows glands and follicles below the surface of the skin. The following pages distinguish sweat ducts from oil glands and connect evaporating sweat and changes in skin blood flow with heat regulation.",
+      "meaning": "A pore from a sweat duct and the opening of a hair follicle are different structures.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-skin-lesion-vocabulary-and-plates",
-    "title": "Reading skin eruptions: spots, raised lesions and blisters",
+    "title": "Why a Papule Is Not a Pustule",
     "category": "Anatomy",
-    "summary": "The author groups eruptions by appearance: flat changes in color, solid raised spots and lesions containing clear fluid or pus. Plates IV and V put period terms beside visual examples. These categories describe what can be seen; they do not by themselves establish a cause.",
+    "summary": "The skin chapter starts with what can be seen: a macule changes color without elevation, a papule is a solid raise, a vesicle contains clear fluid and a pustule contains pus. Robertson also says that one lesion can change character, as when a fluid-filled vesicle becomes a pustule. Plates IV and V put the vocabulary alongside recognizable examples, but a word for the appearance is not a diagnosis of the condition producing it.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 349,
-        "label": "Skin Lesion Vocabulary and Plates"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 350,
-        "label": "Skin Lesion Vocabulary and Plates"
+        "label": "Lesion vocabulary in the chapter outline"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 351,
-        "label": "Skin Lesion Vocabulary and Plates"
+        "label": "Plate IV"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 353,
-        "label": "Skin Lesion Vocabulary and Plates"
+        "label": "Contents of vesicles and pustules and their possible progression"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 363,
-        "label": "Skin Lesion Vocabulary and Plates"
+        "label": "Plate V"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author groups eruptions by appearance: flat changes in color, solid raised spots and lesions containing clear fluid or pus. Plates IV and V put period terms beside visual examples. These categories describe what can be seen; they do not by themselves establish a cause.",
+      "meaning": "These terms describe shape, contents and appearance rather than the cause of an eruption.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-erythema-nodosum",
-    "title": "Erythema nodosum: raised areas that fade like bruises",
+    "title": "Why Erythema Nodosum Could Be Mistaken for Bruises",
     "category": "Conditions",
-    "summary": "McGregor-Robertson describes raised areas that change color as they fade. Their resemblance to bruises could lead observers to mistake them for injuries. Plate IV shows the appearance identified by the author.",
+    "summary": "Robertson describes raised, tender-looking patches that alter color as they fade. He notes that their later appearance resembled bruises closely enough that an observer might accuse caregivers of striking a child. The earlier raised areas and the way they changed over time mattered more than one glance at the late discoloration. The colored plate gives a record of the appearance the author had in mind, not a rule that every similar mark has that cause.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 351,
-        "label": "Erythema Nodosum"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 353,
-        "label": "Erythema Nodosum"
+        "label": "Plate IV: example of erythema nodosum"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 354,
-        "label": "Erythema Nodosum"
+        "label": "Color change and the mistaken inference of injury"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson describes raised areas that change color as they fade. Their resemblance to bruises could lead observers to mistake them for injuries. Plate IV shows the appearance identified by the author.",
+      "meaning": "The book’s example shows how an inflammatory skin finding can look like a bruise as it fades.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-scabies-mites-and-lice",
-    "title": "Scabies mites and lice: identifying different parasites",
+    "title": "How the Manual Separated Scabies Mites From Lice",
     "category": "Conditions",
-    "summary": "The book illustrates the mite associated with scabies, then treats lice as separate parasites. Its drawings distinguish head, body and crab lice rather than giving all itchy infestations the same name.",
+    "summary": "The chapter links scabies to a mite found in the skin, then starts a separate discussion of lice. The figures show a head louse, and the text distinguishes it from body lice, which shelter in clothing folds, and the broader, shorter crab louse. The location of an artifact and the organism’s shape gave a reader clues beyond itching. The same sensation did not make the pictured creatures interchangeable.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 365,
-        "label": "Scabies Mites and Lice"
+        "label": "Scabies and the itch mite"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 366,
-        "label": "Scabies Mites and Lice"
+        "label": "Head, body and crab lice listed"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 367,
-        "label": "Scabies Mites and Lice"
+        "label": "Clothing folds and the shape of the crab louse"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book illustrates the mite associated with scabies, then treats lice as separate parasites. Its drawings distinguish head, body and crab lice rather than giving all itchy infestations the same name.",
+      "meaning": "Scabies is caused by a mite; lice are a different group of parasites.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-retina-and-optical-blind-spot",
-    "title": "Retina, central vision and the blind spot",
+    "title": "Why Two Small Areas of the Retina Have Opposite Roles",
     "category": "Anatomy",
-    "summary": "The author uses a cross-section of the eye to locate the lens and retina, then distinguishes rods and cones. The blind spot and the region of central vision are separate areas with different functions, not two names for the same part.",
+    "summary": "Robertson’s microscopic figure separates rods and cones from nerve fibers. Where the optic nerve leaves the eye there are no rods or cones, so light focused on that point produces no image. He contrasts this blind spot with the central region used for fine vision. Both are landmarks on the same thin tissue, but one is a way out for nerve fibers and the other is part of the surface that receives the image.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 382,
-        "label": "Retina and Optical Blind Spot"
+        "label": "Cross-section and position of the retina"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 383,
-        "label": "Retina and Optical Blind Spot"
+        "label": "Figure 155: rods and cones and their distribution"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 384,
-        "label": "Retina and Optical Blind Spot"
+        "label": "Absence of light sensation at the blind spot"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author uses a cross-section of the eye to locate the lens and retina, then distinguishes rods and cones. The blind spot and the region of central vision are separate areas with different functions, not two names for the same part.",
+      "meaning": "The optical blind spot is at the optic disc, where nerve fibers leave the eye and light-sensitive cells are absent.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-short-sight-and-long-sight",
-    "title": "Short sight and long sight: where light focuses",
+    "title": "Why Short Sight and Long Sight Use Opposite Lenses",
     "category": "Anatomy",
-    "summary": "The book compares two optical patterns: light tends to come to a focus in front of the retina in short sight and behind it in long sight when the eye is relaxed. The linked figures show why the lens shape used to correct one is not the same as for the other.",
+    "summary": "The diagrams ask where rays would meet if the eye were relaxed. In short sight they meet before reaching the retina; a diverging lens spreads the incoming rays and shifts their focus farther back. In long sight the relaxed focus lies behind the retina, so a converging lens moves it forward. The contrast turns two labels into a question you can answer from the drawing: should the correcting lens spread the rays or bring them together sooner?",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 388,
-        "label": "Short Sight and Long Sight"
+        "label": "Short sight and the focus in front of the retina"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 389,
-        "label": "Short Sight and Long Sight"
+        "label": "Long sight and the opposite correction"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book compares two optical patterns: light tends to come to a focus in front of the retina in short sight and behind it in long sight when the eye is relaxed. The linked figures show why the lens shape used to correct one is not the same as for the other.",
+      "meaning": "Short sight is myopia; long sight here means hyperopia.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-double-vision-and-the-stereoscope",
-    "title": "Double vision and the stereoscope",
+    "title": "How a Stereoscope Turns Two Flat Images Into Apparent Depth",
     "category": "Anatomy",
-    "summary": "The two eyes see a nearby object from slightly different angles. The stereoscope gives each eye a different flat image to show how those views can combine into a sense of depth. The author treats seeing two separate images as a different outcome from combining them.",
+    "summary": "Robertson says that the two eyes see a nearby object from slightly different directions. A stereoscope reproduces that difference with two flat views and a partition that keeps each view in front of its intended eye. When the views combine, the object seems to have depth. The account also describes the alternative, seeing two images rather than a single combined one. The instrument illustrates how much depth can come from the difference between ordinary views.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 390,
-        "label": "Double Vision and the Stereoscope"
+        "label": "Two visual paths and separate images"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 391,
-        "label": "Double Vision and the Stereoscope"
+        "label": "Binocular views from different angles"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 392,
-        "label": "Double Vision and the Stereoscope"
+        "label": "Figures 164–165 and the stereoscope"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The two eyes see a nearby object from slightly different angles. The stereoscope gives each eye a different flat image to show how those views can combine into a sense of depth. The author treats seeing two separate images as a different outcome from combining them.",
+      "meaning": "A stereoscope gives each eye a different image of the same object.",
       "aliases": []
     }
   },
   {
     "id": "mr1890-patellar-fracture",
-    "title": "Patellar fracture: direct blow or muscle pull",
+    "title": "How a Muscle Pull Can Break a Kneecap",
     "category": "Conditions",
-    "summary": "The kneecap can fracture after a blow or a fall, but the book also describes a break caused by a sudden contraction of the thigh muscles. It connects the injury to weakness and loss of the ability to straighten the knee actively.",
+    "summary": "Robertson lists a direct blow and a sudden contraction as different ways to fracture the patella. The thigh’s front muscles pull through the patella to straighten the knee. If the break separates fragments across that line of pull, the ability to straighten the knee actively can be lost. The example teaches why a fracture can occur even without the object striking the kneecap, and why location or pain alone fails to explain the disability.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 70,
-        "label": "Digital leaf 70"
+        "label": "Muscular force and fracture patterns"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 86,
-        "label": "Digital leaf 86"
+        "label": "Patellar fractures and active straightening"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The kneecap can fracture after a blow or a fall, but the book also describes a break caused by a sudden contraction of the thigh muscles. It connects the injury to weakness and loss of the ability to straighten the knee actively.",
+      "meaning": "The patella sits in the line of the quadriceps’ pull on the tibia.",
       "aliases": [
         "kneecap fracture",
         "knee-pan"
@@ -27444,24 +27379,24 @@
   },
   {
     "id": "mr1890-potts-ankle",
-    "title": "Pott’s fracture: a break near the ankle",
+    "title": "What ‘Pott’s Fracture’ Meant at the Ankle",
     "category": "Conditions",
-    "summary": "In this book, Pott’s fracture is a break low in the fibula with the foot partly displaced outward. The name refers to an ankle injury here, not to the spinal condition also associated with Percivall Pott.",
+    "summary": "The manual describes the clasp-bone, its term for the fibula, breaking low down near the ankle as the foot displaces outward. The anatomy page shows why that position matters: the lower ends of the tibia and fibula both contribute to the joint around the foot. This is not the angular disease of the spine also associated with Pott. The location, not the shared eponym, tells you which chapter you need.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 57,
-        "label": "Digital leaf 57"
+        "label": "Bones entering the ankle joint"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 87,
-        "label": "Digital leaf 87"
+        "label": "Pott’s injury of the lower fibula and ankle"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In this book, Pott’s fracture is a break low in the fibula with the foot partly displaced outward. The name refers to an ankle injury here, not to the spinal condition also associated with Percivall Pott.",
+      "meaning": "Pott’s is used here for a specific historical description of an ankle fracture and displacement.",
       "aliases": [
         "Pott's fracture",
         "fibular fracture",
@@ -27471,34 +27406,24 @@
   },
   {
     "id": "mr1890-dislocation-types",
-    "title": "Dislocation and partial dislocation",
+    "title": "When Joint Surfaces Still Touch, the Book Calls It Partial",
     "category": "Conditions",
-    "summary": "The book calls a joint completely dislocated if the joint surfaces lose contact, and partially dislocated if they retain some contact. Altered bony landmarks and restricted motion were clues, but the author notes that distinguishing a fracture from a dislocation can still be difficult.",
+    "summary": "Robertson distinguishes a complete dislocation, where the joint surfaces lose contact, from a partial dislocation, where some contact remains. He discusses the relative position of bony landmarks, such as the point and sides of the elbow, as well as restriction of movement. Those clues could help locate the change, but he notes the difficulty of distinguishing some dislocations from fractures. A distorted outline did not show by itself whether the bone was broken.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 76,
-        "label": "Digital leaf 76"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 77,
-        "label": "Digital leaf 77"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 88,
-        "label": "Digital leaf 88"
+        "label": "Complete versus partial dislocation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 89,
-        "label": "Digital leaf 89"
+        "label": "Changes in landmarks and limits of the comparison"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book calls a joint completely dislocated if the joint surfaces lose contact, and partially dislocated if they retain some contact. Altered bony landmarks and restricted motion were clues, but the author notes that distinguishing a fracture from a dislocation can still be difficult.",
+      "meaning": "A partial loss of normal joint alignment is often called subluxation.",
       "aliases": [
         "subluxation",
         "joint dislocation"
@@ -27507,24 +27432,24 @@
   },
   {
     "id": "mr1890-jaw-dislocation",
-    "title": "Lower jaw dislocation: why the mouth locks open",
+    "title": "Why a Dislocated Jaw Can Get Stuck Open",
     "category": "Conditions",
-    "summary": "The jaw joint can slip forward beyond a bony prominence, leaving the mouth fixed open. McGregor-Robertson uses illustrations to compare displacement on one side with displacement on both sides.",
+    "summary": "In Robertson’s description the rounded end of the lower jaw slips forward past a bony prominence at the joint, where closing muscles cannot simply return it to the usual path. The drawings compare one side slipping out with both sides. If the displacement is on both sides the open position is more symmetrical; with only one side displaced the shape of the jaw is uneven. That comparison explains why two people with an open, fixed mouth need not have the same alignment.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 90,
-        "label": "Digital leaf 90"
+        "label": "Movement beyond the bony prominence"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 91,
-        "label": "Digital leaf 91"
+        "label": "One-sided and two-sided dislocations compared"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The jaw joint can slip forward beyond a bony prominence, leaving the mouth fixed open. McGregor-Robertson uses illustrations to compare displacement on one side with displacement on both sides.",
+      "meaning": "Here dislocation refers to abnormal displacement at the joint where the lower jaw meets the skull.",
       "aliases": [
         "TMJ",
         "temporomandibular joint",
@@ -27534,39 +27459,29 @@
   },
   {
     "id": "mr1890-shoulder-dislocation",
-    "title": "Shoulder dislocation: below, in front or behind",
+    "title": "What the Old Shoulder Dislocation Names Tell You About Direction",
     "category": "Conditions",
-    "summary": "The historical names describe where the upper arm bone goes relative to the shoulder blade: subglenoid below the socket, subcoracoid in front near the coracoid process, and subspinous behind. The described changes in arm position and shoulder contour reflect those different directions.",
+    "summary": "The book uses shoulder landmarks as a vocabulary. Subglenoid means the head of the upper arm bone lies below the socket; subcoracoid puts it forward near the coracoid; subspinous places it behind, toward the shoulder blade’s spine. The changed arm position and shoulder contour follow the direction in which the ball has moved. Learn the landmark first and the long word reads like a location, rather than three unrelated injury names.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 75,
-        "label": "Digital leaf 75"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 76,
-        "label": "Digital leaf 76"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 92,
-        "label": "Digital leaf 92"
+        "label": "Shoulder direction and relationship to the scapula"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 93,
-        "label": "Digital leaf 93"
+        "label": "Forward and lower dislocations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 94,
-        "label": "Digital leaf 94"
+        "label": "Displacement behind the shoulder"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The historical names describe where the upper arm bone goes relative to the shoulder blade: subglenoid below the socket, subcoracoid in front near the coracoid process, and subspinous behind. The described changes in arm position and shoulder contour reflect those different directions.",
+      "meaning": "The glenoid is the socket of the shoulder blade for the upper arm bone.",
       "aliases": [
         "subglenoid",
         "subcoracoid",
@@ -27576,39 +27491,34 @@
   },
   {
     "id": "mr1890-hip-dislocation",
-    "title": "Hip dislocation: four landmarks around the socket",
+    "title": "How the Direction of a Hip Dislocation Changes the Leg’s Position",
     "category": "Conditions",
-    "summary": "Figure 57 locates the four patterns the book describes. The femoral head can move backward toward the ilium or sciatic notch, or forward toward the pubis or obturator opening. The author compares how the leg appears to turn and change length in each pattern.",
+    "summary": "Figure 57 maps four destinations for the femoral head. The book groups them into backward displacement toward the ilium or sciatic notch, and forward displacement toward the pubis or obturator opening. Robertson compares whether the leg appears shortened or lengthened and which way it turns. The same ball leaves the same socket in each case; the differences in appearance are consequences of where it ends up.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 83,
-        "label": "Digital leaf 83"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 95,
-        "label": "Digital leaf 95"
+        "label": "Figure 57: locations around the hip socket"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 96,
-        "label": "Digital leaf 96"
+        "label": "Backward displacement"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 97,
-        "label": "Digital leaf 97"
+        "label": "Forward displacement and change in leg position"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 98,
-        "label": "Digital leaf 98"
+        "label": "Figure 61: the two forward patterns"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 57 locates the four patterns the book describes. The femoral head can move backward toward the ilium or sciatic notch, or forward toward the pubis or obturator opening. The author compares how the leg appears to turn and change length in each pattern.",
+      "meaning": "A hip dislocation moves the femoral head out of its socket, in a direction the historical figures depict.",
       "aliases": [
         "posterior hip dislocation",
         "anterior hip dislocation",
@@ -27618,34 +27528,29 @@
   },
   {
     "id": "mr1890-knee-dislocation",
-    "title": "Knee dislocation: kneecap versus the whole joint",
+    "title": "A Displaced Kneecap Isn’t the Same as a Dislocated Knee Joint",
     "category": "Conditions",
-    "summary": "A kneecap that shifts out of position is distinct from displacement between the femur and tibia. The book calls attention to a particular danger of the latter: injury to blood vessels or nerves running behind the knee.",
+    "summary": "The book separates the patella sliding to one side from the shin and thigh bones losing their alignment. The first changes where the kneecap lies in front of the joint. In the second, the vessels and nerves running behind the knee can be injured. The difference explains why the manual does not combine them under one description just because both accidents occur around the same hinge.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 86,
-        "label": "Digital leaf 86"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 98,
-        "label": "Digital leaf 98"
+        "label": "Transition to displacement at the knee"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 99,
-        "label": "Digital leaf 99"
+        "label": "Patellar and tibial dislocations distinguished"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 100,
-        "label": "Digital leaf 100"
+        "label": "Structures at risk behind the joint"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A kneecap that shifts out of position is distinct from displacement between the femur and tibia. The book calls attention to a particular danger of the latter: injury to blood vessels or nerves running behind the knee.",
+      "meaning": "The kneecap and the joint between femur and tibia can lose position independently.",
       "aliases": [
         "patellar dislocation",
         "tibial dislocation",
