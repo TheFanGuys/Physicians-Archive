@@ -2,8 +2,8 @@
   {
     "id": "air-ventilation",
     "category": "conditions",
-    "title": "Ventilation and the nineteenth-century sick room",
-    "summary": "Household manuals treated the room itself as part of nursing. Stout wanted windows that opened from the top and a fireplace to move the air; he also described airing the bedding and separating cooking from the sick room. Compare those concrete arrangements with King’s general discussion of health and Gunn’s later decision to place ventilation under domestic and sanitary economy. The particulars describe nineteenth-century homes, not a modern specification for an isolation room.",
+    "title": "How nineteenth-century households aired a sick room",
+    "summary": "Stout pictured a room with a window that opened from the top and a fireplace to keep air moving. If two adjoining rooms were available, he wanted the patient moved between beds so the empty mattress and bedding could air. He kept cooking out of the room. King looked beyond the bedroom to damp cellars; Gunn later filed ventilation with drainage, water and cleaning. The books put fresh air in the everyday work of nursing and housekeeping.",
     "refs": [
       {
         "book": "king-1858",
@@ -30,8 +30,8 @@
   {
     "id": "disease-in-the-family-manual",
     "category": "conditions",
-    "title": "How John King organized the American Family Physician",
-    "summary": "Part I groups complaints into feverish, inflammatory, eruptive, fluid-swelling, nervous, skin, urinary, and other classes, with separate attention to bleeding, chronic illness, pregnancy, and children. Part II moves to surgical subjects such as wounds, fractures, and dislocations. Part III separates the descriptions of medicinal substances from the pharmacy that assembles compounds. Dr. W. S. Bush supplied Part IV on hydropathic appliances. A glossary explains terms King could not avoid, and the index closes the book. These are the author’s organizing categories, not modern diagnoses.",
+    "title": "How to find things in King’s American Family Physician",
+    "summary": "King’s preface is a map of the book. He puts prevention and diet before named diseases. Part I covers fevers, bleeding and chronic conditions; he also puts pregnancy, the period after childbirth, and newborn care there. Part II moves to injuries and surgery, including wounds, fractures and dislocations. Part III describes individual medicines and what he thought they did. A fracture and the preparation mentioned alongside it may therefore appear in different parts.",
     "refs": [
       {
         "book": "king-1858",
@@ -270,8 +270,8 @@
   {
     "id": "food-and-household",
     "category": "nutrition",
-    "title": "Food quantity, quality, and preparation in King’s household manual",
-    "summary": "King treats portion size and food choice as separate questions. He favors eating slowly enough to notice fullness, rather than applying one fixed portion to every person. His quality section favors plant foods in general but notes that an individual food may suit one person and disagree with another. His theories about animal food, blood and climate reflect 1858 physiology. The pages on cooking and preserved milk show that he was also concerned with what preparation and transport did to household food.",
+    "title": "How King weighed portion size, diet and cooking",
+    "summary": "King opposed setting the same portion for everybody. In his chapters on diet he uses slow chewing and the diner’s sense of satisfaction as guides, then shifts from amount to quality and to methods such as boiling, roasting and broiling. He also recounts becoming ill after three years on a vegetable diet and recovering after changing it. He used that personal episode to argue against one universal diet; it does not establish which part of the change mattered.",
     "refs": [
       {
         "book": "king-1858",
@@ -292,11 +292,6 @@
         "book": "king-1858",
         "page": 40,
         "label": "King compares cooking methods"
-      },
-      {
-        "book": "king-1858",
-        "page": 50,
-        "label": "Preserved milk and transport"
       }
     ],
     "reference": {
@@ -309,18 +304,13 @@
   {
     "id": "microscope-and-illustrations",
     "category": "anatomy",
-    "title": "What John King wanted families to see through a microscope",
-    "summary": "King argues that the microscope had become useful outside the laboratory. He describes red blood cells as discs that could stack like coins and illustrates them together and apart in Fig. 12. He also discusses detecting food adulteration, including mixtures passed off as ground coffee or fine arrowroot. Figs. 13 and 14 show contemporary student microscopes by Spencer & Eaton and Grunow. In the later dispensatory, the figure list takes a different role: it tells readers where its borrowed drawings came from.",
+    "title": "What King’s readers could see through a student microscope",
+    "summary": "King says red blood cells look like shallow discs that can stack like coins; he describes the fewer white cells as larger, irregular and grainy. He then shows a student microscope from Spencer & Eaton, priced at $53 with two objectives. His table of powers gives the same lens in diameters and in area: a 60-fold increase along a line was reported as 3,600-fold across the surface. The two numbers describe the same magnification in different ways.",
     "refs": [
       {
         "book": "king-1858",
         "page": 175,
         "label": "Chapter on the microscope"
-      },
-      {
-        "book": "king-1905-v1",
-        "page": 13,
-        "label": "Illustration credits"
       },
       {
         "book": "king-1858",
@@ -653,8 +643,8 @@
   {
     "id": "dyspepsia",
     "category": "conditions",
-    "title": "Indigestion (Dyspepsia)",
-    "summary": "King writes that no two people experience indigestion in exactly the same way. He records heaviness or fullness after eating, a changing appetite, sour belching and ‘water-brash,’ a watery regurgitation. He distinguishes his description from rules for management and discusses several possible contributors rather than identifying one universal cause. His lengthy list belongs to the historical category dyspepsia; individual symptoms do not establish an underlying diagnosis.",
+    "title": "What John King called dyspepsia",
+    "summary": "King describes a heavy or overfull feeling after eating, sour belches, and sometimes water-brash, a rush of clear fluid. Readers who all used the label ‘indigestion’ might describe very different appetites and sensations. King often blamed hurried meals and too little exercise; he also treated indigestion as secondary when he suspected disease elsewhere. Trall’s illustration in a separate cookbook helps orient the reader: its pylorus is the stomach’s outlet to the duodenum, not a name for indigestion.",
     "refs": [
       {
         "book": "king-1858",
@@ -675,21 +665,6 @@
         "book": "king-1858",
         "page": 407,
         "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 410,
-        "label": "Treatment described"
-      },
-      {
-        "book": "king-1858",
-        "page": 36,
-        "label": "Earlier discussion of chewing and digestion"
-      },
-      {
-        "book": "king-1858",
-        "page": 29,
-        "label": "Earlier discussion of appetite and food tolerance"
       }
     ],
     "reference": {
@@ -740,8 +715,8 @@
   {
     "id": "cough",
     "category": "conditions",
-    "title": "Cough",
-    "summary": "King describes a metallic, ringing cough in croup and contrasts it with a subdued wheeze, hoarseness or loss of voice, and painful swallowing in his account of laryngeal inflammation. His bronchitis text tracks the cough as it changes over the course of the illness. The useful historical point is what the physician listened for and recorded, not that a cough sound alone establishes a diagnosis.",
+    "title": "How King distinguished coughs by sound and setting",
+    "summary": "King describes croup’s metallic, ringing cough separately from the muted wheezing, painful swallowing and fading voice he associated with an inflamed larynx. In his account of bronchitis, the cough starts dry and painful and later brings up mucus. ‘Cough’ is therefore a sign shared across his chapters; the sound, voice, effort of breathing and change over time tell the reader which account they are in.",
     "refs": [
       {
         "book": "king-1858",
@@ -771,18 +746,13 @@
   {
     "id": "headache",
     "category": "conditions",
-    "title": "Headache",
-    "summary": "King distinguishes headache as its own complaint from headache accompanying another illness. In ‘sick headache’ he describes progressively blurred or doubled vision, then intense forehead pain, nausea and a desire for darkness and quiet; he records that some attacks ended after sleep. He also describes ‘nervous headache’ as intermittent or persistent with periods of relief. His stomach-centered explanations are historical, not a diagnosis for modern readers with similar symptoms.",
+    "title": "What King and Gunn meant by ‘sick’ and ‘nervous’ headache",
+    "summary": "King’s ‘sick headache’ often began with disturbed vision, followed by pain at the front of the head and nausea; the person wanted darkness and quiet. Gunn’s ‘nervous headache’ entry instead describes a dull, lingering feeling, impaired concentration and restless nights. These names are useful for navigating the books, but the authors’ explanations for them do not make them distinct modern diagnoses.",
     "refs": [
       {
         "book": "king-1858",
         "page": 435,
         "label": "King’s opening description of headache"
-      },
-      {
-        "book": "gunn-1867",
-        "page": 333,
-        "label": "Neuralgic pain and opening of the headache discussion"
       },
       {
         "book": "gunn-1867",
@@ -833,8 +803,8 @@
   {
     "id": "constipation",
     "category": "conditions",
-    "title": "Constipation",
-    "summary": "‘Costiveness’ is the period word to search for alongside constipation. King lists irregular bowel habits, some foods, and opium or astringent medicines among possible contributors. He separates constipation that accompanies another disorder from a problem he treats on its own. Trall’s labeled colon illustrates the organs involved; it does not establish why a particular reader is constipated.",
+    "title": "King’s distinction between emptying the bowels and restoring regularity",
+    "summary": "King’s definition includes hard, dry stool and straining, not just gaps between bowel movements. He lists opium and some astringents among possible contributors. In an earlier chapter he distinguishes the immediate effect of a purge from the goal of restoring a durable habit; he thought repeated purging could make the original problem worse. Trall’s labeled drawing shows the route through the ascending, transverse and descending colon to the rectum.",
     "refs": [
       {
         "book": "king-1858",
@@ -899,8 +869,8 @@
   {
     "id": "diarrhea",
     "category": "conditions",
-    "title": "Diarrhea",
-    "summary": "King’s ‘looseness of the bowels’ means bowel movements that are both more frequent and more liquid than usual. He describes rumbling, pressure, and cramping that eased after a movement but often returned before the next one. The text follows changes in strength and appearance with prolonged illness and sets apart the childhood category ‘summer complaint.’ Modern diarrhea can have fever, even though King’s historical definition excludes it.",
+    "title": "How King distinguished a short bout from persistent diarrhea",
+    "summary": "King describes cramping and a sense of pressure before a loose stool, with brief relief afterward. In his chronic section, the same complaint has continued and is accompanied by thirst, poor appetite and loss of strength. King sometimes blamed diet or a supposed disorder of the liver; those are his explanations, not proof of a cause. The book also gives a separate chapter to ‘summer complaint’ in young children rather than treating it simply as the adult condition.",
     "refs": [
       {
         "book": "king-1858",
@@ -911,11 +881,6 @@
         "book": "king-1858",
         "page": 431,
         "label": "The transition toward Summer Complaint"
-      },
-      {
-        "book": "king-1858",
-        "page": 430,
-        "label": "Treatment described"
       }
     ],
     "reference": {
@@ -960,8 +925,8 @@
   {
     "id": "palpitations",
     "category": "conditions",
-    "title": "Palpitations",
-    "summary": "King records a sensation ranging from a regular but unusually forceful beat to rapid, confused fluttering. He notes that palpitations could appear with breathlessness, fatigue, ankle swelling, or an irregular pulse; he suspected cardiac, digestive, and nervous causes in different cases. In contrast, Scudder writes from the examiner’s side: count the beats separately from describing how each pulse wave feels. A person’s sensation and an examiner’s pulse finding are not the same observation.",
+    "title": "Palpitations: King’s strong beat versus his irregular beat",
+    "summary": "King’s description includes both a forceful, steady pounding and a fast, irregular flutter. He treats palpitation as a symptom, not a single disease. Scudder’s pulse discussion adds a different viewpoint: by feeling the artery he tried to distinguish rate, size and the force of the wave. A sensation someone reports and the pulse an examiner feels give related information, but one does not by itself establish the cause of the other.",
     "refs": [
       {
         "book": "king-1858",
@@ -1008,8 +973,8 @@
   {
     "id": "bronchitis",
     "category": "conditions",
-    "title": "Bronchitis",
-    "summary": "King records a cold-like beginning, soreness behind the upper breastbone, a cough that changes as material is brought up, and faster breathing in some cases. He separates an acute course from longer-lasting bronchial illness. He attributes some cases to cold and wet conditions or inhaled irritants and notes cases accompanying epidemic influenza. His nineteenth-century causes are not equivalent to today's diagnosis; the term refers to inflammation of the bronchial tubes.",
+    "title": "King’s account of how bronchitis changed over time",
+    "summary": "King’s acute chapter starts like a cold, with chills and then a dry, painful cough. He says sticky clear mucus often followed and could turn opaque. Wheeze and laborious breathing mattered more in his severe cases, especially in children; he associated a bluish appearance with poorly oxygenated blood. His description tracks a sequence of signs rather than making the color of mucus determine the illness.",
     "refs": [
       {
         "book": "king-1858",
@@ -1214,8 +1179,8 @@
   {
     "id": "lungs",
     "category": "anatomy",
-    "title": "Lungs and airways",
-    "summary": "King follows blood through the lungs while discussing respiration, then describes bronchial tubes elsewhere in his bronchitis entry. Distinguish the two routes: the branching airways deliver air to tiny lung sacs, while nearby blood vessels carry blood past those sacs so oxygen and carbon dioxide can move between them. This explains why the book's talk of air and its talk of blood both belong to the subject without implying that air travels freely through blood vessels.",
+    "title": "How King connected breathing to the circulating blood",
+    "summary": "King called oxygen ‘vital air’ and described circulating blood returning to the lungs to take it up again. He used large daily totals to make a point: the same blood circulates repeatedly, not that the body contains that much blood. His bronchitis chapter returns to the connection from the opposite direction, using bluish color as a sign of how seriously breathing could be impaired.",
     "refs": [
       {
         "book": "king-1858",
@@ -56774,9 +56739,9 @@
   },
   {
     "id": "beard1869-movement-cure",
-    "title": "Active and passive movements in the nineteenth-century movement cure",
+    "title": "Active and passive movement in Beard’s exercise illustrations",
     "category": "history",
-    "summary": "Beard distinguishes movements patients performed themselves from movements made for them. The accompanying illustrations record the apparatus of the period: Indian clubs, wands and dumbbells appear as part of the system.",
+    "summary": "The manual puts two kinds of movement beside each other. Its illustrated “operations” show movement as something applied to the patient, and the later plates show people actively using Indian clubs, a wand, or dumbbells. The discussion of loose clothing reinforces that the point of the active exercises was freedom to move. The general chapter on nervous diseases explains the appeal of passive movement to Beard: it was an option he considered for people unable to take active exercise.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56801,15 +56766,14 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The authors distinguish daily exercise from directed active and passive therapy, with illustrations organized by implement rather than relying entirely on prose.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-neurasthenia-differential",
-    "title": "‘Nervous exhaustion’ and the limits of Beard’s neurasthenia diagnosis",
+    "title": "“Neurasthenia”: how Beard diagnosed nervous exhaustion",
     "category": "history",
-    "summary": "Beard distinguishes what he calls neurasthenia from anemia and discusses shared symptoms that could blur the boundaries between his categories. He recognizes that some cases were straightforward in his system and others were hard to assign.",
+    "summary": "Beard defined anemia as a want of blood and neurasthenia as a want of “nervous force.” He suspected the latter in patients with poor appetite, sleeplessness, wandering pains, weakness, and difficulty sustaining mental work when he found no sign of anemia or organic disease. He also allowed the conditions to coexist and said the order of symptoms might help untangle cause from consequence. His category rested on a symptom pattern and exclusion, not on a test of nervous force.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56829,15 +56793,14 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The authors distinguish their concept of nervous exhaustion from anemia and from symptoms shared by several conditions. They explicitly recognize that not all cases were easy to classify.",
       "aliases": []
     }
   },
   {
     "id": "beard1869-consumption-contagion",
-    "title": "Consumption: geography and contagion in 1869",
+    "title": "Why nineteenth-century doctors debated whether consumption spread",
     "category": "history",
-    "summary": "The chapter sets a table comparing states beside disagreement about whether consumption could spread. The table records what the writers counted and compared at the time; it should not be read as present-day risk by state.",
+    "summary": "The account Beard quotes notes that consumption clustered in parts of New England and even in particular houses. It interpreted damp soil as a major cause, but the same authority recorded disagreement about contagion and reason to think patients could sometimes transmit the disease. Local clustering was the observation. Whether it pointed to damp ground, transmission between people, or something else was the question the table could not settle.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56857,15 +56820,14 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The book compares reported geography with debate around whether consumption was contagious. The state table and New England summary document historical observations, not today's epidemiology.",
       "aliases": []
     }
   },
   {
     "id": "beard69-scurvy-maritime",
     "category": "reference",
-    "title": "Scurvy and what ships carried",
-    "summary": "Beard compares the old rations on merchant ships with accounts of fresh provisions, lemon juice and supplies acquired at stops such as Tinian. The story of experiments aboard the Salisbury places scurvy in the history of diet and provisioning, not as an inevitable consequence of sailing.",
+    "title": "What sailors’ experience taught doctors about scurvy",
+    "summary": "Beard contrasts reports of scurvy on long voyages with crews supplied with citrus. He quotes Gilbert Blane comparing a 1780 fleet that came back after ten weeks with 2,400 men ill with scurvy and the 1800 Channel fleet, which reportedly stayed out four months with lemon juice and no scurvy. The comparison shifts attention from time at sea alone to what crews had available to eat and drink.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56890,7 +56852,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard brings together lemon-juice accounts, island provisioning and material about the Salisbury. The sources track changes in ships’ provisions rather than assuming scurvy was an unavoidable feature of sailing.",
       "aliases": [
         "Salisbury",
         "Gilbert Blane",
@@ -56901,8 +56862,8 @@
   {
     "id": "beard69-motion-sickness-word",
     "category": "reference",
-    "title": "‘Seasickness’ without the sea",
-    "summary": "Beard places sickness on a moving ship alongside discomfort during land travel or even while rocking in a chair. He argues that the everyday name gives too much credit to the sea and describes differences in passengers’ experiences with movement, exhaustion and berth.",
+    "title": "“Seasickness” on a train, stagecoach, or rocking chair",
+    "summary": "Beard noticed that the seasick feeling was not confined to ships: people described much the same experience on trains and stagecoaches or when rocking in a chair. From his time as a naval surgeon he also separated the perceived benefits of a voyage, such as rest and change of scene, from the nausea passengers endured. He attributed the illness to motion disturbing the nervous system but acknowledged that he could not explain exactly how.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56917,7 +56878,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard compares sickness on a boat with what can happen on land or while rocking in a chair, describing a link to movement rather than to salt water alone.",
       "aliases": [
         "motion sickness",
         "seasickness"
@@ -56927,8 +56887,8 @@
   {
     "id": "beard69-pulse-traces",
     "category": "reference",
-    "title": "The sphygmograph: a machine that wrote the pulse",
-    "summary": "Beard illustrates the instrument against the wrist and shows how its writing mechanism made a visible trace of the pulse. The neighboring tracings show the differences physicians of the period tried to compare.",
+    "title": "The sphygmograph turned a pulse into a line on paper",
+    "summary": "A small plate over an artery moved with each beat. Levers carried that movement to a pen while clockwork advanced glazed paper beneath it. The resulting trace preserved the shape of a beat, not just the number of beats per minute. Beard’s plates compare a firm, long pulse with a harder trace associated in his book with Bright’s disease.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56943,7 +56903,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard illustrates the sphygmograph’s attachment to the wrist and shows tracings treated by contemporary readers as ways to compare pulse patterns.",
       "aliases": [
         "sphygmograph",
         "pulse tracing"
@@ -56954,7 +56913,7 @@
     "id": "beard69-lead-poisoning-literacy",
     "category": "reference",
     "title": "Coughing up blood versus vomiting blood in Beard’s handbook",
-    "summary": "Beard contrasts blood brought up with a cough and frothy sputum with blood brought up by vomiting. He records differences in appearance and accompanying signs but acknowledges that observations could be confused.",
+    "summary": "Beard contrasted blood brought up by coughing, which he described as often red and frothy, with blood vomited from the stomach, which he described as darker and mixed with food. He also explained why the distinction could be confusing: irritation of the airway could provoke vomiting and leave blood mixed with stomach contents. The way it came up was an observation to investigate, not proof of where it began.",
     "refs": [
       {
         "book": "beard-1869",
@@ -56974,7 +56933,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "He distinguishes coughing or frothy sputum from vomited blood by examples of how each was reported, while acknowledging they could be confused.",
       "aliases": [
         "hemoptysis",
         "haematemesis"
@@ -56984,8 +56942,8 @@
   {
     "id": "beard69-typhus-difference",
     "category": "reference",
-    "title": "Typhus and typhoid: differences in Beard’s comparison",
-    "summary": "Beard treats the similarly named fevers as distinct. He describes nonspecific early illness, then compares when the rash appeared, how it looked and how bowel findings differed, while recognizing variation in the course.",
+    "title": "Typhus and typhoid: the rashes Beard tried to distinguish",
+    "summary": "The comparison contrasts a typhus eruption that did not blanch under pressure with typhoid’s rose spots that did. It also pairs typhus with a quicker course and constipation, and typhoid with a slower course and diarrhea. The preceding page confusingly calls typhoid a mild form of typhus, even though the comparison sets them apart. Readers can see the terminology changing inside the same book.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57005,7 +56963,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual draws an explicit line between identically sounding names, comparing the timing and appearance of rash and noting bowel findings described for one rather than the other.",
       "aliases": [
         "typhus",
         "typhoid"
@@ -57015,8 +56972,8 @@
   {
     "id": "beard69-heat-narrative",
     "category": "reference",
-    "title": "Heat collapse in a funeral procession",
-    "summary": "Beard separates sudden collapse during great heat, then called sunstroke or heat apoplexy, from other uses of apoplexy. His account of a funeral procession notes the thirst and faintness that preceded some collapses.",
+    "title": "Sunstroke during a military funeral in Madras",
+    "summary": "Beard quotes a report of a funeral procession in 1834. Men in buttoned red coats and military stocks marched in the early afternoon after the hot land winds had set in; several collapsed within two or three miles. The earlier description calls sunstroke “heat apoplexy” because sudden stupor could resemble apoplexy. The episode shows why the conditions just before collapse mattered as much as the resemblance.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57031,7 +56988,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author separates hot-weather collapse from the broader name apoplexy and uses a reported mass-exposure event to describe thirst and faintness observed before collapse.",
       "aliases": [
         "sunstroke",
         "heatstroke"
@@ -57041,8 +56997,8 @@
   {
     "id": "beard69-writer-cramp",
     "category": "conditions",
-    "title": "Writer’s cramp and Beard’s case against the steel pen",
-    "summary": "The chapter describes trouble controlling the pen, including slipping while writing. Beard doubts that the pen’s metal explains it, grouping the difficulty with disordered control of movement rather than the parasitic muscle illness described immediately before it.",
+    "title": "Writer’s cramp wasn’t just a problem with the pen",
+    "summary": "A writer with this complaint could lose control of the pen or find the script suddenly illegible. Beard also saw that sewing, playing an instrument, and milking could bring on a similarly specific spasm. He therefore rejected a Harvard professor’s suggestion that the steel pen was the culprit. The shared feature was trouble during a practiced motion, not contact with a particular material.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57057,7 +57013,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard reports that the pen could slip while writing, but doubts metal pens caused the disorder. He places the complaint among problems of nervous control, distinct from the preceding account of parasitic muscle disease.",
       "aliases": [
         "writer’s cramp",
         "steel pen"
@@ -57067,8 +57022,8 @@
   {
     "id": "beard69-trichinosis-history",
     "category": "reference",
-    "title": "Trichinosis: connecting organisms in muscle with painful illness",
-    "summary": "Beard recounts how identifying organisms in muscle helped distinguish a disease from ordinary muscular pain. He describes a sequence of progressively painful symptoms and relates it to the growth and movement of the parasites as understood at the time.",
+    "title": "Trichinosis: what the microscope added to an outbreak investigation",
+    "summary": "Beard says that observers had seen small sacs containing coiled worms in muscle before they knew the worms could produce illness. An outbreak at Dresden drew attention to the association when affected muscle was found packed with the organisms. The clinical account also distinguishes earlier bowel symptoms from a later stage of muscle soreness and swelling. What looked like fever or rheumatism alone made more sense once those observations were connected.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57088,7 +57043,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The account recounts identifying organisms in muscle and draws a separate timeline of painful muscular symptoms. It gives the historical reasoning behind recognizing trichinosis rather than simply treating cramps.",
       "aliases": [
         "Trichinella",
         "trichinosis"
@@ -57098,8 +57052,8 @@
   {
     "id": "beard69-birth-room",
     "category": "reference",
-    "title": "Who attended labor in Beard’s household manual?",
-    "summary": "Beard treats labor and the hours afterward as distinct stages. He names the nurse and practitioner as the principal attendants, comments on crowded rooms, and gives after-pains their own heading in the transition to maternal recovery.",
+    "title": "The nurse, doctor, and trusted friend in the nineteenth-century birth room",
+    "summary": "The book expected a nurse and medical attendant, but allowed a woman friend to stay if her presence reassured the patient. It advised against whispering as though news were being kept from her. The roles were not interchangeable: the nurse could remain when the physician was absent, but the book expressly reserved management of the afterbirth for the medical attendant.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57124,7 +57078,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Beard distinguishes labor from the period immediately afterward and describes the nurse and practitioner as the principal attendants. The neighboring pages show how bedside logistics differed from any single drug entry.",
       "aliases": [
         "lying-in room",
         "midwifery history"
@@ -57134,8 +57087,8 @@
   {
     "id": "beard69-infant-feeding",
     "category": "reference",
-    "title": "Newborn care: feeding, clothing and birthmarks in separate entries",
-    "summary": "The infant section moves from washing and skin care to clothing, then compares forms of milk and whey used historically for feeding. It considers flat or growing raised marks separately rather than putting every newborn complaint under nourishment.",
+    "title": "Newborn care: how Beard separated feeding, clothing, and birthmarks",
+    "summary": "The newborn chapter moves from immediate care of the navel and skin folds to everyday washing and clothing, then to feeding and weaning. A separate entry distinguishes flat birthmarks from raised, growing marks that drew his concern. Those divisions show how the manual separated ordinary care from observations it believed needed a surgeon, rather than treating everything unusual in a newborn as a feeding problem.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57160,7 +57113,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The infant section moves among skin care, clothing, sleep, feeding and recognizable childhood conditions. The feeding discussion compares milk and whey as historically understood without treating every household complaint as nutritional.",
       "aliases": [
         "infant care",
         "historical feeding"
@@ -57170,8 +57122,8 @@
   {
     "id": "beard69-apothecary-labels",
     "category": "reference",
-    "title": "Diaphoretic, diuretic and expectorant in the old formulary",
-    "summary": "The book groups drugs by what the writers intended them to do: promote perspiration, increase urine or help with bringing up mucus. The adjoining diuretic entries show that an ingredient could appear in more than one group depending on the purpose assigned to it.",
+    "title": "What “diaphoretic,” “diuretic,” and “expectorant” meant in a formulary",
+    "summary": "The heading tells you the intended action, not the ingredient. A diaphoretic was meant to promote sweating, a diuretic to increase urine, and an expectorant to aid removal of mucus from the breathing passages. Beard’s formulary also gives an example of why these categories could be slippery: a drug used for urine might act as a purgative in another preparation, and Beard then no longer counted it as doing the same job.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57196,7 +57148,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The formulary classifies its preparations by their intended effects. A diaphoretic was grouped with sweating, a diuretic with urine, and an expectorant with mucus; adjacent entries show that a preparation could appear to cross categories.",
       "aliases": [
         "diaphoretic",
         "diuretic",
@@ -57207,8 +57158,8 @@
   {
     "id": "beard69-medicine-synonyms",
     "category": "reference",
-    "title": "From laudanum to Glauber’s salt: tracing older medicine names",
-    "summary": "Beard’s alphabetical list complements his effect-based formulary. It sends readers from laudanum to opium, records ‘sugar of lead’ as the old name of a toxic preparation, and translates Glauber’s salt as sulphate of soda.",
+    "title": "Laudanum and Glauber’s salt: how to follow old medicine names",
+    "summary": "The alphabetical list sends readers from laudanum to opium without presenting it as a separate drug. Another entry files Glauber’s salt under sulphate of soda, also called sodium sulfate, and identifies it as a purgative. The preface to the list distinguishes liquid preparation types such as tinctures and infusions. Together these clues show why an old name can identify a drug family, a chemical substance, or a way of preparing something.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57228,7 +57179,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The reference list complements the prescription chapters and preserves common-name links, including laudanum to opium and Glauber’s salt to sulphate of soda. The historical names are useful for finding references, not recommendations.",
       "aliases": [
         "Glauber’s salt",
         "laudanum",
@@ -57239,8 +57189,8 @@
   {
     "id": "beard69-testimonials",
     "category": "reference",
-    "title": "Testimonials after the index of Our Home Physician",
-    "summary": "The subject index ends with its last pointers, including yellow fever. The two pages that follow are separately headed publisher testimonials, meaning their endorsements belong to the book’s promotion rather than its medical chapters.",
+    "title": "What testimonials advertised after the index of Our Home Physician",
+    "summary": "The book’s alphabetical index ends with entries for yam, yellow fever, and zinc. The pages that follow switch to endorsements: Yale anatomy professor L. J. Sanford praised the book’s plain exposition; Wm. L. Peck promoted it as an alternative to dubious household books. The endorsements help explain how the book was sold to families. They are not reports of patients treated or outcomes independently checked.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57260,7 +57210,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The printed subject index ends before a two-page section headed ‘Testimonials for Our Home Physician.’ Separating it from the book’s exposition makes its promotional role clear.",
       "aliases": [
         "testimonials",
         "publishing history"
@@ -57270,8 +57219,8 @@
   {
     "id": "beard-cascarilla-cinchona",
     "category": "Botanicals",
-    "title": "Cascarilla bark and the rise of quinine",
-    "summary": "Beard describes Bahamian cascarilla as a bitter aromatic bark once used for indigestion or in ague when Peruvian bark was poorly tolerated. He contrasts that older use with the newer prominence of quinine, while nearby pages register that quinine did not always give the results authors expected.",
+    "title": "Cascarilla, Peruvian bark, and the change brought by quinine",
+    "summary": "Beard says American cascarilla mostly came from the Bahamas. It was used for ague when Peruvian bark caused enough nausea or purging that a patient could not tolerate it. He distinguished the two barks and reported that quinine displaced much of the older trade in tonic barks. His entry on ague separately admits that even quinine did not have the desired effect in every case.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57296,7 +57245,6 @@
     ],
     "reference": {
       "kind": "Botanicals",
-      "meaning": "Beard describes cascarilla from the Bahamas as a former bitter stomach tonic and alternative during ague when Peruvian bark was poorly tolerated. He says quinine displaced much of the use of cascarilla and other tonic barks.",
       "aliases": [
         "cascarilla",
         "tonic bark",
@@ -57308,8 +57256,8 @@
   {
     "id": "beard-rhinitis-ear",
     "category": "Conditions",
-    "title": "Nasal catarrh, the Eustachian tube and hearing",
-    "summary": "Beard traces inflammation at the back of the nose and throat through the Eustachian tube toward the middle ear, where he connects it with hearing problems. He separately rejects the sales claim that nasal catarrh directly becomes pulmonary consumption.",
+    "title": "How Beard connected a stuffy nose with trouble hearing",
+    "summary": "Beard follows inflammation from the nose and throat through the Eustachian tube, the passage connecting the middle ear to the back of the nose and throat. He describes an obstructed tube, inflammation behind the eardrum, and an eardrum drawn inward. This is how he connected a complaint heard as “catarrh” with trouble hearing; his account goes too far in treating permanent loss as inevitable.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57334,7 +57282,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "Beard traces a potential connection from inflammation at the back of the throat through the Eustachian tube to middle-ear difficulties; he separately rejects the claim that nasal catarrh turns into pulmonary tuberculosis.",
       "aliases": [
         "rhinitis",
         "nasal catarrh",
@@ -57346,8 +57293,8 @@
   {
     "id": "beard-chickenpox-eruption",
     "category": "Conditions",
-    "title": "Chickenpox: why spots can look different at the same time",
-    "summary": "Beard describes itchy fluid-filled vesicles arriving in successive crops, so fresh lesions and drying crusts may be visible together. He compares the eruption with modified smallpox but incorrectly denies that chickenpox is contagious.",
+    "title": "Why chickenpox spots can look different on the same day",
+    "summary": "Beard noted that chickenpox lesions come out in crops instead of appearing all at once. As a result, some spots were just emerging, others had visible fluid, and others had already crusted, all on the same person. He used this account to distinguish chickenpox from smallpox and vaccination. The useful observation is the mixture of stages, not a fixed day by which every spot ought to change.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57362,7 +57309,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "Beard observes that new lesions, mature fluid-filled vesicles and crusts may coexist. He compares these with the period category of modified smallpox, but his assertion about chickenpox not being contagious was incorrect.",
       "aliases": [
         "chickenpox",
         "varicella",
@@ -57374,8 +57320,8 @@
   {
     "id": "beard-chilblains-appearance",
     "category": "Conditions",
-    "title": "Chilblains: itchy purple swelling after cold exposure",
-    "summary": "Beard places chilblains chiefly on fingers, toes and heels, and sometimes on the ears, nose or cheeks. He records itching or tingling with purple swelling, and pain or blistering in more severe examples.",
+    "title": "Chilblains: why the itching could start after coming indoors",
+    "summary": "Beard describes swellings on the toes and fingers after exposure to cold, with the heels, nose, ears, and cheeks sometimes involved. A mild patch might cause little pain or heat outside but begin to itch or feel warm near a fire or in a warm room. The delayed irritation was part of the pattern he observed, rather than evidence of a separate injury indoors.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57390,7 +57336,6 @@
     ],
     "reference": {
       "kind": "Conditions",
-      "meaning": "The book places chilblains chiefly on the fingers, toes and heels and sometimes on the nose, ears and cheeks. Beard describes purple swelling and itching or tingling, with pain and blistering in more severe cases.",
       "aliases": [
         "chilblains",
         "pernio",
@@ -57401,8 +57346,8 @@
   {
     "id": "beard-chloroform-safety-history",
     "category": "Medical history",
-    "title": "Chloroform and the early debate over anesthesia safety",
-    "summary": "Beard recounts Simpson’s use of chloroform and compares it with ether and nitrous oxide discussed elsewhere in the book. He distinguishes the practical advantages of chloroform reported at the time from known fatalities and uncertainty about how anesthesia affected surgical mortality overall.",
+    "title": "Why speed did not settle the choice between chloroform and ether",
+    "summary": "Beard credits James Young Simpson with popularizing chloroform as a substitute for ether. Chloroform took effect faster and smelled less disagreeable, in his account, but he discussed deaths even when experienced physicians administered it. His earlier ether entry gives the other side of the trade-off: slower onset and an unpleasant smell, but a better safety record in the reports he knew. Convenience and safety were separate questions.",
     "refs": [
       {
         "book": "beard-1869",
@@ -57422,7 +57367,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "Beard recounts Simpson's use of chloroform and contrasts it with ether; he distinguishes perceived practical advantages from reported fatalities and says the effect on overall surgical mortality was uncertain.",
       "aliases": [
         "chloroform",
         "ether",
@@ -58411,9 +58355,19 @@
   {
     "id": "beard-occupational-death-table",
     "category": "Medical history",
-    "title": "What Beard’s occupation table can and cannot count",
-    "summary": "The 1866 registration table and longer statewide series include recorded deaths among people over age twenty with a stated occupation. They give counts and ages, not the number of people in each occupation needed to calculate death rates. The sideways original spans digital leaves 346–352.",
+    "title": "What Beard’s occupational death tables actually counted",
+    "summary": "Beard reported the numbers of recorded deaths and mean age at death for adults with a specified occupation. In one Rhode Island sample he gives 147 agriculturists averaging about 65 years and just 16 mariners averaging about 39. He knew some occupation rows contained only one or two deaths. These were observations about those who died and had an occupation recorded, not a table following every farmer or sailor from a common starting age.",
     "refs": [
+      {
+        "book": "beard-1869",
+        "page": 344,
+        "label": "How the death registers were assembled"
+      },
+      {
+        "book": "beard-1869",
+        "page": 345,
+        "label": "Comparisons with English records"
+      },
       {
         "book": "beard-1869",
         "page": 346,
@@ -58452,7 +58406,6 @@
     ],
     "reference": {
       "kind": "Medical history",
-      "meaning": "The 1866 registration table and longer statewide series include recorded deaths among people over age twenty with a stated occupation. They give counts and ages, not the number of people in each occupation needed to calculate death rates. The sideways original spans digital leaves 346–352.",
       "aliases": [
         "occupational health",
         "historical statistics",
@@ -59033,9 +58986,9 @@
   },
   {
     "id": "beard1869-erysipelas-depth",
-    "title": "Erysipelas: simple and deeper inflammation",
+    "title": "When “St. Anthony’s fire” reached below the skin",
     "category": "ailment",
-    "summary": "Beard distinguishes a simpler erysipelas with redness and burning from deeper inflammation, where swelling can persist even after fever or surface redness eases. He describes pus and tissue damage as possible deeper complications and records preceding skin injury separately from period theories.",
+    "summary": "Beard distinguished a shallow, feverish patch of inflamed skin from a deeper swelling he called phlegmonous erysipelas. The deeper case could remain swollen even as fever, redness, and pain lessened, then soften as pus accumulated below the skin or around muscle. The distinction shows why improvement at the surface did not necessarily mark the end of a deeper process.",
     "refs": [
       {
         "book": "beard-1869",
@@ -59050,7 +59003,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Historical description of superficial and deeper inflammation.",
       "aliases": [
         "St. Anthony's fire",
         "phlegmonous erysipelas"
@@ -59234,9 +59186,9 @@
   },
   {
     "id": "beard-gleet",
-    "title": "Gleet (historical term)",
+    "title": "“Gleet”: a historical name for persistent urethral discharge",
     "category": "Conditions",
-    "summary": "Beard uses ‘gleet’ for a urethral discharge that continues after the pain of gonorrhoea subsides. He describes a color change and mentions microscopy to distinguish the discharge from semen. The card preserves his historical terminology.",
+    "summary": "Beard used gleet for a discharge that could persist after the pain of gonorrhea had subsided. He described a change from yellow to greenish and finally clearer fluid, with the discharge sometimes persisting for months. The word describes a longstanding symptom in this book. Neither the clear color nor the absence of pain identified one cause by itself.",
     "refs": [
       {
         "book": "beard-1869",
@@ -59246,7 +59198,6 @@
     ],
     "reference": {
       "kind": "Historical condition",
-      "meaning": "Beard uses ‘gleet’ for a urethral discharge that continues after the pain of gonorrhoea subsides. He describes a color change and mentions microscopy to distinguish the discharge from semen. The card preserves his historical terminology.",
       "aliases": [
         "Chronic urethral discharge"
       ]
@@ -59254,9 +59205,9 @@
   },
   {
     "id": "beard-gout-fits-chalk-stones",
-    "title": "Gout fits and chalk-stones",
+    "title": "Gout attacks and the deposits called “chalk-stones”",
     "category": "Conditions",
-    "summary": "Beard contrasts sudden painful nocturnal attacks, often starting at the great toe, with longer-lasting stiffness and joint deformity. He cites Wollaston's identification of chalk-stones as urate of soda. His discussion of supposed internal gout also warns against misattributing unrelated symptoms.",
+    "summary": "Beard describes a red, shining, exquisitely tender foot in an acute attack. His chronic account follows repeated attacks into other joints, which could remain stiff and swollen between episodes. He compares the material left around some joints to soft mortar that could harden. “Chalk-stones” describes the look and texture of those deposits, not pieces of chalk in the joint.",
     "refs": [
       {
         "book": "beard-1869",
@@ -59291,7 +59242,6 @@
     ],
     "reference": {
       "kind": "Historical condition",
-      "meaning": "Beard contrasts sudden painful nocturnal attacks, often starting at the great toe, with longer-lasting stiffness and joint deformity. He cites Wollaston's identification of chalk-stones as urate of soda. His discussion of supposed internal gout also warns against misattributing unrelated symptoms.",
       "aliases": [
         "Acute gout",
         "Irregular gout",
@@ -59301,9 +59251,9 @@
   },
   {
     "id": "beard-hair-dye-lead",
-    "title": "Lead in nineteenth-century hair restorers",
+    "title": "Why a clear hair restorer could still contain lead",
     "category": "Treatments",
-    "summary": "Beard reports chemical analyses finding lead compounds in marketed hair restorers, including one advertised as vegetable. He compares the danger of lead with the skin staining associated with silver nitrate; a botanical-sounding label did not show what the product contained.",
+    "summary": "In the bottle analyses that Beard reproduces, the visible sediment was largely sulfur, but the liquid above it contained acetate of lead. Clear liquid was no guarantee that the lead had settled to the bottom. A preparation described as “vegetable” could likewise contain lead compounds. The analyses showed exactly why neither the color nor the label settled what was in the bottle.",
     "refs": [
       {
         "book": "beard-1869",
@@ -59318,7 +59268,6 @@
     ],
     "reference": {
       "kind": "Historical product safety",
-      "meaning": "Beard reports chemical analyses finding lead compounds in marketed hair restorers, including one advertised as vegetable. He compares the danger of lead with the skin staining associated with silver nitrate; a botanical-sounding label did not show what the product contained.",
       "aliases": [
         "Sugar of lead",
         "Acetate of lead"
@@ -59327,9 +59276,9 @@
   },
   {
     "id": "beard-beigel-skin-microscopy",
-    "title": "Beigel's skin section under the microscope",
+    "title": "Beigel’s skin section: where sweat and skin oil emerge",
     "category": "Anatomy",
-    "summary": "Beigel’s magnified skin section labels sweat ducts and surface pores, the oil glands opening into the hair sheath, and the shaft, bulb and papilla. The neighboring leaf gives historical estimates of pore numbers rather than additional structures shown on the diagram.",
+    "summary": "The labeled section reproduced by Beard traces sweat from a deeper gland along a duct to a pore at the skin’s surface. The diagram shows nearby oil glands emptying into the hair sheath instead. Reading the two routes side by side helps make sense of why Beard identifies the labeled sweat pore separately from the opening around a hair.",
     "refs": [
       {
         "book": "beard-1869",
@@ -59344,7 +59293,6 @@
     ],
     "reference": {
       "kind": "Anatomical illustration",
-      "meaning": "Beigel’s magnified skin section labels sweat ducts and surface pores, the oil glands opening into the hair sheath, and the shaft, bulb and papilla. The neighboring leaf gives historical estimates of pore numbers rather than additional structures shown on the diagram.",
       "aliases": [
         "Skin section",
         "Hair root",
