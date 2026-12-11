@@ -19452,5 +19452,1248 @@
       "meaning": "King distinguishes the animal-derived material castoreum from oil expressed from castor seeds. He describes the seeds as hazardous.",
       "aliases": []
     }
+  },
+  {
+    "id": "thomson-common-cough",
+    "title": "Common cough: a symptom, not one disease",
+    "category": "conditions",
+    "summary": "Thomson contrasts dry and moist cough, tough and thin sputum, and persistent cough.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 181,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 182,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 183,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson contrasts dry and moist cough, tough and thin sputum, and persistent cough.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 181,
+        "causePage": 182,
+        "treatmentPage": 183,
+        "observed": "Thomson contrasts dry and moist cough, tough and thin sputum, and persistent cough.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He gives obstructed perspiration as a broad period explanation, while distinguishing lung tubercles and a proposed stomach origin.",
+        "approach": "He chose period remedies by the suspected cause and character of the sputum."
+      }
+    ]
+  },
+  {
+    "id": "thomson-pleurisy-stitch",
+    "title": "Pleurisy and the stitch on inspiration",
+    "category": "conditions",
+    "summary": "Sharp side pain on inhalation, difficult breathing, and a short cough are central to the account.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 184,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 184,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 185,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Sharp side pain on inhalation, difficult breathing, and a short cough are central to the account.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 184,
+        "causePage": 184,
+        "treatmentPage": 185,
+        "observed": "Sharp side pain on inhalation, difficult breathing, and a short cough are central to the account.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He identifies inflammation of the lining of the chest, but explains its origin through a period theory of checked perspiration, exposure, and interrupted discharges.",
+        "approach": "His treatment includes rest and obsolete evacuation and blistering practices."
+      }
+    ]
+  },
+  {
+    "id": "thomson-peripneumony",
+    "title": "Peripneumony and pleurisy distinguished",
+    "category": "conditions",
+    "summary": "Thomson describes more moist cough and less sharp pain than in pleurisy.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 187,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 187,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 188,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes more moist cough and less sharp pain than in pleurisy.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 187,
+        "causePage": 187,
+        "treatmentPage": 188,
+        "observed": "Thomson describes more moist cough and less sharp pain than in pleurisy.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He places the apparent inflammation in the substance of the lungs rather than their lining.",
+        "approach": "He discusses historical care and distinguishes abscess within the lung from fluid or pus in the chest cavity."
+      }
+    ]
+  },
+  {
+    "id": "thomson-spitting-blood",
+    "title": "Spitting blood and where it came from",
+    "category": "conditions",
+    "summary": "Thomson contrasts frothy, bright blood with darker blood mixed with stomach contents and checks the mouth and upper throat as alternative sources.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 189,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 188,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 190,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson contrasts frothy, bright blood with darker blood mixed with stomach contents and checks the mouth and upper throat as alternative sources.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 189,
+        "causePage": 188,
+        "treatmentPage": 190,
+        "observed": "Thomson contrasts frothy, bright blood with darker blood mixed with stomach contents and checks the mouth and upper throat as alternative sources.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He names external injury as one antecedent and adds period theories of bodily predisposition and altered blood flow.",
+        "approach": "He describes obsolete efforts to slow circulation and cautions that apparently brief episodes could recur."
+      }
+    ]
+  },
+  {
+    "id": "thomson-pulmonary-consumption",
+    "title": "Consumption, wasting, and uncertain contagion",
+    "category": "conditions",
+    "summary": "Thomson describes wasting sweats, cough, sometimes bloody sputum, and club-shaped fingertips.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 191,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 191,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 193,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes wasting sweats, cough, sometimes bloody sputum, and club-shaped fingertips.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 191,
+        "causePage": 191,
+        "treatmentPage": 193,
+        "observed": "Thomson describes wasting sweats, cough, sometimes bloody sputum, and club-shaped fingertips.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "Thomson discusses confinement, noxious fumes and inherited disposition, and says contagion had been proposed rather than established.",
+        "approach": "Period care emphasizes changes of surroundings, diet and company, alongside obsolete medical interventions."
+      }
+    ]
+  },
+  {
+    "id": "thomson-hectic-heberden",
+    "title": "Heberden’s distinction between hectic and intermittent fevers",
+    "category": "conditions",
+    "summary": "Heberden describes irregular chills and sweating with possible continued fever between episodes.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 197,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 199,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 200,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Heberden describes irregular chills and sweating with possible continued fever between episodes.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 197,
+        "causePage": 199,
+        "treatmentPage": 200,
+        "observed": "Heberden describes irregular chills and sweating with possible continued fever between episodes.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "Several underlying illnesses are listed. Thomson notes that Morton’s theory of pus entering the circulation had been abandoned.",
+        "approach": "The report warns against a single remedy for a syndrome arising from different conditions."
+      }
+    ]
+  },
+  {
+    "id": "thomson-nervous-consumption",
+    "title": "Nervous consumption without a prominent cough",
+    "category": "conditions",
+    "summary": "Thomson defines a wasting condition without marked fever, cough or breathing difficulty, often with poor appetite.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 201,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 201,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 202,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson defines a wasting condition without marked fever, cough or breathing difficulty, often with poor appetite.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 201,
+        "causePage": 201,
+        "treatmentPage": 202,
+        "observed": "Thomson defines a wasting condition without marked fever, cough or breathing difficulty, often with poor appetite.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He names insufficient nourishment, drink, digestive complaints and other suspected factors and acknowledges cases without evident cause.",
+        "approach": "Historical management varied by suspected cause rather than assuming this was a lung illness."
+      }
+    ]
+  },
+  {
+    "id": "thomson-enteritis",
+    "title": "Enteritis, acute abdominal pain, and iliac passion",
+    "category": "conditions",
+    "summary": "Thomson describes severe pain, tenderness, distention and vomiting, and uses iliac passion for an especially severe presentation.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 205,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 204,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 205,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes severe pain, tenderness, distention and vomiting, and uses iliac passion for an especially severe presentation.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 205,
+        "causePage": 204,
+        "treatmentPage": 205,
+        "observed": "Thomson describes severe pain, tenderness, distention and vomiting, and uses iliac passion for an especially severe presentation.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He lists tumors and one part of bowel entering another separately from period explanations involving diet, cold and perspiration.",
+        "approach": "The book describes supportive measures and obsolete bleeding and other procedures."
+      }
+    ]
+  },
+  {
+    "id": "thomson-ague-cake",
+    "title": "Ague-cake and persistent swelling after fever",
+    "category": "conditions",
+    "summary": "Thomson describes persistent hard enlargement after attacks of ague and notes that the name ague-cake could refer to the spleen or liver.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 210,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 210,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 210,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes persistent hard enlargement after attacks of ague and notes that the name ague-cake could refer to the spleen or liver.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 210,
+        "causePage": 210,
+        "treatmentPage": 210,
+        "observed": "Thomson describes persistent hard enlargement after attacks of ague and notes that the name ague-cake could refer to the spleen or liver.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He associates it with intermittent or remittent fever without establishing the mechanism.",
+        "approach": "He distinguishes persistent enlargement from rapidly advancing inflammation and refers to the period liver treatment."
+      }
+    ]
+  },
+  {
+    "id": "thomson-kidney-inflammation",
+    "title": "Kidney pain versus lumbago",
+    "category": "conditions",
+    "summary": "Thomson contrasts urinary changes and pain tracking along a ureter with back pain aggravated by movement.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 211,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 211,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 212,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson contrasts urinary changes and pain tracking along a ureter with back pain aggravated by movement.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 211,
+        "causePage": 211,
+        "treatmentPage": 212,
+        "observed": "Thomson contrasts urinary changes and pain tracking along a ureter with back pain aggravated by movement.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He names urinary stones, trauma, and a number of other period explanations.",
+        "approach": "He discusses historical measures and distinguishes their risks in patients of different strength."
+      }
+    ]
+  },
+  {
+    "id": "thomson-hemicrania",
+    "title": "Hemicrania and the classification of headache",
+    "category": "conditions",
+    "summary": "Thomson distinguishes a headache occupying one side of the head from more extensive or narrowly fixed pain.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 215,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 215,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 216,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes a headache occupying one side of the head from more extensive or narrowly fixed pain.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 215,
+        "causePage": 215,
+        "treatmentPage": 216,
+        "observed": "Thomson distinguishes a headache occupying one side of the head from more extensive or narrowly fixed pain.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He proposes changes in circulation, irritation, and digestive disorders among possible explanations.",
+        "approach": "He groups obsolete treatments by supposed cause rather than treating all headache as one disorder."
+      }
+    ]
+  },
+  {
+    "id": "thomson-water-brash",
+    "title": "Water-brash and stomach discomfort",
+    "category": "conditions",
+    "summary": "Thomson calls a watery discharge accompanying stomach pain water-brash.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 220,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 219,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 220,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson calls a watery discharge accompanying stomach pain water-brash.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 220,
+        "causePage": 219,
+        "treatmentPage": 220,
+        "observed": "Thomson calls a watery discharge accompanying stomach pain water-brash.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He gives several possible explanations for upper stomach pain without showing a distinct root cause for water-brash.",
+        "approach": "The historical response includes bitters and other period measures."
+      }
+    ]
+  },
+  {
+    "id": "thomson-plant-lookalike-poisoning",
+    "title": "Historical plant lookalikes and poisoning",
+    "category": "conditions",
+    "summary": "Thomson records distress and neurologic symptoms after ingestion of certain toxic plants.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 222,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 222,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 222,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson records distress and neurologic symptoms after ingestion of certain toxic plants.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 222,
+        "causePage": 222,
+        "treatmentPage": 222,
+        "observed": "Thomson records distress and neurologic symptoms after ingestion of certain toxic plants.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He names mistaken identification, including hemlock taken for parsley and nightshade berries for wild cherries.",
+        "approach": "The proposed treatments in the book are obsolete; the comparisons document the historical risk of misidentification."
+      }
+    ]
+  },
+  {
+    "id": "thomson-kettering-report",
+    "title": "The publisher’s Kettering rabies report",
+    "category": "conditions",
+    "summary": "The 1802 publisher reproduces a legislative committee’s account of what Valentine Kettering said about a red pimpernel remedy.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 225,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 223,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 225,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "The 1802 publisher reproduces a legislative committee’s account of what Valentine Kettering said about a red pimpernel remedy.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 225,
+        "causePage": 223,
+        "treatmentPage": 225,
+        "observed": "The 1802 publisher reproduces a legislative committee’s account of what Valentine Kettering said about a red pimpernel remedy.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "The main text earlier says the original cause in animals was unknown and records transmission by bite.",
+        "approach": "The committee passage is a record of testimony, not proof that the preparation prevented or treated rabies."
+      }
+    ]
+  },
+  {
+    "id": "thomson-venereal-classification",
+    "title": "Local and constitutional ‘venereal disease’ labels",
+    "category": "conditions",
+    "summary": "Thomson differentiates a discharge, a hard ulcer, and later throat, bone, or skin findings.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 226,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 226,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 228,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson differentiates a discharge, a hard ulcer, and later throat, bone, or skin findings.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 226,
+        "causePage": 226,
+        "treatmentPage": 228,
+        "observed": "Thomson differentiates a discharge, a hard ulcer, and later throat, bone, or skin findings.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He attributes them to infection by contact but uses a historical grouping that does not reliably separate modern diseases.",
+        "approach": "He lists competing historical strategies and the argument over mercury, which was dangerous."
+      }
+    ]
+  },
+  {
+    "id": "thomson-scirrhus-cancer",
+    "title": "Scirrhus, occult cancer, and ulcerated cancer",
+    "category": "conditions",
+    "summary": "Thomson distinguishes a firm glandular mass, a growing or painful closed tumor, and a broken ulcerated lesion.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 236,
+        "label": "Observed signs"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 236,
+        "label": "Causes considered"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 237,
+        "label": "Historical response"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes a firm glandular mass, a growing or painful closed tumor, and a broken ulcerated lesion.",
+      "aliases": []
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 236,
+        "causePage": 236,
+        "treatmentPage": 237,
+        "observed": "Thomson distinguishes a firm glandular mass, a growing or painful closed tumor, and a broken ulcerated lesion.",
+        "causeLabel": "Thomson’s explanation",
+        "cause": "He lists injury, grief, and interrupted discharges as period theories, without establishing a general cause.",
+        "approach": "He explicitly says medicine has not found a certain radical cure and discusses historical removal or palliation."
+      }
+    ]
+  },
+  {
+    "id": "first-milk-meconium-thomson",
+    "category": "conditions",
+    "title": "First milk and meconium in Thomson’s newborn chapter",
+    "summary": "Thomson describes the newborn’s dark first stool and criticizes a custom of withholding first milk. He thought first milk had a naturally laxative role and linked withholding it to retention; this is his period explanation.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 98,
+        "label": "Thomson’s original account, printed page 94"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes the newborn’s dark first stool and criticizes a custom of withholding first milk.",
+      "aliases": [
+        "first milk",
+        "meconium",
+        "newborn stool"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 98,
+        "causePage": 98,
+        "treatmentPage": 98,
+        "observed": "Thomson describes the newborn’s dark first stool and criticizes a custom of withholding first milk.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He thought first milk had a naturally laxative role and linked withholding it to retention; this is his period explanation.",
+        "approach": "Alongside his objection to withholding feeds, he records obsolete methods intended to empty the bowel."
+      }
+    ]
+  },
+  {
+    "id": "yellow-gum-thomson",
+    "category": "conditions",
+    "title": "Yellow gum and infant jaundice in Thomson",
+    "summary": "Thomson contrasts typical newborn skin yellowing with a presentation that in his account included yellow eyes. He suspects blocked bile ducts or spasm and includes an outdated explanation involving milk.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 99,
+        "label": "Thomson’s original account, printed page 95"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson contrasts typical newborn skin yellowing with a presentation that in his account included yellow eyes.",
+      "aliases": [
+        "yellow gum",
+        "newborn jaundice",
+        "bile ducts"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 99,
+        "causePage": 99,
+        "treatmentPage": 99,
+        "observed": "Thomson contrasts typical newborn skin yellowing with a presentation that in his account included yellow eyes.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He suspects blocked bile ducts or spasm and includes an outdated explanation involving milk.",
+        "approach": "His chapter distinguishes the presentations and records historical remedies that are not infant-care instructions."
+      }
+    ]
+  },
+  {
+    "id": "watery-gripes-thomson",
+    "category": "conditions",
+    "title": "Watery gripes and early watery stools",
+    "summary": "Thomson distinguishes diarrhea watery from the outset from stools that become watery later. He names food and other putative triggers in the adjacent discussion; he does not establish a uniform cause for watery gripes.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 101,
+        "label": "Thomson’s original account, printed page 97"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 100,
+        "label": "Thomson’s original account, printed page 96"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 102,
+        "label": "Thomson’s original account, printed page 98"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes diarrhea watery from the outset from stools that become watery later.",
+      "aliases": [
+        "watery gripes",
+        "looseness",
+        "lientery"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 101,
+        "causePage": 100,
+        "treatmentPage": 102,
+        "observed": "Thomson distinguishes diarrhea watery from the outset from stools that become watery later.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He names food and other putative triggers in the adjacent discussion; he does not establish a uniform cause for watery gripes.",
+        "approach": "Thomson compares historical approaches and emphasizes how symptoms changed during the illness."
+      }
+    ]
+  },
+  {
+    "id": "teething-attribution-thomson",
+    "category": "conditions",
+    "title": "What Thomson attributed to teething",
+    "summary": "Thomson records drooling, changes in the gums, and red cheeks and also groups some unrelated-looking complaints with teething. He often interpreted these symptoms as arising from local irritation. At digital page 106 he allows a different explanation for convulsions when he could not identify such a trigger.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 107,
+        "label": "Thomson’s original account, printed page 103"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 105,
+        "label": "Thomson’s original account, printed page 101"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 109,
+        "label": "Thomson’s original account, printed page 105"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson records drooling, changes in the gums, and red cheeks and also groups some unrelated-looking complaints with teething.",
+      "aliases": [
+        "dentition",
+        "teething",
+        "gums",
+        "convulsions"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 107,
+        "causePage": 105,
+        "treatmentPage": 109,
+        "observed": "Thomson records drooling, changes in the gums, and red cheeks and also groups some unrelated-looking complaints with teething.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He often interpreted these symptoms as arising from local irritation. At digital page 106 he allows a different explanation for convulsions when he could not identify such a trigger.",
+        "approach": "The book’s cutting, purging, and blistering practices are historical and are not reproduced here."
+      }
+    ]
+  },
+  {
+    "id": "hydrocephalus-thomson",
+    "category": "conditions",
+    "title": "Water in the head: Thomson’s two historical forms",
+    "summary": "Thomson distinguishes water near the brain’s surface from water deeper within, and describes headache, visual changes, and altered alertness. He lists head injury, tumors, prolonged illness and other speculative explanations without establishing a single cause.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 109,
+        "label": "Thomson’s original account, printed page 105"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 110,
+        "label": "Thomson’s original account, printed page 106"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes water near the brain’s surface from water deeper within, and describes headache, visual changes, and altered alertness.",
+      "aliases": [
+        "hydrocephalus",
+        "water in the head"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 109,
+        "causePage": 110,
+        "treatmentPage": 110,
+        "observed": "Thomson distinguishes water near the brain’s surface from water deeper within, and describes headache, visual changes, and altered alertness.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He lists head injury, tumors, prolonged illness and other speculative explanations without establishing a single cause.",
+        "approach": "He reports markedly variable outcomes and several destructive or now-obsolete treatments."
+      }
+    ]
+  },
+  {
+    "id": "cowpox-dairy-observation-thomson",
+    "category": "physicians",
+    "title": "Dairy workers and the early Jenner cowpox account",
+    "summary": "Thomson records dairy workers’ observations and describes Jenner’s public account of cowpox and smallpox protection. Thomson labels the proposed horse origin uncertain and reports observations that failed to substantiate it.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 123,
+        "label": "Thomson’s original account, printed page 119"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 125,
+        "label": "Thomson’s original account, printed page 121"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 129,
+        "label": "Thomson’s original account, printed page 125"
+      }
+    ],
+    "reference": {
+      "kind": "Historical reference",
+      "meaning": "Thomson records dairy workers’ observations and describes Jenner’s public account of cowpox and smallpox protection.",
+      "aliases": [
+        "Edward Jenner",
+        "Woodville",
+        "cowpox",
+        "dairy workers",
+        "vaccination history"
+      ]
+    }
+  },
+  {
+    "id": "smallpox-distinct-confluent-thomson",
+    "category": "conditions",
+    "title": "Distinct and confluent smallpox in Thomson",
+    "summary": "Thomson distinguishes scattered pustules from an eruption that ran together and treats the latter as dangerous. The text describes smallpox as contagious; its discussion of lesion color and putridity is period interpretation rather than a root cause.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 117,
+        "label": "Thomson’s original account, printed page 113"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 118,
+        "label": "Thomson’s original account, printed page 114"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes scattered pustules from an eruption that ran together and treats the latter as dangerous.",
+      "aliases": [
+        "smallpox",
+        "confluent",
+        "distinct",
+        "pitting"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 117,
+        "causePage": 117,
+        "treatmentPage": 118,
+        "observed": "Thomson distinguishes scattered pustules from an eruption that ran together and treats the latter as dangerous.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "The text describes smallpox as contagious; its discussion of lesion color and putridity is period interpretation rather than a root cause.",
+        "approach": "Thomson objects to leaving soiled linens unchanged and describes historical nursing."
+      }
+    ]
+  },
+  {
+    "id": "scald-head-thomson",
+    "category": "conditions",
+    "title": "Scald-head: Thomson’s description of crusted scalp sores",
+    "summary": "Thomson describes sores at the roots of the hair with thick, sometimes foul-smelling crusts. He considers it contagious in some cases, but the historical name does not establish one cause or modern diagnosis.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 134,
+        "label": "Thomson’s original account, printed page 130"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 135,
+        "label": "Thomson’s original account, printed page 131"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes sores at the roots of the hair with thick, sometimes foul-smelling crusts.",
+      "aliases": [
+        "scald-head",
+        "crusted scalp",
+        "hair roots"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 134,
+        "causePage": 134,
+        "treatmentPage": 135,
+        "observed": "Thomson describes sores at the roots of the hair with thick, sometimes foul-smelling crusts.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He considers it contagious in some cases, but the historical name does not establish one cause or modern diagnosis.",
+        "approach": "The chapter contrasts local lesions with more extensive complaints and notes now-obsolete preparations."
+      }
+    ]
+  },
+  {
+    "id": "miliary-fever-thomson",
+    "category": "conditions",
+    "title": "Miliary fever and the millet-seed comparison",
+    "summary": "The chapter names its small rash after millet seeds and describes sweating and a prickling sensation before eruption. Thomson distinguishes an illness on its own from an eruption occurring with other fevers or after overheated care; he also suggests other causes.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 145,
+        "label": "Thomson’s original account, printed page 141"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 146,
+        "label": "Thomson’s original account, printed page 142"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 147,
+        "label": "Thomson’s original account, printed page 143"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "The chapter names its small rash after millet seeds and describes sweating and a prickling sensation before eruption.",
+      "aliases": [
+        "miliary fever",
+        "millet seeds",
+        "lying-in"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 145,
+        "causePage": 146,
+        "treatmentPage": 147,
+        "observed": "The chapter names its small rash after millet seeds and describes sweating and a prickling sensation before eruption.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "Thomson distinguishes an illness on its own from an eruption occurring with other fevers or after overheated care; he also suggests other causes.",
+        "approach": "He argues against overheating the sick room or producing profuse sweating."
+      }
+    ]
+  },
+  {
+    "id": "putrid-fever-thomson",
+    "category": "conditions",
+    "title": "Putrid fever, crowding, and foul-air theory",
+    "summary": "Thomson describes severe weakness, purple spots and sometimes delirium under the broad label putrid fever. He links it to crowded camps, jails or hospitals and proposes foul air and other historical causes without establishing one disease mechanism.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 138,
+        "label": "Thomson’s original account, printed page 134"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 140,
+        "label": "Thomson’s original account, printed page 136"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes severe weakness, purple spots and sometimes delirium under the broad label putrid fever.",
+      "aliases": [
+        "putrid fever",
+        "malignant fever",
+        "crowding"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 138,
+        "causePage": 138,
+        "treatmentPage": 140,
+        "observed": "Thomson describes severe weakness, purple spots and sometimes delirium under the broad label putrid fever.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He links it to crowded camps, jails or hospitals and proposes foul air and other historical causes without establishing one disease mechanism.",
+        "approach": "The account emphasizes quiet and cleanliness along with treatments selected according to the period fever classification."
+      }
+    ]
+  },
+  {
+    "id": "remitting-v-intermitting-thomson",
+    "category": "conditions",
+    "title": "Remitting fever versus completely intermitting ague",
+    "summary": "Thomson distinguishes abatement with some fever remaining from the interval entirely free of symptoms that he calls intermittent. He associates ague with marshy places and proposes putrid vapor, a historic hypothesis rather than a demonstrated cause.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 149,
+        "label": "Thomson’s original account, printed page 145"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 150,
+        "label": "Thomson’s original account, printed page 146"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 152,
+        "label": "Thomson’s original account, printed page 148"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes abatement with some fever remaining from the interval entirely free of symptoms that he calls intermittent.",
+      "aliases": [
+        "remittent fever",
+        "intermittent fever",
+        "ague",
+        "bark"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 149,
+        "causePage": 150,
+        "treatmentPage": 152,
+        "observed": "Thomson distinguishes abatement with some fever remaining from the interval entirely free of symptoms that he calls intermittent.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He associates ague with marshy places and proposes putrid vapor, a historic hypothesis rather than a demonstrated cause.",
+        "approach": "The account describes Peruvian bark and other period attempts to interrupt recurring fits."
+      }
+    ]
+  },
+  {
+    "id": "child-bed-cause-dispute-thomson",
+    "category": "conditions",
+    "title": "The child-bed fever dispute in Thomson and Denman",
+    "summary": "This account distinguishes serious postpartum fever from ordinary milk fever and notes variations in timing and severity. Thomson records disputed uterine or peritoneal inflammation and theories about obstructed milk or postpartum discharge. He does not resolve the dispute.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 157,
+        "label": "Thomson’s original account, printed page 153"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 159,
+        "label": "Thomson’s original account, printed page 155"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 162,
+        "label": "Thomson’s original account, printed page 158"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "This account distinguishes serious postpartum fever from ordinary milk fever and notes variations in timing and severity.",
+      "aliases": [
+        "child-bed fever",
+        "puerperal fever",
+        "Denman",
+        "milk fever"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 157,
+        "causePage": 159,
+        "treatmentPage": 162,
+        "observed": "This account distinguishes serious postpartum fever from ordinary milk fever and notes variations in timing and severity.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "Thomson records disputed uterine or peritoneal inflammation and theories about obstructed milk or postpartum discharge. He does not resolve the dispute.",
+        "approach": "He quotes Denman’s criticism of heavy bloodletting and emphasizes the need for skilled assessment."
+      }
+    ]
+  },
+  {
+    "id": "erysipelas-thomson",
+    "category": "conditions",
+    "title": "St. Anthony’s fire: site, recurrence, and color changes",
+    "summary": "Thomson describes painful swelling most often on the face or legs and discusses how color changed in milder or severe cases. He suggests humoral sharpness and blocked discharges, which are historical explanations, and notes cold after warmth as a suspected trigger.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 165,
+        "label": "Thomson’s original account, printed page 161"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 166,
+        "label": "Thomson’s original account, printed page 162"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 167,
+        "label": "Thomson’s original account, printed page 163"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson describes painful swelling most often on the face or legs and discusses how color changed in milder or severe cases.",
+      "aliases": [
+        "erysipelas",
+        "St Anthony’s fire",
+        "blight"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 165,
+        "causePage": 166,
+        "treatmentPage": 167,
+        "observed": "Thomson describes painful swelling most often on the face or legs and discusses how color changed in milder or severe cases.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He suggests humoral sharpness and blocked discharges, which are historical explanations, and notes cold after warmth as a suspected trigger.",
+        "approach": "Thomson distinguishes signs of progression before describing different now-historical approaches."
+      }
+    ]
+  },
+  {
+    "id": "quinsy-thomson",
+    "category": "conditions",
+    "title": "Ordinary quinsy and danger from throat obstruction",
+    "summary": "Thomson distinguishes tonsillar redness and difficult swallowing from spread toward the windpipe that could obstruct breathing. He proposes checked perspiration or cold exposure as contributors; his period label does not settle a modern diagnosis.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 173,
+        "label": "Thomson’s original account, printed page 169"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 175,
+        "label": "Thomson’s original account, printed page 171"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes tonsillar redness and difficult swallowing from spread toward the windpipe that could obstruct breathing.",
+      "aliases": [
+        "quinsy",
+        "tonsillitis",
+        "throat obstruction"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 173,
+        "causePage": 173,
+        "treatmentPage": 175,
+        "observed": "Thomson distinguishes tonsillar redness and difficult swallowing from spread toward the windpipe that could obstruct breathing.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He proposes checked perspiration or cold exposure as contributors; his period label does not settle a modern diagnosis.",
+        "approach": "He records historical escalation when breathing was threatened, with no procedures reproduced."
+      }
+    ]
+  },
+  {
+    "id": "malignant-sore-throat-thomson",
+    "category": "conditions",
+    "title": "Malignant ulcerous sore throat and contagiousness",
+    "summary": "Thomson distinguishes this illness from ordinary quinsy by dark swelling, ulcers or sloughs, sudden weakness, and early changes in alertness. He regards it as contagious but attributes its origin to putrid-fever conditions such as unwholesome air and food.",
+    "refs": [
+      {
+        "book": "thomson-1802",
+        "page": 176,
+        "label": "Thomson’s original account, printed page 172"
+      },
+      {
+        "book": "thomson-1802",
+        "page": 177,
+        "label": "Thomson’s original account, printed page 173"
+      }
+    ],
+    "reference": {
+      "kind": "Historical ailment",
+      "meaning": "Thomson distinguishes this illness from ordinary quinsy by dark swelling, ulcers or sloughs, sudden weakness, and early changes in alertness.",
+      "aliases": [
+        "angina maligna",
+        "cynanche maligna",
+        "ulcerous sore throat"
+      ]
+    },
+    "historicalAccounts": [
+      {
+        "book": "thomson-1802",
+        "descriptionPage": 176,
+        "causePage": 176,
+        "treatmentPage": 177,
+        "observed": "Thomson distinguishes this illness from ordinary quinsy by dark swelling, ulcers or sloughs, sudden weakness, and early changes in alertness.",
+        "causeLabel": "Explanation in Thomson’s account",
+        "cause": "He regards it as contagious but attributes its origin to putrid-fever conditions such as unwholesome air and food.",
+        "approach": "He opposes bleeding because of weakness and records period supportive measures."
+      }
+    ]
   }
 ]
