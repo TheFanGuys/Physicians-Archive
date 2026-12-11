@@ -342,51 +342,51 @@
   {
     "id": "bigelow-from-field-to-plate",
     "category": "physicians",
-    "title": "Jacob Bigelow: From field sketches to colored plates",
-    "summary": "Bigelow designed each entry to combine botanical description, his chemical observations where available, and a record of medical use from observation or other writers. He criticized writers who recorded successes but suppressed failed experiments. His plants were engraved mostly from his own drawings, with close studies of flower and fruit for students. In Volume II he records that a thousand copies were printed despite the expense of coloring and explains how other researchers sent specimens and observations.",
+    "title": "How Bigelow made his colored plant plates",
+    "summary": "Bigelow began with original drawings, principally his own. Engravers used those drawings, and each plate added dissections of flowers and fruit so students could compare parts that a view of the whole plant could hide. In Volume II he reported printing 1,000 copies and pricing them on the assumption that nearly the entire edition would sell. His preface also warns against medical authors reporting favorable experiments while suppressing their failures.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 9,
-        "label": "Plan for the work"
+        "label": "Original source, leaf 9"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 10,
-        "label": "Drawings and engraving"
+        "label": "Original source, leaf 10"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 3,
-        "label": "Printing and circulation"
+        "label": "Original source, leaf 3"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 4,
-        "label": "Drawings and original observations"
+        "label": "Original source, leaf 4"
       }
     ]
   },
   {
     "id": "bigelow-bloodroot",
     "category": "botanicals",
-    "title": "Bloodroot: A spring flower with several names",
-    "summary": "Bigelow distinguishes the rhizome’s brownish-red exterior from the bright orange juice it releases when cut. His account describes a white spring flower and one broad, round-lobed leaf; he also notes that the next season’s leaf and flower are already formed inside the bud. Search for bloodroot, puccoon, red root, or Sanguinaria canadensis when comparing the books. Rafinesque’s Plate 83 and the Gardner–Aylworth description give two independent points of comparison; period reports of use are separate from botanical identification.",
+    "title": "Bloodroot: the orange sap behind the name",
+    "summary": "Bigelow described the outside of bloodroot’s fleshy underground stem as brown-red, the inside as pale, and the juice from a fresh cut as bright orange. A rolled young leaf enfolds the flower stalk as it comes up. Bigelow’s notes put flowering in Carolina in March and in New England toward the end of April. His chapter calls the same plant bloodroot, puccoon, and red root; follow the scientific name Sanguinaria canadensis when comparing books.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 74,
-        "label": "Bloodroot entry"
+        "label": "Original source, leaf 74"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 75,
-        "label": "Color of the root and juice"
+        "label": "Original source, leaf 75"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 208,
-        "label": "“Red root” in the English index"
+        "label": "Original source, leaf 208"
       },
       {
         "book": "rafinesque-1828",
@@ -403,11 +403,6 @@
         "book": "gardner-aylworth-1836",
         "page": 38,
         "label": "Blood root entry"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 80,
-        "label": "Historical claims in lung and liver complaints"
       }
     ],
     "botanical": {
@@ -438,18 +433,23 @@
   {
     "id": "bigelow-winter-green",
     "category": "botanicals",
-    "title": "Pipsissewa, the plant Bigelow called “winter green”",
-    "summary": "Bigelow used Linnaeus’s Pyrola umbellata for the plant now called pipsissewa (Chimaphila umbellata). He disputed the proposed separation of the genus, noting that the flower does have a style and that the anthers, like those of Pyrola, release pollen through two pores. Scudder’s printed heading spells the genus Chimaphilla; Rafinesque treats Chimaphila as a subdivision of Pyrola. Those spellings find the same historical subject, but “wintergreen” alone can also turn up the unrelated Gaultheria procumbens.",
+    "title": "Why Bigelow called pipsissewa ‘winter green’",
+    "summary": "Bigelow kept pipsissewa under Pyrola umbellata even though other botanists had moved it into Chimaphila. He disputed two features used to justify the move: he found a short style beneath the stigma and anthers opening through two tubular pores, as in other Pyrola. The naming matters because his separate Gaultheria chapter is about eastern teaberry, another plant readers may know as wintergreen.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 13,
-        "label": "“Winter Green” heading"
+        "label": "Original source, leaf 13"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 14,
-        "label": "Pyrola and Chimaphila"
+        "label": "Original source, leaf 14"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 26,
+        "label": "Original source, leaf 26"
       },
       {
         "book": "scudder-1870",
@@ -460,11 +460,6 @@
         "book": "rafinesque-1828",
         "page": 407,
         "label": "Rafinesque’s subdivision of Pyrola"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 19,
-        "label": "Urinary complaints and dropsy"
       },
       {
         "book": "scudder-1870",
@@ -501,23 +496,23 @@
   {
     "id": "buckbean-plate",
     "category": "botanicals",
-    "title": "Buckbean: Reading Bigelow’s Plate XLVI",
-    "summary": "The wetland plant also called marsh trefoil has three broad leaflets at the end of each leaf stalk. Use Bigelow’s numbered key to read the whole flowering plant as Fig. 1; the studies beneath it show a calyx (the outer floral envelope), individual petal, stamen, style and fruit. Rafinesque’s entry, indexed as Menyanthes verna, and his separate Plate 63 provide a second historical view. The records of fever use are historical and distinct from the two authors’ plant descriptions.",
+    "title": "Buckbean: three leaflets and a fringed flower",
+    "summary": "Bigelow found buckbean in bogs and along ponds and brooks. The underground stem spreads horizontally, with scars where older leaf stalks broke off. Each leaf has three leaflets. In Plate XLVI, Figure 3 isolates a petal to show the hairs on its inner surface, a feature easier to see there than on the whole flower cluster. Bigelow compared European and North American specimens and could distinguish them only by the smaller size of the American material he saw.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 58,
-        "label": "Buckbean entry"
+        "label": "Original source, leaf 58"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 59,
-        "label": "Habitat and plant description"
+        "label": "Original source, leaf 59"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 63,
-        "label": "Numbered key to the plate"
+        "label": "Original source, leaf 63"
       },
       {
         "book": "rafinesque-1828",
@@ -529,11 +524,6 @@
         "page": 623,
         "label": "Rafinesque’s buckbean plate (No. 63)",
         "view": "plate"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 61,
-        "label": "Intermittent and remittent fevers"
       },
       {
         "book": "rafinesque-1828",
@@ -576,18 +566,23 @@
   {
     "id": "bigelow-index",
     "category": "botanicals",
-    "title": "Bigelow’s plant index: names, plates, volumes, and pages",
-    "summary": "Bigelow published entries as suitable specimens were available and the observations and drawings were ready. Consequently, the three volumes are not in alphabetical order. The English index in Volume III supplies the plate number, volume, and printed page; it also redirects alternate names rather than listing the same plant twice. For example, it sends Buttercup to Bulbous Crowfoot and Bone set to Thorough wort. The printed page number in the book need not be the digital reader’s image number.",
+    "title": "Why Bigelow’s plants aren’t in alphabetical order",
+    "summary": "Bigelow published plants when his drawings and observations were ready, so a flowering specimen could be drawn in its season instead of rushed to fit a predetermined order. The English index in Volume III puts the names back in alphabetical order and gives the plate, volume, and printed page. Sometimes it sends you to another name altogether: look up ‘Bone set’ to find ‘Thorough wort,’ or ‘Poplar’ to find ‘Tulip tree.’",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 2,
-        "label": "Why entries were published out of order"
+        "label": "Original source, leaf 2"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 206,
-        "label": "English index"
+        "label": "Original source, leaf 206"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Original source, leaf 208"
       }
     ]
   },
@@ -3012,23 +3007,23 @@
   {
     "id": "american-ginseng",
     "category": "botanicals",
-    "title": "American ginseng",
-    "summary": "Bigelow starts with accounts of the root’s high value in Chinese trade. He discusses the missionary Jartoux’s drawing and description as evidence used in the later search for a similar American plant. Plate XXIX puts the root beside much smaller botanical features: a magnified flower, an umbel with flowers and developing fruit, and a close view of the ovary, calyx and styles. The picture shows why the plant cannot be identified by the traded root alone.",
+    "title": "American ginseng: Bigelow’s plate and the Asian comparison",
+    "summary": "Look at Figures 3 and 5 of Plate XXIX. Figure 3 shows a flowering cluster with the outer fruits already nearly grown; Figure 5 shows the root separately. Bigelow introduced the plant with Father Jartoux’s account of ginseng gathering in Asia, but that part of the chapter is historical background, not a first-hand description of the American specimen. The plate is the place to check which plant Bigelow illustrates.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 87,
-        "label": "Bigelow’s opening historical account"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 102,
-        "label": "Plate XXIX and its labeled parts"
+        "label": "Original source, leaf 87"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 91,
-        "label": "Historical reputation as a general remedy"
+        "label": "Original source, leaf 91"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 102,
+        "label": "Original source, leaf 102"
       }
     ],
     "reference": {
@@ -3054,28 +3049,28 @@
   {
     "id": "mayapple",
     "category": "botanicals",
-    "title": "Mayapple",
-    "summary": "Bigelow describes colonies of May apple in low shade and links their spreading habit to the underground stems. His heading gives the scientific name Podophyllum peltatum and notes the American name ‘mandrake,’ not a reference to the European Mandragora. Scudder uses Podophyllum as a pharmacy heading where it is the underground material, not the whole plant, that is being discussed. Older cathartic uses are distinct from identification; the historical preparations are not safe home recipes.",
+    "title": "Mayapple: the American ‘mandrake’ and the Shakers",
+    "summary": "Bigelow says mayapple grows in patches because its underground stems creep and multiply. He describes the flower giving way to a many-seeded yellowish fruit. In print it also went by ‘mandrake,’ a shared name that can send a reader to a different plant. His account of an Albany physician crediting the Lebanon, New York, Shakers with a commercial extract documents the role of Shaker drug suppliers in early American pharmacy.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 33,
-        "label": "Bigelow’s May Apple monograph"
+        "label": "Original source, leaf 33"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 36,
+        "label": "Original source, leaf 36"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 38,
+        "label": "Original source, leaf 38"
       },
       {
         "book": "scudder-1870",
         "page": 183,
         "label": "Podophyllum in Scudder"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 36,
-        "label": "Cathartic use"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 38,
-        "label": "Shaker dispensary practice"
       }
     ],
     "reference": {
@@ -3110,23 +3105,23 @@
   {
     "id": "cranesbill",
     "category": "botanicals",
-    "title": "Wild geranium (cranesbill)",
-    "summary": "Under Geranium maculatum, Bigelow starts with the familiar beaked seed vessel and explains why the older broad Geranium group had been divided into Geranium, Pelargonium and Erodium. Many familiar cultivated ‘geraniums’ were placed in Pelargonium. Scudder’s separate entry deals with tannin-bearing material in the pharmacy and questions its reputation. Same common word, different botanical or medical question.",
+    "title": "Wild cranesbill: from beaked fruit to an ink test",
+    "summary": "Bigelow distinguishes true geraniums from the pelargoniums grown in gardens: both had been grouped under Geranium, but he describes true geraniums as having regular flowers and ten stamens. His experiments on wild cranesbill root yielded a dark liquid that wrote like ink, then dried to dull brown after several days. He took the iron reaction as evidence of tannin and gallic acid, helping explain why he classed the root as an astringent.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 83,
-        "label": "Botanical meaning of geranium"
+        "label": "Original source, leaf 83"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 88,
+        "label": "Original source, leaf 88"
       },
       {
         "book": "scudder-1870",
         "page": 136,
         "label": "Scudder’s discussion of cranesbill"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 88,
-        "label": "Persistent discharges"
       }
     ],
     "reference": {
@@ -3158,23 +3153,23 @@
   {
     "id": "blue-flag",
     "category": "botanicals",
-    "title": "Northern blue flag",
-    "summary": "Bigelow calls Iris versicolor ‘Blue Flag’ or ‘Flower de luce.’ He compares two older Dillenius figures with differently shaped styles and notes that flower color and stigma shape varied enough to muddy the distinction from Iris virginica. Scudder’s separate concern is the quality of material sold dried under the name. The illustrations help a reader see why a loose trade name and a particular iris species are not equivalent.",
+    "title": "Northern blue flag: why a strong effect didn’t impress Bigelow",
+    "summary": "Bigelow found that the characteristics used to separate Iris versicolor from Iris virginica could point either way: his specimen matched the former in one botanist’s catalog but resembled the latter in its stem. He was more decisive about the root’s adverse effects. It acted strongly on the bowels, but caused nausea he likened to seasickness and sometimes hours of weakness, so he doubted it would become a preferred purgative.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 161,
-        "label": "Bigelow’s historical identification"
+        "label": "Original source, leaf 161"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 165,
+        "label": "Original source, leaf 165"
       },
       {
         "book": "scudder-1870",
         "page": 152,
         "label": "Scudder on commercial material"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 165,
-        "label": "Cathartic use"
       }
     ],
     "reference": {
@@ -3201,23 +3196,23 @@
   {
     "id": "butternut",
     "category": "botanicals",
-    "title": "Butternut",
-    "summary": "Bigelow’s Juglans cinerea chapter treats butternut as more than a timber tree: he discusses the fruit, bark and juices and describes its range in northern, middle and western country. The historical dispensary passages focus on bark extract as an old laxative, separating that use from the tree’s other products. Scudder’s recollection shows how strong some preparations were; these medicinal records are not interchangeable with ordinary use of the nuts.",
+    "title": "Butternut bark: a homegrown substitute in the Revolution",
+    "summary": "Bigelow’s butternut entry records a change in supply: during the American Revolution, army surgeons turned to the locally available extract when imported drugs were scarce. Some practitioners credited it with treating dysentery, but Bigelow’s conclusion from his own trials was narrower: it acted as a laxative. The example shows why wartime use and a physician’s own observations aren’t the same kind of evidence.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 122,
-        "label": "Bigelow’s Butternut monograph"
+        "label": "Original source, leaf 122"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 126,
+        "label": "Original source, leaf 126"
       },
       {
         "book": "scudder-1870",
         "page": 154,
         "label": "Scudder’s recollection of older practice"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 126,
-        "label": "Constipation and earlier dysentery claims"
       }
     ],
     "reference": {
@@ -3251,23 +3246,23 @@
   {
     "id": "sassafras",
     "category": "botanicals",
-    "title": "Sassafras",
-    "summary": "Bigelow files sassafras under Laurus Sassafras, an older name for the tree now called Sassafras albidum. He describes the distinctive leaves and spicy bark and notes that its former medical reputation helped make it costly. Later in the entry he rejects the idea of a specific cure for syphilis. Scudder’s use of the same older heading helps a reader trace the word without perpetuating the earlier reputation.",
+    "title": "Sassafras bark and pith: two different materials",
+    "summary": "Bigelow attributed the tree’s familiar spicy smell to a volatile oil in its bark. The pith and bark of young twigs contained a different material: a mucilage that made water stringy like egg white. He recorded that sassafras had once commanded extravagant prices as a cure, but specifically rejected its older reputation as a remedy for syphilis.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 151,
-        "label": "Bigelow on the range of the tree"
+        "label": "Original source, leaf 151"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 155,
+        "label": "Original source, leaf 155"
       },
       {
         "book": "scudder-1870",
         "page": 155,
         "label": "Scudder under Laurus Sassafras"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 155,
-        "label": "Rheumatism, dropsy, and syphilis claims"
       }
     ],
     "reference": {
@@ -3294,23 +3289,23 @@
   {
     "id": "seneca-snakeroot",
     "category": "botanicals",
-    "title": "Seneca snakeroot",
-    "summary": "Bigelow identifies Seneca snakeroot as Polygala senega and says the specimen for Plate XXX came from Lake Champlain. One identifying feature is the five-part calyx with two colored, winglike pieces. He describes the root as a regular article of trade, but his account of historical use includes reservations about irritation. Scudder files the same plant as ‘Senega.’ The word ‘snakeroot’ is not enough by itself to identify a plant.",
+    "title": "Seneca snakeroot: the Lake Champlain specimen",
+    "summary": "Bigelow’s drawing of Polygala senega came from Lake Champlain. He describes two of the calyx’s five parts as colored and wing-shaped. His history of its use for asthma records a point of disagreement with broad endorsements: physician Robert Bree reported it too irritating in the attacks of younger patients he saw, even while favoring it for some older patients. That distinction concerns historical case reports, not a rule for treating asthma.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 104,
-        "label": "Bigelow’s Seneca Snake Root"
+        "label": "Original source, leaf 104"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 108,
+        "label": "Original source, leaf 108"
       },
       {
         "book": "scudder-1870",
         "page": 186,
         "label": "Scudder’s Senega entry"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 108,
-        "label": "Asthma and airway complaints"
       }
     ],
     "reference": {
@@ -3343,23 +3338,23 @@
   {
     "id": "virginia-snakeroot",
     "category": "botanicals",
-    "title": "Virginia snakeroot",
-    "summary": "Virginia snakeroot is Bigelow’s Aristolochia serpentaria, whereas Seneca snakeroot is Polygala senega. The English term ‘snakeroot’ attached to both does not make them relatives or interchangeable ingredients. Read the historical root-use reports under each Latin heading; do not use the old remedy name to choose a plant.",
+    "title": "Virginia snakeroot and Seneca snakeroot are different plants",
+    "summary": "Bigelow placed Virginia snakeroot, Aristolochia serpentaria, and Seneca snakeroot, Polygala senega, in separate chapters. His Virginia entry traces the snakebite reputation to an account Cornutus published in 1635, rather than presenting his own observed antidote. He also describes its former use for fevers and criticizes indiscriminate prescribing early in a fever. The shared name is not a sound basis for identification or use.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 87,
-        "label": "Bigelow’s Virginia Snakeroot monograph"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 104,
-        "label": "Separate Seneca snakeroot monograph"
+        "label": "Original source, leaf 87"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 92,
-        "label": "Fevers"
+        "label": "Original source, leaf 92"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 104,
+        "label": "Original source, leaf 104"
       }
     ],
     "reference": {
@@ -3385,28 +3380,28 @@
   {
     "id": "skunk-cabbage",
     "category": "botanicals",
-    "title": "Eastern skunk cabbage",
-    "summary": "Bigelow’s eastern skunk cabbage appears early enough for the flowering structure to be a better initial clue than mature foliage. The illustrated key distinguishes the enclosing hood (spathe) from the flower-bearing head inside it. Scudder’s Symplocarpus entry records how poorly some older reports separated the plant’s effects; the figure helps with identification, not with judging effectiveness.",
+    "title": "Skunk cabbage: the flower inside the hood",
+    "summary": "The spathe is the hood; the spadix is the flower-bearing structure inside it. Bigelow’s Plate XXIV removes the spadix to show it in isolation and cuts away a quarter of the fruiting head to expose the seeds. He lists this as one of the earliest plants to flower after winter. His medical discussion records that early practitioners inferred effects from its strong smell, comparing it with the pungent gum asafoetida.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 42,
-        "label": "Opening account of skunk cabbage"
+        "label": "Original source, leaf 42"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 48,
+        "label": "Original source, leaf 48"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 51,
-        "label": "Flower structures in the plate key"
+        "label": "Original source, leaf 51"
       },
       {
         "book": "scudder-1870",
         "page": 236,
         "label": "Scudder’s reservations about reports"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 48,
-        "label": "Asthma and spasmodic complaints"
       }
     ],
     "reference": {
@@ -3433,28 +3428,28 @@
   {
     "id": "wax-myrtle",
     "category": "botanicals",
-    "title": "Wax myrtle",
-    "summary": "In Bigelow’s English index, both bayberry and candleberry lead to wax myrtle. The plate shows separate flowering and fruiting structures, helping explain why the wax-bearing fruit gave the shrub one common name. In Scudder’s Bayberry entry the subject is the bark. These pages concern different parts and uses of the plant, so the index redirect is a name equivalence, not an ingredient equivalence.",
+    "title": "Wax myrtle: what Bigelow actually valued",
+    "summary": "Bigelow compared competing accounts of American wax myrtles. Michaux grouped variable plants as one species, while Pursh named three wax-bearing species. Bigelow noted how much height and leaf shape could vary with habitat. At the end of the chapter he judged the shrub more interesting chemically than medically, pointing particularly to aromatic water from the berries and practical uses of the wax.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 31,
-        "label": "Wax myrtle in Bigelow"
+        "label": "Original source, leaf 31"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 41,
+        "label": "Original source, leaf 41"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 42,
-        "label": "Fruiting branch and flowers"
+        "label": "Original source, leaf 42"
       },
       {
         "book": "scudder-1870",
         "page": 169,
         "label": "Bayberry in Scudder"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 41,
-        "label": "Pharmacy rather than treatment"
       }
     ],
     "reference": {
@@ -3489,23 +3484,23 @@
   {
     "id": "goldthread",
     "category": "botanicals",
-    "title": "Goldthread",
-    "summary": "Bigelow describes goldthread (Coptis trifolia) as a small evergreen of damp sphagnum bogs shaded by northern conifers. He also records finding it in watery rock crevices on exposed mountains, including Ascutney and the White Mountains. The thin yellow underground stems give it its English name. That feature is not enough to identify it as goldenseal, a plant treated separately under Hydrastis.",
+    "title": "Goldthread: Bigelow’s bitter from northern bogs",
+    "summary": "Bigelow gathered this small evergreen in wet ground high in Vermont and New Hampshire, not just in shaded sphagnum swamps. In his medical classification it was a simple bitter: unlike aromatic or astringent remedies, he said it supplied bitterness without those other qualities. He grouped it with gentian and quassia and described reports of use for indigestion and in convalescence. His trials were informal observations rather than controlled comparisons.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 56,
-        "label": "Bigelow’s Gold Thread monograph"
+        "label": "Original source, leaf 56"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 61,
+        "label": "Original source, leaf 61"
       },
       {
         "book": "scudder-1870",
         "page": 145,
         "label": "Contrast with Scudder’s Golden Seal"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 61,
-        "label": "Digestive complaints and convalescence"
       }
     ],
     "reference": {
@@ -3570,23 +3565,23 @@
   {
     "id": "tulip-tree",
     "category": "botanicals",
-    "title": "Tulip tree",
-    "summary": "Bigelow’s Liriodendron tulipifera combines a tall timber tree with conspicuous foliage, large variegated flowers and aromatic bark. He emphasizes its importance in forests of the Middle and Western States and records a more limited range in New England. His index uses ‘poplar’ for tulip tree, a historical common name that does not make it a true Populus. The scientific heading and flower figure are the clearer identifiers.",
+    "title": "Tulip tree: the ‘poplar’ in Bigelow’s index",
+    "summary": "Bigelow’s English index sends ‘Poplar’ to tulip tree, Liriodendron tulipifera. In the chapter he records the wood’s use for carving, furniture, and indoor joinery where pine was scarce. The aromatic bark had a reputation for intermittent fever, but he remarks that many tonics shared that claim, so it was not much of a distinction. His own observation was limited to its use as a stomachic, a preparation intended to aid digestion.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 113,
-        "label": "Description under Liriodendron"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 208,
-        "label": "English index redirects poplar"
+        "label": "Original source, leaf 113"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 118,
-        "label": "Intermittent fever and chronic rheumatism"
+        "label": "Original source, leaf 118"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Original source, leaf 208"
       }
     ],
     "reference": {
@@ -3614,23 +3609,23 @@
   {
     "id": "sweetbay-magnolia",
     "category": "botanicals",
-    "title": "Sweetbay magnolia",
-    "summary": "Bigelow’s ‘Small Magnolia’ and Scudder’s Magnolia glauca point readers to the plant now called sweetbay magnolia (Magnolia virginiana). Scudder explicitly distinguishes it from another magnolia rather than assuming that one species’ bark represents all of them. Read the Latin heading, not just ‘magnolia,’ when tracing the old observations.",
+    "title": "Sweetbay magnolia: bark, seeds, and cones in the historical record",
+    "summary": "Bigelow calls sweetbay ‘Small Magnolia’ and prints the older name Magnolia glauca. Unlike the family’s towering species, he describes this as relatively modest in stature and especially widespread near the coast. He says historical practitioners used not just the bark but also the seeds and cones for chronic rheumatism; the bark also appears in his account of attempts to treat recurring fever and chills.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 71,
-        "label": "Small Magnolia in Bigelow"
+        "label": "Original source, leaf 71"
+      },
+      {
+        "book": "bigelow-1818-v2",
+        "page": 75,
+        "label": "Original source, leaf 75"
       },
       {
         "book": "scudder-1870",
         "page": 165,
         "label": "Magnolia in Scudder"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 75,
-        "label": "Chronic rheumatism and intermittent fevers"
       }
     ],
     "reference": {
@@ -3658,28 +3653,28 @@
   {
     "id": "eastern-redcedar",
     "category": "botanicals",
-    "title": "Eastern redcedar",
-    "summary": "Bigelow’s red cedar is Juniperus virginiana. His index sends ‘savin’ to this tree, but the neighboring Juniperus communis chapter is deliberately separate. The shared genus explains part of the resemblance; the English ‘cedar’ and ‘savin’ labels are less exact and were not used uniformly across old herbals.",
+    "title": "Eastern redcedar: why the old index says ‘savin’",
+    "summary": "Eastern redcedar is Juniperus virginiana, the tree Bigelow contrasts with the low, sprawling common juniper. His index sends ‘Savin’ to redcedar because that common name circulated in America. He explains that apothecaries used it in place of European savin because of resemblance and the shared name, not because the two were botanically identical.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
-        "page": 51,
-        "label": "Red Cedar heading"
-      },
-      {
-        "book": "bigelow-1820-v3",
         "page": 44,
-        "label": "Adjacent Common Juniper monograph"
+        "label": "Original source, leaf 44"
       },
       {
         "book": "bigelow-1820-v3",
-        "page": 208,
-        "label": "Savin cross-reference"
+        "page": 51,
+        "label": "Original source, leaf 51"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 54,
-        "label": "Historical substitution for savin"
+        "label": "Original source, leaf 54"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Original source, leaf 208"
       }
     ],
     "reference": {
@@ -3706,23 +3701,18 @@
   {
     "id": "common-juniper",
     "category": "botanicals",
-    "title": "Common juniper",
-    "summary": "Under Juniperus communis, Bigelow describes the low, spreading form he knew in America. The figure’s key puts a fruiting branch beside a separate pollen-bearing twig; the berry-like structures are juniper cones. This chapter and the subsequent red cedar chapter depict separate species even when an older formula calls both ‘juniper’ or ‘savin.’",
+    "title": "Common juniper: a spreading shrub, not eastern redcedar",
+    "summary": "Bigelow observed that the common juniper he encountered in the northern states crept outward, rooting from its branches so a patch could persist even after its original center died. He compared European specimens and saw no reason to name the prostrate American form a separate species. Plate XLIV shows a fruiting branch and, separately, a twig and details of its pollen-bearing structures.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 44,
-        "label": "Common Juniper in Bigelow"
+        "label": "Original source, leaf 44"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 49,
-        "label": "Key to the fruiting and flowering branches"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 47,
-        "label": "Dropsy and diuretic use"
+        "label": "Original source, leaf 49"
       }
     ],
     "reference": {
@@ -3748,23 +3738,23 @@
   {
     "id": "flowering-dogwood",
     "category": "botanicals",
-    "title": "Flowering dogwood",
-    "summary": "Bigelow’s flowering dogwood is Cornus florida. The index’s ‘poison dogwood,’ however, sends readers to poison sumach, a completely different plant. Bigelow himself calls out that ambiguity in the sumach chapter. Searching Cornus makes the intended tree easier to find than relying on ‘dogwood’ by itself.",
+    "title": "Flowering dogwood: the showy parts and the bark comparison",
+    "summary": "Bigelow describes the showy white parts as a surround far larger than the true flower cluster. Historical investigators compared its bark with Peruvian bark and measured effects such as pulse and body warmth, then separately cited physicians’ reports about intermittent fevers. Those are different observations: a change in pulse does not show that the barks treat the same illness. ‘Poison dogwood’ in his index refers instead to poison sumac.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
         "page": 78,
-        "label": "Dogwood in Bigelow"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 208,
-        "label": "Poison dogwood in the index"
+        "label": "Original source, leaf 78"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 84,
-        "label": "An alternative to cinchona"
+        "label": "Original source, leaf 84"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 208,
+        "label": "Original source, leaf 208"
       },
       {
         "book": "bigelow-1817-v1",
@@ -3796,23 +3786,18 @@
   {
     "id": "poison-sumac",
     "category": "botanicals",
-    "title": "Poison sumac",
-    "summary": "Bigelow describes smooth foliage and swamp habitat under Rhus vernix, now Toxicodendron vernix. He records poison tree, poison wood and poison ash, and says it was called ‘dogwood’ in Massachusetts. He immediately contrasts that local usage with Cornus florida. The name ‘poison sumach’ is not a cue to handle the plant for identification; the historical plate and habitat are better ways to understand the entry.",
+    "title": "Poison sumac: the ‘poison dogwood’ in Bigelow’s index",
+    "summary": "When Bigelow says ‘poison dogwood,’ his index points to poison sumac, not the familiar flowering dogwood. His case description follows the skin reaction over time: itching and swelling of the hands or face, then small fluid-filled blisters that could merge and crust over. He noticed that people differed markedly in how strongly they reacted.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
-        "page": 97,
-        "label": "Poison Sumach or Dogwood"
+        "page": 105,
+        "label": "Original source, leaf 105"
       },
       {
         "book": "bigelow-1820-v3",
         "page": 208,
-        "label": "Historical common-name cross-references"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 105,
-        "label": "A historical account of contact poisoning"
+        "label": "Original source, leaf 208"
       }
     ],
     "reference": {
@@ -3840,28 +3825,28 @@
   {
     "id": "poison-hemlock-names",
     "category": "botanicals",
-    "title": "Poison hemlock and water hemlock",
-    "summary": "Bigelow labels poison hemlock Conium maculatum and spotted water hemlock Cicuta maculata (‘American Hemlock’). He introduces the former through its historical reputation as a poison and discusses the latter beside an allied European water species. Both are poisonous flowering herbs, not the eastern hemlock conifer Tsuga canadensis. The three headings show why plain ‘hemlock’ is not a usable identification.",
+    "title": "Poison hemlock and water hemlock: two different plants",
+    "summary": "Bigelow’s ‘Hemlock’ is Conium maculatum, the plant he connects with ancient accounts of poison in Athens. His ‘American Hemlock’ is Cicuta maculata, a wet-meadow plant he also records under ‘snakeweed.’ He reports fatal accidental ingestion of the latter by children. A chapter indexed under ‘hemlock’ can therefore be about a different plant, and neither of these herbs is the evergreen hemlock tree.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 114,
-        "label": "Bigelow’s Conium monograph"
+        "label": "Original source, leaf 114"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 127,
-        "label": "Bigelow’s American Hemlock"
+        "label": "Original source, leaf 127"
+      },
+      {
+        "book": "bigelow-1817-v1",
+        "page": 128,
+        "label": "Original source, leaf 128"
       },
       {
         "book": "king-1905-v1",
         "page": 17,
         "label": "The hemlock tree in the dispensatory"
-      },
-      {
-        "book": "bigelow-1817-v1",
-        "page": 128,
-        "label": "Fatal water-hemlock poisonings"
       }
     ],
     "reference": {
@@ -3888,23 +3873,23 @@
   {
     "id": "boneset",
     "category": "botanicals",
-    "title": "Boneset",
-    "summary": "Bigelow calls the plant Thorough wort (Eupatorium perfoliatum) and lists boneset and crosswort among its names. Opposite leaves join at their bases, so the stem looks as if it passes through a single leaf. He records it flowering from midsummer into September in boggy meadows. Volume III’s English index points ‘Bone set’ to ‘Thorough wort’ rather than listing a second plant.",
+    "title": "Boneset: a name that redirects to thoroughwort",
+    "summary": "Search Bigelow for ‘Thorough wort’ to find boneset. The key field feature is the pair of leaves joined around the stem, making the stem look as though it passes through a single leaf. He cites six cases of recurring fever reported by Dr. Anderson and labels them by the interval between attacks. Bigelow’s own account makes a narrower observation: some fever patients under his care seemed to perspire without becoming noticeably hotter.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 29,
-        "label": "Description of the joined leaves"
-      },
-      {
-        "book": "bigelow-1820-v3",
-        "page": 206,
-        "label": "Boneset cross-reference"
+        "label": "Original source, leaf 29"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 31,
-        "label": "Intermittent fevers"
+        "label": "Original source, leaf 31"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 206,
+        "label": "Original source, leaf 206"
       }
     ],
     "reference": {
@@ -4043,28 +4028,23 @@
   {
     "id": "eastern-teaberry",
     "category": "botanicals",
-    "title": "Eastern teaberry (wintergreen)",
-    "summary": "Bigelow’s teaberry is Gaultheria procumbens, the species often called eastern wintergreen. His nearby ‘Winter Green’ entry is pipsissewa (historically Pyrola umbellata and now Chimaphila umbellata). Use the Latin heading with the plate when borrowing a name from either entry. A single historical term points to two different low evergreen plants.",
+    "title": "Eastern teaberry: Bigelow’s ‘partridge berry’",
+    "summary": "Bigelow called Gaultheria procumbens ‘Partridge Berry’ and noted that it made evergreen beds in dry, sandy or gravelly woodland. His plate separates the outer bracts from the true calyx and shows the fruit opened lengthwise and crosswise. Don’t confuse this chapter with his ‘Winter Green’: Bigelow used that heading for pipsissewa, even though eastern teaberry is now commonly called wintergreen.",
     "refs": [
       {
         "book": "bigelow-1818-v2",
+        "page": 13,
+        "label": "Original source, leaf 13"
+      },
+      {
+        "book": "bigelow-1818-v2",
         "page": 26,
-        "label": "Gaultheria monograph"
+        "label": "Original source, leaf 26"
       },
       {
         "book": "bigelow-1818-v2",
         "page": 32,
-        "label": "Bigelow’s plate key"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 13,
-        "label": "Separate chapter on pipsissewa"
-      },
-      {
-        "book": "bigelow-1818-v2",
-        "page": 31,
-        "label": "Toothache and historical aromatic use"
+        "label": "Original source, leaf 32"
       }
     ],
     "reference": {
@@ -4686,13 +4666,18 @@
   {
     "id": "diaphoretic",
     "category": "preparations",
-    "title": "Diaphoretics",
-    "summary": "Bigelow groups certain plants under ‘diaphoretics,’ a historical classification for materials described as promoting perspiration. He immediately points out the weakness of classifying plants by one supposed effect: many were thought to have more than one action. Scudder’s use of the label for an individual entry shows a different level of description from Bigelow’s table.",
+    "title": "Diaphoretic: a historical name for a sweat-promoting remedy",
+    "summary": "A diaphoretic was an agent thought to promote perspiration. Bigelow lists Virginia snakeroot among diaphoretics and then explains the difficulty of classifying remedies by their effects: one substance may have several. In its separate chapter, he calls that root a tonic as well. ‘Diaphoretic’ describes one intended effect, not a diagnosis or evidence that inducing sweat cured an illness.",
     "refs": [
       {
         "book": "bigelow-1820-v3",
         "page": 4,
-        "label": "Bigelow’s grouped subjects"
+        "label": "Original source, leaf 4"
+      },
+      {
+        "book": "bigelow-1820-v3",
+        "page": 92,
+        "label": "Original source, leaf 92"
       },
       {
         "book": "scudder-1870",
@@ -5855,33 +5840,33 @@
   {
     "id": "bigelow-two-reference-books",
     "category": "physicians",
-    "title": "Bigelow’s Materia Medica and Medical Botany Serve Different Purposes",
-    "summary": "Bigelow’s 1822 Materia Medica explains why standard names matter; Latin headings organize the entries, and the English index offers another way in. In his 1817 American Medical Botany preface he instead promises colored engravings, botanical descriptions, and accounts of his own chemical observations and earlier uses. He explains that Volume I’s illustrations were engraved principally from his own drawings.",
+    "title": "How to choose between Bigelow’s two reference books",
+    "summary": "For a native plant’s illustration, field description, and Bigelow’s own experiments, start with American Medical Botany. For an item named in the U.S. Pharmacopoeia, his 1822 Treatise explains what that official name meant and describes the substance. The Treatise arranges entries by Latin names, so use its English index for an ordinary term such as ‘barley.’ The Botany instead issued illustrated articles as drawings and observations were ready.",
     "refs": [
       {
         "book": "bigelow-1822",
         "page": 9,
-        "label": "Why standard names matter"
+        "label": "Original source, leaf 9"
       },
       {
         "book": "bigelow-1822",
         "page": 21,
-        "label": "How the entries are ordered"
+        "label": "Original source, leaf 21"
       },
       {
         "book": "bigelow-1822",
         "page": 419,
-        "label": "English index"
+        "label": "Original source, leaf 419"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 9,
-        "label": "Medical Botany: plan and intended illustrations"
+        "label": "Original source, leaf 9"
       },
       {
-        "book": "bigelow-1817-v1",
-        "page": 10,
-        "label": "Medical Botany: originals and botanical details"
+        "book": "bigelow-1820-v3",
+        "page": 2,
+        "label": "Original source, leaf 2"
       }
     ],
     "reference": {
@@ -7359,23 +7344,23 @@
   {
     "id": "jack-in-the-pulpit",
     "category": "botanicals",
-    "title": "Jack-in-the-pulpit: the hood and flower spike on Bigelow’s Plate IV",
-    "summary": "Bigelow places dragon root in damp, shaded woods and describes its three leaflets. A separate stalk bears the curved hood, or spathe, over the flower-bearing spadix. Plate IV shows both the full hood and the exposed structures, helping to make sense of the old description.",
+    "title": "Jack-in-the-pulpit: which part is the pulpit?",
+    "summary": "Bigelow’s ‘Dragon root’ is the plant he prints as Arum triphyllum. The hooded spathe is the pulpit, and the shorter, club-shaped spadix inside is Jack. He saw the hood vary markedly in color even among plants growing together, while the long-stalked leaves generally divided into three leaflets. He also described the fresh underground part as too acrid for internal use.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 47,
-        "label": "Opening of the dragon root entry"
+        "label": "Original source, leaf 47"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 49,
-        "label": "Description of spathe and leaves"
+        "label": "Original source, leaf 49"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 53,
-        "label": "Historical use for flatulence and stomach cramps"
+        "label": "Original source, leaf 53"
       }
     ],
     "reference": {
@@ -7411,28 +7396,28 @@
   {
     "id": "bearberry",
     "category": "botanicals",
-    "title": "Bearberry: a trailing evergreen on Bigelow’s plate",
-    "summary": "The plate names bearberry under the historical genus Arbutus. Older stems root as they trail, while young shoots lift a little from the ground. The leathery untoothed leaves widen toward their tips. Bigelow’s discussion of urinary uses includes disputed claims about stones.",
+    "title": "Bearberry: Bigelow distinguished urinary pain from a proven stone",
+    "summary": "Bigelow’s bearberry is a creeping evergreen that roots from its long stems and turns upward mostly at the young tips. In his medical account, colleagues reported relief from symptoms that resembled a urinary stone, but Bigelow questioned whether the patients actually had stones. He found the anecdotes insufficient to say that the plant could break up a stone, even if a patient’s discomfort improved.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 63,
-        "label": "Range and early name"
+        "label": "Original source, leaf 63"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 65,
-        "label": "Trailing stems and evergreen leaves"
+        "label": "Original source, leaf 65"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 70,
-        "label": "Urinary symptoms and disputed stone claims"
+        "label": "Original source, leaf 70"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 71,
-        "label": "An earlier claim for pulmonary consumption"
+        "label": "Original source, leaf 71"
       },
       {
         "book": "king-1905-v2",
@@ -7483,23 +7468,23 @@
   {
     "id": "mountain-laurel",
     "category": "botanicals",
-    "title": "Mountain laurel and its spring-loaded anthers",
-    "summary": "Bigelow explains that the genus name honors botanist Peter Kalm. Each flower holds curved stamens in little pockets around the face; the anthers spring free as the flower matures. The plate pairs a flower cluster with enlarged details. This is not the laurel used as bay seasoning.",
+    "title": "Mountain laurel: a flower with ten little anther pockets",
+    "summary": "Bigelow describes ten depressions inside the open flower. Each catches the tip of a bent stamen, holding its anther until it springs free during flowering. The mechanism is distinct from the shrub’s old reputation as ‘lambkill’: in another part of the chapter he quotes observers describing sheep and cattle becoming ill after eating the leaves, especially when other forage was scarce.",
     "refs": [
       {
         "book": "bigelow-1817-v1",
         "page": 136,
-        "label": "Kalm and the mountain laurel"
+        "label": "Original source, leaf 136"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 138,
-        "label": "Anther pockets and release"
+        "label": "Original source, leaf 138"
       },
       {
         "book": "bigelow-1817-v1",
         "page": 140,
-        "label": "Livestock poisoning reports"
+        "label": "Original source, leaf 140"
       }
     ],
     "reference": {
