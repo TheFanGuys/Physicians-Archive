@@ -6476,8 +6476,8 @@
   {
     "id": "stout-five-schools",
     "category": "physicians",
-    "title": "Stout’s family manual brought five medical schools into one book",
-    "summary": "The title lists allopathic, homeopathic, hydropathic, Eclectic and herbal methods. Stout’s preface explains the plain-language organization, while the separate table at the back groups early symptoms and refers readers to the general index for material it does not list.",
+    "title": "How Stout’s symptom table sent readers into the book",
+    "summary": "The table near the back is an entrance to the manual, not a complete list of signs. Stout explicitly selects findings from the beginning of an illness. For nettle rash it highlights raised spots and tingling; the full chapter tells how the patches may move. If an illness is absent from the table, he sends readers to the general index instead.",
     "refs": [
       {
         "book": "stout-1885",
@@ -25984,23 +25984,23 @@
   {
     "id": "bantingism-1860s-mcgregor-1890",
     "category": "nutrition",
-    "title": "William Banting’s dietary experiment",
-    "summary": "The book compares William Banting’s ordinary diet with the changes he credited for losing weight. It then questions whether the same restrictions and reliance on animal foods would be right for everyone; one person’s report did not settle that question.",
+    "title": "What William Banting Changed, and Why Robertson Wouldn’t Generalize It",
+    "summary": "Robertson prints an ordinary day from Banting’s new diet: meat or fish remained prominent, while bread, potatoes and sweets were sharply reduced. Banting reported losing weight, but the manual objects to the severity of the restriction and to the considerable wine and spirits allowed in the plan. The following page compares approaches that permitted more fat or carbohydrate. That comparison prevents one successful self-report from becoming a rule everyone was expected to follow.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 675,
-        "label": "McGregor-Robertson 1890, digital leaf 675"
+        "label": "Banting’s reported experiment and a day’s menu"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 676,
-        "label": "McGregor-Robertson 1890, digital leaf 676"
+        "label": "Criticisms and alternative versions"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book compares William Banting’s ordinary diet with the changes he credited for losing weight. It then questions whether the same restrictions and reliance on animal foods would be right for everyone; one person’s report did not settle that question.",
+      "meaning": "Bantingism was a nineteenth-century weight-loss regimen named for William Banting.",
       "aliases": [
         "Bantingism",
         "Weight reduction"
@@ -26010,28 +26010,23 @@
   {
     "id": "liebig-voits-meat-extract-mcgregor-1890",
     "category": "nutrition",
-    "title": "Liebig’s meat extract and Voit’s test",
-    "summary": "The book separates the strong flavor of meat extract from the nourishment supplied by whole meat. It cites Voit’s finding that Liebig’s extract was inadequate as a sole food, even though it could have a convincing meaty taste.",
+    "title": "Liebig’s Meat Extract Tasted Like Beef. Voit Tested What It Could Supply",
+    "summary": "The label claimed that a pound of Liebig’s extract represented many pounds of meat. Robertson says the concentration chiefly supplies strong flavor and salts, not the protein of all that meat. He cites Voit’s finding that it could not sustain life as the sole food, and uses a bellows analogy: making a fire flare is different from adding fuel. The comparison explains why a strong savory taste alone could not settle whether a preparation was adequate nourishment.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 677,
-        "label": "McGregor-Robertson 1890, digital leaf 677"
+        "label": "What goes into beef tea and what heat leaves behind"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 678,
-        "label": "McGregor-Robertson 1890, digital leaf 678"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 679,
-        "label": "McGregor-Robertson 1890, digital leaf 679"
+        "label": "Liebig’s concentration claim, Voit’s experiment and the bellows comparison"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book separates the strong flavor of meat extract from the nourishment supplied by whole meat. It cites Voit’s finding that Liebig’s extract was inadequate as a sole food, even though it could have a convincing meaty taste.",
+      "meaning": "A concentrated extract can capture flavor without capturing the nutritional value of the ingredient as a whole.",
       "aliases": [
         "Beef tea",
         "Liebig",
@@ -26042,28 +26037,23 @@
   {
     "id": "appert-canning-theories-mcgregor-1890",
     "category": "nutrition",
-    "title": "Why canning worked before its theory was settled",
-    "summary": "The book credits Saddington and Appert in the history of preserving food. It distinguishes the useful result from Appert’s explanation, arguing that uncontaminated air alone would not spoil boiled food.",
+    "title": "Why Appert’s Preserving Method Outlasted His Explanation",
+    "summary": "Robertson reports that Saddington proposed preserving fruit without sugar and that Appert extended the idea to meat, vegetables, fruit and milk. Appert emphasized keeping air away from the food. Robertson accepts the practical achievement but rejects that explanation on its own: experiments could admit air to a boiled infusion without setting off decay if contaminating particles were kept out. Effective preservation and a correct explanation for it did not arrive together.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 680,
-        "label": "McGregor-Robertson 1890, digital leaf 680"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 681,
-        "label": "McGregor-Robertson 1890, digital leaf 681"
+        "label": "Saddington, Appert and the original air-exclusion theory"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 682,
-        "label": "McGregor-Robertson 1890, digital leaf 682"
+        "label": "Later treatment of the theory and industrial improvements"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book credits Saddington and Appert in the history of preserving food. It distinguishes the useful result from Appert’s explanation, arguing that uncontaminated air alone would not spoil boiled food.",
+      "meaning": "A working historical method is not necessarily proof of its inventor’s explanation.",
       "aliases": [
         "Food preservation",
         "Nicolas Appert",
@@ -26074,23 +26064,23 @@
   {
     "id": "dunedin-frozen-meat-mcgregor-1890",
     "category": "nutrition",
-    "title": "The Dunedin and historical refrigerated shipping",
-    "summary": "McGregor-Robertson records the Dunedin leaving Port Chalmers with frozen meat in 1882. The voyage illustrates what refrigerated equipment made possible and why thawing and deterioration remained important after arrival.",
+    "title": "How the Dunedin Carried Frozen Meat for 98 Days",
+    "summary": "The manual reports that the Dunedin left Port Chalmers on February 15, 1882 and reached London Docks after 98 days. It gives the cargo as 4,909 sheep carcasses and 22 pigs in a chamber cooled by a Bell–Coleman machine. Robertson explains why arrival in good condition did not mean the meat would keep indefinitely afterward: cold held decay in check, but it did not destroy all the organisms involved. The voyage illustrates the need to keep the meat cold beyond the ship’s initial loading.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 683,
-        "label": "McGregor-Robertson 1890, digital leaf 683"
+        "label": "Cold-air equipment and why cooling arrests decay"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 684,
-        "label": "McGregor-Robertson 1890, digital leaf 684"
+        "label": "Dunedin dates, cargo and deterioration after thawing"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson records the Dunedin leaving Port Chalmers with frozen meat in 1882. The voyage illustrates what refrigerated equipment made possible and why thawing and deterioration remained important after arrival.",
+      "meaning": "The 1882 shipment is an early example of long-distance mechanical refrigeration.",
       "aliases": [
         "Dunedin",
         "New Zealand meat",
@@ -26101,33 +26091,23 @@
   {
     "id": "clear-well-water-mcgregor-1890",
     "category": "conditions",
-    "title": "Why clear well water could still be dangerous",
-    "summary": "The author distinguishes visible particles from dissolved material and points out that a shallow well may look clear after water passes through soil. The well’s surroundings and the route of contamination mattered as much as its appearance.",
+    "title": "Why Soil Can Clear Water Without Making a Shallow Well Safe",
+    "summary": "Rainwater can lose its muddy appearance while passing through only a few feet of soil. Robertson notes that the resulting clear water can still receive drainage from nearby homes or animal enclosures. His distinction extends to deeper wells: good water can rise from below while contaminated surface water enters through the sides of a poorly built shaft. He asks the reader to look at where water comes from and what can join it, not just what the water looks like in a glass.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 691,
-        "label": "McGregor-Robertson 1890, digital leaf 691"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 692,
-        "label": "McGregor-Robertson 1890, digital leaf 692"
+        "label": "Invisible material entering a water supply"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 694,
-        "label": "McGregor-Robertson 1890, digital leaf 694"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 695,
-        "label": "McGregor-Robertson 1890, digital leaf 695"
+        "label": "Comparison of shallow and deep wells"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The author distinguishes visible particles from dissolved material and points out that a shallow well may look clear after water passes through soil. The well’s surroundings and the route of contamination mattered as much as its appearance.",
+      "meaning": "Clear appearance shows that suspended dirt may be absent; it does not establish that water is uncontaminated.",
       "aliases": [
         "Waterborne disease",
         "Shallow wells",
@@ -26138,23 +26118,23 @@
   {
     "id": "typhoid-water-milk-mcgregor-1890",
     "category": "conditions",
-    "title": "Typhoid, contaminated water and a milk route",
-    "summary": "The text traces a way that contaminated water could carry typhoid far from its original source: water used to wash dairy vessels or mix with milk could reach customers who never drank it directly. Appearance or routine chemical measures might not reveal that problem.",
+    "title": "How a Milk Delivery Could Carry Typhoid From a Polluted Well",
+    "summary": "Robertson follows a chain rather than placing every sick person at the farm well. Drainage from a sick person can enter the water; the dairy uses that water to wash its vessels or mix with the milk; customers receive the milk in town. He points out that the customers need never drink the farm’s water directly. The example links an outbreak’s distant households through a shared supplier and explains why a water test alone, as understood at the time, might not settle the matter.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 691,
-        "label": "McGregor-Robertson 1890, digital leaf 691"
+        "label": "Sewage indicators and the exposed water supply"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 692,
-        "label": "McGregor-Robertson 1890, digital leaf 692"
+        "label": "Use in dairy vessels or milk and an outbreak among customers"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text traces a way that contaminated water could carry typhoid far from its original source: water used to wash dairy vessels or mix with milk could reach customers who never drank it directly. Appearance or routine chemical measures might not reveal that problem.",
+      "meaning": "The contaminated water could reach households indirectly through milk handling.",
       "aliases": [
         "Milk-borne infection",
         "Well contamination"
@@ -26164,28 +26144,28 @@
   {
     "id": "lead-in-siphons-mcgregor-1890",
     "category": "conditions",
-    "title": "Lead from water pipes and soda siphons",
-    "summary": "The author warns that clear drinking water can acquire lead from plumbing. He also reports exposure from metal fittings in soda-water dispensing equipment, a separate route that did not depend on the original water being visibly polluted.",
+    "title": "Lead Could Enter Clear Water After It Left the Source",
+    "summary": "Robertson describes two separate opportunities for lead to enter: ordinary plumbing and equipment for dispensing carbonated water. In the latter case he specifically mentions a pewter tube descending into a soda siphon. Neither example depends on the source water being visibly contaminated. The container or delivery system is part of the investigation, even after the original water has already been judged by appearance.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 692,
-        "label": "McGregor-Robertson 1890, digital leaf 692"
+        "label": "Lead contamination in pipes and cisterns"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 703,
-        "label": "McGregor-Robertson 1890, digital leaf 703"
+        "label": "Lead in apparatus for aerated water"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 704,
-        "label": "McGregor-Robertson 1890, digital leaf 704"
+        "label": "Pewter tube inside the siphon"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The author warns that clear drinking water can acquire lead from plumbing. He also reports exposure from metal fittings in soda-water dispensing equipment, a separate route that did not depend on the original water being visibly polluted.",
+      "meaning": "The historical concern was lead picked up from equipment, not sediment already visible in the water.",
       "aliases": [
         "Pewter",
         "Lead contamination"
@@ -26195,33 +26175,28 @@
   {
     "id": "tea-coffee-same-caffeine-mcgregor-1890",
     "category": "botanicals",
-    "title": "Theine and caffeine are the same substance",
-    "summary": "The book says ‘theine’ and caffeine, once thought different, are the same compound. It distinguishes both names from the chemically related theobromine discussed under cocoa and treats the drinks’ other constituents separately.",
+    "title": "Why ‘Theine’ and ‘Caffeine’ Are Two Names for the Same Compound",
+    "summary": "The two names came from two different drinks: theine was identified in tea and caffeine in coffee. Robertson dates their recognition as the same substance to years after the separate discoveries. He discusses cocoa’s theobromine as related but not identical. This leaves two distinctions intact: the tea and coffee compound does not change with the plant name, but drinks containing it can still differ in other constituents and flavor.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 704,
-        "label": "McGregor-Robertson 1890, digital leaf 704"
+        "label": "Separate discoveries followed by recognition of chemical identity"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 705,
-        "label": "McGregor-Robertson 1890, digital leaf 705"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 711,
-        "label": "McGregor-Robertson 1890, digital leaf 711"
+        "page": 710,
+        "label": "Thein (caffein) listed under coffee composition"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 712,
-        "label": "McGregor-Robertson 1890, digital leaf 712"
+        "label": "Theobromine in cocoa"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book says ‘theine’ and caffeine, once thought different, are the same compound. It distinguishes both names from the chemically related theobromine discussed under cocoa and treats the drinks’ other constituents separately.",
+      "meaning": "Theine is a historical name for caffeine; theobromine is a different, related compound.",
       "aliases": [
         "Caffeine",
         "Theine",
@@ -26232,28 +26207,18 @@
   {
     "id": "tea-leaf-counterfeiting-mcgregor-1890",
     "category": "botanicals",
-    "title": "Recognizing adulterated tea by leaf veins",
-    "summary": "The author recommends comparing dried leaves with genuine tea. He uses the shape of the leaf, serrated edge and arrangement of major veins to detect substitutions rather than relying on the color of the brewed drink.",
+    "title": "How the Veins of a Tea Leaf Exposed Substitutes",
+    "summary": "The text says that a genuine tea leaf has a toothed edge and that its main side veins approach that edge and then turn inward, leaving a visible gap. Willow, sloe and other leaves might be colored to resemble tea, but coloring did not give them the same vein pattern. Robertson also describes ‘lie-tea,’ clumps of sweepings held together by a binder, as a different kind of fraud. The kind of evidence to look for depended on whether the substitute was a leaf or a manufactured lump.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 706,
-        "label": "McGregor-Robertson 1890, digital leaf 706"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 707,
-        "label": "McGregor-Robertson 1890, digital leaf 707"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 709,
-        "label": "McGregor-Robertson 1890, digital leaf 709"
+        "label": "Tea-leaf structure, substitutes and ‘lie-tea’"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The author recommends comparing dried leaves with genuine tea. He uses the shape of the leaf, serrated edge and arrangement of major veins to detect substitutions rather than relying on the color of the brewed drink.",
+      "meaning": "A leaf’s vein pattern can distinguish a botanical substitute even when its color has been altered.",
       "aliases": [
         "Tea adulteration",
         "Leaf morphology"
@@ -26263,28 +26228,23 @@
   {
     "id": "cocoa-nibs-versus-powder-mcgregor-1890",
     "category": "nutrition",
-    "title": "Cocoa nibs, chocolate and cocoa powders",
-    "summary": "The text distinguishes nibs made from dehusked cocoa beans from chocolate and powders that may contain added sugar or starch. Its nutritional comparison notes that cocoa contains substantial fat and solids not supplied in the same way by ordinary brewed tea or coffee.",
+    "title": "What ‘Cocoa’ Could Mean on an 1890 Shop Shelf",
+    "summary": "Robertson calls roasted, dehusked and crushed cocoa beans nibs. Chocolate is a further preparation, while some products sold as soluble or flake cocoa mix the ground bean with sugar or starch. His table gives cocoa butter a large share of the whole bean’s composition, which explains why a cocoa preparation may be more than a hot infusion like ordinary brewed tea. It also shows why product names alone could not tell a shopper what had been added or removed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 710,
-        "label": "McGregor-Robertson 1890, digital leaf 710"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 711,
-        "label": "McGregor-Robertson 1890, digital leaf 711"
+        "label": "Coffee composition for the beverage comparison"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 712,
-        "label": "McGregor-Robertson 1890, digital leaf 712"
+        "label": "Nibs, chocolate, cocoa preparations and the composition table"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text distinguishes nibs made from dehusked cocoa beans from chocolate and powders that may contain added sugar or starch. Its nutritional comparison notes that cocoa contains substantial fat and solids not supplied in the same way by ordinary brewed tea or coffee.",
+      "meaning": "Nibs are pieces of the cocoa bean itself, not a sweetened powder.",
       "aliases": [
         "Cacao",
         "Chocolate",
@@ -26295,28 +26255,23 @@
   {
     "id": "alcohol-cold-march-mcgregor-1890",
     "category": "nutrition",
-    "title": "Alcohol, marching and exposure to cold",
-    "summary": "The author recounts marching observations in which a brief sense of revival did not translate into sustained performance. He also warns against treating the sensation of warmth after drinking as evidence of greater protection in cold weather.",
+    "title": "Why a Brief Lift Did Not Mean Soldiers Could March Farther",
+    "summary": "Robertson quotes an account in which alcohol could give tired troops a short feeling of revival, but the effect sometimes faded before another two and a half miles had passed. The manual separately warns that a sensation of warmth during cold exposure is not evidence that heat is being conserved. In both examples, the experience is real but does not answer the practical question: whether a person can keep going or remains protected after the sensation wears off.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 721,
-        "label": "McGregor-Robertson 1890, digital leaf 721"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 722,
-        "label": "McGregor-Robertson 1890, digital leaf 722"
+        "label": "Introduction to evidence from troops on the march"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 723,
-        "label": "McGregor-Robertson 1890, digital leaf 723"
+        "label": "Brief revival, return of fatigue and cold exposure"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The author recounts marching observations in which a brief sense of revival did not translate into sustained performance. He also warns against treating the sensation of warmth after drinking as evidence of greater protection in cold weather.",
+      "meaning": "The comparison separates what a person feels immediately from what happens over time.",
       "aliases": [
         "Alcohol",
         "Thermoregulation",
@@ -26327,33 +26282,28 @@
   {
     "id": "airtight-room-volume-mcgregor-1890",
     "category": "anatomy",
-    "title": "Room size was not the same as ventilation",
-    "summary": "McGregor-Robertson distinguishes the size of a room from how quickly its indoor air is replaced. He discusses occupants and gas lamps as sources of change in the air and explains why a stale smell was not a direct measurement of carbon dioxide.",
+    "title": "Why a Large Room Can Still Get Stale",
+    "summary": "Robertson distinguishes the air already stored in a room from the fresh air that replaces it each hour. A larger room dilutes what occupants and lamps add at first, but it does not keep the additions from building up. He also points out that the familiar stale smell is not itself the smell of carbon dioxide. Room size, air replacement and smell are three different clues, not three interchangeable ways of measuring ventilation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 737,
-        "label": "McGregor-Robertson 1890, digital leaf 737"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 738,
-        "label": "McGregor-Robertson 1890, digital leaf 738"
+        "label": "Stale smell and carbon dioxide are not the same thing"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 739,
-        "label": "McGregor-Robertson 1890, digital leaf 739"
+        "label": "Repeated accumulation and emissions from lighting"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 740,
-        "label": "McGregor-Robertson 1890, digital leaf 740"
+        "label": "Effect of room size and a gas burner"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson distinguishes the size of a room from how quickly its indoor air is replaced. He discusses occupants and gas lamps as sources of change in the air and explains why a stale smell was not a direct measurement of carbon dioxide.",
+      "meaning": "Ventilation is replacement of indoor air, not simply the room’s volume.",
       "aliases": [
         "Fresh-air exchange",
         "Combustion",
@@ -26364,23 +26314,23 @@
   {
     "id": "aitken-dust-gaslight-mcgregor-1890",
     "category": "physicians",
-    "title": "Aitken’s particle counts in gas-lit rooms",
-    "summary": "The text reports John Aitken’s counts of airborne particles outdoors, including rainy air, and inside rooms lit by burning gas. It uses the comparison to show that a room could contain more particles than its outdoor surroundings.",
+    "title": "What Aitken Counted in Rainy Air and a Gas-Lit Room",
+    "summary": "Aitken estimated about 521,000 airborne particles per cubic inch outdoors in rainy weather, compared with roughly 30 million in the room sample Robertson reproduces and about 88 million near the ceiling. The discussion connects the high indoor counts to burning gas and also explains how a separate device collected particles on a slide without counting them. Those figures belong to particular Victorian observations; the useful lesson is that indoor air can acquire particles from activity within the room.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 734,
-        "label": "McGregor-Robertson 1890, digital leaf 734"
+        "label": "Aitken’s outdoor and indoor count table"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 735,
-        "label": "McGregor-Robertson 1890, digital leaf 735"
+        "label": "Gas-lighting context and the collecting instrument"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The text reports John Aitken’s counts of airborne particles outdoors, including rainy air, and inside rooms lit by burning gas. It uses the comparison to show that a room could contain more particles than its outdoor surroundings.",
+      "meaning": "A historical particle count measures what was in sampled air, not just what the eye could see.",
       "aliases": [
         "John Aitken",
         "Gas lighting",
@@ -26391,28 +26341,28 @@
   {
     "id": "soil-air-and-damp-mcgregor-1890",
     "category": "anatomy",
-    "title": "Soil air and moisture under buildings",
-    "summary": "The chapter separates air moving through building materials from damp or gases rising through the ground. It illustrates period ways of keeping the ground and occupied rooms separate and treats that issue as distinct from where fresh air enters.",
+    "title": "How Air Could Enter a House From the Ground Below",
+    "summary": "Robertson distinguishes leakage through walls from a separate route through the soil and up into occupied rooms. He recounts a case of coal gas entering a house even though it had no gas supply, because a leak elsewhere had discharged into the ground. Foundation spaces and barriers were discussed as ways to interrupt that route. Fresh-air openings alone could not explain where the gas came from; the path below the floor had to be considered separately.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 742,
-        "label": "McGregor-Robertson 1890, digital leaf 742"
+        "label": "Air exchange through walls"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 743,
-        "label": "McGregor-Robertson 1890, digital leaf 743"
+        "label": "The separate problem of soil air"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 744,
-        "label": "McGregor-Robertson 1890, digital leaf 744"
+        "label": "Coal-gas incidents and the space under the floor"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The chapter separates air moving through building materials from damp or gases rising through the ground. It illustrates period ways of keeping the ground and occupied rooms separate and treats that issue as distinct from where fresh air enters.",
+      "meaning": "Soil air can enter from beneath a building; it does not always pass through its regular ventilation openings.",
       "aliases": [
         "Wall permeability",
         "Foundations",
@@ -26423,28 +26373,23 @@
   {
     "id": "sheringham-ventilator-mcgregor-1890",
     "category": "anatomy",
-    "title": "The Sheringham wall ventilator",
-    "summary": "The book pictures an adjustable wall inlet that directs incoming air upward. It compares the Sheringham ventilator with window-sash inlets and discusses spreading the air to avoid a concentrated draft at floor level.",
+    "title": "How the Sheringham Ventilator Spread Air Along the Ceiling",
+    "summary": "Figure 270 shows an iron box set high in a wall and opening directly outdoors. Pulling a cord adjusted its hopper flap. The flap angled incoming air toward the ceiling, and the opening widened toward the room so the current spread rather than entering as a narrow jet. Robertson compares it with guiding air upward at a window sash. The design question is not just where to make an opening, but how incoming air moves after it crosses the wall.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 744,
-        "label": "McGregor-Robertson 1890, digital leaf 744"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 745,
-        "label": "McGregor-Robertson 1890, digital leaf 745"
+        "label": "Figure 270: hopper flap, larger inner opening and window alternatives"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 746,
-        "label": "McGregor-Robertson 1890, digital leaf 746"
+        "label": "Comparison with other upward-directed ventilators"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book pictures an adjustable wall inlet that directs incoming air upward. It compares the Sheringham ventilator with window-sash inlets and discusses spreading the air to avoid a concentrated draft at floor level.",
+      "meaning": "The Sheringham was an adjustable wall opening designed to direct incoming air upward.",
       "aliases": [
         "Ventilation",
         "Wall air inlet"
@@ -26453,34 +26398,34 @@
   },
   {
     "id": "mr1890-stays-tight-lacing",
-    "title": "Stays, tight lacing and dress reform",
+    "title": "What Robertson Objected to About Tight-Laced Stays",
     "category": "history",
-    "summary": "McGregor-Robertson describes tight lacing as restricting the movement of the ribs and changing the visible shape of the trunk. He criticizes garments that interfere with ordinary movement, while his broader claims about effects on organs reflect period interpretation.",
+    "summary": "Robertson argues that tight lacing makes it harder for the ribs to move and for the lungs to expand. He compares the ordinary outline of the trunk with the shape he attributes to repeated compression and rejects the idea that heavy clothing had to be held by a tight waist. His alternative is a dress that carries its weight from the shoulders. The contrast makes the dress-reform argument concrete: where the garment carried its load determined what it pressed on.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 520,
-        "label": "Principles of dress"
+        "label": "Carrying garment weight from the shoulders"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 521,
-        "label": "Chest and abdominal compression"
+        "label": "Restriction of rib movement"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 522,
-        "label": "Deformations in the period account"
+        "label": "Historical claims about changes in trunk shape"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 523,
-        "label": "Dress reform"
+        "label": "The shoulder-supported alternative"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "McGregor-Robertson describes tight lacing as restricting the movement of the ribs and changing the visible shape of the trunk. He criticizes garments that interfere with ordinary movement, while his broader claims about effects on organs reflect period interpretation.",
+      "meaning": "‘Stays’ is the book’s term for a structured garment worn around the torso.",
       "aliases": [
         "corsets",
         "tight lacing",
@@ -26490,29 +26435,24 @@
   },
   {
     "id": "mr1890-placenta-amnion",
-    "title": "Placenta, amnion and umbilical cord",
+    "title": "What the Placenta, Umbilical Cord and Amnion Each Do",
     "category": "anatomy",
-    "summary": "The amnion is one of the membranes surrounding the developing fetus. The placenta attaches at the uterus, and the umbilical cord connects the fetus to it. The book relates the term ‘afterbirth’ to delivery of the placenta.",
+    "summary": "Robertson describes the placenta as the structure at the uterine wall where materials pass between the pregnant person and the developing fetus. The cord connects the fetus to the placenta; the amnion instead encloses the fluid-filled space around the fetus. When the book calls the placenta the afterbirth, it refers to its delivery after the baby. The three names describe an exchange organ, a connection and a surrounding membrane, not three names for the same structure.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 532,
-        "label": "Ovum after conception"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 533,
-        "label": "Placenta, membrane and cord"
+        "label": "Placenta, amnion and cord in development"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 539,
-        "label": "Afterbirth in labor"
+        "label": "Membranes, waters and the name afterbirth"
       }
     ],
     "reference": {
       "kind": "anatomy",
-      "meaning": "The amnion is one of the membranes surrounding the developing fetus. The placenta attaches at the uterus, and the umbilical cord connects the fetus to it. The book relates the term ‘afterbirth’ to delivery of the placenta.",
+      "meaning": "The placenta exchanges materials, the cord carries fetal blood to and from it, and the amnion surrounds the fetus.",
       "aliases": [
         "afterbirth",
         "fetal membranes",
@@ -26522,29 +26462,29 @@
   },
   {
     "id": "mr1890-pregnancy-signs",
-    "title": "Historical signs of pregnancy",
+    "title": "What Made a Pregnancy Sign Persuasive in 1890",
     "category": "reference",
-    "summary": "The author compares missed periods, nausea, breast or abdominal changes and perceived movement with stronger findings on examination. He notes that early symptoms can have unrelated causes and that the timing of pregnancy can be uncertain.",
+    "summary": "The manual separates a missed period, nausea and breast changes from stronger evidence on examination. It notes that even movement felt in the abdomen can be mistaken for fetal movement. Hearing the fetal heartbeat counted as much stronger evidence in this manual, while failure to hear it did not by itself settle the question. The dates reflect what could be observed with the tools described in 1890, not the earliest modern means of confirmation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 535,
-        "label": "Duration and missed periods"
+        "label": "Early changes and uncertainty"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 536,
-        "label": "Breast and abdominal signs"
+        "label": "Body changes and perception of movement"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 537,
-        "label": "What makes a finding stronger"
+        "label": "Heartbeat evidence and limits of a negative examination"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The author compares missed periods, nausea, breast or abdominal changes and perceived movement with stronger findings on examination. He notes that early symptoms can have unrelated causes and that the timing of pregnancy can be uncertain.",
+      "meaning": "The book distinguishes suggestive changes from a finding that more directly identifies a pregnancy.",
       "aliases": [
         "pregnancy signs",
         "quickening"
@@ -26553,19 +26493,19 @@
   },
   {
     "id": "mr1890-genital-fistula",
-    "title": "Rectovaginal and vesicovaginal fistulas",
+    "title": "Why Two Types of Vaginal Fistula Produce Different Leakage",
     "category": "ailment",
-    "summary": "The book distinguishes an abnormal passage from the vagina into the rectum from one into the bladder. Pressure-related injury in labor is discussed as one possible cause. The route helps explain why the two conditions produce different leakage.",
+    "summary": "Robertson distinguishes a passage between the vagina and rectum from one between the vagina and bladder. The route explains the difference: bowel contents may pass through the first and urine through the second. His obstetric account describes how tissue damaged by prolonged pressure could later separate and leave an opening, so leakage might not start at the moment of delivery. He also lists other causes rather than treating all fistulas as childbirth injuries.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 548,
-        "label": "Named fistula types and labor injuries"
+        "label": "Two anatomical routes and the delayed effects of pressure injury"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book distinguishes an abnormal passage from the vagina into the rectum from one into the bladder. Pressure-related injury in labor is discussed as one possible cause. The route helps explain why the two conditions produce different leakage.",
+      "meaning": "A fistula is an abnormal connection between spaces that are normally separate.",
       "aliases": [
         "obstetric fistula",
         "rectovaginal fistula",
@@ -26575,24 +26515,24 @@
   },
   {
     "id": "mr1890-uterine-fibrous-growths",
-    "title": "Fibrous growths of the uterus",
+    "title": "How a Fibroid’s Position Could Explain Pressure or Bleeding",
     "category": "ailment",
-    "summary": "McGregor-Robertson separates fibrous uterine growths from malignant disease in his classification. The account relates bleeding, pain or pressure to the place where a growth develops rather than expecting the same symptoms in every case.",
+    "summary": "The manual distinguishes a fibroid, an overgrowth in the uterine wall, from the cancers and polyps it discusses nearby. It notes that growths can occur in different positions and sizes. One example is pressure against the bowel or bladder, which may explain difficulty passing stool or urine; another is heavy bleeding. Its attention to location helps explain why the same name could appear in cases with quite different symptoms.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 551,
-        "label": "Tumors and symptoms"
+        "label": "Growth types, possible positions and pressure symptoms"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 552,
-        "label": "Bleeding and comparison with cancer"
+        "label": "Continuation of the discussion of bleeding"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "McGregor-Robertson separates fibrous uterine growths from malignant disease in his classification. The account relates bleeding, pain or pressure to the place where a growth develops rather than expecting the same symptoms in every case.",
+      "meaning": "A uterine fibroid is a noncancerous growth of uterine muscle and fibrous tissue.",
       "aliases": [
         "uterine fibroids",
         "fibrous tumors"
@@ -39091,9 +39031,9 @@
   },
   {
     "id": "ewell1847-sleep-restoration",
-    "title": "What Ewell Meant by Restorative Sleep",
+    "title": "What Ewell expected good sleep to restore",
     "category": "History",
-    "summary": "Ewell places sleep beside other habits he believed helped restore body and mind. Literary examples contrast restful sleep with persistent waking and exhaustion. They illuminate the book’s conception of rest without functioning as case evidence.",
+    "summary": "Ewell describes waking with sharper senses and limbs ready for work. To explain why a comfortable room was not the whole answer, he quotes Shakespeare’s sleepless king, who envies a shipboy resting high on a mast. The contrast lets Ewell make a concrete point: a busy, anxious mind could keep someone awake even after light and noise were removed.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39108,7 +39048,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell places sleep beside other habits he believed helped restore body and mind. Literary examples contrast restful sleep with persistent waking and exhaustion. They illuminate the book’s conception of rest without functioning as case evidence.",
       "aliases": [
         "sleep",
         "insomnia",
@@ -39119,8 +39058,8 @@
   {
     "id": "ewell47-infant-air",
     "category": "reference",
-    "title": "Fresh Air in the Room Where an Infant Slept",
-    "summary": "Ewell extends his argument for fresh air from a child’s daytime surroundings to the sleeping place. He criticizes the idea that brief exposure to air while awake simply makes up for being heavily enclosed the rest of the time.",
+    "title": "Why Ewell preferred an uncovered crib to a closely covered cradle",
+    "summary": "Ewell’s infant chapter brings the argument about fresh air into the nursery. He thought a tightly covered cradle restricted air around the child and also objected to vigorous rocking during sleep. He recommended a crib instead. The contrast shows that “fresh air” meant the space immediately around the sleeping child, not just whether someone had opened a window elsewhere in the house.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39135,7 +39074,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell extends his argument for fresh air from a child’s daytime surroundings to the sleeping place. He criticizes the idea that brief exposure to air while awake simply makes up for being heavily enclosed the rest of the time.",
       "aliases": [
         "nursery",
         "fresh air"
@@ -39145,8 +39083,8 @@
   {
     "id": "ewell47-birthmark-blanching",
     "category": "symptoms",
-    "title": "Birthmarks That Briefly Paled Under Pressure",
-    "summary": "Ewell’s comparison covers marks of different sizes and colors, not a single birthmark type. He notes that some momentarily pale when pressed. This is a bedside observation about visible behavior, not a diagnosis from appearance alone.",
+    "title": "Why some birthmarks looked pale under pressure",
+    "summary": "Ewell describes a flat red mark that briefly paled when pressed and regained its color when the pressure was released. He interpreted the change as blood being moved out of crowded small vessels, then returning. He distinguished this from an elevated, enlarging mark. His observations concerned what the mark did, rather than the popular story that it represented something the mother had seen.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39156,7 +39094,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell’s comparison covers marks of different sizes and colors, not a single birthmark type. He notes that some momentarily pale when pressed. This is a bedside observation about visible behavior, not a diagnosis from appearance alone.",
       "aliases": [
         "birthmark",
         "blanching"
@@ -39166,8 +39103,8 @@
   {
     "id": "ewell47-stridulous-croup",
     "category": "symptoms",
-    "title": "Noisy Breathing and Voice Changes in Ewell’s Croup Chapter",
-    "summary": "Ewell records an altered voice and unusually noisy breathing, and separately discusses a false membrane described by some physicians. The book’s broad croup heading includes presentations that should not all be assigned one modern diagnosis.",
+    "title": "What “stridulous” meant in Ewell’s croup chapter",
+    "summary": "Ewell describes a child who first seems to have a catarrh, then becomes hoarse and has more trouble breathing in. The later breathing is “stridulous,” meaning harsh and high-pitched, while the voice may also become shrill. He separately describes membrane-like material reported in some severe cases. The chapter’s progression makes clear that he was not simply using croup as another word for hoarseness.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39182,7 +39119,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell records an altered voice and unusually noisy breathing, and separately discusses a false membrane described by some physicians. The book’s broad croup heading includes presentations that should not all be assigned one modern diagnosis.",
       "aliases": [
         "croup",
         "stridulous breathing",
@@ -39193,8 +39129,8 @@
   {
     "id": "ewell47-water-cure-plate",
     "category": "reference",
-    "title": "Six Views on Ewell’s Water-Cure Plate",
-    "summary": "The six illustrations accompany a section on Priessnitz and hydropathy. They show tubs, directed streams and a patient being wrapped, making the movement’s equipment and rituals visible in a way the text alone cannot. The plate documents a movement, not instructions to reproduce it.",
+    "title": "What “water cure” meant in Ewell’s account of Priessnitz",
+    "summary": "The account starts with stories about a crushed finger and injured ribs, then follows Priessnitz as he moved beyond ordinary bathing. The named equipment included seat baths, foot baths, and a directed stream called a douche; wet wraps were a separate part of the practice. It also reports that a commission looked for a hidden drug in his sponge and found none. That inquiry did not test whether the treatments worked.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39214,7 +39150,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The six illustrations accompany a section on Priessnitz and hydropathy. They show tubs, directed streams and a patient being wrapped, making the movement’s equipment and rituals visible in a way the text alone cannot. The plate documents a movement, not instructions to reproduce it.",
       "aliases": [
         "hydropathy",
         "water-cure",
@@ -39225,8 +39160,8 @@
   {
     "id": "ewell47-chrono-thermal",
     "category": "reference",
-    "title": "Chrono-Thermal Medicine and the Idea of Repeating Cycles",
-    "summary": "The theory treats disease as shifting through intermittent changes rather than holding a fixed state. The book puts it next to hydropathy and homeopathy without merging them, showing three different ways practitioners tried to explain illness and treatment.",
+    "title": "What recurring fevers suggested to chrono-thermal doctors",
+    "summary": "Samuel Dickson took ague, with recognizable attacks and quieter intervals, as the model for illness generally. In the outline reprinted by Ewell, even disease that looks continuous supposedly had small recurring changes in intensity. Proponents therefore wanted little use of bloodletting and looked to medicines known from the treatment of intermittent fevers. The recognizable fever pattern was the observation; treating it as a universal rule was Dickson’s theory.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39246,7 +39181,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The theory treats disease as shifting through intermittent changes rather than holding a fixed state. The book puts it next to hydropathy and homeopathy without merging them, showing three different ways practitioners tried to explain illness and treatment.",
       "aliases": [
         "chrono-thermal system",
         "intermittency"
@@ -39256,8 +39190,8 @@
   {
     "id": "ewell47-ginseng-trade",
     "category": "botanicals",
-    "title": "Why Ewell Discussed Canadian Ginseng and China Together",
-    "summary": "The plant entry follows ginseng collected in Canada into a trade with China that Ewell describes as having been profitable. Commercial demand is one part of the account; the plant’s description and the author’s medicinal uses are separate.",
+    "title": "Why Canadian ginseng was exported to China",
+    "summary": "Ewell recounts how reports of valuable Asian ginseng encouraged Europeans to look for a similar root in North America. He credits Father Lafitau with finding it in Canada and says early exports to China fetched high prices. More supply eventually crowded the market, and buyers came to prefer the Asian root. The passage shows how resemblance, demand, and competing judgments about quality shaped the trade.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39272,7 +39206,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The plant entry follows ginseng collected in Canada into a trade with China that Ewell describes as having been profitable. Commercial demand is one part of the account; the plant’s description and the author’s medicinal uses are separate.",
       "aliases": [
         "ginseng",
         "Panax quinquefolium"
@@ -39282,8 +39215,8 @@
   {
     "id": "ewell47-poison-hemlock-name",
     "category": "botanicals",
-    "title": "Poison Hemlock Is Not the Hemlock Tree",
-    "summary": "Ewell labels the tall herb Conium maculatum. That scientific name distinguishes the poisonous plant in this entry from unrelated trees bearing the same English name. The shared term can otherwise send a reader to the wrong species.",
+    "title": "Which “hemlock” Ewell meant in his poisonous-plant entry",
+    "summary": "Ewell’s entry gives the name Conium maculatum and describes an herb with white flower clusters, a spotted stem, and foliage he compared to parsley. It is not the evergreen tree called hemlock. The overlap in common names matters when reading early materia medica, especially because the historical entry explicitly identifies this plant as poisonous.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39298,7 +39231,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell labels the tall herb Conium maculatum. That scientific name distinguishes the poisonous plant in this entry from unrelated trees bearing the same English name. The shared term can otherwise send a reader to the wrong species.",
       "aliases": [
         "Conium maculatum",
         "poison hemlock"
@@ -39307,9 +39239,9 @@
   },
   {
     "id": "ewell1847-somniloquism",
-    "title": "How Ewell Distinguished Sleep Talking From Sleepwalking",
+    "title": "How Ewell named sleep talking and sleepwalking",
     "category": "History",
-    "summary": "Somniloquism is speaking in sleep; somnambulism is walking or moving about in sleep. Ewell sets the two beside his remarks on surroundings and possible bodily or mental stimuli, separating their observable actions from his historical explanation of why they happen.",
+    "summary": "Ewell used “somniloquism” for talking during sleep and “somnambulism” for walking during sleep. He grouped them together under brief disturbances of sleep and tried to explain both by changes in the amount of stimulation. His remedies depended on which direction he thought the change had gone. The names distinguish the observed behavior; his account of their cause belongs to his period.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39334,7 +39266,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Somniloquism is speaking in sleep; somnambulism is walking or moving about in sleep. Ewell sets the two beside his remarks on surroundings and possible bodily or mental stimuli, separating their observable actions from his historical explanation of why they happen.",
       "aliases": [
         "sleep talking",
         "sleepwalking"
@@ -39343,9 +39274,9 @@
   },
   {
     "id": "ewell1847-evacuations-hygiene",
-    "title": "Why the ‘Non-Naturals’ Included What Leaves the Body",
+    "title": "Why “evacuations” appeared in a chapter on ordinary health",
     "category": "History",
-    "summary": "Ewell organizes bowel movements, urine and perspiration under the same daily-health heading. The subjects can be recognized separately from the book’s theory that illness resulted from retaining unhealthy humours.",
+    "summary": "Ewell meant more than bowel movements. He named the kidneys, bowels, and skin as three usual outlets, and also discussed milk and bleeding as things the body could discharge. His idea that an ordinary outlet might substitute for another shaped how he explained some illnesses. That is why “evacuations” belongs alongside sleep, food, and exercise in his old scheme rather than being the name of one symptom.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39365,7 +39296,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell organizes bowel movements, urine and perspiration under the same daily-health heading. The subjects can be recognized separately from the book’s theory that illness resulted from retaining unhealthy humours.",
       "aliases": [
         "evacuations",
         "emunctories"
@@ -39374,9 +39304,9 @@
   },
   {
     "id": "ewell1847-passions-hygiene",
-    "title": "Why Ewell Put the Passions in a Hygiene Chapter",
+    "title": "Why Ewell treated emotions as part of hygiene",
     "category": "History",
-    "summary": "Love, hope, joy, grief, fear and anger enter Ewell’s hygiene plan alongside sleep and diet. He combines literature and theology with remarks about appetite, pulse and behavior. The range shows what he meant by hygiene, not a single physiological mechanism for emotion.",
+    "summary": "Ewell lists the passions alongside air, food, exercise, and sleep. His examples include a report about hope during a siege and tales in which fear or excitement was followed by a visible change in someone's condition. He treats these accounts as reasons for putting the emotional life in a household health manual. They illustrate how he thought, not proof that every dramatic change he narrated was caused by an emotion.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39421,7 +39351,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Love, hope, joy, grief, fear and anger enter Ewell’s hygiene plan alongside sleep and diet. He combines literature and theology with remarks about appetite, pulse and behavior. The range shows what he meant by hygiene, not a single physiological mechanism for emotion.",
       "aliases": [
         "emotion",
         "hygieine",
@@ -39431,9 +39360,9 @@
   },
   {
     "id": "ewell1847-breda-expectation",
-    "title": "The Siege of Breda and Ewell’s Story About Expectation",
+    "title": "What physicians told the besieged soldiers at Breda",
     "category": "History",
-    "summary": "Ewell tells of an extraordinary promise made to sick people during a siege and of apparent benefit attributed to a substance he understood to be inert. He uses the story to argue that hope changes how a person feels; it is not evidence that the remedy reversed scurvy.",
+    "summary": "Ewell’s source says soldiers with scurvy were promised prompt help and given something advertised as a remarkably powerful remedy from the Prince of Orange. The physicians were in on the deception; commanders and soldiers reportedly were not. The source describes cheerfulness and improvement after the announcement. Ewell used that sequence to illustrate expectation, but an eyewitness story did not establish why individual soldiers improved.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39453,7 +39382,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell tells of an extraordinary promise made to sick people during a siege and of apparent benefit attributed to a substance he understood to be inert. He uses the story to argue that hope changes how a person feels; it is not evidence that the remedy reversed scurvy.",
       "aliases": [
         "Breda",
         "James Lind",
@@ -39463,9 +39391,9 @@
   },
   {
     "id": "ewell1847-fear-attention",
-    "title": "Fear, Attention, and Changing Symptoms in Ewell’s Stories",
+    "title": "How fear could change what someone was able to do in Ewell’s stories",
     "category": "History",
-    "summary": "Ewell collects examples in which fright or intense attention occurred alongside a change in bodily symptoms. He reads them through period ideas about the passions. The stories give the timing of the events as reported, not independent evidence of what caused the change.",
+    "summary": "Ewell repeats a story of a weak, breathless man who could not draw his sword one day but got it out easily when alarmed the next. In the account, his weakness and asthma subsided for a time and then could return. It makes a narrower point than a permanent cure: the same person did not feel or function the same way under different circumstances.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39490,7 +39418,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell collects examples in which fright or intense attention occurred alongside a change in bodily symptoms. He reads them through period ideas about the passions. The stories give the timing of the events as reported, not independent evidence of what caused the change.",
       "aliases": [
         "Medical Extracts",
         "Boerhaave",
@@ -39500,9 +39427,9 @@
   },
   {
     "id": "ewell1847-palpitation-many-causes",
-    "title": "Why Ewell Did Not Treat Palpitation as a Diagnosis",
+    "title": "What Ewell looked for behind a pounding heart",
     "category": "symptom",
-    "summary": "Ewell describes palpitation as a sensation that can have more than one explanation. He considers conditions of the heart and vessels alongside weakness and other bodily states, so the reported feeling is a starting point rather than the name of one disease.",
+    "summary": "Ewell describes a heartbeat that may be unusually quick or forceful, sometimes so noticeable it could be felt, seen, or heard. But his list of possible explanations ranges from enlargement of the heart or large vessels to general weakness and circumstances also associated with fainting. The pounding is the common observation; the alternatives tell the reader why he did not regard it as an explanation on its own.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39512,7 +39439,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell describes palpitation as a sensation that can have more than one explanation. He considers conditions of the heart and vessels alongside weakness and other bodily states, so the reported feeling is a starting point rather than the name of one disease.",
       "aliases": [
         "palpitations",
         "felt heartbeat"
@@ -39521,9 +39447,9 @@
   },
   {
     "id": "ewell1847-dyspepsia-eating-factors",
-    "title": "Indigestion, Acidity, and How Meals Were Eaten",
+    "title": "What indigestion meant in Ewell’s account of meals",
     "category": "ailment",
-    "summary": "Ewell records poor appetite, nausea and sometimes vomiting, then considers acidity, bowel symptoms and how thoroughly the food was chewed. The observations about what preceded symptoms are separate from any one theory of what caused them.",
+    "summary": "Ewell lists a small meal followed by uncomfortable distension, acid liquid rising into the throat, and poor appetite among the features of dyspepsia. He also considers the condition of teeth, how a person eats, and variation in what different stomachs tolerate. He expressly declines to give one diet for every constitution. The entry joins an observable sequence after a meal to questions about why this patient was affected.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39543,7 +39469,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell records poor appetite, nausea and sometimes vomiting, then considers acidity, bowel symptoms and how thoroughly the food was chewed. The observations about what preceded symptoms are separate from any one theory of what caused them.",
       "aliases": [
         "dyspepsia",
         "indigestion",
@@ -39553,9 +39478,9 @@
   },
   {
     "id": "ewell1847-epidemic-cholera-course",
-    "title": "How Ewell Described the Course of Epidemic Cholera",
+    "title": "Why a patient with epidemic cholera could look quieter and still be worse",
     "category": "ailment",
-    "summary": "Ewell follows early bowel disturbance with worsening discharges, vomiting, intense thirst and collapse. Those observations should be read separately from the book’s theory that an atmospheric influence spread cholera.",
+    "summary": "Ewell’s account follows worsening diarrhea into copious pale fluid compared with rice water, with cramps and severe decline. He also records that vomiting, purging, or cramps sometimes ceased only after the patient was already beyond recovery. An outwardly quieter period was therefore not the same as recovery. His descriptions of the illness are more useful than his obsolete theory of an atmospheric poison.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39580,7 +39505,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell follows early bowel disturbance with worsening discharges, vomiting, intense thirst and collapse. Those observations should be read separately from the book’s theory that an atmospheric influence spread cholera.",
       "aliases": [
         "malignant cholera",
         "epidemic cholera"
@@ -39589,9 +39513,9 @@
   },
   {
     "id": "ewell1847-ewell-dropsy-mechanism",
-    "title": "Dropsy: Where Fluid Collected and Why Ewell Thought It Stayed",
+    "title": "What Ewell meant by “dropsy” and a pit left in swollen skin",
     "category": "symptom",
-    "summary": "Ewell uses dropsy for fluid collecting where it should not, distinguishing swelling in tissues from fluid in enclosed spaces. He proposes an imbalance between fluid supplied and fluid absorbed. The description and the mechanism are different parts of his account.",
+    "summary": "Ewell calls dropsy a collection of fluid and describes a pit remaining after pressing a swollen leg. He also notes that fluid could collect elsewhere and lists enlarged or diseased organs among his possible causes. His explanation invoked production of fluid exceeding what the body removed. The word described what had collected and where, rather than one disease responsible for every kind of swelling.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39606,7 +39530,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell uses dropsy for fluid collecting where it should not, distinguishing swelling in tissues from fluid in enclosed spaces. He proposes an imbalance between fluid supplied and fluid absorbed. The description and the mechanism are different parts of his account.",
       "aliases": [
         "dropsy",
         "edema",
@@ -39616,9 +39539,9 @@
   },
   {
     "id": "ewell1847-gonorrhea-syphilis-distinction",
-    "title": "Why Ewell Put Gonorrhea and Syphilis in Separate Categories",
+    "title": "How Ewell separated gonorrhea from syphilis",
     "category": "ailment",
-    "summary": "Ewell treats gonorrhea as a disorder of a local mucous surface and pox or syphilis as a broader constitutional illness. He notes that similar-looking discharge can have other explanations, one reason not to infer cause from that sign alone.",
+    "summary": "Under the old umbrella “venereal disease,” Ewell distinguished gonorrhea, with a discharge and other local signs, from syphilis, which his book discusses as capable of affecting more than the initial site. The two sets of descriptions occupy separate sections even when the older name covers them both. That distinction is more informative than reading “venereal” as a diagnosis in the source.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39638,7 +39561,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell treats gonorrhea as a disorder of a local mucous surface and pox or syphilis as a broader constitutional illness. He notes that similar-looking discharge can have other explanations, one reason not to infer cause from that sign alone.",
       "aliases": [
         "gonorrhoea",
         "syphilis",
@@ -39648,9 +39570,9 @@
   },
   {
     "id": "ewell1847-ewell-scurvy-fresh-food",
-    "title": "Fresh Produce and Citrus in Ewell’s Scurvy Chapter",
+    "title": "What Ewell noticed about fresh food and scurvy",
     "category": "history",
-    "summary": "Ewell gives fresh plant foods a central place in his scurvy account and names lemons and limes. That specific dietary association is worth separating from the period’s other disease theories: the description precedes the identification of vitamins.",
+    "summary": "Ewell’s scurvy chapter links a monotonous diet to bleeding or unhealthy gums and other signs he describes, and reports the use of fresh vegetables and fruits such as lemons and limes. It also recommends vinegar as a substitute when produce was unavailable. The historical entry is useful because it preserves the diet observation and, at the same time, shows that he had not isolated what made citrus different.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39665,7 +39587,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Ewell gives fresh plant foods a central place in his scurvy account and names lemons and limes. That specific dietary association is worth separating from the period’s other disease theories: the description precedes the identification of vitamins.",
       "aliases": [
         "scurvy",
         "lemons",
@@ -39675,9 +39596,9 @@
   },
   {
     "id": "ewell1847-ewell-rash-itch",
-    "title": "How Ewell Separated ‘The Itch,’ Tetter, and Scald Head",
+    "title": "What “the itch,” “tetter,” and “scald head” described",
     "category": "reference",
-    "summary": "Ewell calls the itch contagious and describes small watery bumps between the fingers. He separately names tetter or ringworm and a scalp eruption called scald head. The labels are useful for navigating his text, but are broader than present-day diagnostic terms.",
+    "summary": "Ewell does not use these as interchangeable names for itchy skin. His tetter or ringworm entry describes a spreading circle with an irritated, scaly surface, sometimes moist and sometimes dry. His scald-head section goes by the location on the scalp, while “the itch” has its own discussion. The labels tell the reader which shape or site the author wanted to distinguish.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39692,7 +39613,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell calls the itch contagious and describes small watery bumps between the fingers. He separately names tetter or ringworm and a scalp eruption called scald head. The labels are useful for navigating his text, but are broader than present-day diagnostic terms.",
       "aliases": [
         "itch",
         "ringworm",
@@ -39702,9 +39622,9 @@
   },
   {
     "id": "ewell1847-ewell-scrofula-glands",
-    "title": "Scrofula, the ‘King’s Evil,’ and Swellings That Ulcerated",
+    "title": "How Ewell described glands swelling in “king’s evil”",
     "category": "ailment",
-    "summary": "Ewell describes a lump or gland swelling before the overlying skin changes. Some lesions then ulcerate and produce a pale curd-like discharge. King’s evil is the historical name associated with this picture, not a diagnosis that appearance alone can establish.",
+    "summary": "Ewell follows swellings he calls scrofula from firm lumps to some that became purple and soft before opening. He likens the discharge to white curds. “King’s evil” is his alternate name for this pattern; the sequence describes what happened to the swelling over time, rather than claiming that every lump or every ulcer had the same cause.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39719,7 +39639,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell describes a lump or gland swelling before the overlying skin changes. Some lesions then ulcerate and produce a pale curd-like discharge. King’s evil is the historical name associated with this picture, not a diagnosis that appearance alone can establish.",
       "aliases": [
         "king's evil",
         "scrofula"
@@ -39728,9 +39647,9 @@
   },
   {
     "id": "ewell1847-ewell-wound-healing-types",
-    "title": "Wound Surfaces That Join and Wounds That Heal More Slowly",
+    "title": "What healing “by adhesion” and “by suppuration” meant",
     "category": "reference",
-    "summary": "Ewell distinguishes surfaces that adhere soon after being brought together from a wound that discharges before later repair. He observes that increasing swelling or tension can change the appearance of an already closed wound. His procedural proposals are not part of the summary.",
+    "summary": "Ewell contrasts wound surfaces that could be brought together and unite with wounds that went through a stage of producing discharge before filling in. He uses adhesion for the first and suppuration for the second; in the later description, he calls the stage of filling with fresh tissue “incarnating.” These words describe different courses, not a sequence every wound must follow.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39755,7 +39674,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell distinguishes surfaces that adhere soon after being brought together from a wound that discharges before later repair. He observes that increasing swelling or tension can change the appearance of an already closed wound. His procedural proposals are not part of the summary.",
       "aliases": [
         "wound adhesion",
         "wound healing"
@@ -39764,9 +39682,9 @@
   },
   {
     "id": "ewell1847-ewell-mortification",
-    "title": "What ‘Mortification’ Looked Like in Ewell’s Account",
+    "title": "What Ewell meant when he wrote that tissue had “mortified”",
     "category": "ailment",
-    "summary": "Mortification is Ewell’s term for tissue death. He describes swelling, differently colored blisters and darkening as the condition proceeds, distinguishing the sequence from a simple sprain rather than making discoloration by itself the defining sign.",
+    "summary": "In Ewell’s account, a part whose circulation had stopped could become black and separate from the living tissue next to it. He called this mortification. He reserved gangrene in this passage for the earlier stage, which he describes with changes such as inflammation and swelling. That sequence matters when reading the book because its use of the two labels is not identical to modern usage.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39781,7 +39699,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Mortification is Ewell’s term for tissue death. He describes swelling, differently colored blisters and darkening as the condition proceeds, distinguishing the sequence from a simple sprain rather than making discoloration by itself the defining sign.",
       "aliases": [
         "gangrene",
         "mortification"
@@ -39791,8 +39708,8 @@
   {
     "id": "ewell-glossary-typhus-ewell-1847",
     "category": "conditions",
-    "title": "Why ‘Typhus’ Was a Broader Word in Ewell’s Glossary",
-    "summary": "Ewell groups nervous, yellow and putrid fevers under the heading typhus. This shows overlap in his period vocabulary. A report using the term does not by itself identify the microorganism or the modern disease now called typhus.",
+    "title": "Why “typhus” did not always mean one disease in Ewell’s book",
+    "summary": "Ewell’s glossary places “nervous,” “yellow,” and “putrid” fevers under a genus called typhus. In that setting it is a wide heading, not the name of the one infection now called typhus. The fever chapter or case description matters more than the isolated glossary word when trying to work out which historical illness he meant.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39802,7 +39719,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell groups nervous, yellow and putrid fevers under the heading typhus. This shows overlap in his period vocabulary. A report using the term does not by itself identify the microorganism or the modern disease now called typhus.",
       "aliases": [
         "Typhus",
         "Nervous fever",
@@ -39813,8 +39729,8 @@
   {
     "id": "ewell-glossary-vaccinous-variolous-ewell-1847",
     "category": "preparations",
-    "title": "Vaccinous Means Cowpox; Variolous Means Smallpox",
-    "summary": "Ewell’s glossary distinguishes the words used for cowpox-related material and smallpox-related material. The distinction helps readers understand terms in nineteenth-century vaccination passages without implying that the substances or methods were interchangeable.",
+    "title": "How the glossary distinguished “vaccinous” from “variolous”",
+    "summary": "Ewell’s glossary defines vaccine or vaccinous as belonging to cowpox or its material. The nearby entry “variolus” means smallpox matter. That vocabulary helps unpack vaccine discussions of the period, when the word could tell the reader which material was involved, not simply indicate that someone had received an inoculation.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39824,7 +39740,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell’s glossary distinguishes the words used for cowpox-related material and smallpox-related material. The distinction helps readers understand terms in nineteenth-century vaccination passages without implying that the substances or methods were interchangeable.",
       "aliases": [
         "Cowpox",
         "Smallpox",
@@ -39835,9 +39750,9 @@
   },
   {
     "id": "ewell1847-music-anger",
-    "title": "Music, Anger, and Self-Restraint in Ewell’s Essays",
+    "title": "Why music and anger appear side by side in Ewell’s hygiene essays",
     "category": "History",
-    "summary": "Ewell moves from self-restraint to anecdotes about music interrupting moments of anger or agitation. Historical and literary examples do the work in his argument; they are evidence of how he thought about emotion, not medical treatment trials.",
+    "summary": "Ewell tells stories of rage worsening conduct, including a young man striking a balking horse, and he puts a discussion of the calming influence of music nearby. He uses these cases and quotations to contrast an emotion allowed to intensify with influences that might redirect attention. The chapter treats emotion as part of daily habits, not merely as something a doctor would address after illness.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39867,7 +39782,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell moves from self-restraint to anecdotes about music interrupting moments of anger or agitation. Historical and literary examples do the work in his argument; they are evidence of how he thought about emotion, not medical treatment trials.",
       "aliases": [
         "Clinias",
         "Flavianus",
@@ -39877,9 +39791,9 @@
   },
   {
     "id": "ewell1847-drinking-cycle",
-    "title": "Relief, Returning Distress, and the Drinking Cycle",
+    "title": "How Ewell described brief relief feeding a drinking habit",
     "category": "History",
-    "summary": "Ewell describes drinking for relief, the distress returning, and renewed drinking. He uses Prometheus as an image for recurring bodily damage and period stories to show how the cycle affected a household.",
+    "summary": "In Ewell’s discussion, alcohol offers a short escape from worry before the same trouble comes back, sometimes more intensely. He illustrates it with a man who renounced drunkenness but still avoided tasting spirits lest it prompt him beyond moderation. The recurring pattern matters more than his moral language: seeking temporary relief can bring the person back to the trouble that prompted the drink.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39914,7 +39828,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes drinking for relief, the distress returning, and renewed drinking. He uses Prometheus as an image for recurring bodily damage and period stories to show how the cycle affected a household.",
       "aliases": [
         "intemperance",
         "alcohol",
@@ -39924,9 +39837,9 @@
   },
   {
     "id": "ewell1847-stays-clothing",
-    "title": "Stays, Flannel, and Ewell’s Clothing Advice",
+    "title": "What Ewell objected to in tight stays",
     "category": "History",
-    "summary": "Ewell criticizes restrictive stays for growing children and distinguishes room for movement from questions of warmth and appearance. The case for less restrictive clothes is separable from his speculative argument that flannel and perspiration protected against illness.",
+    "summary": "Ewell repeats advice against putting a girl in tight stays and contrasts restraint with the freedom to run and move. His discussion of flannel and changes of clothing addresses a different concern: garments altered how much warmth a person kept. The chapters pair two everyday questions about dress, whether a garment restricts the body and how its warmth changes across the day.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39956,7 +39869,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell criticizes restrictive stays for growing children and distinguishes room for movement from questions of warmth and appearance. The case for less restrictive clothes is separable from his speculative argument that flannel and perspiration protected against illness.",
       "aliases": [
         "corsets",
         "Henry Cline",
@@ -39966,9 +39878,9 @@
   },
   {
     "id": "ewell1847-hygiene-cleanliness",
-    "title": "Clean Bedding and Access to Bathing in Ewell’s Household Hygiene",
+    "title": "What “cleanliness” required in Ewell’s household manual",
     "category": "History",
-    "summary": "Ewell’s hospital account describes bedding and ventilation, while the hygiene chapters argue that bathing and clean surroundings should be ordinary habits. Practical observations of washing and cleanliness sit alongside the book’s moral and aesthetic language.",
+    "summary": "Ewell writes about dry sheets, washed clothing, bathing, and the condition of rooms. Elsewhere he describes an enslaved sick person left in a narrow, dirty cabin and urges enslavers to provide separate, better-tended quarters. That example makes access visible, even within a book written for owners: keeping a sick bed clean and getting regular attendance required supplies, space, and someone able to provide them.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39998,7 +39910,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell’s hospital account describes bedding and ventilation, while the hygiene chapters argue that bathing and clean surroundings should be ordinary habits. Practical observations of washing and cleanliness sit alongside the book’s moral and aesthetic language.",
       "aliases": [
         "bathing",
         "The Spectator"
@@ -40007,9 +39918,9 @@
   },
   {
     "id": "ewell1847-religion-hygiene",
-    "title": "Religion and Melancholy in Ewell’s Account of the Passions",
+    "title": "Where Ewell drew a distinction between faith and religious fear",
     "category": "History",
-    "summary": "Ewell places religion within his discussion of how people bear sorrow and distinguishes it from superstition. He also quotes Zimmermann about distress following illness. These belong to the book’s moral and historical account, not a clinical treatment plan.",
+    "summary": "Ewell presents Christian hope as a consolation in bereavement. Elsewhere he quotes Zimmerman’s account of a young woman whose severe illness and slow recovery were followed by guilt and terror about ordinary past acts. He does not treat the two as the same: in one passage belief offers comfort, and in the other frightening thoughts accompany prolonged distress.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40039,7 +39950,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell places religion within his discussion of how people bear sorrow and distinguishes it from superstition. He also quotes Zimmermann about distress following illness. These belong to the book’s moral and historical account, not a clinical treatment plan.",
       "aliases": [
         "Zimmermann",
         "passions",
@@ -40049,9 +39959,9 @@
   },
   {
     "id": "ewell1847-fever-taxonomy",
-    "title": "Why Ewell Called Some Fevers Symptomatic and Others Putrid",
+    "title": "How Ewell sorted “symptomatic” and “putrid” fevers",
     "category": "History",
-    "summary": "Symptomatic fever in Ewell can accompany an injury or inflammation elsewhere. Putrid is one of his other period terms, but he explicitly says it does not require literal decomposition in a living body. The categories reflect what observers thought linked different cases.",
+    "summary": "He called a fever symptomatic when it followed a local problem such as an inflamed wound and rose or eased with that problem. He retained “putrid” as a customary word for some severe fevers but explicitly says the body was not literally putrefying while alive. These terms mix an explanation of where fever began with older descriptions of how illness appeared.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40081,7 +39991,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Symptomatic fever in Ewell can accompany an injury or inflammation elsewhere. Putrid is one of his other period terms, but he explicitly says it does not require literal decomposition in a living body. The categories reflect what observers thought linked different cases.",
       "aliases": [
         "phlogistic diathesis",
         "symptomatic fever",
@@ -40091,9 +40000,9 @@
   },
   {
     "id": "ewell1847-marsh-fever-miasma",
-    "title": "Marsh Air, Crowding, and the Old Debate About Fever",
+    "title": "Why Ewell blamed fever on marsh air and crowded rooms",
     "category": "History",
-    "summary": "Ewell reports hypotheses about air near marshes and separately considers illness aboard crowded ships and in hospitals, including the possible role of bedding. The grouping preserves several competing ideas about transmission rather than a modern explanation of malaria.",
+    "summary": "Ewell associates recurring late-summer fevers with hot, wet ground and decay. In a separate explanation, he blames confined air in jails, hospitals, and ship holds for other forms of fever, even arguing that contaminated bedding might hold it. These are historical attempts to interpret patterns of place and crowding. The patterns and his theory about what caused them are not the same thing.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40123,7 +40032,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell reports hypotheses about air near marshes and separately considers illness aboard crowded ships and in hospitals, including the possible role of bedding. The grouping preserves several competing ideas about transmission rather than a modern explanation of malaria.",
       "aliases": [
         "miasma",
         "marsh effluvia",
@@ -40133,9 +40041,9 @@
   },
   {
     "id": "ewell1847-intermittent-ague",
-    "title": "How Often an Ague Returned: Daily, Tertian, or Quartan",
+    "title": "Why an ague could be “tertian” without three days between attacks",
     "category": "Conditions",
-    "summary": "Ewell describes shaking chill, heat and sweating followed by a clear interval. The rhythm of return gives the historical patterns their names: daily, every other day, or every third day in ordinary counting.",
+    "summary": "Ewell describes regular chills, heat, and sweating that leave a clear interval before the next attack. A quotidian attack came daily. By counting the day of the first attack as day one, the third-day or “tertian” recurrence came two days later, and the fourth-day or “quartan” came three days later. The old names record spacing between attacks, not the length of the fever itself.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40165,7 +40073,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes shaking chill, heat and sweating followed by a clear interval. The rhythm of return gives the historical patterns their names: daily, every other day, or every third day in ordinary counting.",
       "aliases": [
         "ague",
         "quotidian",
@@ -40176,9 +40083,9 @@
   },
   {
     "id": "ewell1847-cinchona-to-quinine",
-    "title": "What Changed When Quinine Sulfate Replaced Whole Bark",
+    "title": "What changed when quinine replaced whole Peruvian bark",
     "category": "History",
-    "summary": "A later note in this edition says quinine sulfate had largely taken the place of whole cinchona bark. The surrounding text preserves older accounts of bark and the search for local substitutes, letting readers distinguish layers of practice in one edition.",
+    "summary": "Ewell’s main text gives Peruvian bark pride of place, but an addition says its processed sulfate of quinine largely replaced it. He gives specific reasons: a much smaller amount could be used and he thought it was more predictable and easier to take than whole bark. Seeing both layers together shows a pharmacy change within the same book, not two unrelated remedies for ague.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40203,7 +40110,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A later note in this edition says quinine sulfate had largely taken the place of whole cinchona bark. The surrounding text preserves older accounts of bark and the search for local substitutes, letting readers distinguish layers of practice in one edition.",
       "aliases": [
         "Cinchona",
         "Peruvian bark",
@@ -40213,9 +40119,9 @@
   },
   {
     "id": "ewell1847-eastern-bark-ague",
-    "title": "American Tree Barks Discussed as Alternatives for Ague",
+    "title": "What local barks Ewell compared with imported cinchona",
     "category": "Botanicals",
-    "summary": "Ewell lists black oak, red oak, dogwood, wild cherry and tulip tree while discussing alternatives to imported bark. The entry shows how many local sources were investigated; listing them together does not establish that any was equivalent to cinchona or quinine.",
+    "summary": "Ewell says Peruvian bark could be expensive and hard to obtain pure. He presents black oak as an American substitute he considered promising, describes red oak as less effective, and lists dogwood, wild cherry, and tulip poplar in the same passage. Availability and reported use explain why they appear together; the passage does not establish that the local barks contain quinine or are interchangeable with it.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40230,7 +40136,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell lists black oak, red oak, dogwood, wild cherry and tulip tree while discussing alternatives to imported bark. The entry shows how many local sources were investigated; listing them together does not establish that any was equivalent to cinchona or quinine.",
       "aliases": [
         "oak",
         "dogwood",
@@ -40241,9 +40146,9 @@
   },
   {
     "id": "ewell1847-ague-cake",
-    "title": "An ‘Ague Cake’ Was a Hardened, Enlarged Spleen",
+    "title": "What doctors meant by an “ague cake”",
     "category": "Conditions",
-    "summary": "In Ewell’s fever chapter, the term describes a spleen felt to be swollen and hard after recurrent ague. The phrase keeps an old bedside observation searchable, not a separate illness or a present-day name for every enlarged spleen.",
+    "summary": "Ewell explicitly calls a swollen and hardened spleen an ague cake. He places it alongside concerns about the liver and dropsical swelling after recurring fevers. The term did not mean the chills themselves. It named an internal change physicians associated with bouts that had continued or returned over time.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40258,7 +40163,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In Ewell’s fever chapter, the term describes a spleen felt to be swollen and hard after recurrent ague. The phrase keeps an old bedside observation searchable, not a separate illness or a present-day name for every enlarged spleen.",
       "aliases": [
         "enlarged spleen",
         "ague",
@@ -40268,9 +40172,9 @@
   },
   {
     "id": "ewell1847-remittent-bilious-fever",
-    "title": "Remittent Fever Diminished Without Clearing",
+    "title": "What made a fever remittent rather than intermittent",
     "category": "Conditions",
-    "summary": "Ewell uses intermittent fever when a recognizable break separates bouts and remittent when symptoms ease but continue. Vomiting and deterioration enter his account of the bilious form, but neither the vomiting nor the name provides a modern diagnosis.",
+    "summary": "In Ewell’s classification, intermittent fever had a clear break between attacks. A remittent fever became less intense but did not have the same dependable symptom-free interval. He describes the swing from chills into heat, followed by sweating and apparent improvement before another attack. “Bilious” comes from the prominent stomach symptoms and bilious vomiting in his chapter, not from a single established cause.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -40290,7 +40194,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell uses intermittent fever when a recognizable break separates bouts and remittent when symptoms ease but continue. Vomiting and deterioration enter his account of the bilious form, but neither the vomiting nor the name provides a modern diagnosis.",
       "aliases": [
         "bilious fever",
         "remittent fever"
@@ -45494,8 +45397,8 @@
   {
     "id": "stout-five-schools-stout-1885",
     "category": "physicians",
-    "title": "Five schools in one household physician",
-    "summary": "The title and prefaces advertise separate Allopathic, Homeopathic, Hydropathic, Eclectic and Herbal recommendations alongside common disease descriptions and nursing advice.",
+    "title": "Five medical schools, one description of each illness",
+    "summary": "Stout’s title advertises allopathic, homeopathic, hydropathic, Eclectic, and herbal treatment. In his prefaces he describes the arrangement: symptoms and causes first, general care next, and separate approaches thereafter. A reader comparing schools can see where their advice diverged without confusing that difference with five separate descriptions of the same illness.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45535,8 +45438,8 @@
   {
     "id": "stout-hives-shifting-stout-1885",
     "category": "conditions",
-    "title": "Shifting nettle-like hives",
-    "summary": "The book describes a nettle-like raised eruption and observes that it can disappear from one part of the body and appear at another.",
+    "title": "Hives that disappear in one place and appear in another",
+    "summary": "Stout describes raised, irregular patches with red borders or pale centers, likening the burning or tingling to contact with nettles. A particularly useful detail is that a patch could disappear and another rise elsewhere. He records that shifting pattern separately from the brief fever or nausea he sometimes saw before the outbreak.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45566,8 +45469,8 @@
   {
     "id": "stout-deep-erysipelas-stout-1885",
     "category": "conditions",
-    "title": "Erysipelas could reach deeper tissue",
-    "summary": "Stout distinguishes a spreading surface inflammation from a deeper and firmer form he calls phlegmonous erysipelas, with risk of damaged tissue sloughing.",
+    "title": "Superficial and deep erysipelas in Stout’s account",
+    "summary": "Stout describes feverish symptoms followed by red or purplish skin, swelling, and burning. He uses ‘phlegmonous’ when the surface feels firm and hard and he believes the deeper tissue is involved. In that form he records the possibility of pus and dead tissue coming away, rather than only a spreading change in the skin’s color.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45592,8 +45495,8 @@
   {
     "id": "stout-smallpox-chickenpox-stout-1885",
     "category": "conditions",
-    "title": "How Stout compared chickenpox and smallpox blisters",
-    "summary": "Stout describes chickenpox as blistering early. In his account of smallpox, the lesions start as hard points and develop into pustules with a dent in the middle.",
+    "title": "How Stout distinguished old descriptions of chickenpox and smallpox",
+    "summary": "Stout compares the start of each lesion rather than just the overall rash. In his account chickenpox starts as a small fluid-filled blister. Smallpox begins as a hard pinhead-sized point; later a larger pustule can have a central dent. He also distinguishes discrete pustules from those that run together, a form he calls confluent.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45634,8 +45537,8 @@
   {
     "id": "stout-scabies-mite-stout-1885",
     "category": "conditions",
-    "title": "Stout identified a mite as the cause of scabies",
-    "summary": "Stout describes a tiny organism as the cause of the contagious, itchy eruption called ‘the itch.’ His separate assumptions about which people were most likely to get it reflect the social attitudes of his time.",
+    "title": "Scabies: a burrowing mite, not an insect or a character trait",
+    "summary": "Stout describes the tiny organism tunneling beneath the outer skin and associates it with itching, pinkish blisters, and crust where those blisters are scratched open. He calls it an insect, but it is a mite. His association with unclean habits was a period assumption, not the mechanism he actually observed.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45660,8 +45563,8 @@
   {
     "id": "stout-milk-crust-scald-head-stout-1885",
     "category": "conditions",
-    "title": "Milk crust and scald head were distinct",
-    "summary": "Stout describes the different discharge patterns and separates usually temporary hair loss in milk crust from lesions around the hair roots in scald head; he advises against sharing brushes and towels for the latter.",
+    "title": "Milk crust and scald head: what Stout saw at the hair roots",
+    "summary": "Stout describes milk crust as weeping patches that crust over and notes that hair could regrow if the bulb was not destroyed. In his scald-head account, he sees small pustules centered on individual hairs and crusts with a central depression. That contrast is more informative than the historical names alone, which were not always used consistently.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45691,8 +45594,8 @@
   {
     "id": "stout-shingles-tetter-stout-1885",
     "category": "conditions",
-    "title": "Shingles in the “moist tetter” family",
-    "summary": "Stout places shingles in a historical group of blistering disorders and describes small transparent lesions appearing after a slight fever. “Tetter” was not a single modern diagnosis.",
+    "title": "Shingles under the old heading ‘moist tetter’",
+    "summary": "Stout describes a slight fever preceding small raised blisters containing clear or sometimes yellowish fluid. He places this under ‘moist tetter,’ a historical grouping based on appearances. The presence of fluid helps explain the label ‘moist’; the label itself does not make the other eruptions in the chapter equivalent to shingles.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45727,8 +45630,8 @@
   {
     "id": "stout-nervous-typhoid-stout-1885",
     "category": "conditions",
-    "title": "What Stout saw in ‘nervous or typhoid’ fever",
-    "summary": "Stout describes an illness that can start slowly with spots on the abdomen and later produce pronounced weakness and a dark, dry tongue. His combined heading reflects historical categories and does not establish the diagnosis in any particular case.",
+    "title": "‘Nervous or typhoid’ fever: how Stout described progression",
+    "summary": "The entry often starts with a gradually increasing fever, a quick pulse, and heat or dryness. Stout then reports abdominal spots, tenderness on the right, and, as illness progresses, stupor or agitation with a dry brown or black tongue. The sequence is useful historical evidence, even though that combined heading does not establish a modern diagnosis for each case.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45759,8 +45662,8 @@
   {
     "id": "stout-remittent-intermittent-stout-1885",
     "category": "conditions",
-    "title": "Remittent is not the same as intermittent",
-    "summary": "Stout distinguishes fever that eases without disappearing from fever in which ordinary temperature returns between attacks. He divides an ague attack into cold, hot and sweating stages.",
+    "title": "Remittent versus intermittent: does the fever actually stop?",
+    "summary": "For Stout, the dividing line is what happens between attacks. Intermittent fever leaves a fever-free period; remittent fever eases but never fully clears between peaks. He divides one intermittent attack into chill, heat, and sweating. Those words describe timing and pattern, not by themselves what caused a particular fever.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45796,8 +45699,8 @@
   {
     "id": "stout-yellow-fever-remission-stout-1885",
     "category": "conditions",
-    "title": "Yellow fever could seem to ease before becoming severe",
-    "summary": "Stout describes a lull in symptoms before severe stomach pain, dark vomit, yellowing, and bleeding developed in some cases. The temporary improvement is an important part of the sequence he records.",
+    "title": "Yellow fever: the lull that Stout did not mistake for recovery",
+    "summary": "Stout tracks a sequence: high fever, pain and nausea at first, then an interval of easing, followed in severe accounts by worse stomach pain, dark vomit, and yellowing. His account warns the historical reader not to equate the temporary remission with the end of the illness. He reports the symptom pattern separately from his period explanation of its cause.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45828,8 +45731,8 @@
   {
     "id": "stout-hypochondria-kindness-stout-1885",
     "category": "conditions",
-    "title": "Stout opposed mocking illness worries",
-    "summary": "The author describes persistent worry about health and advises against ridicule or arguments, which he thought made the distress worse.",
+    "title": "Why Stout advised against ridiculing someone worried about illness",
+    "summary": "Stout associates what he calls hypochondria with low spirits, fear, and digestive discomfort, under several names used at the time. His practical observation is that arguing away the distress or making fun of the patient can deepen it. The chapter treats distress as something real to the person even when an observer cannot agree with their interpretation.",
     "refs": [
       {
         "book": "stout-1885",
@@ -45854,8 +45757,8 @@
   {
     "id": "stout-brain-fever-period-label-stout-1885",
     "category": "conditions",
-    "title": "“Brain fever” was a broad term",
-    "summary": "Stout groups several conditions under brain inflammation, describing agitation early and decreased alertness, pupil change or unusual breathing later. The historical name did not identify a specific modern diagnosis.",
+    "title": "‘Brain fever’ could cover very different signs",
+    "summary": "Stout groups multiple conditions under ‘inflammation of the brain.’ He describes people picking at bedclothes and grasping at the air, then in a more subdued phase becoming less responsive with slow or noisy breathing. The range shows why finding ‘brain fever’ in an old record does not identify one modern disease.",
     "refs": [
       {
         "book": "stout-1885",
@@ -46656,8 +46559,8 @@
   {
     "id": "stout-apoplexy-one-sided-stout-1885",
     "category": "conditions",
-    "title": "Apoplexy and lasting weakness on one side",
-    "summary": "Stout records that some patients regained consciousness after a sudden collapse yet could not move one side normally. ‘Apoplexy’ was broader than any single modern stroke diagnosis.",
+    "title": "Apoplexy: consciousness could return before movement did",
+    "summary": "Stout describes sudden collapse and difficulty speaking, followed in some cases by weakness or paralysis on one side. He reports that the person could awaken while that weakness remained, sometimes only briefly and sometimes for much longer. The passage distinguishes the immediate collapse from the lasting deficit; the label ‘apoplexy’ was broader than a single diagnosis.",
     "refs": [
       {
         "book": "stout-1885",
@@ -46687,8 +46590,8 @@
   {
     "id": "stout-headache-light-noise-stout-1885",
     "category": "conditions",
-    "title": "When light, sound, and movement worsen a headache",
-    "summary": "In the ‘sick-headache’ entry, Stout describes pain on one side, nausea, and discomfort from light, small noises, or movement. He groups these as observations rather than separating them into distinct diagnoses.",
+    "title": "Stout’s sick-headache: more than a throbbing pain",
+    "summary": "Some ‘sick-headache’ descriptions note pain focused on one side, with eye movement, bright light, small noises, or ordinary motion making it worse. Stout records nausea and aversion to food elsewhere in the same discussion. These details show why the old heading should be read as a description of a cluster of symptoms, not just another word for pain in the head.",
     "refs": [
       {
         "book": "stout-1885",
@@ -46724,8 +46627,8 @@
   {
     "id": "stout-ptosis-stout-1885",
     "category": "anatomy",
-    "title": "Ptosis and eyelid inflammation were separate entries",
-    "summary": "Stout distinguishes a drooping upper eyelid from a lid margin that becomes red, burns and sticks together. The findings have different descriptions even when the eye is difficult to open.",
+    "title": "A drooping lid is not the same as an inflamed lid margin",
+    "summary": "Under ptosis, Stout describes the upper lid falling. Under inflammation of the lids, he describes swollen red edges with burning, itching, and sticking. An eye can be difficult to open for either reason, but looking at whether the lid itself droops or whether the edges are swollen helps explain the difference between the two entries.",
     "refs": [
       {
         "book": "stout-1885",
@@ -46755,8 +46658,8 @@
   {
     "id": "stout-stye-tear-duct-stout-1885",
     "category": "anatomy",
-    "title": "A stye and a constantly watering eye",
-    "summary": "Stout describes a stye as a small abscess in the eyelid. He discusses obstruction of tear drainage separately as an explanation for an eye that waters continually.",
+    "title": "A stye is a local lump; a watery eye may be a drainage problem",
+    "summary": "Stout describes a stye as a small boil or abscess in or along the lid. In the neighboring entry, he follows another complaint: tears collect at the inner corner or run across the cheek when the normal drainage route to the nose is obstructed. Both involve the eyelid area, but the location and the thing being blocked or inflamed differ.",
     "refs": [
       {
         "book": "stout-1885",
@@ -46782,8 +46685,8 @@
   {
     "id": "stout-myopia-optics-stout-1885",
     "category": "anatomy",
-    "title": "Stout’s optical explanation of short-sightedness",
-    "summary": "Stout introduces myopia by discussing how the eye’s surfaces affect the focus of a distant object. He then gives squinting a separate entry and describes directions of misalignment.",
+    "title": "Short-sightedness: what Stout meant by focus in front of the retina",
+    "summary": "Stout describes light from distant objects coming to a focus in front of the retina, which helps explain why they look blurred. He attributes it chiefly to the bending of light through the eye’s surfaces. His next heading, squinting, describes eyes pointed in different directions. Focusing too soon and pointing in different directions are distinct problems.",
     "refs": [
       {
         "book": "stout-1885",
@@ -47835,8 +47738,8 @@
   {
     "id": "stout-otitis-v-otalgia",
     "category": "condition",
-    "title": "Stout distinguishes ear inflammation from earache",
-    "summary": "Stout describes otitis as deep, throbbing pain with inflammation and swelling. Under otalgia, he describes shorter shooting pains without fever.",
+    "title": "Otitis versus otalgia: inflammation and pain are not synonyms",
+    "summary": "Stout’s otitis chapter describes deep, beating pain with redness or swelling. His otalgia entry contrasts sudden shooting attacks without fever in the patients he has in mind. The contrast is the lesson: ear pain is a symptom, while otitis says inflammation is involved. Fever alone is not a reliable way to sort every case.",
     "refs": [
       {
         "book": "stout-1885",
@@ -47867,8 +47770,8 @@
   {
     "id": "stout-surditas",
     "category": "condition",
-    "title": "Why Stout listed several causes of hearing loss",
-    "summary": "Under ‘surditas,’ Stout distinguishes obstructions such as earwax or foreign bodies from injury or disease affecting the ear or its nerve. He also notices that hearing difficulties can follow measles or scarlet fever.",
+    "title": "‘Surditas’ meant reduced hearing, not one cause of it",
+    "summary": "Stout lists wax and foreign objects that obstruct the passage, changes after illness, and injury or dysfunction farther inward, including the hearing nerve. He notes cases following illnesses such as measles or scarlet fever. The older word names the loss of hearing, while the list asks where in the chain of hearing the problem starts.",
     "refs": [
       {
         "book": "stout-1885",
