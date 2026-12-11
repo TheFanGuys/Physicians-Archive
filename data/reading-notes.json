@@ -25020,23 +25020,23 @@
   {
     "id": "thrombus-embolus-robertson",
     "category": "conditions",
-    "title": "A clot formed in place versus one carried by the blood",
-    "summary": "A thrombus forms at the site where the vessel is affected; an embolus is material carried there by the bloodstream. McGregor-Robertson distinguishes how the blockage starts, not just what it looks like.",
+    "title": "A Clot Made Here and a Clot Carried Here",
+    "summary": "Robertson asks where the obstruction started. A thrombus forms in the vessel at the site of the blockage. In his embolism example, a fragment travels with the blood until it reaches a branch too narrow to pass. He mentions fragments coming from diseased heart valves and blocking a vessel well away from the heart. The interruption can look similar at the destination, but its location does not always tell you where the material came from.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 284,
-        "label": "Read the original account"
+        "label": "Thrombosis, embolism and a clot from a heart valve"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 285,
-        "label": "Read the original account"
+        "label": "Blockages may affect veins as well as arteries"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A thrombus forms at the site where the vessel is affected; an embolus is material carried there by the bloodstream. McGregor-Robertson distinguishes how the blockage starts, not just what it looks like.",
+      "meaning": "A thrombus forms in place; an embolus is carried to a new site.",
       "aliases": [
         "thrombosis",
         "embolism",
@@ -25047,23 +25047,23 @@
   {
     "id": "breathing-chest-model-robertson",
     "category": "anatomy",
-    "title": "A mechanical model of the chest in breathing",
-    "summary": "Figure 133 represents the chest with a sealed model and a movable base. The author uses it to explain how moving the diaphragm and ribs enlarges the chest, letting the lungs expand without pulling themselves outward.",
+    "title": "How a Jar and Two Rubber Bags Explained Breathing",
+    "summary": "Robertson closes a jar around two rubber bags attached to a tube and puts a movable leather floor beneath them. When the floor moves down, the bags expand as air enters through the tube. They do not have to pull against the jar. Figure 133 then stands in for the chest: as the diaphragm contracts downward and the ribs rise, the space around the lungs enlarges and air moves in.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 293,
-        "label": "Read the original account"
+        "page": 292,
+        "label": "Figure 133: jar, air tube and rubber bags"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 292,
-        "label": "Read the original account"
+        "page": 293,
+        "label": "What the model shows about the diaphragm and ribs"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 133 represents the chest with a sealed model and a movable base. The author uses it to explain how moving the diaphragm and ribs enlarges the chest, letting the lungs expand without pulling themselves outward.",
+      "meaning": "The model separates the work of expanding the chest from the movement of air into the lungs.",
       "aliases": [
         "diaphragm",
         "Figure 133",
@@ -25075,23 +25075,23 @@
   {
     "id": "respiratory-cilia-robertson",
     "category": "anatomy",
-    "title": "Why airway cilia move in the same direction",
-    "summary": "The author distinguishes two jobs inside an airway: cartilage supports the passage, while small moving cilia help carry mucus. The same chapter traces air from the throat through the larynx into the windpipe.",
+    "title": "Airway Cartilage Holds a Passage Open; Cilia Move Material Out",
+    "summary": "The windpipe needs to stay open, but also needs to clear material that settles on its lining. Robertson gives those jobs to different structures: cartilage supports the passage and cilia on the moist inner surface beat in a common direction, upward toward the throat. The glands supply mucus to that surface. The cilia push along the lining rather than moving the air itself; the next breath still travels down the passage toward the lungs.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 290,
-        "label": "Read the original account"
+        "page": 289,
+        "label": "Route through the larynx and windpipe"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 289,
-        "label": "Read the original account"
+        "page": 290,
+        "label": "Cartilage, mucous glands and upward ciliary motion"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author distinguishes two jobs inside an airway: cartilage supports the passage, while small moving cilia help carry mucus. The same chapter traces air from the throat through the larynx into the windpipe.",
+      "meaning": "Cilia are microscopic projections on the airway lining that help move mucus toward the throat.",
       "aliases": [
         "cilia",
         "windpipe",
@@ -25532,24 +25532,24 @@
   },
   {
     "id": "mr1890-rheumatism-heart",
-    "title": "Acute rheumatism and heart complications",
+    "title": "Why the Heart Mattered Even After Rheumatic Joint Pain Eased",
     "category": "ailment",
-    "summary": "The author describes acute rheumatism ranging from brief fever to a prolonged illness with painful joints. He notes recurrence and discusses effects on the heart separately from the joint symptoms. His account also records the period adoption of salicylates.",
+    "summary": "Robertson describes fever with painful large joints, often with one joint becoming affected after another rather than all at once. A mild or brief episode did not make him dismiss the illness. His crucial distinction is between the joint symptoms and inflammation affecting the heart, which could have longer consequences. The chapter also mentions salicylates entering practice; easing the pain and guarding against heart complications were not the same question.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 475,
-        "label": "Acute rheumatism opens"
+        "label": "Joint symptoms and change from one joint to another"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 476,
-        "label": "Heart complications and management"
+        "label": "Heart complications and historical salicylate treatment"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The author describes acute rheumatism ranging from brief fever to a prolonged illness with painful joints. He notes recurrence and discusses effects on the heart separately from the joint symptoms. His account also records the period adoption of salicylates.",
+      "meaning": "‘Acute rheumatism’ in this chapter means rheumatic fever, not everyday joint soreness.",
       "aliases": [
         "rheumatic fever",
         "salicylates"
@@ -25558,24 +25558,24 @@
   },
   {
     "id": "mr1890-scrofulous-glands",
-    "title": "Scrofula (King's evil)",
+    "title": "What ‘King’s Evil’ Meant in a Tuberculosis Chapter",
     "category": "ailment",
-    "summary": "McGregor-Robertson describes enlarged glands that can break down and distinguishes local disease from wider spread. He links the condition traditionally called ‘King’s evil’ to tuberculosis rather than treating the old name as a separate unexplained illness.",
+    "summary": "The name ‘King’s evil’ referred to scrofula, popularly recognized when glands in the neck enlarged and broke down. Robertson describes nodes softening into a material he compares with cheese, then explains why the location can mislead: deeper nodes can undergo similar changes without a visible lump. The chapter treats this as connected with tuberculous deposits rather than an unexplained illness limited to the neck.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 477,
-        "label": "Tubercle and the glandular form"
+        "label": "Knotted neck glands, deeper glands and their connection to tubercle"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 478,
-        "label": "Continuation of historical care"
+        "label": "Continuation of the scrofula account"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "McGregor-Robertson describes enlarged glands that can break down and distinguishes local disease from wider spread. He links the condition traditionally called ‘King’s evil’ to tuberculosis rather than treating the old name as a separate unexplained illness.",
+      "meaning": "Scrofula was a historical name associated with tuberculous disease of lymph nodes, often in the neck.",
       "aliases": [
         "king's evil",
         "scrofula"
@@ -25584,24 +25584,24 @@
   },
   {
     "id": "mr1890-dropsical-edema",
-    "title": "Dropsy (edema) and its causes",
+    "title": "What the Location of ‘Dropsy’ Could Tell Robertson",
     "category": "symptom",
-    "summary": "‘Dropsy’ is the accumulation of fluid in tissues or body cavities. The book distinguishes problems with the return of blood, such as an obstructed vein or diseased heart valve, from other illnesses that can produce swelling. The finding did not identify the cause on its own.",
+    "summary": "The book calls fluid beneath the skin edema and fluid in the abdomen ascites. A local obstacle, such as a growth pressing on the main vein of a limb, could explain swelling confined to that limb. Robertson then contrasts such a case with more extensive swelling when blood return is obstructed more widely. He uses the distribution to develop an explanation, not to assert that any swelling, wherever it is found, has the same cause.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 481,
-        "label": "Meaning and sites of fluid accumulation"
+        "label": "Edema, ascites and other locations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 482,
-        "label": "Circulatory causes and treatment discussion"
+        "label": "Local pressure on a vein versus more widespread swelling"
       }
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "‘Dropsy’ is the accumulation of fluid in tissues or body cavities. The book distinguishes problems with the return of blood, such as an obstructed vein or diseased heart valve, from other illnesses that can produce swelling. The finding did not identify the cause on its own.",
+      "meaning": "Dropsy is the book’s general term for excess fluid collecting in tissues or body spaces.",
       "aliases": [
         "dropsy",
         "oedema",
@@ -25611,29 +25611,19 @@
   },
   {
     "id": "mr1890-soothing-medicines",
-    "title": "Victorian soothing medicines for infants",
+    "title": "Why a Quiet Baby Did Not Reassure Robertson",
     "category": "history",
-    "summary": "The manual criticizes sedating a baby just to stop crying. It asks readers to consider feeding, digestion and other reasons for distress, and distinguishes ordinary newborn care from the extra problems associated with prematurity.",
+    "summary": "The manual names Mrs. Winslow’s Soothing Syrup and Godfrey’s Cordial among products marketed to quiet children. It points out that the calming effect came from opium, even when the product name gave no hint of the ingredient. Robertson places this objection beside a discussion of feeding and digestive upset: stopping a cry with sedation says nothing about whether the condition that prompted the crying has been addressed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 494,
-        "label": "Infant medicines and feeding"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 495,
-        "label": "Criticism of soothing preparations"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 496,
-        "label": "Continuation"
+        "label": "Named soothing syrups and the criticism of opium sedation"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The manual criticizes sedating a baby just to stop crying. It asks readers to consider feeding, digestion and other reasons for distress, and distinguishes ordinary newborn care from the extra problems associated with prematurity.",
+      "meaning": "Nineteenth-century ‘soothing’ products could conceal sedatives behind reassuring commercial names.",
       "aliases": [
         "soothing syrup",
         "infant sedation"
@@ -25642,24 +25632,24 @@
   },
   {
     "id": "mr1890-newborn-eye",
-    "title": "Newborn eye inflammation",
+    "title": "How Newborn Eye Inflammation Could Threaten Sight",
     "category": "ailment",
-    "summary": "McGregor-Robertson describes swelling and discharge in a newborn’s eyes and warns that vision can be seriously threatened, even when the baby does not otherwise appear ill. The book calls for prompt professional attention.",
+    "summary": "Robertson describes lashes sticking together, redness at the lid margins and swelling a few days after birth. He follows the change from a thin discharge to a thicker one and notes that both eyes can become involved in succession. His central warning is that the condition can threaten vision quickly, which is why he tells readers not to delay seeking a qualified examiner. The description concerns the eye itself, not whether the baby looks ill overall.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 506,
-        "label": "Newborn eye inflammation"
+        "label": "Lid changes, swelling and changing discharge"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 507,
-        "label": "Threat to vision and urgent referral"
+        "label": "Recognizing the threat to vision"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "McGregor-Robertson describes swelling and discharge in a newborn’s eyes and warns that vision can be seriously threatened, even when the baby does not otherwise appear ill. The book calls for prompt professional attention.",
+      "meaning": "The book describes an inflammation of the eyes that begins in the first days of life.",
       "aliases": [
         "ophthalmia neonatorum",
         "newborn conjunctivitis"
@@ -25668,24 +25658,24 @@
   },
   {
     "id": "mr1890-summer-diarrhea",
-    "title": "Summer diarrhea (infantile cholera)",
+    "title": "What ‘Infantile Cholera’ Meant in Robertson’s Book",
     "category": "ailment",
-    "summary": "The book uses ‘infantile cholera’ for sudden severe summer diarrhea or vomiting accompanied by exhaustion. It separates the pattern from minor feeding-related upset and from an abrupt, painful bowel blockage; the old term does not establish a cause.",
+    "summary": "The account uses the term for a severe summer illness in children, sometimes beginning abruptly with vomiting and rapidly followed by exhaustion and a drawn appearance. Robertson places it next to milder digestive complaints and a separate discussion of bowel obstruction, where sudden severe pain suggested a different problem. The older label describes how quickly and severely the child became ill; it does not, just by including the word cholera, identify an organism.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 509,
-        "label": "Vomiting and diarrhea differential"
+        "label": "Childhood bowel complaints in context"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 510,
-        "label": "Summer diarrhea and obstructive illness"
+        "label": "Severe summer diarrhea and nearby comparison with obstruction"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book uses ‘infantile cholera’ for sudden severe summer diarrhea or vomiting accompanied by exhaustion. It separates the pattern from minor feeding-related upset and from an abrupt, painful bowel blockage; the old term does not establish a cause.",
+      "meaning": "‘Infantile cholera’ was a historical label for a severe childhood vomiting and diarrhea syndrome.",
       "aliases": [
         "cholera infantum",
         "infantile cholera"
@@ -25694,24 +25684,24 @@
   },
   {
     "id": "mr1890-child-crowing",
-    "title": "Child-crowing and childhood convulsions",
+    "title": "Why a Breathing Spasm Was Called ‘Child-Crowing’",
     "category": "symptom",
-    "summary": "The author distinguishes the spasmodic crowing sound and breathing difficulty called child-crowing from other convulsions. He considers possible overlap between them, but his language about digestive irritation and nervous excitability reflects period theory.",
+    "summary": "Robertson describes a child suddenly unable to draw air during a spasm, sometimes during sleep. The sound arrives when the spasm yields and air rushes back in; it is not simply the child making a noise throughout the attack. The neighboring discussion of convulsions is broader and lists several supposed causes. The historical distinction is in what the observer sees and hears: a brief airway episode with a conspicuous inward breath is not identical to every convulsion.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 511,
-        "label": "Convulsions and historical differential"
+        "label": "Earlier discussion of childhood convulsions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 512,
-        "label": "Child-crowing and respiratory spasm"
+        "label": "Airway spasm and the long crowing breath"
       }
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "The author distinguishes the spasmodic crowing sound and breathing difficulty called child-crowing from other convulsions. He considers possible overlap between them, but his language about digestive irritation and nervous excitability reflects period theory.",
+      "meaning": "‘Child-crowing’ names the sound on the returning breath, not a specific modern diagnosis.",
       "aliases": [
         "laryngismus stridulus",
         "child-crowing"
@@ -25720,34 +25710,29 @@
   },
   {
     "id": "mr1890-child-growth-rate",
-    "title": "Historical growth measurements in children",
+    "title": "Why Two Height Readings Tell More Than One",
     "category": "reference",
-    "summary": "McGregor-Robertson separates height and weight from the rate at which either changes, showing why repeated measurements can tell more than one reading. The tables describe the groups studied; damaged OCR columns need the scan, and the figures are not current growth references.",
+    "summary": "The historical tables have separate lines for average height and the average increase since the preceding age. A child can be taller than last year but growing more slowly than before. Robertson also compares groups that meet different apparent growth spurts at different ages, showing why an average from one group need not describe another. The point worth keeping is the distinction between size and rate; the 1890 table is evidence about those groups, not a present-day growth chart.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 514,
-        "label": "Purpose and scope"
+        "label": "Height, weight and rate introduced as separate measurements"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 516,
-        "label": "Historical tables"
+        "label": "Table II: means and increments on separate lines"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 517,
-        "label": "Limits of comparison"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 518,
-        "label": "Worked examples"
+        "label": "Different groups and growth rates"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "McGregor-Robertson separates height and weight from the rate at which either changes, showing why repeated measurements can tell more than one reading. The tables describe the groups studied; damaged OCR columns need the scan, and the figures are not current growth references.",
+      "meaning": "Rate of growth means change over time, not simply current height or weight.",
       "aliases": [
         "growth tables",
         "serial height and weight"
@@ -25756,34 +25741,24 @@
   },
   {
     "id": "mr1890-atlas-axis",
-    "title": "Atlas and axis",
+    "title": "Why Nodding and Turning Use Different Neck Joints",
     "category": "Anatomy",
-    "summary": "The first cervical vertebra, the atlas, meets the skull at the joint used in nodding. Turning works differently: the atlas and head rotate around a projection of the second vertebra, the axis.",
+    "summary": "The atlas is the top cervical vertebra. Its broad joint surfaces meet the skull and allow the head to nod. Turning uses the next joint: in Figures 15 and 16, a peg rises from the axis, and the ring of the atlas turns around it with the skull. The older term odontoid process refers to that peg. The important detail is that two motions we both call moving the head happen mainly at different joints.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 54,
-        "label": "Digital leaf 54"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 55,
-        "label": "Digital leaf 55"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 58,
-        "label": "Digital leaf 58"
+        "label": "Figures 15–16: atlas, axis, and the peg"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 59,
-        "label": "Digital leaf 59"
+        "label": "Rotation of atlas on axis as a distinct movement"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The first cervical vertebra, the atlas, meets the skull at the joint used in nodding. Turning works differently: the atlas and head rotate around a projection of the second vertebra, the axis.",
+      "meaning": "The atlas is C1; the axis is C2.",
       "aliases": [
         "odontoid process",
         "pivot joint"
@@ -25792,29 +25767,24 @@
   },
   {
     "id": "mr1890-joint-types",
-    "title": "Joint types",
+    "title": "Why the Skull, Elbow and Hip Don’t Move the Same Way",
     "category": "Anatomy",
-    "summary": "The book classifies joints by what holds the bones together and how far they can move. It contrasts skull sutures and the cushions between vertebrae with ball-and-socket, hinge, pivot and gliding joints.",
+    "summary": "Robertson sets fixed skull sutures beside the limited movement between vertebral bodies and freely moving joints such as the shoulder or hip. He then separates several shapes within the moving group: a ball-and-socket allows movement in many directions, a hinge mainly bends and straightens, and a pivot allows rotation around a point. His joint classification can be read as an answer to a practical question: what movement do the surfaces and their connections allow?",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 57,
-        "label": "Digital leaf 57"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 58,
-        "label": "Digital leaf 58"
+        "label": "Fixed and movable unions and the hinge and pivot categories"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 59,
-        "label": "Digital leaf 59"
+        "label": "Examples of gliding, circumduction and rotation"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The book classifies joints by what holds the bones together and how far they can move. It contrasts skull sutures and the cushions between vertebrae with ball-and-socket, hinge, pivot and gliding joints.",
+      "meaning": "Joint movement depends on both the shape of the surfaces and how the bones are joined.",
       "aliases": [
         "perfect joints",
         "imperfect joints",
@@ -25824,29 +25794,24 @@
   },
   {
     "id": "mr1890-bone-necrosis",
-    "title": "Bone necrosis and sequestrum",
+    "title": "When Dead Bone Separates It Becomes a Sequestrum",
     "category": "Conditions",
-    "summary": "In the book’s terminology, bone caries is gradual disintegration, while necrosis is death of bone tissue. A dead piece that separates from surrounding living bone is a sequestrum.",
+    "summary": "Robertson contrasts slow destruction of bone, which the book calls caries, with necrosis, when a portion dies. He calls a detached fragment of dead bone a sequestrum. His example is a shaft segment enclosed by new bone formed from the surrounding covering: the presence of living new growth does not mean the fragment within it is still alive. The distinction makes sense of why an old surgical text might discuss a dead piece separately from the rest of the bone.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 59,
-        "label": "Digital leaf 59"
+        "label": "Classification of bone disease"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 60,
-        "label": "Digital leaf 60"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 61,
-        "label": "Digital leaf 61"
+        "label": "Necrosis, sequestrum and surrounding new bone"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In the book’s terminology, bone caries is gradual disintegration, while necrosis is death of bone tissue. A dead piece that separates from surrounding living bone is a sequestrum.",
+      "meaning": "A sequestrum is a piece of dead bone separated from living bone.",
       "aliases": [
         "sequestrum",
         "bone caries",
@@ -25856,29 +25821,29 @@
   },
   {
     "id": "mr1890-potts-curvature",
-    "title": "Pott’s spinal curvature",
+    "title": "How Collapsing Vertebrae Produce Pott’s Angular Curvature",
     "category": "Conditions",
-    "summary": "McGregor-Robertson describes a projecting angle that develops when diseased vertebrae collapse. He discusses a stiff gait, abscesses and possible effects on the spinal cord. This spinal condition is distinct from the ankle injury also named for Pott.",
+    "summary": "Robertson distinguishes a sharply projecting angle from a simple sideways curve. In his account, diseased vertebral bodies can lose height and collapse in front, leaving the backbone bent at that point. That change can crowd the protected space occupied by the spinal cord, and he describes abscesses elsewhere in the course of the condition. The outer shape and the risk inside the spinal column follow from the same damaged support.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 61,
-        "label": "Digital leaf 61"
+        "label": "Onset of the description of posterior spinal curvature"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 62,
-        "label": "Digital leaf 62"
+        "label": "Collapse, angular change and pressure on the spinal cord"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 63,
-        "label": "Digital leaf 63"
+        "label": "Abscesses and transition to a different kind of curve"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson describes a projecting angle that develops when diseased vertebrae collapse. He discusses a stiff gait, abscesses and possible effects on the spinal cord. This spinal condition is distinct from the ankle injury also named for Pott.",
+      "meaning": "Pott’s spinal curvature is a historical description associated with destructive disease of the vertebrae.",
       "aliases": [
         "posterior curvature",
         "Pott's curvature",
@@ -25888,24 +25853,24 @@
   },
   {
     "id": "mr1890-rickets",
-    "title": "Rickets",
+    "title": "Why Rickets May Become Obvious When a Child Begins Walking",
     "category": "Conditions",
-    "summary": "The author attributes soft growing bones to inadequate mineral deposition and describes childhood effects, including changes in shape and delayed development. He discusses diet, surroundings and inheritance in the terms of 1890 and distinguishes rickets from adult bone softening.",
+    "summary": "Robertson says that the problem is easiest to see when a child starts putting weight on bones that are still growing. If those bones are not properly mineralized, the legs can yield and curve under loads that harder bone would bear. His chapter separates rickets in children from softening of adult bones and describes changes extending beyond the legs. The observation about the start of walking explains when the deformity becomes apparent, not when the underlying illness first began.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 64,
-        "label": "Digital leaf 64"
+        "label": "Soft growing bone and the start of walking"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 65,
-        "label": "Digital leaf 65"
+        "label": "Continuation and comparison with adult bone softening"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author attributes soft growing bones to inadequate mineral deposition and describes childhood effects, including changes in shape and delayed development. He discusses diet, surroundings and inheritance in the terms of 1890 and distinguishes rickets from adult bone softening.",
+      "meaning": "Rickets affects mineralization in growing bones.",
       "aliases": [
         "bone mineralization",
         "pigeon breast"
@@ -25926,29 +25891,24 @@
   },
   {
     "id": "mr1890-synovitis",
-    "title": "Synovitis and joint fluid",
+    "title": "Why Extra Joint Fluid Changes the Shape of a Knee",
     "category": "Conditions",
-    "summary": "In the account of synovitis, fluid collecting inside the joint changes its outline. The author distinguishes mild stiffness from more painful illness accompanied by fever and describes damage to the joint in some severe or lasting cases.",
+    "summary": "The normal synovial lining makes a little fluid to lubricate a joint. Robertson describes swelling in synovitis when more fluid collects in that enclosed space, and directs readers to notice that it can push out at both sides of the kneecap. He distinguishes a relatively mild, stiff, swollen joint from a more severe course with painful inflammation and possible tissue damage. The fluid explains the changed outline; it does not make every inflamed joint the same illness.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 58,
-        "label": "Digital leaf 58"
+        "label": "Normal synovial lining and joint fluid"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 66,
-        "label": "Digital leaf 66"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 67,
-        "label": "Digital leaf 67"
+        "label": "Fluid accumulation and the change beside the kneecap"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In the account of synovitis, fluid collecting inside the joint changes its outline. The author distinguishes mild stiffness from more painful illness accompanied by fever and describes damage to the joint in some severe or lasting cases.",
+      "meaning": "Synovitis means inflammation of the lining of a joint, not merely visible swelling.",
       "aliases": [
         "dropsy of joints",
         "joint effusion",
@@ -25970,24 +25930,24 @@
   },
   {
     "id": "mr1890-anchylosis",
-    "title": "Anchylosis",
+    "title": "What ‘False Anchylosis’ Was Meant to Distinguish",
     "category": "Conditions",
-    "summary": "The manual distinguishes motion restricted by internal tissue bands from a joint that has become permanently fixed. It calls the former false anchylosis and the latter true anchylosis.",
+    "summary": "After severe inflammation, Robertson says bands of tissue can restrict movement inside a joint without making it permanently rigid. He calls that false anchylosis. He reserves true anchylosis for permanent fixation and notes that a stiff joint’s position matters for what the limb can still do. His labels separate partial mechanical restraint from permanent loss of motion rather than treating all stiffness as equivalent.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 66,
-        "label": "Digital leaf 66"
+        "label": "Inflammation and joint-tissue changes"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 67,
-        "label": "Digital leaf 67"
+        "label": "False and true anchylosis and the position of a fixed joint"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The manual distinguishes motion restricted by internal tissue bands from a joint that has become permanently fixed. It calls the former false anchylosis and the latter true anchylosis.",
+      "meaning": "The book spells ankylosis ‘anchylosis’; both refer to loss of joint movement.",
       "aliases": [
         "ankylosis",
         "joint fixation"
@@ -25996,24 +25956,24 @@
   },
   {
     "id": "mr1890-hip-joint-disease",
-    "title": "Childhood hip disease and referred knee pain",
+    "title": "Why a Child’s Sore Knee Could Lead Robertson to the Hip",
     "category": "Conditions",
-    "summary": "The book describes a child who limps, protects the leg or feels pain chiefly at the knee when the affected joint is actually the hip. Pain at the site where it is felt may not identify the source.",
+    "summary": "Robertson describes a child who limps, holds one leg bent and protects it when moving. Later, the pain in his example may be felt chiefly at the knee, even though the diseased joint is the hip. He warns that this can draw attention to the wrong joint. Read with the anatomy, the practical historical lesson is that the spot a person points to and the source of pain are not necessarily in the same place.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 66,
-        "label": "Digital leaf 66"
+        "label": "Placement of hip disease among joint disorders"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 68,
-        "label": "Digital leaf 68"
+        "label": "Limp, guarded position and pain felt at the knee"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book describes a child who limps, protects the leg or feels pain chiefly at the knee when the affected joint is actually the hip. Pain at the site where it is felt may not identify the source.",
+      "meaning": "Pain felt away from the structure producing it is called referred pain.",
       "aliases": [
         "morbus coxae",
         "referred knee pain"
@@ -26035,23 +25995,18 @@
   {
     "id": "victorian-food-budget-mcgregor-1890",
     "category": "nutrition",
-    "title": "What a penny bought in nourishment",
-    "summary": "McGregor-Robertson compares what different foods provided for the same penny. He ranks affordable staples and contrasts breakfasts using period measurements of carbon and nitrogen, an early attempt to distinguish price from social reputation or appearance.",
+    "title": "When an 1890 Penny Bought More Oatmeal Than Beef",
+    "summary": "Robertson compares foods by what the same penny could purchase, rather than what an ounce contained. In his table a penny’s worth of oatmeal provides almost five times as much measured nitrogen as the same money spent on lean beef. He then compares actual meal combinations, including porridge with milk and a breakfast built around coffee and bacon. The example shows what changes when you divide by cost rather than by weight; it is a comparison at historical prices, not a current shopping ranking.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 672,
-        "label": "McGregor-Robertson 1890, digital leaf 672"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 673,
-        "label": "McGregor-Robertson 1890, digital leaf 673"
+        "label": "The penny table and contrasting breakfasts"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "McGregor-Robertson compares what different foods provided for the same penny. He ranks affordable staples and contrasts breakfasts using period measurements of carbon and nitrogen, an early attempt to distinguish price from social reputation or appearance.",
+      "meaning": "A historical measure of nutrients per penny, not just nutrients per serving.",
       "aliases": [
         "Diet economics",
         "Food budgets"
@@ -52511,9 +52466,9 @@
   },
   {
     "id": "gunn1867-lead-and-water",
-    "title": "Water: Roof Runoff, Filtration and Lead Pipes",
+    "title": "Why clear water could still carry lead",
     "category": "History",
-    "summary": "The supplement distinguishes sources of water contamination, discusses roof wash and storage, and explicitly identifies leaden pipes and cisterns as a significant concern.",
+    "summary": "The supplement distinguishes particles such as sand, which can cloud water, from material already dissolved and harder to detect or remove. It applies the distinction to roof wash running into a cistern, then to lead picked up in pipes or reservoirs. Different waters, it says, act on lead differently. The water’s clarity at the tap does not answer the question raised by the author: what materials has it passed through, and what might have entered solution?",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52558,15 +52513,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The supplement distinguishes sources of water contamination, discusses roof wash and storage, and explicitly identifies leaden pipes and cisterns as a significant concern.",
+      "meaning": "The most important distinction is between something seen floating in water and a dissolved contaminant that may have no visible sign.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-deodorizing-not-ventilation",
-    "title": "Why Deodorizing Was Not a Substitute for Clean Air",
+    "title": "Why making a room smell better was not the same as cleaning it",
     "category": "History",
-    "summary": "The sanitary supplement draws a practical distinction between removing waste and changing a room’s smell. It regards washing and ventilation as basic measures, while cataloging deodorizers and discussing ozone and miasma within period theory.",
+    "summary": "The sanitary writer begins with removal of household waste and then discusses substances sold or used to change an odor. He explicitly says perfume cannot substitute for washing and pure air, and separates deodorizing, disinfecting and slowing decay. He cites clay or charcoal alongside stronger and sometimes toxic preparations. The real distinction persists even where his chemistry or older disease theory does not: a different smell does not prove the underlying material is gone.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52606,15 +52561,15 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The sanitary supplement draws a practical distinction between removing waste and changing a room’s smell. It regards washing and ventilation as basic measures, while cataloging deodorizers and discussing ozone and miasma within period theory.",
+      "meaning": "A deodorizer changes or removes a smell. It does not necessarily remove waste, replace stale air or make a space safe.",
       "aliases": []
     }
   },
   {
     "id": "gunn1867-royce-exercise-classes",
-    "title": "Charles S. Royce’s Illustrated Exercise Classes",
+    "title": "How Charles Royce organized exercise classes before modern gyms",
     "category": "History",
-    "summary": "Royce’s separately credited supplement describes attire, classroom organization, rhythmic commands and illustrated posture. Numbered figures are part of a group exercise system distinct from the anatomy images.",
+    "summary": "Royce credits music with keeping exercise together and gives a separate layout for the class. His floor plan allowed space to stretch the arms, and he describes arranging ranks in a room where permanent markings were not possible. Directions called for alternating or simultaneous movements on musical beats, with solid and dotted outlines marking different positions. This is a class manual with cues and formations, not another set of anatomy plates.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52669,7 +52624,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Royce’s separately credited supplement describes attire, classroom organization, rhythmic commands and illustrated posture. Numbered figures are part of a group exercise system distinct from the anatomy images.",
+      "meaning": "The supplement is credited to Charles S. Royce. Its illustrations depict timed movements, positions and formations rather than isolated muscles.",
       "aliases": []
     }
   },
@@ -52793,8 +52748,8 @@
   {
     "id": "gunn-1867-red-gum-yellow-gum",
     "category": "physicians",
-    "title": "Red gum, yellow gum and milk scab",
-    "summary": "Gunn calls a papular infant rash ‘red gum,’ uses ‘yellow gum’ for yellowish skin with sleepiness and poor nursing, and describes ‘milk scab’ as scabs on the forehead. The old labels and proposed causes do not necessarily correspond to present diagnoses.",
+    "title": "Red gum, yellow gum and milk scab were not one infant rash",
+    "summary": "Gunn calls clusters of small facial pimples red gum and distinguishes yellowing accompanied by drowsiness or reluctance to nurse under yellow gum. His separate scab and scalp discussion uses crusting and location rather than the same color terms. He proposes causes such as vigorous washing or retained first stool, but the useful distinction is what he was looking at: raised spots, generalized color or crusts.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52814,7 +52769,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn calls a papular infant rash ‘red gum,’ uses ‘yellow gum’ for yellowish skin with sleepiness and poor nursing, and describes ‘milk scab’ as scabs on the forehead. The old labels and proposed causes do not necessarily correspond to present diagnoses.",
+      "meaning": "The old labels describe different appearances and do not line up reliably with one modern diagnosis.",
       "aliases": [
         "Red gum, yellow gum and milk scab"
       ]
@@ -52823,8 +52778,8 @@
   {
     "id": "gunn-1867-infant-summer-diarrhea",
     "category": "physicians",
-    "title": "Summer complaint in the 1867 edition",
-    "summary": "Gunn separates prolonged summer diarrhea from severe vomiting and purging, and distinguishes both from the small bloody stools described under dysentery. He says prolonged illness could be fatal; the categories and treatment reflect nineteenth-century practice.",
+    "title": "Summer complaint and cholera infantum: what distinguished Gunn’s headings",
+    "summary": "Gunn contrasts a prolonged illness with repeated watery bowel movements with a more sudden pattern of vomiting and purging. He also points to bloody flux as a further pattern, not a substitute name for every loose stool. He says prolonged illness carried off many children in summer, while relying on medicines and feeding rules of his own era. The clinical description is more useful than trying to assign one modern infectious cause to these broad headings.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52854,7 +52809,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn separates prolonged summer diarrhea from severe vomiting and purging, and distinguishes both from the small bloody stools described under dysentery. He says prolonged illness could be fatal; the categories and treatment reflect nineteenth-century practice.",
+      "meaning": "‘Summer complaint’ was a historical umbrella label around persistent childhood diarrhea during hot weather.",
       "aliases": [
         "Summer complaint in the 1867 edition"
       ]
@@ -52863,8 +52818,8 @@
   {
     "id": "gunn-1867-infant-snuffles",
     "category": "physicians",
-    "title": "‘Snuffles’ and interrupted suckling",
-    "summary": "Gunn uses ‘snuffles’ for nasal obstruction that causes an infant to pause or struggle for breath while suckling. He describes it separately from colic and teething.",
+    "title": "Why a stuffy nose could interrupt an infant’s feeding",
+    "summary": "In ‘Snuffles,’ Gunn describes a child trying to suck, then throwing its head back as if unable to get enough air. He locates the complaint in the nose rather than in the bowel or gums, although colic and teething appear on the same and following pages. The feeding interruption supplies a specific observation that the older label would otherwise hide.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52874,7 +52829,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn uses ‘snuffles’ for nasal obstruction that causes an infant to pause or struggle for breath while suckling. He describes it separately from colic and teething.",
+      "meaning": "‘Snuffles’ meant obstructed nasal breathing. Gunn singles out the interaction between suckling and the need to breathe.",
       "aliases": [
         "‘Snuffles’ and interrupted suckling"
       ]
@@ -52883,8 +52838,8 @@
   {
     "id": "gunn-1867-first-dentition",
     "category": "physicians",
-    "title": "Teething and the first set of teeth",
-    "summary": "The account distinguishes incisors, canine or eye teeth, and grinders, and describes variation in onset. The wider chapter includes dangerous treatments and mistaken associations with serious illnesses.",
+    "title": "First teeth: the order Gunn described and the variation he saw",
+    "summary": "Gunn describes the lower front teeth appearing, then the corresponding upper front teeth, with double teeth and eye teeth discussed separately. He says some infants did not begin cutting teeth until eight or twelve months and describes saliva and gum discomfort. The chapter also attributes far more serious disturbances to dentition and mentions lancing gums, a period practice. The useful anatomy is the identity and order of teeth, not the assumption that any illness nearby in time was caused by them.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52909,7 +52864,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The account distinguishes incisors, canine or eye teeth, and grinders, and describes variation in onset. The wider chapter includes dangerous treatments and mistaken associations with serious illnesses.",
+      "meaning": "Incisors cut, the canine teeth include the upper ‘eye teeth,’ and grinders are the broader double teeth in the historical description.",
       "aliases": [
         "Teething and the first set of teeth"
       ]
@@ -52918,8 +52873,8 @@
   {
     "id": "gunn-1867-barking-croup",
     "category": "physicians",
-    "title": "Croup’s nocturnal barking cough",
-    "summary": "Gunn describes croup beginning with hoarseness or cold-like signs and progressing in some children to a barking or crowing cough, often at night. He recounts distress as breathing becomes harder; the period treatment discussion is separate.",
+    "title": "Croup: what Gunn meant by a barking cough at night",
+    "summary": "Gunn describes an unusual cough arising during sleep, repeating and accompanied by increasing difficulty moving air. He says the sound could resemble a dog barking or a crowing sound, following more ordinary hoarseness or cold-like signs. The progression from a change in sound to visible breathing difficulty is why the book treats it as more than a cough. Its historical emetics and household preparations are separate from that observation.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52939,7 +52894,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes croup beginning with hoarseness or cold-like signs and progressing in some children to a barking or crowing cough, often at night. He recounts distress as breathing becomes harder; the period treatment discussion is separate.",
+      "meaning": "Croup here names a group of childhood breathing complaints recognized in part by a characteristic cough, not every instance of nighttime coughing.",
       "aliases": [
         "Croup’s nocturnal barking cough"
       ]
@@ -52948,8 +52903,8 @@
   {
     "id": "gunn-1867-whooping-cough-observations",
     "category": "physicians",
-    "title": "Whooping cough and the nineteenth-century contagion debate",
-    "summary": "Gunn describes episodes ending in a whoop or vomiting and apparent recovery between attacks. He favors an atmospheric explanation even while discussing epidemic patterns and timing after exposure.",
+    "title": "Whooping cough: what happened during a fit and between fits",
+    "summary": "Gunn describes coughs coming in clusters until the child struggles to inhale; the whoop is heard as air is drawn in. He reports vomiting sometimes ended the bout and could be followed by apparent ease before another came on. He discusses when episodes followed exposure, though he favors an atmospheric account. The pauses between fits did not, in his description, mean a sustained recovery.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -52969,7 +52924,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes episodes ending in a whoop or vomiting and apparent recovery between attacks. He favors an atmospheric explanation even while discussing epidemic patterns and timing after exposure.",
+      "meaning": "The whoop is an inhalation sound between coughs. Gunn’s descriptions of the fit are more specific than his explanation of how it spread.",
       "aliases": [
         "Whooping cough and the nineteenth-century contagion debate"
       ]
@@ -52978,8 +52933,8 @@
   {
     "id": "gunn-1867-intestinal-parasites-distinction",
     "category": "physicians",
-    "title": "Roundworm, pinworm and tapeworm in the old household manual",
-    "summary": "Gunn distinguishes the three by appearance, location and the anal itching he associated with pinworm. Some symptoms and causes in his wider account were nonspecific or incorrect.",
+    "title": "Why Gunn distinguished roundworms, tapeworms and pinworms",
+    "summary": "Gunn gives the pin or threadworm a separate description: small, in the lower bowel and associated in his account with itching near the anus. He does not treat it as the same thing as a long roundworm or the tape-like form. Elsewhere he offers many nonspecific signs, including unusual appetite and nose-picking, and theorizes that disordered digestion produced worms. Physical appearance and location are the useful distinctions; the symptom list alone does not establish which parasite is present.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53004,7 +52959,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes the three by appearance, location and the anal itching he associated with pinworm. Some symptoms and causes in his wider account were nonspecific or incorrect.",
+      "meaning": "The chapter groups unlike parasites under ‘worms’ but divides them by shape and location.",
       "aliases": [
         "Roundworm, pinworm and tapeworm in the old household manual"
       ]
@@ -53013,8 +52968,8 @@
   {
     "id": "gunn-1867-jenner-and-mott",
     "category": "physicians",
-    "title": "Jenner, Valentine Mott and the case for smallpox vaccination",
-    "summary": "Gunn cites Jenner, child-institution records and epidemic observations attributed to Valentine Mott to argue that vaccination reduced smallpox mortality. The account distinguishes vaccination from older inoculation.",
+    "title": "Smallpox: how Gunn compared vaccination and older inoculation",
+    "summary": "Gunn discusses Jenner’s use of cowpox and sets it apart from earlier inoculation with smallpox material. He cites institutional records and a report attributed to Valentine Mott that tallies deaths separately among unvaccinated, vaccinated and inoculated people already counted as cases. The numbers are historical reports, not rates for everyone exposed, but the separate columns show how Gunn tried to compare outcomes instead of offering a single success story.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53039,7 +52994,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn cites Jenner, child-institution records and epidemic observations attributed to Valentine Mott to argue that vaccination reduced smallpox mortality. The account distinguishes vaccination from older inoculation.",
+      "meaning": "Vaccination in this chapter means protection sought with cowpox; inoculation meant exposing someone to smallpox material under older practice.",
       "aliases": [
         "Jenner, Valentine Mott and the case for smallpox vaccination"
       ]
@@ -53048,8 +53003,8 @@
   {
     "id": "gunn-1867-measles-heating-practice",
     "category": "physicians",
-    "title": "Measles and the practice of forcing out a rash",
-    "summary": "Gunn describes the transition from cough and watery eyes to rash and scaling. He criticizes attempts to force a rash out by overheating the child and recounts other speculative treatments of the period.",
+    "title": "Why Gunn opposed trying to force out the measles rash with heat",
+    "summary": "Gunn describes a dry cough, sneezing and watering eyes before spots appeared on the face and neck and later spread. He describes scaling as the rash passed and discusses the urge to overheat a child to bring an eruption out. The chronology is the enduring observation: the respiratory signs could show several days before the visible rash. His other temperature theories and remedies belong to the historical manual.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53064,7 +53019,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes the transition from cough and watery eyes to rash and scaling. He criticizes attempts to force a rash out by overheating the child and recounts other speculative treatments of the period.",
+      "meaning": "The description separates symptoms before the eruption from changes afterward, and neither depends on making the rash appear.",
       "aliases": [
         "Measles and the practice of forcing out a rash"
       ]
@@ -53073,8 +53028,8 @@
   {
     "id": "gunn-1867-education-child-prodigy",
     "category": "physicians",
-    "title": "The child prodigy as a nineteenth-century warning",
-    "summary": "Gunn quotes Dr. Combe and criticizes using young children’s accomplishments for display. He argues that early education should preserve opportunities for play and exercise, though his causal theory belongs to the period.",
+    "title": "Why Gunn objected to turning a child into a public display",
+    "summary": "Gunn quotes arguments associated with Dr. Combe against demanding advanced recitation or difficult music before a child has the maturity for it. One case emphasizes the way praise and frequent exhibitions for visitors could displace play and exercise. Gunn uses the case to criticize what the adults reward, not the talent itself. His theory that early exertion literally wore out the brain is an interpretation of the period.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53099,7 +53054,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn quotes Dr. Combe and criticizes using young children’s accomplishments for display. He argues that early education should preserve opportunities for play and exercise, though his causal theory belongs to the period.",
+      "meaning": "The essay distinguishes opportunity to learn from pressure to perform for adults.",
       "aliases": [
         "The child prodigy as a nineteenth-century warning"
       ]
@@ -53108,8 +53063,8 @@
   {
     "id": "gunn-1867-wound-classification-healing",
     "category": "physicians",
-    "title": "Incised, punctured and lacerated wounds",
-    "summary": "Gunn separates wounds by the way they were produced and uses ‘first intention’ for healing without suppuration. The surgical chapter documents old practice but cannot serve as instructions.",
+    "title": "Clean cuts, punctures and bruises: why wound shape mattered",
+    "summary": "Gunn starts by naming the mechanical cause: a sharp edge makes an incision, a point makes a puncture, and blunt force may leave a bruise or a ragged wound. He distinguishes healing ‘by first intention’ from an injury that goes on to suppurate. A small surface opening in a puncture could make the depth easy to underestimate. These categories explain differences he observed without requiring a reader to follow his dressings or chemical applications.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53134,7 +53089,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn separates wounds by the way they were produced and uses ‘first intention’ for healing without suppuration. The surgical chapter documents old practice but cannot serve as instructions.",
+      "meaning": "‘First intention’ meant wound edges uniting in the early repair process without the suppuration described for other wounds.",
       "aliases": [
         "Incised, punctured and lacerated wounds"
       ]
@@ -53143,8 +53098,8 @@
   {
     "id": "gunn-1867-ulcer-margins-and-veins",
     "category": "physicians",
-    "title": "Old sore legs: ulcer margins and swollen veins",
-    "summary": "Gunn distinguishes painful ulcers that bleed readily from more sluggish sores with pale tissue and thicker drainage. He describes another pattern near the ankle alongside enlarged veins and swelling of the lower leg.",
+    "title": "Ulcer descriptions: color, tenderness and what drained from the sore",
+    "summary": "Gunn describes an ‘irritable’ sore as red or purplish, painful to touch and liable to bleed, with little thin discharge. He contrasts it with a slower sore whose tissue looked pale and whose thicker drainage clung to the surface. He also describes sore areas near the ankle in people with enlarged veins and swollen legs. Pain, color, drainage and surrounding swelling were different clues; he did not use any one to describe every sore.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53174,7 +53129,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn distinguishes painful ulcers that bleed readily from more sluggish sores with pale tissue and thicker drainage. He describes another pattern near the ankle alongside enlarged veins and swelling of the lower leg.",
+      "meaning": "In the surgical chapters, ‘ulcer’ is a broad description of an open sore. A margin or a type of drainage is a feature, not the full cause.",
       "aliases": [
         "Old sore legs: ulcer margins and swollen veins"
       ]
@@ -53183,8 +53138,8 @@
   {
     "id": "gunn-1867-mortification-demarcation",
     "category": "physicians",
-    "title": "Mortification and the line of demarcation",
-    "summary": "Gunn describes dark, cold tissue, sometimes with blisters, in his account of mortification. He uses ‘line of demarcation’ for the visible boundary between dead and living tissue.",
+    "title": "‘Mortification’ and the visible line between dead and living tissue",
+    "summary": "Gunn follows a change over time: a part becomes cold, the skin can lift in fluid-filled blisters and the tissue darkens to dirty brown or black. The book then describes a line of demarcation, the visible edge separating affected tissue from neighboring living tissue. The term matters because it describes a boundary that can develop, not simply the color of the surface.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53204,7 +53159,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes dark, cold tissue, sometimes with blisters, in his account of mortification. He uses ‘line of demarcation’ for the visible boundary between dead and living tissue.",
+      "meaning": "Mortification was a historical word for tissue death. Demarcation describes the separation between affected and surviving tissue.",
       "aliases": [
         "Mortification and the line of demarcation"
       ]
@@ -53213,8 +53168,8 @@
   {
     "id": "gunn-1867-consistency-and-hernia",
     "category": "physicians",
-    "title": "What Gunn called rupture, hernia and strangulation",
-    "summary": "Gunn classifies hernia by site and whether a protrusion can return. He distinguishes incarceration from strangulation and notes that the protruding material may be intestine, omentum or both.",
+    "title": "Hernia: what could return, what was trapped and what lost circulation",
+    "summary": "Gunn first names ruptures by location, such as the groin or navel. He then classifies a protrusion by whether it can return into the abdomen and distinguishes retention from the pressure that threatens circulation. He says the contents might be intestine, the fatty sheet called omentum, or both, and describes changes with coughing or pressure in some cases. Location, contents and condition are different parts of the description.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53229,7 +53184,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn classifies hernia by site and whether a protrusion can return. He distinguishes incarceration from strangulation and notes that the protruding material may be intestine, omentum or both.",
+      "meaning": "A reducible hernia is one that can return. Incarceration means trapped contents; strangulation involves compromised blood supply.",
       "aliases": [
         "What Gunn called rupture, hernia and strangulation"
       ]
@@ -53238,8 +53193,8 @@
   {
     "id": "gunn-1867-ganglion-weeping-sinew",
     "category": "physicians",
-    "title": "Ganglion or ‘weeping sinew’",
-    "summary": "Gunn describes a cyst-like swelling commonly found near joints and tendons of the hands, wrists or feet. He relates it to the joint’s synovial fluid in his historical account.",
+    "title": "What Gunn meant by ‘weeping sinew’",
+    "summary": "Gunn’s name for this swelling describes a condition near joints or tendons, notably the hands or wrists. He associates the swelling with the slippery fluid of those structures rather than treating it as an ordinary flesh wound. The nickname is easy to mistranslate into an open, draining tendon; the book is describing a distinct lump, not a visibly weeping cut.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53254,7 +53209,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn describes a cyst-like swelling commonly found near joints and tendons of the hands, wrists or feet. He relates it to the joint’s synovial fluid in his historical account.",
+      "meaning": "‘Weeping sinew’ was a popular name for a ganglion-like swelling. Gunn includes it as a surgical topic.",
       "aliases": [
         "Ganglion or ‘weeping sinew’"
       ]
@@ -53263,8 +53218,8 @@
   {
     "id": "gunn-1867-buckle-and-braid",
     "category": "physicians",
-    "title": "Gaze, suggestion and animal magnetism",
-    "summary": "Gunn sets James Braid’s fixed-gaze demonstrations alongside animal-magnetism theories and records that people did not all respond alike. In William Buckland’s dinner anecdote, diners believed calf’s-head soup was alligator soup, an example of expectation shaping experience.",
+    "title": "Braid’s gaze demonstration and Buckland’s alligator-soup joke",
+    "summary": "Gunn recounts James Braid asking volunteers to fix their gaze on an object; some responded, while at least one test failed and some could still answer questions. He also retells William Buckland’s dinner joke: guests who had accepted the soup recoiled on thinking it was alligator. The stories concern distinct situations, but show why a response alone does not demonstrate the mechanism proposed for it.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53289,7 +53244,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn sets James Braid’s fixed-gaze demonstrations alongside animal-magnetism theories and records that people did not all respond alike. In William Buckland’s dinner anecdote, diners believed calf’s-head soup was alligator soup, an example of expectation shaping experience.",
+      "meaning": "The dinner story illustrates expectation; the stage demonstrations reported variable responses. Neither establishes the claims of animal magnetism.",
       "aliases": [
         "Gaze, suggestion and animal magnetism"
       ]
@@ -53298,8 +53253,8 @@
   {
     "id": "gunn-1867-galvani-and-laudanum",
     "category": "physicians",
-    "title": "Galvanism, Galvani’s frogs and laudanum cases",
-    "summary": "Gunn connects demonstrations of electrically induced muscle movements to Galvani’s frog observations and to nineteenth-century reports of attempts to revive people after poisoning. The historical anecdotes are not resuscitation guidance.",
+    "title": "Galvani’s moving muscles and a later attempt at revival were not the same evidence",
+    "summary": "One passage recounts electricity moving muscles in animals or bodies after death; the movement itself does not show that life returned. A later case instead describes an attempt to revive a person who had taken laudanum, using electrical stimulation when the pulse became difficult to detect. Gunn presents the latter as a success, but the juxtaposition is most useful for separating induced motion from evidence of ongoing recovery.",
     "refs": [
       {
         "book": "gunn-1867",
@@ -53319,7 +53274,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Gunn connects demonstrations of electrically induced muscle movements to Galvani’s frog observations and to nineteenth-century reports of attempts to revive people after poisoning. The historical anecdotes are not resuscitation guidance.",
+      "meaning": "Galvanism was the period’s use of electricity to provoke muscular activity. Visible contraction is not proof of resuscitation.",
       "aliases": [
         "Galvanism, Galvani’s frogs and laudanum cases"
       ]
