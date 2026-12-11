@@ -1414,7 +1414,17 @@
     "mr1890-delirium-tremens",
     "mr1890-pinel-mental-care",
     "mr1890-hallucination-illusion-delusion",
-    "mr1890-general-paralysis"
+    "mr1890-general-paralysis",
+    "beard69-adulteration-tables",
+    "beard69-tea-colors",
+    "beard69-coffee-route",
+    "beard69-ventilation-mechanics",
+    "beard-water-evaporation",
+    "beard-sleep-and-work",
+    "beard-plant-dial",
+    "beard-urine-retention",
+    "beard-six-non-naturals",
+    "beard-atmospheric-electricity"
   ],
   "rewritten": [
     "thomson-common-cough",
@@ -2496,7 +2506,16 @@
     "mr1890-delirium-tremens",
     "mr1890-pinel-mental-care",
     "mr1890-hallucination-illusion-delusion",
-    "mr1890-general-paralysis"
+    "mr1890-general-paralysis",
+    "beard69-adulteration-tables",
+    "beard69-tea-colors",
+    "beard69-coffee-route",
+    "beard69-ventilation-mechanics",
+    "beard-sleep-and-work",
+    "beard-plant-dial",
+    "beard-urine-retention",
+    "beard-six-non-naturals",
+    "beard-atmospheric-electricity"
   ],
   "unresolved": [
     {
@@ -3838,6 +3857,31 @@
           "sourceLead": "North d328"
         }
       ]
+    },
+    {
+      "start": 1571,
+      "end": 1577,
+      "sha": "2cd61e2e083a266c3b893fa54aa57ba04b09f14d",
+      "imageNeeds": [
+        {
+          "id": "beard69-adulteration-tables",
+          "subject": "Hoskins and Beard food-adulteration tables",
+          "why": "Shows cross-food comparisons and the source’s own organization, useful as an expandable table or image.",
+          "sourceLead": "Beard 1869 d214–215, printed paired tables confirmed in reading notes."
+        },
+        {
+          "id": "beard69-ventilation-mechanics",
+          "subject": "Lesperance heated ventilation shaft",
+          "why": "Would illustrate the difference between room heating and a maintained chimney draft.",
+          "sourceLead": "Beard 1869 d269–270; verify an existing cut before attaching."
+        }
+      ]
+    },
+    {
+      "start": 1579,
+      "end": 1581,
+      "sha": "85f42eb0cb2da372444c604f09c39a261023b7d0",
+      "imageNeeds": []
     }
   ]
 }
