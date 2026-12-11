@@ -3555,6 +3555,38 @@
     "method": "Body review of legible OCR; blank or severely fragmentary OCR has not been confirmed against scans.",
     "pages": [
       {
+        "page": 1,
+        "text": "Dark red exterior front cloth cover."
+      },
+      {
+        "page": 2,
+        "text": "Front endpaper with a small eagle or library device."
+      },
+      {
+        "page": 3,
+        "text": "Unprinted front end leaf."
+      },
+      {
+        "page": 4,
+        "text": "Unprinted front end leaf."
+      },
+      {
+        "page": 5,
+        "text": "Unprinted front end leaf."
+      },
+      {
+        "page": 6,
+        "text": "Unprinted front end leaf."
+      },
+      {
+        "page": 7,
+        "text": "Unprinted leaf with faint image show-through."
+      },
+      {
+        "page": 8,
+        "text": "Full-page engraved portrait of James Ewell, with a printed facsimile of his farewell and signature."
+      },
+      {
         "page": 9,
         "text": "Title page: the tenth revised and enlarged edition advertises US diseases, family medicine, a glossary, anatomy, hygiene, an American materia medica and a nursing guide, plus three added treatment systems."
       },
@@ -3597,6 +3629,10 @@
       {
         "page": 19,
         "text": "The review explains the book’s condition-by-condition arrangement, indexes, and symptom/cause/treatment/regimen structure, including separate medicines and compound preparations sections."
+      },
+      {
+        "page": 20,
+        "text": "Unprinted reverse of the final endorsement excerpt, with mirrored show-through."
       },
       {
         "page": 21,
@@ -4233,6 +4269,290 @@
         "topic": "ewell1847-fear-attention",
         "label": "Symptoms in response to circumstances",
         "text": "The book interprets reported changes through a theory of attention and fear."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-125-160",
+    "book": "ewell-1847",
+    "title": "Household hygiene: passions, clothing, cleanliness and faith",
+    "first": 125,
+    "last": 160,
+    "method": "Full-body OCR review across largely moral and literary material, not converted into fabricated medical cards. Unsafe details omitted.",
+    "pages": [
+      {
+        "page": 125,
+        "text": "Condemns cruelty using examples of enslavers’ abuse and Spanish colonial atrocities, with historical claims attributed rather than verified."
+      },
+      {
+        "page": 126,
+        "text": "Uses examples of uncontrolled anger and self-restraint; brings in forgiveness and the role of music in easing anger."
+      },
+      {
+        "page": 127,
+        "text": "Develops the theme of music and emotion through Armstrong and the Antioch–Theodosius pardon narrative."
+      },
+      {
+        "page": 128,
+        "text": "Closes music, opens hatred, and distinguishes anger from persistent malice and revenge through moral examples."
+      },
+      {
+        "page": 129,
+        "text": "Uses reports from Cornwall to illustrate vengeance and argues that not every injury merits retaliation."
+      },
+      {
+        "page": 130,
+        "text": "Begins a story about Captain Bolea and repeated fear used unfairly against others."
+      },
+      {
+        "page": 131,
+        "text": "Completes the Bolea story and turns to envy with a literary personification attributed to Spenser."
+      },
+      {
+        "page": 132,
+        "text": "Links envy with depressed spirits and strain in Ewell’s interpretation, using Solomon, Plutarch and moral examples."
+      },
+      {
+        "page": 133,
+        "text": "Argues moral education rather than medicines can correct envy and opens avarice."
+      },
+      {
+        "page": 134,
+        "text": "Describes worry, sleeplessness and appetite effects attributed to losing money in period anecdotes, while distinguishing wealth from avarice."
+      },
+      {
+        "page": 135,
+        "text": "Closes covetousness and contrasts temperance and intemperance, using classical and poetic examples."
+      },
+      {
+        "page": 136,
+        "text": "Describes drinking for relief as a cycle of short-lived elevation and return of distress, then introduces the Prometheus allegory."
+      },
+      {
+        "page": 137,
+        "text": "Interprets the Prometheus story as an allegory of drinking and liver harm, and emphasizes gradual development of persistent drinking habits."
+      },
+      {
+        "page": 138,
+        "text": "Concludes the moral argument against excess, with poetic and religious material on temperance and mortality."
+      },
+      {
+        "page": 139,
+        "text": "Uses a domestic abuse story to illustrate harms Ewell associated with drinking and gambling, then begins a reported case of changed drinking habits."
+      },
+      {
+        "page": 140,
+        "text": "Reports anecdotes of discontinuing drinking and closes the essay in praise of temperance. The anecdotes are not instructions for withdrawal or treatment."
+      },
+      {
+        "page": 141,
+        "text": "Separates ordinary recreation from gambling for a living or compulsively and discusses lost sleep, neglected work and household strain."
+      },
+      {
+        "page": 142,
+        "text": "Uses losses and selectively displayed winners in gambling stories, then introduces vanity through Narcissus."
+      },
+      {
+        "page": 143,
+        "text": "Continues vanity with self-conscious social behaviour and contrasts ease with preoccupation over others’ opinions."
+      },
+      {
+        "page": 144,
+        "text": "Continues vanity across class, fashion and profession and quotes Darwin’s observations about exaggerated self-attention."
+      },
+      {
+        "page": 145,
+        "text": "Concludes vanity with a story of excessive praise and introduces period ideas of modesty and feminine conduct."
+      },
+      {
+        "page": 146,
+        "text": "Uses a courtship story to discuss period social codes and begins the historical example of Charlotte Corday."
+      },
+      {
+        "page": 147,
+        "text": "Continues Corday’s trial and composure as a moral example selected by the author, not a clinical case."
+      },
+      {
+        "page": 148,
+        "text": "Discusses bashfulness, public speaking anxiety and the converse risks of impudence through classical anecdotes."
+      },
+      {
+        "page": 149,
+        "text": "Closes modesty with respect for older people and opens dress, treating warmth and restrictive stays as separate matters."
+      },
+      {
+        "page": 150,
+        "text": "Begins with Cline’s opposition to restrictive stays for children, then turns to fashion, age and social expectations."
+      },
+      {
+        "page": 151,
+        "text": "Discusses dress as appearance, class and presumed character, and transitions back to practical clothing and weather."
+      },
+      {
+        "page": 152,
+        "text": "Discusses flannel, changing clothing and perspiration through old humoral thinking; unsupported claims about preventing contagion are historical."
+      },
+      {
+        "page": 153,
+        "text": "Finishes damp clothing and opens cleanliness with baths and a proposed household bathing vessel."
+      },
+      {
+        "page": 154,
+        "text": "Quotes The Spectator to contrast expensive untidiness with plain cleanliness; the quoted hierarchy of cultures reflects period prejudices."
+      },
+      {
+        "page": 155,
+        "text": "Concludes cleanliness as personal and social habit, and introduces patriotism as a proposed contributor to public morality and health."
+      },
+      {
+        "page": 156,
+        "text": "Connects patriotism to activity and character through reported animal folklore and classical narratives, not biological evidence."
+      },
+      {
+        "page": 157,
+        "text": "Continues patriotic examples, contrasts duty and material inducements, and turns to American republican language."
+      },
+      {
+        "page": 158,
+        "text": "Continues American patriotic examples as moral history, then introduces religion as a topic in household hygiene."
+      },
+      {
+        "page": 159,
+        "text": "Distinguishes the religious conduct Ewell values from hypocrisy, sectarian exclusion, superstition and excessive enthusiasm."
+      },
+      {
+        "page": 160,
+        "text": "Describes imagination, fear and fanaticism and quotes Zimmermann’s case of severe distress after illness and during recovery."
+      }
+    ],
+    "threads": [
+      {
+        "page": 136,
+        "topic": "ewell1847-drinking-cycle",
+        "label": "A period description of recurring use and distress",
+        "text": "Separates a behavioural observation from allegory or retrospective clinical interpretation."
+      },
+      {
+        "page": 150,
+        "topic": "ewell1847-stays-clothing",
+        "label": "Clothing for use rather than appearance",
+        "text": "Connects earlier body discussions to stays, movement, and warmth."
+      },
+      {
+        "page": 159,
+        "topic": "ewell1847-religion-hygiene",
+        "label": "Why religion appears in a medical book",
+        "text": "Ewell explains its role in his account of passions and balance."
+      }
+    ]
+  },
+  {
+    "id": "ewell-1847-161-180",
+    "book": "ewell-1847",
+    "title": "End of household hygiene; fevers, ague and quinine",
+    "first": 161,
+    "last": 180,
+    "method": "Body OCR review; literary accounts, editorial notes and observed symptoms are differentiated. Historical interventions are not reproduced.",
+    "pages": [
+      {
+        "page": 161,
+        "text": "Concludes the quoted recovery account and presents Ewell’s Christian argument that practices of charity, gratitude and willing service matter more than quarrels over formalities."
+      },
+      {
+        "page": 162,
+        "text": "Develops cheerfulness and redemption as themes in the author’s religious ethic and begins an allegory of dread and gloomy religion."
+      },
+      {
+        "page": 163,
+        "text": "Continues an explicitly imaginative allegory that contrasts a bleak personification of superstition with the arrival of Religion."
+      },
+      {
+        "page": 164,
+        "text": "Completes the contrast between superstition and religious joy and distinguishes brief excitement from sustained cheerfulness in the author’s theory."
+      },
+      {
+        "page": 165,
+        "text": "Connects sociability and honourable work to tranquil enjoyment; reports Boerhaave’s stated connection between prayer, equanimity and his work."
+      },
+      {
+        "page": 166,
+        "text": "Continues the argument about conduct and faith through moral examples and poetry, not medical evidence."
+      },
+      {
+        "page": 167,
+        "text": "Uses a polemical deathbed example attributed to Voltaire and criticizes imprecations and oaths; treats the latter as the author’s religious argument."
+      },
+      {
+        "page": 168,
+        "text": "Compares religious traditions via literary and classical quotations and ends with Ewell’s personal account of religious conviction."
+      },
+      {
+        "page": 169,
+        "text": "Closes the hygiene essay with a poem attributed to Blacklock; no medical case or treatment appears on this leaf."
+      },
+      {
+        "page": 170,
+        "text": "Opens fever classification with inflammatory versus weakened or putrid patterns and symptomatic fever after local injury or organ inflammation. A footnote rejects literal putrefaction in the living body despite continued use of the term."
+      },
+      {
+        "page": 171,
+        "text": "Links seasonal fever incidence to the period’s marsh-effluvia model and separately discusses crowded, neglected quarters and bedding as potential routes of contagion."
+      },
+      {
+        "page": 172,
+        "text": "Defines intermittent fever by intervals without fever, distinguishing daily, tertian and quartan recurrences. Describes successive cold, hot and sweating phases and names historical causes."
+      },
+      {
+        "page": 173,
+        "text": "Reports concerns about recurrent ague and effects on liver and spleen. An editorial footnote describes the edition shift from whole Peruvian bark to isolated quinine sulfate."
+      },
+      {
+        "page": 174,
+        "text": "Continues the period account of tolerability, sweating and abdominal findings used in judging the course of ague. Historic preparations are not reproduced."
+      },
+      {
+        "page": 175,
+        "text": "Lists American substitute bark plants then used when Peruvian bark was costly or suspect, and mentions an enlarged, hardened spleen under ‘ague cake.’"
+      },
+      {
+        "page": 176,
+        "text": "Catalogues alternative remedies premised on changing the expected paroxysm; historically dangerous preparations and attempts to provoke shocks are not reproduced."
+      },
+      {
+        "page": 177,
+        "text": "Records an intervention attributed to Kellie without reproducing it; discusses recurrence after a change of place and contradicts earlier endorsement of bleeding by saying it is rarely, if ever, justified for this fever."
+      },
+      {
+        "page": 178,
+        "text": "Continues the contradictions on bleeding and separates reported cold-only paroxysms from the more familiar hot stage and sweating pattern."
+      },
+      {
+        "page": 179,
+        "text": "Ends intermittent-fever regimen and defines remittent fever as abating without a clear cessation. Attributes it to stronger effects of the same seasonal causes under the period model."
+      },
+      {
+        "page": 180,
+        "text": "Continues remittent fever with different management according to the period inflammatory or irritable pattern, emphasizing intended conversion to an intermittent pattern. Mercury use and its observed signs remain historical, not reproduced as care."
+      }
+    ],
+    "threads": [
+      {
+        "page": 170,
+        "topic": "ewell1847-fever-taxonomy",
+        "label": "Why the edition still says ‘putrid’",
+        "text": "The footnote retains a familiar word but rejects its literal mechanism."
+      },
+      {
+        "page": 172,
+        "topic": "ewell1847-fever-taxonomy",
+        "label": "Reading a pattern of chill, heat and sweat",
+        "text": "Distinguishes the phases of ague and calendar names."
+      },
+      {
+        "page": 173,
+        "topic": "ewell1847-intermittent-ague",
+        "label": "A later editor compares cinchona with quinine",
+        "text": "Shows a newer practice note inside an older body text."
       }
     ]
   },
@@ -6553,15 +6873,15 @@
       },
       {
         "page": 638,
-        "text": "Damaged table OCR: first dispensatory grid; exact wording and figures not reliably recoverable from the transcription."
+        "text": "Original sideways printed leaf of the Table of Medicines for Family Use. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 639,
-        "text": "Damaged table OCR: continuation of the dispensatory grid; row and column alignment is not reliable."
+        "text": "Original sideways printed leaf of the Table of Medicines for Family Use. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 640,
-        "text": "Damaged table OCR: traces of a tabular continuation; not sufficient to reconstruct entries."
+        "text": "Original sideways printed leaf of the Table of Medicines for Family Use. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       }
     ],
     "threads": [
@@ -6601,19 +6921,19 @@
     "pages": [
       {
         "page": 641,
-        "text": "Damaged table OCR: visible purpose labels include vermifuge, diaphoretic and escharotic, but alignment with medicine rows is unreliable."
+        "text": "Original sideways printed leaf of the Table of Medicines for Family Use. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 642,
-        "text": "Damaged table OCR: includes scattered emetic, febrile and diuretic labels; no exact table entries can be established from the OCR."
+        "text": "Original sideways printed leaf of the Table of Medicines for Family Use. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 643,
-        "text": "Damaged table OCR: grid and title fragment on printed leaf 633; row text unreadable."
+        "text": "Original sideways printed leaf of the Table of Medical Compositions. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 644,
-        "text": "Damaged table OCR: first labels include terms for gargle, febrifuge and tonic, but not enough alignment for recovery."
+        "text": "Original sideways printed leaf of the Table of Medical Compositions. Table layout confirmed in the facsimile; damaged OCR is not a verified transcription."
       },
       {
         "page": 645,
@@ -6741,7 +7061,7 @@
       },
       {
         "page": 676,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Unprinted reverse with mirrored show-through."
       },
       {
         "page": 677,
@@ -6807,7 +7127,7 @@
       },
       {
         "page": 682,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Unprinted reverse with mirrored show-through."
       },
       {
         "page": 683,
@@ -7019,23 +7339,23 @@
       },
       {
         "page": 735,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Plain unprinted rear leaf."
       },
       {
         "page": 736,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Rear leaf with show-through, no directly printed text."
       },
       {
         "page": 737,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Plain unprinted rear leaf."
       },
       {
         "page": 738,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Plain unprinted rear leaf."
       },
       {
         "page": 739,
-        "text": "No OCR; scan leaf needs visual verification before classifying it as blank."
+        "text": "Unprinted rear leaf or endpaper."
       },
       {
         "page": 740,
@@ -11910,6 +12230,1211 @@
         "topic": "gunn1863-sleep-consciousness",
         "label": "Sleep, Consciousness and Continuing Body Functions",
         "text": "Gunn distinguishes continuing breathing and circulation from sleeping consciousness, then discusses fatigue, preoccupation and other experiences connected with sleep onset. His ordering of senses going silent is a period theory."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-191-235",
+    "title": "Sleep, bathing and the major fever categories",
+    "first": 191,
+    "last": 235,
+    "pages": [
+      {
+        "page": 191,
+        "text": "Discusses age and season in the author's proposed duration of sleep and opens practical historical concerns about sleeplessness."
+      },
+      {
+        "page": 192,
+        "text": "Records examples of treatments Gunn used for nervous wakefulness and starts unusual reports about people said to have slept for long periods."
+      },
+      {
+        "page": 193,
+        "text": "Describes a reported sleeping person with emaciation and scarcely audible breathing. It is an extraordinary nineteenth-century account, not a verified clinical diagnosis."
+      },
+      {
+        "page": 194,
+        "text": "Distinguishes suspension of voluntary movement from death, and discusses unconsciousness and the continuing functions of the body in sleep."
+      },
+      {
+        "page": 195,
+        "text": "Sets out a qualified position on water treatment rather than identifying as hydropathist; begins with bathing as ordinary cleanliness."
+      },
+      {
+        "page": 196,
+        "text": "Describes the perceived contrast between brief cold and prolonged exposure and its supposed 'reaction'. Historical practices are not modern guidance."
+      },
+      {
+        "page": 197,
+        "text": "Considers bathing timing, moving water, season and exposure, describing several experiences and conditions in which Gunn used it."
+      },
+      {
+        "page": 198,
+        "text": "Calls out the lack of bathing facilities on farms and makes a case for a dedicated room as ordinary household infrastructure."
+      },
+      {
+        "page": 199,
+        "text": "Presents cold water as a stimulant in the author's theory, distinguishable from its role in cleaning; the author makes sweeping period claims about organ function."
+      },
+      {
+        "page": 200,
+        "text": "Historical newborn immersion and habituation to weather are discussed, practices not presented here as child-care advice."
+      },
+      {
+        "page": 201,
+        "text": "The final cold-water examples lead to the warm bath, defined and distinguished in Gunn's theory according to purpose."
+      },
+      {
+        "page": 202,
+        "text": "Discusses conditions Gunn thought unsuitable for warm bathing alongside his testimonials that it could avert some illness."
+      },
+      {
+        "page": 203,
+        "text": "Defends warm bathing against the idea it invariably weakens or causes a subsequent cold; includes reported effects on restlessness."
+      },
+      {
+        "page": 204,
+        "text": "Continues the author's account of warmth, refreshment and subsequent exposure in his historical routine."
+      },
+      {
+        "page": 205,
+        "text": "Attributes nervous relaxation and altered functions to warmth and likewise repeats period theories about absorption through the skin."
+      },
+      {
+        "page": 206,
+        "text": "Reports extensive use of spas and examples of historically perceived relief in rheumatic and neuralgic complaints; case accounts not proof."
+      },
+      {
+        "page": 207,
+        "text": "Opens general fevers as a family of disorders affected by causes, constitutional variation and disease course, not a single illness."
+      },
+      {
+        "page": 208,
+        "text": "Distinguishes local injury and inflammation from wider febrile illness, describing the former's intensity in relation to the injury."
+      },
+      {
+        "page": 209,
+        "text": "General infection and setting close; intermittent fever or ague starts as recurring paroxysms rather than constant fever."
+      },
+      {
+        "page": 210,
+        "text": "Describes the transition from inability to get warm into heat, redness and the later decline in an individual ague episode."
+      },
+      {
+        "page": 211,
+        "text": "Gunn treats the sweating stage as distinct from cold and heat and notes weakness and recovery considerations between attacks."
+      },
+      {
+        "page": 212,
+        "text": "Lists age-graded historical dosing for a period fever preparation; no doses or formulations abstracted here."
+      },
+      {
+        "page": 213,
+        "text": "Prioritizes restoring strength between attacks in the author's framework. Peruvian bark appears as a historical medicine."
+      },
+      {
+        "page": 214,
+        "text": "Reports coffee and citrus as a period ague remedy and continues with prescription material not reproduced here."
+      },
+      {
+        "page": 215,
+        "text": "Distinguishes cough accompanying ague and lists historic soothing plants including flax, slippery elm, mallows and wild cherry bark."
+      },
+      {
+        "page": 216,
+        "text": "Records Virginia snake root and wormwood in historic ague treatment and mentions quinine separately in the author's personal account."
+      },
+      {
+        "page": 217,
+        "text": "Remittent or bilious fever opens; Gunn distinguishes temporary easing from resolution and considers new delirium a sign of progression."
+      },
+      {
+        "page": 218,
+        "text": "Contrasts dry heat, violent headache and bounding pulse with a different presentation, using those differences to guide historical care."
+      },
+      {
+        "page": 219,
+        "text": "References compound medicines elsewhere in the book and continues the author's stage-based management of bowel and fever symptoms."
+      },
+      {
+        "page": 220,
+        "text": "Distinguishes weakness from an appearance he interprets as oppression, specifically warning that treating an exhausted patient like a vigorous one could do harm."
+      },
+      {
+        "page": 221,
+        "text": "Records cool sponging in the period fever account and connects its intended application with body heat and severe headache."
+      },
+      {
+        "page": 222,
+        "text": "Discusses disturbed rest in remittent fever, recording historical agents selected by other symptoms. Sedative formulations are not reproduced."
+      },
+      {
+        "page": 223,
+        "text": "Describes serious nervous signs during remittent fever, including sighs, delirium and inability to rest, with changes in bodily discharges."
+      },
+      {
+        "page": 224,
+        "text": "Opens nervous or typhus fever, comparing historical names including jail and hospital fever and noting variable predominant symptoms."
+      },
+      {
+        "page": 225,
+        "text": "Follows worsening weakness, short broken sleep and breathing difficulty; distinguishes changes by time of day and stage."
+      },
+      {
+        "page": 226,
+        "text": "Separates signs the author judged favorable from purple marks, wild staring, changed voice and other signs he considered grave."
+      },
+      {
+        "page": 227,
+        "text": "Provides a historical Philadelphia account and contrasts early care with measures selected by the subsequent course; no procedural steps extracted."
+      },
+      {
+        "page": 228,
+        "text": "Discusses fever care focused on thirst, mouth changes and mental symptoms and introduces the author's principal historical remedy in this section."
+      },
+      {
+        "page": 229,
+        "text": "Repeats a story of fifty patients said to have recovered after yeast, discusses possible mechanism as uncertain, and does not provide comparative evidence."
+      },
+      {
+        "page": 230,
+        "text": "Discusses weakness with cold limbs, nursing and warming practices, keeping those observations separate from diagnosis and current treatment."
+      },
+      {
+        "page": 231,
+        "text": "Typhoid and yellow fever begin after ventilation and clean rooms close the preceding febrile illness discussion. Historical names are not used interchangeably here."
+      },
+      {
+        "page": 232,
+        "text": "Introduces yellow fever's historical outbreak severity and gives the older explanation of heat and atmospheric exhalations."
+      },
+      {
+        "page": 233,
+        "text": "Discusses observations after moving patients out of a district as part of historical debate about contagiousness and local exposure."
+      },
+      {
+        "page": 234,
+        "text": "Ascribes susceptibility to living conditions or air pollution in the author's period theory; the page does not establish a modern causal mechanism."
+      },
+      {
+        "page": 235,
+        "text": "Traces a severe course by changes in vomit, tongue, agitation and other signs. These descriptions are records of historical observations."
+      }
+    ],
+    "threads": [
+      {
+        "page": 191,
+        "topic": "gunn1863-sleep-age-season",
+        "label": "Sleep, age and season in Gunn's household manual",
+        "text": "Gunn argues that children and younger people need more sleep than adults and sets out a period view about differences by season. His surrounding narratives of exceptional prolonged sleep are not confirmed diagnoses."
+      },
+      {
+        "page": 195,
+        "topic": "gunn1863-farm-bathrooms",
+        "label": "Bathing as farm household infrastructure",
+        "text": "Gunn argues for a dedicated bathing room over relying on streams or improvised facilities, and distinguishes ordinary skin cleanliness from claims made for water treatment."
+      },
+      {
+        "page": 209,
+        "topic": "gunn1863-ague-stages-later",
+        "label": "The three stages of ague in Gunn's 1863 manual",
+        "text": "The author separates the cold onset, hot phase and sweating phase, then treats weakness between recurrences as a separate concern. He contrasts the return of apparent wellness with the course of remittent fever."
+      },
+      {
+        "page": 217,
+        "topic": "gunn1863-remittent-fever-debility",
+        "label": "Remittent fever and misleading weakness in Gunn",
+        "text": "Gunn argues that apparent weakness could have different causes and distinguishes an exhausted patient from his period category of 'oppression'. He follows altered sleep and delirium as progression signs rather than a universal basis for treatment."
+      },
+      {
+        "page": 224,
+        "topic": "gunn1863-typhus-nursing-environment",
+        "label": "Typhus labels and sick-room care in 1863",
+        "text": "Gunn lists nervous, jail and hospital fever as historical names, follows weakness and respiration, and emphasizes the sick room's ventilation and cleanliness. His period yeast report is not proof of efficacy."
+      }
+    ],
+    "book": "gunn-1863"
+  },
+  {
+    "id": "gunn1863-236-282",
+    "title": "Fever prognosis, scarlet fever, dyspepsia, and digestion",
+    "first": 236,
+    "last": 282,
+    "pages": [
+      {
+        "page": 236,
+        "text": "Yellow fever may seem to remit briefly before severe symptoms return. Gunn contrasts transient relief with genuine recovery."
+      },
+      {
+        "page": 237,
+        "text": "Discusses reported timing of deaths and the conditions Gunn thought made patients particularly vulnerable; quoted clinical practice follows."
+      },
+      {
+        "page": 238,
+        "text": "Gunn criticizes extreme bloodletting as dangerous and generally unsuitable. The quantities cited belong to his critique, not a protocol."
+      },
+      {
+        "page": 239,
+        "text": "Continues the yellow-fever account with period purgatives and describes when patients developed dullness or stupor."
+      },
+      {
+        "page": 240,
+        "text": "Reports practices attributed to physicians in Havana and Spanish ports, comparing their cooling approach with alternatives used elsewhere."
+      },
+      {
+        "page": 241,
+        "text": "Gunn follows the changing course of yellow fever and records period attempts to support the late-stage patient with stimulants."
+      },
+      {
+        "page": 242,
+        "text": "Discusses what was historically called miasmatic air and supposed precautions. Some contemporary assumptions, including claims for tobacco, are not presented as effective prevention."
+      },
+      {
+        "page": 243,
+        "text": "Closes the geographic testimonial discussion about yellow fever and turns to inflammatory fever."
+      },
+      {
+        "page": 244,
+        "text": "Contrasts the old practice of routinely bleeding continued fevers with his historical case-specific use and objections."
+      },
+      {
+        "page": 245,
+        "text": "Discusses early inflammatory fever, emphasizing quiet, sleep and the avoidance of heating stimulants early in his period framework."
+      },
+      {
+        "page": 246,
+        "text": "Records artificial warming methods used to promote perspiration. Heated implements and procedures are not reproduced."
+      },
+      {
+        "page": 247,
+        "text": "Gunn describes hops and camphor in historical discussions of sleeplessness and discomfort during inflammatory fever."
+      },
+      {
+        "page": 248,
+        "text": "Explains why moderate diarrhea may accompany the course of fever without demanding forceful treatment in Gunn's historical approach."
+      },
+      {
+        "page": 249,
+        "text": "Opens prognosis with recurring headaches and descriptions of their suspected origins according to the author's circulation theory."
+      },
+      {
+        "page": 250,
+        "text": "Discusses changes in menstrual timing and other observations seen with fever and opens systematic consideration of pulse and circulation."
+      },
+      {
+        "page": 251,
+        "text": "Differentiates a firmly resisting pulse from one that merely strikes sharply and uses other circumstances before judging it weak."
+      },
+      {
+        "page": 252,
+        "text": "Considers pulse irregularity, complexion and breathing alongside other signs of impaired circulation in the period description."
+      },
+      {
+        "page": 253,
+        "text": "The author states that grave symptoms need not always be fatal, noting patients who recovered, and flags double vision in his historical scheme."
+      },
+      {
+        "page": 254,
+        "text": "Assesses appetite and tongue appearance in fever, including return of appetite as a sign to interpret in context rather than alone."
+      },
+      {
+        "page": 255,
+        "text": "Uses the appearance and smell of stool as historical prognostic observations rather than independent diagnoses."
+      },
+      {
+        "page": 256,
+        "text": "Introduces scarlet fever or scarlatina as an eruptive disease, describing spots or blotches and the course in severe forms."
+      },
+      {
+        "page": 257,
+        "text": "The author compares variable onset sites and spread of the scarlet eruption, noting where it may be most vivid."
+      },
+      {
+        "page": 258,
+        "text": "Starts period scarlet-fever treatment; inducing vomiting and related historical activities are not abstracted as instructions."
+      },
+      {
+        "page": 259,
+        "text": "Discusses cold and tepid sponging in period practice, with decisions tied to fever phase in Gunn's account."
+      },
+      {
+        "page": 260,
+        "text": "Reports anecdotal applications of fat bacon in scarlet fever and transitions to dyspepsia, without presenting the remedy as proven."
+      },
+      {
+        "page": 261,
+        "text": "Introduces dyspepsia and illustrates digestive observations with a gunshot injury that left access to a living stomach."
+      },
+      {
+        "page": 262,
+        "text": "Discusses Beaumont's observations of healthy gastric contents and the replenishment of gastric juice between meals."
+      },
+      {
+        "page": 263,
+        "text": "Considers ways the production of gastric juice appeared to change with fatigue and strong emotion in the cited discussion."
+      },
+      {
+        "page": 264,
+        "text": "The author notes directly observed changes to the stomach compared with conjecture, then extends the observations to his period dietary argument."
+      },
+      {
+        "page": 265,
+        "text": "Gunn broadly attributes dyspepsia to ways of living and names related complaints, among them liver or splenic dysfunction and lack of exertion."
+      },
+      {
+        "page": 266,
+        "text": "Describes sourness, nausea and other early symptoms and argues that a complaint can become hard to remedy if triggers continue."
+      },
+      {
+        "page": 267,
+        "text": "Initial historical treatment includes purgatives and emetics, then considers sourness and gas. Harmful practices not reproduced."
+      },
+      {
+        "page": 268,
+        "text": "Discusses food simplification during recurring pain, burning, sour eructations or nausea, as part of Gunn's historical regimen."
+      },
+      {
+        "page": 269,
+        "text": "Recommends period rubbing and kneading of the abdomen and cites digestive and circulatory mechanisms he assumed."
+      },
+      {
+        "page": 270,
+        "text": "Includes historical sedative or stomach remedies and formulas involving plant and mineral ingredients, which are not transcribed as directions."
+      },
+      {
+        "page": 271,
+        "text": "Reports an individual woman's experience after other treatments failed and distinguishes the author's interpretation from independent evidence."
+      },
+      {
+        "page": 272,
+        "text": "The author argues for the effects of sea air and the experience of being near the ocean as historical supportive care."
+      },
+      {
+        "page": 273,
+        "text": "Concludes the coastal observations and opens the teeth section, discussing function and care in relation to digestion."
+      },
+      {
+        "page": 274,
+        "text": "Discusses historically recommended cleansing materials and criticism of neglect; this historical powder is not modern dental advice."
+      },
+      {
+        "page": 275,
+        "text": "Connects chewing and food temperature with digestion, then introduces the chapter on eating, drinking and foods to avoid."
+      },
+      {
+        "page": 276,
+        "text": "A period table lists times of digestion for foods. OCR flattens rows and columns, so individual measurements should be verified against the scan before reproducing."
+      },
+      {
+        "page": 277,
+        "text": "Gunn rejects the assumption that foods dissolving sooner are invariably what a sensitive stomach will tolerate; also stresses mastication."
+      },
+      {
+        "page": 278,
+        "text": "Continues historical explanations of fat digestion and argues that diners should consider responses in their own case."
+      },
+      {
+        "page": 279,
+        "text": "Opens exercise in the open air, which the author connects to various bodily functions and appetite."
+      },
+      {
+        "page": 280,
+        "text": "Exercise is discussed in relation to age, bodily condition, weather, light and distance, with differing advice for different people."
+      },
+      {
+        "page": 281,
+        "text": "Gunn links inactivity with dyspepsia and argues that daily movement is relevant to more than muscular strength."
+      },
+      {
+        "page": 282,
+        "text": "Continues the historical explanation for a feeling of lightness and well-being after exercise; variety of movement is distinguished from repetitive work."
+      }
+    ],
+    "threads": [
+      {
+        "page": 251,
+        "topic": "gunn1863-historical-fever-progress",
+        "label": "Fever prognosis: combined signs rather than one finding",
+        "text": "Gunn follows pulse firmness, complexion, breathing, appetite, tongue and stool changes together. He also notes that a serious finding need not determine an individual outcome."
+      },
+      {
+        "page": 261,
+        "topic": "gunn1863-beaumont-gastric",
+        "label": "Beaumont's direct observations of digestion",
+        "text": "Gunn discusses direct observation of a stomach through a persistent wound and uses Beaumont's account to contrast visible gastric changes with speculation. The author draws his own dietary lessons from that evidence."
+      },
+      {
+        "page": 276,
+        "topic": "gunn1863-fast-digestion-tolerance",
+        "label": "Digesting faster is not the same as tolerating food",
+        "text": "The book includes a historical table of digestion times, but Gunn cautions that a food's rate of dissolution does not establish that it is suitable for a person with a sensitive stomach."
+      }
+    ],
+    "book": "gunn-1863"
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-421-450",
+    "title": "Childbirth, midwifery, pregnancy and menstrual history",
+    "first": 421,
+    "last": 450,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 421,
+        "text": "Closes an editorial on mothers’ suffering and the writer’s exhortation to show patience and kindness."
+      },
+      {
+        "page": 422,
+        "text": "Introduces the expected length of pregnancy and distinguishes early discomfort from the beginning of labor."
+      },
+      {
+        "page": 423,
+        "text": "Explains the historical term “show,” then describes changes as birth approaches and the possible delay in a first labor."
+      },
+      {
+        "page": 424,
+        "text": "Advocates patience in ordinary labor and discusses signs of life in the newborn and the subsequent placental stage."
+      },
+      {
+        "page": 425,
+        "text": "Distinguishes increased bleeding and delayed placenta from ordinary postpartum discharge and discusses milk coming in."
+      },
+      {
+        "page": 426,
+        "text": "Discusses postpartum breast pain and breastfeeding difficulties and recounts a difficult first birth in Louisville."
+      },
+      {
+        "page": 427,
+        "text": "Opens directions for midwives and argues that experience and observation are important while distinguishing ordinary from difficult cases."
+      },
+      {
+        "page": 428,
+        "text": "Emphasizes avoiding needless acceleration and describes preparing for clean, dry bedding and recognizing early pains."
+      },
+      {
+        "page": 429,
+        "text": "Discusses changes in the character and location of labor pains and transition to an examination in the period account."
+      },
+      {
+        "page": 430,
+        "text": "Describes dilation, intact membranes and bearing-down efforts, and names tearing of the perineum as a possible birth injury."
+      },
+      {
+        "page": 431,
+        "text": "Discusses the cord around a child’s neck and records period efforts to establish breathing and prevent bleeding from the cord."
+      },
+      {
+        "page": 432,
+        "text": "Separates signs of excessive blood loss from routine delivery of the placenta and criticizes undue pulling."
+      },
+      {
+        "page": 433,
+        "text": "Continues the account of postpartum bleeding and distinguishes it from breast swelling or ordinary after-pains."
+      },
+      {
+        "page": 434,
+        "text": "Discusses swollen breasts and variable postpartum recovery times, stressing adaptation to the individual as understood in the period."
+      },
+      {
+        "page": 435,
+        "text": "Warns against constrictive bands interfering with breathing and considers newborn care and delayed first urination."
+      },
+      {
+        "page": 436,
+        "text": "Describes the placenta’s form and the relation of pulsating cord vessels to the child’s heartbeat, then introduces after-pains."
+      },
+      {
+        "page": 437,
+        "text": "Distinguishes labor pains from after-pains and notes that their severity may vary with prior pregnancies."
+      },
+      {
+        "page": 438,
+        "text": "Closes convalescence and lists missed menstruation, morning nausea and urinary or bowel symptoms as signs discussed in pregnancy."
+      },
+      {
+        "page": 439,
+        "text": "Explains quickening as early felt movements and describes later changes of the breast and nipple in the historical description."
+      },
+      {
+        "page": 440,
+        "text": "Surveys pregnancy heartburn, headaches, cramping and other discomforts alongside obsolete remedies."
+      },
+      {
+        "page": 441,
+        "text": "Acknowledges that medicines commonly failed to relieve morning sickness and opens the historical urine-film test for pregnancy."
+      },
+      {
+        "page": 442,
+        "text": "Describes the film called kisteine, notes resemblance to mold and crystals that may appear later, and turns to pregnancy discomfort."
+      },
+      {
+        "page": 443,
+        "text": "Defines catamenia and courses as older terms for menstruation and discusses onset and patterns of puberty."
+      },
+      {
+        "page": 444,
+        "text": "Continues successive cycles and distinguishes retention or failure to begin from interruption after an established pattern."
+      },
+      {
+        "page": 445,
+        "text": "Describes the historical sign cluster of green pallor and shortness of breath and then introduces painful or unusually profuse periods."
+      },
+      {
+        "page": 446,
+        "text": "Defines dysmenorrhea and describes associated severe pain or bleeding, distinguishing the period account from ordinary menses."
+      },
+      {
+        "page": 447,
+        "text": "Discusses inter-episode and active-episode differences in the book’s obsolete therapeutic recommendations."
+      },
+      {
+        "page": 448,
+        "text": "Separates several categories of absent menstruation and describes symptoms historically thought to signal an approaching cycle."
+      },
+      {
+        "page": 449,
+        "text": "Distinguishes long-standing absence and recent suppression, with attention to appearance and general condition in the period framework."
+      },
+      {
+        "page": 450,
+        "text": "Finishes menstrual remedies and begins miscarriage, including the author’s observations of pregnancy losses recurring at a similar stage."
+      }
+    ],
+    "threads": [
+      {
+        "page": 425,
+        "label": "Placenta and after-pains in Gunn’s midwifery chapter",
+        "text": "Gunn describes an after-birth with a placental attachment and pulsating cord vessels connected to the child’s heartbeat. He separates the after-pains from the pains of birth and placental delivery.",
+        "topic": "gunn-placenta-afterpains-gunn-1863"
+      },
+      {
+        "page": 441,
+        "label": "Kisteine: a historical urine-film pregnancy test",
+        "text": "Gunn records a nineteenth-century attempt to recognize pregnancy by a whitish film on stored urine and notes its possible resemblance to mold and later crystals. This identification method is obsolete.",
+        "topic": "gunn-kisteine-pregnancy-gunn-1863"
+      },
+      {
+        "page": 438,
+        "label": "Quickening meant movements the pregnant woman could feel",
+        "text": "Gunn records when the first movements were typically felt in his account and distinguishes this observation from earlier signs such as missed menstruation and morning nausea.",
+        "topic": "gunn-quickening-gunn-1863"
+      },
+      {
+        "page": 443,
+        "label": "Dysmenorrhea as painful menstruation",
+        "text": "The book differentiates a very painful, sometimes profuse menstrual episode from missed or suppressed menstruation and uses catamenia and courses as alternate period words for the cycle.",
+        "topic": "gunn-dysmenorrhea-vocabulary-gunn-1863"
+      }
+    ]
+  },
+  {
+    "book": "gunn-1863",
+    "id": "gunn-1863-451-480",
+    "title": "Miscarriage, bleeding, uterine disorders and postpartum illness",
+    "first": 451,
+    "last": 480,
+    "method": "Page-level editorial notes on the archive OCR. Printed numbers may be garbled; references use digital leaf numbers. Obsolete hazardous procedures are not reproduced.",
+    "pages": [
+      {
+        "page": 451,
+        "text": "Discusses multiple suspected causes of miscarriage and distinguishes shivering and pain from actual expulsion in the historical description."
+      },
+      {
+        "page": 452,
+        "text": "Continues threatened and established miscarriage; distinguishes symptoms of blood loss and later convalescence from the onset."
+      },
+      {
+        "page": 453,
+        "text": "Discusses recovery and gives period opinions about triggers and retained pregnancy tissue; hazardous historical interventions omitted."
+      },
+      {
+        "page": 454,
+        "text": "Describes pregnancy loss recurring at a similar stage and the danger attributed to retained placenta and membranes."
+      },
+      {
+        "page": 455,
+        "text": "Separates miscarriage prevention advice from a new discussion of excessively frequent, profuse or persistent uterine bleeding."
+      },
+      {
+        "page": 456,
+        "text": "Describes waves of bleeding separated by pauses and portrays the weakness associated with continued blood loss."
+      },
+      {
+        "page": 457,
+        "text": "Considers differences between first episodes and chronic flooding, including pain and urinary difficulty."
+      },
+      {
+        "page": 458,
+        "text": "Outlines historical approaches in severe and recurring episodes, distinguishing rest and later attempts to regain strength."
+      },
+      {
+        "page": 459,
+        "text": "Returns to flooding in patients already weak and discusses menstrual cessation and variation among women."
+      },
+      {
+        "page": 460,
+        "text": "Continues menopause theory, then introduces the uterus and describes its shape and connections."
+      },
+      {
+        "page": 461,
+        "text": "Continues uterine anatomy and introduces prolapse, which Gunn frequently associated with straining and too-early postpartum work."
+      },
+      {
+        "page": 462,
+        "text": "Describes pelvic, back and hip pain and urinary or bowel difficulties alongside prolapse; intervention details are historical."
+      },
+      {
+        "page": 463,
+        "text": "Distinguishes uncommon external protrusion from milder cases and describes the contemporary abdominal supporter."
+      },
+      {
+        "page": 464,
+        "text": "Describes pessaries and related devices, then introduces uterine inflammation with fever and tenderness."
+      },
+      {
+        "page": 465,
+        "text": "Lists labor-related injury and retained placenta among causes the author associated with uterine inflammation."
+      },
+      {
+        "page": 466,
+        "text": "Distinguishes chronic inflammation from the preceding acute form and mentions urinary retention as a possible associated sign."
+      },
+      {
+        "page": 467,
+        "text": "Continues period explanations for uterine symptoms, then introduces the swollen and painful postpartum limb called milk leg."
+      },
+      {
+        "page": 468,
+        "text": "Continues historical theories and treatment of milk leg, with a separate reference to management after ulcers developed."
+      },
+      {
+        "page": 469,
+        "text": "Distinguishes sore nipples attributed to friction and pressure from a broader painful, swollen breast."
+      },
+      {
+        "page": 470,
+        "text": "Distinguishes unresolved swelling described as coming to a head from a resolving swelling; hazardous historical procedures omitted."
+      },
+      {
+        "page": 471,
+        "text": "Defines puerperal fever as a dangerous illness within days after delivery, with historical emphasis on uterine or systemic inflammation."
+      },
+      {
+        "page": 472,
+        "text": "Continues postpartum fever, then opens the illness called miliary fever with pulse, skin and weakness changes."
+      },
+      {
+        "page": 473,
+        "text": "Describes a prickling skin sensation, distinctive sweat and an eruption, and notes mouth ulceration in the miliary fever account."
+      },
+      {
+        "page": 474,
+        "text": "Defines fluor albus or leucorrhea by the color and consistency of a vaginal discharge, not a single proven cause."
+      },
+      {
+        "page": 475,
+        "text": "Continues historical explanations for vaginal discharge, including activity and distress, and treats some signs as associated rather than identical."
+      },
+      {
+        "page": 476,
+        "text": "Discusses overlap of the discharge with other pelvic or menstrual problems; obsolete treatments not reproduced."
+      },
+      {
+        "page": 477,
+        "text": "Distinguishes perceived bodily states and historic alternative formulations for the symptom."
+      },
+      {
+        "page": 478,
+        "text": "Continues a variety of historical tonic and local remedies, with hazardous prescriptions omitted."
+      },
+      {
+        "page": 479,
+        "text": "Continues recovery language and notes historical mineral waters and a series of obsolete preparations."
+      },
+      {
+        "page": 480,
+        "text": "Ends the series with named botanicals in historical tonics and a case the author attributed to a separate French remedy."
+      }
+    ],
+    "threads": [
+      {
+        "page": 455,
+        "label": "Different patterns behind the old term “flooding”",
+        "text": "Gunn distinguishes bleeding that recurs too frequently, flows too heavily or persists, and describes why earlier short episodes could be overlooked before weakness became marked.",
+        "topic": "gunn-flooding-patterns-gunn-1863"
+      },
+      {
+        "page": 467,
+        "label": "The postpartum condition called milk leg",
+        "text": "Gunn describes a swollen, painful limb after delivery and uses the term phlegmasia dolens. His explanations for the condition were period theories, not a substitute for modern identification.",
+        "topic": "gunn-milk-leg-gunn-1863"
+      },
+      {
+        "page": 474,
+        "label": "Fluor albus named a discharge rather than one disease",
+        "text": "Gunn gives alternate terms and describes variation in the fluid and circumstances. Readers should not use the historical label alone to assign a cause.",
+        "topic": "gunn-fluor-albus-gunn-1863"
+      }
+    ]
+  },
+  {
+    "id": "gunn-1863-d661",
+    "title": "Gunn: Nervous, respiratory and eruptive disorders",
+    "book": "gunn-1863",
+    "first": 661,
+    "last": 684,
+    "method": "Read the complete source transcription in digital leaf order. The notes preserve historical observations and theories without converting dangerous historical practices into directions.",
+    "pages": [
+      {
+        "page": 661,
+        "text": "Concludes hernia management with a discussion of older reduction methods, trusses and support; calls for prompt skilled care in serious cases. Opens lethargy with difficult arousal and impaired awareness."
+      },
+      {
+        "page": 662,
+        "text": "Continues lethargy, naming habitual opium or other narcotics and a possible association with apoplexy. Opens the historical categories of melancholy and hypochondria, connecting some episodes to bereavement or other losses."
+      },
+      {
+        "page": 663,
+        "text": "Distinguishes melancholy from hypochondria in his own framework. Describes fear, social withdrawal, bodily complaints, severe distress and possible suicidal thoughts; proposes nervous and digestive causes for hypochondria."
+      },
+      {
+        "page": 664,
+        "text": "Places company, meaningful diversion, scenery and activity at the center of his approach, and says to take the person’s complaints seriously. Also describes period remedies and cautions against habitual opium."
+      },
+      {
+        "page": 665,
+        "text": "Concludes his discussion of melancholy, emphasizing attention and varied interests. Opens palpitation, naming surprise, fright or exertion as triggers and distinguishing possible heart disease from other explanations."
+      },
+      {
+        "page": 666,
+        "text": "Closes palpitation by separating possible cardiac and digestive explanations. Defines heartburn as sour stomach and discusses indigestion, tobacco, alcohol and pregnancy as contexts in which he observed it."
+      },
+      {
+        "page": 667,
+        "text": "Describes water-brash as watery, sometimes acidic or ropy fluid with belching. Defines hiccough as a spasm of the diaphragm and respiratory muscles and lists his proposed triggers."
+      },
+      {
+        "page": 668,
+        "text": "Continues the hiccough remedies. Describes scabies as intensely itchy watery vesicles often first noticed between the fingers, passing by contact; distinguishes a beard-area eruption called barber’s itch."
+      },
+      {
+        "page": 669,
+        "text": "Follows barber’s itch from small burning pustules through scaling and spread. Groups its treatment with common itch and discusses historical sulfur and mercury ointments."
+      },
+      {
+        "page": 670,
+        "text": "Concludes barber’s itch, then derives framboesia from the raspberry-like appearance of yaws lesions; describes contact transmission and ‘mother yaw,’ while framing the illness in inaccurate racial terms."
+      },
+      {
+        "page": 671,
+        "text": "Continues the historical handling of yaws, distinguishing the eruptive stage from persistent sores and discussing what was done for lesions on the soles. Includes a segregation recommendation shaped by racial assumptions."
+      },
+      {
+        "page": 672,
+        "text": "Groups lumbago and sciatica under rheumatism by location, describing low-back pain and sciatic-nerve involvement respectively. Lists historical names for related pains in other body regions."
+      },
+      {
+        "page": 673,
+        "text": "Defines quinsy as inflammatory sore throat involving tonsils and throat lining, describes painful swallowing and progressive airway difficulty, and distinguishes gradual resolution from suppuration."
+      },
+      {
+        "page": 674,
+        "text": "Emphasizes that suffocation was the danger Gunn associated with quinsy. Opens ‘putrid sore throat,’ noting ulcers and comparatively less swelling and suggesting contagion."
+      },
+      {
+        "page": 675,
+        "text": "Closes historical remedies for putrid sore throat. Defines acute bronchitis as inflammation of the bronchial lining and follows the cough from initially dry to productive, with difficult or wheezy breathing."
+      },
+      {
+        "page": 676,
+        "text": "Distinguishes chronic bronchitis as a persistent cough that could follow an acute attack. Opens inflammation of the breast in the first weeks of nursing, linking it historically to milk retention or cold."
+      },
+      {
+        "page": 677,
+        "text": "Concludes historical nursing-breast remedies, then describes erysipelas (St. Anthony’s fire) as a shining, painful red swelling that could blister; distinguishes superficial and deep forms."
+      },
+      {
+        "page": 678,
+        "text": "Describes facial disease and periodic recurrences, links some cases to wounds or prior frostbite, and invokes a period theory of retained bodily secretions; records the cranberry poultice tradition."
+      },
+      {
+        "page": 679,
+        "text": "Continues chronic erysipelas and sorts wound-associated and deep-seated presentations under separate labels; lists botanical and mineral washes in period practice."
+      },
+      {
+        "page": 680,
+        "text": "Describes the historical epidemic label ‘black tongue erysipelas,’ with rapidly progressing discoloration, swelling and risk of suffocation. Records the author’s preference for botanical approaches and his unsupported comparative outcomes."
+      },
+      {
+        "page": 681,
+        "text": "Describes cholera morbus as vomiting, watery then bilious discharges, cramps, great thirst and possible collapse, especially in hot weather; attributes it to a supposed internal acid or poison linked with foods."
+      },
+      {
+        "page": 682,
+        "text": "Continues the historical staging of cholera morbus and shifts from the worst symptoms to convalescent foods such as parched corn and rice and various astringent preparations."
+      },
+      {
+        "page": 683,
+        "text": "Uses ‘summer complaint’ and ‘cholera infantum’ for a childhood diarrheal presentation. Describes watery, greenish or frothy stools and treats small, bloody stools as a change to dysentery."
+      },
+      {
+        "page": 684,
+        "text": "Links milk sickness in western and southern districts to milk and foods made from affected cows. Compares vegetation and mineral-vapor theories, favors the latter only as opinion, and describes severe vomiting and obstinate constipation."
+      }
+    ],
+    "threads": []
+  },
+  {
+    "id": "gunn1863-901-935",
+    "title": "End of the Medical Flora and historical collecting",
+    "book": "gunn-1863",
+    "first": 901,
+    "last": 935,
+    "method": "Digital text checked against OCR; recipe and emergency headings indexed without reproducing unsafe technique or doses.",
+    "pages": [
+      {
+        "page": 901,
+        "text": "Lists sarsaparilla and sassafras separately and identifies the root or root bark used historically."
+      },
+      {
+        "page": 902,
+        "text": "Concludes sassafras, introduces sage and discusses historical uses of aromatic sage leaves."
+      },
+      {
+        "page": 903,
+        "text": "Continues the flora with a purgative entry and introduces senna as a historical laxative."
+      },
+      {
+        "page": 904,
+        "text": "Continues the flora and describes commercial sago as a nourishing starch."
+      },
+      {
+        "page": 905,
+        "text": "Concludes sago and introduces scull-cap, identifying its historical nervous-system uses."
+      },
+      {
+        "page": 906,
+        "text": "Continues scull-cap and describes smartweed and period concerns about storing it."
+      },
+      {
+        "page": 907,
+        "text": "Continues smartweed and discusses the mucilaginous bark of slippery elm."
+      },
+      {
+        "page": 908,
+        "text": "Lists Solomon’s seal and sheep sorrel; the latter is placed under the author’s historical botanical name."
+      },
+      {
+        "page": 909,
+        "text": "Discusses oxalic acid and describes spearmint and spicewood."
+      },
+      {
+        "page": 910,
+        "text": "Continues spicewood, then lists American spikenard and sea squill separately."
+      },
+      {
+        "page": 911,
+        "text": "Continues squill and introduces stramonium as a poisonous botanical used historically."
+      },
+      {
+        "page": 912,
+        "text": "Finishes stramonium and discusses strawberry leaves and roots in the period materia medica."
+      },
+      {
+        "page": 913,
+        "text": "Introduces star root or blazing star under the historical Helonias name."
+      },
+      {
+        "page": 914,
+        "text": "Continues early S entries and introduces stillingia, including its historical combinations."
+      },
+      {
+        "page": 915,
+        "text": "Continues stillingia and opens sumach and the period use of its bark."
+      },
+      {
+        "page": 916,
+        "text": "Lists sweet gum and sunflower with their distinguishing plant parts."
+      },
+      {
+        "page": 917,
+        "text": "Continues sunflower and lists summer savory, sanicle and tamarac."
+      },
+      {
+        "page": 918,
+        "text": "Lists tamarinds, tansy and tannin."
+      },
+      {
+        "page": 919,
+        "text": "Distinguishes tannin from its botanical sources, then describes tapioca and twinleaf."
+      },
+      {
+        "page": 920,
+        "text": "Describes toothache tree and turkey corn, recording their historical roles and identifying features."
+      },
+      {
+        "page": 921,
+        "text": "Continues turkey corn and introduces turpentine as a stimulant and irritant."
+      },
+      {
+        "page": 922,
+        "text": "Continues the sequence with turmeric and uva ursi as separate entries."
+      },
+      {
+        "page": 923,
+        "text": "Lists valerian, vanilla and vervain."
+      },
+      {
+        "page": 924,
+        "text": "Continues vervain and introduces American and black hellebore under Veratrum names."
+      },
+      {
+        "page": 925,
+        "text": "Lists Virginia snakeroot and the plant called velvet leaf; historical names do not establish safe identification."
+      },
+      {
+        "page": 926,
+        "text": "Lists violet, water plantain and wild indigo."
+      },
+      {
+        "page": 927,
+        "text": "Continues wild indigo and describes wild ginger under the historical Asarum name."
+      },
+      {
+        "page": 928,
+        "text": "Lists wild potato, wild cherry and the plant called wild ipecacuanha."
+      },
+      {
+        "page": 929,
+        "text": "Continues wild ipecacuanha and lists white oak and white pond lily."
+      },
+      {
+        "page": 930,
+        "text": "Lists white balsam and wintergreen; the latter is explicitly Gaultheria in this entry."
+      },
+      {
+        "page": 931,
+        "text": "Continues wintergreen, then gives witch hazel and the plant Gunn calls white snakeroot."
+      },
+      {
+        "page": 932,
+        "text": "Lists whortleberry, wormwood and wild yam, which the source calls colic root."
+      },
+      {
+        "page": 933,
+        "text": "Continues wild yam and lists yarrow, yellow dock and yellow parilla."
+      },
+      {
+        "page": 934,
+        "text": "Closes the flora with American sarsaparilla under Aralia and beth root under Trillium."
+      },
+      {
+        "page": 935,
+        "text": "Opens the book’s historical collecting and preparation section, classifying materials by plant part and preparation form."
+      }
+    ],
+    "threads": [
+      {
+        "page": 907,
+        "topic": "gunn1863-slippery-elm-mucilage",
+        "label": "Slippery Elm as Historical Mucilage",
+        "text": "Gunn lists slippery elm as Ulmus fulva, describing the inner bark as mucilaginous and historically used as a demulcent in bowel complaints. The entry is historical, not a recommendation for children."
+      },
+      {
+        "page": 902,
+        "topic": "gunn1863-sage-and-spearmint",
+        "label": "Sage and Spearmint in Gunn’s Medical Flora",
+        "text": "Gunn describes sage leaves and spearmint in separate entries and records remedies historically assigned to each. Spearmint is listed under Mentha viridis."
+      },
+      {
+        "page": 901,
+        "topic": "gunn1863-double-sarsaparilla",
+        "label": "Two Different Plants Called Sarsaparilla",
+        "text": "The main sarsaparilla entry lists Smilax; the added American sarsaparilla is assigned to Aralia nudicaulis. A shared common name does not make the plants interchangeable."
+      },
+      {
+        "page": 930,
+        "topic": "gunn1863-wintergreen",
+        "label": "Wintergreen Under Gaultheria",
+        "text": "Gunn’s wintergreen entry gives Gaultheria procumbens, distinguishing this named source from historical uses of ‘winter green’ for other plants such as pipsissewa."
+      },
+      {
+        "page": 931,
+        "topic": "gunn1863-witch-hazel",
+        "label": "Witch Hazel in Gunn’s Medical Flora",
+        "text": "The source names Hamamelis virginica and discusses both bark and leaves in its historical account of astringency and uses."
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-936-966",
+    "title": "Historical compounds and recipes",
+    "book": "gunn-1863",
+    "first": 936,
+    "last": 966,
+    "method": "Digital text checked against OCR; recipe and emergency headings indexed without reproducing unsafe technique or doses.",
+    "pages": [
+      {
+        "page": 936,
+        "text": "Describes the intended categories of poultices and lists historical examples."
+      },
+      {
+        "page": 937,
+        "text": "Opens the compounds catalogue with antibilious physic and neutralizing powder."
+      },
+      {
+        "page": 938,
+        "text": "Continues powders, distinguishing composition, diaphoretic and emetic classes."
+      },
+      {
+        "page": 939,
+        "text": "Lists spice bitters, hepatic and alterative powders, and preparations historically intended for dysentery and infantile illness."
+      },
+      {
+        "page": 940,
+        "text": "Continues the powder catalogue with entries by respiratory symptom and fever and introduces ague pills."
+      },
+      {
+        "page": 941,
+        "text": "Lists variant ague, cathartic and digestive pills and names Brandreth’s pills."
+      },
+      {
+        "page": 942,
+        "text": "Continues digestive and cathartic pills and opens compounds for dysentery."
+      },
+      {
+        "page": 943,
+        "text": "Lists pills organized around headache, rheumatic complaints and cough."
+      },
+      {
+        "page": 944,
+        "text": "Continues cough preparations and records historical pills for asthma and suppressed menstruation."
+      },
+      {
+        "page": 945,
+        "text": "Lists pills classified by painful menstruation, epilepsy, discharge and nervous complaints in period terms."
+      },
+      {
+        "page": 946,
+        "text": "Continues nervous preparations, then opens historical cough mixtures and syrups."
+      },
+      {
+        "page": 947,
+        "text": "Continues cough syrups and lists tinctures or preparations for hoarseness, lung bleeding and ague."
+      },
+      {
+        "page": 948,
+        "text": "Lists compounds under headings for ague, urinary gravel and several intended historic actions."
+      },
+      {
+        "page": 949,
+        "text": "Continues expectorant tinctures and lists historic compounds associated with menstruation."
+      },
+      {
+        "page": 950,
+        "text": "Lists night-sweat and corn preparations, then opens gargles for sore mouth or throat."
+      },
+      {
+        "page": 951,
+        "text": "Lists historical gargles for scarlet fever and quinsy, then historical astringents and bowel compounds."
+      },
+      {
+        "page": 952,
+        "text": "Lists summer-complaint cordials, historical preparations associated with labor, and an alterative syrup."
+      },
+      {
+        "page": 953,
+        "text": "Continues the syrup section and lists blackberry-root and dysentery syrups, then eye preparations."
+      },
+      {
+        "page": 954,
+        "text": "Continues eye preparations and lists compounds associated with rheumatic complaints, croup and abdominal cramps."
+      },
+      {
+        "page": 955,
+        "text": "Lists preparations for whooping cough and worms and starts historical hair tonics."
+      },
+      {
+        "page": 956,
+        "text": "Continues hair preparations and records cherry and blackberry cordials and other washes."
+      },
+      {
+        "page": 957,
+        "text": "Lists a historical itch lotion and several preparations associated with severe loose stools."
+      },
+      {
+        "page": 958,
+        "text": "Continues bowel preparations and opens liniments organized by their attributed actions."
+      },
+      {
+        "page": 959,
+        "text": "Lists several historical liniments, including arnica, and a mouth wash."
+      },
+      {
+        "page": 960,
+        "text": "Continues mouth wash and lists wart, corn and domestic stain-removal entries alongside ointments."
+      },
+      {
+        "page": 961,
+        "text": "Continues historical hemorrhoid ointments and lists preparations intended for burns."
+      },
+      {
+        "page": 962,
+        "text": "Continues burn preparations and lists historic entries for ringworm and whitlow."
+      },
+      {
+        "page": 963,
+        "text": "Lists several salves and ointments and opens a section of historical preparations for nervous complaints."
+      },
+      {
+        "page": 964,
+        "text": "Continues historical compounds and lists toothache, frostbite and ear-related preparations."
+      },
+      {
+        "page": 965,
+        "text": "Continues ear-related preparations, then considers stiff joints and persistent skin markings."
+      },
+      {
+        "page": 966,
+        "text": "Lists historical approaches to nail problems and chafing."
+      }
+    ],
+    "threads": [
+      {
+        "page": 937,
+        "topic": "gunn1863-compound-catalogue",
+        "label": "How Gunn Organized His Medical Compounds",
+        "text": "The appendix sorts historic preparations by form and intended use, from powders and pills to syrups, gargles, liniments and salves. It shows how broadly the book uses the word ‘recipe.’"
+      }
+    ]
+  },
+  {
+    "id": "gunn1863-967-969",
+    "title": "Skin entries and apparent death",
+    "book": "gunn-1863",
+    "first": 967,
+    "last": 969,
+    "method": "Digital text checked against OCR; recipe and emergency headings indexed without reproducing unsafe technique or doses.",
+    "pages": [
+      {
+        "page": 967,
+        "text": "Distinguishes historical acne appearances and opens the obsolete first-aid section on apparent death."
+      },
+      {
+        "page": 968,
+        "text": "Continues historical attempts to revive people and discusses several types of emergency without presenting them as current procedures."
+      },
+      {
+        "page": 969,
+        "text": "Continues historical emergency material and closes with unrelated instructions for lice, which are not reproduced."
+      }
+    ],
+    "threads": [
+      {
+        "page": 967,
+        "topic": "gunn1863-apparent-death",
+        "label": "Historical Categories of Apparent Death",
+        "text": "Gunn groups several historical emergency scenarios under apparent death. The chapter records nineteenth-century attempts to revive apparently lifeless patients; its procedures are not reproduced as instructions."
       }
     ]
   },
