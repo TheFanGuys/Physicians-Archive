@@ -3258,10 +3258,6 @@
   ],
   "unresolved": [
     {
-      "id": "mr1890-fracture-callus",
-      "reason": "Reading guide supports callus and non-union from d70; d72 concerns practical management, not proof for the false joint clause. Kept original refs; inspect facsimile to confirm which adjacent leaf explicitly uses false joint."
-    },
-    {
       "id": "quinsy",
       "reason": "Existing d260 page is a transition leaf; consult next original leaf before attaching a second exact anchor."
     },
@@ -3280,70 +3276,6 @@
     {
       "id": "gunn1867-later-quickening",
       "reason": "Reading-pass notes for d549–550 discuss dental pain and other pregnancy symptoms but do not corroborate quickening. Withhold precise claim/anchors until the original pregnancy leaves are located."
-    },
-    {
-      "id": "mr1890-symptom-versus-cause",
-      "reason": "References d867, 868 and 870 could not be checked against the repo’s page guide; verify the original OCR or facsimile before asserting exact clause locations."
-    },
-    {
-      "id": "mr1890-iron-haematinics",
-      "reason": "Repository guide does not cover cited leaves d875–876. Verify against source before treating iron and intolerance as independently checked."
-    },
-    {
-      "id": "mr1890-antipyretic-language",
-      "reason": "Repository guide does not cover cited leaves d877–880. Verify examples directly."
-    },
-    {
-      "id": "mr1890-digitalis-uses",
-      "reason": "Repository guide did not expose d869, 890–891. Check the original leaves for exact toxicity placement."
-    },
-    {
-      "id": "mr1890-monkshood-toxicity",
-      "reason": "Repository guide did not expose d892 or d895; check original leaves for the exact location of the discussion."
-    },
-    {
-      "id": "mr1890-digestive-ferments",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-cascara-period-use",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-bile-reabsorption",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-oak-galls",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-cod-liver-nutrition",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-marshmallow-coltsfoot",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-bearberry-arbutin",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-opium-tolerance",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-conium-hemlock",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-cantharides-blistering",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
-    },
-    {
-      "id": "mr1890-spa-water-routine",
-      "reason": "Cited leaves absent from the repository reading-pass notes available for this batch; verify original OCR or facsimile before asserting direct reference verification."
     },
     {
       "id": "still-fascia-in-history",
@@ -5090,6 +5022,166 @@
           "subject": "Labeled original heart/pericardium figure if the covering is visible",
           "why": "An unlabelled whole-heart picture would not teach the location of its covering.",
           "sourceLead": "Searle 1860 d18; compare Goodenough 1904 d278 plate 3 with partly uncovered heart."
+        }
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "sha": "1c2ebc1324ac6f276cb14953985842c30de57607",
+      "verified": [
+        {
+          "id": "mr1890-fracture-callus",
+          "reason": "Digital 70 (printed 36) describes provisional, permanent and internal callus, then explicitly states that fibrous tissue can form an abnormally mobile ‘false joint’ when there is non-union. Digital 72 concerns fracture management and is not needed.",
+          "originalPages": [
+            70,
+            72
+          ],
+          "replacementPages": [
+            70
+          ]
+        },
+        {
+          "id": "mr1890-symptom-versus-cause",
+          "reason": "Digital 867 gives the cough example and challenges routine symptom prescribing; 868 discusses physiological function and what changes in an individual; 870 contrasts reasoned prescribing with empirically observed action.",
+          "originalPages": [
+            867,
+            868,
+            870
+          ]
+        },
+        {
+          "id": "mr1890-iron-haematinics",
+          "reason": "Digital 875 explicitly defines haematinics and describes poor tolerance, irritation and constipation with forms of iron; the explanation continues on 876.",
+          "originalPages": [
+            875,
+            876
+          ]
+        },
+        {
+          "id": "mr1890-antipyretic-language",
+          "reason": "Digital 877 calls ‘cool the blood’ a rough phrase; 878 names examples and defines the class by reducing fever; 879 and 880 head quinine/salicine and antipyrin respectively.",
+          "originalPages": [
+            877,
+            878,
+            879,
+            880
+          ]
+        },
+        {
+          "id": "mr1890-digitalis-uses",
+          "reason": "Digital 869 links frequency/force to treatment reasoning; 890 identifies purple foxglove and reports the cardiac action, with digestive irritation continuing on 891. Digital 891 explicitly states irregular cardiac action and fatal poisoning.",
+          "originalPages": [
+            869,
+            890,
+            891
+          ]
+        },
+        {
+          "id": "mr1890-monkshood-toxicity",
+          "reason": "Digital 892 identifies Aconitum napellus, explains cardiac depression and explicitly says a poisonous exposure can stop breathing before the heart ceases. Digital 895 continues historical uses and precautions; it is unnecessary as a toxicity anchor.",
+          "originalPages": [
+            892,
+            895
+          ],
+          "replacementPages": [
+            892
+          ]
+        },
+        {
+          "id": "mr1890-digestive-ferments",
+          "reason": "Digital 905 names all three agents; 906 contrasts the pepsin experiments and starts pancreatic material; 907 covers pancreatic preparations; 908 explicitly identifies Carica papaya juice and papain.",
+          "originalPages": [
+            905,
+            906,
+            907,
+            908
+          ]
+        },
+        {
+          "id": "mr1890-cascara-period-use",
+          "reason": "Digital 920 introduces sacred bark for habitual constipation, with the next subheading assigning the bile discussion to dandelion. Digital 928 returns to constipation and says cascara avoids the subsequent constipation described for certain laxatives.",
+          "originalPages": [
+            920,
+            928
+          ]
+        },
+        {
+          "id": "mr1890-bile-reabsorption",
+          "reason": "Digital 925 explains the start of the passage of bile into the bowel. Digital 926 expressly says quicker transit permits less time for reabsorption; a greater quantity lost does not necessarily prove direct stimulation of liver cells.",
+          "originalPages": [
+            925,
+            926
+          ]
+        },
+        {
+          "id": "mr1890-oak-galls",
+          "reason": "Digital 928 introduces astringents. Digital 929 describes insect puncture and egg deposition, distinguishes tannic and gallic acid and pale catechu versus black catechu or cutch. Digital 930 describes kino and other materials.",
+          "originalPages": [
+            928,
+            929,
+            930
+          ]
+        },
+        {
+          "id": "mr1890-cod-liver-nutrition",
+          "reason": "Digital 937 opens the gland section and lists Cod-liver Oil. Digital 939 says it is food rather than specific gland medicine and describes sickness and tolerance.",
+          "originalPages": [
+            937,
+            939
+          ]
+        },
+        {
+          "id": "mr1890-marshmallow-coltsfoot",
+          "reason": "Digital 943 discusses provoking secretions or helping raise phlegm; 949–950 discuss marshmallow, coltsfoot and liquorice as soothing materials.",
+          "originalPages": [
+            943,
+            949,
+            950
+          ]
+        },
+        {
+          "id": "mr1890-bearberry-arbutin",
+          "reason": "Digital 955 introduces dried Arctostaphylos uva ursi leaves; 956 names arbutin and explicitly records vomiting and purging when overused.",
+          "originalPages": [
+            955,
+            956
+          ]
+        },
+        {
+          "id": "mr1890-opium-tolerance",
+          "reason": "Digital 958 distinguishes multiple effects; 962 says that maintaining the effect required progressively greater amounts, and ends with distress after habitual use stopped. Digital 963 continues and explicitly describes children as especially susceptible.",
+          "originalPages": [
+            958,
+            962,
+            963
+          ]
+        },
+        {
+          "id": "mr1890-conium-hemlock",
+          "reason": "Digital 958 names Conium maculatum in the chapter contents; 969 explicitly identifies it as Poison or Spotted Hemlock and cites Plate XI. The eastern hemlock contrast is contextual, not an assertion that the book describes the tree here.",
+          "originalPages": [
+            958,
+            969
+          ]
+        },
+        {
+          "id": "mr1890-cantharides-blistering",
+          "reason": "Digital 982 identifies the dried beetle and historical blistering use; 983 describes severe kidney inflammation and urinary symptoms, including systemic harms after application. No directions should be drawn into the card.",
+          "originalPages": [
+            982,
+            983
+          ]
+        },
+        {
+          "id": "mr1890-spa-water-routine",
+          "reason": "Digital 986 supplies the classification, 988 describes variation in temperature/mineral content, 989 says attendant circumstances affect results and introduces routine, and 990 includes ‘well-fever’ and indifferent waters.",
+          "originalPages": [
+            986,
+            988,
+            989,
+            990
+          ]
         }
       ]
     }

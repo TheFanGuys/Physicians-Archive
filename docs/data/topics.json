@@ -27080,24 +27080,19 @@
   },
   {
     "id": "mr1890-fracture-callus",
-    "title": "Fracture healing: callus and non-union",
+    "title": "Fracture callus and non-union",
     "category": "Conditions",
-    "summary": "Callus is the repair tissue that joins broken bone ends and changes as the bone heals. McGregor-Robertson contrasts successful bony healing with non-union, in which the ends can remain mobile enough to form what the book calls a false joint.",
+    "summary": "Callus is repair tissue that joins broken bone ends and changes as healing advances. McGregor-Robertson contrasts bony union with a mobile ‘false joint’ that can develop when the ends do not unite.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 70,
         "label": "Digital leaf 70"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 72,
-        "label": "Digital leaf 72"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Callus is the repair tissue that joins broken bone ends and changes as the bone heals. McGregor-Robertson contrasts successful bony healing with non-union, in which the ends can remain mobile enough to form what the book calls a false joint.",
+      "meaning": "Callus is repair tissue that joins broken bone ends and changes as healing advances. McGregor-Robertson contrasts bony union with a mobile ‘false joint’ that can develop when the ends do not unite.",
       "aliases": [
         "external callus",
         "provisional callus",
@@ -29844,24 +29839,19 @@
   },
   {
     "id": "mr1890-monkshood-toxicity",
-    "title": "Monkshood: why historical pharmacology classed it as a potent drug",
+    "title": "Monkshood (aconite) in historical pharmacology",
     "category": "botanical",
-    "summary": "Aconite, obtained from monkshood, appears in the book’s historical group of drugs described as slowing or quieting heart action. The text also records the risk of dangerously weakened heart function.",
+    "summary": "The manual identifies aconite as monkshood and puts it among drugs that depress heart action. It records that poisoning can weaken the pulse and stop breathing before the heart ceases.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 892,
         "label": "Monkshood and cardiac risk"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 895,
-        "label": "Continuation"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "Aconite, obtained from monkshood, appears in the book’s historical group of drugs described as slowing or quieting heart action. The text also records the risk of dangerously weakened heart function.",
+      "meaning": "The manual identifies aconite as monkshood and puts it among drugs that depress heart action. It records that poisoning can weaken the pulse and stop breathing before the heart ceases.",
       "aliases": [
         "aconite",
         "monkshood"
@@ -30621,24 +30611,24 @@
   },
   {
     "id": "mr1890-cascara-period-use",
-    "title": "Cascara sagrada and an uncertain effect on bile",
+    "title": "Why the manual distinguished cascara from other laxatives",
     "category": "botanical",
-    "summary": "The book presents cascara as a historical laxative. The author distinguishes the intended effect on bowel movement from a secondary change attributed to bile, and questions whether the observation demonstrated a direct effect on its production.",
+    "summary": "McGregor-Robertson describes cascara bark as a historical laxative for habitual constipation. In a later comparison, he says it did not produce the renewed constipation he associated with some other preparations. His discussion of bile on the first leaf concerns dandelion, a separate entry.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 920,
-        "label": "Cascara and bile"
+        "label": "Cascara and habitual constipation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 928,
-        "label": "Return to the constipation differential"
+        "label": "Comparison with other laxatives"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book presents cascara as a historical laxative. The author distinguishes the intended effect on bowel movement from a secondary change attributed to bile, and questions whether the observation demonstrated a direct effect on its production.",
+      "meaning": "McGregor-Robertson describes cascara bark as a historical laxative for habitual constipation. In a later comparison, he says it did not produce the renewed constipation he associated with some other preparations. His discussion of bile on the first leaf concerns dandelion, a separate entry.",
       "aliases": [
         "cascara",
         "constipation"
