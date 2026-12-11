@@ -13173,8 +13173,8 @@
   {
     "id": "dyed-candy-king",
     "category": "nutrition",
-    "title": "Metal pigments in nineteenth-century candy",
-    "summary": "King names chrome yellow, vermilion and Scheele’s green among pigments he objects to finding in sweets. His criticism treats coloring not as a matter of appearance alone but as a possible source of contamination.",
+    "title": "Why the color of a sugar-plum mattered to King",
+    "summary": "King associates a yellow sweet with pigments such as chrome yellow, red with vermilion sometimes mixed with red lead, and green with Scheele’s green, containing arsenic and copper. His point is not that every yellow or red sweet contained that material; it is that a visual improvement could be added by using substances entirely unrelated to food. The chapter belongs with his discussion of adulteration, not just his opinion about how much sugar children should eat.",
     "refs": [
       {
         "book": "king-1858",
@@ -13189,7 +13189,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King names chrome yellow, vermilion and Scheele’s green among pigments he objects to finding in sweets. His criticism treats coloring not as a matter of appearance alone but as a possible source of contamination.",
+      "meaning": "Chrome yellow, vermilion and Scheele’s green were distinct historical pigments. King objects to their use in confectionery.",
       "aliases": [
         "dyed candy",
         "Scheele’s green",
@@ -13202,8 +13202,8 @@
   {
     "id": "honey-molasses-king",
     "category": "nutrition",
-    "title": "Honey, molasses, and added fillers",
-    "summary": "King compares treacle and honey as foods and lists added starch, flour, sand, or water as suspected honey adulterants. He distinguishes texture and fermentation from the honey’s botanical origin.",
+    "title": "Honey and treacle: a thick consistency did not prove what was in the jar",
+    "summary": "King treats treacle as the dark syrup left with uncrystallized sugar and honey as a different food that can vary with what bees collected. He separately lists suspected additions to honey, including starch, flour, sand and water. Thickness could therefore reflect either the honey itself or material added to it, while changes during keeping were another question. The buyer was not able to read all of this from appearance.",
     "refs": [
       {
         "book": "king-1858",
@@ -13213,7 +13213,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares treacle and honey as foods and lists added starch, flour, sand, or water as suspected honey adulterants. He distinguishes texture and fermentation from the honey’s botanical origin.",
+      "meaning": "Molasses or treacle is a sugar syrup; honey comes from bees. King discusses adulteration of the latter separately from natural variation.",
       "aliases": [
         "honey",
         "molasses",
@@ -13225,8 +13225,8 @@
   {
     "id": "flour-grades-king",
     "category": "nutrition",
-    "title": "Flour, middlings, bran, and sea biscuit",
-    "summary": "King describes bolting as sifting ground wheat through cloth of different grades. He distinguishes the fine flour used for bread and cakes from middlings used for hard or sea biscuit and the bran retained in the sifter.",
+    "title": "How a flour mill separated fine flour, middlings and bran",
+    "summary": "King describes bolting as passing ground wheat through cloth sieves of different fineness. He calls the finest result superfine flour and associates it with bread and cakes. A coarser part called middlings went into hard or sea biscuit, while the husks left in the bolting machine were bran. These are fractions from the milling and sifting process, not three species of wheat.",
     "refs": [
       {
         "book": "king-1858",
@@ -13241,7 +13241,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes bolting as sifting ground wheat through cloth of different grades. He distinguishes the fine flour used for bread and cakes from middlings used for hard or sea biscuit and the bran retained in the sifter.",
+      "meaning": "A bolting cloth is a sieve used in flour milling. Middlings are not the same fraction as bran.",
       "aliases": [
         "bolting",
         "middlings",
@@ -13255,8 +13255,8 @@
   {
     "id": "barley-water-king",
     "category": "nutrition",
-    "title": "Pearl barley, patent barley, and barley-water",
-    "summary": "King identifies patent barley as ground pearl barley and marks a difference between plain barley-water and a compound version flavored with dried fruit and licorice. Both appear in his sickroom diet discussion.",
+    "title": "Patent barley and the two kinds of barley-water",
+    "summary": "King says patent barley was pearl barley ground for convenience. In his sickroom recipes, plain barley-water is the liquid made from barley alone, while the compound version adds figs, raisins and licorice. They served similar historical purposes, but the compound was flavored and was no longer a single-ingredient preparation. This matters when a separate book asks for barley-water without specifying a kind.",
     "refs": [
       {
         "book": "king-1858",
@@ -13271,7 +13271,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King identifies patent barley as ground pearl barley and marks a difference between plain barley-water and a compound version flavored with dried fruit and licorice. Both appear in his sickroom diet discussion.",
+      "meaning": "‘Patent barley’ was a ground barley product; ‘compound barley-water’ meant that other ingredients had been added to the plain liquid.",
       "aliases": [
         "barley water",
         "pearl-barley",
@@ -13283,8 +13283,8 @@
   {
     "id": "spurred-rye-king",
     "category": "conditions",
-    "title": "Spurred rye (Ergot) in King’s food chapter",
-    "summary": "In his grain chapter, King distinguishes spurred rye, or ergot, from ordinary rye. He associates eating affected grain with convulsions and mortification of the limbs. The same leaf separately describes a rash attributed to buckwheat cakes; the accounts concern different grains and effects.",
+    "title": "Spurred rye was a grain hazard, not the same complaint as a rash after buckwheat",
+    "summary": "King distinguishes ordinary rye from affected kernels known as spurred rye or ergot. He associates the latter with two very different severe outcomes, convulsions and mortification of the limbs. His nearby discussion of eruptions after buckwheat is under a different grain. Keeping those paragraphs separate prevents an OCR or reading error from turning two observations into one explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -13294,7 +13294,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In his grain chapter, King distinguishes spurred rye, or ergot, from ordinary rye. He associates eating affected grain with convulsions and mortification of the limbs. The same leaf separately describes a rash attributed to buckwheat cakes; the accounts concern different grains and effects.",
+      "meaning": "Ergot is the growth associated with the discolored, horn-like material called spurred rye in older grain accounts.",
       "aliases": [
         "ergot",
         "spurred rye",
@@ -13319,8 +13319,8 @@
   {
     "id": "rice-corn-sickroom-king",
     "category": "nutrition",
-    "title": "Rice-water, rice jelly, and corn gruel",
-    "summary": "King compares several textures and uses for rice and corn in his sickroom diet chapter. He discusses rice-water and rice jelly in connection with digestive complaints, and corn gruel for convalescents.",
+    "title": "Rice jelly, corn gruel and what made them different sickroom foods",
+    "summary": "King presents rice in several physical forms: boiled grain, rice-water and a jelly he describes as thick and transparent. The corn section instead gives a thin meal gruel and also describes the denser Italian form polenta with cheese. The chapter thus records choices about consistency and ingredients, not just a list of grains alleged to settle the stomach.",
     "refs": [
       {
         "book": "king-1858",
@@ -13335,7 +13335,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares several textures and uses for rice and corn in his sickroom diet chapter. He discusses rice-water and rice jelly in connection with digestive complaints, and corn gruel for convalescents.",
+      "meaning": "Rice-water, rice jelly and corn gruel are preparation names. They describe foods with different textures, not one equivalent treatment.",
       "aliases": [
         "rice-water",
         "rice jelly",
@@ -13349,8 +13349,8 @@
   {
     "id": "bread-fermentation-king",
     "category": "nutrition",
-    "title": "Leaven, bread fermentation, and Graham bread",
-    "summary": "King explains rising dough as gas retained by gluten, then distinguishes conventional wheat bread from Graham bread containing bran. He discusses both baking and what he thought each bread did during digestion.",
+    "title": "Why bread rises, and why Graham bread keeps the bran",
+    "summary": "King explains raised bread through gas formed in fermentation and held in the dough by gluten. He then distinguishes Graham bread by the bran left in its flour, a different choice from whether dough was raised. He thought bran acted mechanically in the bowel and gave separate advice about warm rolls and stale toast. The first two distinctions concern how bread is made; his digestive rules are historical interpretations.",
     "refs": [
       {
         "book": "king-1858",
@@ -13370,7 +13370,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King explains rising dough as gas retained by gluten, then distinguishes conventional wheat bread from Graham bread containing bran. He discusses both baking and what he thought each bread did during digestion.",
+      "meaning": "Fermentation concerns what makes dough expand. Graham flour concerns which parts of the ground grain it retains.",
       "aliases": [
         "bread fermentation",
         "yeast",
@@ -13383,8 +13383,8 @@
   {
     "id": "bakery-adulteration-king",
     "category": "nutrition",
-    "title": "Alum, sour flour, and baker’s bread",
-    "summary": "King distinguishes his accusations of adulterating flour from his complaints about sour fermentation. He reports family anecdotes and names substances he believed some bakers used, including alum and copper sulfate.",
+    "title": "King thought commercial bread could be poor for two different reasons",
+    "summary": "He distinguishes adulteration from what he regarded as improper fermentation. He says alum could make inferior flour yield a whiter, firmer loaf, and that its acidity might show more clearly after a day than when warm. He also accuses some bakers of adding copper sulfate and reports households improving after changing their bread. The anecdotes do not identify what was in every commercial loaf, but the distinction between process and ingredients is clear.",
     "refs": [
       {
         "book": "king-1858",
@@ -13404,7 +13404,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes his accusations of adulterating flour from his complaints about sour fermentation. He reports family anecdotes and names substances he believed some bakers used, including alum and copper sulfate.",
+      "meaning": "A loaf could look right while its ingredients or fermentation differed from what the buyer expected.",
       "aliases": [
         "alum in bread",
         "sour flour",
@@ -13416,8 +13416,8 @@
   {
     "id": "sago-king",
     "category": "nutrition",
-    "title": "Sago in King’s sickroom diet",
-    "summary": "King distinguishes sago flour, pearl sago, and larger-grain sago made from palm pith, and compares sago with arrowroot in his description of light foods for convalescents.",
+    "title": "Sago meal and pearl sago were different forms of palm starch",
+    "summary": "King traces sago to the pith of palms. He identifies a loose whitish powder, small yellowish or pinkish pearls and a larger-grained form. In the sickroom chapter he compares what could be made from these products with arrowroot and other light preparations, without identifying them as the same plant. A shop label such as ‘pearl’ describes its physical form, not a botanical source by itself.",
     "refs": [
       {
         "book": "king-1858",
@@ -13427,7 +13427,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes sago flour, pearl sago, and larger-grain sago made from palm pith, and compares sago with arrowroot in his description of light foods for convalescents.",
+      "meaning": "Sago comes from starch-bearing palm pith in this account. Arrowroot was a comparison for use, not another name for the same material.",
       "aliases": [
         "sago flour",
         "pearl sago",
@@ -13439,8 +13439,8 @@
   {
     "id": "scurvy-foods-king",
     "category": "nutrition",
-    "title": "Potatoes, sauerkraut, and lemons in King’s scurvy notes",
-    "summary": "King lists potatoes and sauerkraut as antiscorbutic foods and later discusses lemon juice. He attributes the effect of the potato to citric acid; the card records that as his explanation.",
+    "title": "Potatoes, sauerkraut and lemons in the history of scurvy prevention",
+    "summary": "King notes potatoes in his vegetable chapter and regards sauerkraut as a useful food for sailors on long voyages. Later he describes lemon juice separately. He speculates that citric acid accounts for the potato’s effect, but that inference is distinct from the observation that the diet available on a voyage mattered. His discussion of lemon juice also distinguishes the juice from isolated citric acid.",
     "refs": [
       {
         "book": "king-1858",
@@ -13455,7 +13455,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King lists potatoes and sauerkraut as antiscorbutic foods and later discusses lemon juice. He attributes the effect of the potato to citric acid; the card records that as his explanation.",
+      "meaning": "Antiscorbutic meant expected to prevent or relieve scurvy. It did not mean the author knew which nutrient accounted for the result.",
       "aliases": [
         "antiscorbutic",
         "scurvy",
@@ -13468,8 +13468,8 @@
   {
     "id": "vegetable-oyster-king",
     "category": "nutrition",
-    "title": "Salsify, the “vegetable oyster”",
-    "summary": "King’s ‘vegetable oyster’ is salsify, a long, tapering root compared with parsnip. He says its flavor calls oysters to mind. The nickname is a comparison of taste, not an indication that it contains shellfish.",
+    "title": "‘Vegetable oyster’ was a root, and the name came from its flavor",
+    "summary": "King identifies salsify as a long, tapering root that looks somewhat like a parsnip. He says properly prepared salsify tastes mildly sweet and a little like an oyster, and distinguishes boiling from frying in his account of how it ate. The nickname describes a resemblance at the table, not a marine ingredient or taxonomy.",
     "refs": [
       {
         "book": "king-1858",
@@ -13484,7 +13484,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King’s ‘vegetable oyster’ is salsify, a long, tapering root compared with parsnip. He says its flavor calls oysters to mind. The nickname is a comparison of taste, not an indication that it contains shellfish.",
+      "meaning": "Salsify is the plant root called vegetable oyster in this chapter. King gives its name as Tragopogon porrifolius.",
       "aliases": [
         "salsify",
         "vegetable oyster",
@@ -13495,8 +13495,8 @@
   {
     "id": "copper-pickles-king",
     "category": "nutrition",
-    "title": "Copper and the color of pickles",
-    "summary": "King distinguishes suspected intentional coloring from contact with copper or brass vessels. He presents both as ways pickles might acquire copper, not as reasons green color by itself would identify it.",
+    "title": "Two ways King believed pickles could pick up copper",
+    "summary": "King connects green coloring with two possible routes: deliberate addition of a copper substance or contact between the acidic pickle liquid and a copper or brass vessel. The distinction makes his food-safety concern specific. A bright color is not chemical evidence by itself, but someone investigating a product would want to know both what went into it and what it stood in.",
     "refs": [
       {
         "book": "king-1858",
@@ -13511,7 +13511,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes suspected intentional coloring from contact with copper or brass vessels. He presents both as ways pickles might acquire copper, not as reasons green color by itself would identify it.",
+      "meaning": "The historical concern is the interaction between a container or coloring agent and the food, not simply the appearance of the green pickle.",
       "aliases": [
         "copper pickles",
         "green pickles",
@@ -13523,8 +13523,8 @@
   {
     "id": "market-fruit-king",
     "category": "nutrition",
-    "title": "Ripeness and fruit at nineteenth-century markets",
-    "summary": "King argues that ripe fruits should not be treated as one cause of bowel illness. He separately discusses bruised or deteriorating produce, unfamiliar quantities, and cases he associated with particular combinations of foods.",
+    "title": "Why King blamed some market fruit, not every ripe fruit",
+    "summary": "King distinguishes fruit picked before maturity from ripe fruit that had been bruised or left until it deteriorated. He objects to vendors selling stale produce and argues municipal oversight would matter more than condemning fruit as a group. He also gives examples of individual meals and quantities, which cannot establish that one food caused every complaint. His useful question is what condition the fruit was in when it was sold.",
     "refs": [
       {
         "book": "king-1858",
@@ -13544,7 +13544,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King argues that ripe fruits should not be treated as one cause of bowel illness. He separately discusses bruised or deteriorating produce, unfamiliar quantities, and cases he associated with particular combinations of foods.",
+      "meaning": "The word ripe describes where fruit was in its development; it does not say whether it was fresh or well handled.",
       "aliases": [
         "market fruit",
         "fruit ripeness",
@@ -13556,8 +13556,8 @@
   {
     "id": "prunes-king",
     "category": "nutrition",
-    "title": "Stewed prunes and other fruit preparations",
-    "summary": "King distinguishes raw plums, dried plums, and stewed prunes. He records using the cooked fruit when discussing constipation and describes prune tea as a separate drink for the sickroom.",
+    "title": "Raw plums, dried prunes and prune tea were not one item on King’s table",
+    "summary": "King distinguishes fresh plums from dried plums and describes stewing the latter for a different texture. Under the same fruit he discusses using the cooked food with constipation, while the thin liquid called prune tea appears separately as a drink for a sick person. That separation helps when reading a household recipe: fruit served on a plate is not the same as the liquid drained or steeped from it.",
     "refs": [
       {
         "book": "king-1858",
@@ -13572,7 +13572,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes raw plums, dried plums, and stewed prunes. He records using the cooked fruit when discussing constipation and describes prune tea as a separate drink for the sickroom.",
+      "meaning": "A prune is a dried plum; ‘prune tea’ in the old diet chapter is a preparation from the fruit, not leaves of a tea plant.",
       "aliases": [
         "prunes",
         "plums",
@@ -13585,8 +13585,8 @@
   {
     "id": "condiments-king",
     "category": "nutrition",
-    "title": "Beaumont and six groups of condiments",
-    "summary": "King quotes William Beaumont and arranges seasonings into six groups, from salt and acids to oils, sweeteners, pungent spices, and prepared sauces. Later pages discuss the period concern that powdered seasonings could be adulterated.",
+    "title": "Why King’s ‘condiments’ included salt, acids, sweetness and oils",
+    "summary": "King’s categories range from common salt and sour ingredients through fats and sweets to pungent spices and compound sauces. He quotes William Beaumont distinguishing what adds flavor from what provides nourishment, and after the grouping discusses ground mustard or cinnamon that might be mixed with other materials. Classification by what reaches the table did not tell the buyer what was really in a powder.",
     "refs": [
       {
         "book": "king-1858",
@@ -13621,7 +13621,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King quotes William Beaumont and arranges seasonings into six groups, from salt and acids to oils, sweeteners, pungent spices, and prepared sauces. Later pages discuss the period concern that powdered seasonings could be adulterated.",
+      "meaning": "‘Condiment’ covers far more than bottled sauce in this 1858 chapter. King classifies additions by their character and use.",
       "aliases": [
         "condiments",
         "William Beaumont",
@@ -13634,8 +13634,8 @@
   {
     "id": "allspice-king",
     "category": "botanicals",
-    "title": "Allspice (pimento) in King",
-    "summary": "King identifies allspice as unripe berries, describes its oils and tannin, and presents it as a flavoring for cooked dishes. His historical Latin name is Myrtus pimenta.",
+    "title": "What made allspice one spice rather than a blend",
+    "summary": "King calls it pimento and identifies the material as unripe berries under the older botanical name Myrtus pimenta. He distinguishes fixed oils from the more volatile aromatic material and also lists tannin. The common name could sound like a combination of spices, but the flora and cookery references refer here to a single fruit prepared as seasoning.",
     "refs": [
       {
         "book": "king-1858",
@@ -13645,7 +13645,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King identifies allspice as unripe berries, describes its oils and tannin, and presents it as a flavoring for cooked dishes. His historical Latin name is Myrtus pimenta.",
+      "meaning": "Pimento in this heading means allspice berries, not a red pepper or a prepared blend.",
       "aliases": [
         "pimento",
         "Myrtus pimenta",
@@ -13656,8 +13656,8 @@
   {
     "id": "lead-preserves-king",
     "category": "nutrition",
-    "title": "Lead in glazed jars and preserves",
-    "summary": "King warns that fruit acids can draw lead out of glazed earthenware. He also singles out lead or pewter lids and solder that touches the syrup. He treats contamination as a problem with the container, not with the fruit itself.",
+    "title": "In King’s preserves chapter the suspected source of lead was the container",
+    "summary": "King warns that fruit acids could take up material from some glazes and also suspects lead-bearing covers or solder that actually touches juice or syrup. A tightly closed jar might keep air out but would not answer his separate question about contact with a lead-bearing surface. The argument locates the concern in the container in addition to the food being stored.",
     "refs": [
       {
         "book": "king-1858",
@@ -13672,7 +13672,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King warns that fruit acids can draw lead out of glazed earthenware. He also singles out lead or pewter lids and solder that touches the syrup. He treats contamination as a problem with the container, not with the fruit itself.",
+      "meaning": "Acidic preserves can interact with materials they touch. King singles out glazed vessels, metal lids and exposed solder.",
       "aliases": [
         "lead glaze",
         "pewter lids",
@@ -13685,8 +13685,8 @@
   {
     "id": "thirst-king",
     "category": "anatomy",
-    "title": "Thirst and fluid loss in King",
-    "summary": "King describes thirst increasing after losses through diarrhea or perspiration, then considers exercise and salty foods. His explanation of fluid loss is separate from the next leaf’s historical disagreement about iced water.",
+    "title": "Why King thought two people could be thirsty after doing different things",
+    "summary": "King puts diarrhea and perspiration on one side of the account as ways fluid was lost. On the other he notes that salted or highly seasoned food could make someone want more to drink than a different meal would, and that weather and activity changed what a person required. His personal rules about waiting to drink and the neighboring debate about ice water are separate from those observations.",
     "refs": [
       {
         "book": "king-1858",
@@ -13701,7 +13701,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes thirst increasing after losses through diarrhea or perspiration, then considers exercise and salty foods. His explanation of fluid loss is separate from the next leaf’s historical disagreement about iced water.",
+      "meaning": "The chapter distinguishes a sensation, thirst, from circumstances that can change it. It does not establish a universal daily amount.",
       "aliases": [
         "thirst",
         "perspiration",
@@ -13713,8 +13713,8 @@
   {
     "id": "water-hardness-king",
     "category": "nutrition",
-    "title": "Hard and soft water, and the soap test",
-    "summary": "King distinguishes limestone water from soft or freestone water by its reaction with soap. He believed dissolved minerals made hard water less suitable for drinking and associated it with several chronic complaints, a separate theory from his observations about soap.",
+    "title": "The soap clue for hard water and what it did not establish",
+    "summary": "King says soft ‘freestone’ water tended to make soap suds, while water carrying dissolved minerals made soap cloud or coagulate. He describes the same contrast in a simple soap-tincture observation. He then goes beyond it, blaming hard water for several chronic disorders. The household clue can tell a reader something about how the water behaves with soap without establishing the medical claims he attaches to it.",
     "refs": [
       {
         "book": "king-1858",
@@ -13734,7 +13734,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes limestone water from soft or freestone water by its reaction with soap. He believed dissolved minerals made hard water less suitable for drinking and associated it with several chronic complaints, a separate theory from his observations about soap.",
+      "meaning": "Hardness describes dissolved minerals and how the water behaves with soap; it is not a diagnosis or a general test for safe drinking water.",
       "aliases": [
         "limestone water",
         "freestone water",
@@ -13746,8 +13746,8 @@
   {
     "id": "water-supply-king",
     "category": "nutrition",
-    "title": "Rain, springs, wells, and nineteenth-century city water",
-    "summary": "King compares roof-collected rain and snow, spring and well water, and urban river supplies. He names the Croton, Schuylkill, Ohio and Mississippi and discusses filtration. He also suspected material carried in river water could cause bowel disease.",
+    "title": "How King compared roof water, wells and the city’s river supply",
+    "summary": "King says roof-collected rain may first wash the roof’s deposits into the collector, while spring and well water encounter different material underground. Urban river supplies gave another question: what is carried in the river, and what can filtering remove? He cites the Croton, Schuylkill, Ohio and Mississippi when linking his household discussion to the water actually used in cities. His concern about bowel illness is historical; source and handling are the concrete points.",
     "refs": [
       {
         "book": "king-1858",
@@ -13762,7 +13762,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares roof-collected rain and snow, spring and well water, and urban river supplies. He names the Croton, Schuylkill, Ohio and Mississippi and discusses filtration. He also suspected material carried in river water could cause bowel disease.",
+      "meaning": "The water named by its source is not necessarily unchanged by collection, storage or transport.",
       "aliases": [
         "Croton water",
         "Schuylkill",
@@ -13775,8 +13775,8 @@
   {
     "id": "marsh-ferment-king",
     "category": "conditions",
-    "title": "Marsh water and the ferment theory of ague",
-    "summary": "King quotes G. Moore on marsh districts, putrid water and intermittent headache. Moore compares the suspected cause to fermentation; King connects this to Dr. Mitchell’s theory that microscopic growth might explain intermittent and epidemic disease. The book offers it as a hypothesis, not a demonstrated cause.",
+    "title": "A marsh-water hypothesis that borrowed an analogy from brewing",
+    "summary": "King quotes G. Moore asking whether putrid material in stagnant water could act like a ferment and be checked like yeast in brewing. King links that analogy to Dr. Mitchell’s proposal about microscopic growths, and later contrasts theories involving tiny organisms or spores with an undefined marsh effluvium. The experiment and its controls are absent: the resemblance to brewing suggests a question but cannot settle the cause of recurring fever.",
     "refs": [
       {
         "book": "king-1858",
@@ -13796,7 +13796,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King quotes G. Moore on marsh districts, putrid water and intermittent headache. Moore compares the suspected cause to fermentation; King connects this to Dr. Mitchell’s theory that microscopic growth might explain intermittent and epidemic disease. The book offers it as a hypothesis, not a demonstrated cause.",
+      "meaning": "‘Cryptogamic’ in this passage refers to microscopic growths proposed in a historical theory, not the identification of a particular pathogen.",
       "aliases": [
         "G. Moore",
         "Dr. Mitchell",
@@ -13810,8 +13810,8 @@
   {
     "id": "toast-water-king",
     "category": "preparations",
-    "title": "Toast-water in the sickroom",
-    "summary": "King records toast-water as a lightly nourishing drink used in fever-era sickrooms and for people who found plain water disagreeable. He names Sir A. Carlisle’s biscuit variation and notes how quickly the flavor was thought to deteriorate.",
+    "title": "Toast-water was a drink, not toast served on the side",
+    "summary": "King describes the water taking on the toasted bread’s taste and soluble material. He gives Sir A. Carlisle’s variation using a biscuit darkened to the color of coffee and observes that the flavor deteriorates within a few hours. The purpose of adding the toast was to make the liquid more acceptable, particularly where plain water did not appeal; his claim about its medicinal usefulness is a separate matter.",
     "refs": [
       {
         "book": "king-1858",
@@ -13826,7 +13826,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King records toast-water as a lightly nourishing drink used in fever-era sickrooms and for people who found plain water disagreeable. He names Sir A. Carlisle’s biscuit variation and notes how quickly the flavor was thought to deteriorate.",
+      "meaning": "Toast-water means the flavored liquid left after bread or biscuit is used to infuse it.",
       "aliases": [
         "toast water",
         "Sir A. Carlisle",
@@ -13838,8 +13838,8 @@
   {
     "id": "whey-king",
     "category": "nutrition",
-    "title": "Whey, the liquid left after curdling",
-    "summary": "King distinguishes whey from solid curd and notes its thin greenish-yellow appearance and milk-like taste. He contrasts it with stimulating or alcoholic drinks used by laborers in hot weather.",
+    "title": "Whey was the thin part of milk after the curd separated",
+    "summary": "King distinguishes the white solid curd from a greenish-yellow, thin liquid with a mildly sweet taste. He notes rennet could bring about the separation that otherwise occurred on standing. The liquid appears in his discussion of drinks used in warm working conditions, where he contrasts it with stronger or intoxicating drinks. That context is about what workers drank, not a claim that it supplied the same nutrition as whole milk.",
     "refs": [
       {
         "book": "king-1858",
@@ -13849,7 +13849,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes whey from solid curd and notes its thin greenish-yellow appearance and milk-like taste. He contrasts it with stimulating or alcoholic drinks used by laborers in hot weather.",
+      "meaning": "Curd is the coagulated solid portion; whey is the liquid portion. King describes them as two products of separation.",
       "aliases": [
         "milk whey",
         "rennet",
@@ -13861,8 +13861,8 @@
   {
     "id": "soda-fountains-king",
     "category": "nutrition",
-    "title": "Soda fountains and bottled mineral water",
-    "summary": "King uses ‘soda water’ for the fountain drink and ‘mineral water’ for the bottled sweetened version. He distinguishes these carbonated products from natural mineral springs and raises concerns about lead fittings and stomach distension.",
+    "title": "Why bottled ‘mineral water’ could mean an artificial drink",
+    "summary": "King distinguishes sweetened bottled ‘mineral water’ from what he calls soda water at the fountain and from water at natural mineral springs. The two manufactured forms could share effervescence but not the spring’s dissolved substances. He raises separate concerns about equipment that might contact the drink and about distension from the gas. The label reflects nineteenth-century usage rather than a modern beverage standard.",
     "refs": [
       {
         "book": "king-1858",
@@ -13877,7 +13877,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King uses ‘soda water’ for the fountain drink and ‘mineral water’ for the bottled sweetened version. He distinguishes these carbonated products from natural mineral springs and raises concerns about lead fittings and stomach distension.",
+      "meaning": "King uses ‘mineral water’ both for a commercial drink and, with qualification, for naturally mineralized water.",
       "aliases": [
         "soda fountains",
         "carbonic acid gas",
@@ -13889,8 +13889,8 @@
   {
     "id": "tea-theine-king",
     "category": "botanicals",
-    "title": "Tea, theine, and the difference between green and black",
-    "summary": "King recognizes theine and coffee caffeine as the same substance. He compares the taste and constituents of green and black tea, mentions their period sickroom uses, and associates repeated strong tea with sleeplessness, tremors, palpitations, and digestive discomfort.",
+    "title": "Why ‘theine’ and caffeine are two historical names for one substance",
+    "summary": "King recognizes the principle he calls theine in tea as identical to the caffeine obtained from coffee. He separates it from tannin and aromatic oil when describing why the drinks tasted different. He associates repeated strong tea with wakefulness, trembling and palpitations, although his rankings of green and black tea and other medical explanations reflect the period.",
     "refs": [
       {
         "book": "king-1858",
@@ -13905,7 +13905,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King recognizes theine and coffee caffeine as the same substance. He compares the taste and constituents of green and black tea, mentions their period sickroom uses, and associates repeated strong tea with sleeplessness, tremors, palpitations, and digestive discomfort.",
+      "meaning": "Theine is an older name for caffeine when discussing tea. Different flavor and processing did not make it a different compound.",
       "aliases": [
         "theine",
         "green tea",
@@ -13918,8 +13918,8 @@
   {
     "id": "tea-adulteration-king",
     "category": "nutrition",
-    "title": "Tea adulteration: reused leaves and copper coloring",
-    "summary": "Two engravings compare the shape and toothed edges of genuine and substitute leaves. King names reused tea, elder and ash leaves, logwood coloring and copper pigments. He associates copper-colored imitations with nausea, vomiting, stomach pain, faintness and cold sweat.",
+    "title": "What King’s tea-leaf engravings could and could not expose",
+    "summary": "His genuine leaf is narrow and pointed with deeply toothed edges; the illustrated substitute is broader and less sharply toothed. That visual comparison could suggest that elder or ash leaves had been mixed into tea. It could not detect previously brewed tea leaves mixed back in or prove whether pigment such as verdigris had been added. King treats substitution and coloring as distinct forms of adulteration.",
     "refs": [
       {
         "book": "king-1858",
@@ -13934,7 +13934,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Two engravings compare the shape and toothed edges of genuine and substitute leaves. King names reused tea, elder and ash leaves, logwood coloring and copper pigments. He associates copper-colored imitations with nausea, vomiting, stomach pain, faintness and cold sweat.",
+      "meaning": "A leaf drawing helps compare shape. It does not demonstrate what chemical colorant a finished tea contains.",
       "aliases": [
         "verdigris",
         "logwood",
@@ -13948,8 +13948,8 @@
   {
     "id": "coffee-roasting-king",
     "category": "nutrition",
-    "title": "Coffee roasting and nineteenth-century coffee fraud",
-    "summary": "King compares raw with roasted coffee: the beans expanded, lost weight, and acquired their aroma. His list of additions to ground coffee includes peas, beans, rye, sawdust and spent grounds.",
+    "title": "Three changes King observed in roasted coffee",
+    "summary": "King says beans expanded, lost weight and developed an aroma that raw beans did not have. He distinguishes this transformation from a second change in the shop: ground coffee might include grains, legumes or spent material that could not be recognized as easily as whole beans. Thus the smell and bulk of a ground mixture were not direct proof that the original beans were all present.",
     "refs": [
       {
         "book": "king-1858",
@@ -13969,7 +13969,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares raw with roasted coffee: the beans expanded, lost weight, and acquired their aroma. His list of additions to ground coffee includes peas, beans, rye, sawdust and spent grounds.",
+      "meaning": "Torrefaction is King’s term for roasting. He describes roasting separately from the later grinding and marketing of the product.",
       "aliases": [
         "torrefaction",
         "Mocha",
@@ -13983,8 +13983,8 @@
   {
     "id": "coffee-symptoms-king",
     "category": "conditions",
-    "title": "Coffee, wakefulness, and loose bowels in King",
-    "summary": "King describes wakefulness, tremors and digestive upset with strong coffee. He says it loosened the bowels in some of his patients despite its reputation for causing constipation; he describes their improvement after stopping it as a clinical observation, not a controlled test.",
+    "title": "Coffee and sleep: effects King noticed were not the same for every drinker",
+    "summary": "King lists wakefulness and trembling with strong coffee and describes people using it specifically to stay alert. He also says coffee loosened the bowels in some patients despite a more common reputation for the opposite, and records improvement when they stopped drinking it. The reports distinguish a deliberate stimulant effect from an individual digestive response; the observations do not establish a universal effect.",
     "refs": [
       {
         "book": "king-1858",
@@ -13999,7 +13999,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes wakefulness, tremors and digestive upset with strong coffee. He says it loosened the bowels in some of his patients despite its reputation for causing constipation; he describes their improvement after stopping it as a clinical observation, not a controlled test.",
+      "meaning": "King’s account includes both dose or strength and individual response. It is not a claim that everyone's bowel symptoms react to coffee the same way.",
       "aliases": [
         "coffee",
         "caffeine",
@@ -14013,8 +14013,8 @@
   {
     "id": "cacao-chocolate-king",
     "category": "botanicals",
-    "title": "Cacao, cocoa, and chocolate in King",
-    "summary": "King distinguishes chocolate made from husked cacao seeds from a cocoa preparation retaining the husks. He links the oily character of chocolate to sensations of stomach heaviness and names flour, suet, lead pigment and mercury pigment among suspected adulterants.",
+    "title": "Cacao, cocoa and chocolate were different preparations in King’s terminology",
+    "summary": "King describes roasted cacao seeds being removed from their husks and made with sugar or flavoring into molded chocolate. He separately discusses a cocoa preparation retaining the husks. He says chocolate’s oily richness could make it feel heavy and alleges some manufacturers added flour, suet or colorants. How the cacao was processed and what was later added were independent questions about what reached the cup.",
     "refs": [
       {
         "book": "king-1858",
@@ -14029,7 +14029,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes chocolate made from husked cacao seeds from a cocoa preparation retaining the husks. He links the oily character of chocolate to sensations of stomach heaviness and names flour, suet, lead pigment and mercury pigment among suspected adulterants.",
+      "meaning": "These names describe King’s 1858 usage. They do not define every product now sold as cocoa or chocolate.",
       "aliases": [
         "Theobroma cacao",
         "cocoa husks",
@@ -29216,28 +29216,28 @@
   {
     "id": "mcg-ambulance-system",
     "category": "reference",
-    "title": "Ambulance work before motor ambulances",
-    "summary": "The chapter follows the movement of casualties from military bearer companies and collecting stations to civilian training organizations. It includes a folding stretcher that could double as a field bed, showing how one piece of equipment served transport and shelter.",
+    "title": "How a Victorian Ambulance System Moved People in Stages",
+    "summary": "Robertson follows casualties from stretcher detachments through a collecting or dressing station to transport wagons. The station was where people could be examined and directed onward; bearers and wagons served separate parts of the journey. In civilian life, he describes associations teaching police and workers basic aid before skilled assistance arrived. Even the equipment reflects the chain: the folding stretcher could roll into a wagon and its wheels could serve as legs for a field bed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1109,
-        "label": "Open the 1890 digitized edition"
+        "label": "Bearer detachments and stations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1110,
-        "label": "Open the 1890 digitized edition"
+        "label": "Civilian ambulance associations and training"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1111,
-        "label": "Open the 1890 digitized edition"
+        "label": "Folding stretcher, wagon wheels and field-bed use"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The chapter follows the movement of casualties from military bearer companies and collecting stations to civilian training organizations. It includes a folding stretcher that could double as a field bed, showing how one piece of equipment served transport and shelter.",
+      "meaning": "The ambulance system was a coordinated route, not simply a vehicle.",
       "aliases": [
         "St. John Ambulance",
         "St. Andrew’s Ambulance",
@@ -29408,24 +29408,24 @@
   },
   {
     "id": "mr1890-standing-walking-running",
-    "title": "Standing, walking and running: three kinds of support",
+    "title": "The Instant That Separates Running From Walking",
     "category": "Anatomy",
-    "summary": "The author contrasts balancing the body over the feet at rest, shifting support from one foot to the other while walking, and the brief period in running when neither foot touches the ground.",
+    "summary": "Standing means keeping the body’s weight balanced over its support. In walking, the weight keeps shifting between the feet; as one arrives on the ground, the rear calf helps push the body toward it. In running, Robertson identifies a moment when neither foot supports the body. His account compares three patterns of balance and contact, not just increasing speeds on one continuous scale.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 116,
-        "label": "Digital leaf 116"
+        "label": "Standing and support"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 117,
-        "label": "Digital leaf 117"
+        "label": "Foot transfer in walking and loss of ground contact in running"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author contrasts balancing the body over the feet at rest, shifting support from one foot to the other while walking, and the brief period in running when neither foot touches the ground.",
+      "meaning": "Running adds an airborne interval that ordinary walking lacks.",
       "aliases": [
         "gait",
         "centre of gravity",
@@ -29435,29 +29435,24 @@
   },
   {
     "id": "mr1890-club-foot",
-    "title": "Talipes: four foot positions in figure 75",
+    "title": "How to Read the Four Foot Positions in the Talipes Drawing",
     "category": "Conditions",
-    "summary": "The figure compares equinus, calcaneus, varus and valgus by the direction of the foot and where it bears weight. The book distinguishes cases present at birth from those that developed later and discusses muscular imbalance as its period explanation.",
+    "summary": "Figure 75 shows several directions, not a single deformity. The equinus form points the foot down toward the toes, calcaneus lifts the front of the foot so weight falls toward the heel, and varus and valgus refer to inward or outward turning. Robertson also distinguishes forms present at birth from positions that develop later, giving imbalance between opposing muscle pulls as one historical explanation for an acquired form.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 118,
-        "label": "Digital leaf 118"
+        "label": "Definition and direction of deformity"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 119,
-        "label": "Digital leaf 119"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 120,
-        "label": "Digital leaf 120"
+        "label": "Figure 75 and the acquired imbalance example"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The figure compares equinus, calcaneus, varus and valgus by the direction of the foot and where it bears weight. The book distinguishes cases present at birth from those that developed later and discusses muscular imbalance as its period explanation.",
+      "meaning": "Talipes was the umbrella term used for these differently positioned feet.",
       "aliases": [
         "club-foot",
         "equinus",
@@ -29469,34 +29464,24 @@
   },
   {
     "id": "mr1890-nerve-fibre",
-    "title": "Nerve cells, fibres and ganglia",
+    "title": "How Robertson Distinguished a Nerve Fiber From a Ganglion",
     "category": "Anatomy",
-    "summary": "The author traces the long process of a nerve cell into the central part of a nerve fibre and compares the surrounding sheath to insulation on a wire. The book contrasts bundles of fibres, which form nerves, with grouped nerve cells called ganglia.",
+    "summary": "The manual follows a long extension of a nerve cell into the center of a fiber. The covering around the core reminds Robertson of insulation on a wire, although not every fiber has all the same coatings. When many fibers are bundled together the book calls the bundle a nerve; when nerve-cell bodies are grouped together it calls the group a ganglion. The distinction is what is being bundled: long conducting processes or the bodies of cells.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 120,
-        "label": "Digital leaf 120"
+        "label": "Cell, fiber and ganglion introduced"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 121,
-        "label": "Digital leaf 121"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 122,
-        "label": "Digital leaf 122"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 124,
-        "label": "Digital leaf 124"
+        "label": "Core, sheath, wire analogy and definition of ganglion"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The author traces the long process of a nerve cell into the central part of a nerve fibre and compares the surrounding sheath to insulation on a wire. The book contrasts bundles of fibres, which form nerves, with grouped nerve cells called ganglia.",
+      "meaning": "A ganglion contains nerve-cell bodies; a nerve is principally a bundle of fibers.",
       "aliases": [
         "neuron",
         "axis-cylinder",
@@ -29506,24 +29491,24 @@
   },
   {
     "id": "mr1890-reflex-arc",
-    "title": "The reflex arc: a signal in, a signal out",
+    "title": "Why a Sleeping Person Can Pull Away a Foot",
     "category": "Anatomy",
-    "summary": "Figure 78 traces an incoming signal to a nerve center and an outgoing signal from that center to a muscle. The author illustrates the distinction with withdrawal of a sleeping person’s foot: the movement need not wait for conscious awareness.",
+    "summary": "Figure 78 separates an incoming message from the outgoing one that makes a muscle contract. Robertson illustrates the circuit with a sleeping person who pulls away a tickled foot without first waking or deciding to move. The stimulus reaches a nerve center, and the response travels back to the muscle. The example tells the reader what makes the particular motion a reflex: the circuit can operate without conscious direction.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 122,
-        "label": "Digital leaf 122"
+        "label": "Figure 78 and the incoming and outgoing path"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 123,
-        "label": "Digital leaf 123"
+        "label": "Sleeping-foot example"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Figure 78 traces an incoming signal to a nerve center and an outgoing signal from that center to a muscle. The author illustrates the distinction with withdrawal of a sleeping person’s foot: the movement need not wait for conscious awareness.",
+      "meaning": "A reflex is a response made through a nerve circuit without requiring a deliberate decision.",
       "aliases": [
         "reflex action",
         "afferent",
@@ -29533,24 +29518,24 @@
   },
   {
     "id": "mr1890-meninges",
-    "title": "The meninges and ventricles are different structures",
+    "title": "The Brain’s Coverings Are Not Its Internal Cavities",
     "category": "Anatomy",
-    "summary": "The dura mater, arachnoid and pia mater are layers associated with the brain’s outer surface. Ventricles are spaces inside the brain. The book’s sectional and underside views help place the internal cavities relative to the brain’s other structures.",
+    "summary": "Robertson names the tough dura near the skull, the arachnoid beneath it, and the pia following the surface of the brain. He describes the fourth ventricle in another part of the same anatomical account as a space between structures near the medulla and cerebellum. The contrast is easiest to remember by location: the coverings are layers around the nervous tissue, while the ventricles are cavities within its internal arrangement.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 126,
-        "label": "Digital leaf 126"
+        "label": "Views for locating the nearby brain structures"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 127,
-        "label": "Digital leaf 127"
+        "label": "The fourth ventricle and the brain’s membranes"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The dura mater, arachnoid and pia mater are layers associated with the brain’s outer surface. Ventricles are spaces inside the brain. The book’s sectional and underside views help place the internal cavities relative to the brain’s other structures.",
+      "meaning": "The meninges are three coverings; ventricles are fluid spaces, not additional coverings.",
       "aliases": [
         "dura mater",
         "arachnoid",
@@ -29561,34 +29546,29 @@
   },
   {
     "id": "mr1890-basal-brain-structures",
-    "title": "The underside of the brain in an 1890 anatomy plate",
+    "title": "How Two Brain Views Locate the Pons, Medulla and Cerebellum",
     "category": "Anatomy",
-    "summary": "The basal and median views let readers locate the pons, medulla, thalami and cerebellum in relation to one another. Use the labeled structures to read the plate; its nerve numbering and some proposed functions reflect nineteenth-century conventions.",
+    "summary": "The underside figure shows a rounded prominence of the pons with the medulla continuing below it toward the spinal cord. Read it beside the median view to see where the cerebellum sits behind that route and where the optic thalami are placed farther up and inward. The two angles answer different questions. One shows landmarks visible from below; the other shows structures that an exterior view cannot reveal.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 125,
-        "label": "Digital leaf 125"
+        "label": "Orientation to the brain and cord"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 126,
-        "label": "Digital leaf 126"
+        "label": "Figure 83: the view from below"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 127,
-        "label": "Digital leaf 127"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 128,
-        "label": "Digital leaf 128"
+        "label": "Median relationship of deeper structures"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The basal and median views let readers locate the pons, medulla, thalami and cerebellum in relation to one another. Use the labeled structures to read the plate; its nerve numbering and some proposed functions reflect nineteenth-century conventions.",
+      "meaning": "A basal view looks up at the underside of the brain; a median view cuts along the midline.",
       "aliases": [
         "pons Varolii",
         "basal ganglia",
@@ -29598,34 +29578,29 @@
   },
   {
     "id": "mr1890-medulla",
-    "title": "Medulla oblongata: between brain and spinal cord",
+    "title": "Why the Medulla Is More Than a Bridge to the Spinal Cord",
     "category": "Anatomy",
-    "summary": "The book places the medulla at the junction of the brain and spinal cord. It describes crossing motor pathways and relates this compact region to functions that operate without deliberate effort, including breathing and swallowing reflexes.",
+    "summary": "Robertson locates the medulla just below the pons and shows pathways passing through it between brain and spinal cord, including motor fibers that cross sides. He also places reflex activity there rather than presenting it as an empty conduit. Breathing and swallowing are examples in the surrounding explanation of automatic functions. Putting the sections together explains why a small area can both conduct messages and take part in organizing responses.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 125,
-        "label": "Digital leaf 125"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 126,
-        "label": "Digital leaf 126"
+        "label": "Location below the pons"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 129,
-        "label": "Digital leaf 129"
+        "label": "Crossing pathways and functions of the medulla"
       },
       {
         "book": "mcgregor-robertson-1890",
-        "page": 134,
-        "label": "Digital leaf 134"
+        "page": 132,
+        "label": "Connections between medulla and nerves for the throat"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The book places the medulla at the junction of the brain and spinal cord. It describes crossing motor pathways and relates this compact region to functions that operate without deliberate effort, including breathing and swallowing reflexes.",
+      "meaning": "The medulla is the lower part of the brainstem where it continues into the spinal cord.",
       "aliases": [
         "decussation",
         "brainstem"
@@ -29634,24 +29609,24 @@
   },
   {
     "id": "mr1890-aphasia",
-    "title": "Aphasia: when forming words is the difficulty",
+    "title": "Why Aphasia Is Not the Same as a Weak Tongue",
     "category": "Conditions",
-    "summary": "The author separates difficulty turning ideas into words from weakness of the tongue. He discusses patients with injury in the left frontal region and offers a historical theory for how other areas might compensate.",
+    "summary": "Robertson describes people who could understand what was said yet could not turn their own ideas into the words they wanted. He distinguishes this from paralysis of the tongue and discusses observations following injury on the left side of the brain. His suggestions about other areas taking over are part of the period account. The clinical distinction is clearer: trouble producing language is not automatically trouble moving the muscles of speech.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 130,
-        "label": "Digital leaf 130"
+        "label": "Language difficulty contrasted with paralysis"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 131,
-        "label": "Digital leaf 131"
+        "label": "Left-sided observations and proposed compensation"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author separates difficulty turning ideas into words from weakness of the tongue. He discusses patients with injury in the left frontal region and offers a historical theory for how other areas might compensate.",
+      "meaning": "Aphasia affects language; it does not simply mean the speech muscles are weak.",
       "aliases": [
         "language impairment",
         "Ferrier"
@@ -29660,24 +29635,24 @@
   },
   {
     "id": "mr1890-phrenology",
-    "title": "Brain localization is not phrenology",
+    "title": "Why Localizing a Brain Function Did Not Prove Phrenology",
     "category": "History",
-    "summary": "Finding a relationship between damage to a region and a lost function is different from trying to infer a person’s abilities from skull shape. McGregor-Robertson discusses the former while rejecting the phrenological idea that surface bumps reveal the size or function of parts of the brain.",
+    "summary": "The manual discusses patterns of lost speech after damage to particular brain regions. On the next page it expressly rejects reasoning in the opposite way from the shape of the outer skull. A bump or hollow on the skull, Robertson says, cannot reveal what the underlying brain is shaped like or tell you a person’s abilities. Patients’ observed losses and the surface shape of their heads are different kinds of evidence and do not support the same inference.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 130,
-        "label": "Digital leaf 130"
+        "label": "Observed effects of injury on speech"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 131,
-        "label": "Digital leaf 131"
+        "label": "Explicit distinction between localization and phrenology"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Finding a relationship between damage to a region and a lost function is different from trying to infer a person’s abilities from skull shape. McGregor-Robertson discusses the former while rejecting the phrenological idea that surface bumps reveal the size or function of parts of the brain.",
+      "meaning": "Phrenology attempted to read character or faculty from the shape of the skull.",
       "aliases": [
         "Gall",
         "Spurzheim"
@@ -29686,29 +29661,29 @@
   },
   {
     "id": "mr1890-spinal-roots",
-    "title": "Spinal nerve roots and the cauda equina",
+    "title": "How Two Spinal Roots Become One Nerve",
     "category": "Anatomy",
-    "summary": "Figure 85 shows anterior and posterior roots joining. The author relates the two roots to outgoing motor signals and incoming sensory signals, then describes the bundle of long roots descending below the end of the spinal cord.",
+    "summary": "Figure 85 shows a posterior root and an anterior root joining near the cord. Robertson distinguishes their jobs: the posterior route carries sensory information toward the cord and the anterior route carries motor messages out. After joining, the nerve contains both kinds of fibers. The nearby description of long roots descending below the end of the cord clarifies that the nerve’s exit point from the spine need not be level with its origin in the cord.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 132,
-        "label": "Digital leaf 132"
+        "label": "End of the spinal cord and descending roots"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 133,
-        "label": "Digital leaf 133"
+        "label": "Figure 85: two roots joining"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 134,
-        "label": "Digital leaf 134"
+        "label": "Sensory and motor effects distinguished"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "Figure 85 shows anterior and posterior roots joining. The author relates the two roots to outgoing motor signals and incoming sensory signals, then describes the bundle of long roots descending below the end of the spinal cord.",
+      "meaning": "A spinal nerve is mixed after its sensory and motor roots unite.",
       "aliases": [
         "anterior root",
         "posterior root",
@@ -29718,24 +29693,24 @@
   },
   {
     "id": "mr1890-sympathetic-chain",
-    "title": "The sympathetic nerve chain",
+    "title": "What the Sympathetic Chains Connect to Along the Spine",
     "category": "Anatomy",
-    "summary": "The book shows paired chains of ganglia beside the spine, with branches leading toward internal organs and blood vessels. It uses that arrangement to explain how nerves participate in functions that do not ordinarily require voluntary control.",
+    "summary": "The diagrams show a row of ganglia on each side of the vertebral column, with connections to spinal nerves and branches toward internal organs. Robertson follows chest branches into a network near the upper abdomen, then shows smaller branches accompanying vessels to organs. This arrangement explains why a nerve system discussed beside the spine also appears in accounts of the heart, lungs and digestion: its branches do not stop at the muscles a person moves deliberately.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 134,
-        "label": "Digital leaf 134"
+        "label": "Paired chains and connections"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 135,
-        "label": "Digital leaf 135"
+        "label": "Branches to the chest and abdominal organs"
       }
     ],
     "reference": {
       "kind": "Anatomical reference",
-      "meaning": "The book shows paired chains of ganglia beside the spine, with branches leading toward internal organs and blood vessels. It uses that arrangement to explain how nerves participate in functions that do not ordinarily require voluntary control.",
+      "meaning": "A sympathetic chain is a row of connected ganglia, one chain on each side of the spine.",
       "aliases": [
         "sympathetic ganglia",
         "splanchnic",
@@ -29745,29 +29720,29 @@
   },
   {
     "id": "mr1890-meningitis",
-    "title": "Meningitis: inflammation of the brain’s coverings",
+    "title": "Where the Inflammation Is in Meningitis",
     "category": "Conditions",
-    "summary": "The text distinguishes inflammation of the membranes surrounding the brain from inflammation of the brain itself. It records severe headache, sensitivity to light and reduced consciousness, and discusses longstanding ear disease and tuberculosis as contexts in which meningeal inflammation could occur.",
+    "summary": "Robertson distinguishes the membranes around the brain from the brain tissue itself, then uses two names accordingly: meningitis and cerebritis. He records cases with severe headache and sensitivity to light, and discusses worsening consciousness in a gradual form he associates with tubercle. The book also considers nearby disease, such as a longstanding ear problem, as one route. The name identifies the affected tissue, not a single cause or an identical course in every case.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 127,
-        "label": "Digital leaf 127"
+        "label": "The coverings of the brain"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 136,
-        "label": "Digital leaf 136"
+        "label": "Inflammation of membranes and brain tissue distinguished"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 137,
-        "label": "Digital leaf 137"
+        "label": "Progression and the tubercular form"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The text distinguishes inflammation of the membranes surrounding the brain from inflammation of the brain itself. It records severe headache, sensitivity to light and reduced consciousness, and discusses longstanding ear disease and tuberculosis as contexts in which meningeal inflammation could occur.",
+      "meaning": "Meningitis means inflammation of the membranes around the brain and spinal cord.",
       "aliases": [
         "tubercular meningitis",
         "cerebritis"
@@ -29776,29 +29751,29 @@
   },
   {
     "id": "mr1890-cerebral-embolus",
-    "title": "Cerebral embolism: blockage after a clot travels",
+    "title": "How a Traveling Clot Can Cause Weakness on the Other Side",
     "category": "Conditions",
-    "summary": "McGregor-Robertson describes a clot traveling from the heart into a narrower vessel in the brain. The book connects loss of blood flow with damage to brain tissue and sudden weakness on the opposite side of the body, distinguishing this mechanism from rupture of a vessel.",
+    "summary": "Robertson describes a clot fragment carried from the heart into a narrower brain vessel, where it plugs the branch and deprives tissue beyond it of blood. A neighboring discussion gives a different route to brain injury: a vessel breaks and blood escapes into brain tissue. Both can produce sudden weakness, and the book’s drawing of crossing motor pathways helps explain why weakness can appear opposite the side of the brain affected.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 129,
-        "label": "Digital leaf 129"
+        "label": "Crossing motor pathways"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 138,
-        "label": "Digital leaf 138"
+        "label": "Embolus and deprivation of blood"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 139,
-        "label": "Digital leaf 139"
+        "label": "Comparison with bleeding and sudden paralysis"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "McGregor-Robertson describes a clot traveling from the heart into a narrower vessel in the brain. The book connects loss of blood flow with damage to brain tissue and sudden weakness on the opposite side of the body, distinguishing this mechanism from rupture of a vessel.",
+      "meaning": "An embolus obstructs a vessel from within; hemorrhage is blood escaping a vessel.",
       "aliases": [
         "embolus",
         "apoplexy",
@@ -29808,29 +29783,24 @@
   },
   {
     "id": "mr1890-consciousness-injury",
-    "title": "Coma, brain compression and concussion",
+    "title": "Why an Unresponsive Person Was Not Necessarily Intoxicated",
     "category": "Conditions",
-    "summary": "The author separates being unresponsive from the process that made it happen. He contrasts pressure on the brain with a sudden shaking injury and cautions against assuming an unconscious person is intoxicated.",
+    "summary": "Robertson compares concussion after a blow or accident with pressure from escaped blood or a fracture fragment. Either can leave someone unresponsive, even when an obvious external injury is missing. He explicitly warns against writing off a person found in the street as drunk. The example separates the state an observer can recognize from the process that caused it; several different processes can produce the same outward appearance.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 73,
-        "label": "Digital leaf 73"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 139,
-        "label": "Digital leaf 139"
+        "label": "Unconsciousness in the discussion of brain injury and stroke"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 140,
-        "label": "Digital leaf 140"
+        "label": "The intoxication warning and the comparison of compression and concussion"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author separates being unresponsive from the process that made it happen. He contrasts pressure on the brain with a sudden shaking injury and cautions against assuming an unconscious person is intoxicated.",
+      "meaning": "Unresponsiveness describes the person’s state, not its cause.",
       "aliases": [
         "head injury",
         "stupor",
