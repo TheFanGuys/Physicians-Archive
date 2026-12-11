@@ -1274,12 +1274,17 @@
     "id": "infusion",
     "category": "preparations",
     "title": "Infusions",
-    "summary": "Infusion is the term for steeping a material in a liquid so soluble constituents pass into it. King discusses hot and cold forms under the same pharmacy heading. The contrast with a decoction is what is done to the ingredient during extraction: pouring heated water over it and then letting it stand is still steeping, not sustained boiling. The preparation word does not identify what plant was present or how strong the result was.",
+    "summary": "King defines infusion as letting a solvent, usually water, act on a substance to extract soluble material. He distinguishes hot from cold infusion and both from a decoction, in which the material itself is boiled.",
     "refs": [
       {
         "book": "king-1854",
+        "page": 1000,
+        "label": "Fluid Preparations: definition of infusion"
+      },
+      {
+        "book": "king-1854",
         "page": 1001,
-        "label": "Fluid preparations in the 1854 dispensatory"
+        "label": "Hot and cold infusion compared with decoction"
       }
     ],
     "reference": {
@@ -1301,12 +1306,12 @@
     "id": "decoction",
     "category": "preparations",
     "title": "Decoctions",
-    "summary": "A decoction involves boiling material in liquid to extract some of its constituents. Compare that with an infusion, which steeps the material without sustained boiling. King groups the two among fluid preparations so a reader can tell whether an entry is naming an ingredient or naming what a pharmacist did to it. The term alone says nothing about whether a substance is safe to use.",
+    "summary": "King defines a decoction by boiling the material, rather than steeping it as an infusion. He notes that some materials needed boiling to yield soluble constituents, while others were altered by it or lost volatile constituents.",
     "refs": [
       {
         "book": "king-1854",
         "page": 1001,
-        "label": "King compares fluid preparations"
+        "label": "Fluid Preparations: definition of decoction and comparison with infusion"
       }
     ],
     "reference": {
@@ -1326,17 +1331,22 @@
     "id": "tincture",
     "category": "preparations",
     "title": "Tinctures",
-    "summary": "A tincture is an extract made with alcohol, often diluted with water. It is named by its solvent and form, not simply by the plant in it. Compare King’s grouped tincture entries with his fluid-preparations discussion: an infusion or decoction ordinarily uses water, while the tincture heading brings together extracts that use alcohol. Two preparations named after the same plant cannot be assumed to have the same composition or strength.",
+    "summary": "King defines tinctures as preparations often extracted with alcohol. He distinguishes simple tinctures, containing one substance, from compounds containing several, and lists variants made with other solvents or wine.",
     "refs": [
       {
         "book": "king-1854",
+        "page": 1250,
+        "label": "Tinctures: definition and named variants"
+      },
+      {
+        "book": "king-1854",
         "page": 1267,
-        "label": "Examples in King’s Tinctures section"
+        "label": "Simple and compound examples"
       }
     ],
     "reference": {
       "kind": "Preparation",
-      "meaning": "In these dispensatories, liquid extracts made with alcohol or an alcohol-and-water mixture.",
+      "meaning": "A historical liquid preparation commonly made with alcohol or diluted alcohol; King also classifies preparations with alternative solvents.",
       "aliases": [
         "tinctura",
         "alcoholic extract"
@@ -11728,17 +11738,22 @@
     "id": "quinsy",
     "category": "conditions",
     "title": "Quinsy",
-    "summary": "Gunn describes inflammatory sore throat under quinsy, with painful swallowing and red or swollen tonsils. Hoarseness and difficulty breathing are among the signs he describes in more advanced cases.",
+    "summary": "Gunn describes painful swallowing, redness and swelling in one or both tonsils, dryness, fever and hoarseness. He writes that the swelling can become severe enough to obstruct breathing and distinguishes quinsy from what he calls putrid sore throat.",
     "refs": [
       {
         "book": "gunn-1867",
         "page": 260,
-        "label": "Symptoms described"
+        "label": "Quinsy: tonsil swelling, painful swallowing and breathing difficulty"
+      },
+      {
+        "book": "gunn-1867",
+        "page": 261,
+        "label": "Risk of airway obstruction and comparison with putrid sore throat"
       }
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "Gunn describes inflammatory sore throat under quinsy, with painful swallowing and red or swollen tonsils. Hoarseness and difficulty breathing are among the signs he describes in more advanced cases.",
+      "meaning": "Gunn describes painful swallowing, redness and swelling in one or both tonsils, dryness, fever and hoarseness. He writes that the swelling can become severe enough to obstruct breathing and distinguishes quinsy from what he calls putrid sore throat.",
       "aliases": [
         "tonsil swelling",
         "inflammatory sore throat"
@@ -11750,8 +11765,8 @@
         "book": "gunn-1867",
         "descriptionPage": 260,
         "treatmentPage": 260,
-        "observed": "Gunn lists a painful swallow, red or swollen tonsils, hoarseness, and sometimes breathing difficulty.",
-        "approach": "His early treatment used emetics, drugs intended to bring on vomiting. He distinguishes that approach from the measures he describes for cases that advanced further."
+        "observed": "Gunn describes painful swallowing, redness and swelling in one or both tonsils, dryness, fever and hoarseness. He writes that the swelling can become severe enough to obstruct breathing and distinguishes quinsy from what he calls putrid sore throat.",
+        "approach": "Gunn opens the treatment discussion with emetics, a period practice; his account continues with other historical measures and emphasizes the risk posed by throat swelling."
       }
     ]
   },
@@ -52443,23 +52458,26 @@
     "id": "gunn1867-later-quickening",
     "title": "Quickening in the pregnancy signs chapter",
     "category": "history",
-    "summary": "Gunn separates the first felt motion from other signs associated with pregnancy and records a historical timing estimate rather than a definitive test.",
+    "summary": "Gunn calls the first fetal movements felt by the pregnant woman ‘quickening.’ He describes a slight flutter and gives several estimates for when it was noticed, including late in the fourth or early in the fifth month, rather than treating it as an exact date. The preceding leaf separately lists earlier reported signs such as missed menstruation and morning sickness.",
     "refs": [
       {
         "book": "gunn-1867",
-        "page": 549,
-        "label": "Fetal movement"
+        "page": 548,
+        "label": "Pregnancy signs before felt movement"
       },
       {
         "book": "gunn-1867",
-        "page": 550,
-        "label": "Other reported symptoms"
+        "page": 549,
+        "label": "Quickening defined and different timing estimates"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Gunn separates the first felt motion from other signs associated with pregnancy and records a historical timing estimate rather than a definitive test.",
-      "aliases": []
+      "meaning": "Gunn calls the first fetal movements felt by the pregnant woman ‘quickening.’ He describes a slight flutter and gives several estimates for when it was noticed, including late in the fourth or early in the fifth month, rather than treating it as an exact date. The preceding leaf separately lists earlier reported signs such as missed menstruation and morning sickness.",
+      "aliases": [
+        "quickening",
+        "fetal movement"
+      ]
     }
   },
   {

@@ -3292,29 +3292,10 @@
     "diaphoretic",
     "cathartic",
     "scudder-diagnosis-and-medication",
-    "scudder-reading-the-pulse"
+    "scudder-reading-the-pulse",
+    "gunn1867-later-quickening"
   ],
   "unresolved": [
-    {
-      "id": "quinsy",
-      "reason": "Existing d260 page is a transition leaf; consult next original leaf before attaching a second exact anchor."
-    },
-    {
-      "id": "infusion",
-      "reason": "Check King 1854 actual OCR chunk span and compare d1001 source below the fluid-preparation heading."
-    },
-    {
-      "id": "decoction",
-      "reason": "Check King 1854 actual OCR chunk span and compare d1001 source below the fluid-preparation heading."
-    },
-    {
-      "id": "tincture",
-      "reason": "Confirm d1267 exact tincture heading in 1854 source; preparation definition itself is historical glossary."
-    },
-    {
-      "id": "gunn1867-later-quickening",
-      "reason": "Reading-pass notes for d549–550 discuss dental pain and other pregnancy symptoms but do not corroborate quickening. Withhold precise claim/anchors until the original pregnancy leaves are located."
-    },
     {
       "id": "still-fascia-in-history",
       "reason": "Existing Still d172/d174 refs point to the preceding Liver, Bowels and Kidneys chapter in 100-page chunks; contents d19 places Fascia at printed 161, likely digital 192. Exact source fetch timed out; do not apply the wrong refs."
@@ -5259,6 +5240,31 @@
             989,
             990
           ]
+        }
+      ]
+    },
+    {
+      "sha": "4394c1ba5a151c6a9623056c97549cdb3f07c4ef",
+      "verified": [
+        {
+          "id": "infusion",
+          "reason": "Verified in original source OCR; see source-check bundle."
+        },
+        {
+          "id": "decoction",
+          "reason": "Verified in original source OCR; see source-check bundle."
+        },
+        {
+          "id": "tincture",
+          "reason": "Verified in original source OCR; see source-check bundle."
+        },
+        {
+          "id": "quinsy",
+          "reason": "Verified in original source OCR; see source-check bundle."
+        },
+        {
+          "id": "gunn1867-later-quickening",
+          "reason": "Verified in original source OCR; see source-check bundle."
         }
       ]
     }
