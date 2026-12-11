@@ -1306,33 +1306,18 @@
   {
     "id": "heart-and-circulation",
     "category": "anatomy",
-    "title": "Heart and circulation",
-    "summary": "King’s glossary places the two circuits side by side: the right ventricle sends blood to the lungs, and the left ventricle sends it to the body. Howard calls the upper chambers ‘auricles’ (atria in modern usage) and connects the felt arterial pulse to contraction. Gleason and Searle add the visual landmarks: look for the large vessels emerging from the heart. The route is useful for reading the sources; King’s period estimates of volume and speed are separate matters.",
+    "title": "Two ventricles, two destinations in King’s glossary",
+    "summary": "King’s glossary gives a short route map: the right ventricle sends blood to the lungs, while the left sends it through the body. In his chapter on air, he describes blood returning to the lungs repeatedly to be oxygenated. That is why the heart and lungs appear together even in his chapter on ventilation: he uses the circulation to explain how something breathed can matter to the whole body.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 793,
-        "label": "King’s glossary: the two ventricles"
-      },
       {
         "book": "king-1858",
         "page": 21,
         "label": "King follows blood to and from the lungs"
       },
       {
-        "book": "howard-1832-v1",
-        "page": 30,
-        "label": "Ventricles and auricles"
-      },
-      {
-        "book": "howard-1832-v1",
-        "page": 31,
-        "label": "Arterial pulsation"
-      },
-      {
-        "book": "gleason-1875",
-        "page": 93,
-        "label": "Heart and principal vessels"
+        "book": "king-1858",
+        "page": 793,
+        "label": "King’s glossary: the two ventricles"
       }
     ],
     "reference": {
@@ -3941,8 +3926,8 @@
   {
     "id": "kidneys",
     "category": "anatomy",
-    "title": "Kidneys",
-    "summary": "King’s kidney chapter separates inflammation in the tissue of a kidney from inflammation of its lining and recognizes that one kidney may be affected without the other. His later ‘ischuria renalis’ account treats suppression of urine separately from retention in a full bladder. Today’s anatomy explains the route: each kidney makes urine, which drains through its own ureter to the bladder.",
+    "title": "Kidneys: why King distinguished urine formation from emptying",
+    "summary": "King’s kidney inflammation chapter points to deep pain in the loins and notes one kidney could be affected while the other was not. Elsewhere he separates a failure to produce or pass urine into the usual pathway from a full bladder that cannot empty. The distinction helps readers follow the change in location between his sections about the kidney and the bladder.",
     "refs": [
       {
         "book": "king-1858",
@@ -3978,18 +3963,18 @@
   {
     "id": "ureters",
     "category": "anatomy",
-    "title": "Ureters",
-    "summary": "King’s glossary distinguishes the plural ureters, which carry urine from the two kidneys to the bladder, from the urethra, which carries it out of the body. The similar names sit in the same alphabetical neighborhood but describe opposite sides of the bladder. His retention chapter helps show why saying simply that urine ‘will not pass’ could hide different anatomical problems.",
+    "title": "Ureters: the tubes from each kidney to the bladder",
+    "summary": "King’s glossary defines the ureters by their route, carrying urine from the kidneys to the bladder. His chapter on gravel puts that route into motion: a descending stone can move pain from the kidney region down toward the groin. The similar word ‘urethra’ refers to the separate outlet from the bladder.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 452,
+        "label": "Original discussion in King"
+      },
       {
         "book": "king-1858",
         "page": 793,
         "label": "Ureters and urethra in King’s glossary"
-      },
-      {
-        "book": "king-1858",
-        "page": 448,
-        "label": "Retention of urine"
       }
     ],
     "reference": {
@@ -4009,8 +3994,8 @@
   {
     "id": "bladder",
     "category": "anatomy",
-    "title": "Urinary bladder",
-    "summary": "The bladder is a muscular reservoir downstream of the kidneys and ureters and upstream of the urethra. King describes it becoming painful and enlarged when it fails to empty and notes that a very full bladder can still dribble. That bedside description differs from his historical category of suppression, where he suspected the kidneys were not producing urine.",
+    "title": "Bladder: the reservoir in King’s explanation of retention",
+    "summary": "In King’s account of retention, urine accumulates and the bladder becomes a painful swelling just above the pubic bone. He says a little urine might dribble out despite that swelling, so leakage and retention were not necessarily opposites. The glossary’s separate entry for the urethra names the outlet, not the reservoir itself.",
     "refs": [
       {
         "book": "king-1858",
@@ -4040,18 +4025,18 @@
   {
     "id": "urethra",
     "category": "anatomy",
-    "title": "Urethra",
-    "summary": "King’s glossary defines the urethra as the canal by which urine is discharged from the bladder. On the same page he calls the ureters the two tubes bringing urine from the kidneys to the bladder. The similar names thus refer to opposite paths. His retention chapter illustrates why the outlet matters: the bladder can fill and become painful even when little urine is passed.",
+    "title": "Urethra: the bladder outlet, not a ureter",
+    "summary": "King’s glossary puts the urethra after the bladder on the route out of the body; the ureters lead into the bladder from the kidneys. In his retention chapter he includes a blockage in the urethral canal and one at the bladder neck among separate possible obstacles. The two similar names mark different places along the route.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 793,
-        "label": "Urethra in the glossary"
-      },
       {
         "book": "king-1858",
         "page": 448,
         "label": "Retention of urine"
+      },
+      {
+        "book": "king-1858",
+        "page": 793,
+        "label": "Urethra in the glossary"
       }
     ],
     "reference": {
@@ -4070,14 +4055,9 @@
   {
     "id": "larynx",
     "category": "anatomy",
-    "title": "Larynx (voice box)",
-    "summary": "King calls the larynx the top of the windpipe containing the organs of voice. In his clinical chapter he distinguishes a voice reduced to a whisper or lost altogether from the ringing cough he associates with croup. Anatomically the larynx sits above the trachea and also acts in airway protection during swallowing; a voice change points to a function, not to one particular disease.",
+    "title": "Larynx: the upper airway that gives the voice its sound",
+    "summary": "King defines the larynx as the top of the windpipe, including the organs of voice. In his laryngeal inflammation chapter that definition becomes practical: a voice losing strength until only a whisper remains points his attention toward the same region involved in breathing. The croup chapter also describes a change in voice, so no single sound settled which condition he was writing about.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 791,
-        "label": "King’s larynx glossary entry"
-      },
       {
         "book": "king-1858",
         "page": 263,
@@ -4087,6 +4067,11 @@
         "book": "king-1858",
         "page": 266,
         "label": "Voice changes"
+      },
+      {
+        "book": "king-1858",
+        "page": 791,
+        "label": "King’s larynx glossary entry"
       }
     ],
     "reference": {
@@ -4106,18 +4091,13 @@
   {
     "id": "epiglottis",
     "category": "anatomy",
-    "title": "Epiglottis",
-    "summary": "King describes a piece of cartilage at the base of the tongue that helps cover the opening of the larynx as food is swallowed. Trall’s side view locates the hyoid bone and thyroid cartilage between the mouth and trachea, with the esophagus behind. Use that plate for spatial orientation, not as if it labels the epiglottis itself. Several coordinated motions protect the airway during swallowing.",
+    "title": "Epiglottis: a flap at the entrance to the airway",
+    "summary": "King places the epiglottis at the root of the tongue and describes it covering the glottis during swallowing to keep food out of the windpipe. The entry distinguishes the flap from the opening that it covers. That is a more useful way to read the illustration than treating ‘glottis’ and ‘epiglottis’ as two names for the same structure.",
     "refs": [
       {
         "book": "king-1858",
         "page": 791,
         "label": "Glossary entry on the epiglottis"
-      },
-      {
-        "book": "trall-1854",
-        "page": 130,
-        "label": "Upper passages in Trall’s diagram"
       }
     ],
     "reference": {
@@ -4141,18 +4121,18 @@
   {
     "id": "pleura",
     "category": "anatomy",
-    "title": "Pleura",
-    "summary": "King describes the pleura as the membrane lining the chest and covering the lungs. These are two continuous surfaces, not another name for lung tissue. He files lung-tissue inflammation under pneumonia and pleural inflammation under pleurisy, even though both can be present together. Read the anatomical definition before comparing the two pain descriptions.",
+    "title": "Pleura: lining the chest and covering the lung",
+    "summary": "King describes the same membrane as lining the chest and wrapping the lungs. That two-sided description helps make sense of his observation that pleuritic pain can intensify with a deep breath. He calls the pain of pneumonia duller in his comparison, because his chapters are distinguishing the lining around the lung from the lung tissue itself.",
     "refs": [
-      {
-        "book": "king-1858",
-        "page": 283,
-        "label": "The pleura in King’s pleurisy chapter"
-      },
       {
         "book": "king-1858",
         "page": 278,
         "label": "Pulmonary inflammation for comparison"
+      },
+      {
+        "book": "king-1858",
+        "page": 283,
+        "label": "The pleura in King’s pleurisy chapter"
       }
     ],
     "reference": {
@@ -4278,8 +4258,8 @@
   {
     "id": "clavicle",
     "category": "anatomy",
-    "title": "Clavicle (collarbone)",
-    "summary": "King depicts an oblique break around the middle of the clavicle in Fig. 47 and links it to changed shoulder position. His separate dislocation entry concerns an end of the bone shifting at a joint rather than a break in the shaft. The bone runs from the sternum to the shoulder blade; the old fracture figure is valuable for locating the injury, apart from the period bandaging directions.",
+    "title": "Clavicle: a break in the middle versus a displacement at an end",
+    "summary": "In King’s fracture chapter, breaks in the collarbone are usually toward the middle and can leave one end overriding the other. His dislocation chapter instead looks where the bone meets another structure, usually at the breastbone. He describes a prominence when the end moves forward and a depression when it moves backward. The location, not just pain near the shoulder, explains the two headings.",
     "refs": [
       {
         "book": "king-1858",
@@ -4313,8 +4293,8 @@
   {
     "id": "femur",
     "category": "anatomy",
-    "title": "Femur (thighbone)",
-    "summary": "The femur extends from the hip to the knee. King separates a fracture of the thighbone from dislocation at the hip, where the head of the femur leaves its socket. His surgical writing compares alignment and apparent limb length with the uninjured leg, but the historic reduction and splint drawings document practice rather than provide instructions.",
+    "title": "Femur: a broken shaft versus a displaced hip",
+    "summary": "A break in the thighbone and a dislocation of the hip both appear under thighbone headings in King, but they are different injuries. The fracture chapter focuses on keeping a broken bone from shortening; the dislocation chapter describes the upper end displaced backward and says the leg can look shorter with the knee and foot turned inward. Similar shortening is not the same anatomical event.",
     "refs": [
       {
         "book": "king-1858",
@@ -4343,8 +4323,8 @@
   {
     "id": "ribs",
     "category": "anatomy",
-    "title": "Ribs and rib cage",
-    "summary": "King’s glossary defines the thorax as the chest and intercostal as between the ribs. In his fracture chapter those bones are not a static cage: pain limits some movements of the chest during breathing, and he distinguishes those movements from what the diaphragm does. Modern anatomy adds that the ribs articulate with the spine and help the chest change volume.",
+    "title": "Why King discussed ribs beside the lungs and pleura",
+    "summary": "King says rib fractures after a fall or blow could cause sharp pain and difficulty breathing. He also distinguished damage to the ribs alone from situations in which a broken bone injured the lung or its covering, the pleura. The glossary calls the space between ribs ‘intercostal’; that is where readers should picture the muscles he discusses separately.",
     "refs": [
       {
         "book": "king-1858",
@@ -4355,11 +4335,6 @@
         "book": "king-1858",
         "page": 791,
         "label": "Intercostal in the glossary"
-      },
-      {
-        "book": "king-1858",
-        "page": 793,
-        "label": "Thorax in the glossary"
       }
     ],
     "reference": {
@@ -4380,9 +4355,14 @@
   {
     "id": "ligaments",
     "category": "anatomy",
-    "title": "Ligaments",
-    "summary": "Ligaments are dense fibrous bands that help stabilize joints by joining bones; tendons connect muscles to bone. The 1890 Household Physician explains the supportive bands alongside cartilage. King’s surgery section gives the practical comparison: a sprain injures tissues around a joint, whereas a dislocation means the surfaces have moved out of their normal relationship. His older bedside rules are not reliable home tests for either injury.",
+    "title": "Ligaments: why a painful joint need not be dislocated",
+    "summary": "King’s glossary calls a ligament a tough cord. To picture its place in the joint, compare his chapters on sprains and wrist dislocation. In a sprain, tissue around the joint is forcibly stretched without the named displacement; in dislocation the relationship of the bones changes. The chapters illustrate why joint pain and swelling by themselves tell only part of the story.",
     "refs": [
+      {
+        "book": "king-1858",
+        "page": 586,
+        "label": "Dislocation of the wrist"
+      },
       {
         "book": "king-1858",
         "page": 594,
@@ -4390,13 +4370,8 @@
       },
       {
         "book": "king-1858",
-        "page": 586,
-        "label": "Dislocation of the wrist"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 53,
-        "label": "Skeleton and joints"
+        "page": 791,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -8928,8 +8903,8 @@
   {
     "id": "umbilicus-landmark",
     "category": "anatomy",
-    "title": "Umbilicus",
-    "summary": "Umbilicus means navel. King uses it as a reference point for the location of abdominal pain, while Thomas uses it to place visible veins in a liver-disease entry.",
+    "title": "Umbilicus: using the navel to locate pain in an old account",
+    "summary": "‘Umbilicus’ means the navel. King uses it as a point of reference when discussing where pain is felt in his kidney inflammation chapter, rather than calling the navel itself the affected organ. His colic account likewise places one kind of pain around the navel. Reading the word as a surface landmark explains why it can appear in descriptions of different disorders.",
     "refs": [
       {
         "book": "king-1858",
@@ -8937,9 +8912,9 @@
         "label": "King uses the navel to locate abdominal pain"
       },
       {
-        "book": "thomas-1907-reader",
-        "page": 627,
-        "label": "Thomas uses the navel as a central landmark"
+        "book": "king-1858",
+        "page": 413,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -8958,8 +8933,8 @@
   {
     "id": "vertigo-historical",
     "category": "conditions",
-    "title": "Vertigo",
-    "summary": "King describes vertigo as a sense of apparent movement, sometimes accompanied by dim sight or staggering. Douglas uses vertigo as one symptom alongside nausea or headache rather than as a chapter heading; neither use identifies a single cause.",
+    "title": "‘Giddiness’ and a faint are separate headings in King",
+    "summary": "King’s glossary gives giddiness as another word for vertigo. It sits just after a description of fainting that emphasizes pallor, a weak pulse and sometimes loss of responsiveness. King linked vertigo with a wide range of conditions and offered a period explanation about fullness of blood vessels. The order shows that the sensation of giddiness and the event of a faint were not interchangeable in his manual.",
     "refs": [
       {
         "book": "king-1858",
@@ -8967,9 +8942,9 @@
         "label": "King’s vertigo heading"
       },
       {
-        "book": "douglas-1853",
-        "page": 68,
-        "label": "Vertigo recorded alongside other symptoms"
+        "book": "king-1858",
+        "page": 793,
+        "label": "Original discussion in King"
       }
     ],
     "reference": {
@@ -10849,8 +10824,8 @@
   {
     "id": "measles",
     "category": "conditions",
-    "title": "Measles",
-    "summary": "Watery eyes, sneezing, cough and fever precede the rash in King’s description. He regarded measles as epidemic and attributed it to a contagious influence without identifying the agent. He distinguishes milder cases from cases complicated by lung inflammation.",
+    "title": "How King distinguished measles from scarlet fever",
+    "summary": "King describes eye watering, painful sensitivity to light, sneezing and cough early in measles. He compares its less vivid, rougher, sometimes crescent-shaped eruption with the more even rash he describes in scarlet fever. Those are details from his attempt to separate two illnesses that might both cause fever and a rash, not a modern checklist.",
     "refs": [
       {
         "book": "king-1858",
@@ -10888,13 +10863,13 @@
   {
     "id": "smallpox",
     "category": "conditions",
-    "title": "Smallpox",
-    "summary": "King describes heaviness, aching and fever before the smallpox eruption. His account separates scattered pustules from the confluent form, in which they merged, and discusses varioloid separately. He says the underlying cause was unknown to him.",
+    "title": "Smallpox: what King noticed about the rash and its spread",
+    "summary": "King follows the eruption from raised spots to blisters with depressed centers. He recognizes spread from person to person and explicitly says someone with a mild case could give rise to a severe case in another person. At the same time he speculated about an influence of the atmosphere. The chapter records an important observation about transmission alongside a mistaken causal theory.",
     "refs": [
       {
         "book": "king-1858",
-        "page": 232,
-        "label": "Opening of smallpox account"
+        "page": 233,
+        "label": "Original discussion in King"
       },
       {
         "book": "king-1858",
@@ -37809,9 +37784,9 @@
   },
   {
     "id": "ewell1847-nervous-fever-signs",
-    "title": "The Signs Ewell Grouped Under Nervous Fever",
+    "title": "What Ewell grouped under “nervous fever”",
     "category": "ailment",
-    "summary": "Ewell describes early headache and gradual changes at the pulse before recording more severe signs such as laborious breathing, purple marks, cold sweat and delirium. Nervous fever is the writer’s grouping of these appearances, not the name of one identifiable infection today.",
+    "summary": "Ewell tracks a patient who sleeps poorly, grows restless at night, and develops a smaller, quicker pulse. At the more alarming end of his description are muttering, picking at bedclothes, purple spots, and involuntary discharges. He treated those changes together, as signs of a fever affecting awareness and strength. “Nervous fever” was the name of this historical grouping, not a single modern diagnosis.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37836,7 +37811,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell describes early headache and gradual changes at the pulse before recording more severe signs such as laborious breathing, purple marks, cold sweat and delirium. Nervous fever is the writer’s grouping of these appearances, not the name of one identifiable infection today.",
       "aliases": [
         "nervous fever",
         "typhus"
@@ -37845,9 +37819,9 @@
   },
   {
     "id": "ewell1847-cartwright-reported-case",
-    "title": "Edward Cartwright’s Report of Yeast During a Fever",
+    "title": "Why Edward Cartwright tried yeast in a fever case",
     "category": "history",
-    "summary": "Ewell gives both the analogy that led Cartwright to try yeast and the subsequent recovery he reported. The case preserves how a historical writer chose a remedy and read the result; an individual recovery does not establish the reason it occurred.",
+    "summary": "The Reverend Edward Cartwright borrowed an idea from food preservation: he had read that “fixed air,” now called carbon dioxide, could keep meat from spoiling. Ewell recounts how that analogy led Cartwright to try yeast in a feverish fourteen-year-old who had not improved after bark and wine. The story shows where the idea came from. A sequence of treatments and one recovery could not show which treatment, if any, changed the outcome.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37857,7 +37831,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Ewell gives both the analogy that led Cartwright to try yeast and the subsequent recovery he reported. The case preserves how a historical writer chose a remedy and read the result; an individual recovery does not establish the reason it occurred.",
       "aliases": [
         "yeast in fever",
         "Edward Cartwright"
@@ -37866,9 +37839,9 @@
   },
   {
     "id": "ewell1847-historical-fever-crisis",
-    "title": "What Counted as a Turning Point in Fever",
+    "title": "What an early fever doctor meant by a “crisis”",
     "category": "reference",
-    "summary": "Ewell does not take sweating alone as a sign of recovery. He looks for heat, thirst and pulse to ease together and considers changes in the tongue, sleep and breathing. A crisis, in this account, is a change in the pattern rather than a single symptom.",
+    "summary": "In Ewell’s inflammatory-fever chapter, a quieter pulse, less intense symptoms, and a gentle sweat over the skin could suggest a turn toward recovery. He also warned that a sharp, brief beat could feel strong under a finger without having the sustained resistance of a truly strong pulse. In this context “crisis” meant a turning point, not another word for the moment of greatest danger.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -37888,7 +37861,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell does not take sweating alone as a sign of recovery. He looks for heat, thirst and pulse to ease together and considers changes in the tongue, sleep and breathing. A crisis, in this account, is a change in the pattern rather than a single symptom.",
       "aliases": [
         "fever crisis",
         "prognosis"
@@ -38259,8 +38231,8 @@
   {
     "id": "ewell-cutler-lookalike-ewell-1847",
     "category": "botanicals",
-    "title": "Cutler’s Warning About White Hellebore and Skunk Cabbage",
-    "summary": "Ewell credits Cutler with warning that white hellebore might be confused with skunk cabbage. Names such as skunk weed or poke root add to the confusion. The central point is that a locally familiar name could conceal a dangerous difference between plants.",
+    "title": "When “skunk weed” could mean a poisonous look-alike",
+    "summary": "Cutler’s warning, reprinted by Ewell, concerned people who called white hellebore “skunk weed” and took it for skunk cabbage. He pointed to a stalk on the hellebore and described larger roots in the cabbage, but his point was that an error could be fatal. A historical nickname alone cannot establish which plant was collected.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38275,7 +38247,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell credits Cutler with warning that white hellebore might be confused with skunk cabbage. Names such as skunk weed or poke root add to the confusion. The central point is that a locally familiar name could conceal a dangerous difference between plants.",
       "aliases": [
         "Skunk cabbage",
         "White hellebore",
@@ -38286,8 +38257,8 @@
   {
     "id": "ewell-jimsonweed-history-ewell-1847",
     "category": "botanicals",
-    "title": "Thorn Apple, the Jamestown Name, and a Poisoning Account",
-    "summary": "Ewell identifies thorn apple as Datura stramonium and connects the Jamestown name with a reported episode of accidental ingestion and dramatic poisoning. The adjoining history of experiments does not make it a household medicine.",
+    "title": "How Jamestown gave jimsonweed a name",
+    "summary": "Ewell links “jimsonweed” to a story of people at Jamestown who became violently ill after eating the boiled plant. His entry describes a thorn-covered capsule, funnel-shaped flowers, and the many names given to Datura stramonium. He calls every part poisonous. The book also records historical medicinal experiments; those accounts do not make the plant edible or make an uncertain identification safe.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38307,7 +38278,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell identifies thorn apple as Datura stramonium and connects the Jamestown name with a reported episode of accidental ingestion and dramatic poisoning. The adjoining history of experiments does not make it a household medicine.",
       "aliases": [
         "Jimsonweed",
         "Jamestown weed",
@@ -38318,8 +38288,8 @@
   {
     "id": "ewell-tobacco-effects-ewell-1847",
     "category": "conditions",
-    "title": "Dizziness, Stupor, and Vomiting in Ewell’s Tobacco Chapter",
-    "summary": "Ewell describes acute symptoms in people not accustomed to tobacco and objects to recurrent smoking, chewing and snuff use. The entry also lists medical uses once entertained by practitioners, making clear that the different sections of the account are not all recommendations.",
+    "title": "What Ewell recorded when tobacco made patients ill",
+    "summary": "One report Ewell reprinted describes nausea, vomiting, vertigo, weakness, and a very slow pulse after tobacco was applied to the skin. His entry also notes stupor, giddiness, and vomiting in people unaccustomed to smoking or chewing it. Read together, the accounts show that the historical author knew the effects were not limited to the mouth or stomach, even when he described tobacco as a medicine.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38344,7 +38314,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell describes acute symptoms in people not accustomed to tobacco and objects to recurrent smoking, chewing and snuff use. The entry also lists medical uses once entertained by practitioners, making clear that the different sections of the account are not all recommendations.",
       "aliases": [
         "Nicotiana",
         "Tobacco exposure"
@@ -38354,8 +38323,8 @@
   {
     "id": "ewell-wine-red-white-ewell-1847",
     "category": "nutrition",
-    "title": "Why Red and White Must Were Handled Differently",
-    "summary": "Ewell’s wine chapter describes red must in contact with skins and stalks, and contrasts it with white must handled without the same prolonged contact. His examples show how older winemakers varied the transfer of color from the fruit into the liquid.",
+    "title": "Why red and white grape juice were handled differently",
+    "summary": "Ewell uses “must” for the unfermented grape juice. His wine chapter treats time in contact with the crushed fruit differently according to the desired wine: keeping the juice with the colored skins lets it take up color, while separating it sooner keeps it paler. Picking sound fruit was a separate point. The distinction was about what the maker wanted the juice to take from the crushed grape before fermentation was complete.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38375,7 +38344,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell’s wine chapter describes red must in contact with skins and stalks, and contrasts it with white must handled without the same prolonged contact. His examples show how older winemakers varied the transfer of color from the fruit into the liquid.",
       "aliases": [
         "Must",
         "Grape skins",
@@ -38386,8 +38354,8 @@
   {
     "id": "ewell-rose-willow-fraud-ewell-1847",
     "category": "preparations",
-    "title": "Ewell’s Satire on Sellers of Secret Medicines",
-    "summary": "Ewell interrupts the herbal entry to object to selling exaggerated promises to sick people. The accompanying poem makes the argument through a joke: the makers would sooner take the customer’s money than take their own elixir.",
+    "title": "The rhyme Ewell used to mock a patent anti-aging tincture",
+    "summary": "Ewell quotes an old saying that a man with sage in his garden ought never to die. He calls it an abuse of that reputation when Sir John Hill patented a sage tincture to ward off old age. Ewell prints both a verse challenging Hill to take his own medicine and Hill’s reply, which jokes that customers can take the medicine while he takes the money. The exchange turns on who profits from the promise.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38402,7 +38370,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell interrupts the herbal entry to object to selling exaggerated promises to sick people. The accompanying poem makes the argument through a joke: the makers would sooner take the customer’s money than take their own elixir.",
       "aliases": [
         "Patent medicines",
         "Medical advertising"
@@ -38412,8 +38379,8 @@
   {
     "id": "ewell-diaphoretic-sudorific-ewell-1847",
     "category": "preparations",
-    "title": "Diaphoretic and Sudorific in Ewell’s Glossary",
-    "summary": "Ewell distinguishes insensible moisture loss, which could go unnoticed, from sweating visible on the surface. The period terms diaphoretic and sudorific correspond to that distinction, even though practical writers did not always separate them.",
+    "title": "How the old dispensatory separated invisible moisture from visible sweat",
+    "summary": "In one convention, a diaphoretic promoted moisture that passed without visible beads, while a sudorific brought on visible sweating. Ewell puts both under the same heading because he considered the difference one of degree or manner of use, not two distinct kinds of drug. That explains why recipes called “sudorific” can sit under a chapter labeled “Diaphoretics.”",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38433,7 +38400,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell distinguishes insensible moisture loss, which could go unnoticed, from sweating visible on the surface. The period terms diaphoretic and sudorific correspond to that distinction, even though practical writers did not always separate them.",
       "aliases": [
         "Perspiration",
         "Sweating"
@@ -38443,8 +38409,8 @@
   {
     "id": "ewell-expectorant-class-ewell-1847",
     "category": "preparations",
-    "title": "Thin or Sticky Mucus in Ewell’s Expectorant Class",
-    "summary": "Ewell defines expectorants by a goal: helping mucus clear. He distinguishes thin mucus that irritated from thick mucus that was hard to move, and sorts preparations accordingly. This tells readers how the glossary organized remedies, not which product is appropriate today.",
+    "title": "Why Ewell’s expectorants were not all meant for the same mucus",
+    "summary": "Ewell defines expectorants by their intended effect on what comes out of the airway. He distinguishes thin, irritating discharge from sticky mucus and from poor clearance of mucus already present. In the first situation he discusses soothing preparations that coat irritated surfaces; other cases appear under different groups. “Expectorant” was an umbrella label in this formulary, not a guarantee that entries worked in the same way.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38459,7 +38425,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell defines expectorants by a goal: helping mucus clear. He distinguishes thin mucus that irritated from thick mucus that was hard to move, and sorts preparations accordingly. This tells readers how the glossary organized remedies, not which product is appropriate today.",
       "aliases": [
         "Expectorant",
         "Pectoral",
@@ -38470,8 +38435,8 @@
   {
     "id": "ewell-morphine-crude-opium-ewell-1847",
     "category": "preparations",
-    "title": "Morphine and Whole Opium in Nineteenth-Century Pharmacy",
-    "summary": "Ewell distinguishes the isolated constituent morphine from crude opium and credits French chemical researchers with advances in separating and preparing compounds. The entry marks a shift in the kinds of substances apothecaries could distinguish, not a set of directions.",
+    "title": "What separated morphine from whole opium in Ewell’s dispensatory",
+    "summary": "The dispensatory describes opium as the poppy product and morphine as a substance isolated from it. It also explains that pharmacies supplied morphine as a salt, such as sulfate or acetate. Ewell hoped that separating the drug would avoid some unwanted effects he associated with whole opium. That was his expectation, not evidence that the isolated substance was free of risks.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38486,7 +38451,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell distinguishes the isolated constituent morphine from crude opium and credits French chemical researchers with advances in separating and preparing compounds. The entry marks a shift in the kinds of substances apothecaries could distinguish, not a set of directions.",
       "aliases": [
         "Morphine",
         "Opium",
@@ -38497,8 +38461,8 @@
   {
     "id": "ewell-alteratives-mercury-ewell-1847",
     "category": "preparations",
-    "title": "What Ewell Meant by Alteratives, and Why Salivation Mattered",
-    "summary": "Alteratives were meant to change the course of illness gradually without an obvious immediate action. Ewell places mercury preparations in this class and treats salivation as an adverse development, evidence that the intended category did not make the drugs harmless.",
+    "title": "Why Ewell watched for salivation when using an “alterative”",
+    "summary": "Ewell grouped mercury compounds under “alteratives” because physicians believed they could correct an underlying “acrimony” associated with skin eruptions and venereal complaints. In that very section, he warns readers to watch for salivation and describes it as something to guard against. The book thus records both a theory about what the drug was supposed to accomplish and a concrete unwanted effect it could cause.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38513,7 +38477,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Alteratives were meant to change the course of illness gradually without an obvious immediate action. Ewell places mercury preparations in this class and treats salivation as an adverse development, evidence that the intended category did not make the drugs harmless.",
       "aliases": [
         "Mercury",
         "Alterative",
@@ -38524,8 +38487,8 @@
   {
     "id": "ewell-glossary-fomentation-ewell-1847",
     "category": "preparations",
-    "title": "Infusion, Fomentation, and the ‘First Passages’",
-    "summary": "Ewell’s glossary distinguishes steeping plant material without boiling from applying material soaked with liquid to the skin. First passages is the historical name for stomach and bowels. Together these definitions explain why the same short terms recur in different kinds of prescriptions.",
+    "title": "How to read “first passages,” “infusion,” and “fomentation”",
+    "summary": "Ewell’s glossary uses “first passages” for the stomach and bowels. A fomentation is partial bathing with cloths dipped in liquid; an infusion describes preparing a liquid by steeping material. They answer different questions: where the writer thought the problem lay, how a preparation was made, and how it was applied. That distinction makes directions in the original easier to interpret.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38540,7 +38503,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell’s glossary distinguishes steeping plant material without boiling from applying material soaked with liquid to the skin. First passages is the historical name for stomach and bowels. Together these definitions explain why the same short terms recur in different kinds of prescriptions.",
       "aliases": [
         "Infusion",
         "Fomentation",
@@ -38551,8 +38513,8 @@
   {
     "id": "ewell-lead-wine-ewell-1847",
     "category": "nutrition",
-    "title": "Why Ewell Discussed Testing Wine for Lead",
-    "summary": "Ewell distinguishes suspected lead contamination from adulteration with alum or chalk and is not content to judge a sample by taste or color. The old reagents document an attempt to test that suspicion, but are not suitable home tests.",
+    "title": "Why a glass of wine could look normal and contain lead",
+    "summary": "Ewell discusses lead added to wine and reports tests that could make a solid appear or turn a sample yellow or dark. Which change appeared depended on the substance used in the test. The point for a reader is that appearance before testing did not reveal an adulterant. These are early observations about chemical identification, not a reliable home test for whether a drink is safe.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38572,7 +38534,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell distinguishes suspected lead contamination from adulteration with alum or chalk and is not content to judge a sample by taste or color. The old reagents document an attempt to test that suspicion, but are not suitable home tests.",
       "aliases": [
         "Lead",
         "Wine adulteration"
@@ -38582,8 +38543,8 @@
   {
     "id": "ewell-drying-rapidly-ewell-1847",
     "category": "botanicals",
-    "title": "Why Ewell Did Not Favor Slow Drying for Collected Plants",
-    "summary": "Ewell separates choosing dry weather for collection from getting moisture out afterward. He challenges the familiar claim that slow drying best preserves a specimen and weighs mild warmth, air movement and retention of color as separate factors.",
+    "title": "Why Ewell preferred quick drying without scorching leaves",
+    "summary": "Ewell disagreed with the idea that a very slow drying process always best preserved a plant. In his account, prolonged dampness also damaged the material. He looked for leaves that kept their natural color and described warm moving air when direct sun would spoil it. He also noted that dry material could take moisture back from the room, making storage a separate problem from drying.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38598,7 +38559,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell separates choosing dry weather for collection from getting moisture out afterward. He challenges the familiar claim that slow drying best preserves a specimen and weighs mild warmth, air movement and retention of color as separate factors.",
       "aliases": [
         "Herbarium",
         "Drying plants",
@@ -38609,8 +38569,8 @@
   {
     "id": "ewell-perspiration-nursing-ewell-1847",
     "category": "conditions",
-    "title": "Why Ewell’s Nursing Guide Opposed Forcing Perspiration",
-    "summary": "Ewell warns that heating drinks and heavy coverings may be used very differently from adjusting linen and ventilation to actual conditions. His objection is to treating sweat itself as a goal that must be produced in every fever.",
+    "title": "Why Ewell’s nurse was told not to force a sweat",
+    "summary": "Ewell objected to adding heavy bedding or giving warming drinks just because a feverish patient had not begun to sweat. In a patient already hot with a quick pulse, he feared those measures could worsen restlessness or delirium. He distinguished that state from severe exhaustion or collapse. The discussion shows that sweating was an observation in his nursing guide, not a target to pursue in every case.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38630,7 +38590,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell warns that heating drinks and heavy coverings may be used very differently from adjusting linen and ventilation to actual conditions. His objection is to treating sweat itself as a goal that must be produced in every fever.",
       "aliases": [
         "Sickroom",
         "Fever",
@@ -38641,8 +38600,8 @@
   {
     "id": "ewell-delirium-thirst-ewell-1847",
     "category": "conditions",
-    "title": "Why Silence Did Not Reassure Ewell’s Attendant",
-    "summary": "Ewell cautions that a delirious patient or a patient with altered sensation may not describe thirst or pain. He distinguishes the ability to complain from the presence or absence of a problem and asks the attendant to notice changes over time.",
+    "title": "Why a delirious patient’s “I’m very well” did not settle the matter",
+    "summary": "Ewell’s attendant had to notice changes in behavior rather than rely on a patient to report thirst or pain. The passage he quotes describes someone who stops complaining, answers that all is well, and then tries to get up and wander. The reassurance was especially unhelpful because the illness could change the patient’s perception or ability to answer as usual.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38657,7 +38616,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "Ewell cautions that a delirious patient or a patient with altered sensation may not describe thirst or pain. He distinguishes the ability to complain from the presence or absence of a problem and asks the attendant to notice changes over time.",
       "aliases": [
         "Delirium",
         "Sickroom observations"
@@ -38667,8 +38625,8 @@
   {
     "id": "ewell-panado-whey-ewell-1847",
     "category": "nutrition",
-    "title": "Bread Panado, Gruel, Broth, and Whey in the Sickroom",
-    "summary": "The recipes range from bread softening into panado and cereal thickening into gruel to clearer broths, fruit drinks and whey. The variety shows that the old sickroom kitchen worked with differences in texture and consistency, not a single universal sick diet.",
+    "title": "What panado, gruel, broth, and whey were in the sickroom",
+    "summary": "Panado was a soft, smooth preparation made from bread; gruel used grain, often oatmeal. Beef tea and chicken broth were liquids drawn from meat, while whey was the liquid left after separating milk curds. This part of the guide is much easier to use as a historical source once the names tell you what the patient actually received instead of reading like a list of mysterious medicines.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38698,7 +38656,6 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The recipes range from bread softening into panado and cereal thickening into gruel to clearer broths, fruit drinks and whey. The variety shows that the old sickroom kitchen worked with differences in texture and consistency, not a single universal sick diet.",
       "aliases": [
         "Panado",
         "Gruel",
@@ -38709,9 +38666,9 @@
   },
   {
     "id": "ewell1847-cold-cough-cause",
-    "title": "Why Ewell Did Not Give Every Cough the Same Explanation",
+    "title": "What Ewell looked for behind a cough",
     "category": "symptom",
-    "summary": "Ewell can describe a prevailing cold affecting a community without assuming every individual cough comes from the same place. He treats cough as an involuntary response that can arise from irritation at different sites and uses that distinction to question blanket patent remedies.",
+    "summary": "Ewell describes coughing as a movement produced by the muscles of breathing. The irritation that provoked it might be in the windpipe or its branches, from inflammation, an obstruction, or a foreign body; he also considers irritation nearby. His cold chapter distinguishes catarrh higher in the passages from bronchitis lower down. A cough described what the body was doing, not where the problem necessarily started.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38731,7 +38688,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell can describe a prevailing cold affecting a community without assuming every individual cough comes from the same place. He treats cough as an involuntary response that can arise from irritation at different sites and uses that distinction to question blanket patent remedies.",
       "aliases": [
         "catarrh",
         "involuntary cough"
@@ -38740,9 +38696,9 @@
   },
   {
     "id": "ewell1847-quinsy-putrid",
-    "title": "Quinsy and Putrid Sore Throat in Ewell’s Manual",
+    "title": "Quinsy versus “putrid sore throat” in Ewell’s manual",
     "category": "ailment",
-    "summary": "In the quinsy entry, pain, narrowing and trouble swallowing are important together. The putrid sore-throat entry describes ulceration whose appearance may not match how painful it feels. The names capture period distinctions, not one-to-one modern diagnoses.",
+    "summary": "Ewell describes quinsy as painful swelling that often starts at one tonsil and makes swallowing difficult. In his separate “putrid sore throat” entry, he emphasizes grayish spots that break down, a foul smell, and sometimes a spreading scarlet rash. The two historical labels organize what he noticed; their overlap with modern throat conditions does not make them interchangeable.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38762,7 +38718,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "In the quinsy entry, pain, narrowing and trouble swallowing are important together. The putrid sore-throat entry describes ulceration whose appearance may not match how painful it feels. The names capture period distinctions, not one-to-one modern diagnoses.",
       "aliases": [
         "quinsy",
         "putrid sore throat"
@@ -38771,9 +38726,9 @@
   },
   {
     "id": "ewell1847-pleurisy-peripneumony",
-    "title": "Pleurisy and Peripneumony: Where Ewell Placed the Inflammation",
+    "title": "Where Ewell placed the inflammation in pleurisy and peripneumony",
     "category": "ailment",
-    "summary": "Ewell distinguishes sharp chest pain with difficult breathing and cough from what he calls peripneumony, or inflammation of the lung itself. He pays attention to what comes up with coughing as part of that distinction, while the associated treatment debate belongs to his era.",
+    "summary": "Ewell’s pleurisy entry emphasizes sharp pain in the side and its connection with breathing. The adjacent chapter uses peripneumony for inflammation of the lung itself, with more attention to difficult breathing and what the patient coughed up. The old distinction separates a painful process affecting the lining from the lung process described next, without making either diagnosis from one symptom.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38793,7 +38748,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell distinguishes sharp chest pain with difficult breathing and cough from what he calls peripneumony, or inflammation of the lung itself. He pays attention to what comes up with coughing as part of that distinction, while the associated treatment debate belongs to his era.",
       "aliases": [
         "pleurisy",
         "peripneumony"
@@ -38802,9 +38756,9 @@
   },
   {
     "id": "ewell1847-headache-primary-site",
-    "title": "A Headache Did Not Tell Ewell Where the Problem Began",
+    "title": "Why Ewell looked outside the head for a headache’s source",
     "category": "symptom",
-    "summary": "Ewell argues that headache can accompany disorders elsewhere in the body. Pain at one site is an observation, not by itself a decision about the primary site. His discussion separates the headache from the other circumstances needed for an explanation.",
+    "summary": "Ewell distinguished a headache as the chief complaint from one accompanying a disturbance elsewhere. Among his concrete examples is a painful headache traced to a decayed tooth; another part of the discussion considers headache accompanying digestive trouble. The location of felt pain could be real without being the location where the problem began.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38824,7 +38778,6 @@
     ],
     "reference": {
       "kind": "symptom",
-      "meaning": "Ewell argues that headache can accompany disorders elsewhere in the body. Pain at one site is an observation, not by itself a decision about the primary site. His discussion separates the headache from the other circumstances needed for an explanation.",
       "aliases": [
         "head pain",
         "headache differential"
@@ -38833,9 +38786,9 @@
   },
   {
     "id": "ewell1847-vaccine-lesion",
-    "title": "Why the Vaccination Mark Could Give False Assurance",
+    "title": "Why an early cowpox vaccination mark could mislead an observer",
     "category": "history",
-    "summary": "Ewell distinguishes the local reaction expected after cowpox vaccination from the eruption of smallpox. His concern is that an abnormal mark might be taken for proof of protection. The lesion discussion belongs to the vaccine practices of that edition.",
+    "summary": "Ewell looked for the orderly development of a localized blister or pustule, not simply any mark on the arm. He describes a sore that festers irregularly even though it seemed to progress normally for the first few days. He regarded that as false assurance. The passage shows the historical importance of watching how the mark changed over time, not just whether there was a mark.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38855,7 +38808,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Ewell distinguishes the local reaction expected after cowpox vaccination from the eruption of smallpox. His concern is that an abnormal mark might be taken for proof of protection. The lesion discussion belongs to the vaccine practices of that edition.",
       "aliases": [
         "cowpox",
         "kine-pox",
@@ -38865,9 +38817,9 @@
   },
   {
     "id": "ewell1847-scarlet-measles",
-    "title": "More Than a Rash: Scarlet Fever and Measles in Ewell",
+    "title": "How Ewell compared the early signs of measles and scarlet fever",
     "category": "ailment",
-    "summary": "Ewell contrasts a broadly spread redness in scarlet fever with the eruption in measles, for which he emphasizes preceding fever and cold-like signs. The sequence and character of the skin changes matter more to his account than the bare presence of a rash.",
+    "summary": "In the measles account, symptoms resembling a cold are part of the picture around the time the rash appears. Ewell’s scarlet-fever entry notes spots first seen on the face and neck and draws attention to redness in the throat, even when the patient does not complain of throat pain. In his manual, a rash was only one of the observations used to tell the two illnesses apart.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38887,7 +38839,6 @@
     ],
     "reference": {
       "kind": "ailment",
-      "meaning": "Ewell contrasts a broadly spread redness in scarlet fever with the eruption in measles, for which he emphasizes preceding fever and cold-like signs. The sequence and character of the skin changes matter more to his account than the bare presence of a rash.",
       "aliases": [
         "scarlet fever",
         "measles",
@@ -38897,9 +38848,9 @@
   },
   {
     "id": "ewell1847-consumption-misidentification",
-    "title": "Why Ewell Doubted Some Reports of Curing Consumption",
+    "title": "Why recovery from a cough did not prove consumption had been cured",
     "category": "history",
-    "summary": "Ewell says ailments could be mistaken for consumption even by experienced observers. He separately points out that slowing a pulse can change a visible sign without resolving a disease. His two objections concern both diagnostic error and what would count as recovery.",
+    "summary": "Ewell notes that a severe catarrh could be called consumption and an early case of consumption thought to be catarrh. If the first patient recovered, the recovery did not prove a remedy had cured consumption. He applies a related distinction elsewhere in the chapter: slowing a quick pulse might ease the feverish symptoms but did not show that a tubercle or lung ulcer had healed.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38914,7 +38865,6 @@
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Ewell says ailments could be mistaken for consumption even by experienced observers. He separately points out that slowing a pulse can change a visible sign without resolving a disease. His two objections concern both diagnostic error and what would count as recovery.",
       "aliases": [
         "consumption diagnosis",
         "historical evidence"
@@ -38923,9 +38873,9 @@
   },
   {
     "id": "ewell1847-apoplexy-fits",
-    "title": "Apoplexy, Epileptic Fits, and Fainting in Ewell’s Manual",
+    "title": "What Ewell noticed when someone suddenly fell unconscious",
     "category": "reference",
-    "summary": "Ewell gives sudden incapacitating collapse, epileptic fits, and fainting separate treatment headings. Those divisions show an effort to sort outwardly similar episodes, but neither the vocabulary nor the causal theories reliably maps to modern diagnosis.",
+    "summary": "Ewell’s apoplexy entry couples loss of movement and awareness with deep, noisy breathing; the epilepsy section pays closer attention to convulsive movements, and the fainting section to a more general collapse of strength. The chapter headings show an effort to sort different episodes rather than label all sudden collapses alike. The terms and their boundaries are historical; the observations are what make the comparison readable.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38945,7 +38895,6 @@
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "Ewell gives sudden incapacitating collapse, epileptic fits, and fainting separate treatment headings. Those divisions show an effort to sort outwardly similar episodes, but neither the vocabulary nor the causal theories reliably maps to modern diagnosis.",
       "aliases": [
         "apoplectic fit",
         "fainting fit",
@@ -38956,8 +38905,8 @@
   {
     "id": "ewell47-pregnancy-signs",
     "category": "symptoms",
-    "title": "Why One Sign Did Not Establish Pregnancy for Ewell",
-    "summary": "Ewell notes that a missed period and visible physical changes each have other possible explanations. Another discussion treats apparent fetal development as an uncertain guide to exact age. Both passages resist taking a single outward sign as conclusive.",
+    "title": "Why a missed period was not enough to establish pregnancy",
+    "summary": "Ewell describes sickness and a swelling abdomen around the time menstruation becomes irregular before it ceases, noting that these changes could be mistaken for pregnancy. The pregnancy chapter also considers breast changes, the timing of bodily changes, and what was felt as pregnancy advanced. His comparisons show why the same symptom might appear in more than one circumstance.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38977,7 +38926,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell notes that a missed period and visible physical changes each have other possible explanations. Another discussion treats apparent fetal development as an uncertain guide to exact age. Both passages resist taking a single outward sign as conclusive.",
       "aliases": [
         "pregnancy clues",
         "menstrual changes"
@@ -38987,8 +38935,8 @@
   {
     "id": "ewell47-maternal-imagination",
     "category": "reference",
-    "title": "Ewell Rejected the ‘Maternal Impression’ Explanation",
-    "summary": "Ewell discusses the familiar belief that a fright, a disturbing sight or a powerful thought could make a physical mark on a developing child. He rejects the proposed connection rather than recording it as the cause of birthmarks.",
+    "title": "Why Ewell rejected the idea that an expectant mother’s thoughts marked a child",
+    "summary": "Ewell records a familiar belief that something a pregnant woman imagined or feared could leave a mark or deformity on the infant. He tells readers not to make that connection. The value of including the passage is that it shows an early household guide separating a mother’s distress from a supposed power of imagination to change the child’s body.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -38998,7 +38946,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell discusses the familiar belief that a fright, a disturbing sight or a powerful thought could make a physical mark on a developing child. He rejects the proposed connection rather than recording it as the cause of birthmarks.",
       "aliases": [
         "maternal impressions",
         "birthmarks"
@@ -39008,8 +38955,8 @@
   {
     "id": "ewell47-lying-in-room",
     "category": "reference",
-    "title": "Preparing the Lying-In Room in Ewell’s 1847 Edition",
-    "summary": "Ewell treats preparing linen, managing company, keeping the room clean and allowing ventilation as part of preparing for childbirth. The room matters historically because a household had to arrange spaces and supplies that might otherwise be assumed in an institution.",
+    "title": "Why the nineteenth-century lying-in room used layers of bedding",
+    "summary": "Ewell’s childbirth chapter describes protecting the mattress with an extra folded layer so soiled material could be removed without remaking the bed around the mother. He also discusses where to put the bed so air could circulate without blowing directly on her. The later childbed chapter shifts from setting up the room to protecting quiet and sleep after delivery.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39024,7 +38971,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell treats preparing linen, managing company, keeping the room clean and allowing ventilation as part of preparing for childbirth. The room matters historically because a household had to arrange spaces and supplies that might otherwise be assumed in an institution.",
       "aliases": [
         "lying-in",
         "birth linen",
@@ -39035,8 +38981,8 @@
   {
     "id": "ewell47-puerperal-fever",
     "category": "conditions",
-    "title": "Why an Apparent Improvement in Childbed Fever Could Be Deceptive",
-    "summary": "Ewell describes a dangerous fever after childbirth that could change rapidly. An interval that looked like improvement did not necessarily mark the end of the illness. This is an observation about its course, not an endorsement of the period remedies around it.",
+    "title": "Why a brief improvement in childbed fever could be deceptive",
+    "summary": "Ewell describes early symptoms around the abdomen and changes in ordinary postpartum functions, then warns that the illness could have “delusive remissions.” In other words, a period that looked calmer could be followed by dangerous deterioration. The distinction is between one observation at a favorable moment and the course of the illness over time.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39056,7 +39002,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell describes a dangerous fever after childbirth that could change rapidly. An interval that looked like improvement did not necessarily mark the end of the illness. This is an observation about its course, not an endorsement of the period remedies around it.",
       "aliases": [
         "puerperal fever",
         "childbed fever"
@@ -39065,9 +39010,9 @@
   },
   {
     "id": "ewell1847-damp-room",
-    "title": "How Ewell Recognized Damp Without an Instrument",
+    "title": "How a household recognized persistent damp before moisture meters",
     "category": "History",
-    "summary": "Mould appearing on food, a sponge staying damp and rust on metal are everyday observations Ewell uses to indicate persistent moisture. The examples are concrete even where his explanations about room and urban air rely on older theories.",
+    "summary": "Ewell names softening loaf sugar, rusting iron, and mold appearing on bread or furnishings. Instead of relying on a room simply feeling chilly, his readers could look for changes in ordinary materials that stayed in the room. Any one sign could have another cause, but the cluster explains what eighteenth- and nineteenth-century household writers meant when they described a room as persistently damp.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39082,7 +39027,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Mould appearing on food, a sponge staying damp and rust on metal are everyday observations Ewell uses to indicate persistent moisture. The examples are concrete even where his explanations about room and urban air rely on older theories.",
       "aliases": [
         "mould",
         "damp",
@@ -39092,9 +39036,9 @@
   },
   {
     "id": "ewell1847-appetite-classification",
-    "title": "What Ewell Counted as Natural, Artificial, or Habitual Appetite",
+    "title": "Why Ewell distinguished hunger from habit and prompting",
     "category": "History",
-    "summary": "Ewell distinguishes ordinary appetite from eating prompted by a tempting food or drink and from feeling ready to eat at a familiar hour. He also notes that one person’s tolerance does not settle what another person will experience.",
+    "summary": "Ewell separates the appetite that announces a need for food from the desire stirred by the appeal of food or acquired by eating at accustomed times. He also asks readers to notice what happens after the meal: continued ease and cheerfulness differ from torpor after eating beyond comfort. His categories explain why “I feel like eating” was not a single kind of observation in the chapter.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39114,7 +39058,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell distinguishes ordinary appetite from eating prompted by a tempting food or drink and from feeling ready to eat at a familiar hour. He also notes that one person’s tolerance does not settle what another person will experience.",
       "aliases": [
         "food habits",
         "temperance"
@@ -39123,9 +39066,9 @@
   },
   {
     "id": "ewell1847-cornaro",
-    "title": "Why Ewell Retold Lewis Cornaro’s Temperance Story",
+    "title": "What Cornaro’s story did in Ewell’s chapter on temperance",
     "category": "History",
-    "summary": "Ewell moves from literary material to Cornaro’s account of his own food habits and long life. Cornaro serves as an example in the history of temperance, but a single autobiography does not identify why its author lived as long as he did.",
+    "summary": "The story portrays Cornaro as ill after years of excess and changing his way of eating and drinking when earlier efforts had failed him. Ewell uses Cornaro’s own account of feeling better as a contrast with habitual overindulgence. It is a personal example chosen to make an argument about moderation, not a record that can isolate which change produced the result.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39145,7 +39088,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell moves from literary material to Cornaro’s account of his own food habits and long life. Cornaro serves as an example in the history of temperance, but a single autobiography does not identify why its author lived as long as he did.",
       "aliases": [
         "Luigi Cornaro",
         "longevity"
@@ -39154,9 +39096,9 @@
   },
   {
     "id": "ewell1847-beaumont",
-    "title": "Beaumont’s Observations of St. Martin’s Stomach, as Reported by Combe",
+    "title": "What Beaumont could observe through St. Martin’s healed opening",
     "category": "History",
-    "summary": "The excerpt describes how a persistent stomach opening let Beaumont observe the lining, secretions, food and movement directly. Ewell reprints Combe’s account, which combines what investigators saw with interpretations about how digestion worked.",
+    "summary": "In the account Ewell relays from Combe, Alexis St. Martin’s wound left an opening through which William Beaumont could inspect the stomach. The report distinguishes the appearance of the lining from what happened when food or another stimulus prompted the flow of gastric juice. It describes the juice as clear and acidic. The opening let Beaumont observe a process that previous writers largely had to infer.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39181,7 +39123,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The excerpt describes how a persistent stomach opening let Beaumont observe the lining, secretions, food and movement directly. Ewell reprints Combe’s account, which combines what investigators saw with interpretations about how digestion worked.",
       "aliases": [
         "Andrew Combe",
         "Alexis St. Martin",
@@ -39191,9 +39132,9 @@
   },
   {
     "id": "ewell1847-exercise-sequence",
-    "title": "Graduated Exertion in Ewell’s Exercise Chapter",
+    "title": "Why Ewell’s exercise chapter distinguishes ordinary movement from exhaustion",
     "category": "History",
-    "summary": "Ewell separates building up gradually from starting with strenuous effort. He develops the argument through everyday habits and his own expedition anecdotes, alongside period moral and physiological explanations that are not independent measurements of effect.",
+    "summary": "Ewell considers physical activity as a counterweight to sitting at work, but gives examples of setting exertion to a person’s circumstances rather than assuming more is always better. The chapter’s cold-weather travel story shows men too exhausted to keep moving, where rest and activity had immediate practical consequences. It is very different from the book’s everyday examples of movement between periods of sedentary work.",
     "refs": [
       {
         "book": "ewell-1847",
@@ -39218,7 +39159,6 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Ewell separates building up gradually from starting with strenuous effort. He develops the argument through everyday habits and his own expedition anecdotes, alongside period moral and physiological explanations that are not independent measurements of effect.",
       "aliases": [
         "Joseph Banks",
         "Daniel Solander",

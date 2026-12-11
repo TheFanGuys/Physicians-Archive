@@ -3337,6 +3337,245 @@
       "id": "gleason-lateral-spine",
       "source": "Gleason 1875 original OCR: d270, d271, d272",
       "draft": "1d1a3d8e0b880d3bc4e9994104a3397bd37c908a"
+    },
+    {
+      "id": "heart-and-circulation",
+      "source": "King 1858 original digital OCR: 21, 793"
+    },
+    {
+      "id": "kidneys",
+      "source": "King 1858 original digital OCR: 309, 447, 448"
+    },
+    {
+      "id": "ureters",
+      "source": "King 1858 original digital OCR: 452, 793"
+    },
+    {
+      "id": "bladder",
+      "source": "King 1858 original digital OCR: 448, 793"
+    },
+    {
+      "id": "urethra",
+      "source": "King 1858 original digital OCR: 448, 793"
+    },
+    {
+      "id": "larynx",
+      "source": "King 1858 original digital OCR: 263, 266, 791"
+    },
+    {
+      "id": "epiglottis",
+      "source": "King 1858 original digital OCR: 791"
+    },
+    {
+      "id": "pleura",
+      "source": "King 1858 original digital OCR: 278, 283"
+    },
+    {
+      "id": "clavicle",
+      "source": "King 1858 original digital OCR: 568, 583"
+    },
+    {
+      "id": "femur",
+      "source": "King 1858 original digital OCR: 575, 589"
+    },
+    {
+      "id": "ribs",
+      "source": "King 1858 original digital OCR: 573, 791"
+    },
+    {
+      "id": "ligaments",
+      "source": "King 1858 original digital OCR: 586, 594, 791"
+    },
+    {
+      "id": "umbilicus-landmark",
+      "source": "King 1858 original digital OCR: 311, 413"
+    },
+    {
+      "id": "vertigo-historical",
+      "source": "King 1858 original digital OCR: 401, 793"
+    },
+    {
+      "id": "measles",
+      "source": "King 1858 original digital OCR: 229, 230"
+    },
+    {
+      "id": "smallpox",
+      "source": "King 1858 original digital OCR: 233, 234"
+    },
+    {
+      "id": "ewell1847-nervous-fever-signs",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 192, 193, 194, 203, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-cartwright-reported-case",
+      "source": "Ewell, The Medical Companion (1847), digital leaf 196, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-historical-fever-crisis",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 211, 212, 215, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-cutler-lookalike-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 592, 593, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-jimsonweed-history-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 596, 597, 598, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-tobacco-effects-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 600, 601, 602, 603, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-wine-red-white-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 607, 608, 609, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-rose-willow-fraud-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 590, 591, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-diaphoretic-sudorific-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 648, 649, 650, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-expectorant-class-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 653, 654, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-morphine-crude-opium-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 655, 656, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-alteratives-mercury-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 665, 666, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-glossary-fomentation-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 678, 679, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-lead-wine-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 610, 611, 612, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-drying-rapidly-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 616, 617, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-perspiration-nursing-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 620, 621, 622, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-delirium-thirst-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 622, 623, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell-panado-whey-ewell-1847",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 629, 631, 632, 633, 635, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-cold-cough-cause",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 221, 231, 233, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-quinsy-putrid",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 238, 240, 241, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-pleurisy-peripneumony",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 248, 250, 251, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-headache-primary-site",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 257, 258, 259, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-vaccine-lesion",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 267, 268, 269, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-scarlet-measles",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 272, 274, 275, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-consumption-misidentification",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 280, 283, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-apoplexy-fits",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 292, 293, 294, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell47-pregnancy-signs",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 409, 421, 422, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell47-maternal-imagination",
+      "source": "Ewell, The Medical Companion (1847), digital leaf 424, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell47-lying-in-room",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 437, 448, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell47-puerperal-fever",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 461, 462, 463, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-damp-room",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 82, 83, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-appetite-classification",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 84, 85, 86, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-cornaro",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 87, 88, 89, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-beaumont",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 91, 92, 93, 94, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
+    },
+    {
+      "id": "ewell1847-exercise-sequence",
+      "source": "Ewell, The Medical Companion (1847), digital leaves 95, 96, 97, 98, original OCR",
+      "draft": "b6510982bb07699f5a4a2817678ac32770b0dc6b"
     }
   ],
   "rewritten": [
