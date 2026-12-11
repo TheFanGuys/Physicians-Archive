@@ -31287,8 +31287,8 @@
   {
     "id": "north-tuliptree-bitter-north-1830",
     "category": "botanicals",
-    "title": "Tulip-tree bark as a historical bitter",
-    "summary": "North identifies white-wood as the tulip tree and discusses its bark as a bitter. He records comparisons with Peruvian bark in accounts of recurrent fever; those period comparisons do not establish equivalent effects.",
+    "title": "Tulip-tree bark: bitter was not the same as astringent",
+    "summary": "North calls the white-wood or tulip-tree bark strongly bitter but says it has little astringency, the puckering quality he looked for in other barks. He singles out root bark as what was generally prepared and records mixing it with boxwood bark for intermittent fevers. Combining the barks makes sense within his own distinction; it does not make the local bark clinically equivalent to the imported Peruvian bark used in related accounts.",
     "refs": [
       {
         "book": "north-1830",
@@ -31298,7 +31298,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North identifies white-wood as the tulip tree and discusses its bark as a bitter. He records comparisons with Peruvian bark in accounts of recurrent fever; those period comparisons do not establish equivalent effects.",
+      "meaning": "‘White-wood’ in this entry means the tulip tree. North does not use the names white-wood, poplar and boxwood interchangeably.",
       "aliases": [
         "Tulip tree",
         "Yellow poplar",
@@ -31309,8 +31309,8 @@
   {
     "id": "north-mace-and-nutmeg-north-1830",
     "category": "botanicals",
-    "title": "Mace and nutmeg come from different parts of the same fruit",
-    "summary": "The book identifies mace as the covering around the nutmeg. It treats the covering and the material inside it as separate trade products and distinguishes their oil preparations.",
+    "title": "Mace and nutmeg: two goods from one fruit",
+    "summary": "North calls mace a membranous, oily covering around the nutmeg and distinguishes it from the nutmeg inside. He then describes oil of mace as expressed from that covering, while oil from the nutmeg could be distilled or expressed. On the following leaf he says those oils were often joined to other ingredients for agreeable flavor. The plant parts and the products derived from them were different even though they came from the same fruit.",
     "refs": [
       {
         "book": "north-1830",
@@ -31325,7 +31325,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book identifies mace as the covering around the nutmeg. It treats the covering and the material inside it as separate trade products and distinguishes their oil preparations.",
+      "meaning": "Mace is the covering; nutmeg is the material inside it. North gives the two separate names in his pharmacy section.",
       "aliases": [
         "Nutmeg",
         "Mace",
@@ -31336,8 +31336,8 @@
   {
     "id": "north-castoreum-north-1830",
     "category": "preparations",
-    "title": "Beaver castor is not castor oil",
-    "summary": "North’s oils chapter discusses the plant-derived castor oil. A later entry uses castor for a dried product obtained from beavers. The similar names refer to different materials in the historical formulary.",
+    "title": "Why the book’s ‘castor’ does not always mean castor oil",
+    "summary": "In the oils section North traces castor oil to seeds of the palma christi plant and says fresh, genuine oil should not smell rancid. Ten leaves away he calls ‘castor’ a dried material from a beaver and describes its strong, unpleasant odor. Those entries are not about two grades of oil: reading the associated seed or animal tells the reader which name the text intended.",
     "refs": [
       {
         "book": "north-1830",
@@ -31352,7 +31352,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North’s oils chapter discusses the plant-derived castor oil. A later entry uses castor for a dried product obtained from beavers. The similar names refer to different materials in the historical formulary.",
+      "meaning": "Castor oil is plant-derived. Castor without ‘oil’ in the later entry means castoreum, an animal-derived historical material.",
       "aliases": [
         "Castoreum",
         "Castor",
@@ -31363,8 +31363,8 @@
   {
     "id": "north-japan-earth-north-1830",
     "category": "preparations",
-    "title": "“Japan earth” was a plant extract, not soil",
-    "summary": "North describes Japan earth as dried plant juice imported from the East Indies. He notes differences between its outer and inner appearance and describes its astringent taste, helping explain why it appears among astringent materials.",
+    "title": "‘Japan earth’ was dried plant juice, not a soil",
+    "summary": "North explicitly says the name is improper and describes a dried vegetable juice brought from the East Indies. He observes a reddish exterior and a glossy dark-brown interior and mentions how the taste lingers after chewing. It sits in the formulary as a mildly astringent substance. Its look and trade name could suggest a mineral even though the author understood it as plant-derived.",
     "refs": [
       {
         "book": "north-1830",
@@ -31379,7 +31379,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "North describes Japan earth as dried plant juice imported from the East Indies. He notes differences between its outer and inner appearance and describes its astringent taste, helping explain why it appears among astringent materials.",
+      "meaning": "The historical trade name says neither what the material was made from nor where North says it was shipped from.",
       "aliases": [
         "Japan earth",
         "Catechu",
@@ -31390,8 +31390,8 @@
   {
     "id": "north-errata-critical-north-1830",
     "category": "preparations",
-    "title": "North’s errata: when a correction changes the ingredient",
-    "summary": "The printed errata change lead to bread on printed page 215 and bayberry to barberry on printed page 233. The correction list matters because these are changes of substance, not just differences in spelling.",
+    "title": "The two printing errors that change the ingredients",
+    "summary": "On the errata leaf North says to read ‘bread’ where the earlier poultice text was printed with ‘lead’ and to read ‘barberry’ instead of ‘bayberry’ on printed page 233. On the leaves themselves, the herbal names are easy to confuse and digital OCR adds another layer of uncertainty. The author’s printed corrections establish the intended reading; they are not modern guesses or cosmetic spelling changes.",
     "refs": [
       {
         "book": "north-1830",
@@ -31411,7 +31411,7 @@
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The printed errata change lead to bread on printed page 215 and bayberry to barberry on printed page 233. The correction list matters because these are changes of substance, not just differences in spelling.",
+      "meaning": "Check the final errata before interpreting the ingredients in the original printing. Printed page 215 is digital leaf 219; printed page 233 is leaf 237.",
       "aliases": [
         "Errata",
         "Bibliographic correction",
@@ -33052,8 +33052,8 @@
   {
     "id": "north-plain-english",
     "category": "physicians",
-    "title": "Why Samuel North wrote for households",
-    "summary": "North connects plain language with the situation of families living far from a doctor or unable to afford a visit. He values field experience as well as reading and says he generally omits arsenic, antimony and calomel because of harms he had seen.",
+    "title": "Why North chose plain English and usually omitted some common drugs",
+    "summary": "North writes for people who may not be able to summon a physician quickly or afford one. He says he still wants readers to recognize the nature of a disorder before attempting to act, and promises to explain difficult words in the book. He generally leaves arsenic, antimony and calomel out of his recipes because of harm he had seen; ‘generally’ matters, since his guide can still reproduce an older preparation containing one of them.",
     "refs": [
       {
         "book": "north-1830",
@@ -33073,7 +33073,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North connects plain language with the situation of families living far from a doctor or unable to afford a visit. He values field experience as well as reading and says he generally omits arsenic, antimony and calomel because of harms he had seen.",
+      "meaning": "The preface separates access to knowledge from the assumption that any reader should use whatever a medical book happens to list.",
       "aliases": [
         "Why Samuel North wrote for households"
       ]
@@ -33082,8 +33082,8 @@
   {
     "id": "north-relapse-interval",
     "category": "physicians",
-    "title": "Intermission versus remission in fever",
-    "summary": "In North’s description, ague comes in recognizable fits of shaking and heat with an interval between them. In remitting fever symptoms ease and return at less predictable times. He acknowledges that the second pattern can be difficult to fit to one description.",
+    "title": "Ague versus remitting fever: what happened after the fever eased",
+    "summary": "North describes an ague fit moving from yawning and cold extremities to shaking, then heat and a period he treats separately between attacks. The remitting fever chapter follows a gentler sweat and temporary improvement with the fever returning in a few hours, at irregular times. He also says season, constitution and even treatment changed what the case looked like. The value of the distinction is in observing the interval, not calling every easing of fever a full break.",
     "refs": [
       {
         "book": "north-1830",
@@ -33103,7 +33103,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "In North’s description, ague comes in recognizable fits of shaking and heat with an interval between them. In remitting fever symptoms ease and return at less predictable times. He acknowledges that the second pattern can be difficult to fit to one description.",
+      "meaning": "Intermittent and remitting were labels for different courses of fever. North defines them by their time pattern, not a test for a specific cause.",
       "aliases": [
         "Intermission versus remission in fever"
       ]
@@ -33112,8 +33112,8 @@
   {
     "id": "north-rishel-fever",
     "category": "physicians",
-    "title": "One kind of fever, more than forty names",
-    "summary": "Rishel says he counted more than forty named fevers, then argues that local and general fever belong to one process. The passage preserves a challenge to classification and, separately, his period explanation based on excess heat.",
+    "title": "Why Rishel was skeptical of forty kinds of fever",
+    "summary": "Jonas Rishel says he found more than forty fever names in medical books. He proposes that one kind of bodily heat could look different depending on time and place, separating local excess, which he calls inflammation, from general excess, which he calls fever. In the next leaf he blames chilled fluids and blocked pores for trapping accumulating heat. The question about classification is enduring; the proposed mechanism is his period theory.",
     "refs": [
       {
         "book": "north-1830",
@@ -33128,7 +33128,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Rishel says he counted more than forty named fevers, then argues that local and general fever belong to one process. The passage preserves a challenge to classification and, separately, his period explanation based on excess heat.",
+      "meaning": "Rishel’s remarks are his own argument quoted in North’s compilation, not a single medical explanation shared by all the other authors in the book.",
       "aliases": [
         "One kind of fever, more than forty names"
       ]
@@ -33137,8 +33137,8 @@
   {
     "id": "north-shifting-remedies",
     "category": "physicians",
-    "title": "Three competing approaches to erysipelas",
-    "summary": "North presents ideas attributed to Nuttell, Thomson, Tissot and Rishel without making them one approach. He includes an anonymous entry labeled an Indian receipt; that label does not identify a particular person or community.",
+    "title": "How North kept four theories of erysipelas side by side",
+    "summary": "North gives a sequence of shivering, fever and a red swelling before setting out disagreeing approaches. Nuttell discusses what to do when the area darkens; Thomson reasons from heating and gradual cooling; Tissot gives a different regimen; and Rishel refers readers to his own preparation table. North also prints an anonymously attributed ‘Indian receipt.’ Their arrangement documents disagreement but does not supply a named source for that final attribution.",
     "refs": [
       {
         "book": "north-1830",
@@ -33158,7 +33158,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North presents ideas attributed to Nuttell, Thomson, Tissot and Rishel without making them one approach. He includes an anonymous entry labeled an Indian receipt; that label does not identify a particular person or community.",
+      "meaning": "Erysipelas is the heading under which North gathers the competing accounts. Their shared heading does not make their explanations consistent or their provenance equal.",
       "aliases": [
         "Three competing approaches to erysipelas"
       ]
@@ -33167,8 +33167,8 @@
   {
     "id": "north-pleural-muscles",
     "category": "physicians",
-    "title": "Pain from the pleura versus the rib muscles",
-    "summary": "North distinguishes pain associated with the chest lining from pain he assigns to muscles between the ribs. He organizes the description around the effect of drawing breath and whether the patient brings up mucus.",
+    "title": "Chest lining or rib muscles? North’s two ‘pleurisy’ headings",
+    "summary": "In the first chapter North describes a sharp pain among the ribs that grows worse on drawing a breath. He divides that category into cases with much material coughed up and cases with little or none. What he calls spurious pleurisy instead feels more external and, in his account, involves the muscles between the ribs and difficulty lying on that side. Those are his location clues, not reliable stand-alone tests.",
     "refs": [
       {
         "book": "north-1830",
@@ -33188,7 +33188,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North distinguishes pain associated with the chest lining from pain he assigns to muscles between the ribs. He organizes the description around the effect of drawing breath and whether the patient brings up mucus.",
+      "meaning": "North’s ‘true pleurisy’ refers to the pleural lining; his ‘bastard’ or ‘spurious’ category is his explanation for otherwise similar chest-wall pain.",
       "aliases": [
         "Pain from the pleura versus the rib muscles"
       ]
@@ -33197,8 +33197,8 @@
   {
     "id": "north-sweet-urine",
     "category": "physicians",
-    "title": "Diabetes and incontinence were not the same",
-    "summary": "The book contrasts an unusually large volume of pale, sweet urine together with thirst against involuntary dribbling without an increase in total volume. A rubber receptacle appears in the discussion as historical equipment, not as part of the explanation.",
+    "title": "Why North kept sweet, abundant urine separate from involuntary dribbling",
+    "summary": "He describes one patient passing unusually large amounts of pale, sweet-tasting urine while remaining very thirsty and losing flesh. A different patient leaks by drops without passing more than the usual total amount; North associates that with loss of control at the bladder outlet. The separate description of a rubber receptacle in the second passage concerns managing leakage, not measuring urine production.",
     "refs": [
       {
         "book": "north-1830",
@@ -33223,7 +33223,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The book contrasts an unusually large volume of pale, sweet urine together with thirst against involuntary dribbling without an increase in total volume. A rubber receptacle appears in the discussion as historical equipment, not as part of the explanation.",
+      "meaning": "In the historical vocabulary, diabetes is associated here with high total output. Incontinence describes urine passing without the person intending it.",
       "aliases": [
         "Diabetes and incontinence were not the same"
       ]
@@ -33232,8 +33232,8 @@
   {
     "id": "north-bloody-flux-hygiene",
     "category": "physicians",
-    "title": "Bloody flux: protecting people at the bedside",
-    "summary": "North describes cramps, repeated urges and visibly bloody stools. He also views prompt removal of excrement and cleanliness as protecting attendants. Those practical observations are separate from his period explanations involving air and perspiration.",
+    "title": "Bloody flux: nursing the patient while protecting the attendants",
+    "summary": "North follows repeated urges and painful bearing down as stools change from greasy or frothy to streaked with blood. At the bedside he separates removal of excrement and cleanliness from food and medicines. He says the former also protects the people providing care. That practical division survives even if the book’s claims about foul air, vinegar and perspiration do not establish how an individual case spread.",
     "refs": [
       {
         "book": "north-1830",
@@ -33253,7 +33253,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North describes cramps, repeated urges and visibly bloody stools. He also views prompt removal of excrement and cleanliness as protecting attendants. Those practical observations are separate from his period explanations involving air and perspiration.",
+      "meaning": "Bloody flux refers here to dysentery. The account records both the patient’s symptoms and conditions for the people nursing them.",
       "aliases": [
         "Bloody flux: protecting people at the bedside"
       ]
@@ -33262,8 +33262,8 @@
   {
     "id": "north-constipation",
     "category": "physicians",
-    "title": "Bran, fruit and a warning about repeated purging",
-    "summary": "Fruit, bran-containing bread and activity appear in the chapter as ordinary measures, rather than repeated purging. North distinguishes that approach from habitual medicinal purging, which he believes can have undesirable longer-term effects.",
+    "title": "Why North worried that purges could become a habit",
+    "summary": "North describes baked apples or pears, stewed prunes, bread with its bran and moderate outdoor activity as part of the ordinary routine for people he calls costive. He contrasts that routine with depending on medicines, saying repeated purging could become necessary while digestion and appetite worsened. He still lists remedies afterward, which makes the distinction one of repeated reliance rather than a rejection of all medicines.",
     "refs": [
       {
         "book": "north-1830",
@@ -33278,7 +33278,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Fruit, bran-containing bread and activity appear in the chapter as ordinary measures, rather than repeated purging. North distinguishes that approach from habitual medicinal purging, which he believes can have undesirable longer-term effects.",
+      "meaning": "Costiveness means constipation. North’s main contrast is between ordinary food and activity and repeated medicinal purging.",
       "aliases": [
         "Bran, fruit and a warning about repeated purging"
       ]
@@ -33287,8 +33287,8 @@
   {
     "id": "north-dropsy",
     "category": "physicians",
-    "title": "Pitting ankles and fluid in the abdomen",
-    "summary": "North records ankle swelling late in the day that leaves a dent under pressure, and describes abdominal fluid as a separate presentation. His observation that draining the abdomen could bring only short-lived relief distinguishes a change in swelling from lasting improvement.",
+    "title": "Dropsy: ankle pitting, fluid in the belly and relief that did not last",
+    "summary": "North describes swelling around the feet and ankles toward evening that initially went down by morning and left a dent when pressed. He separately describes fluid in the belly, which he thought could sometimes be felt moving across the abdomen. When discussing drainage, he says it rarely did more than give temporary relief. Reducing the visible swelling was not the same as changing what made the fluid collect.",
     "refs": [
       {
         "book": "north-1830",
@@ -33308,7 +33308,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North records ankle swelling late in the day that leaves a dent under pressure, and describes abdominal fluid as a separate presentation. His observation that draining the abdomen could bring only short-lived relief distinguishes a change in swelling from lasting improvement.",
+      "meaning": "Dropsy was a broad name for fluid accumulation. North divides it by where the fluid was observed rather than assigning one cause.",
       "aliases": [
         "Pitting ankles and fluid in the abdomen"
       ]
@@ -33317,8 +33317,8 @@
   {
     "id": "north-seneca-root",
     "category": "botanicals",
-    "title": "Seneca root linked to two historical uses",
-    "summary": "The pleurisy section uses the name Seneca rattlesnake root. The dropsy section discusses Seneca root as a means historically said to increase both urine and sweat. Shared common names elsewhere should not be used to identify the plant without further evidence.",
+    "title": "Seneca rattlesnake root appears under different purposes in North’s manual",
+    "summary": "The pleurisy chapter names seneca rattlesnake root while discussing treatments and adds that the root could also increase urine. The dropsy chapter refers to seneca root in a paragraph about promoting perspiration and then separately lists materials intended to increase urination. North therefore records more than one claimed effect for one named root; he does not identify it by the illness in the heading.",
     "refs": [
       {
         "book": "north-1830",
@@ -33343,7 +33343,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The pleurisy section uses the name Seneca rattlesnake root. The dropsy section discusses Seneca root as a means historically said to increase both urine and sweat. Shared common names elsewhere should not be used to identify the plant without further evidence.",
+      "meaning": "Knowing which plant the author meant is a different question from knowing which effect he hoped to produce.",
       "aliases": [
         "Seneca root linked to two historical uses"
       ]
@@ -33352,8 +33352,8 @@
   {
     "id": "north-scurvy-provisions",
     "category": "physicians",
-    "title": "Scurvy: salted provisions versus fresh produce",
-    "summary": "North connects scurvy on long voyages with limited provisions and describes bleeding gums, painful movement and discolored spots on the legs. His account contrasts preserved foods with fresh vegetables and fruits including oranges, lemons and limes.",
+    "title": "Scurvy at sea: what North saw in the gums, skin and ship’s provisions",
+    "summary": "North connects long voyages and reliance on salted provisions to weariness, gums that bleed easily and discolored spots on the legs. He then discusses changing what a person eats, naming oranges, lemons and limes alongside other fresh provisions. He also blames damp air and humors; those theories do not cancel the useful historical contrast between limited shipboard food and the fresh foods he mentions.",
     "refs": [
       {
         "book": "north-1830",
@@ -33368,7 +33368,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North connects scurvy on long voyages with limited provisions and describes bleeding gums, painful movement and discolored spots on the legs. His account contrasts preserved foods with fresh vegetables and fruits including oranges, lemons and limes.",
+      "meaning": "North’s naval setting helps explain why the supply list belongs beside the physical signs in the scurvy chapter.",
       "aliases": [
         "Scurvy: salted provisions versus fresh produce"
       ]
@@ -33377,8 +33377,8 @@
   {
     "id": "north-apoplexy",
     "category": "physicians",
-    "title": "‘Apoplexy’ and sudden loss of movement or awareness",
-    "summary": "The old term includes sudden loss of awareness and movement while breathing and circulation continue. North divides it into period patterns and notes that opium poisoning could produce a similar appearance. The outward description does not establish the cause.",
+    "title": "‘Apoplexy’: what seemed like death while breathing and heartbeat continued",
+    "summary": "North defines apoplexy by a sudden loss of sensation and movement despite continuing movement of heart and lungs. He describes a ‘sanguine’ form with a fuller, more florid appearance and a ‘serous’ form with a less forceful pulse, but also acknowledges that opium could produce an outwardly similar state. The same appearance therefore did not identify one cause even within his own account.",
     "refs": [
       {
         "book": "north-1830",
@@ -33398,7 +33398,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The old term includes sudden loss of awareness and movement while breathing and circulation continue. North divides it into period patterns and notes that opium poisoning could produce a similar appearance. The outward description does not establish the cause.",
+      "meaning": "‘Apoplexy’ is a historical label for an abrupt collapse with loss of response. It is broader than any one modern diagnosis.",
       "aliases": [
         "‘Apoplexy’ and sudden loss of movement or awareness"
       ]
@@ -33407,8 +33407,8 @@
   {
     "id": "north-injury-bone",
     "category": "physicians",
-    "title": "Dislocations by shape and position",
-    "summary": "North distinguishes shoulder dislocations by contour and the position of the upper arm bone. At the hip he emphasizes limb direction and apparent length. These are descriptions of the patterns the source names, not instructions for manipulating a joint.",
+    "title": "How North compared a dislocated shoulder with a dislocated hip",
+    "summary": "North looks for losing the usual curve at the shoulder, a lump near the armpit in some cases and a bulge behind the joint in others. He uses a different comparison at the hip: the leg might appear shorter with the foot turned in or longer with the foot turned out. These descriptions show the clues he used to infer where a bone had gone without seeing inside the joint.",
     "refs": [
       {
         "book": "north-1830",
@@ -33433,7 +33433,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North distinguishes shoulder dislocations by contour and the position of the upper arm bone. At the hip he emphasizes limb direction and apparent length. These are descriptions of the patterns the source names, not instructions for manipulating a joint.",
+      "meaning": "A dislocation displaces a bone at a joint. The manual describes outward changes in shape and direction, not a modern diagnostic or reduction procedure.",
       "aliases": [
         "Dislocations by shape and position"
       ]
@@ -33442,8 +33442,8 @@
   {
     "id": "north-poisoning",
     "category": "physicians",
-    "title": "How the book organized poisoning knowledge",
-    "summary": "North arranges poisoning by exposure: accidental ingestion, named poisonous substances, and contact with plants. He notes that symptoms can begin rapidly and uses the period theory that removing a poison would reverse its effects. The chapter does not establish that the interventions it records were safe.",
+    "title": "Why North sorted poisoning by how the exposure happened",
+    "summary": "North starts with people swallowing something unknowingly and notes that symptoms could be sudden. He discusses specific substances, including opium and corrosive sublimate, separately from contact with poisonous plants. The different pathways mattered to him even though he treated emptying the stomach as a broad solution for swallowed poison. His mistaken confidence in that remedy is not evidence that it safely reversed the exposure.",
     "refs": [
       {
         "book": "north-1830",
@@ -33458,7 +33458,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North arranges poisoning by exposure: accidental ingestion, named poisonous substances, and contact with plants. He notes that symptoms can begin rapidly and uses the period theory that removing a poison would reverse its effects. The chapter does not establish that the interventions it records were safe.",
+      "meaning": "The chapter documents swallowed and contact exposures as distinct. Its remedies are historical and should not be followed.",
       "aliases": [
         "How the book organized poisoning knowledge"
       ]
@@ -33467,8 +33467,8 @@
   {
     "id": "north-gout-night",
     "category": "physicians",
-    "title": "The nighttime great-toe attack",
-    "summary": "North describes a sudden nighttime fit of pain focused on the great toe, followed by marked tenderness and redness. He notes that fits could differ and records Nuttell’s objection to the idea that they should be abruptly driven away.",
+    "title": "The gout attack that woke a patient before dawn",
+    "summary": "North describes a patient awakened by pain in the great toe, sometimes beginning with a cold-water sensation and chills before the pain intensifies. Later the foot could be so tender that a touch or the vibration of somebody walking across the room was intolerable. He quotes Nuttell separately as doubting that stopping an attack suddenly was necessarily safe. The experience and the opinion about how to respond are distinct parts of the entry.",
     "refs": [
       {
         "book": "north-1830",
@@ -33488,7 +33488,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North describes a sudden nighttime fit of pain focused on the great toe, followed by marked tenderness and redness. He notes that fits could differ and records Nuttell’s objection to the idea that they should be abruptly driven away.",
+      "meaning": "The classic example in North’s account is an abrupt attack in the great toe, but he also records other places and different courses.",
       "aliases": [
         "The nighttime great-toe attack"
       ]
@@ -33497,8 +33497,8 @@
   {
     "id": "north-green-sickness",
     "category": "physicians",
-    "title": "The historical label ‘green sickness’",
-    "summary": "Under chlorosis, North groups pallor, breathlessness, weakness and, in some reports, cravings for chalk, lime or coal. The book links the label to delayed or suppressed menstruation in girls; the shared features do not establish a common cause for every case.",
+    "title": "‘Green sickness’: why the old label collected different signs",
+    "summary": "North groups a change from rosy color to greenish pallor, fatigue and breathlessness with complaints such as nausea and cravings for chalk, lime or coal. He puts it under a discussion of absent or delayed menstruation in young women. The same section also acknowledges that menstrual changes could follow poor health rather than cause it. The grouping is historically revealing without supplying one explanation for everyone placed in it.",
     "refs": [
       {
         "book": "north-1830",
@@ -33513,7 +33513,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Under chlorosis, North groups pallor, breathlessness, weakness and, in some reports, cravings for chalk, lime or coal. The book links the label to delayed or suppressed menstruation in girls; the shared features do not establish a common cause for every case.",
+      "meaning": "Chlorosis or green sickness was an older grouping of symptoms, not a single diagnosis that can be assigned from skin color or appetite.",
       "aliases": [
         "The historical label ‘green sickness’"
       ]
@@ -33522,8 +33522,8 @@
   {
     "id": "north-headache",
     "category": "physicians",
-    "title": "One-sided headache and sick headache",
-    "summary": "North uses hemicrania for a headache affecting one side and discusses headache with nausea separately. He describes localized, throbbing and heavy frontal sensations, while the explanations he offers draw on historical ideas about digestion and suppressed discharges.",
+    "title": "Headache in North: one side, a heavy forehead, or nausea",
+    "summary": "North begins by asking whether pain affects the whole head or just part of it. He uses hemicrania for one-sided pain, contrasts acute throbbing with a dull front-of-head pressure, and gives headache with sickness at the stomach its own description. The authors he quotes then infer different causes from those patterns. The descriptions of location and accompanying symptoms are more transferable than the cause he deduced from vomiting or a supposed blocked discharge.",
     "refs": [
       {
         "book": "north-1830",
@@ -33543,7 +33543,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North uses hemicrania for a headache affecting one side and discusses headache with nausea separately. He describes localized, throbbing and heavy frontal sensations, while the explanations he offers draw on historical ideas about digestion and suppressed discharges.",
+      "meaning": "Hemicrania means headache on one side. It does not identify the reason the headache occurred.",
       "aliases": [
         "One-sided headache and sick headache"
       ]
@@ -33552,8 +33552,8 @@
   {
     "id": "north-dental",
     "category": "physicians",
-    "title": "Why North thought a decayed tooth could not be restored",
-    "summary": "North distinguishes protecting enamel and easing pain from restoring a hollow, decayed tooth. Despite discussing temporary measures intended to lessen discomfort, he acknowledges that they could not bring a carious tooth back to health.",
+    "title": "What North thought could ease a toothache without restoring the tooth",
+    "summary": "North discusses keeping teeth clean and avoiding damage to the enamel, then describes temporary measures intended to quiet pain or cover a hollow in a tooth. His closing admission is that a spoiled, carious tooth does not become sound again simply because pain subsides, and he says a badly decayed tooth was sometimes extracted. The older preparations are less informative than the distinction between symptom relief and actual tooth structure.",
     "refs": [
       {
         "book": "north-1830",
@@ -33573,7 +33573,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North distinguishes protecting enamel and easing pain from restoring a hollow, decayed tooth. Despite discussing temporary measures intended to lessen discomfort, he acknowledges that they could not bring a carious tooth back to health.",
+      "meaning": "Caries denotes decay of the tooth. Less pain and reversal of decay are different outcomes.",
       "aliases": [
         "Why North thought a decayed tooth could not be restored"
       ]
@@ -33582,8 +33582,8 @@
   {
     "id": "north-tongue-tie",
     "category": "physicians",
-    "title": "Nursing difficulty in the tongue-tie entry",
-    "summary": "North relates an infant’s difficulty nursing to a membrane attaching the tongue unusually far forward. His account distinguishes the feeding problem from a separate concern about intervention: the possibility of significant bleeding.",
+    "title": "Tongue-tie: a feeding observation and a separate bleeding concern",
+    "summary": "North describes a thin membrane attaching the tongue too near its point and links that position to difficulty suckling. He also thinks speech could be affected later, but his immediate example is feeding. When discussing what people attempted, he warns of significant bleeding from the tissues beneath the tongue. Identifying an attachment and deciding what to do about it were not the same question.",
     "refs": [
       {
         "book": "north-1830",
@@ -33598,7 +33598,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "North relates an infant’s difficulty nursing to a membrane attaching the tongue unusually far forward. His account distinguishes the feeding problem from a separate concern about intervention: the possibility of significant bleeding.",
+      "meaning": "Tongue-tie refers to the attachment under the tongue. The chapter describes a historical observation, not a procedure to perform.",
       "aliases": [
         "Nursing difficulty in the tongue-tie entry"
       ]
