@@ -29781,34 +29781,34 @@
   },
   {
     "id": "mr1890-digestive-ferments",
-    "title": "Digestive ferments: pepsin, pancreatic enzymes and papain",
+    "title": "Why Robertson Used Different Enzymes for Stomach and Pancreas",
     "category": "reference",
-    "summary": "The manual separates pepsin associated with the stomach, preparations from the pancreas and papain obtained from plants. The old category digestive ferments groups these by role without making them interchangeable.",
+    "summary": "The book’s comparison makes the liquid surrounding an enzyme part of the explanation. Pepsin is associated with the stomach and works under acidic conditions; Robertson contrasts it with pancreatic preparations, whose comparison uses an alkaline liquid. Papain is different again, obtained from the papaya plant. The historical term ‘digestive ferments’ describes a shared job, but organ of origin, source and conditions of action still separate the preparations.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 905,
-        "label": "Pepsin begins"
+        "label": "Animal and plant sources introduced"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 906,
-        "label": "Pepsin and pancreatic action"
+        "label": "Pepsin and an acidic setting"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 907,
-        "label": "Pancreatic preparations"
+        "label": "Comparison with pancreatic preparations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 908,
-        "label": "Papain"
+        "label": "Papain described separately"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The manual separates pepsin associated with the stomach, preparations from the pancreas and papain obtained from plants. The old category digestive ferments groups these by role without making them interchangeable.",
+      "meaning": "‘Ferment’ is the book’s term for an enzyme or enzyme preparation in this discussion.",
       "aliases": [
         "digestive ferments",
         "pepsin",
@@ -29818,24 +29818,24 @@
   },
   {
     "id": "mr1890-cascara-period-use",
-    "title": "Why the manual distinguished cascara from other laxatives",
+    "title": "Why the Manual Put Cascara and Dandelion in Separate Entries",
     "category": "botanical",
-    "summary": "McGregor-Robertson describes cascara bark as a historical laxative for habitual constipation. In a later comparison, he says it did not produce the renewed constipation he associated with some other preparations. His discussion of bile on the first leaf concerns dandelion, a separate entry.",
+    "summary": "Robertson identifies cascara sagrada as a buckthorn bark known as chittem bark. In the same chapter he describes its historical use for persistent constipation and later contrasts it with agents he thought produced renewed constipation after their first effect. His neighboring remarks about bile concern dandelion, not the cascara bark. Keeping the headings attached to the right paragraphs prevents a reader from crediting one plant with an action assigned to another.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 920,
-        "label": "Cascara and habitual constipation"
+        "label": "Cascara, its other names and its historical use"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 928,
-        "label": "Comparison with other laxatives"
+        "label": "Comparison with other bowel preparations"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "McGregor-Robertson describes cascara bark as a historical laxative for habitual constipation. In a later comparison, he says it did not produce the renewed constipation he associated with some other preparations. His discussion of bile on the first leaf concerns dandelion, a separate entry.",
+      "meaning": "Cascara sagrada and dandelion are distinct entries despite appearing near each other.",
       "aliases": [
         "cascara",
         "constipation"
@@ -29844,24 +29844,24 @@
   },
   {
     "id": "mr1890-bile-reabsorption",
-    "title": "Why more bile in stool does not prove greater production",
+    "title": "Why More Bile in Stool Did Not Prove the Liver Made More",
     "category": "reference",
-    "summary": "The author reasons that faster transit could give the bowel less time to take up bile. He uses this possibility to show that a change in what comes out does not by itself establish that the liver made more.",
+    "summary": "The manual proposes that some bile is taken up again as material moves through the intestine. If bowel contents travel faster, Robertson reasons, there is less time for that uptake, so more can leave the body even without an increase in production. This gives two different explanations for the same observation. The important historical point is not the old treatment he names, but that measuring what leaves does not by itself measure what was made.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 925,
-        "label": "Reabsorption and transit"
+        "label": "Bile flow and uptake from the intestine"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 926,
-        "label": "Implication for period purgatives"
+        "label": "How shorter transit changes the explanation"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The author reasons that faster transit could give the bowel less time to take up bile. He uses this possibility to show that a change in what comes out does not by itself establish that the liver made more.",
+      "meaning": "Output can rise when reabsorption falls, even if production does not rise.",
       "aliases": [
         "bile transport",
         "laxatives",
@@ -29871,29 +29871,29 @@
   },
   {
     "id": "mr1890-oak-galls",
-    "title": "Oak galls and tannin-rich astringents",
+    "title": "What an Oak Gall Is and Why It Appeared in the Dispensatory",
     "category": "botanical",
-    "summary": "The book explains that oak galls form in response to insects and distinguishes tannic acid from gallic acid. It also distinguishes pale catechu from dark cutch, two materials discussed under historical plant astringents.",
+    "summary": "Robertson describes the gall as a swelling on an oak that forms around an insect’s egg. The structure is not an acorn or ordinary part of the bark. He connects the material with tannic acid and distinguishes gallic acid as a different substance derived from gall constituents. In the surrounding discussion, pale catechu and darker cutch are other historical materials grouped by astringency, not other names for an oak gall.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 928,
-        "label": "Astringent category"
+        "label": "Plant astringents introduced"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 929,
-        "label": "Oak galls and catechu"
+        "label": "Oak gall formation and the two acids"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 930,
-        "label": "Kino and other astringents"
+        "label": "Catechu and other astringents compared"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book explains that oak galls form in response to insects and distinguishes tannic acid from gallic acid. It also distinguishes pale catechu from dark cutch, two materials discussed under historical plant astringents.",
+      "meaning": "An oak gall is plant tissue that grows in response to an insect, not the insect itself.",
       "aliases": [
         "oak gall",
         "tannin",
@@ -29903,24 +29903,24 @@
   },
   {
     "id": "mr1890-cod-liver-nutrition",
-    "title": "Cod-liver oil: nourishment in historical wasting care",
+    "title": "Why Robertson Called Cod-Liver Oil a Food Rather Than a Medicine",
     "category": "history",
-    "summary": "McGregor-Robertson discusses cod-liver oil as a food-like support in wasting and gland disease, not a remedy specific to the disease. He also notes that poor tolerance could prevent a patient from taking it.",
+    "summary": "The manual places cod-liver oil in the section on wasting and gland complaints, but Robertson describes its intended role as helping nourish the patient. He does not make it equivalent to a remedy aimed directly at the source of a disease. He also notes that some people became sick when taking it and lists commercial preparations devised to make it easier to tolerate. The distinction is between supplying a food-like material and treating the cause of an illness.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 937,
-        "label": "Glands and nutrition"
+        "label": "Context of gland disorders and nutrition"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 939,
-        "label": "Cod-liver oil and intolerance"
+        "label": "Food-versus-medicine distinction and difficulty tolerating it"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "McGregor-Robertson discusses cod-liver oil as a food-like support in wasting and gland disease, not a remedy specific to the disease. He also notes that poor tolerance could prevent a patient from taking it.",
+      "meaning": "Cod-liver oil appears here as historical nutritional support, not a disease-specific cure.",
       "aliases": [
         "cod-liver oil",
         "wasting"
@@ -29929,29 +29929,29 @@
   },
   {
     "id": "mr1890-marshmallow-coltsfoot",
-    "title": "Marsh-mallow and coltsfoot in historical cough preparations",
+    "title": "What Marsh-Mallow and Coltsfoot Were Supposed to Soothe",
     "category": "botanical",
-    "summary": "The author associates these plants with preparations meant to soothe irritation. He treats that goal as distinct from stimulating airway secretions or helping bring up phlegm; these were different aims in historical cough care.",
+    "summary": "The historical cough chapter separates quieting an irritated throat from increasing secretions or helping a patient bring up phlegm. Marsh-mallow belongs with the soothing preparations; coltsfoot appears in the adjacent plant descriptions for cough and respiratory irritation. This grouping explains why the same cough chapter contained remedies intended to do different things. It records the author’s purpose, not evidence that these plants work for every cough.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 943,
-        "label": "Expectorants distinguished"
+        "label": "Different aims for dry cough and airway secretions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 949,
-        "label": "Marsh-mallow"
+        "label": "Marsh-mallow among historical soothing preparations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 950,
-        "label": "Coltsfoot and liquorice"
+        "label": "Coltsfoot entry"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The author associates these plants with preparations meant to soothe irritation. He treats that goal as distinct from stimulating airway secretions or helping bring up phlegm; these were different aims in historical cough care.",
+      "meaning": "A historical demulcent was intended to soothe an irritated surface.",
       "aliases": [
         "marshmallow",
         "Tussilago farfara",
@@ -29961,24 +29961,24 @@
   },
   {
     "id": "mr1890-bearberry-arbutin",
-    "title": "Bearberry leaf: the historical name uva ursi",
+    "title": "Why the Bearberry Entry Names Both Arbutin and Tannins",
     "category": "botanical",
-    "summary": "The book identifies uva ursi as the leaf of an evergreen shrub and connects the older urinary use with arbutin, one of its constituents. It reports vomiting and purging with excessive exposure.",
+    "summary": "Uva ursi is the leaf of bearberry, a low evergreen shrub. Robertson assigns the leaf’s astringency to its tannic and gallic acids, but discusses arbutin separately as the constituent he thought most relevant to its historical urinary use. He also notes vomiting and purging from excessive exposure. The entry distinguishes which part of the plant was used, which constituent the author credited, and which unwanted effects he observed.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 955,
-        "label": "Botanical identity and leaf"
+        "label": "Introduction to uva ursi"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 956,
-        "label": "Arbutin and reported effects"
+        "label": "Arbutin, astringency and adverse effects"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The book identifies uva ursi as the leaf of an evergreen shrub and connects the older urinary use with arbutin, one of its constituents. It reports vomiting and purging with excessive exposure.",
+      "meaning": "Uva ursi is a historical name for bearberry leaf, not the name of a particular purified constituent.",
       "aliases": [
         "uva ursi",
         "Arctostaphylos uva-ursi",
@@ -29988,29 +29988,29 @@
   },
   {
     "id": "mr1890-opium-tolerance",
-    "title": "Opium: short-term effects, tolerance and dependence",
+    "title": "Why Relief From Opium and Tolerance to It Were Different Observations",
     "category": "history",
-    "summary": "The author distinguishes the immediate reduction of pain from the effects of repeated use: a diminished response over time and distress when habitual use stops. The manual also notes particular susceptibility in children.",
+    "summary": "Robertson distinguishes immediate relief of pain from what repeated use can do. He notes that the same amount may give less effect over time and describes distress when habitual use stops. In a separate passage he warns of particular susceptibility in children. These are different observations: a drug can temporarily blunt pain, produce tolerance with repeated exposure and cause dependence. The first does not cancel the other two.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 958,
-        "label": "Opium and multiple simultaneous effects"
+        "label": "Opium in the pain-relief category"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 962,
-        "label": "Tolerance and habitual use"
+        "label": "Tolerance and distress without the usual drug"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 963,
-        "label": "Children's susceptibility"
+        "label": "Particular susceptibility in children"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author distinguishes the immediate reduction of pain from the effects of repeated use: a diminished response over time and distress when habitual use stops. The manual also notes particular susceptibility in children.",
+      "meaning": "Tolerance is reduced response to the same exposure; dependence is shown by symptoms when use stops.",
       "aliases": [
         "morphia",
         "opium dependence",
@@ -30020,24 +30020,24 @@
   },
   {
     "id": "mr1890-conium-hemlock",
-    "title": "Poison hemlock is not eastern hemlock",
+    "title": "Which Hemlock Did Robertson Mean?",
     "category": "botanical",
-    "summary": "The hemlock in this nervous-system chapter is the poisonous flowering plant Conium maculatum. Eastern hemlock is an evergreen tree with a similar common name. The chapter discusses Conium as a toxic historical drug.",
+    "summary": "The chapter names its plant Conium maculatum, or poison hemlock. This is a spotted, flowering plant, not the evergreen tree also called hemlock. Robertson describes weakness and impaired movement in poisoning and notes that breathing may fail. The exact name matters because the common word crosses between unrelated plants, and nothing about calling Conium a historical medicine makes the plant safe to substitute for another herb.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 958,
-        "label": "Conium identified in contents"
+        "label": "Conium named in the nervous-system section"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 969,
-        "label": "Poison hemlock entry"
+        "label": "Identification and toxic effects"
       }
     ],
     "reference": {
       "kind": "botanical",
-      "meaning": "The hemlock in this nervous-system chapter is the poisonous flowering plant Conium maculatum. Eastern hemlock is an evergreen tree with a similar common name. The chapter discusses Conium as a toxic historical drug.",
+      "meaning": "Poison hemlock, Conium maculatum, is not the eastern hemlock tree.",
       "aliases": [
         "Conium maculatum",
         "poison hemlock"
@@ -30046,24 +30046,24 @@
   },
   {
     "id": "mr1890-cantharides-blistering",
-    "title": "Cantharides and the Victorian theory of counter-irritation",
+    "title": "What ‘Spanish Fly’ Was, and Why a Blister Wasn’t Its Only Effect",
     "category": "history",
-    "summary": "Spanish fly appears as a blistering agent in a theory that irritating the skin might relieve a deeper complaint. In the same discussion the manual records injury to the kidneys and bladder, separate from the claimed purpose.",
+    "summary": "Robertson identifies Spanish fly as a dried beetle, not a fly or a botanical preparation. It appears in a historical theory that irritating the skin might help a complaint in deeper tissue. The neighboring page gives a very different effect: serious irritation involving the kidneys and bladder in poisoning. The intended surface blister and the harm elsewhere in the body are distinct evidence and belong in the same account.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 982,
-        "label": "Cantharides and blistering"
+        "label": "The beetle and the historical purpose of blistering"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 983,
-        "label": "Urinary effects and toxicity"
+        "label": "Kidney and bladder injury described"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "Spanish fly appears as a blistering agent in a theory that irritating the skin might relieve a deeper complaint. In the same discussion the manual records injury to the kidneys and bladder, separate from the claimed purpose.",
+      "meaning": "Cantharides was a beetle-derived blistering preparation used in historical medicine.",
       "aliases": [
         "Spanish fly",
         "cantharides",
@@ -30073,34 +30073,29 @@
   },
   {
     "id": "mr1890-spa-water-routine",
-    "title": "Mineral water versus the spa routine",
+    "title": "What a Victorian Spa Visit Included Besides Mineral Water",
     "category": "history",
-    "summary": "The author distinguishes the measurable properties of spring water, including mineral content and temperature, from other parts of a visit such as meals, exercise and rest. The mineral-rich and so-called indifferent designations describe water categories, not a measure of benefit.",
+    "summary": "The manual classifies some spring water as ‘indifferent’ when it has comparatively little mineral content, not because the stay was indifferent to the visitor. It separately describes the routine of the resort: simpler meals, walks, planned baths and rest. A sample of bottled water preserves some of the measurable chemistry, but it does not reproduce the schedule or setting. Robertson raises that distinction when explaining why people claimed different results at home and at the springs.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 986,
-        "label": "Classification"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 988,
-        "label": "Conditions of use"
+        "label": "Meaning of ‘indifferent’ water"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 989,
-        "label": "Influence of resort routine"
+        "label": "Routine and the distinction between source and bottled water"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 990,
-        "label": "Well-fever and indifferent waters"
+        "label": "A sample day’s meals, walks, baths and rest"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The author distinguishes the measurable properties of spring water, including mineral content and temperature, from other parts of a visit such as meals, exercise and rest. The mineral-rich and so-called indifferent designations describe water categories, not a measure of benefit.",
+      "meaning": "A category for the water’s composition does not describe everything that happened during a visit.",
       "aliases": [
         "mineral baths",
         "spa medicine",
@@ -30111,23 +30106,23 @@
   {
     "id": "mcg-nurses-notebook",
     "category": "reference",
-    "title": "The nurse’s notebook: recording when a change happened",
-    "summary": "The author recommends noting observations as they occur and logging their times. This preserves the order in which changes appeared and gives the reader a more reliable record than recalling them after the fact.",
+    "title": "Why the Sickroom Notebook Needed a Time Beside Each Observation",
+    "summary": "Robertson advises replacing recollection with brief notes made as events occur. He wants the times of bodily functions alongside such observations as whether sweating appeared or whether the appearance of a discharge changed. A timestamp lets another reader reconstruct which change came first and how much time passed between them. Even where the manual’s hierarchy of nursing duties is dated, its practical point remains clear: a sequence is lost if you record only a list of symptoms.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1119,
-        "label": "Open the 1890 digitized edition"
+        "label": "Observation as a nursing responsibility"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1120,
-        "label": "Open the 1890 digitized edition"
+        "label": "What to record and why to carry a proper notebook"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The author recommends noting observations as they occur and logging their times. This preserves the order in which changes appeared and gives the reader a more reliable record than recalling them after the fact.",
+      "meaning": "Time-stamped observations preserve a patient’s course rather than only a description at one moment.",
       "aliases": [
         "sick-nursing",
         "bedside observation"
@@ -30137,28 +30132,23 @@
   {
     "id": "mcg-sickroom-appliances",
     "category": "reference",
-    "title": "Inside a Victorian sick-room: equipment on one plate",
-    "summary": "The plate groups inhalers, cushions, bottles, bedside vessels and rubber appliances. It shows the kinds of equipment a household nursing manual expected its readers to recognize, rather than tools for one particular disease.",
+    "title": "What the Sickroom Equipment Plate Reveals About Home Nursing",
+    "summary": "Plate XIX groups steam inhalers and other appliances beside medicine measures, a drinking apparatus, an ice bag and a bed urinal. That assortment is the useful detail. The book expected the same room to handle liquids, comfort, observation and ordinary bodily needs, not just a treatment for one condition. Later prose identifies the illustrated devices individually, making the plate a record of how Victorian household nursing was equipped.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 1125,
-        "label": "Open the 1890 digitized edition"
+        "label": "Plate XIX: appliances and their labels"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 1127,
-        "label": "Open the 1890 digitized edition"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 1128,
-        "label": "Open the 1890 digitized edition"
+        "label": "The explanatory text introducing the appliances"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The plate groups inhalers, cushions, bottles, bedside vessels and rubber appliances. It shows the kinds of equipment a household nursing manual expected its readers to recognize, rather than tools for one particular disease.",
+      "meaning": "A household nursing inventory, not a collection of tools for one diagnosis.",
       "aliases": [
         "inhaler",
         "bedside equipment",
