@@ -23736,182 +23736,172 @@
   },
   {
     "id": "robertson-1890-predisposition",
-    "title": "Predisposition is not the immediate cause",
+    "title": "Why a Brittle Bone and a Blow Are Different Causes",
     "category": "physicians",
-    "summary": "A fragile bone makes a fracture more likely; the blow that breaks it is still the immediate cause. Robertson uses that distinction to separate susceptibility from the direct force, substance or organism involved in an illness.",
+    "summary": "Robertson distinguishes what makes an injury more likely from what brings it about at that moment. His example is a person whose bones have become brittle with age: the brittleness leaves the bone vulnerable, while a blow from a stick actually breaks it. He calls the first a predisposing cause and the second an exciting cause. His next example, a gallstone plugging a duct, makes the same point from inside the body: the immediate cause can be physical even without an outside injury.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 36,
-        "label": "Original, digital leaf 36"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 39,
-        "label": "Original, digital leaf 39"
+        "label": "Tendency and diathesis"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 40,
-        "label": "Original, digital leaf 40"
+        "label": "Brittle bone, blow and mechanical causes"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "A fragile bone makes a fracture more likely; the blow that breaks it is still the immediate cause. Robertson uses that distinction to separate susceptibility from the direct force, substance or organism involved in an illness.",
+      "meaning": "Predisposition describes susceptibility; it does not identify the event that set off the illness.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-thermometer",
-    "title": "The retained mercury index in a historical clinical thermometer",
+    "title": "How an 1890 Thermometer Held On to Its Highest Reading",
     "category": "anatomy",
-    "summary": "Figure 1 shows a clinical thermometer whose separated mercury column retained its maximum reading after it was removed. Robertson contrasts measurement with touching the skin and records temperature, pulse and breathing side by side in a nursing chart.",
+    "summary": "Figure 1 shows a short separated piece of mercury that Robertson calls the index. As the main column expands it pushes this piece up the scale. The main column drops again when the instrument cools, but the index keeps its place, so the highest temperature can still be read after removal. The innovation made a written record possible without keeping the instrument in position while reading it. Robertson’s bedside chart places temperature beside pulse and breathing rather than relying on the feel of the skin.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 41,
-        "label": "Original, digital leaf 41"
+        "label": "Examining the patient beyond first impressions"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 42,
-        "label": "Original, digital leaf 42"
+        "label": "Figure 1 and the retained mercury index"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 43,
-        "label": "Original, digital leaf 43"
+        "label": "Temperature, pulse and breathing in the nursing record"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figure 1 shows a clinical thermometer whose separated mercury column retained its maximum reading after it was removed. Robertson contrasts measurement with touching the skin and records temperature, pulse and breathing side by side in a nursing chart.",
+      "meaning": "A maximum-registering thermometer preserves a reading after it leaves the person being examined.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-finding-diagnosis",
-    "title": "Symptoms, observations and prognosis in Robertson",
+    "title": "Pain, What an Examiner Sees, and What Comes Next",
     "category": "physicians",
-    "summary": "Robertson distinguishes what a person feels or reports from what someone examining them can observe. He then separates diagnosis, identifying the present illness, from prognosis, estimating how it might develop.",
+    "summary": "Robertson calls felt pain a subjective symptom: it is known through the person’s account. He contrasts it with observations made during an examination, such as a visible rash or a measurement. Asking about where pain occurs and what changes it is a different step from deciding what illness best explains all the clues. He adds a further distinction: diagnosis identifies what is happening now; prognosis is a prediction of its likely course, not a second name for the disease.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 40,
-        "label": "Original, digital leaf 40"
+        "label": "Subjective and objective observations"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 41,
-        "label": "Original, digital leaf 41"
+        "label": "General examination and the patient’s background"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 45,
-        "label": "Original, digital leaf 45"
+        "label": "Distinguishing diagnosis from prognosis"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Robertson distinguishes what a person feels or reports from what someone examining them can observe. He then separates diagnosis, identifying the present illness, from prognosis, estimating how it might develop.",
+      "meaning": "The account separates what the patient experiences, what the examiner can observe, and what either suggests about the course.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-expectant",
-    "title": "What Robertson meant by expectant care",
+    "title": "‘Stand By’ Was an Active Form of Care",
     "category": "physicians",
-    "summary": "Robertson uses ‘expectant care’ for observing the course of an illness and responding to changes, not for leaving the patient unattended. In his framework it differs both from trying to prevent illness and from judging a drug to be a specific cure.",
+    "summary": "In Robertson’s account, expectant care is neither neglect nor a cure. The physician watches an illness whose course the treatments of his time could not stop, while looking for problems such as exhaustion or a new complication. He places this beside palliation, which may ease an immediate discomfort without altering the underlying disease. The distinction tells you what the doctor thought the intervention could accomplish, not how serious the illness was.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 45,
-        "label": "Original, digital leaf 45"
+        "label": "General framework for treatment"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 46,
-        "label": "Original, digital leaf 46"
+        "label": "‘Stand by,’ complications, and palliation"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 47,
-        "label": "Original, digital leaf 47"
+        "label": "Continuation of expectant care discussion"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Robertson uses ‘expectant care’ for observing the course of an illness and responding to changes, not for leaving the patient unattended. In his framework it differs both from trying to prevent illness and from judging a drug to be a specific cure.",
+      "meaning": "Historical expectant care meant observing the course and responding when a complication threatened.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-epithelium",
-    "title": "Pavement-like cells, columns and moving cilia",
+    "title": "What Makes One Tissue Look Like Pavement and Another Like Grain in Wind",
     "category": "anatomy",
-    "summary": "Figures 3–5 show epithelial cells shaped like flat paving stones or columns, including some with cilia. Robertson compares the coordinated motion seen under a microscope with wind passing across a field of grain.",
+    "summary": "Robertson’s drawings show flat, scale-like cells forming a lining and taller cells standing side by side like columns. In Figure 5, delicate hairs called cilia extend from the exposed ends of some column-shaped cells. The resemblance to wind passing over a field refers to the coordinated appearance of those beating hairs under a microscope, not to movement of the tissue as a whole. The figures let the reader distinguish a cell’s shape from a specialized feature on its surface.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 47,
-        "label": "Original, digital leaf 47"
+        "label": "Introduction to types of cell"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 48,
-        "label": "Original, digital leaf 48"
+        "label": "Figures 3–5: flattened cells, columns and cilia"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figures 3–5 show epithelial cells shaped like flat paving stones or columns, including some with cilia. Robertson compares the coordinated motion seen under a microscope with wind passing across a field of grain.",
+      "meaning": "Epithelium is tissue that covers surfaces and lines passages; not all its cells have the same shape.",
       "aliases": []
     }
   },
   {
     "id": "robertson-1890-bone-growth",
-    "title": "Bone’s living channels and growth centers",
+    "title": "Bone Is Alive: What Robertson’s Two Cuts Reveal",
     "category": "anatomy",
-    "summary": "Figures 7 and 8 illustrate canals, spaces and channels in living bone and separate growth centers in the thigh bone. The text distinguishes getting longer at the ends from growing thicker at the surface.",
+    "summary": "In Figure 7, a cross section shows round openings surrounded by rings of bone, while a lengthwise cut reveals those same openings as connected canals. Blood vessels run through the canals; tiny channels connect spaces occupied by bone cells. Figure 8 then turns from structure to growth: the shaft becomes bone before the ends, which have their own centers of ossification. Looking at both figures explains why a hard piece of bone can still be nourished and grow.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 49,
-        "label": "Original, digital leaf 49"
+        "label": "Dense bone and spongy bone"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 50,
-        "label": "Original, digital leaf 50"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 51,
-        "label": "Original, digital leaf 51"
+        "label": "Figures 7–8: canals and ossification centers"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "Figures 7 and 8 illustrate canals, spaces and channels in living bone and separate growth centers in the thigh bone. The text distinguishes getting longer at the ends from growing thicker at the surface.",
+      "meaning": "Ossification is the process by which developing tissue becomes bone.",
       "aliases": []
     }
   },
   {
     "id": "fig-structure-mcgregor-1890",
     "category": "botanicals",
-    "title": "What is inside a fig?",
-    "summary": "A fig holds its many small fruits inside a fleshy structure rather than displaying them on the outside. The text distinguishes it from prickly pear, which comes from a cactus despite its common name.",
+    "title": "Why the Small Grains Inside a Fig Are Not All ‘Seeds’",
+    "summary": "What looks like the skin and flesh of an ordinary fruit is, in the fig, a hollow flower-bearing structure. The flowers develop inward; the little grains you bite into are the small fruits made by those flowers, each enclosing its own seed. Robertson calls them ripened carpels and illustrates the common fig beside the distinct sycamore fig. The figures and text reveal how a fig packages many fruits into something we ordinarily call one.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 628,
-        "label": "McGregor-Robertson 1890, digital leaf 628"
+        "label": "Figures 211–212 and the description of the hidden fruits"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "A fig holds its many small fruits inside a fleshy structure rather than displaying them on the outside. The text distinguishes it from prickly pear, which comes from a cactus despite its common name.",
+      "meaning": "The edible outer structure surrounds the fig’s flowers and the many small fruits they produce.",
       "aliases": [
         "Ficus",
         "Opuntia",
@@ -23922,23 +23912,23 @@
   {
     "id": "bitter-almond-warning-mcgregor-1890",
     "category": "botanicals",
-    "title": "Why bitter almonds can be poisonous",
-    "summary": "The book distinguishes bitter almonds from sweet almonds and explains that chewing or crushing bitter almonds can release a poisonous compound. It separates that reaction from the nutritional descriptions of other nuts.",
+    "title": "Why Bitter and Sweet Almonds Are Not Interchangeable",
+    "summary": "The nut table discusses the fats and other nutrients in edible nuts, but Robertson makes a separate point about bitter almonds. He identifies a substance in the kernel that can release a cyanide compound, historically called prussic acid, when the kernel is chewed or damaged. That chemical distinction explains why the sweet almonds described as food cannot be treated as equivalent to the bitter variety. It is an example of two similar-looking members of a food group behaving very differently.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 630,
-        "label": "McGregor-Robertson 1890, digital leaf 630"
+        "label": "Almond varieties and the source of prussic acid"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 631,
-        "label": "McGregor-Robertson 1890, digital leaf 631"
+        "label": "The following comparisons with other nuts"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book distinguishes bitter almonds from sweet almonds and explains that chewing or crushing bitter almonds can release a poisonous compound. It separates that reaction from the nutritional descriptions of other nuts.",
+      "meaning": "Bitter kernels may contain substantial amounts of the cyanide-releasing compound amygdalin.",
       "aliases": [
         "Amygdalin",
         "Bitter almond",
@@ -23949,23 +23939,23 @@
   {
     "id": "arrowroots-many-species-mcgregor-1890",
     "category": "botanicals",
-    "title": "Arrowroot was not one plant",
-    "summary": "The food chapter treats arrowroot as a name applied to starches from several plants, including Maranta, cassava and Curcuma. It also discusses wake-robin as a historically processed source. The name of the starch alone does not establish which plant supplied it.",
+    "title": "Arrowroot on a Label Could Mean Potato, Cassava or Maranta",
+    "summary": "Robertson calls West Indian arrowroot the starch of Maranta arundinacea, but gives several examples of other products sold under the same broad label. British arrowroot was potato starch; Brazilian arrowroot came from cassava, the source of tapioca; East Indian arrowroot came from a Curcuma related to turmeric. He even records Portland arrowroot from wake-robin as a historical trade name, not as a substitution for cooks. The names describe a market category, not a single botanical species.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 635,
-        "label": "McGregor-Robertson 1890, digital leaf 635"
+        "label": "Why different starches can be told apart"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 636,
-        "label": "McGregor-Robertson 1890, digital leaf 636"
+        "label": "Trade names and their different botanical sources"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The food chapter treats arrowroot as a name applied to starches from several plants, including Maranta, cassava and Curcuma. It also discusses wake-robin as a historically processed source. The name of the starch alone does not establish which plant supplied it.",
+      "meaning": "A historical commodity name that could cover starches from unrelated plants.",
       "aliases": [
         "Maranta",
         "Cassava",
@@ -23977,28 +23967,23 @@
   {
     "id": "microscopic-food-fraud-mcgregor-1890",
     "category": "nutrition",
-    "title": "Using starch grains to spot food fraud",
-    "summary": "The author compares an unknown flour with known samples of starch under magnification. Grain size and outline helped distinguish wheat, potato, arrowroot, bean and rice and formed one historical check against substitution.",
+    "title": "How Potato Starch Gave Itself Away in Wheat Flour",
+    "summary": "Robertson tells the historical analyst to compare a suspect powder with known samples rather than identify it on sight. Figure 249 shows wheat starch; Figure 250 shows the much larger potato granules, whose hilum, a mark within the granule, lies toward the small end. Figures 252–254 compare forms sold as arrowroot. The names might be easy to swap on a sack, but the microscope makes differences in shape, size and the position of that mark visible.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 635,
-        "label": "McGregor-Robertson 1890, digital leaf 635"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 647,
-        "label": "McGregor-Robertson 1890, digital leaf 647"
+        "label": "Reference samples and Figure 249"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 648,
-        "label": "McGregor-Robertson 1890, digital leaf 648"
+        "label": "Figures 250–254, relative size, and hilum position"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The author compares an unknown flour with known samples of starch under magnification. Grain size and outline helped distinguish wheat, potato, arrowroot, bean and rice and formed one historical check against substitution.",
+      "meaning": "The analyst used recognizable granule structures to detect a cheaper substitute.",
       "aliases": [
         "Food adulteration",
         "Granules",
@@ -24009,28 +23994,28 @@
   {
     "id": "beaumont-digestion-times-mcgregor-1890",
     "category": "physicians",
-    "title": "Beaumont’s digestion tables",
-    "summary": "The table records William Beaumont’s observations of Alexis St. Martin under different conditions. Quantities, activity and intervals between meals affected the results; numbers from this one person should not be presented as a universal digestive clock.",
+    "title": "Beaumont’s Digestion Table Was One Man’s Observation",
+    "summary": "William Beaumont watched food change in Alexis St. Martin’s stomach through an opening left by a gunshot wound. The reproduced table lists roasted potatoes at two and a half hours and boiled potatoes at three and a half, but the text also says the conditions of an experiment could change the result. The numbers record when material was no longer seen in this one stomach under particular conditions; they do not predict how long everyone takes to digest a food.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 650,
-        "label": "McGregor-Robertson 1890, digital leaf 650"
+        "label": "Laboratory and direct observations compared"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 651,
-        "label": "McGregor-Robertson 1890, digital leaf 651"
+        "label": "St. Martin’s injury and the food timing table"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 652,
-        "label": "McGregor-Robertson 1890, digital leaf 652"
+        "label": "Variation under different conditions"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The table records William Beaumont’s observations of Alexis St. Martin under different conditions. Quantities, activity and intervals between meals affected the results; numbers from this one person should not be presented as a universal digestive clock.",
+      "meaning": "A nineteenth-century series of direct gastric observations rather than a universal food timetable.",
       "aliases": [
         "William Beaumont",
         "Alexis St. Martin"
@@ -24040,28 +24025,23 @@
   {
     "id": "meat-changes-during-cooking-mcgregor-1890",
     "category": "nutrition",
-    "title": "The Victorian “seal” on meat",
-    "summary": "The book describes cooking as softening tissues and changing their solubility. It also records the period explanation that heated albumin formed a film able to keep juices in meat. The explanation is reported separately from the observable changes cooking produces.",
+    "title": "What Robertson Thought Sealed Meat, and What Actually Changes",
+    "summary": "Robertson observes that heat changes the appearance and solubility of the outer proteins in meat. He goes a step further and proposes that coagulated protein forms a film, so an early burst of high heat would seal in liquid. That explanation is the historical part of the card: heat can brown or firm the outside without making it liquid-tight. The value of the passage is seeing where his reported observation ends and his proposed mechanism begins.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
-        "page": 655,
-        "label": "McGregor-Robertson 1890, digital leaf 655"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
         "page": 656,
-        "label": "McGregor-Robertson 1890, digital leaf 656"
+        "label": "Protein changes during cooking"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 657,
-        "label": "McGregor-Robertson 1890, digital leaf 657"
+        "label": "The proposed sealing film"
       }
     ],
     "reference": {
       "kind": "Historical entry",
-      "meaning": "The book describes cooking as softening tissues and changing their solubility. It also records the period explanation that heated albumin formed a film able to keep juices in meat. The explanation is reported separately from the observable changes cooking produces.",
+      "meaning": "A period explanation for juiciness, separate from the visible effects of heating.",
       "aliases": [
         "Albumin",
         "Boiling",
@@ -24071,34 +24051,29 @@
   },
   {
     "id": "mr1890-airborne-decay",
-    "title": "Airborne dust and decay experiments",
+    "title": "How a Bent Flask Neck Separated Air From Airborne Dust",
     "category": "history",
-    "summary": "The text compares sterile infusions protected from ordinary dust with ones exposed to room air. The protected liquid could remain unchanged even though air was not excluded. The comparison was used to argue against spontaneous generation and to connect decay with airborne contamination.",
+    "summary": "A boiled infusion sealed inside a flask could stay clear, but critics could ask whether that was simply because fresh air was excluded. Robertson describes two ways experimenters answered the objection. Cotton wool let air enter while catching particles, and Pasteur’s long, bent flask neck let air in while trapping dust. He also reports that infusions in Tyndall’s chamber changed after settled dust was stirred up. The important comparison was not air against no air; it was particles against no particles.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 427,
-        "label": "Discovery of germs"
+        "label": "Boiling and sealing in early experiments"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 428,
-        "label": "Protected infusion experiments"
+        "label": "Cotton wool and Pasteur’s bent-neck flask"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 431,
-        "label": "Pasteur and airborne material"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 432,
-        "label": "Role of heat-resistant forms"
+        "label": "Tyndall’s dust disturbance experiment"
       }
     ],
     "reference": {
       "kind": "history",
-      "meaning": "The text compares sterile infusions protected from ordinary dust with ones exposed to room air. The protected liquid could remain unchanged even though air was not excluded. The comparison was used to argue against spontaneous generation and to connect decay with airborne contamination.",
+      "meaning": "These experiments were designed to tell whether air itself or things carried in it produced decay.",
       "aliases": [
         "Pasteur",
         "spontaneous generation",
@@ -24108,29 +24083,24 @@
   },
   {
     "id": "mr1890-tuberculous-consumption",
-    "title": "Consumption and tuberculosis",
+    "title": "How Koch Linked Tubercle in Different Organs",
     "category": "ailment",
-    "summary": "The book presents Koch’s organism as an explanation linking consumption in the lung, bowel and glands. It separates where tissue was affected from the proposed shared cause and discusses how infectious material could pass from one person to another.",
+    "summary": "Robertson describes how Koch found bacilli in tuberculous nodules, grew the organism outside the body and reproduced disease in animals. In the book, this supplies a reason to connect ‘consumption’ in the lung or bowel and certain disease of the membranes around the brain, rather than treating location as the only clue. The chapter also looks for the organism in material from a patient’s lungs. It is the combination of observation and experimental evidence, not the similar name ‘consumption,’ that ties the histories together.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 435,
-        "label": "Koch and consumption"
-      },
-      {
-        "book": "mcgregor-robertson-1890",
-        "page": 436,
-        "label": "Germs, incubation and exposure"
+        "label": "Figure 180 and evidence for the tubercle bacillus"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 477,
-        "label": "Tubercle and scrofula"
+        "label": "Tuberculosis discussion in the fever sections"
       }
     ],
     "reference": {
       "kind": "condition",
-      "meaning": "The book presents Koch’s organism as an explanation linking consumption in the lung, bowel and glands. It separates where tissue was affected from the proposed shared cause and discusses how infectious material could pass from one person to another.",
+      "meaning": "Tuberculosis is the infection; the names in older manuals can describe the organs it damaged.",
       "aliases": [
         "phthisis",
         "consumption",
@@ -24140,29 +24110,29 @@
   },
   {
     "id": "mr1890-rash-fever-differentials",
-    "title": "Recognizing eruptive fevers",
+    "title": "How Robertson Compared Rashes by Their Sequence",
     "category": "reference",
-    "summary": "The author compares rash illnesses by when the rash starts, which areas it reaches and what happens to the skin afterward. The two color plates add visual distinctions, including those between smallpox forms and chickenpox, that their OCR captions do not reproduce.",
+    "summary": "The fever table compares when the rash appears and how it changes. For smallpox it follows spots through blisters, pustules and crusting; for scarlet fever it lists an earlier red rash that fades. The facing plates make the sequence visible: Plate VI compares several eruptive fevers, while Plate VII sets smallpox forms beside chickenpox. The arrangement teaches why a single drawing of a red spot is not enough: the timing and changes around that spot were part of the observation.",
     "refs": [
       {
         "book": "mcgregor-robertson-1890",
         "page": 441,
-        "label": "Comparative fever table"
+        "label": "Comparative table of rash timing and progression"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 443,
-        "label": "Rash plate"
+        "label": "Plate VI: several eruptive fevers"
       },
       {
         "book": "mcgregor-robertson-1890",
         "page": 455,
-        "label": "Smallpox and chickenpox plate"
+        "label": "Plate VII: smallpox and chickenpox"
       }
     ],
     "reference": {
       "kind": "reference",
-      "meaning": "The author compares rash illnesses by when the rash starts, which areas it reaches and what happens to the skin afterward. The two color plates add visual distinctions, including those between smallpox forms and chickenpox, that their OCR captions do not reproduce.",
+      "meaning": "An eruptive fever is a fever accompanied by a skin eruption.",
       "aliases": [
         "exanthem",
         "rash fever"
