@@ -14046,8 +14046,8 @@
   {
     "id": "cider-king",
     "category": "nutrition",
-    "title": "Cider: fermentation, digestion, and adulteration",
-    "summary": "King connects incompletely fermented cider with gas, colic and sometimes diarrhea. His accounts of fever and bowel disease describe different historical uses, not one remedy for both. He warns that commercial imitations might contain added spirits or sugar of lead.",
+    "title": "Cider could change through fermentation or through what a seller added",
+    "summary": "King associates incompletely fermented cider with gas, griping and sometimes loose stools. He treats a separate problem in the town market: a drink sold as cider might be an imitation or have added spirits for strength, chalk or lime to counter sourness, or lead compounds to alter keeping and flavor. The process inside the barrel and adulteration afterward are different explanations for why two cups sold under the same name might not be equivalent.",
     "refs": [
       {
         "book": "king-1858",
@@ -14062,7 +14062,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King connects incompletely fermented cider with gas, colic and sometimes diarrhea. His accounts of fever and bowel disease describe different historical uses, not one remedy for both. He warns that commercial imitations might contain added spirits or sugar of lead.",
+      "meaning": "Cider in this chapter is fermented apple juice. King contrasts new cider, more completely fermented cider and drinks merely sold as cider.",
       "aliases": [
         "apple cider",
         "malic acid",
@@ -14075,8 +14075,8 @@
   {
     "id": "malt-liquors-adulteration-king",
     "category": "nutrition",
-    "title": "Beer, porter, ale, and their substitutes",
-    "summary": "King distinguishes summer spruce and ginger beers from malt liquors. He contrasts hops with substitute bitters such as gentian, quassia and horehound, and lists dangerous additions reported in nineteenth-century beer. He separates effects he attributes to heavy drinking from those he attributes to adulteration.",
+    "title": "How King distinguished malt beer from spruce and ginger beer",
+    "summary": "The summer ‘beers’ King describes begin as sweetened plant infusions fermented with yeast; he says gas was part of their character even when they were not strongly intoxicating. He gives malt beer, porter and ale a separate section. There he distinguishes replacing hops with other bitter plants from adding hazardous drugs or minerals, and from drinking too much of the beer itself. These are separate ways a drink could affect its consumer.",
     "refs": [
       {
         "book": "king-1858",
@@ -14091,7 +14091,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes summer spruce and ginger beers from malt liquors. He contrasts hops with substitute bitters such as gentian, quassia and horehound, and lists dangerous additions reported in nineteenth-century beer. He separates effects he attributes to heavy drinking from those he attributes to adulteration.",
+      "meaning": "The name ‘beer’ could cover different fermented drinks in 1858. It did not tell the reader whether it was made from malt.",
       "aliases": [
         "malt liquor",
         "spruce beer",
@@ -14106,8 +14106,8 @@
   {
     "id": "wine-varieties-king",
     "category": "nutrition",
-    "title": "Verjuice, must, and nineteenth-century wines",
-    "summary": "King calls juice from unripe grapes verjuice and unfermented juice from ripe grapes must. He compares port, sherry, Madeira, Champagne and claret, reproduces Brande’s period strength table and attributes Champagne’s sparkle to carbonic acid gas. The table does not describe current products.",
+    "title": "From verjuice and must to wines with very different strengths",
+    "summary": "King uses verjuice for juice of unripe grapes and must for unfermented juice of ripe grapes. He then describes wine by color, sweetness, dryness, astringency and whether it sparkles; Champagne’s visible bubbles get a separate explanation in carbonic acid gas. His reprint of Brande’s strength table shows the range he thought mattered. The table reports period samples and categories, not a fixed present-day strength for a named wine.",
     "refs": [
       {
         "book": "king-1858",
@@ -14127,7 +14127,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King calls juice from unripe grapes verjuice and unfermented juice from ripe grapes must. He compares port, sherry, Madeira, Champagne and claret, reproduces Brande’s period strength table and attributes Champagne’s sparkle to carbonic acid gas. The table does not describe current products.",
+      "meaning": "Verjuice and must name starting materials. Port, sherry, Madeira and claret are examples of the finished wines King discusses.",
       "aliases": [
         "verjuice",
         "must",
@@ -14143,8 +14143,8 @@
   {
     "id": "catawba-longworth-king",
     "category": "nutrition",
-    "title": "Catawba grapes and Nicholas Longworth’s Cincinnati wine",
-    "summary": "King associates the Catawba grape with Major Adlum and describes N. Longworth’s Cincinnati production of still and sparkling Catawba. He regards American wines as an alternative to imported imitations and argues, in a position distinct from his later lecture, that native wine might displace heavier drinking.",
+    "title": "Why King singled out Cincinnati’s Catawba",
+    "summary": "King credits Major Adlum with introducing Catawba and describes Nicholas Longworth’s cultivation and still and sparkling wines in Cincinnati. He says the products were increasingly familiar nationally but could still cost nearly as much as imports. He believed native wine would displace some heavier drinking, even though his later temperance lecture warns about daily habitual wine. The two passages show different arguments, not one consistent claim about alcohol.",
     "refs": [
       {
         "book": "king-1858",
@@ -14159,7 +14159,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King associates the Catawba grape with Major Adlum and describes N. Longworth’s Cincinnati production of still and sparkling Catawba. He regards American wines as an alternative to imported imitations and argues, in a position distinct from his later lecture, that native wine might displace heavier drinking.",
+      "meaning": "The Cincinnati passage is evidence of King’s view of a regional industry and its reputation, not a modern recommendation to drink wine.",
       "aliases": [
         "Major Adlum",
         "Nicholas Longworth",
@@ -14171,8 +14171,8 @@
   {
     "id": "wine-lead-king",
     "category": "nutrition",
-    "title": "Sugar of lead and counterfeit wine",
-    "summary": "King condemns adding lead to improve clarity or keep wine from souring. He also describes additives used to change color, acidity, or strength, and worries that a counterfeit could undermine the intended use of wine as a nineteenth-century medicinal preparation.",
+    "title": "Lead in wine did not arrive with the grape in King’s account",
+    "summary": "King objects that lead could be added to make a cloudy wine look clear or keep it from souring. He discusses other additives separately, including substances used to correct acidity, deepen color or increase strength. His concern becomes especially pointed where wine was treated as a medicine: a purchaser might rely on a label while obtaining a materially different product. The source of the lead in this account is manipulation after production, not the grape variety.",
     "refs": [
       {
         "book": "king-1858",
@@ -14187,7 +14187,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King condemns adding lead to improve clarity or keep wine from souring. He also describes additives used to change color, acidity, or strength, and worries that a counterfeit could undermine the intended use of wine as a nineteenth-century medicinal preparation.",
+      "meaning": "The adulteration chapter separates color, clarity, acidity and strength; looking good did not show the absence of lead.",
       "aliases": [
         "wine adulteration",
         "lead in wine",
@@ -14200,8 +14200,8 @@
   {
     "id": "alcohol-proof-king",
     "category": "preparations",
-    "title": "Absolute alcohol, rectified spirit, and proof spirit",
-    "summary": "King distinguishes water-free alcohol, the rectified spirit of commerce, and a diluted standard known as proof spirit. He explains alcohol’s role as a solvent in pharmacy and raises concerns about alcohol sold as patent bitters, cordials and elixirs.",
+    "title": "Why ‘proof spirit’ was not pure alcohol",
+    "summary": "King reserves absolute alcohol for the water-free material and describes rectified spirit as the commercial substance still imperfectly freed from water. He calls proof spirit a diluted standard with a specified density in his day. That distinction matters in the pharmacy chapter, where alcohol dissolved oils, gums or resins, and in his criticism of patent bitters that hid strong drink behind medicinal names.",
     "refs": [
       {
         "book": "king-1858",
@@ -14216,7 +14216,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes water-free alcohol, the rectified spirit of commerce, and a diluted standard known as proof spirit. He explains alcohol’s role as a solvent in pharmacy and raises concerns about alcohol sold as patent bitters, cordials and elixirs.",
+      "meaning": "A proof designation refers to a standard for a mixture. Do not assume King’s nineteenth-century standard is the same as a modern proof label.",
       "aliases": [
         "rectified spirit",
         "proof spirit",
@@ -14229,8 +14229,8 @@
   {
     "id": "alcohol-habit-king",
     "category": "conditions",
-    "title": "How King explained habitual drinking",
-    "summary": "King’s temperance lecture describes several ways habitual drinking began or persisted: seeking relief after hurried meals, turning to stimulants when unwell, and feeling pressure from friends. He records faintness, low spirits and confusion before a customary drink, alongside his own explanations of craving.",
+    "title": "What King noticed before the hour of a customary drink",
+    "summary": "In the lecture, King describes people beginning to drink after a hurried meal to counter fullness or low spirits, and another person giving in when friends passed a cup and laughed at hesitation. Later he describes a daily drinker feeling faint, low and confused at the expected hour and briefly relieved after drinking. The social invitation, the original reason for drinking and the pattern that kept it going were different parts of his story.",
     "refs": [
       {
         "book": "king-1858",
@@ -14255,7 +14255,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King’s temperance lecture describes several ways habitual drinking began or persisted: seeking relief after hurried meals, turning to stimulants when unwell, and feeling pressure from friends. He records faintness, low spirits and confusion before a customary drink, alongside his own explanations of craving.",
+      "meaning": "King uses ‘habit’ for a learned pattern. The lecture mixes observations about expectation and craving with the moral vocabulary of his day.",
       "aliases": [
         "craving",
         "habitual drinking",
@@ -14268,8 +14268,8 @@
   {
     "id": "temperance-education-king",
     "category": "nutrition",
-    "title": "King’s temperance lecture: family, example, and education",
-    "summary": "King turns from social pressure and example-setting to the household effects of habitual drinking. He argues for education and support over prohibition, stating that banning one stimulant would lead some people to seek another.",
+    "title": "Why King put education before prohibition in his temperance lecture",
+    "summary": "Rather than ending with the person drinking, King follows the consequences into the home, describing household goods lost, children in need and an injured wife. He then argues that a law can punish but cannot persuade, and that people may look for another intoxicant if only one is prohibited. His proposed answer emphasizes early education and example. That policy argument does not depend on accepting every medical claim made in the lecture.",
     "refs": [
       {
         "book": "king-1858",
@@ -14294,7 +14294,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King turns from social pressure and example-setting to the household effects of habitual drinking. He argues for education and support over prohibition, stating that banning one stimulant would lead some people to seek another.",
+      "meaning": "King treats habitual drinking as a family and public issue, then distinguishes legal punishment from what he believed could change conduct.",
       "aliases": [
         "temperance movement",
         "moral education",
@@ -14307,8 +14307,8 @@
   {
     "id": "intoxication-palsy-king",
     "category": "conditions",
-    "title": "When severe intoxication looked like apoplexy",
-    "summary": "King describes severe intoxication with staggering, impaired speech and double vision, and in some cases unconsciousness, noisy breathing or convulsions. He compares that presentation with apoplexy and palsy; the resemblance is why his period account is more than a description of ordinary drunkenness.",
+    "title": "Why King said severe intoxication could resemble apoplexy",
+    "summary": "King describes a progression from staggering, faulty speech and double sight to profound unconsciousness, noisy breathing, fixed eyes and sometimes spasms. He says the outward picture may resemble what contemporaries called apoplexy or palsy. The lesson is not to decide between them by appearance alone; he records how much overlapping signs could mislead an observer. The household measures he lists afterward are obsolete.",
     "refs": [
       {
         "book": "king-1858",
@@ -14318,7 +14318,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes severe intoxication with staggering, impaired speech and double vision, and in some cases unconsciousness, noisy breathing or convulsions. He compares that presentation with apoplexy and palsy; the resemblance is why his period account is more than a description of ordinary drunkenness.",
+      "meaning": "‘Apoplexy’ was a historical category for sudden collapse, not a definitive diagnosis from the appearance King lists.",
       "aliases": [
         "apoplexy",
         "palsy",
@@ -14331,8 +14331,8 @@
   {
     "id": "delirium-tremens-plate-king",
     "category": "conditions",
-    "title": "Delirium tremens: King’s illustrated plate",
-    "summary": "The unnumbered plate is captioned Delirium Tremens. It portrays a distressed man surrounded by imagined creatures. The illustration appears inside the temperance lecture; it is not the same as King’s separately described picture of severe intoxication on printed page 101.",
+    "title": "What the Delirium Tremens plate shows that the severe intoxication passage does not",
+    "summary": "The unnumbered illustration appears among the pages of King’s temperance lecture and surrounds a distressed figure with imagined creatures. Much later, the clinical prose on delirium tremens describes restlessness, trembling, wakefulness and seeing things that can feel real even when recognized as illusions. A different passage depicts deep unconsciousness after severe intoxication. The plate uses imagined sights to tell one of those stories, not both.",
     "refs": [
       {
         "book": "king-1858",
@@ -14352,7 +14352,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The unnumbered plate is captioned Delirium Tremens. It portrays a distressed man surrounded by imagined creatures. The illustration appears inside the temperance lecture; it is not the same as King’s separately described picture of severe intoxication on printed page 101.",
+      "meaning": "Delirium tremens and the state King describes as profound intoxication have distinct accounts. The plate is an illustration, not a record of a particular named patient.",
       "aliases": [
         "delirium tremens",
         "temperance plate",
@@ -14369,8 +14369,8 @@
   {
     "id": "clothing-heat-king",
     "category": "anatomy",
-    "title": "Clothing and body heat in King",
-    "summary": "King describes garments as slowing heat loss, not creating warmth. He compares the needs of people working outdoors, those who sit still, older people, and children.",
+    "title": "Clothes slow heat loss; they do not supply the heat",
+    "summary": "King begins by saying clothes keep body heat from being carried away too fast. He then compares weather, activity and the wearer’s circumstances, rather than deciding that one weight of clothing suits every person or season. Later examples of flannel and cotton distinguish the cloth itself from the way it is worn. The central point is about managing the loss of warmth, not producing it by wearing a particular fabric.",
     "refs": [
       {
         "book": "king-1858",
@@ -14385,7 +14385,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King describes garments as slowing heat loss, not creating warmth. He compares the needs of people working outdoors, those who sit still, older people, and children.",
+      "meaning": "King treats clothing as insulation. Fit, activity and fabric were separate considerations in his discussion.",
       "aliases": [
         "body heat",
         "flannel",
@@ -14397,8 +14397,8 @@
   {
     "id": "coale-damp-clothes-king",
     "category": "physicians",
-    "title": "W. E. Coale on washable clothing",
-    "summary": "King quotes W. E. Coale’s Hints on Health on washing layers worn against the skin, laundering perspiration out of garments that do not look dirty, and airing boots. King separately attributes some illnesses to damp garments or bedding, reflecting period ideas about disease.",
+    "title": "What looked clean was not always what Coale wanted washed",
+    "summary": "King quotes W. E. Coale on washable cotton worn beneath cloth trousers and on quilted or flannel skirts and cravats worn until visible dirt appeared. Coale thought next-to-skin layers could retain perspiration even when they looked presentable, and advised airing boots. King separately worries about damp bedding in hotels or on steamboats. The examples identify where moisture could remain without proving the sweeping disease claims made around them.",
     "refs": [
       {
         "book": "king-1858",
@@ -14413,7 +14413,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King quotes W. E. Coale’s Hints on Health on washing layers worn against the skin, laundering perspiration out of garments that do not look dirty, and airing boots. King separately attributes some illnesses to damp garments or bedding, reflecting period ideas about disease.",
+      "meaning": "Coale’s Hints on Health is the quoted source for the clothing examples. King’s discussion of damp bedding is a separate passage.",
       "aliases": [
         "Hints on Health",
         "Coale",
@@ -14425,8 +14425,8 @@
   {
     "id": "corsets-tight-clothing-king",
     "category": "anatomy",
-    "title": "Corsets, garters, and clothing that restricted movement",
-    "summary": "King links tight garters with numb or swollen legs and chest compression with difficulty breathing. His broader disease attributions reflect nineteenth-century explanations. He discusses the fit of clothes separately from their material.",
+    "title": "King’s objection to tight garters and corsets was about fit, not fiber",
+    "summary": "King says tight garters could accompany numbness or swelling of the legs and describes chest and waist compression as interfering with breathing or easy movement. He also objects to constricting ties around the neck. The immediate experience of restriction is the source-grounded observation; his claims that such clothing directly caused serious internal disease are less supported. A garment could be made from an acceptable fabric and still fit poorly.",
     "refs": [
       {
         "book": "king-1858",
@@ -14441,7 +14441,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King links tight garters with numb or swollen legs and chest compression with difficulty breathing. His broader disease attributions reflect nineteenth-century explanations. He discusses the fit of clothes separately from their material.",
+      "meaning": "The issue addressed here is pressure from clothing, separate from the insulation or laundering of the material.",
       "aliases": [
         "corsets",
         "tight garters",
@@ -14454,8 +14454,8 @@
   {
     "id": "wool-cotton-linen-king",
     "category": "anatomy",
-    "title": "Wool flannel, cotton nap, silk, and linen",
-    "summary": "King compares wool flannel with cotton flannel, whose raised nap he credits for warmth. He discusses a cotton layer to avoid wool itching, contrasts silk and cotton, and attributes the chill of damp linen to its greater heat conduction.",
+    "title": "Why King said worn cotton flannel changed as the nap wore off",
+    "summary": "King contrasts wool flannel with canton, or cotton, flannel, and credits the raised nap with much of the latter’s warmth. When the nap had worn away he thought it no longer insulated as well. He describes a cotton layer between wool and skin for irritation and contrasts the chill of damp linen with the feel of cotton. The comparisons separate fiber, texture, wetness and direct contact.",
     "refs": [
       {
         "book": "king-1858",
@@ -14475,7 +14475,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares wool flannel with cotton flannel, whose raised nap he credits for warmth. He discusses a cotton layer to avoid wool itching, contrasts silk and cotton, and attributes the chill of damp linen to its greater heat conduction.",
+      "meaning": "Nap is the raised fuzzy surface of a cloth. ‘Flannel’ in this passage does not necessarily mean wool.",
       "aliases": [
         "Canton flannel",
         "cotton flannel",
@@ -14488,8 +14488,8 @@
   {
     "id": "hats-nightcaps-king",
     "category": "conditions",
-    "title": "Hats, scalp irritation, and King’s theory of baldness",
-    "summary": "King links tight or heavy headwear to discomfort and speculates that trapped heat and perspiration weakened the structures involved in hair growth. His suggested redesign included multiple ventilation holes and a broad brim.",
+    "title": "What King asked a hatter to change",
+    "summary": "King complains about heavy or tight headwear and objects to using the hat as storage for newspapers, gloves and handkerchiefs. He wants several openings to let the air circulate, rather than a single one, and a broad brim to shade the face and eyes. He links heat under hats with baldness in another chapter, but that explanation is different from the practical issues of stuffiness, fit and shade.",
     "refs": [
       {
         "book": "king-1858",
@@ -14504,7 +14504,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King links tight or heavy headwear to discomfort and speculates that trapped heat and perspiration weakened the structures involved in hair growth. His suggested redesign included multiple ventilation holes and a broad brim.",
+      "meaning": "The hat design is a historical proposal. King’s related theory about weakening the structures that grow hair was not established by his examples.",
       "aliases": [
         "nightcaps",
         "baldness",
@@ -14516,8 +14516,8 @@
   {
     "id": "active-passive-exercise-king",
     "category": "anatomy",
-    "title": "Active and passive exercise in King’s household manual",
-    "summary": "King distinguishes movement produced by one’s own muscles, such as walking and swimming, from movement supplied by a horse, swing, boat, or another person. He makes a separate case for recreation and a change of surroundings.",
+    "title": "Why a boat trip and a walk did not exercise the body in the same way",
+    "summary": "King calls walking, dancing and swimming active because the person’s own muscles drive the movement. He groups riding, swinging and motion supplied by another person as passive. Elsewhere he says sailing gives little exercise as movement, but can offer fresh air, different scenery and pleasure. The apparent tension resolves if one distinguishes exertion from the experience of getting away from the sickroom or desk.",
     "refs": [
       {
         "book": "king-1858",
@@ -14542,7 +14542,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes movement produced by one’s own muscles, such as walking and swimming, from movement supplied by a horse, swing, boat, or another person. He makes a separate case for recreation and a change of surroundings.",
+      "meaning": "King’s active/passive split concerns who supplies the motion. He discusses recreation as a separate benefit.",
       "aliases": [
         "active exercise",
         "passive exercise",
@@ -14555,8 +14555,8 @@
   {
     "id": "standing-desk-king",
     "category": "anatomy",
-    "title": "A standing desk for the nineteenth-century writer",
-    "summary": "King proposes a high writing desk and short bouts of pacing while working out ideas indoors. He says both are alternatives to sitting still, not substitutes for the outdoor or sustained activity he calls proper exercise.",
+    "title": "A high writing desk and time to pace in King’s study",
+    "summary": "King suggests authors write at a desk high enough to stand at and walk around the room while forming ideas. The proposal is a practical change to a sedentary task, not a claim that standing alone does the work of going outside or sustained exercise. His own text says it is not a substitute for what he calls proper exercise, although it is preferable to not moving at all.",
     "refs": [
       {
         "book": "king-1858",
@@ -14566,7 +14566,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King proposes a high writing desk and short bouts of pacing while working out ideas indoors. He says both are alternatives to sitting still, not substitutes for the outdoor or sustained activity he calls proper exercise.",
+      "meaning": "King proposes an alternative to sitting continuously, not a replacement for every other kind of movement.",
       "aliases": [
         "standing desk",
         "sedentary occupations",
@@ -14578,8 +14578,8 @@
   {
     "id": "school-exercise-king",
     "category": "anatomy",
-    "title": "School exercise breaks and the 1855 homework debate",
-    "summary": "King argues that children should have running breaks between lessons. He quotes an 1855 medical-journal editorial that argued homework cut into recreation and sleep and described Boston’s decision to prohibit it in grammar schools.",
+    "title": "Five minutes around the block and an 1855 argument against homework",
+    "summary": "For the classroom, King suggests a short run after a lesson or hour rather than leaving children still all day. He separately quotes an October 1855 Boston Medical and Surgical Journal editorial that objected to evening work cutting into play and sleep and said Boston had prohibited out-of-school lessons in its grammar schools. One suggestion changes the school day; the other protects hours outside it.",
     "refs": [
       {
         "book": "king-1858",
@@ -14604,7 +14604,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King argues that children should have running breaks between lessons. He quotes an 1855 medical-journal editorial that argued homework cut into recreation and sleep and described Boston’s decision to prohibit it in grammar schools.",
+      "meaning": "King treats opportunities for exercise as part of how a school is organized, not as something only a family should fit in later.",
       "aliases": [
         "school exercise",
         "physical education",
@@ -14616,8 +14616,8 @@
   {
     "id": "shampooing-king",
     "category": "preparations",
-    "title": "Shampooing meant kneading and rubbing the limbs",
-    "summary": "King uses shampooing to mean a person rubbing and kneading someone else’s limbs and body, not washing hair. He distinguishes it from skin friction, which may be self-administered.",
+    "title": "‘Shampooing’ sometimes meant kneading the body, not washing the hair",
+    "summary": "In the exercise chapter King describes one person rubbing and kneading another’s limbs and body and calls it shampooing. He distinguishes it from friction, which he pictures a person applying to the skin with a brush or towel unless help was necessary. In his later baldness chapter he also knows the hairdresser’s use of the word, so the chapter determines which sense applies.",
     "refs": [
       {
         "book": "king-1858",
@@ -14628,11 +14628,16 @@
         "book": "king-1858",
         "page": 122,
         "label": "Shampooing distinguished from friction"
+      },
+      {
+        "book": "king-1858",
+        "page": 147,
+        "label": "The separate hair-care sense of shampoo"
       }
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King uses shampooing to mean a person rubbing and kneading someone else’s limbs and body, not washing hair. He distinguishes it from skin friction, which may be self-administered.",
+      "meaning": "Here shampooing means massage-like manipulation of the body. The word has a different application in his hair-care discussion.",
       "aliases": [
         "shampooing",
         "massage",
@@ -14644,8 +14649,8 @@
   {
     "id": "public-gymnasium-king",
     "category": "anatomy",
-    "title": "Public gymnasiums, tradespeople, and calisthenics",
-    "summary": "King proposes a public gymnasium in every town, with a trained teacher and possible public funding. He argues that girls and women need exercise as much as men, although he uses calisthenics as a period term for a separate program.",
+    "title": "The public gymnasium King wanted every town to have",
+    "summary": "King proposes a shared room open to all classes, maintained through small contributions or public funds, with an experienced teacher. He says a worker may repeatedly use only particular muscles at a trade, so a gym can offer a different range of motion. He insists women and girls need exercise too, though he describes a separate program called calisthenics in the terms of his day.",
     "refs": [
       {
         "book": "king-1858",
@@ -14660,7 +14665,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King proposes a public gymnasium in every town, with a trained teacher and possible public funding. He argues that girls and women need exercise as much as men, although he uses calisthenics as a period term for a separate program.",
+      "meaning": "The idea was civic infrastructure for exercise, not just an appeal for individuals to find more time to move.",
       "aliases": [
         "public gymnasium",
         "gymnastic clubs",
@@ -14672,8 +14677,8 @@
   {
     "id": "wakefulness-king",
     "category": "conditions",
-    "title": "Wakefulness: what King thought kept people up",
-    "summary": "King associates wakefulness with anxiety, close study, strong tea or coffee, heavy evening meals and exertion near bedtime. He also distinguishes daytime inactivity from too much exertion late at night.",
+    "title": "Wakefulness: exercise earlier could differ from exertion just before bed",
+    "summary": "King favors ordinary activity during the day but says heavy exertion late in the evening could have a different result. He treats strong tea or coffee as a deliberate aid for people trying to stay awake at parties and separately discusses heavy suppers and anxious thought. His observation is not simply that exertion helps or hurts: timing and what the person did shortly before bed were part of his explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -14688,7 +14693,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King associates wakefulness with anxiety, close study, strong tea or coffee, heavy evening meals and exertion near bedtime. He also distinguishes daytime inactivity from too much exertion late at night.",
+      "meaning": "King gives wakefulness more than one possible influence, including stimulation, meals, worry and the timing of exercise.",
       "aliases": [
         "wakefulness",
         "insomnia",
@@ -14712,8 +14717,8 @@
   {
     "id": "bedroom-bedding-king",
     "category": "anatomy",
-    "title": "Ventilating bedrooms and choosing mattress fillings",
-    "summary": "King compares upper-floor bedrooms, daylight, windows, fireplaces and bed curtains. He prefers horsehair and other porous mattress fillings to feathers, which he thought trapped perspiration and heat.",
+    "title": "What made a bedroom feel stuffy in King’s account",
+    "summary": "King pictures sunlight and aired windows in the day and objects to heavy curtains around the bed limiting circulation at night. He also considers what a fire adds, including smoke and ash, and prefers porous mattress materials such as horsehair to feathers. He went further in claiming bedding retained harmful exhalations; that is the period explanation, separate from differences in air, weight and bedding material.",
     "refs": [
       {
         "book": "king-1858",
@@ -14733,7 +14738,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King compares upper-floor bedrooms, daylight, windows, fireplaces and bed curtains. He prefers horsehair and other porous mattress fillings to feathers, which he thought trapped perspiration and heat.",
+      "meaning": "King’s sleep chapter considers the room and the bed as different features. A ventilated room could still have curtains or heavy bedding close around a sleeper.",
       "aliases": [
         "bed curtains",
         "horsehair mattress",
@@ -14745,8 +14750,8 @@
   {
     "id": "dreams-mesmerism-king",
     "category": "conditions",
-    "title": "Dreams, somnambulism, and King’s vital-force theory",
-    "summary": "King links dreams and sleepwalking to a supposed nervous force he calls ‘nervaura’ or ‘motive power.’ He uses impressions from waking life to explain dream imagery and compares the altered state with mesmerism; these are period theories.",
+    "title": "Dreams, sleepwalking and King’s proposed ‘nervaura’",
+    "summary": "King says dream imagery could combine confused pieces of what a person experienced while awake. He then compares speaking or walking in sleep with mesmerism and speculates that both depend on a motive power he calls nervaura. He even argues that a healthy person does not dream, an inference his observations do not warrant. The chapter preserves an attempt to explain ordinary dream material through a much larger period theory.",
     "refs": [
       {
         "book": "king-1858",
@@ -14761,7 +14766,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King links dreams and sleepwalking to a supposed nervous force he calls ‘nervaura’ or ‘motive power.’ He uses impressions from waking life to explain dream imagery and compares the altered state with mesmerism; these are period theories.",
+      "meaning": "Nervaura is King’s proposed name for a force, not a demonstrated structure or accepted explanation of dreaming.",
       "aliases": [
         "nervaura",
         "mesmerism",
@@ -14774,8 +14779,8 @@
   {
     "id": "nightmare-king",
     "category": "conditions",
-    "title": "Nightmare in King: pressure and inability to move",
-    "summary": "King describes pressure, inability to move, and difficult breathing under the term nightmare. He distinguishes this from ordinary dreaming and proposes digestive disturbances, heavy suppers, and lying on the back as triggers. The 1858 term does not establish a modern diagnosis.",
+    "title": "What King meant by ‘nightmare’ when a sleeper felt unable to move",
+    "summary": "King describes a sensation of great weight, difficulty breathing and an inability to move despite struggling to overcome it. He associated some episodes with lying on the back or having stomach discomfort and distinguishes them from ordinary dreams in the preceding section. The term describes what the episode felt like rather than identifying whether all such reports had the same explanation.",
     "refs": [
       {
         "book": "king-1858",
@@ -14785,7 +14790,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King describes pressure, inability to move, and difficult breathing under the term nightmare. He distinguishes this from ordinary dreaming and proposes digestive disturbances, heavy suppers, and lying on the back as triggers. The 1858 term does not establish a modern diagnosis.",
+      "meaning": "In this chapter, ‘nightmare’ included physical sensations of pressure and inability to move. The word cannot by itself identify a present-day diagnosis.",
       "aliases": [
         "nightmare",
         "cannot move",
@@ -14810,8 +14815,8 @@
   {
     "id": "sweat-glands-king",
     "category": "anatomy",
-    "title": "Sweat glands and evaporation in King’s skin engraving",
-    "summary": "The skin engraving labels ducts, glands, pores and fat. King distinguishes invisible water loss from visible sweat and links humidity with slower evaporation. The pore totals he quotes from Erasmus Wilson were extrapolated from the palm and heel.",
+    "title": "How to read the sweat-gland engraving without turning its estimates into counts",
+    "summary": "The magnified skin drawing names a sweat gland, duct and surface pore, showing three points along one route; nearby fat has a different label. King distinguishes water loss too slight to see from visible sweat and notes that moist air slows evaporation. The striking totals he quotes from Erasmus Wilson came from scaling estimates to a whole body, not counting every individual pore.",
     "refs": [
       {
         "book": "king-1858",
@@ -14826,7 +14831,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "The skin engraving labels ducts, glands, pores and fat. King distinguishes invisible water loss from visible sweat and links humidity with slower evaporation. The pore totals he quotes from Erasmus Wilson were extrapolated from the palm and heel.",
+      "meaning": "The labeled figure shows parts and directions. Its accompanying totals are historical extrapolations, not measurements made on the person in the illustration.",
       "aliases": [
         "sweat pores",
         "sensible perspiration",
@@ -14839,8 +14844,8 @@
   {
     "id": "blackheads-follicle-mite-king",
     "category": "anatomy",
-    "title": "Blackheads, skin oil, and a follicle mite under the microscope",
-    "summary": "King tells readers that the material squeezed out of a blackhead was not itself a worm. He distinguishes the retained oil from the microscopic creatures shown in Figure 9, labeled Steatozoon Folliculorum.",
+    "title": "A blackhead was not a worm even though King also drew a follicle creature",
+    "summary": "King says the material squeezed from a black point was retained oily matter, which he compares to cheese, rather than a creature merely because of its shape. On the same page Figure 9 labels a different microscopic object, Steatozoon Folliculorum, shown from more than one side. The drawing and the plug describe different things in the same area of the skin.",
     "refs": [
       {
         "book": "king-1858",
@@ -14850,7 +14855,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King tells readers that the material squeezed out of a blackhead was not itself a worm. He distinguishes the retained oil from the microscopic creatures shown in Figure 9, labeled Steatozoon Folliculorum.",
+      "meaning": "The follicle plug and the microscopic organism are separate observations. King does not identify a blackhead itself as a worm.",
       "aliases": [
         "blackheads",
         "sebaceous glands",
@@ -14863,8 +14868,8 @@
   {
     "id": "sponge-bath-household-king",
     "category": "preparations",
-    "title": "Sponge baths before built-in bathrooms",
-    "summary": "King distinguishes a quick sponge wash from whole-body immersion and describes a rack over a washbasin and a shallow tin pan used to protect the floor.",
+    "title": "The sponge rack over the basin and the bath that did not need a tub",
+    "summary": "King separates sponging the surface with a little water from immersing the whole body. His household details include a shallow tin pan for the drips and a rack across an ordinary basin so the sponge could drain rather than stay wet. The implements reveal the practical issue the chapter was solving: washing and drying with the room and furniture commonly at hand.",
     "refs": [
       {
         "book": "king-1858",
@@ -14879,7 +14884,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes a quick sponge wash from whole-body immersion and describes a rack over a washbasin and a shallow tin pan used to protect the floor.",
+      "meaning": "A sponge bath cleans by applying and removing water in small amounts. It was a different operation from bringing in enough water to fill a tub.",
       "aliases": [
         "sponge bath",
         "washbasin",
@@ -14891,8 +14896,8 @@
   {
     "id": "cold-warm-baths-king",
     "category": "preparations",
-    "title": "Cold shock, seawater, and warm bathing in King",
-    "summary": "King argues against a universal cold-bathing rule. He distinguishes the initial chill from the warming response he expected, and discusses different reported effects of immersion, douches, showers, and sea and warm baths.",
+    "title": "Why King rejected the idea that every cold bath strengthened the body",
+    "summary": "King describes the immediate cold as depressing and attributes any later benefit to a subsequent sense of warmth. A cold shower that hit all at once could be very disagreeable even to some strong people, while a warmer bath, soaking or seawater bathing was discussed separately. ‘Bathing’ thus covered exposures with different intensities. His broad therapeutic conclusions are distinct from the account of how the techniques felt.",
     "refs": [
       {
         "book": "king-1858",
@@ -14917,7 +14922,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King argues against a universal cold-bathing rule. He distinguishes the initial chill from the warming response he expected, and discusses different reported effects of immersion, douches, showers, and sea and warm baths.",
+      "meaning": "King distinguishes initial shock from the warming response he expected afterward. There was no single prescribed temperature that he thought suited everybody.",
       "aliases": [
         "cold bath",
         "shower bath",
@@ -14931,8 +14936,8 @@
   {
     "id": "boston-castile-soap-king",
     "category": "preparations",
-    "title": "Windsor, Castile, and nineteenth-century bath soap",
-    "summary": "King distinguishes bath soaps from strongly alkaline laundry soap and household abrasives. He discusses white Windsor, marbled Castile, and transparent washballs and describes irritation he attributed to excess alkali, rosin, or strong perfumes.",
+    "title": "Windsor soap, Castile soap and what made a wash irritating to King",
+    "summary": "King recommends certain washing soaps and warns against using strongly alkaline soft laundry soap on the skin. Even a hard bar could irritate, he says, if it contained excess alkali, resin or strong perfume; powders with pumice or coarse sand were another issue. His preference for white Windsor and variegated Castile is about what he believed was actually in the bar, not the label alone.",
     "refs": [
       {
         "book": "king-1858",
@@ -14952,7 +14957,7 @@
     ],
     "reference": {
       "kind": "Historical reference",
-      "meaning": "King distinguishes bath soaps from strongly alkaline laundry soap and household abrasives. He discusses white Windsor, marbled Castile, and transparent washballs and describes irritation he attributed to excess alkali, rosin, or strong perfumes.",
+      "meaning": "King separates soap meant for washing skin from household cleaning products and from the rough particles mixed into some advertised powders.",
       "aliases": [
         "white Windsor soap",
         "Castile soap",
@@ -14965,8 +14970,8 @@
   {
     "id": "palmar-psoriasis-bullar-king",
     "category": "conditions",
-    "title": "Bullar’s account of psoriasis of the palms",
-    "summary": "King reprints J. Bullar’s case of palmar psoriasis lasting more than twenty years. Bullar reports improvement during a period of washing with soap and water; that single observation does not establish his separate theory that eruptions were outlets for retained waste.",
+    "title": "Bullar’s account of long-standing psoriasis of the palms",
+    "summary": "King reprints J. Bullar’s report of a person with psoriasis palmaria lasting more than twenty years. Bullar says it improved after months of regular soap-and-water washing and that the practice was continued. He interprets the change through an older theory that eruptions released waste, but he gives a single case with no comparison. What changed and why it changed were two different claims.",
     "refs": [
       {
         "book": "king-1858",
@@ -14981,7 +14986,7 @@
     ],
     "reference": {
       "kind": "Historical ailment",
-      "meaning": "King reprints J. Bullar’s case of palmar psoriasis lasting more than twenty years. Bullar reports improvement during a period of washing with soap and water; that single observation does not establish his separate theory that eruptions were outlets for retained waste.",
+      "meaning": "‘Palmaria’ identifies the palms as the site. The case is evidence of what Bullar reported, not proof of a cause or general cure.",
       "aliases": [
         "psoriasis palmaria",
         "palm psoriasis",
